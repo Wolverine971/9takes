@@ -1,7 +1,7 @@
 // src/lib/server/posthogCapture.ts
 import { PUBLIC_POSTHOG_HOST, PUBLIC_POSTHOG_KEY } from '$env/static/public';
-import { v5 as uuidv5 } from 'uuid';
 import { parseEmailSignupAnalytics } from '$lib/analytics/emailSignupContext';
+import { stableUuid } from '$lib/server/stableUuid';
 
 export type ReplyNotificationEventName =
 	| 'reply_notification_queued'
@@ -55,11 +55,8 @@ export function buildEmailSignupCompletedPostHogPayload(context: EmailSignupComp
 		api_key: PUBLIC_POSTHOG_KEY,
 		event: 'email_signup_completed',
 		distinct_id: analytics.distinctId,
-		// RFC 4122 URL namespace: stable event UUID for retries of the same saved subscriber.
-		uuid: uuidv5(
-			`9takes:email_signup_completed:${context.signupId}`,
-			'6ba7b811-9dad-11d1-80b4-00c04fd430c8'
-		),
+		// Stable event UUID (RFC 4122 URL namespace) for retries of the same saved subscriber.
+		uuid: stableUuid(`9takes:email_signup_completed:${context.signupId}`),
 		properties: {
 			$process_person_profile: false,
 			$geoip_disable: true,

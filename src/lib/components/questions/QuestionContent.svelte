@@ -46,12 +46,6 @@
 		sealed?: SealedTakesData | null;
 		/** Locked state: moves the visitor to the composer. */
 		oncompose?: () => void;
-		/**
-		 * The gate opened on this page (a first answer this visit), not a direct
-		 * load of an already-unlocked thread: the room is announced as revealed.
-		 * (The takes' staggered un-blur lives in RankedComments.)
-		 */
-		revealedHere?: boolean;
 	}
 
 	let {
@@ -65,8 +59,7 @@
 		revealFailed = false,
 		onretryReveal,
 		sealed = null,
-		oncompose,
-		revealedHere = false
+		oncompose
 	}: Props = $props();
 
 	// Local state
@@ -277,15 +270,9 @@
 										/>
 									{/if}
 
-									<header class="community-discussion-head">
-										<p class="community-discussion-head__kicker">
-											{revealedHere ? 'Unsealed' : 'The room'}
-										</p>
-										<h3 id="takes-discussion" tabindex="-1">
-											{revealedHere ? 'The room, revealed.' : 'What the room said.'}
-										</h3>
-										<p>Everyone here answered before reading anyone else.</p>
-									</header>
+									<!-- No headline over the thread: the takes are the content. The
+									     list's own header row ("Other takes" + filter) lives in
+									     RankedComments and is where focus lands after an answer. -->
 									<RankedComments
 										{data}
 										{user}
@@ -448,48 +435,6 @@
 
 	.question-content-section-inner {
 		padding: 1.5rem 0 1.6rem;
-	}
-
-	.community-discussion-head {
-		display: flex;
-		flex-direction: column;
-		gap: 0.35rem;
-		margin: 0 0 1.25rem;
-	}
-
-	.community-discussion-head__kicker {
-		color: var(--highlight);
-		font-size: var(--font-size-xs);
-		font-weight: 600;
-		letter-spacing: 0.14em;
-		text-transform: uppercase;
-	}
-
-	.community-discussion-head h3 {
-		--room-title: clamp(1.75rem, 1.35rem + 1.6vw, 2.5rem);
-		margin: 0;
-		color: var(--text);
-		font-family: var(--font-voice);
-		font-style: italic;
-		font-weight: 500;
-		font-size: var(--room-title);
-		line-height: 1.1;
-		scroll-margin-top: 1.25rem;
-	}
-
-	/* Focus lands here programmatically after an answer; it is not a control. */
-	.community-discussion-head h3:focus {
-		outline: none;
-	}
-
-	.community-discussion-head p {
-		margin: 0;
-	}
-
-	.community-discussion-head > p:last-child {
-		color: var(--text-muted);
-		font-size: var(--font-size-sm);
-		line-height: 1.5;
 	}
 
 	.next-question {

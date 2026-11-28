@@ -321,7 +321,7 @@
 	<p class="sr-only" role="status">{revealStatus}</p>
 	{#if ownTakes.length}
 		<section class="own-takes" aria-label={ownTakes.length === 1 ? 'Your take' : 'Your takes'}>
-			<h4>{ownTakes.length === 1 ? 'Your take' : 'Your takes'}</h4>
+			<h3>{ownTakes.length === 1 ? 'Your take' : 'Your takes'}</h3>
 			{#each ownTakes as take (take.id)}
 				<!-- data-own-take: where a first answer lands (takeHandoff.ts). -->
 				<div class="own-take" data-own-take={take.id}>
@@ -341,15 +341,12 @@
 	{#if afterOwnTakes}
 		<div class="after-own-takes">{@render afterOwnTakes()}</div>
 	{/if}
-	<!-- Rendered in both states so the list does not shift when the takes land. -->
+	<!-- The list's header row: a plain label and the filter. Rendered in both
+	     states so the list does not shift when the takes land. Focus lands on
+	     the label after a first answer (moveToReveal in the question page). -->
 	<div class="content-toolbar">
-		<SortComments
-			{data}
-			value={sort}
-			types={selectedTypes}
-			onfilterChange={applyFilters}
-			size="medium"
-		/>
+		<h3 id="takes-discussion" tabindex="-1">{ownTakes.length ? 'Other takes' : 'Takes'}</h3>
+		<SortComments {data} value={sort} types={selectedTypes} onfilterChange={applyFilters} />
 	</div>
 	{#if pending}
 		<!-- Optimistic unlock: the server is confirming the answer and sending the
@@ -431,13 +428,25 @@
 		gap: 10px;
 		margin-bottom: 1.25rem;
 	}
-	.own-takes h4 {
+	.own-takes h3,
+	.content-toolbar h3 {
 		margin: 0;
 		color: var(--highlight);
+		font-family: inherit;
 		font-size: var(--font-size-xs);
+		font-style: normal;
 		font-weight: 600;
 		letter-spacing: 0.12em;
+		line-height: 1.4;
 		text-transform: uppercase;
+	}
+	/* Drop the global heading padding so the label centres on the button. */
+	.content-toolbar h3 {
+		padding: 0;
+	}
+	/* Focus lands here programmatically after an answer; it is not a control. */
+	.content-toolbar h3:focus {
+		outline: none;
 	}
 	.ranked-comments {
 		/* Leaving takes are taken out of flow (absolutely placed) while the rest flip. */
@@ -513,7 +522,15 @@
 		}
 	}
 	.content-toolbar {
-		margin: 0 1rem 0.25rem;
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		justify-content: space-between;
+		gap: 0.5rem 1rem;
+		margin: 0 1rem;
+		padding: 0 0 0.75rem;
+		border-bottom: 1px solid var(--rule);
+		scroll-margin-top: 1.25rem;
 	}
 	.empty-takes,
 	.load-more {

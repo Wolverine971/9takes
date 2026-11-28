@@ -2,7 +2,7 @@
 <script lang="ts">
 	import { onMount } from 'svelte';
 	import { Check, QrCode, Share2 } from '@lucide/svelte';
-	import QRCodeGenerator from 'qrcode';
+	import { qrCodeDataUrl } from '$lib/browser/qrCode';
 	import { Button } from '$lib/components/atoms';
 	import { capture } from '$lib/analytics/posthog';
 	import {
@@ -125,7 +125,7 @@
 		try {
 			const inviteId = createQuestionInviteId();
 			const inviteUrl = buildQuestionInviteUrl(canonicalQuestionUrl, inviteId);
-			qrCodeUrl = await QRCodeGenerator.toDataURL(inviteUrl, QR_OPTIONS);
+			qrCodeUrl = await qrCodeDataUrl(inviteUrl, QR_OPTIONS);
 			qrVisible = true;
 			void recordQuestionInviteCreated({
 				inviteId,

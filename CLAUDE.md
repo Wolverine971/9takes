@@ -40,11 +40,11 @@ pnpm clean             # Remove .svelte-kit build output
 - **Language**: TypeScript (strict) + Zod validation
 - **Database**: Supabase (PostgreSQL) via `@supabase/ssr` + `@supabase/supabase-js`
 - **Styling**: TailwindCSS 3 + SCSS, Flowbite-Svelte components
-- **Content**: MDsvex for Markdown blogs (with rehype-slug, remark-abbr, remark-github)
+- **Content**: MDsvex for Markdown blogs (with rehype-slug)
 - **Search**: Supabase (question search + typeahead via RPCs, blogs via FTS)
 - **Email**: Gmail API (service account) for transactional mail; Resend for marketing sends when `EMAIL_MARKETING_PROVIDER=resend` (delivery events land via `api/webhooks/resend/`); custom sequence engine in `src/lib/email/`
 - **Analytics**: In-house page analytics + web-vitals, optional Vercel Analytics
-- **Images**: `sharp`, `@sveltejs/enhanced-img`, `html-to-image`, `html2canvas`, `jspdf`
+- **Images**: `sharp`, `@sveltejs/enhanced-img`, `html-to-image`, `jspdf`
 - **Deploy**: Vercel (`@sveltejs/adapter-vercel`)
 - **Runtime**: Node `^22.23.4 || ^24.22.1` (security floor for CVE-2026-111497; pnpm refuses older), pnpm 11.7.0. Vercel functions run `nodejs22.x`, Vercel builds run 24.x, CI uses `.nvmrc`
 
@@ -390,6 +390,7 @@ PRIVATE_GOOGLE_MAPS_API_KEY=
 CRON_SECRET=                           # Bearer for cron endpoints
 PRIVATE_LINK_SIGNING_SECRET=           # Optional, 32+ chars. Signs email links (host desk, reply-return, reply-email unsubscribe); falls back to SUPABASE_SERVICE_KEY when unset
 EMAIL_MARKETING_PROVIDER=              # "resend" routes marketing sends through Resend (else Gmail)
+GMAIL_TRANSPORT=                       # "direct" sends Gmail via src/lib/email/gmailDirect.ts instead of googleapis (rollout switch)
 RESEND_API_KEY=
 RESEND_MARKETING_FROM=
 RESEND_WEBHOOK_SECRET=                 # Verifies api/webhooks/resend
@@ -440,6 +441,7 @@ Run via `pnpm <alias>` where available:
 | `pnpm audit:readability`                            | Paragraph shape + voice tics, worst first (`-- <file>` for one post)     |
 | `pnpm audit:generic`                                | Sentences that could sit in any post, by section (`-- --serve` = page)   |
 | `pnpm audit:core-update`                            | Core-update survivors: GSC before/after per page joined to page traits   |
+| `pnpm audit:deps [-- --check \| --bundle]`          | Measured cost of every npm package (cold start, browser bytes, install)  |
 | `pnpm gate:entities "Name" ...`                     | Wikipedia gate + autocomplete bio-intent probe for entity-gap scouting   |
 | `pnpm supabase:normalize-personality-slugs`         | Normalize personality slugs in DB                                        |
 | `pnpm seo:normalize-internal-personality-links`     | Rewrite internal personality links                                       |
@@ -480,3 +482,4 @@ Run via `pnpm <alias>` where available:
 - Personality analysis slug pages are ISR-cached (24h expiration, identical HTML for every visitor); the per-visitor half loads from `api/personality-analysis/[slug]/discussion/`. A failed query throws 503, never 404, because ISR would store and replay a 404
 - The repo is **public**. Third-party transcripts, pipeline logs and perspective reviews are git-ignored (see `.gitignore`); cache new full transcripts in `~/.cache/9takes-research/<slug>/` and keep only short quote fragments + URLs in tracked files
 - Cron endpoints **must** validate `CRON_SECRET` before doing work
+- **npm packages**: before adding one, check whether Node or 30 lines of local code covers it. A package a public route reaches through a top-level import is paid for on every cold start (server) or page view (browser), so load heavy ones with `await import()` where they are used. `scripts/deps-budget.json` lists what public routes may load eagerly; `pnpm test` and `pnpm lint` fail on anything new. `pnpm audit:deps` prints the measured costs. Keep `dotenv` for scripts: Node's built-in env parser mangles the JSON in `PRIVATE_gmail_private_key`

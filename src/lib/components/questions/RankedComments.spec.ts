@@ -75,7 +75,7 @@ function ids(container: HTMLElement) {
 }
 
 async function chooseSort(view: ReturnType<typeof within>, sort: string) {
-	await fireEvent.click(view.getByRole('button', { name: 'Filter and sort comments' }));
+	await fireEvent.click(view.getByRole('button', { name: /^Filter takes/ }));
 	await fireEvent.click(view.getByRole('button', { name: sort }));
 	await fireEvent.click(view.getByRole('button', { name: 'Apply' }));
 }
@@ -131,7 +131,7 @@ describe('the question take list', () => {
 		await chooseSort(view, 'Likes');
 		expect(ids(view.container)[0]).toBe(1);
 		expect(window.sessionStorage.getItem('9takes:comment-sort')).toBe('likes');
-		await fireEvent.click(view.getByRole('button', { name: 'Filter and sort comments' }));
+		await fireEvent.click(view.getByRole('button', { name: /^Filter takes/ }));
 		await fireEvent.click(view.getByRole('button', { name: 'None' }));
 		await fireEvent.click(view.getByRole('button', { name: '2' }));
 		await fireEvent.click(view.getByRole('button', { name: 'Apply' }));

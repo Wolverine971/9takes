@@ -1,0 +1,2328 @@
+{
+  "date": "2026-11-28",
+  "status": "seven_approved_profiles_installed",
+  "published": false,
+  "installedInStaticTypes": true,
+  "counts": {
+    "newOrRefreshed": 7,
+    "previouslyPrepared": 11,
+    "totalAvailable": 18,
+    "webpFiles": 36,
+    "newSourcesWithPublicationRightsPending": 3
+  },
+  "scope": {
+    "requestedRefreshes": [
+      "florence-pugh",
+      "daniela-amodei"
+    ],
+    "newMissingPortraits": [
+      "amanda-seyfried",
+      "drew-afualo",
+      "quenlin-blackwell",
+      "kate-middleton",
+      "steve-wozniak"
+    ],
+    "excluded": [
+      "Mark-Fischbach: duplicate of published Markiplier with conflicting type",
+      "Anthony-Hopkins, Antonio-Banderas, Nelk-Boys, William-Shakespeare: untyped seed drafts"
+    ],
+    "audit": "output/portrait-preflight/2026-11-28/publisher-audit.json"
+  },
+  "workflow": {
+    "method": "Real-source photographs; non-generative Apple Vision masks and manual alpha cleanup; deterministic photo processing",
+    "imageGenerationUsed": false,
+    "generatedAlphaUsed": false,
+    "originalPhotographedRgbRetained": true,
+    "generatedFacialPixelsUsed": false,
+    "previousVersion": "The earlier seven portraits used generated alpha masks with original photographed RGB. All seven have now been rebuilt without image-generation outputs or masks. Amanda was replaced with a different real smiling photograph.",
+    "previousVersionRgbAudit": "output/portrait-processed/2026-11-28/prior-photo-audit.json",
+    "preference": "Use found photographs only; no generative portrait editing or masks"
+  },
+  "template": {
+    "path": "scripts/assets/face-line-template.png",
+    "sha256": "74b6538bbdbf61cb61ce29a7c8e7a97041108f7fdc20851291c1cd388da09344",
+    "unchanged": true,
+    "eyeLineY": 490,
+    "centerX": 540,
+    "opaquePixels": 22457
+  },
+  "theme": {
+    "source": "src/scss/index.scss",
+    "typeColors": {
+      "1": "#6366f1",
+      "2": "#f472b6",
+      "3": "#f59e0b",
+      "4": "#a855f7",
+      "5": "#0ea5e9",
+      "6": "#22c55e",
+      "7": "#fbbf24",
+      "8": "#dc2626",
+      "9": "#34d399"
+    }
+  },
+  "portraits": [
+    {
+      "slug": "florence-pugh",
+      "name": "Florence Pugh",
+      "type": 7,
+      "color": "#fbbf24",
+      "typeName": "Enthusiast",
+      "blog": "src/blog/people/drafts/Florence-Pugh.md",
+      "batch": "new",
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_at_the_2024_Toronto_International_Film_Festival_13.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3e/Florence_Pugh_at_the_2024_Toronto_International_Film_Festival_13.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "localOriginal": "output/portrait-sources/2026-11-28/florence-selected.jpg",
+        "sha256": "d53328fca1b3e762314148045b16379b5e57bbbf3ed0bd66777bd06c2cd8ddc0",
+        "width": 3500,
+        "height": 4625,
+        "credit": "Frank Sun / WikiPortraits",
+        "creditPage": null,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "publicationRightsPending": false,
+        "photographicEvidence": null,
+        "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/florence-pugh.png",
+        "sha256": "737363cfa2bc27f43e663584dccbe420258d2f994a25a4b667f27ca904bda8e8",
+        "width": 1080,
+        "height": 1080
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/florence-pugh.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 54092,
+          "sha256": "3a799e927e39e2e399aa89d42e4c2792b30c49cab7ea26e145b0e0641539e0de"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/s-florence-pugh.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 15900,
+          "sha256": "1257ef91cfa326f3574aec7f066e02786c8163a797b9a6ffbfda1807f113cc9e"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 0.23040262468633868,
+        "alphaRefinement": "Intersection of non-generative Apple Vision foreground and person segmentation masks"
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-28-photo-only/florence-pugh-composition-cutout.png",
+        "height": 1136,
+        "anchorX": 542.0512071549892,
+        "anchorY": 313.99019501433236,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 7,
+          "slug": "florence-pugh",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/7s/florence-pugh.webp",
+            "bytes": 54092,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/7s/s-florence-pugh.webp",
+            "bytes": 15900,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=florence-pugh#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Head, shoulders, eye-line, light/dark edges and thumbnail reviewed",
+        "photoVerification": {
+          "slug": "florence-pugh",
+          "workingMatchesDownloadedSource": true,
+          "cutoutMatchesOriginalRgb": true,
+          "generatedRgbUsed": false,
+          "generatedAlphaUsed": false,
+          "sourceSha256": "d53328fca1b3e762314148045b16379b5e57bbbf3ed0bd66777bd06c2cd8ddc0"
+        }
+      },
+      "blockersAtAudit": [
+        "content_quality_needs_review",
+        "editorial_v3:missing_or_invalid_release:ENOENT: no such file or directory, open '/Users/djwayne/9takes/docs/content-analysis/pipeline-logs/2026-10-04_05-12-39-331_Florence-Pugh/release.json'"
+      ],
+      "installedPaths": [
+        "static/types/7s/Florence-Pugh.webp",
+        "static/types/7s/s-Florence-Pugh.webp"
+      ],
+      "installedFilename": "Florence-Pugh",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-28",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 7,
+          "slug": "Florence-Pugh",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/7s/Florence-Pugh.webp",
+            "bytes": 54092,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/7s/s-Florence-Pugh.webp",
+            "bytes": 15900,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=Florence-Pugh#portrait-preflight"
+        },
+        "cacheVersion": "20261128-real"
+      }
+    },
+    {
+      "slug": "daniela-amodei",
+      "name": "Daniela Amodei",
+      "type": 1,
+      "color": "#6366f1",
+      "typeName": "Perfectionist",
+      "blog": "src/blog/people/drafts/daniela-amodei.md",
+      "batch": "new",
+      "source": {
+        "page": "https://www.anthropic.com/company/leadership",
+        "imageUrl": "https://www-cdn.anthropic.com/images/4zrzovbb/website/f57094d09eacd35ebf3fa7ce5767ab3efed7e9ab-640x800.webp",
+        "localOriginal": "output/portrait-sources/2026-10-28-daniela-amodei/anthropic-portrait.webp",
+        "sha256": "3ae873c2076d65d5bf2085c386f810c49018a481d26696463512e726a22a3df0",
+        "width": 640,
+        "height": 800,
+        "credit": "Anthropic official leadership photograph; photographer not stated",
+        "creditPage": null,
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "photographicEvidence": null,
+        "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/daniela-amodei.png",
+        "sha256": "15f3508fa4789285ccb2ac2d3522c6329609bf86197f684442e56d2663ed0ff7",
+        "width": 1080,
+        "height": 1080
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/1s/daniela-amodei.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 47796,
+          "sha256": "c8c5027e6f4c1782cd0f14018c1e25ba46cfad10a0311bcdb38ab5a8130a05bb"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/1s/s-daniela-amodei.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 14734,
+          "sha256": "8df741301ac329e1351a15f4d48d525c7e8754da561911235f76327a7ee50043"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 9.27620210723337
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-28-photo-only/daniela-amodei-composition-cutout.png",
+        "height": 1319,
+        "anchorX": 430.2465309947729,
+        "anchorY": 245.74224630739883,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 10
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 1,
+          "slug": "daniela-amodei",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/1s/daniela-amodei.webp",
+            "bytes": 47796,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/1s/s-daniela-amodei.webp",
+            "bytes": 14734,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=1&portraitSlug=daniela-amodei#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Head, shoulders, eye-line, light/dark edges and thumbnail reviewed",
+        "photoVerification": {
+          "slug": "daniela-amodei",
+          "workingMatchesDownloadedSource": true,
+          "cutoutMatchesOriginalRgb": true,
+          "generatedRgbUsed": false,
+          "generatedAlphaUsed": false,
+          "sourceSha256": "3ae873c2076d65d5bf2085c386f810c49018a481d26696463512e726a22a3df0"
+        }
+      },
+      "blockersAtAudit": [
+        "content_quality_needs_review",
+        "editorial_v3:missing_or_invalid_release:ENOENT: no such file or directory, open '/Users/djwayne/9takes/docs/content-analysis/pipeline-logs/2026-10-28_03-37-43-950_daniela-amodei/release.json'"
+      ],
+      "installedPaths": [
+        "static/types/1s/Daniela-Amodei.webp",
+        "static/types/1s/s-Daniela-Amodei.webp"
+      ],
+      "installedFilename": "Daniela-Amodei",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-28",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 1,
+          "slug": "Daniela-Amodei",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/1s/Daniela-Amodei.webp",
+            "bytes": 47796,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/1s/s-Daniela-Amodei.webp",
+            "bytes": 14734,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=1&portraitSlug=Daniela-Amodei#portrait-preflight"
+        },
+        "cacheVersion": "20261128-real"
+      }
+    },
+    {
+      "slug": "amanda-seyfried",
+      "name": "Amanda Seyfried",
+      "type": 6,
+      "color": "#22c55e",
+      "typeName": "Loyalist",
+      "blog": "src/blog/people/drafts/amanda-seyfried.md",
+      "batch": "new",
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._03_(cropped).jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6f/Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._03_%28cropped%29.jpg?utm_campaign=index&utm_content=original&utm_source=commons.wikimedia.org",
+        "localOriginal": "output/portrait-sources/2026-11-28-amanda-replacement/candidate-3-original.jpg",
+        "sha256": "36ce92a618c5b9023a647a3acc5dbaef425e8fdebccd063bf38cbfb73ce7672f",
+        "width": 2087,
+        "height": 2374,
+        "credit": "Sara Komatsu / WikiPortraits",
+        "creditPage": null,
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "publicationRightsPending": false,
+        "photographicEvidence": {
+          "event": "Toronto International Film Festival",
+          "captureDate": "2025-09-09",
+          "camera": "Canon EOS R5",
+          "sourceSha1": "87a01388b6a33cbed1a0be08173af0c4cfee3bd6",
+          "downloadMatchesSourceChecksum": true
+        },
+        "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/amanda-seyfried.png",
+        "sha256": "c8797654559f4e7d238d5855968a6a469f2028edecd748543e42a14e9c62aa01",
+        "width": 1080,
+        "height": 1080
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/6s/amanda-seyfried.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 46510,
+          "sha256": "a349705db06de67b168b6906e58981b6924551241490f4471da3c48cc810b80c"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/6s/s-amanda-seyfried.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 12542,
+          "sha256": "13db1e8e951301bf34a9740aa0ffbbac21253317480abfb1e26d71cf735ae40e"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 4.246904828297972
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-28-photo-only/amanda-seyfried-composition-cutout.png",
+        "height": 1092,
+        "anchorX": 859.8954143971205,
+        "anchorY": 669.4084741138952,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 6,
+          "slug": "amanda-seyfried",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/6s/amanda-seyfried.webp",
+            "bytes": 46510,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/6s/s-amanda-seyfried.webp",
+            "bytes": 12542,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=6&portraitSlug=amanda-seyfried#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Head, shoulders, eye-line, light/dark edges and thumbnail reviewed",
+        "photoVerification": {
+          "slug": "amanda-seyfried",
+          "workingMatchesDownloadedSource": true,
+          "cutoutMatchesOriginalRgb": true,
+          "generatedRgbUsed": false,
+          "generatedAlphaUsed": false,
+          "sourceSha256": "36ce92a618c5b9023a647a3acc5dbaef425e8fdebccd063bf38cbfb73ce7672f"
+        }
+      },
+      "blockersAtAudit": [
+        "missing_full_image",
+        "missing_thumbnail_image"
+      ],
+      "installedPaths": [
+        "static/types/6s/amanda-seyfried.webp",
+        "static/types/6s/s-amanda-seyfried.webp"
+      ],
+      "installedFilename": "amanda-seyfried",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-28",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 6,
+          "slug": "amanda-seyfried",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/6s/amanda-seyfried.webp",
+            "bytes": 46510,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/6s/s-amanda-seyfried.webp",
+            "bytes": 12542,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=6&portraitSlug=amanda-seyfried#portrait-preflight"
+        },
+        "cacheVersion": "20261128-real"
+      }
+    },
+    {
+      "slug": "drew-afualo",
+      "name": "Drew Afualo",
+      "type": 8,
+      "color": "#dc2626",
+      "typeName": "Challenger",
+      "blog": "src/blog/people/drafts/drew-afualo.md",
+      "batch": "new",
+      "source": {
+        "page": "https://www.caa.com/caaspeakers/drew-afualo/",
+        "imageUrl": "https://www.caa.com/caaspeakers/partyHeadshot/drew-afualo.png",
+        "localOriginal": "output/portrait-sources/2026-11-28/drew-caa.png",
+        "sha256": "6f3a4630073a093fea6663cb33a796369088ebd719c657f9d5b27ff1962471f5",
+        "width": 800,
+        "height": 800,
+        "credit": "Adam Simmons (matching author photo credited by Macmillan)",
+        "creditPage": "https://us.macmillan.com/author/drewafualo",
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "photographicEvidence": null,
+        "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/drew-afualo.png",
+        "sha256": "9b8a804fd2aaf227d35638d6afcd110054e3be07f5002b987cbbb16dcc06a31d",
+        "width": 1080,
+        "height": 1080
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/8s/drew-afualo.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 41274,
+          "sha256": "e2e5b2545cea35d7c9d2eafed71816855bda13ad5c1b138b207420638129f9c8"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/8s/s-drew-afualo.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 12578,
+          "sha256": "cc19b9f631ca169479b64a7b791e9cd7e2e219d9ccc0a4eb3c571de4d6c5945d"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 3.871958621988315
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-28-photo-only/drew-afualo-composition-cutout.png",
+        "height": 1138,
+        "anchorX": 477.9867054820061,
+        "anchorY": 246.7734892348912,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 8,
+          "slug": "drew-afualo",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/8s/drew-afualo.webp",
+            "bytes": 41274,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/8s/s-drew-afualo.webp",
+            "bytes": 12578,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=8&portraitSlug=drew-afualo#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Head, shoulders, eye-line, light/dark edges and thumbnail reviewed",
+        "photoVerification": {
+          "slug": "drew-afualo",
+          "workingMatchesDownloadedSource": true,
+          "cutoutMatchesOriginalRgb": true,
+          "generatedRgbUsed": false,
+          "generatedAlphaUsed": false,
+          "sourceSha256": "6f3a4630073a093fea6663cb33a796369088ebd719c657f9d5b27ff1962471f5"
+        }
+      },
+      "blockersAtAudit": [
+        "missing_full_image",
+        "missing_thumbnail_image"
+      ],
+      "installedPaths": [
+        "static/types/8s/drew-afualo.webp",
+        "static/types/8s/s-drew-afualo.webp"
+      ],
+      "installedFilename": "drew-afualo",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-28",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 8,
+          "slug": "drew-afualo",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/8s/drew-afualo.webp",
+            "bytes": 41274,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/8s/s-drew-afualo.webp",
+            "bytes": 12578,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=8&portraitSlug=drew-afualo#portrait-preflight"
+        },
+        "cacheVersion": "20261128-real"
+      }
+    },
+    {
+      "slug": "quenlin-blackwell",
+      "name": "Quenlin Blackwell",
+      "type": 3,
+      "color": "#f59e0b",
+      "typeName": "Achiever",
+      "blog": "src/blog/people/drafts/quenlin-blackwell.md",
+      "batch": "new",
+      "source": {
+        "page": "https://www.caa.com/caaspeakers/quenlin-blackwell/",
+        "imageUrl": "https://www.caa.com/caaspeakers/partyHeadshot/quenlin-blackwell.png",
+        "localOriginal": "output/portrait-sources/2026-11-28/quenlin-blackwell-caa.png",
+        "sha256": "1451db6b046a032b745b46e79fdc531f6a372a3fcd2e5f432b244b828ab47d3f",
+        "width": 800,
+        "height": 800,
+        "credit": "CAA official speaker photograph; photographer not stated",
+        "creditPage": null,
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "photographicEvidence": null,
+        "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/quenlin-blackwell.png",
+        "sha256": "1000afcf2c8ee3dbc720a8e492c73c64a2a157975178168b8ddaa4f8992ebd80",
+        "width": 1080,
+        "height": 1080
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/3s/quenlin-blackwell.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 42408,
+          "sha256": "52f2e6cae03c711ae15702d9a32bf92c101c9470cdaac5ad343cbb0b493d9d6d"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/3s/s-quenlin-blackwell.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 12524,
+          "sha256": "6eca1e6627d0e7192924bd509ff86bc319cc0cbc8aa0bf34d4fd09105fd3d386"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -1.4950971003863534
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-28-photo-only/quenlin-blackwell-composition-cutout.png",
+        "height": 1229,
+        "anchorX": 449.5525029152632,
+        "anchorY": 277.8359744136832,
+        "erode": 3,
+        "contrast": 1.02,
+        "brightness": 1.22,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 20
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 3,
+          "slug": "quenlin-blackwell",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/3s/quenlin-blackwell.webp",
+            "bytes": 42408,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/3s/s-quenlin-blackwell.webp",
+            "bytes": 12524,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=3&portraitSlug=quenlin-blackwell#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Head, shoulders, eye-line, light/dark edges and thumbnail reviewed",
+        "photoVerification": {
+          "slug": "quenlin-blackwell",
+          "workingMatchesDownloadedSource": true,
+          "cutoutMatchesOriginalRgb": true,
+          "generatedRgbUsed": false,
+          "generatedAlphaUsed": false,
+          "sourceSha256": "1451db6b046a032b745b46e79fdc531f6a372a3fcd2e5f432b244b828ab47d3f"
+        }
+      },
+      "blockersAtAudit": [
+        "missing_full_image",
+        "missing_thumbnail_image"
+      ],
+      "installedPaths": [
+        "static/types/3s/quenlin-blackwell.webp",
+        "static/types/3s/s-quenlin-blackwell.webp"
+      ],
+      "installedFilename": "quenlin-blackwell",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-28",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 3,
+          "slug": "quenlin-blackwell",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/3s/quenlin-blackwell.webp",
+            "bytes": 42408,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/3s/s-quenlin-blackwell.webp",
+            "bytes": 12524,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=3&portraitSlug=quenlin-blackwell#portrait-preflight"
+        },
+        "cacheVersion": "20261128-real"
+      }
+    },
+    {
+      "slug": "kate-middleton",
+      "name": "Kate Middleton",
+      "type": 9,
+      "color": "#34d399",
+      "typeName": "Peacemaker",
+      "blog": "src/blog/people/drafts/Kate-Middleton.md",
+      "batch": "new",
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Princess_of_Wales_in_2023_(cropped)02.JPG",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a3/Princess_of_Wales_in_2023_%28cropped%2902.JPG?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "localOriginal": "output/portrait-sources/2026-11-28/kate-selected.jpg",
+        "sha256": "dcd4b76acfd9af893106d761bdd0917e0b62e50408bc426f837fce702f9120ad",
+        "width": 1800,
+        "height": 2400,
+        "credit": "Ian Jones",
+        "creditPage": null,
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "publicationRightsPending": false,
+        "photographicEvidence": null,
+        "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/kate-middleton.png",
+        "sha256": "b4b1821e8b281e2d2c52fd9af8e8d17c05b84af70f9ecf7e593dd0b610003580",
+        "width": 1080,
+        "height": 1080
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/9s/kate-middleton.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 85768,
+          "sha256": "10a71009daa072f9886a2ce024a1f850cd559ba5f3004dd17ff7ea6396a56348"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/9s/s-kate-middleton.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 13786,
+          "sha256": "1a833491799eaddf5c5d1106745e77e0250e5350b27433637b4f78ea26442368"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -2.8871153070793194
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-28-photo-only/kate-middleton-composition-cutout.png",
+        "height": 1144,
+        "anchorX": 811.9959227740765,
+        "anchorY": 460.153479561155,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 9,
+          "slug": "kate-middleton",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/9s/kate-middleton.webp",
+            "bytes": 85768,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/9s/s-kate-middleton.webp",
+            "bytes": 13786,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=9&portraitSlug=kate-middleton#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Head, shoulders, eye-line, light/dark edges and thumbnail reviewed",
+        "photoVerification": {
+          "slug": "kate-middleton",
+          "workingMatchesDownloadedSource": true,
+          "cutoutMatchesOriginalRgb": true,
+          "generatedRgbUsed": false,
+          "generatedAlphaUsed": false,
+          "sourceSha256": "dcd4b76acfd9af893106d761bdd0917e0b62e50408bc426f837fce702f9120ad"
+        }
+      },
+      "blockersAtAudit": [
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "missing_database_draft"
+      ],
+      "installedPaths": [
+        "static/types/9s/kate-middleton.webp",
+        "static/types/9s/s-kate-middleton.webp"
+      ],
+      "installedFilename": "kate-middleton",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-28",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 9,
+          "slug": "kate-middleton",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/9s/kate-middleton.webp",
+            "bytes": 85768,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/9s/s-kate-middleton.webp",
+            "bytes": 13786,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=9&portraitSlug=kate-middleton#portrait-preflight"
+        },
+        "cacheVersion": "20261128-real"
+      }
+    },
+    {
+      "slug": "steve-wozniak",
+      "name": "Steve Wozniak",
+      "type": 9,
+      "color": "#34d399",
+      "typeName": "Peacemaker",
+      "blog": "src/blog/people/drafts/steve-wozniak.md",
+      "batch": "new",
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Steve_Wozniak_by_Gage_Skidmore.jpg",
+        "imageUrl": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e7/Steve_Wozniak_by_Gage_Skidmore.jpg/1920px-Steve_Wozniak_by_Gage_Skidmore.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+        "localOriginal": "output/portrait-sources/2026-11-28/steve-wozniak-source.jpg",
+        "sha256": "a58bac138d3367f6a0367e851a4a0bdb95160aee7fe7a7d2c694b6ca9266dc50",
+        "width": 1920,
+        "height": 2566,
+        "credit": "Gage Skidmore",
+        "creditPage": null,
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+        "publicationRightsPending": false,
+        "photographicEvidence": null,
+        "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/steve-wozniak.png",
+        "sha256": "434d7bca5a16e6611ad9aeb688cefa31d7a19b2212b43a187aa73b898ad8a121",
+        "width": 1080,
+        "height": 1080
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/9s/steve-wozniak.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 65694,
+          "sha256": "f8b5b2c7b21ba31e3a6010779e763fc94f0a290ab761d0923fe8737d85c2f945"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/9s/s-steve-wozniak.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 13756,
+          "sha256": "4c7abe0a45b0a31ef38ea2ffe370aec6f4df7c84e09884414ae7fd988e588469"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -1.3609440567261615,
+        "alphaRefinement": "Manual polygon follows the photographed shoulder boundary to remove a neighboring person; no replacement pixels"
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-28-photo-only/steve-wozniak-composition-cutout.png",
+        "height": 1243,
+        "anchorX": 779.4302499890327,
+        "anchorY": 538.9130152586088,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 10
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 9,
+          "slug": "steve-wozniak",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/9s/steve-wozniak.webp",
+            "bytes": 65694,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28/types/9s/s-steve-wozniak.webp",
+            "bytes": 13756,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=9&portraitSlug=steve-wozniak#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Head, shoulders, eye-line, light/dark edges and thumbnail reviewed",
+        "photoVerification": {
+          "slug": "steve-wozniak",
+          "workingMatchesDownloadedSource": true,
+          "cutoutMatchesOriginalRgb": true,
+          "generatedRgbUsed": false,
+          "generatedAlphaUsed": false,
+          "sourceSha256": "a58bac138d3367f6a0367e851a4a0bdb95160aee7fe7a7d2c694b6ca9266dc50"
+        }
+      },
+      "blockersAtAudit": [
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "missing_database_draft"
+      ],
+      "installedPaths": [
+        "static/types/9s/steve-wozniak.webp",
+        "static/types/9s/s-steve-wozniak.webp"
+      ],
+      "installedFilename": "steve-wozniak",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-28",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 9,
+          "slug": "steve-wozniak",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/9s/steve-wozniak.webp",
+            "bytes": 65694,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/9s/s-steve-wozniak.webp",
+            "bytes": 13756,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=9&portraitSlug=steve-wozniak#portrait-preflight"
+        },
+        "cacheVersion": "20261128-real"
+      }
+    },
+    {
+      "slug": "salome-andrea",
+      "name": "Salomé Andrea",
+      "type": 9,
+      "color": "#34d399",
+      "typeName": "Peacemaker",
+      "blog": "src/blog/people/drafts/salome-andrea.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://openthreadnews.com/influencers/salome-andrea/",
+        "imageUrl": "https://openthreadnews.com/wp-content/uploads/2026/11/salome-andrea-get-real-house-portrait-otn.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/salome-event-source",
+        "sha256": "8c8b509daf466a7e05b14224a5edf42e8c20806c94d82c724b73591c906cfb98",
+        "width": 500,
+        "height": 500,
+        "credit": "Hulu Get Real House event portrait via OpenThread News; photographer unconfirmed",
+        "license": "Event photo; publication rights not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/salome-andrea.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "302da56aabb59fcfe43e2876ae37d9d07cdd862e1d98eaf9f28c061600c1d639"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/9s/salome-andrea.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 32122,
+          "alpha": true,
+          "sha256": "bca7f242f5ccadac6cdd84f12470b9018c08d2d634e3a38c75ab68390226429a"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/9s/s-salome-andrea.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 10832,
+          "alpha": true,
+          "sha256": "84027d3fe79698d6912d1d9c1c8c7c12e38cac5063fdd89a4e3741054aefdbcb"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 1.485895096837455
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-17-rest/salome-andrea-composition-cutout.png",
+        "height": 1046,
+        "anchorX": 263.42009344697,
+        "anchorY": 112.3815662108891,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 9,
+          "slug": "salome-andrea",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/9s/salome-andrea.webp",
+            "bytes": 32122,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/9s/s-salome-andrea.webp",
+            "bytes": 10832,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=9&portraitSlug=salome-andrea#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "creator_blocker:Hand-rewritten 2026-11-17 (open case graduated to a committed Type 9); needs DJ read + --reverify before release",
+        "content_quality_needs_review",
+        "editorial_v3:stale_or_invalid_release",
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    },
+    {
+      "slug": "aspyn-ovard",
+      "name": "Aspyn Ovard",
+      "type": 8,
+      "color": "#dc2626",
+      "typeName": "Challenger",
+      "blog": "src/blog/people/drafts/aspyn-ovard.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://www.promiflash.de/thema/aspyn-ovard/",
+        "imageUrl": "https://content4.promiflash.de/article-images/square1024/aspyn-ovard-laechelt.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/aspyn-event-source",
+        "sha256": "0de4d76a06954da9ccb91a22719c83d406209466c50fcad66b610731836c9ae8",
+        "width": 1024,
+        "height": 1024,
+        "credit": "Getty Images, via Promiflash; individual photographer not confirmed",
+        "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/aspyn-ovard.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "974da1b89f12f3c0fe4237088a209fc1cf12ed535f84d0530229221ed8610572"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/8s/aspyn-ovard.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 39234,
+          "alpha": true,
+          "sha256": "2d9320502741312411ed97998f78eb0c9682252463d25b89d54dc0de732efa15"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/8s/s-aspyn-ovard.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 12410,
+          "alpha": true,
+          "sha256": "79c0543f45099e6b4eb9f843a2b7636f01aebb424893fc0f09d339126273e0a2"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 3.262399228955644
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-17-rest/aspyn-ovard-composition-cutout.png",
+        "height": 1095,
+        "anchorX": 573.1763433068991,
+        "anchorY": 339.48072582719743,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 8,
+          "slug": "aspyn-ovard",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/8s/aspyn-ovard.webp",
+            "bytes": 39234,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/8s/s-aspyn-ovard.webp",
+            "bytes": 12410,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=8&portraitSlug=aspyn-ovard#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    },
+    {
+      "slug": "larry-ellison",
+      "name": "Larry Ellison",
+      "type": 8,
+      "color": "#dc2626",
+      "typeName": "Challenger",
+      "blog": "src/blog/people/drafts/larry-ellison.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://www.oracle.com/corporate/executives/larry-ellison/",
+        "imageUrl": "https://www.oracle.com/a/ocom/img/cimg1x1sm-larry-ellison.webp",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/larry-official-source",
+        "sha256": "0126a354f9f8483b3028f069e39250e2a234190898b09e60f459d3b30ad96cf9",
+        "width": 608,
+        "height": 608,
+        "credit": "Oracle official executive portrait; individual photographer not identified",
+        "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/larry-ellison.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "b7853f4f984020c99804fa2f136fcbaefd008d5467fbf71b63aa0d42aad371b3"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/8s/larry-ellison.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 55440,
+          "alpha": true,
+          "sha256": "45eba651e22bb4eb8b3587cc0f98bff67e09831f1a7d0246da7538fc5d6e35e1"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/8s/s-larry-ellison.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 16968,
+          "alpha": true,
+          "sha256": "f3db943be49f5669ffd05e3c543db061adfb13fdb3bf42f7af0c00d317d1c6c0"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -0.5189160394063352
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-17-rest/larry-ellison-composition-cutout.png",
+        "height": 992,
+        "anchorX": 298.40808033943176,
+        "anchorY": 254.3100445081286,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 8,
+          "slug": "larry-ellison",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/8s/larry-ellison.webp",
+            "bytes": 55440,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/8s/s-larry-ellison.webp",
+            "bytes": 16968,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=8&portraitSlug=larry-ellison#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "content_quality_needs_review",
+        "editorial_v3:missing_or_invalid_release:ENOENT: no such file or directory, open '/Users/djwayne/9takes/docs/content-analysis/pipeline-logs/2026-11-11_07-00-02-719_larry-ellison/release.json'",
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    },
+    {
+      "slug": "josie-totah",
+      "name": "Josie Totah",
+      "type": 7,
+      "color": "#fbbf24",
+      "typeName": "Enthusiast",
+      "blog": "src/blog/people/drafts/josie-totah.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://www.imdb.com/name/nm4796309/mediaviewer/rm644016128/",
+        "imageUrl": "https://m.media-amazon.com/images/M/MV5BZDY4MGJjMWItZDQ0My00NjZmLThiZWUtZmY5ZDk3Mjg3YzBkXkEyXkFqcGc%40._V1_.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/josie-totah-source",
+        "sha256": "6a6f566b2f53add8f6daf4784bf99865efc09db576f5015b125accac48973614",
+        "width": 2451,
+        "height": 2854,
+        "credit": "IMDb promotional headshot; photographer not identified",
+        "license": "Promotional portrait; publication rights not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/josie-totah.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "a6df2a49dcbe1b58adf5c10a46ce28f8bcd31d6f198a53127b043a008b993ff0"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/josie-totah.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 80120,
+          "alpha": true,
+          "sha256": "dc99b4c97ce5a31ad8ef0da1feb7085029f4cca03194c51d7a4d73afd3300e94"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/s-josie-totah.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 13624,
+          "alpha": true,
+          "sha256": "eb496a0ec56d50d918eb2ca39977f7e35218821b7561026b72f5df057c38799e"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 3.0466044550925275
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-17-rest/josie-totah-composition-cutout.png",
+        "height": 1044,
+        "anchorX": 1491.5612957924604,
+        "anchorY": 1205.4290786650508,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 7,
+          "slug": "josie-totah",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/7s/josie-totah.webp",
+            "bytes": 80120,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/7s/s-josie-totah.webp",
+            "bytes": 13624,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=josie-totah#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "content_quality_needs_review",
+        "editorial_v3:missing_or_invalid_release:ENOENT: no such file or directory, open '/Users/djwayne/9takes/docs/content-analysis/pipeline-logs/2026-11-10_09-15-02-850_josie-totah/release.json'",
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    },
+    {
+      "slug": "qtcinderella",
+      "name": "QTCinderella",
+      "type": 2,
+      "color": "#f472b6",
+      "typeName": "Helper",
+      "blog": "src/blog/people/drafts/qtcinderella.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://www.gq.com/story/qtcinderella-streamer-awards-profile",
+        "imageUrl": "https://media.gq.com/photos/6941be1a180decc51b3eefdd/master/w_1500/site%20social-GQ-QTCinderella-Twitch-Streamer-Claire-Farin-December-2025.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/qt-gq-source",
+        "sha256": "9231be3667138c8c5f8db47e69b3b3f87a21a0f9a01b68ea309ae7f89d2b1342",
+        "width": 1500,
+        "height": 995,
+        "credit": "Claire Farin at Actual Objects / GQ",
+        "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/qtcinderella.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "36e4fcc0e34173571088c297bf6325972c556bd3ef8ee73525761f4a1fee0c32"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/2s/qtcinderella.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 66106,
+          "alpha": true,
+          "sha256": "f33c28aebd0a7619e380cf855dfeaa335188d82cac40747dc65193672dbdbfb7"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/2s/s-qtcinderella.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 14114,
+          "alpha": true,
+          "sha256": "b1c52f96ef3c118e639eac36ebfc29777a79fc3b381a8e5af74687342f9edc94"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 1.8337986847807364
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-17-rest/qtcinderella-composition-cutout.png",
+        "height": 990,
+        "anchorX": 754.0271476954222,
+        "anchorY": 362.67242648878727,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1.02,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 2,
+          "slug": "qtcinderella",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/2s/qtcinderella.webp",
+            "bytes": 66106,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/2s/s-qtcinderella.webp",
+            "bytes": 14114,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=2&portraitSlug=qtcinderella#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "content_quality_needs_review",
+        "editorial_v3:missing_or_invalid_release:ENOENT: no such file or directory, open '/Users/djwayne/9takes/docs/content-analysis/pipeline-logs/2026-11-08_07-00-03-229_qtcinderella/release.json'",
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    },
+    {
+      "slug": "chris-olah",
+      "name": "Chris Olah",
+      "type": 4,
+      "color": "#a855f7",
+      "typeName": "Individualist",
+      "blog": "src/blog/people/drafts/chris-olah.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://www.anthropic.com/company/leadership",
+        "imageUrl": "https://assets.claude.com/fcc30d635acba82820bde8e6c8153c360a99bc26.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/chris-olah-source",
+        "sha256": "6b5ba6d6b4f9e8a801ec58bfc0bb8ae6862c7bb18837ed332f4851e6839021f5",
+        "width": 640,
+        "height": 800,
+        "credit": "Anthropic official leadership portrait; photographer not identified",
+        "license": "Official portrait; publication rights not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/chris-olah.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "d2b86cc76b67a67b26d35034c1a09759cce097004d27b8e2b32666380f682684"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/4s/chris-olah.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 53404,
+          "alpha": true,
+          "sha256": "b7925731d2ade3cce54a6095c863193bf6b6577e22324d4351a7ac93f03cbe73"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/4s/s-chris-olah.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 13578,
+          "alpha": true,
+          "sha256": "455b9bf693914bf9461a8157c41ddd82b9ff0107929ea7338467540de2dc4ad3"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -4.9075919436321085
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-17-rest/chris-olah-composition-cutout.png",
+        "height": 1102,
+        "anchorX": 384.82848316431046,
+        "anchorY": 270.07783596076126,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 4,
+          "slug": "chris-olah",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/4s/chris-olah.webp",
+            "bytes": 53404,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/4s/s-chris-olah.webp",
+            "bytes": 13578,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=4&portraitSlug=chris-olah#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    },
+    {
+      "slug": "tom-rhys-harries",
+      "name": "Tom Rhys Harries",
+      "type": 6,
+      "color": "#22c55e",
+      "typeName": "Loyalist",
+      "blog": "src/blog/people/drafts/tom-rhys-harries.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://24smi.org/celebrity/378260-tom-ris-kharris.html",
+        "imageUrl": "https://24smi.org/public/media/celebrity/2024/12/04/11bhpawbikei-tom-ris-kharris.jpg",
+        "localOriginal": "output/portrait-sources/2026-10-07-queue-rest/tom-rhys-harries-front.jpg",
+        "sha256": "96997f6ea54930519d1f0d7bd04b341e1cc65099b9c1b4f25348af339ec538be",
+        "width": 1080,
+        "height": 1042,
+        "credit": "24SMI distribution; photographer not identified",
+        "license": "No open reuse license or publication permission established. Local editorial review asset; rights clearance remains necessary before publication.",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/tom-rhys-harries.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "c7bee83b589a41b2c154ecf462aa2f931a863e4d592ca939ad5e90870477d8dc"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/6s/tom-rhys-harries.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 51328,
+          "alpha": true,
+          "sha256": "b10214f6c90495fb361278393357bd26c58bb7ae5bc96cb50118b5bd569f19cb"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/6s/s-tom-rhys-harries.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 11784,
+          "alpha": true,
+          "sha256": "2b1055f36de9ae8d1132b6c32da39c9e3b0bf69ba2974050e84f52f267cd317a"
+        }
+      },
+      "segmentation": {
+        "method": "Previously staged Apple Vision photographic cutout",
+        "generatedRgbUsed": false
+      },
+      "composition": {
+        "slug": "tom-rhys-harries",
+        "name": "Tom Rhys Harries",
+        "filename": "Tom-Rhys-Harries",
+        "type": null,
+        "file": "tom-rhys-harries-front.jpg",
+        "input": "output/portrait-processed/2026-10-07-queue-rest/tom-rhys-harries-cutout.png",
+        "crop": "output/portrait-processed/2026-10-07-queue-rest/tom-rhys-harries-crop.png",
+        "bottom": 1042,
+        "height": 991,
+        "anchorX": 510.87129056453705,
+        "anchorY": 372.18492760719215,
+        "erode": 3,
+        "brightness": 1,
+        "contrast": 1.04,
+        "rotation": 0,
+        "targetX": 540,
+        "targetY": 490,
+        "sourceLandmarks": "output/portrait-processed/2026-10-07-queue-rest/tom-rhys-harries-landmarks.json",
+        "estimatedHairTop": 150.26138720905107,
+        "estimatedBottom": 1141.6949201690413,
+        "master": "output/portrait-processed/2026-10-07-queue-rest/Tom-Rhys-Harries-master.png"
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 6,
+          "slug": "tom-rhys-harries",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/6s/tom-rhys-harries.webp",
+            "bytes": 51328,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/6s/s-tom-rhys-harries.webp",
+            "bytes": 11784,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=6&portraitSlug=tom-rhys-harries#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    },
+    {
+      "slug": "dominic-fike",
+      "name": "Dominic Fike",
+      "type": 7,
+      "color": "#fbbf24",
+      "typeName": "Enthusiast",
+      "blog": "src/blog/people/drafts/dominic-fike.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://capitalfm.africa/dominic-fike-returns-with-new-single-white-keys/",
+        "imageUrl": "https://www.capitalfm.co.ke/lifestyle/files/2026/02/Press-Photo_creditLucasCreighton2-scaled.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/dominic-press-source",
+        "sha256": "95f2f9c5f3a4a2c49e1ebf5e1d022b47d4f454dedd19d49ec283d32d906604ae",
+        "width": 2048,
+        "height": 2560,
+        "credit": "Lucas Creighton / Columbia Records press photograph, via Capital FM",
+        "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/dominic-fike.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "0e3b03d70784faee1cdb999655943e78dc5d93efd5d74eb1ced5f1a8644b5f9a"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/dominic-fike.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 59124,
+          "alpha": true,
+          "sha256": "a2fb8c10a04cec997d96d840b4cdd5df364e943d03a94b20d5f8857c2d8cdeb4"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/s-dominic-fike.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 14378,
+          "alpha": true,
+          "sha256": "0863207c3ebe9af040c1ac29d454c25c44e365ec446705d875391857b6a2572f"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -14.357009759592263
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-17-rest/dominic-fike-composition-cutout.png",
+        "height": 1086,
+        "anchorX": 1317.5459086298943,
+        "anchorY": 657.5956885029843,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 7,
+          "slug": "dominic-fike",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/7s/dominic-fike.webp",
+            "bytes": 59124,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/7s/s-dominic-fike.webp",
+            "bytes": 14378,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=dominic-fike#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    },
+    {
+      "slug": "kareem-rahma",
+      "name": "Kareem Rahma",
+      "type": 7,
+      "color": "#fbbf24",
+      "typeName": "Enthusiast",
+      "blog": "src/blog/people/drafts/kareem-rahma.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://time.com/collections/time100-creators-2025/7299143/kareem-rahma/",
+        "imageUrl": "https://gcp-na-images.contentstack.com/v3/assets/bltea6093859af6183b/blt391e8eeca3d28c21/6998c81ba97fc0396aa7481e/TIME100-Creators-2025-Kareem-Rahma-073.jpg?branch=production",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/kareem-time-source",
+        "sha256": "3da64256460c09c8a9f35d67d01d72af5291bb41fbe824a64c7d7be22daf0d26",
+        "width": 1080,
+        "height": 1350,
+        "credit": "Jason Mendez — Amazon MGM Studios/Getty Images, via TIME",
+        "license": "Editorial photo; publication rights not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/kareem-rahma.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "ae94f6f5107a061db897e0a6d4aaf6eec855ae781435eca48a846429ee2eb0b6"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/kareem-rahma.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 50978,
+          "alpha": true,
+          "sha256": "d0160840f96e595f76b0b647f27dfdfd41e58458756c47c56ebb3ebfae9d915e"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/s-kareem-rahma.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 15246,
+          "alpha": true,
+          "sha256": "7fda3ec832f62fa28045b8ffa9dccb48a4d4c753f44faf7467c9249887bf900a"
+        }
+      },
+      "segmentation": {
+        "method": "Apple Vision foreground mask applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -14.433428134788747
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-17-rest/kareem-rahma-composition-cutout.png",
+        "height": 1140,
+        "anchorX": 605.3832042813301,
+        "anchorY": 439.0543624332064,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 7,
+          "slug": "kareem-rahma",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/7s/kareem-rahma.webp",
+            "bytes": 50978,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/7s/s-kareem-rahma.webp",
+            "bytes": 15246,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=kareem-rahma#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "content_quality_needs_review",
+        "editorial_v3:missing_or_invalid_release:ENOENT: no such file or directory, open '/Users/djwayne/9takes/docs/content-analysis/pipeline-logs/2026-10-25_06-00-02-828_kareem-rahma/release.json'",
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    },
+    {
+      "slug": "dan-ives",
+      "name": "Dan Ives",
+      "type": 7,
+      "color": "#fbbf24",
+      "typeName": "Enthusiast",
+      "blog": "src/blog/people/drafts/dan-ives.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://globaleconomicsummit.ie/speakers/daniel-ives/",
+        "imageUrl": "https://globaleconomicsummit.ie/wp-content/uploads/2023/11/Daniel-Ives-Managing-Director-Equity-Research-at-Wedbush-Securities-768x1024.jpeg",
+        "localOriginal": "output/portrait-sources/2026-10-07-queue/dan-ives-source.jpeg",
+        "sha256": "c0b1b3ef50fae20a06c3b6be96ad27a4925f4d86684784dc8b32f8658b5f9290",
+        "width": 768,
+        "height": 1024,
+        "credit": "Photographer not identified; Global Economic Summit speaker portrait",
+        "license": "No open reuse license or publication permission established. Retained for review; rights clearance remains necessary before publication.",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/dan-ives.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "b38c0bf3b9e8c8ed8277e9dde9377b5da729c9543a9a1efe3cd34efa17f741c0"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/dan-ives.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 61774,
+          "alpha": true,
+          "sha256": "db5c44eb15279e74c44ec8b140115d99258daebf3fe640168a546fa528778126"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/s-dan-ives.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 12906,
+          "alpha": true,
+          "sha256": "29833272cef35bb02aec463041c2da6f130737d842701caf9abb23169052adf6"
+        }
+      },
+      "segmentation": {
+        "method": "Previously staged Apple Vision photographic cutout",
+        "generatedRgbUsed": false
+      },
+      "composition": {
+        "slug": "dan-ives",
+        "name": "Dan-Ives",
+        "input": "output/portrait-processed/2026-10-07-queue/dan-ives-cutout.png",
+        "height": 1050,
+        "anchorX": 430,
+        "anchorY": 357.43,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 7,
+          "slug": "dan-ives",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/7s/dan-ives.webp",
+            "bytes": 61774,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/7s/s-dan-ives.webp",
+            "bytes": 12906,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=dan-ives#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "content_quality_needs_review",
+        "editorial_v3:missing_or_invalid_release:ENOENT: no such file or directory, open '/Users/djwayne/9takes/docs/content-analysis/pipeline-logs/2026-10-24_06-00-03-871_dan-ives/release.json'",
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    },
+    {
+      "slug": "olivia-dean",
+      "name": "Olivia Dean",
+      "type": 2,
+      "color": "#f472b6",
+      "typeName": "Helper",
+      "blog": "src/blog/people/drafts/olivia-dean.md",
+      "batch": "previous",
+      "source": {
+        "page": "https://www.teenvogue.com/story/freckles-are-the-cutest-beauty-trend-at-the-grammys-2026-see-photos",
+        "imageUrl": "https://assets.teenvogue.com/photos/698012bbb39902f666840a7d/master/w_1600%2Cc_limit/2258913770",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/olivia-grammy-source",
+        "sha256": "a626d9ff45bc120bc0d731d8cc787f29202467bd80b26c9b1f2ea7c508a0e590",
+        "width": 1600,
+        "height": 1067,
+        "credit": "Gilbert Flores / Getty Images, via Teen Vogue",
+        "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28/masters/olivia-dean.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "204b7f9b03591691218789e98ac26e7e0fdbc6a2ddd1b1886d415c3ea33283ac"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/2s/olivia-dean.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 82682,
+          "alpha": true,
+          "sha256": "5f217c17240c10767902ce88aee95a9cc4800e46b704cf9d1fa37f341906aeb1"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/2s/s-olivia-dean.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 24290,
+          "alpha": true,
+          "sha256": "40ab7c88ec22e3efde23bfdfbe107576585590191ca31b5a63de19866c52a9a8"
+        }
+      },
+      "segmentation": {
+        "method": "Intersection of Apple Vision foreground-instance and accurate person-segmentation masks, applied to original RGB",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -3.040346881124061,
+        "alphaRefinement": "Two local, non-generative masks intersected to remove background fragments in hair"
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-17-rest/olivia-dean-composition-cutout.png",
+        "height": 1152,
+        "anchorX": 568.085814639926,
+        "anchorY": 364.09761668484293,
+        "erode": 3,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": 0
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 2,
+          "slug": "olivia-dean",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/2s/olivia-dean.webp",
+            "bytes": 82682,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/2s/s-olivia-dean.webp",
+            "bytes": 24290,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=2&portraitSlug=olivia-dean#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+      },
+      "priorRecord": "docs/content-analysis/portrait-sources/2026-11-17-remaining-profiles.json",
+      "blockersAtAudit": [
+        "content_quality_needs_review",
+        "editorial_v3:missing_or_invalid_release:ENOENT: no such file or directory, open '/Users/djwayne/9takes/docs/content-analysis/pipeline-logs/2026-10-23_06-00-05-811_olivia-dean/release.json'",
+        "missing_full_image",
+        "missing_thumbnail_image",
+        "portrait_publication_rights_pending"
+      ]
+    }
+  ],
+  "photoVerification": {
+    "method": "Decoded RGB byte equality before geometric and grayscale transformations",
+    "portraits": [
+      {
+        "slug": "florence-pugh",
+        "workingMatchesDownloadedSource": true,
+        "cutoutMatchesOriginalRgb": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "sourceSha256": "d53328fca1b3e762314148045b16379b5e57bbbf3ed0bd66777bd06c2cd8ddc0"
+      },
+      {
+        "slug": "daniela-amodei",
+        "workingMatchesDownloadedSource": true,
+        "cutoutMatchesOriginalRgb": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "sourceSha256": "3ae873c2076d65d5bf2085c386f810c49018a481d26696463512e726a22a3df0"
+      },
+      {
+        "slug": "amanda-seyfried",
+        "workingMatchesDownloadedSource": true,
+        "cutoutMatchesOriginalRgb": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "sourceSha256": "36ce92a618c5b9023a647a3acc5dbaef425e8fdebccd063bf38cbfb73ce7672f"
+      },
+      {
+        "slug": "drew-afualo",
+        "workingMatchesDownloadedSource": true,
+        "cutoutMatchesOriginalRgb": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "sourceSha256": "6f3a4630073a093fea6663cb33a796369088ebd719c657f9d5b27ff1962471f5"
+      },
+      {
+        "slug": "quenlin-blackwell",
+        "workingMatchesDownloadedSource": true,
+        "cutoutMatchesOriginalRgb": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "sourceSha256": "1451db6b046a032b745b46e79fdc531f6a372a3fcd2e5f432b244b828ab47d3f"
+      },
+      {
+        "slug": "kate-middleton",
+        "workingMatchesDownloadedSource": true,
+        "cutoutMatchesOriginalRgb": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "sourceSha256": "dcd4b76acfd9af893106d761bdd0917e0b62e50408bc426f837fce702f9120ad"
+      },
+      {
+        "slug": "steve-wozniak",
+        "workingMatchesDownloadedSource": true,
+        "cutoutMatchesOriginalRgb": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "sourceSha256": "a58bac138d3367f6a0367e851a4a0bdb95160aee7fe7a7d2c694b6ca9266dc50"
+      }
+    ]
+  },
+  "previousBatchAudit": [
+    {
+      "slug": "salome-andrea",
+      "cutoutRgbMatchesWorkingPhoto": true,
+      "recordedMethod": "Apple Vision foreground mask applied to original RGB",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": false
+    },
+    {
+      "slug": "aspyn-ovard",
+      "cutoutRgbMatchesWorkingPhoto": true,
+      "recordedMethod": "Apple Vision foreground mask applied to original RGB",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": false
+    },
+    {
+      "slug": "larry-ellison",
+      "cutoutRgbMatchesWorkingPhoto": true,
+      "recordedMethod": "Apple Vision foreground mask applied to original RGB",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": false
+    },
+    {
+      "slug": "josie-totah",
+      "cutoutRgbMatchesWorkingPhoto": true,
+      "recordedMethod": "Apple Vision foreground mask applied to original RGB",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": false
+    },
+    {
+      "slug": "qtcinderella",
+      "cutoutRgbMatchesWorkingPhoto": true,
+      "recordedMethod": "Apple Vision foreground mask applied to original RGB",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": false
+    },
+    {
+      "slug": "chris-olah",
+      "cutoutRgbMatchesWorkingPhoto": true,
+      "recordedMethod": "Apple Vision foreground mask applied to original RGB",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": false
+    },
+    {
+      "slug": "tom-rhys-harries",
+      "cutoutRgbMatchesWorkingPhoto": null,
+      "recordedMethod": "Previously staged Apple Vision photographic cutout",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": null
+    },
+    {
+      "slug": "dominic-fike",
+      "cutoutRgbMatchesWorkingPhoto": true,
+      "recordedMethod": "Apple Vision foreground mask applied to original RGB",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": false
+    },
+    {
+      "slug": "kareem-rahma",
+      "cutoutRgbMatchesWorkingPhoto": true,
+      "recordedMethod": "Apple Vision foreground mask applied to original RGB",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": false
+    },
+    {
+      "slug": "dan-ives",
+      "cutoutRgbMatchesWorkingPhoto": null,
+      "recordedMethod": "Previously staged Apple Vision photographic cutout",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": null
+    },
+    {
+      "slug": "olivia-dean",
+      "cutoutRgbMatchesWorkingPhoto": true,
+      "recordedMethod": "Intersection of Apple Vision foreground-instance and accurate person-segmentation masks, applied to original RGB",
+      "generatedRgbUsed": false,
+      "generatedAlphaUsed": false
+    }
+  ],
+  "installedProfileCount": 7,
+  "installation": {
+    "scope": "Seven approved real-photo profile asset pairs only; eleven earlier portraits remain staged",
+    "approvedByUser": true,
+    "date": "2026-11-28",
+    "deployed": false,
+    "blogPublicationChanged": false
+  }
+}

@@ -5,8 +5,6 @@ import { fileURLToPath } from 'url';
 import rehypeSlug from 'rehype-slug';
 import rehypeExtractHeadings from './src/lib/rehype-extract-headings.js';
 import rehypeInternalLinks from './src/lib/rehype-internal-links.js';
-import remarkAbbr from 'remark-abbr';
-import remarkGithub from 'remark-github';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -20,16 +18,9 @@ const config = defineConfig({
 	smartypants: {
 		dashes: 'oldschool'
 	},
-	remarkPlugins: [
-		[
-			remarkGithub,
-			{
-				// TODO: Replace with your own repository
-				repository: 'https://github.com/mvasigh/sveltekit-mdsvex-blog.git'
-			}
-		],
-		remarkAbbr
-	],
+	// No remark plugins. remark-github ran here until 2026-11-28, still pointed at the blog
+	// template's repository: it turned "#1" in a post into a link to that repo's issue 1 and
+	// "@name" into a GitHub profile link (31 stray links across 13 live posts).
 	rehypePlugins: [
 		rehypeSlug,
 		rehypeExtractHeadings, // must run after rehype-slug to read assigned IDs

@@ -1,9 +1,8 @@
 // src/lib/server/safeExternalFetch.ts
 import { lookup } from 'node:dns';
-import { Agent as HttpAgent } from 'node:http';
-import { Agent as HttpsAgent } from 'node:https';
+import { request as httpRequest, type IncomingHttpHeaders } from 'node:http';
+import { request as httpsRequest } from 'node:https';
 import { isIP } from 'node:net';
-import axios from 'axios';
 
 /** Link previews need public web pages only. IPv6 literals are deliberately
  * unsupported; DNS is resolved to IPv4 and checked at connection time. */
@@ -45,7 +44,7 @@ export function validatePublicWebUrl(input: string): URL {
 
 // Validate the address actually used by the socket, not a separate preflight
 // DNS result that can change before the HTTP connection (DNS rebinding).
-const publicLookup: typeof lookup = ((hostname: string, options: any, callback: any) => {
+export const publicLookup: typeof lookup = ((hostname: string, options: any, callback: any) => {
 	lookup(hostname, { all: true, family: 4 }, (error, addresses) => {
 		if (error) return callback(error);
 		if (!addresses.length || addresses.some(({ address }) => !isPublicIpv4(address))) {
@@ -56,36 +55,105 @@ const publicLookup: typeof lookup = ((hostname: string, options: any, callback: 
 	});
 }) as typeof lookup;
 
-const httpAgent = new HttpAgent({ lookup: publicLookup });
-const httpsAgent = new HttpsAgent({ lookup: publicLookup });
+const REQUEST_TIMEOUT_MS = 5000;
+const MAX_BODY_BYTES = 1024 * 1024;
 
-export async function fetchPublicHtml(input: string): Promise<string> {
-	let url = validatePublicWebUrl(input);
-	const signal = AbortSignal.timeout(5000);
-	for (let redirects = 0; redirects <= 3; redirects++) {
-		const response = await axios.get<string>(url.toString(), {
-			httpAgent,
-			httpsAgent,
-			proxy: false,
-			signal,
-			timeout: 5000,
-			maxContentLength: 1024 * 1024,
-			maxRedirects: 0,
-			responseType: 'text',
-			// Never run a stranger's bytes through a native decompressor: Node's Brotli
-			// decoder had a remote-code-execution bug (CVE-2026-111497). Ask for a plain
-			// body and refuse any encoded one below.
-			decompress: false,
-			validateStatus: (status) => status >= 200 && status < 400,
-			headers: {
-				'User-Agent': '9takes-bot/1.0',
-				Accept: 'text/html',
-				'Accept-Encoding': 'identity'
+export type TextResponse = {
+	status: number;
+	headers: IncomingHttpHeaders;
+	body: string;
+};
+
+export type TextRequestOptions = {
+	signal: AbortSignal;
+	lookup?: typeof lookup;
+	maxBytes?: number;
+	timeoutMs?: number;
+};
+
+export type TextTransport = (url: URL, options: TextRequestOptions) => Promise<TextResponse>;
+
+/**
+ * One GET with Node's own HTTP client, on a connection of its own. It never follows a
+ * redirect and never decodes the body: node:http hands back the bytes exactly as sent, so
+ * a stranger's compressed payload cannot reach a native decompressor (CVE-2026-111497).
+ * The body is read only for a 2xx answer and capped at `maxBytes`.
+ */
+export const requestText: TextTransport = (url, options) =>
+	new Promise<TextResponse>((resolve, reject) => {
+		const maxBytes = options.maxBytes ?? MAX_BODY_BYTES;
+		const send = url.protocol === 'https:' ? httpsRequest : httpRequest;
+		const request = send(
+			url,
+			{
+				method: 'GET',
+				agent: false,
+				lookup: options.lookup ?? publicLookup,
+				signal: options.signal,
+				timeout: options.timeoutMs ?? REQUEST_TIMEOUT_MS,
+				headers: {
+					'User-Agent': '9takes-bot/1.0',
+					Accept: 'text/html',
+					'Accept-Encoding': 'identity'
+				}
+			},
+			(response) => {
+				const status = response.statusCode ?? 0;
+				const fail = (message: string) => {
+					request.destroy();
+					reject(new Error(message));
+				};
+				if (status < 200 || status >= 300) {
+					response.resume();
+					request.destroy();
+					resolve({ status, headers: response.headers, body: '' });
+					return;
+				}
+				if (Number(response.headers['content-length'] ?? 0) > maxBytes) {
+					fail('Link preview response is too large');
+					return;
+				}
+				const chunks: Buffer[] = [];
+				let received = 0;
+				response.on('data', (chunk: Buffer) => {
+					received += chunk.length;
+					if (received > maxBytes) {
+						fail('Link preview response is too large');
+						return;
+					}
+					chunks.push(chunk);
+				});
+				response.on('end', () =>
+					resolve({
+						status,
+						headers: response.headers,
+						body: Buffer.concat(chunks).toString('utf8')
+					})
+				);
+				response.on('error', reject);
 			}
-		});
-		if (response.status >= 300 && response.headers.location) {
-			url = validatePublicWebUrl(new URL(response.headers.location, url).toString());
+		);
+		request.on('timeout', () => request.destroy(new Error('Link preview request timed out')));
+		request.on('error', reject);
+		request.end();
+	});
+
+export async function fetchPublicHtml(
+	input: string,
+	transport: TextTransport = requestText
+): Promise<string> {
+	let url = validatePublicWebUrl(input);
+	// One deadline for the whole chain, so three slow redirects cannot add up.
+	const signal = AbortSignal.timeout(REQUEST_TIMEOUT_MS);
+	for (let redirects = 0; redirects <= 3; redirects++) {
+		const response = await transport(url, { signal });
+		const location = response.headers.location;
+		if (response.status >= 300 && response.status < 400 && location) {
+			url = validatePublicWebUrl(new URL(location, url).toString());
 			continue;
+		}
+		if (response.status < 200 || response.status >= 300) {
+			throw new Error(`Link preview request failed with status ${response.status}`);
 		}
 		const encoding = String(response.headers['content-encoding'] ?? '')
 			.trim()
@@ -96,7 +164,7 @@ export async function fetchPublicHtml(input: string): Promise<string> {
 		if (!/^text\/html\b/i.test(String(response.headers['content-type'] ?? ''))) {
 			throw new Error('Link preview response is not HTML');
 		}
-		return response.data;
+		return response.body;
 	}
 	throw new Error('Too many link preview redirects');
 }

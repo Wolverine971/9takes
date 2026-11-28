@@ -4,7 +4,6 @@
 // give-first access rule and atomic insert, so a take posted from the homepage
 // is an ordinary take everywhere else (host digest, admin moderation, gate).
 import { error } from '@sveltejs/kit';
-import { load as cheerioLoad } from 'cheerio';
 import type { z } from 'zod';
 
 import { supabase } from '$lib/supabase';
@@ -256,6 +255,10 @@ interface OGData {
 async function fetchOGData(url: string): Promise<OGData> {
 	try {
 		const html = await fetchPublicHtml(url);
+		// Loaded here, not at the top: the HTML parser costs about 70 ms and 22 MB to load, and
+		// only a take that contains a link needs it. A top-level import put that on every cold
+		// start of the homepage and the question page.
+		const { load: cheerioLoad } = await import('cheerio');
 		const $ = cheerioLoad(html);
 
 		const ogData: OGData = {};

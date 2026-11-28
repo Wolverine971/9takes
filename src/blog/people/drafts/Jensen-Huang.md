@@ -2,7 +2,7 @@
 title: 'Jensen Huang Enneagram Type 6: The Fear Behind NVIDIA'
 meta_title: "Jensen Huang's Enneagram Type 6 Personality"
 persona_title: "Tech's Vigilant Architect"
-description: "Jensen Huang's Enneagram Type 6 explains why the founder of $5 trillion NVIDIA still wakes fearing bankruptcy and builds systems to eliminate blind spots."
+description: "Jensen Huang's Enneagram Type 6 explains the fear behind NVIDIA, the systems he built to remove blind spots, and his November 2026 fall and return."
 author: 'DJ Wayne'
 date: '2026-07-28'
 loc: 'https://9takes.com/personality-analysis/jensen-huang'
@@ -31,24 +31,6 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
-content_quality:
-  hook: 9
-  enneagram: 8.5
-  evidence: 8
-  writing: 8.5
-  originality: 8.5
-  discoverability: 9
-  overall: 8.5
-  first_overall: 8.5
-  regrade_overall: 8.5
-  grade_stability_delta: 0.0
-  letter: B+
-  rubric_version: 2
-  caps_applied: []
-  confidence: high
-  anchor: 'Matt-Smith (calibrated B band)'
-  needs_review: false
-  graded_at: '2026-07-28'
 wikidata_qid: 'Q305177'
 imdb_id: 'nm13002020'
 birth_date: '1963-02-17'
@@ -91,6 +73,16 @@ citations:
   - 'https://www.nvidia.com/en-us/about-nvidia/corporate-timeline/'
   - 'https://blogs.nvidia.com/blog/wistron-manufacturing-texas/'
   - 'https://www.axios.com/2026/07/23/axios-interview-jensen-huang-is-ais-anti-doom-evangelist'
+  - 'https://nvidianews.nvidia.com/news/a-message-to-our-company'
+  - 'https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition'
+  - 'https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director'
+  - 'https://www.aljazeera.com/news/2026/11/9/why-is-nvidias-jensen-huang-at-the-centre-of-a-us-china-spy-scandal'
+  - 'https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/'
+  - 'https://fortune.com/2026/11/28/jensen-huang-bill-gates-jeff-bezos-tech-billionaires-private-lives-company-business/'
+  - 'https://gamesbeat.com/jensen-huang-apologizes-in-all-hands-meeting-after-returning-as-nvidia-ceo/'
+  - 'https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/'
+  - 'https://www.outlookindia.com/international/jensen-huang-biographer-stephen-witt-nvidia-arrogance-family-image-affair-reports'
+  - 'https://x.com/nytopinion/status/2121216330149863910'
 faqs:
   - question: "What is Jensen Huang's personality type?"
     answer: 'Jensen Huang presents as an Enneagram Type 6, the Loyalist. His famous "our company is always 30 days from going out of business" posture, his flat reporting structure designed to surface bad news fast, and his tribal loyalty to long-tenured Nvidia employees all fit the Type 6 vigilance pattern.'
@@ -98,6 +90,9 @@ faqs:
   - question: 'Why does Jensen Huang say he wishes pain and suffering on people?'
     answer: 'In his 2024 commencement speech, Huang told graduates he wished them ample doses of pain and suffering because he believes character and resilience are forged through hardship. Coming from a Type 6, it reads as an honest transmission of the Loyalist survival playbook: expect adversity, train for it, belong to a tribe that endures it together.'
     anchor: 'i-wish-upon-you-ample-doses-of-pain-and-suffering'
+  - question: 'Why did Jensen Huang resign as Nvidia CEO, and why did he come back?'
+    answer: 'On November 8, 2026, Huang told Nvidia employees in an email that he had been unfaithful to his wife, after news reports that U.S. officials suspected a businesswoman close to him of gathering information for Beijing. Nvidia announced his resignation on November 12. On November 23 the board voted unanimously to reinstate him, saying it was satisfied with his candor and confident his return posed no national security risk, while its independent investigation continued. No criminal charges against him had been reported as of late November 2026.'
+    anchor: 'the-disgrace-he-feared'
 path: src/blog/people/drafts/Jensen-Huang.md
 ---
 
@@ -117,6 +112,8 @@ Stephen Witt spent years reporting Huang's biography and found the same pattern 
 
 "Jensen is totally driven by anxiety," Witt said. "He's completely afraid that Nvidia will fail and that he will be disgraced."
 
+In November 2026, the disgrace arrived. Huang told his employees he had been unfaithful to his wife, resigned as CEO four days later, and was reinstated by the same board eleven days after that.
+
 One of the world's most valuable companies is run by a man who still wakes up inside an old emergency. That gap is the key to understanding Jensen Huang.
 
 <details>
@@ -127,7 +124,7 @@ One of the world's most valuable companies is run by a man who still wakes up in
 <li><b>Success raised the stakes:</b> NVIDIA's $5 trillion milestone did not quiet the bankruptcy thought. It gave the thought more to lose.</li>
 <li><b>Childhood erased safe ground early:</b> Sent away at nine to what turned out to be a reform school, bullied, and separated from his parents, Huang learned how quickly the floor could disappear.</li>
 <li><b>Vigilance became a management system:</b> Roughly 60 direct reports, no scheduled one-on-ones, and equal access to information reduce the places where threats can hide.</li>
-<li><b>Loyalty became permanent:</b> The NVIDIA tattoo, a forty-year marriage, and repeated company-saving bets turn commitment into identity.</li>
+<li><b>Loyalty is the standard he fails by:</b> The NVIDIA tattoo and three decades at one company show the pledge. In November 2026 he admitted breaking it at home, writing that his family "deserve my honesty and loyalty."</li>
 </ul>
 </div>
 </details>
@@ -138,7 +135,9 @@ One of the world's most valuable companies is run by a man who still wakes up in
 
 Jensen Huang's best Enneagram match is Type 6, the Loyalist. His self-described fear of failure, shared-information management system, and NVIDIA tattoo all organize around one problem: anticipating danger without abandoning the chosen group.
 
-The nickname undersells how active Huang's pattern is: locate the threat, test the structure, and make sure the people beside you will still be there when pressure arrives. Anxiety becomes preparation. Trust becomes something proved through repeated strain.
+Type 6 sits in the head triad, where the core emotion is fear. Huang handles it the way a head type does. He thinks his way toward safety, running the next failure in advance and building something to meet it.
+
+The nickname undersells how active the pattern is: locate the threat, test the structure, and make sure the people beside you will still be there when pressure arrives. Anxiety becomes preparation. Trust becomes something proved through repeated strain.
 
 Huang's December 2025 Joe Rogan interview supplies the clearest first-person evidence. He describes vulnerability as a daily feeling that survived every external win. Witt's April 2025 account adds the harder edge: fear of failure comes with fear of disgrace and guilt about letting people down. The danger is personal and tribal at once.
 
@@ -220,22 +219,6 @@ This is where the <a href="/enneagram-corner/enneagram-type-6">Type 6</a> patter
 
 ---
 
-## The Tattoo and the Tribe
-
-When NVIDIA stock hit $100 for the first time, someone in the leadership team started joking about what they would do to celebrate. One suggestion stuck: everyone gets a tattoo.
-
-Jensen agreed. When the moment came, he went first. He now has the NVIDIA logo, the company's stylized "eye," tattooed on his left shoulder.
-
-The tattoo works as a permanent loyalty pledge. [<em>Wired</em> reported the stock-price wager in 2023](https://www.wired.com/story/nvidia-hardware-is-eating-the-world-jensen-huang/), years after the logo had become part of his skin. A company jacket can come off; this mark cannot.
-
-That permanence is the Type 6 clue. Huang fused his identity with the group he had chosen to protect. The logo says, in effect: I am staying when the next bad month arrives.
-
-His marriage tells the same story. He and Lori have been married for forty years, since they were engineering students at Oregon State. When he told her at seventeen that he would be a CEO by thirty, she didn't laugh. She took him seriously. He has never forgotten that.
-
-They co-founded the Jen-Hsun and Lori Huang Foundation. Their daughter Madison works at NVIDIA, and their son Spencer is also in the tech industry. Huang built family and company into an overlapping circle of trust, the place where a Six's vigilance finally makes room for belonging.
-
----
-
 ## "I Wish Upon You Ample Doses of Pain and Suffering"
 
 At Stanford's [2024 SIEPR Economic Summit](https://siepr.stanford.edu/news/nvidias-jensen-huang-incredible-future-ai), Jensen Huang told students that their high expectations might be a liability.
@@ -246,15 +229,69 @@ Then: "For all of you Stanford students, I wish upon you ample doses of pain and
 
 The line traveled as a callous, bizarre wish from a billionaire who had forgotten what suffering felt like. That criticism deserves more than a clever rebuttal. Treating pain as a leadership tool can turn other people's losses into a founder's motivational slogan.
 
+His biographer later made the criticism concrete. In a November 2026 <em>New York Times</em> essay, Witt wrote that Huang's tirades could run an hour or more and that "his executive staff appeared genuinely afraid of him," as [quoted by <em>Outlook India</em>](https://www.outlookindia.com/international/jensen-huang-biographer-stephen-witt-nvidia-arrogance-family-image-affair-reports).
+
+Later that month Huang conceded part of it himself. "When I go too far, it hurts people, it belittles them, it disempowers them," he told employees at his first all-hands after returning as CEO, according to [GamesBeat's report](https://gamesbeat.com/jensen-huang-apologizes-in-all-hands-meeting-after-returning-as-nvidia-ceo/) on a livestream <em>The New York Times</em> reviewed. "And that's not right."
+
 Huang's own history makes the motive legible. At Stanford in 2024, he explained that he uses "pain and suffering" inside NVIDIA because he believes setbacks form resilience and character. He was trying to hand students the survival lesson he learned before he was old enough to choose it.
 
 For Huang, suffering and character are causally linked. The reform school and the near-bankrupt company are his evidence.
 
-That context explains the impulse; it does not make suffering a gift or excuse a billionaire romanticizing it. The Type 6 empathy turn is narrower: he prepares people harshly because unprepared people remind him of the child who discovered too late that the adults had made a mistake.
+That context explains the impulse; it does not make suffering a gift or excuse a billionaire romanticizing it. The narrower reading is that he prepares people harshly because he learned at nine what being unprepared costs.
 
 <div class="pull-quote">
 "Greatness comes from character and character isn't formed out of smart people. It's formed out of people who suffered."
 </div>
+
+---
+
+## The Tattoo and the Tribe
+
+When NVIDIA stock hit $100 for the first time, someone in the leadership team started joking about what they would do to celebrate. One suggestion stuck: everyone gets a tattoo.
+
+Jensen agreed. When the moment came, he went first. He now has the NVIDIA logo, the company's stylized "eye," tattooed on his left shoulder.
+
+The tattoo works as a permanent loyalty pledge. [<em>Wired</em> reported the stock-price wager in 2023](https://www.wired.com/story/nvidia-hardware-is-eating-the-world-jensen-huang/), years after the logo had become part of his skin. A company jacket can come off; this mark cannot.
+
+That permanence is the Type 6 clue. Huang fused his identity with the group he had chosen to protect. The logo says, in effect: I am staying when the next bad month arrives.
+
+For four decades his marriage read as the same pledge. He and Lori co-founded the Jen-Hsun and Lori Huang Foundation. Their daughter Madison works at NVIDIA, and their son Spencer is also in the tech industry. Huang built family and company into one overlapping circle of trust.
+
+That overlap is why November 2026 landed on both at once. The email admitting he had been unfaithful went to every NVIDIA employee, and it apologized to his family and his company in the same message.
+
+---
+
+## The Disgrace He Feared
+
+On November 8, 2026, Huang sent an email to every NVIDIA employee, and the company [published it](https://nvidianews.nvidia.com/news/a-message-to-our-company) the same day.
+
+> "I was unfaithful to my wife. My actions hurt her and our children. There is no excuse for what I did."
+>
+> — Jensen Huang, email to NVIDIA employees, November 8, 2026
+
+The record, stated plainly. In late October 2026, <em>The New York Times</em> reported that U.S. officials suspected a businesswoman close to Huang of gathering information for Beijing, as [Al Jazeera summarized](https://www.aljazeera.com/news/2026/11/9/why-is-nvidias-jensen-huang-at-the-centre-of-a-us-china-spy-scandal). Huang's email did not name her. It said that, "regarding the national security concerns raised in news reports," NVIDIA's board had opened an independent investigation. Within days the <em>Times</em> and Reuters reported, citing unnamed sources, that he had also had relationships with NVIDIA employees. [He has not publicly confirmed those reports](https://fortune.com/2026/11/28/jensen-huang-bill-gates-jeff-bezos-tech-billionaires-private-lives-company-business/).
+
+On November 12, [NVIDIA announced](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition) that he had resigned as president, CEO and director. On November 23, the board [voted unanimously to reinstate him](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director). It said his return "poses no national security risk" and that its investigation "will proceed to conclusion." The next day he told employees he had violated the company's code of conduct.
+
+As of late November 2026, no criminal charges against him had been reported. The espionage suspicion remained an allegation that Beijing denies, and he was scheduled to answer questions from House committees.
+
+Start with the words he reached for. His family, he wrote, "deserve my honesty and loyalty." His job was to "be worthy of your trust." He promised to "earn back your confidence." He ended the national security paragraph with a pledge: "I am proud and grateful to be an American."
+
+Trust, loyalty and allegiance are the terms a Type 6 measures himself in, and they are the terms he chose for the apology. Whether the apology is sincere is not something a page can know. What it shows is which standard he believes he broke.
+
+It is also the evidence that cuts hardest against the reading on this page. That reading leans on loyalty, and it long counted his marriage as part of it. By his own account he did not give his family the honesty they deserved. The board's statement says directors held "a series of discussions and meetings" with him before they were "satisfied with respect to Mr. Huang's candor," which reads as a board that had to settle the same question.
+
+Fear under pressure can turn from scanning to managing appearances. In late October, with the reporting already public, Huang told Bloomberg his dealings with the woman were "completely normal and not unusual," as Al Jazeera reported. About ten days later he was writing the email.
+
+Witt, whose reporting opens this page, drew the harshest conclusion. In his <em>Times</em> essay he argued that the humility and the family-man image were an act, and [the paper's opinion desk quoted his verdict](https://x.com/nytopinion/status/2121216330149863910): "a man undone by reckless overconfidence."
+
+The loyalty Huang had built did hold in one direction. NVIDIA employees [campaigned for his reinstatement](https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/), and on November 17 he posted that he "would be honored to answer these calls and return as CEO."
+
+The cost was the one thing his system runs on. He came back to a company that now watches him. The board kept the chair it created when he left, the first in NVIDIA's history, and opened a search for a chief compliance officer. Human resources will collect feedback on his conduct and send it to directors every month, he told employees, and he said he is in therapy every day.
+
+For a man whose safety has always come from being the one who sees everything, that is a reversal. The room that reported to him now reports on him.
+
+The pattern helps explain how someone this watchful ended up this exposed. It does not excuse the infidelity or answer the questions investigators are still asking.
 
 ---
 
@@ -263,17 +300,23 @@ That context explains the impulse; it does not make suffering a gift or excuse a
 <div class="panel">
 <p><em>For Enneagram readers who want the technical case. The main analysis stands without it.</em></p>
 
+### Why not Type 3 or Type 8?
+
+Type 3 is the strongest alternative, and November 2026 made it stronger. Huang is competitive, image-aware, and relentlessly productive. His biographer now argues that the humble persona was a performance, and the board's own statement shows his candor was in question. Managing the image and hiding what does not fit it are a Three's failure modes. The concession is real: a Six under threat and an average Three can look identical from the outside.
+
+The discriminator is what the fear is about. A Three fears being worthless without the win and reaches for admiration. Huang's own account, repeated for years before the scandal, is about the floor giving way: bankruptcy, vulnerability, letting people down. His management system spreads information across sixty people and keeps no inner circle around him. Once exposed, he accepted oversight and went back to the group.
+
+Type 8 fits the temper, the decisiveness, and the appetite for enormous bets. An Eight would be unlikely to describe his own engine as insecurity.
+
 ### Jensen Huang's likely wing: 6w5
 
 The evidence leans 6w5. Huang meets uncertainty by collecting technical detail, building information-rich systems, and keeping the threat model close. A 6w7 case would emphasize social energy and fast alliance-building, both of which he has, but his characteristic defense is mastery: know more, expose the weak link, and make the system legible.
 
 ### Stress and growth lines
 
-Under <a href="/enneagram-corner/enneagram-types-in-stress">stress</a>, Type 6 moves toward the least healthy qualities of Type 3: work becomes identity, performance becomes proof of safety, and stopping feels dangerous. Huang's seven-day schedule and fear of disgrace fit that pressure pattern. Growth toward Type 9 would look like trusting the structure without personally scanning every edge. His shared-information model distributes knowledge, though sixty direct reports suggest that he has not surrendered much control.
+Under <a href="/enneagram-corner/enneagram-types-in-stress">stress</a>, Type 6 moves toward the least healthy qualities of Type 3: work becomes identity, performance becomes proof of safety, and stopping feels dangerous. Huang's seven-day schedule, which he calls "a state of anxiety," fits that pressure pattern. So does the "completely normal" statement of October 2026, made while the picture still held.
 
-### Why Type 3 or Type 8 does not explain him as well
-
-Type 3 is the strongest alternative because Huang is competitive, image-aware, and relentlessly productive. Type 8 also fits the temper, decisiveness, and appetite for enormous bets. His own vocabulary breaks the tie. He returns to vulnerability, insecurity, guilt, bankruptcy, and the fear of letting people down. Achievement and force are tools in his story; preventing collapse is the organizing problem.
+Growth toward Type 9 would look like trusting the structure without personally scanning every edge. His shared-information model distributes knowledge, though sixty direct reports suggest that he has not surrendered much control. The oversight he returned to in November 2026 forces a version of that from outside: other people now hold part of the watch.
 </div>
 </details>
 
@@ -281,18 +324,23 @@ Type 3 is the strongest alternative because Huang is competitive, image-aware, a
 
 ## The threat map keeps growing
 
-On July 21, 2026, Huang stood inside Wistron's new Fort Worth plant and signed the first GB300 system produced there. [NVIDIA described the facility](https://blogs.nvidia.com/blog/wistron-manufacturing-texas/) as part of a $700 million advanced-manufacturing investment, nested inside a commitment to produce as much as $500 billion in AI infrastructure in the United States.
+On July 21, 2026, Huang signed the first GB300 system built at Wistron's new Fort Worth plant, [part of a commitment](https://blogs.nvidia.com/blog/wistron-manufacturing-texas/) to produce as much as $500 billion in AI infrastructure in the United States.
 
-The old emergency involved one month's payroll. The current one spans factories, supply chains, power, and national policy. Huang responds at both scales with the same move: find the dependency before it becomes a trap, then build another layer of redundancy.
+The old emergency involved one month's payroll. By then it spanned factories, supply chains, power, and national policy, and he met it with the same move: find the dependency before it becomes a trap, then build another layer of redundancy.
 
 There is one revealing limit. [Axios reported in July 2026](https://www.axios.com/2026/07/23/axios-interview-jensen-huang-is-ais-anti-doom-evangelist) that he called AI extinction and mass-job-loss scenarios "complete nonsense." The executive who rehearses NVIDIA's collapse rejects fears that cannot yet be attached to an engineering problem. His anxiety needs a surface it can act on.
 
-At Oneida, that surface was a bargain with a seventeen-year-old roommate. At NVIDIA, it became CUDA, sixty direct reports, and a factory in Texas. Every morning, the emergency returns. Huang gives it another system to build.
+Four months later, the threat that reached him had no such surface. It was his own conduct, and nothing he had built was designed to flag its founder.
+
+At Oneida, the surface was a bargain with a seventeen-year-old roommate. At NVIDIA, it became CUDA, sixty direct reports, and a factory in Texas. After November 2026 it is a board chair, monthly conduct reviews, and daily therapy, the first of those systems pointed at himself.
+
+Every morning, the emergency returns. Huang gives it another system to build.
 
 <!-- TESTIMONY LEDGER
 1. Stephen Witt: "Jensen is totally driven by anxiety" and fears NVIDIA will fail and he will be disgraced. The Motley Fool, April 2025.
-Total qualifying third-party quotes: 1
-Subject quotes are sourced inline to The Joe Rogan Experience (December 2025) and Stanford SIEPR (2024).
+2. Stephen Witt: "his executive staff appeared genuinely afraid of him" and "a man undone by reckless overconfidence." New York Times opinion essay, November 2026 (quoted via Outlook India and the NYT Opinion X post; the essay itself was not fetched).
+Total qualifying third-party quotes: 2
+Subject quotes are sourced inline to The Joe Rogan Experience (December 2025), Stanford SIEPR (2024), his November 8, 2026 email (NVIDIA newsroom), his November 17, 2026 X post (via TechCrunch) and the November 24, 2026 all-hands (NYT livestream review via GamesBeat).
 -->
 
 <!-- HEADING MIX LEDGER
@@ -301,25 +349,58 @@ H2 2: "A Floor That Disappeared at Nine" (signature)
 H2 3: "We Just Hit the Wall with a Splat" (signature)
 H2 4: "The Bet Nobody Asked For" (signature)
 H2 5: "The Architecture of Vigilance" (hybrid)
-H2 6: "The Tattoo and the Tribe" (signature)
-H2 7: "I Wish Upon You Ample Doses of Pain and Suffering" (search intent)
-H2 8: "The threat map keeps growing" (current-tense hybrid)
+H2 6: "I Wish Upon You Ample Doses of Pain and Suffering" (search intent; moved ahead of the tattoo section 2026-11-28)
+H2 7: "The Tattoo and the Tribe" (signature)
+H2 8: "The Disgrace He Feared" (signature; November 2026 record, FAQ anchor)
+H2 9: "The threat map keeps growing" (current-tense hybrid)
 -->
 
 <!-- DISTRIBUTION LEDGER
 Type-theory paragraphs outside diagnosis and Rabbit Hole: 4 short bridges.
-Locations: Oneida interior, management information flow, tattoo loyalty, Stanford empathy turn.
-Wing, arrows, and alternate-type mechanics are confined to the Enneagram Rabbit Hole.
+Locations: Oneida interior, management information flow, tattoo loyalty, the apology's vocabulary in "The Disgrace He Feared".
+Wing, arrows, and the "Why not Type 3 or Type 8?" contest are confined to the Enneagram Rabbit Hole.
 -->
 
 <!-- FORMULA FINGERPRINT LEDGER
-Strong contrast-pair engines: 0 (verified by blog-quality-report on 2026-07-28).
+Strong contrast-pair engines: 0 (verified by blog-quality-report on 2026-11-28).
 Counter-typing ladders in the main body: 0.
-Critic pressure: Stanford pain-and-suffering criticism; July 2026 Axios anti-doom stance.
-Current anchor: Wistron Fort Worth manufacturing plant, July 21, 2026.
-Empathy turn: "The Type 6 empathy turn is narrower: he prepares people harshly because unprepared people remind him of the child who discovered too late that the adults had made a mistake."
+Critic pressure: Stanford pain-and-suffering criticism; Witt's November 2026 essay (tirades, "an act"); July 2026 Axios anti-doom stance.
+Current anchor: November 8-24, 2026 (infidelity email, resignation, reinstatement, first all-hands back).
+Empathy turn: "The narrower reading is that he prepares people harshly because he learned at nine what being unprepared costs."
 Interior beat: "At nine, the problem shrank to its harshest terms: the adults were gone, the danger was here, and usefulness could buy an ally."
-Ending swap test: Oneida roommate to CUDA, sixty reports, and the Fort Worth factory is specific to Huang.
+Ending swap test: Oneida roommate to CUDA and sixty reports to a board chair, monthly conduct reviews and daily therapy is specific to Huang.
+-->
+
+<!-- REFRESH LEDGER 2026-11-28
+Trigger: DJ asked for a refresh after the November 2026 scandal (infidelity admission, resignation, reinstatement).
+Baseline: 2545 words -> 3533 words (ceiling 4,500; band 3,200-3,900)
+
+ADMITTED
+  T1 Nov 8 email admitting infidelity. The page counted the marriage as loyalty evidence; his own words ("They deserve my honesty and loyalty") name the standard he broke.
+  T1 Resignation Nov 12 and unanimous reinstatement Nov 23. The disgrace Witt said he feared arrived; the board's "candor" wording complicates the no-blind-spots claim.
+  T1 Witt's NYT essay. The page's main witness now argues the humility was an act; this is the Type 3 argument and the named critic.
+  T1 What he returned to: board chair, compliance officer search, monthly HR conduct feedback, daily therapy. The watcher is watched (the cost).
+  T2 Nov 24 all-hands "When I go too far..." folded into the Stanford section next to the pain-as-leadership criticism.
+  T2 October "completely normal and not unusual" statement: one sentence as the stress-pattern example, plus a clause in the Rabbit Hole.
+  T2 Employee campaign and Nov 17 "honored to ... return" post: two clauses.
+  T2 Legal status (no charges reported, investigation continuing, House interviews scheduled): one short paragraph, required by the fairness standard.
+
+REJECTED
+  T3 Trump's calls to the board, "exonerated" claim, ancestry remark and doctored image. About Trump, not Huang.
+  T3 Congressional politics (Cotton, Thune, Kennedy, Schumer, Warren), wartime-law report, Moody's, California AG subpoena.
+  T3 Megaspeed chip purchases, export-control detail, H200 sales stop, Q3 earnings, share-price swings.
+  T3 Musk, Luckey, Tan and other industry endorsements.
+  Sourcing: Bloomberg "last hours" quotes ("whatever", self-insult) are anonymous and I could not open Bloomberg. Wired's "lying" story and "hardest meeting ... with my wife" line could not be opened (wired.com blocked); neither is on the page.
+  Legal: neither woman is named on the page. The reported workplace relationships are stated as unconfirmed reports from unnamed sources.
+
+CUT TO PAY FOR IT
+  Duplicate "CEO by thirty" anecdote and "He has never forgotten that" in the tattoo section (about 45 words): told once already, second half unsourced.
+  Wistron factory passage (about 55 words): a prior refresh's Tier 2 item compressed to one sentence.
+  "Type 6 empathy turn" sentence: pipeline jargon and a motive stated as fact, replaced with a sourced-size line.
+  Page was 650 words under the 3,200-3,900 band, so the refresh adds net words on purpose.
+
+Spine: unchanged (fear of the floor failing becomes a system), extended to the one threat the systems did not cover: his own conduct.
+Type read: unchanged at 6, complicated by the broken marriage pledge, the board's candor wording and Witt's "act" essay. Type 3 is stronger than before; the contest is in the Rabbit Hole.
 -->
 
 <!-- EDITOR PASS NOTES (2026-04-15)

@@ -1,3 +1,4 @@
+<!-- docs/BLOG-CROSSLINK-INDEX.md -->
 # Blog Cross-Link Index
 
 _Generated: 2026-11-28 by `pnpm gen:crosslinks` (scripts/generate-crosslink-report.js)_
@@ -175,7 +176,7 @@ Unlinked mentions on other people pages are queued in `link-opportunities.md` §
 | 160 | 15 | 2,678 | `/enneagram-corner/enneagram-type-3` |
 | 146 | 28 | 1,531 | `/enneagram-corner/enneagram-type-6` |
 | 140 | 13 | 422 | `/enneagram-corner/enneagram-type-7` |
-| 137 | 16 | 2,356 | `/enneagram-corner/enneagram-type-4` |
+| 138 | 16 | 2,356 | `/enneagram-corner/enneagram-type-4` |
 | 132 | 18 | 2,547 | `/enneagram-corner/enneagram-type-9` |
 | 129 | 14 | 1,895 | `/enneagram-corner/enneagram-type-5` |
 | 123 | 15 | 883 | `/enneagram-corner/enneagram-type-8` |
@@ -291,7 +292,7 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | 2,547 | 33.0 | 132 (55/77) | 18 (18/0) | Enneagram Type 9: Peacemaker - Finding Your Voice | `/enneagram-corner/enneagram-type-9` |
 | 2,507 | 8.5 | 4 (4/0) | 20 (20/0) | Your Enneagram Guide to Toxic Traits in a Relationship (and the Early… | `/enneagram-corner/toxic-traits-relationships-warning-signs` |
 | 2,496 | 9.2 | 19 (19/0) | 6 (6/0) | Is the Enneagram Scientifically Valid? What Research Says | `/enneagram-corner/mental-health/enneagram-science-mental-health` |
-| 2,356 | 38.7 | 137 (50/87) | 16 (16/0) | Enneagram Type 4: Individualist - The Missing Piece | `/enneagram-corner/enneagram-type-4` |
+| 2,356 | 38.7 | 138 (50/88) | 16 (16/0) | Enneagram Type 4: Individualist - The Missing Piece | `/enneagram-corner/enneagram-type-4` |
 | 2,257 | 31.3 | 63 (51/12) | 25 (25/0) | Relationship Communication Guide: The Enneagram Key | `/enneagram-corner/relationship-communication-guide` |
 | 2,066 | 12.6 | 9 (8/1) | 13 (13/0) | Enneagram Careers: Find the Working Conditions That Fit You | `/enneagram-corner/enneagram-types-and-career-choices` |
 | 2,034 | 8.5 | 15 (15/0) | 6 (6/0) | The Enneagram's Place in Personality Science: An Honest Audit | `/enneagram-corner/enneagram-vs-personality-frameworks-comparison` |

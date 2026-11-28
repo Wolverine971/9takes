@@ -486,7 +486,7 @@
 	// The glide lands on the first of these boundaries that still leaves the
 	// start of the room (the other takes) on screen, so it never stops with the
 	// payoff below the fold or with a card sliced in half.
-	const REVEAL_ANCHORS = ['#takes-discussion', '.own-takes', '.after-own-takes'];
+	const REVEAL_ANCHORS = ['.own-takes', '.after-own-takes', '#takes-discussion'];
 	const REVEAL_ROOM_VISIBLE_PX = 120;
 	const REVEAL_TOP_GAP_PX = 20;
 
@@ -951,7 +951,6 @@
 							onretryReveal={() => void loadRevealedTakes()}
 							sealed={commentsUnlocked ? null : (data.sealedTakes ?? null)}
 							oncompose={focusComposer}
-							revealedHere={justAnswered}
 						/>
 
 						{#snippet failed()}

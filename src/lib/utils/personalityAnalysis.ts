@@ -49,11 +49,18 @@ const PERSONALITY_DISPLAY_NAME_OVERRIDES: Record<string, string> = {
 // Version portraits that were added or replaced after their original URLs reached
 // production so browsers do not reuse a cached missing or stale response.
 const PERSONALITY_IMAGE_CACHE_VERSIONS: Record<string, string> = {
+	'amanda-seyfried': '20261128-real',
+	'daniela-amodei': '20261128-real',
 	'demis-hassabis': '20260902d',
+	'drew-afualo': '20261128-real',
 	'ella-beatty': '20261028a',
+	'florence-pugh': '20261128-real',
 	'freddie-mercury': '20260902b',
+	'kate-middleton': '20261128-real',
 	'marcus-aurelius': '20260830',
-	'stella-lefty': '20261028a'
+	'quenlin-blackwell': '20261128-real',
+	'stella-lefty': '20261028a',
+	'steve-wozniak': '20261128-real'
 };
 
 export function normalizePersonalitySlug(slug: string | null | undefined): string {

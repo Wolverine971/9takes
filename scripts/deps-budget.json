@@ -1,0 +1,30 @@
+{
+	"_about": "Packages that public routes may load eagerly (a top-level import somewhere they reach). Anything else must be loaded with `await import()` where it is used, or added here with its measured cost from `pnpm audit:deps`. Enforced by scripts/lib/depsAudit.spec.mjs (pnpm test) and `pnpm lint`.",
+	"publicServer": {
+		"@supabase/ssr": "20 ms. Session client in hooks: every request needs it.",
+		"@supabase/supabase-js": "17 ms. The database client.",
+		"@sveltejs/kit": "The framework.",
+		"@vercel/functions": "4 ms. waitUntil: the only way background work survives the response on Vercel (see waitUntilUsage.spec.ts).",
+		"cheerio": "71 ms, 22 MB. Question category pages only, which parse their own rendered intro. Link previews load it on demand.",
+		"d3-hierarchy": "A few ms. Type hub circle packing. Never import the `d3` umbrella on the server (75 ms).",
+		"gray-matter": "13 ms. Blog frontmatter on blog routes.",
+		"marked": "6 ms. Markdown to HTML for people pages and category intros.",
+		"opentype.js": "10 ms. Social card rendering routes only.",
+		"resend": "8 ms. Marketing email provider SDK.",
+		"sanitize-html": "22 ms. People pages: sanitizes stored article HTML. Security-critical, do not hand-roll.",
+		"sharp": "30 ms. Question image upload and social cards.",
+		"zod": "26 ms. Request validation on most endpoints."
+	},
+	"publicClient": {
+		"@fontsource/anton": "Self-hosted font files (CSS only).",
+		"@fontsource/archivo": "Self-hosted font files (CSS only).",
+		"@fontsource/jetbrains-mono": "Self-hosted font files (CSS only).",
+		"@fontsource/playfair-display": "Self-hosted font files (CSS only).",
+		"@lucide/svelte": "Icons; only the imported ones ship.",
+		"@supabase/ssr": "61 KB gzipped, login and account pages only.",
+		"@sveltejs/kit": "The framework.",
+		"@vercel/analytics": "1.2 KB gzipped.",
+		"svelte": "The framework.",
+		"web-vitals": "1.9 KB gzipped."
+	}
+}

@@ -23,7 +23,7 @@
 		normalizeServerCommentAnalytics
 	} from '$lib/analytics/commentEvents';
 	import { browser } from '$app/environment';
-	import QRCode from 'qrcode';
+	import { qrCodeDataUrl } from '$lib/browser/qrCode';
 	import { formatTypeLabel } from '$lib/constants/enneagramColors';
 	import Button from '$lib/components/atoms/Button.svelte';
 	import { getOrCreateVisitorId } from '$lib/analytics/visitorIdentity';
@@ -193,7 +193,7 @@
 			});
 			track('revealed');
 			if (browser && shareUrl) {
-				QRCode.toDataURL(shareUrl, { width: 180, margin: 1 })
+				qrCodeDataUrl(shareUrl, { width: 180, margin: 1 })
 					.then((url) => (qrDataUrl = url))
 					.catch(() => {});
 			}

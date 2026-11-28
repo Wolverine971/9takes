@@ -233,11 +233,6 @@ export interface QuestionContentProps {
 	user: User | null;
 }
 
-export interface SortCommentsProps {
-	data: QuestionPageData;
-	size?: 'large' | 'medium' | 'small';
-}
-
 export interface AICommentsProps {
 	parentType: 'question' | 'comment';
 	data: QuestionPageData;

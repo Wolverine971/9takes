@@ -4,7 +4,6 @@
 
 import { PRIVATE_gmail_private_key } from '$env/static/private';
 import { env } from '$env/dynamic/private';
-import { google } from 'googleapis';
 import {
 	addAttributionToEmailLinks,
 	addAttributionToPlainTextLinks,
@@ -20,6 +19,7 @@ import {
 	TRACKING_ID_PLACEHOLDER,
 	type EmailLinkAttribution
 } from './base-template';
+import { sendRawGmailMessage } from './gmailDirect';
 import { isResendMarketingProviderEnabled, sendMarketingEmailWithResend } from './resendSender';
 import type { EmailRecipient, EmailSend } from '$lib/types/email';
 
@@ -195,6 +195,9 @@ function buildListHeaders(unsubscribeUrl?: string, oneClickUnsubscribeUrl?: stri
 	};
 }
 
+const GMAIL_SERVICE_ACCOUNT =
+	'id-takes-gmail-service-account@smart-mark-302504.iam.gserviceaccount.com';
+
 async function sendWithGmail({
 	to,
 	subject,
@@ -236,27 +239,41 @@ async function sendWithGmail({
 		throw new Error('privateKey field is missing from PRIVATE_gmail_private_key');
 	}
 
+	const raw = makeBody({
+		toEmails: [to],
+		fromEmail: senderAddress,
+		fromName: SENDER_NAMES[senderAddress],
+		subject,
+		htmlMessage: fullHtml,
+		plainTextMessage: plainText,
+		unsubscribeUrl,
+		oneClickUnsubscribeUrl,
+		includeFooter
+	});
+
+	// Being rolled out: GMAIL_TRANSPORT=direct sends through our own two-request client
+	// (gmailDirect.ts) instead of the googleapis package. Unset keeps the old path.
+	if (env.GMAIL_TRANSPORT?.trim().toLowerCase() === 'direct') {
+		return sendRawGmailMessage({
+			account: { clientEmail: GMAIL_SERVICE_ACCOUNT, privateKey },
+			sender: senderAddress,
+			raw
+		});
+	}
+
+	// Loaded only when a Gmail send actually happens. As a top-level import this package
+	// cost every endpoint that shares this module about 310 ms and 127 MB per cold start,
+	// whether or not the request sent mail (signup, register, test results: 21 routes).
+	const { google } = await import('googleapis');
 	const authClient = new google.auth.JWT({
-		email: 'id-takes-gmail-service-account@smart-mark-302504.iam.gserviceaccount.com',
+		email: GMAIL_SERVICE_ACCOUNT,
 		key: privateKey,
 		scopes: ['https://www.googleapis.com/auth/gmail.send'],
 		subject: senderAddress
 	});
 	const gmail = google.gmail({ auth: authClient, version: 'v1' });
 	const response = await gmail.users.messages.send({
-		requestBody: {
-			raw: makeBody({
-				toEmails: [to],
-				fromEmail: senderAddress,
-				fromName: SENDER_NAMES[senderAddress],
-				subject,
-				htmlMessage: fullHtml,
-				plainTextMessage: plainText,
-				unsubscribeUrl,
-				oneClickUnsubscribeUrl,
-				includeFooter
-			})
-		},
+		requestBody: { raw },
 		userId: 'me'
 	});
 

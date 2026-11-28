@@ -34,6 +34,24 @@ Official feed `https://feeds.megaphone.fm/GLT1948741183`, enclosure `GLT79650815
 
 The relationship passage around 48:00 to 53:30 describes abuse in that unnamed relationship. Do not use those details or identify the partner.
 
+## Additions made 2026-11-28 (freshness pass before publish)
+
+Checked the same day: both films still dated December 18, 2026; no new comment from her on _Don't Worry Darling_ since the Vanity Fair cover (September 25, 2026); still with Finn Cole, no engagement announced.
+
+| Where in the draft | Quote as printed | Sources opened |
+| --- | --- | --- |
+| Type section | "in a wonderful way very anxious about releasing it" | Gold Derby, September 16, 2026, reporting a Tuesday September 15 screening Q&A. Full sentence: "I'm really, really defensive and protective of Cathy. And I think that's probably why I'm in a wonderful way very anxious about releasing it." Single outlet. |
+| The thrill first, the cost later | "Guys. I turned 30. I'm a woman." ... "It's not that deep, the fact that people can't even tell between what's aging and what's surgery is disturbing." | Her comment under an Evie Magazine Instagram video, Tuesday November 17, 2026. Same wording in Good Morning America, Yahoo Life and WWD. Her original reads "Body's and faces change", so the draft paraphrases that sentence instead of quoting the typo. The comment already calls the guessing "disturbing"; the cost to herself ("so stressful") is first named in the Wednesday statement. Never end the quote at "It's not that deep." |
+| The thrill first, the cost later | "I find it so stressful waking up and have thousands of people talking about you and your body in ways that you can't even comprehend." | Instagram statement, Wednesday November 18, 2026. Good Morning America and the Guardian (via The Irish Times) both print "and have"; Yahoo Life prints "[having]". It is the second sentence of the post, after "Wooof. Here we go..." |
+| Learning to unpack | "For the first time in my ENTIRE career, I have had the opportunity to be rested, to sleep, to wake up and work out and to eat regularly and healthily." | Same statement. Verbatim in the Guardian (via The Irish Times) and Yahoo Life; Good Morning America prints it from "had the opportunity". |
+| FAQ | "I have never been on Ozempic. I have NEVER done any face surgery." | Same statement. Good Morning America, Yahoo Life, WWD, the Guardian. Outlets differ on the capital O and on a period or comma between the sentences. |
+
+Timeline: Governors Awards Sunday November 15; Evie video and her comment Tuesday November 17; her statement Wednesday November 18.
+
+Second pass the same day, after the first re-verify (eligible, 8.1) left five minor notes: the Tuesday quote now runs on to "disturbing"; the FAQ uses the comma the Guardian prints; TODAY is dated July 10, 2022; the Governors Awards clause cites the Irish Times; the gap from Christmas 2018 to the November 2025 podcast reads "nearly seven years"; the Vanity Fair 2023 cellulite line is weighed again in "Where the Eight case falls short". To hold the length, the 2014 Observer "bit of danger" beat was cut (it was about action films, see the traps below).
+
+Left out on purpose: her line about loving to tell people off over her weight (the Guardian softened the wording, so outlets disagree on the text), the pull-up and 110kg figures, the lawsuit over AI images (her claim only; publications and status not independently confirmed), and the Thanksgiving volunteering.
+
 ## Context traps found 2026-10-26 (do not reintroduce)
 
 - **Observer 2014 "I do like a bit of danger. Guns, cars, running, bullets. I'm up for it."** is about being open to action films ("Not that Pugh is opposed to doing slightly less cerebral films"), not a personal taste for risk.

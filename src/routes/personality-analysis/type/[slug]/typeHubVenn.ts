@@ -15,7 +15,8 @@
 // in it. Rings start one face wide and only grow for a pair whose crossovers didn't
 // fit, so one crowded overlap doesn't bloat every circle.
 
-import { pack, hierarchy } from 'd3';
+// d3-hierarchy directly: the `d3` umbrella loads all 30 d3 modules (75 ms per cold start).
+import { pack, hierarchy } from 'd3-hierarchy';
 import { alsoFieldsFor } from '$lib/peopleTaxonomy';
 import { MORE_GROUP_SLUG, type TypeHubGroup } from './typeHubGroups';
 import { FIELD_LABEL_UNITS, LABEL_ARC_SHARE } from './typeHubVennLabels';

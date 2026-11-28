@@ -13,6 +13,13 @@ data.
 - Start with a real, legally usable, high-resolution photograph and keep the original outside
   `static/types/`. Do not use an AI-generated or face-reconstructed likeness as a personality
   portrait.
+- DJ reaffirmed the real-photo requirement on 2026-11-28: use non-generative cutouts and
+  deterministic photo processing. Do not send personality portraits through an image-generation
+  tool, including for background masks. Preserve the photographed face, hair, clothing, and
+  expression; choose a different source photo when a different expression is needed.
+- Keep a source comparison and verify that cutout RGB pixels match the source working photo
+  before rotation, grayscale, scaling, or the purple overlay. Background masks may change alpha
+  only; they must not synthesize replacement pixels.
 - Record the source page, author or photographer, license/rights status, source-file SHA-256, and
   modifications in `docs/content-analysis/portrait-sources/` before publishing.
 - Prefer a transparent background or a controlled, quiet background with a clean silhouette.

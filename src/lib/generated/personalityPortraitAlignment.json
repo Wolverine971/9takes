@@ -202,6 +202,7 @@
 	"/types/3s/s-Xochitl-Gomez.webp": 0.454167,
 	"/types/3s/s-Zara-Larsson.webp": 0.45463,
 	"/types/3s/s-alexandr-wang.webp": 0.454167,
+	"/types/3s/s-quenlin-blackwell.webp": 0.454167,
 	"/types/4s/s-Adam-Driver.webp": 0.454167,
 	"/types/4s/s-Adele.webp": 0.455093,
 	"/types/4s/s-Alex-Karp.webp": 0.454167,
@@ -406,6 +407,7 @@
 	"/types/6s/s-Volodymyr-Zelensky.webp": 0.454167,
 	"/types/6s/s-Zendaya.webp": 0.455093,
 	"/types/6s/s-Zooey-Deschanel.webp": 0.454167,
+	"/types/6s/s-amanda-seyfried.webp": 0.454167,
 	"/types/6s/s-anthony-ippolito.webp": 0.454167,
 	"/types/6s/s-paul-bettany.webp": 0.455208,
 	"/types/6s/s-zach-bryan.webp": 0.454167,
@@ -438,7 +440,7 @@
 	"/types/7s/s-Dylan-Patel.webp": 0.454167,
 	"/types/7s/s-Eddie-Murphy.webp": 0.454167,
 	"/types/7s/s-Emma-Stone.webp": 0.454167,
-	"/types/7s/s-Florence-Pugh.webp": 0.454167,
+	"/types/7s/s-Florence-Pugh.webp": 0.455208,
 	"/types/7s/s-Frank-Lloyd-Wright.webp": 0.454167,
 	"/types/7s/s-Grimes.webp": 0.45463,
 	"/types/7s/s-Jack-Black.webp": 0.45463,
@@ -551,6 +553,7 @@
 	"/types/8s/s-Vladimir-Putin.webp": 0.45463,
 	"/types/8s/s-Winston-Churchill.webp": 0.37037,
 	"/types/8s/s-Xi-Jinping.webp": 0.454167,
+	"/types/8s/s-drew-afualo.webp": 0.454167,
 	"/types/8s/s-jay-z.webp": 0.454167,
 	"/types/9s/s-Abraham-Lincoln.webp": 0.454167,
 	"/types/9s/s-Adam-Sandler.webp": 0.455556,
@@ -618,5 +621,7 @@
 	"/types/9s/s-Travis-Scott.webp": 0.45463,
 	"/types/9s/s-Victoria-Justice.webp": 0.45463,
 	"/types/9s/s-Zac-Efron.webp": 0.454167,
-	"/types/9s/s-Zooey-Deschanel.webp": 0.453704
+	"/types/9s/s-Zooey-Deschanel.webp": 0.453704,
+	"/types/9s/s-kate-middleton.webp": 0.454167,
+	"/types/9s/s-steve-wozniak.webp": 0.455208
 }

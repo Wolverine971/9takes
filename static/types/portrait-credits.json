@@ -90,6 +90,111 @@
         "/types/1s/geoffrey-hinton.webp",
         "/types/1s/s-geoffrey-hinton.webp"
       ]
+    },
+    {
+      "person": "florence-pugh",
+      "name": "Florence Pugh",
+      "author": "Frank Sun / WikiPortraits",
+      "source": "https://commons.wikimedia.org/wiki/File:Florence_Pugh_at_the_2024_Toronto_International_Film_Festival_13.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "publicationRightsPending": false,
+      "images": [
+        "/types/7s/Florence-Pugh.webp",
+        "/types/7s/s-Florence-Pugh.webp"
+      ]
+    },
+    {
+      "person": "daniela-amodei",
+      "name": "Daniela Amodei",
+      "author": "Anthropic official leadership photograph; photographer not stated",
+      "source": "https://www.anthropic.com/company/leadership",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used.",
+      "adaptationLicense": null,
+      "publicationRightsPending": true,
+      "images": [
+        "/types/1s/Daniela-Amodei.webp",
+        "/types/1s/s-Daniela-Amodei.webp"
+      ]
+    },
+    {
+      "person": "amanda-seyfried",
+      "name": "Amanda Seyfried",
+      "author": "Sara Komatsu / WikiPortraits",
+      "source": "https://commons.wikimedia.org/wiki/File:Amanda_Seyfried_at_the_2025_Toronto_International_Film_Festival._03_(cropped).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "publicationRightsPending": false,
+      "images": [
+        "/types/6s/amanda-seyfried.webp",
+        "/types/6s/s-amanda-seyfried.webp"
+      ]
+    },
+    {
+      "person": "drew-afualo",
+      "name": "Drew Afualo",
+      "author": "Adam Simmons (matching author photo credited by Macmillan)",
+      "source": "https://www.caa.com/caaspeakers/drew-afualo/",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used.",
+      "adaptationLicense": null,
+      "publicationRightsPending": true,
+      "images": [
+        "/types/8s/drew-afualo.webp",
+        "/types/8s/s-drew-afualo.webp"
+      ]
+    },
+    {
+      "person": "quenlin-blackwell",
+      "name": "Quenlin Blackwell",
+      "author": "CAA official speaker photograph; photographer not stated",
+      "source": "https://www.caa.com/caaspeakers/quenlin-blackwell/",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used.",
+      "adaptationLicense": null,
+      "publicationRightsPending": true,
+      "images": [
+        "/types/3s/quenlin-blackwell.webp",
+        "/types/3s/s-quenlin-blackwell.webp"
+      ]
+    },
+    {
+      "person": "kate-middleton",
+      "name": "Kate Middleton",
+      "author": "Ian Jones",
+      "source": "https://commons.wikimedia.org/wiki/File:Princess_of_Wales_in_2023_(cropped)02.JPG",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used.",
+      "adaptationLicense": "CC BY 2.0",
+      "publicationRightsPending": false,
+      "images": [
+        "/types/9s/kate-middleton.webp",
+        "/types/9s/s-kate-middleton.webp"
+      ]
+    },
+    {
+      "person": "steve-wozniak",
+      "name": "Steve Wozniak",
+      "author": "Gage Skidmore",
+      "source": "https://commons.wikimedia.org/wiki/File:Steve_Wozniak_by_Gage_Skidmore.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0",
+      "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used.",
+      "adaptationLicense": "CC BY-SA 3.0",
+      "publicationRightsPending": false,
+      "images": [
+        "/types/9s/steve-wozniak.webp",
+        "/types/9s/s-steve-wozniak.webp"
+      ]
     }
   ]
 }

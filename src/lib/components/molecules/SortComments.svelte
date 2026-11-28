@@ -1,6 +1,6 @@
 <!-- src/lib/components/molecules/SortComments.svelte -->
 <script lang="ts">
-	import { fly, scale } from 'svelte/transition';
+	import { fly } from 'svelte/transition';
 	import { cubicOut } from 'svelte/easing';
 	import { prefersReducedMotion } from 'svelte/motion';
 	import SlidersIcon from '$lib/components/icons/slidersIcon.svelte';
@@ -11,13 +11,12 @@
 
 	interface Props {
 		data: QuestionPageData;
-		size?: 'large' | 'medium' | 'small';
 		value?: SortOrder;
 		types?: string[];
 		onfilterChange?: (filters: { sort: SortOrder; types: string[] }) => void;
 	}
 
-	let { data, size = 'large', value = 'ranked', types, onfilterChange }: Props = $props();
+	let { data, value = 'ranked', types, onfilterChange }: Props = $props();
 
 	// State variables
 	let reduceMotion = $derived(prefersReducedMotion.current);
@@ -70,21 +69,23 @@
 	let selected = $state<EnneagramTypeOption[]>([...typeOptions]);
 	let sortBy = $state<SortOrder>('ranked');
 
-	// Derived state for filter status
-	let hasActiveFilters = $derived(
-		(types?.length ?? typeOptions.length) !== typeOptions.length || value !== 'ranked'
-	);
-	let currentSortLabel = $derived(
-		value === 'ranked'
-			? data.commentRankingEnabled
-				? 'Ranked'
-				: 'Default'
-			: value === 'likes'
-				? 'Likes'
-				: value === 'newest'
-					? 'Newest'
-					: 'Oldest'
-	);
+	// What the button says is on, so a filtered list never looks like the whole
+	// list: "3 types · Newest". Empty when nothing is narrowed or re-sorted.
+	const sortLabels: Record<SortOrder, string> = {
+		ranked: '',
+		likes: 'Likes',
+		newest: 'Newest',
+		oldest: 'Oldest'
+	};
+	let activeSummary = $derived.by(() => {
+		const typeCount = types?.length ?? typeOptions.length;
+		return [
+			typeCount === typeOptions.length ? '' : `${typeCount} ${typeCount === 1 ? 'type' : 'types'}`,
+			sortLabels[value]
+		]
+			.filter(Boolean)
+			.join(' · ');
+	});
 
 	// Draft controls only commit when Apply is pressed. All work stays in memory.
 	function openFilters() {
@@ -104,7 +105,7 @@
 	// Check if user can sort (must have answered the question)
 	function canSort() {
 		if (!data?.flags?.userHasAnswered) {
-			notifications.info('You must answer the question before sorting comments', 3000);
+			notifications.info('Answer the question before filtering takes', 3000);
 			return false;
 		}
 		return true;
@@ -143,44 +144,20 @@
 <Button
 	type="button"
 	variant="ghost"
-	size={size === 'large' ? 'md' : 'sm'}
-	class={`filter-btn-atom ${size === 'large' ? 'filter-btn-atom--large' : 'filter-btn-atom--compact'}`}
+	size="md"
+	class="filter-btn-atom"
 	onclick={openFilters}
-	aria-label="Filter and sort comments"
-	title="Filter and sort comments"
+	title="Filter and sort takes"
 	icon={filterIcon}
 >
-	{currentSortLabel} · Filter
-	{#if hasActiveFilters}
-		{#if size === 'large'}
-			<span
-				class="filter-btn__badge"
-				in:scale={{ duration: reduceMotion ? 0 : 150, easing: cubicOut }}
-			>
-				{#if selected.length !== typeOptions.length}
-					{selected.length}
-				{:else}
-					<svg class="h-3 w-3" fill="none" viewBox="0 0 24 24" stroke="currentColor">
-						<path
-							stroke-linecap="round"
-							stroke-linejoin="round"
-							stroke-width="2.5"
-							d="M5 13l4 4L19 7"
-						/>
-					</svg>
-				{/if}
-			</span>
-		{:else}
-			<span
-				class="filter-btn__dot"
-				in:scale={{ duration: reduceMotion ? 0 : 150, easing: cubicOut }}
-			></span>
-		{/if}
+	Filter takes
+	{#if activeSummary}
+		<span class="filter-btn__state">{activeSummary}</span>
 	{/if}
 </Button>
 
 <!-- Filter Modal -->
-<Modal id="sorter" name="Filter and sort comments" maxWidth="420px">
+<Modal id="sorter" name="Filter and sort takes" maxWidth="420px">
 	<div
 		class="filter-modal"
 		in:fly={{ y: reduceMotion ? 0 : -20, duration: reduceMotion ? 0 : 300, easing: cubicOut }}
@@ -351,49 +328,37 @@
 		</div>
 
 		{#if !data?.flags?.userHasAnswered}
-			<p class="filter-modal__hint">Answer the question first to filter comments</p>
+			<p class="filter-modal__hint">Answer the question first to filter takes</p>
 		{/if}
 	</div>
 </Modal>
 
 <style lang="scss">
-	/* Thread controls stay quiet: lavender ghost, no mint (Cold Light rations mint). */
-	:global(.filter-btn-atom) {
-		position: relative;
-		border-color: color-mix(in srgb, var(--highlight) 28%, transparent);
-		background: transparent;
+	/* The one control over the take list, so it reads as a button at a glance:
+	   filled indigo-deep with a lavender edge, the same "on" grammar as the type
+	   chips. Still no mint (Cold Light rations it for the page's one action). */
+	:global(.btn.filter-btn-atom) {
+		min-height: 44px;
+		border-color: color-mix(in srgb, var(--highlight) 55%, transparent);
+		background: var(--accent-deep);
 		color: var(--highlight);
-	}
-
-	:global(.filter-btn-atom:hover:not(:disabled):not([aria-disabled='true'])) {
-		border-color: var(--highlight);
-		background: color-mix(in srgb, var(--highlight) 8%, transparent);
-		color: var(--highlight);
-	}
-
-	.filter-btn__badge {
-		display: flex;
-		align-items: center;
-		justify-content: center;
-		min-width: 1.375rem;
-		height: 1.375rem;
-		padding: 0 0.375rem;
-		border-radius: 9999px;
-		background: var(--highlight);
-		color: var(--bg);
-		font-size: var(--font-size-xs);
 		font-weight: 600;
+		white-space: nowrap;
 	}
 
-	.filter-btn__dot {
-		position: absolute;
-		top: -0.125rem;
-		right: -0.125rem;
-		width: 0.625rem;
-		height: 0.625rem;
-		border: 2px solid var(--bg);
-		border-radius: 9999px;
-		background: var(--highlight);
+	:global(.btn.filter-btn-atom:hover:not(:disabled):not([aria-disabled='true'])) {
+		border-color: var(--highlight);
+		background: color-mix(in srgb, var(--highlight) 16%, var(--accent-deep));
+		color: var(--highlight);
+	}
+
+	/* What is currently narrowed or re-sorted, e.g. "3 types · Newest". */
+	.filter-btn__state {
+		margin-left: 0.5rem;
+		padding-left: 0.625rem;
+		border-left: 1px solid color-mix(in srgb, var(--highlight) 40%, transparent);
+		color: var(--text);
+		font-weight: 500;
 	}
 
 	.filter-modal {

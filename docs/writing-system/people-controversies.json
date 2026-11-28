@@ -307,5 +307,13 @@
 			"status": "required",
 			"mustMention": ["workplace", "investigat"]
 		}
+	],
+	"jensen-huang": [
+		{
+			"id": "2026-infidelity-resignation",
+			"label": "November 2026 infidelity admission, resignation and reinstatement (espionage suspicion alleged, no charges)",
+			"status": "required",
+			"mustMention": ["unfaithful", "resign", "reinstat"]
+		}
 	]
 }

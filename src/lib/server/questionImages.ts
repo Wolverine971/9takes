@@ -1,5 +1,5 @@
 // src/lib/server/questionImages.ts
-import { v4 as uuidv4 } from 'uuid';
+import { randomUUID } from 'node:crypto';
 import sharp from 'sharp';
 import {
 	QUESTION_SOCIAL_CARD_VARIANT,
@@ -57,7 +57,7 @@ export const parseImageDataUrl = (dataUrl: string): ParsedImageDataUrl => {
 export const buildQuestionImagePath = ({
 	questionUrl,
 	extension,
-	imageId = uuidv4()
+	imageId = randomUUID()
 }: {
 	questionUrl: string;
 	extension: string;
