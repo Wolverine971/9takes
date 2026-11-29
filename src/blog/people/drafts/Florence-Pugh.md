@@ -6,12 +6,12 @@ description: >-
   Greta Gerwig said Florence Pugh can't be knocked down. Her own stories show
   another habit: the thrill first, the cost later. Why she's a Type 7, not an 8.
 author: DJ Wayne
-date: '2026-10-04'
+date: '2026-11-29'
 loc: 'https://9takes.com/personality-analysis/florence-pugh'
-lastmod: '2026-10-04'
+lastmod: '2026-11-29'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '7'
 type:
   - movieStar

@@ -1,6 +1,6 @@
 # Link Opportunities
 
-_Generated: 2026-11-28 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
+_Generated: 2026-11-29 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
 _Search data: GSC 2026-08-10 → 2026-11-08. 71 candidate links found (+120 weaker ones offered only for gate debt); 388 suppressed in `docs/crosslinks/skipped.json`._
 
 Each row is a sentence in a live post that already talks about another page without linking to it.
@@ -28,14 +28,14 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 | 1.72 | `/community/societal-ticking-time-bombs` (L360) | `/enneagram-corner/enneagram-and-adhd-which-types-struggle-most` | "ADHD" | And look what's happening with ADHD. Diagnoses among US children rose sharply -- [from 6.1% in 1997 to 10.2% in 2016](https://pmc.ncbi.nlm.… |
 | 1.57 | `/enneagram-corner/mental-health/enneagram-parenting-mental-health` (L358) | `/enneagram-corner/enneagram-and-adhd-which-types-struggle-most` | "ADHD" | - Signs of ADHD that interfere with functioning |
 | 1.56 | `/enneagram-corner/enneagram-dating-guide-for-men` (L72) | `/enneagram-corner/why-dating-apps-are-harder-for-certain-personality-types` | "apps" | > **Dating mostly on apps?** This guide's companion is built for that. The [Online Dating Companion Guide](/enneagram-corner/enneagram-onli… |
-| 1.51 | `/enneagram-corner/astrology-and-the-enneagram` (L91) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "next thing" | …ou're a [Type 7](/enneagram-corner/enneagram-type-7). If freedom means nobody tells you what to do, look at [Type 8](/enneagram-corner/enn… |
 | 1.47 | `/enneagram-corner/mental-health/enneagram-anxiety-complete-guide` (L160) | `/enneagram-corner/enneagram-and-mental-illness` | "disorder" | …for meaning in them) has the strongest association with anxiety across multiple disorder categories (Aldao et al., 2010). Neuroimaging res… |
 | 1.47 | `/enneagram-corner/which-enneagram-type-is-most-likely-to-be-a-narcissist` (L401) | `/enneagram-corner/mental-health/enneagram-science-mental-health` | "Hook" | - Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). [The Enneagram: A systematic review of the literature a… |
+| 1.47 | `/enneagram-corner/astrology-and-the-enneagram` (L91) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "next thing" | …ou're a [Type 7](/enneagram-corner/enneagram-type-7). If freedom means nobody tells you what to do, look at [Type 8](/enneagram-corner/enn… |
 | 1.24 | `/how-to-guides/using-the-enneagram-for-self-development` (L105) | `/enneagram-corner/mental-health/enneagram-science-mental-health` | "Hook" | Enneagram researcher Joshua Hook, Ph.D. (University of North Texas) describes two levels of growth. The first: meeting your type's core nee… |
-| 1.22 | `/enneagram-corner/enneagram-leadership` (L337) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "next thing" | **The Fix:** Enforce a "one thing complete before next thing starts" rule. |
+| 1.19 | `/enneagram-corner/enneagram-leadership` (L337) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "next thing" | **The Fix:** Enforce a "one thing complete before next thing starts" rule. |
 | 1.12 | `/enneagram-corner/enneagram-workplace-team-building` (L93) | `/enneagram-corner/enneagram-team-dynamics` | "Team Dynamics" | **How They Sabotage Team Dynamics** |
 | 1.11 | `/enneagram-corner/neurodiversity-vs-personality` (L260) | `/enneagram-corner/mental-health/enneagram-science-mental-health` | "Hook" | …="_blank" rel="noopener">2021 systematic review of 104 independent samples</a> (Hook et al., <em>Journal of Clinical Psychology</em>) foun… |
-| 1.11 | `/how-to-guides/how-to-psychoanalyze-people` (L535) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "options open" | - **Coping:** Reframing negatives, keeping options open, escaping constraints |
+| 1.08 | `/how-to-guides/how-to-psychoanalyze-people` (L535) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "options open" | - **Coping:** Reframing negatives, keeping options open, escaping constraints |
 | 1.07 | `/enneagram-corner/enneagram-type-7` (L247) | `/enneagram-corner/enneagram-instinctual-subtypes` | "Self-Preservation" | **Self-Preservation Sevens** build networks of options and resources. You're the practical adventurer who makes sure you always have enough… |
 | 1.06 | `/enneagram-corner/enneagram-type-1` (L329) | `/enneagram-corner/enneagram-instinctual-subtypes` | "self-preservation" | **The self-preservation One (Worry):** The true perfectionist. Anger runs most repressed here, converted into anxiety, foresight, and relen… |
 | 1.06 | `/enneagram-corner/how-each-enneagram-flexes` (L40) | `/enneagram-corner/enneagram-instinctual-subtypes` | "instinctual subtype" | > **Quick disclaimer:** "Flexing" looks different depending on health level, instinctual subtype (self-pres/social/one-to-one), culture, an… |
@@ -77,11 +77,12 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-5 unlinked mentions found; top 5 after caps.
+6 unlinked mentions found; top 6 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
 | `/personality-analysis/hunter-biden` (0, 14) | `src/blog/people/drafts/Andrew-Callaghan.md` (L283) | "Hunter Biden" | In July 2025, Channel 5 posted a three-hour interview with Hunter Biden that made national news. Biden tore into George Clooney and the Dem… |
+| `/personality-analysis/steve-wozniak` (0, 0) | `src/blog/people/drafts/Steve-Jobs.md` (L150) | "Steve Wozniak" | Steve Wozniak put it differently: "His reality distortion is when he has an illogical vision for the future, such as telling me that I coul… |
 | `/personality-analysis/kate-middleton` (0, 0) | `src/blog/people/drafts/Keira-Knightley.md` (L224) | "Kate Middleton" | She opened a second front in 2018 with "The Weaker Sex," an essay about her daughter's 2015 birth, published in the collection <em>Feminist… |
 | `/personality-analysis/amanda-seyfried` (0, 0) | `src/blog/people/drafts/Sydney-Sweeney.md` (L383) | "Amanda Seyfried" | Her public response was characteristically contained. She tagged Amanda Seyfried on Instagram: "So happy everyone has been enjoying it." No… |
 | `/personality-analysis/kate-middleton` (0, 0) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |

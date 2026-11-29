@@ -6,12 +6,12 @@ description: >-
   Steve Wozniak said no to Apple, shrugged off the Breakout money and took leave
   in 1981 rather than ask for it. Why the Apple co-founder is a Type 9, not a 7.
 author: DJ Wayne
-date: '2026-11-24'
+date: '2026-11-29'
 loc: 'https://9takes.com/personality-analysis/steve-wozniak'
-lastmod: '2026-11-24'
+lastmod: '2026-11-29'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '9'
 type:
   - techie

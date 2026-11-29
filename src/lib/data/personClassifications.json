@@ -1732,6 +1732,18 @@
 		"why": "Novelist of The Old Man and the Sea and A Farewell to Arms.",
 		"source": "agent-draft"
 	},
+	"florence-pugh": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1996,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"frank-lloyd-wright": {
 		"home": ["ideas", "design"],
 		"also": [],
@@ -5225,6 +5237,18 @@
 		"confidence": "high",
 		"why": "Cofounded Apple and led it through the iPhone.",
 		"source": "agent-draft"
+	},
+	"steve-wozniak": {
+		"home": ["tech", "engineers"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1950,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
 	},
 	"steven-bartlett": {
 		"home": ["media", "podcasters"],

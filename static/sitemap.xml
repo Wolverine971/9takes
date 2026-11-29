@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://9takes.com/blog</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/book-session</loc>
@@ -950,7 +950,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/aaron-pierre</loc>
@@ -1507,7 +1507,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/authors-thinkers</loc>
@@ -1535,7 +1535,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/film-tv</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/hosts-media</loc>
@@ -1563,11 +1563,11 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/tech-business</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/technology</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/cathie-wood</loc>
@@ -1987,6 +1987,13 @@
     <lastmod>2026-05-19</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/8s/Ernest-Hemingway.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://9takes.com/personality-analysis/florence-pugh</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/7s/Florence-Pugh.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -3950,6 +3957,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://9takes.com/personality-analysis/steve-wozniak</loc>
+    <lastmod>2026-11-29</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/9s/steve-wozniak.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://9takes.com/personality-analysis/steven-bartlett</loc>
     <lastmod>2026-05-11</lastmod>
     <image:image>
@@ -4227,7 +4241,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/7</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/8</loc>
@@ -4235,7 +4249,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/9</loc>
-    <lastmod>2026-11-28</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/victoria-justice</loc>
@@ -4865,6 +4879,10 @@
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
+    <loc>https://9takes.com/questions/what-s-your-move-when-a-friend-leaves-you-on</loc>
+    <lastmod>2026-11-29</lastmod>
+  </url>
+  <url>
     <loc>https://9takes.com/questions/what-was-your-dream-job-as-a-child</loc>
     <lastmod>2025-02-27</lastmod>
   </url>
@@ -4911,6 +4929,10 @@
   <url>
     <loc>https://9takes.com/questions/where-do-you-get-off</loc>
     <lastmod>2024-05-05</lastmod>
+  </url>
+  <url>
+    <loc>https://9takes.com/questions/which-apology-have-you-received-that-sounded-fine-on-paper</loc>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/questions/who-do-you-look-up-to-and-why</loc>

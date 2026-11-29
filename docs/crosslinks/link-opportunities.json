@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-11-28",
+	"generatedAt": "2026-11-29",
 	"gsc": {
 		"runDate": "2026-11-10",
 		"window": {
@@ -17,7 +17,7 @@
 		"gateDebt": 0,
 		"topBlog": 37,
 		"peopleBridge": 14,
-		"peopleToPeople": 5,
+		"peopleToPeople": 6,
 		"skipped": 388
 	},
 	"gateDebt": [],
@@ -374,33 +374,6 @@
 			"excerpt": "> **Dating mostly on apps?** This guide's companion is built for that. The [Online Dating Companion Guide](/enneagram-corner/enneagram-online-dating-guide) covers profiles, photos, opening messages, and the first five mi…"
 		},
 		{
-			"id": "/enneagram-corner/astrology-and-the-enneagram -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-			"score": 1.51,
-			"target": {
-				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-				"title": "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)",
-				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 170,
-				"clicks": 1,
-				"position": 19.6,
-				"inbound": 17
-			},
-			"source": {
-				"url": "/enneagram-corner/astrology-and-the-enneagram",
-				"file": "src/blog/enneagram/astrology-and-the-enneagram.md",
-				"section": "enneagram-corner",
-				"impressions": 12004,
-				"outCount": 16
-			},
-			"line": 91,
-			"anchor": "next thing",
-			"phrase": "next thing",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "…ou're a [Type 7](/enneagram-corner/enneagram-type-7). If freedom means nobody tells you what to do, look at [Type 8](/enneagram-corner/enneagram-type-8). The tell: 7s run toward the next thing. 8s refuse to be held back."
-		},
-		{
 			"id": "/enneagram-corner/mental-health/enneagram-anxiety-complete-guide -> /enneagram-corner/enneagram-and-mental-illness",
 			"score": 1.47,
 			"target": {
@@ -455,6 +428,33 @@
 			"excerpt": "- Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). [The Enneagram: A systematic review of the literature and directions for future research](https://doi.org/10.1002/jclp.23097). _Journal …"
 		},
 		{
+			"id": "/enneagram-corner/astrology-and-the-enneagram -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
+			"score": 1.47,
+			"target": {
+				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
+				"title": "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 170,
+				"clicks": 1,
+				"position": 19.6,
+				"inbound": 18
+			},
+			"source": {
+				"url": "/enneagram-corner/astrology-and-the-enneagram",
+				"file": "src/blog/enneagram/astrology-and-the-enneagram.md",
+				"section": "enneagram-corner",
+				"impressions": 12004,
+				"outCount": 16
+			},
+			"line": 91,
+			"anchor": "next thing",
+			"phrase": "next thing",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "…ou're a [Type 7](/enneagram-corner/enneagram-type-7). If freedom means nobody tells you what to do, look at [Type 8](/enneagram-corner/enneagram-type-8). The tell: 7s run toward the next thing. 8s refuse to be held back."
+		},
+		{
 			"id": "/how-to-guides/using-the-enneagram-for-self-development -> /enneagram-corner/mental-health/enneagram-science-mental-health",
 			"score": 1.24,
 			"target": {
@@ -483,7 +483,7 @@
 		},
 		{
 			"id": "/enneagram-corner/enneagram-leadership -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-			"score": 1.22,
+			"score": 1.19,
 			"target": {
 				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
 				"title": "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)",
@@ -492,7 +492,7 @@
 				"impressions": 170,
 				"clicks": 1,
 				"position": 19.6,
-				"inbound": 17
+				"inbound": 18
 			},
 			"source": {
 				"url": "/enneagram-corner/enneagram-leadership",
@@ -564,7 +564,7 @@
 		},
 		{
 			"id": "/how-to-guides/how-to-psychoanalyze-people -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-			"score": 1.11,
+			"score": 1.08,
 			"target": {
 				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
 				"title": "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)",
@@ -573,7 +573,7 @@
 				"impressions": 170,
 				"clicks": 1,
 				"position": 19.6,
-				"inbound": 17
+				"inbound": 18
 			},
 			"source": {
 				"url": "/how-to-guides/how-to-psychoanalyze-people",
@@ -1420,6 +1420,25 @@
 			"line": 283,
 			"anchor": "Hunter Biden",
 			"excerpt": "In July 2025, Channel 5 posted a three-hour interview with Hunter Biden that made national news. Biden tore into George Clooney and the Democrats who pushed his father out, and repeated a claim, which he credited to the writer Michael Wolff, that Jeffrey Epstein introduced Melania to Donald Trump.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/steve-jobs -> /personality-analysis/steve-wozniak",
+			"source": {
+				"url": "/personality-analysis/steve-jobs",
+				"file": "src/blog/people/drafts/Steve-Jobs.md",
+				"outCount": 5
+			},
+			"target": {
+				"url": "/personality-analysis/steve-wozniak",
+				"name": "Steve Wozniak",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 150,
+			"anchor": "Steve Wozniak",
+			"excerpt": "Steve Wozniak put it differently: \"His reality distortion is when he has an illogical vision for the future, such as telling me that I could design the Breakout game in only a few days. You realize it can't be true, but he somehow makes it true.\"",
 			"typeClaim": null
 		},
 		{
