@@ -13,6 +13,15 @@ Agent-directed work orders. One file per unit of work. A tasker is written so th
 - `enneagram-and-mental-illness` (287 clicks) is frozen: it may absorb other pages, never be absorbed, retitled, or reslugged.
 - Other agents and DJ edit this repo in parallel. Never `git stash`, never bulk-reset, never a wide operation that could clobber uncommitted work.
 
+## New workstream: Codex batch work (2026-11-28)
+
+Two large, mostly mechanical jobs written for Codex to run on DJ's spare ChatGPT usage. Both run in the main local checkout, both leave their changes uncommitted, and neither touches the database.
+
+| ID       | Tasker                                                                | What it is                                                                                                                                                                                                                                  | Status                                           |
+| -------- | --------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | ------------------------------------------------ |
+| **T-46** | [Legacy people pages, quote audit](T-46-legacy-people-quote-audit.md) | Report only. Check every quoted string on the 443 published people pages that predate the v3 pipeline against a saved primary source. Wave 1 is the top 100 by search clicks (1,913 of 2,371 clicks). Reports land in a git-ignored folder. | Ready for execution                              |
+| **T-47** | [Blog hero image backlog](T-47-blog-hero-image-backlog.md)            | 78 blog heroes still queued from the November 4 review, plus one post with no hero. Codex reads each article and writes the finished prompt; a tint preview pack lets DJ decide whether article heroes take the indigo tint.                | Phases A and D ready; B waits on DJ's image mode |
+
 ## New workstream: Actionable Vercel errors (2026-10-08)
 
 Grouped follow-ups from the past-day production audit. Scraper blocks, expected invalid credentials and probes remain protected failures; they are not remediation targets.

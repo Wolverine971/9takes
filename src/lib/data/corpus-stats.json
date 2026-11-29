@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-29T00:30:03.325Z",
+  "generated_at": "2026-11-29T02:30:47.408Z",
   "totals": {
     "published": 472,
     "unpublished_drafts": 107
@@ -1026,7 +1026,7 @@
   "pipeline": {
     "in_draft": 107,
     "draft_min_content_chars": 2000,
-    "published_last_30_days": 10,
+    "published_last_30_days": 9,
     "published_last_90_days": 29,
     "avg_new_per_month": 9.7
   },

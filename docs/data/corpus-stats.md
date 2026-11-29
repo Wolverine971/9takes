@@ -2,7 +2,7 @@
 
 # 9takes Corpus Stats
 
-_Generated: 2026-11-29T00:30:03.325Z_
+_Generated: 2026-11-29T02:30:47.408Z_
 
 Verifiable numbers from the `blogs_famous_people` database. Blog writers and LLM-citation-optimized content MUST pull from this file — no hand-waved statistics, no fabricated percentages.
 
@@ -300,7 +300,7 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 ## Pipeline
 
 - **Unpublished drafts (2000+ characters):** 107
-- **Published in the last 30 days:** 10
+- **Published in the last 30 days:** 9
 - **Published in the last 90 days:** 29
 - **Average new profiles per month (trailing 90d):** 9.7
 
@@ -340,7 +340,7 @@ Posts never hand-type corpus numbers. Write `{{corpus.<path>}}` and the build sw
 | `{{corpus.total}}` | 472 |
 | `{{corpus.drafts}}` | 107 |
 | `{{corpus.per-month}}` | 9.7 |
-| `{{corpus.published-30}}` | 10 |
+| `{{corpus.published-30}}` | 9 |
 | `{{corpus.published-90}}` | 29 |
 | `{{corpus.updated-90}}` | 28 |
 | `{{corpus.updated-90-share}}` | 5.9% |

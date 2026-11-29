@@ -1,0 +1,222 @@
+{
+  "date": "2026-11-28",
+  "status": "prepared_for_review",
+  "published": false,
+  "installedInStaticTypes": false,
+  "workflow": {
+    "imageGenerationUsed": false,
+    "generatedAlphaUsed": false,
+    "originalPhotographedRgbRetained": true,
+    "method": "Real sourced photographs, non-generative local masks and deterministic image processing"
+  },
+  "template": {
+    "path": "scripts/assets/face-line-template.png",
+    "sha256": "74b6538bbdbf61cb61ce29a7c8e7a97041108f7fdc20851291c1cd388da09344",
+    "unchanged": true,
+    "eyeLineY": 490,
+    "centerX": 540
+  },
+  "portraits": [
+    {
+      "slug": "andrew-scott",
+      "name": "Andrew Scott",
+      "type": 4,
+      "color": "#a855f7",
+      "blog": "src/blog/people/drafts/Andrew-Scott.md",
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Andrew_Scott_at_Berlinale_2025-1.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Andrew_Scott_at_Berlinale_2025-1.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-28-scott-ellison/andrew-scott-original.jpg",
+        "sha256": "a6e7e6f28901b299fd5f0d5470353b97e8a0418d4bf824edad65337de5f123c7",
+        "width": 2932,
+        "height": 3148,
+        "credit": "Elena Ternovaja",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "publicationRightsPending": false,
+        "photographicEvidence": "Photographer-uploaded 18 February 2025 Berlinale event photograph, with source attribution and camera metadata on Wikimedia Commons.",
+        "modifications": "Background removed with non-generative Apple Vision alpha mask. Original RGB preserved before eye leveling, crop, grayscale, tonal adjustment, resizing, edge refinement, and unchanged purple template overlay."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28-scott-ellison/masters/andrew-scott.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "279654704a888c43ca7d2afc38acbca9408783f66903228449a11cce4ac87620"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28-scott-ellison/types/4s/andrew-scott.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "19dac4940bf51dd52ce11e857824e14b281ac343ba893a798dae5c1cd3a03b28",
+          "bytes": 83300
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28-scott-ellison/types/4s/s-andrew-scott.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "25b42b50024d54f73ab83b6b0fa59708065eed98bd808ff6f2550c71e800f3bc",
+          "bytes": 21224
+        }
+      },
+      "segmentation": {
+        "method": "Local Apple Vision non-generative foreground segmentation; alpha applied to original photographed RGB",
+        "sourceRgbPreserved": true,
+        "workingMatchesDownloadedSource": true,
+        "cutoutMatchesOriginalRgb": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -0.04356329023267703
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-28-scott-ellison/andrew-scott-composition-cutout.png",
+        "height": 1167,
+        "faceWidth": 430,
+        "anchorX": 1309.9193051755428,
+        "anchorY": 1023.6475849598854,
+        "erode": 2,
+        "contrast": 1.04,
+        "brightness": 1,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": -40
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 4,
+          "slug": "andrew-scott",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28-scott-ellison/types/4s/andrew-scott.webp",
+            "bytes": 83300,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28-scott-ellison/types/4s/s-andrew-scott.webp",
+            "bytes": 21224,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=4&portraitSlug=andrew-scott#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "reviewedOnLightAndDark": true
+      }
+    },
+    {
+      "slug": "caroline-ellison",
+      "name": "Caroline Ellison",
+      "type": 9,
+      "color": "#34d399",
+      "blog": "src/blog/people/drafts/Caroline-Ellison.md",
+      "source": {
+        "page": "https://www.seudinheiro.com/2022/criptomoedas/ex-ceo-da-alameda-admite-fraude-e-diz-que-ela-e-sbf-sabiam-sobre-o-uso-de-recursos-de-clientes-da-ftx-em-operacoes-arriscadas-julw/",
+        "imageUrl": "https://www.seudinheiro.com/uploads/2022/12/caroline-ellison-alameda-research.jpeg",
+        "localOriginal": "output/portrait-sources/2026-11-28-scott-ellison/caroline-ellison-original.jpeg",
+        "sha256": "e2410028972a7d20a5a3bdba51bab8742f525be1bb867d8ebac56ec444450e9f",
+        "width": 891,
+        "height": 665,
+        "credit": "Photographer unidentified; republished by Seu Dinheiro, credited there as Reprodução/YouTube",
+        "license": "Publication permission unverified",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "photographicEvidence": "Published and identified as Caroline Ellison in the 26 December 2022 Seu Dinheiro article; same employee headshot is described in Fortune’s 2023 profile. No generative editing used in this preparation.",
+        "modifications": "Background removed with non-generative Apple Vision alpha mask. Original RGB preserved before eye leveling, crop, grayscale, tonal adjustment, resizing, edge refinement, and unchanged purple template overlay."
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-28-scott-ellison/masters/caroline-ellison.png",
+        "width": 1080,
+        "height": 1080,
+        "sha256": "ed974a86c55d8f2e6fc7a05ffb9833da7dc8d31498fd564da0cdee0a188302f3"
+      },
+      "assets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28-scott-ellison/types/9s/caroline-ellison.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "4186c4d4cf2cd0211c31135efe737e50091d0e4291440ce8c4359f952ed47236",
+          "bytes": 50936
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28-scott-ellison/types/9s/s-caroline-ellison.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "66943441201e5d636d67d8b4020695ed670cc5068b1fd0e1d72765aa99650184",
+          "bytes": 16550
+        }
+      },
+      "segmentation": {
+        "method": "Local Apple Vision non-generative foreground segmentation; alpha applied to original photographed RGB",
+        "sourceRgbPreserved": true,
+        "workingMatchesDownloadedSource": true,
+        "cutoutMatchesOriginalRgb": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 5.947049238626436
+      },
+      "composition": {
+        "input": "output/portrait-processed/2026-11-28-scott-ellison/caroline-ellison-composition-cutout.png",
+        "height": 1001,
+        "faceWidth": 490,
+        "anchorX": 434.7902426123619,
+        "anchorY": 261.7457692972699,
+        "erode": 2,
+        "contrast": 1.04,
+        "brightness": 1.08,
+        "targetX": 540,
+        "targetY": 490,
+        "offsetX": -10
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 9,
+          "slug": "caroline-ellison",
+          "full": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28-scott-ellison/types/9s/caroline-ellison.webp",
+            "bytes": 50936,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-28-scott-ellison/types/9s/s-caroline-ellison.webp",
+            "bytes": 16550,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=9&portraitSlug=caroline-ellison#portrait-preflight"
+        },
+        "opaqueTemplatePixelsPreserved": 22457,
+        "reviewedOnLightAndDark": true
+      }
+    }
+  ],
+  "alignmentRevision": {
+    "requestedChange": "Shift both photographed subjects slightly right beneath the fixed purple template",
+    "canvasWidth": 1080,
+    "shiftRightPixels": {
+      "andrew-scott": 45,
+      "caroline-ellison": 35
+    },
+    "templateMoved": false,
+    "scaleChanged": false,
+    "sourcePhotographsChanged": false
+  }
+}

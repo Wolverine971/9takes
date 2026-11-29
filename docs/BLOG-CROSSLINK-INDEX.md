@@ -1,4 +1,3 @@
-<!-- docs/BLOG-CROSSLINK-INDEX.md -->
 # Blog Cross-Link Index
 
 _Generated: 2026-11-28 by `pnpm gen:crosslinks` (scripts/generate-crosslink-report.js)_
@@ -75,7 +74,7 @@ relative to demand. These are where an internal link is most likely to move a ra
 | `/enneagram-corner/enneagram-vs-personality-frameworks-comparison` | 2,034 | 3 | 8.5 | 15 | 6 |
 | `/enneagram-corner/mental-health/enneagram-science-mental-health` | 2,496 | 5 | 9.2 | 19 | 6 |
 | `/enneagram-corner/how-to-apologize-like-a-pro` | 1,213 | 23 | 7.3 | 11 | 6 |
-| `/enneagram-corner/enneagram-instinctual-subtypes` | 13,556 | 75 | 10.7 | 170 | 16 |
+| `/enneagram-corner/enneagram-instinctual-subtypes` | 13,556 | 75 | 10.7 | 169 | 16 |
 | `/enneagram-corner/why-you-cant-stop-overthinking-enneagram` | 1,039 | 7 | 7.0 | 17 | 23 |
 
 ## Dead ends with traffic
@@ -106,7 +105,7 @@ nearly every person, but those are not contextual links).
 |---|---|---|---|---|---|
 | [Sky Bri](/personality-analysis/sky-bri) | 33,046 | 228 | 12.1 | 0 | 2 |
 | [Ashby](/personality-analysis/ashby) | 15,180 | 81 | 8.8 | 1 | 0 |
-| [IShowSpeed](/personality-analysis/ishowspeed) | 12,761 | 29 | 7.1 | 0 | 3 |
+| [Ishowspeed](/personality-analysis/ishowspeed) | 12,761 | 29 | 7.1 | 0 | 3 |
 | [Jordi Hays](/personality-analysis/jordi-hays) | 8,794 | 151 | 6.0 | 3 | 1 |
 | [Shawn Ryan](/personality-analysis/shawn-ryan) | 8,576 | 83 | 9.6 | 2 | 1 |
 | [Zendaya](/personality-analysis/zendaya) | 5,779 | 22 | 9.3 | 2 | 10 |
@@ -171,14 +170,14 @@ Unlinked mentions on other people pages are queued in `link-opportunities.md` §
 | In | Out | Impressions | Page |
 |---|---|---|---|
 | 214 | 17 | 1,870 | `/enneagram-corner/enneagram-types-in-stress` |
-| 195 | 41 | 7,552 | `/enneagram-corner/enneagram-wings-complete-guide` |
-| 170 | 16 | 13,556 | `/enneagram-corner/enneagram-instinctual-subtypes` |
+| 194 | 41 | 7,552 | `/enneagram-corner/enneagram-wings-complete-guide` |
+| 169 | 16 | 13,556 | `/enneagram-corner/enneagram-instinctual-subtypes` |
 | 162 | 15 | 2,678 | `/enneagram-corner/enneagram-type-3` |
 | 148 | 28 | 1,531 | `/enneagram-corner/enneagram-type-6` |
-| 141 | 13 | 422 | `/enneagram-corner/enneagram-type-7` |
+| 142 | 13 | 422 | `/enneagram-corner/enneagram-type-7` |
 | 138 | 16 | 2,356 | `/enneagram-corner/enneagram-type-4` |
-| 134 | 18 | 2,547 | `/enneagram-corner/enneagram-type-9` |
-| 130 | 14 | 1,895 | `/enneagram-corner/enneagram-type-5` |
+| 133 | 18 | 2,547 | `/enneagram-corner/enneagram-type-9` |
+| 129 | 14 | 1,895 | `/enneagram-corner/enneagram-type-5` |
 | 123 | 15 | 883 | `/enneagram-corner/enneagram-type-8` |
 | 110 | 13 | 365 | `/enneagram-corner/enneagram-type-1` |
 | 106 | 17 | 951 | `/enneagram-corner/enneagram-type-2` |
@@ -270,11 +269,11 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 
 | Impr. | Pos. | In (blog/people) | Out (blog/people) | Title | Page |
 |---|---|---|---|---|---|
-| 13,556 | 10.7 | 170 (25/145) | 16 (16/0) | Enneagram Instinctual Subtypes: Why You Don't Fully Match Your Type | `/enneagram-corner/enneagram-instinctual-subtypes` |
+| 13,556 | 10.7 | 169 (25/144) | 16 (16/0) | Enneagram Instinctual Subtypes: Why You Don't Fully Match Your Type | `/enneagram-corner/enneagram-instinctual-subtypes` |
 | 12,500 | 8.7 | 26 (23/3) | 22 (22/0) | The Enneagram and Mental Illness: Understand Each Type's Predispositi… | `/enneagram-corner/enneagram-and-mental-illness` |
 | 12,004 | 6.9 | 9 (9/0) | 16 (16/0) | What Enneagram Type Is Your Zodiac Sign? The Complete Correlation Cha… | `/enneagram-corner/astrology-and-the-enneagram` |
 | 10,468 | 11.5 | 21 (21/0) | 8 (8/0) | The Complete Enneagram Compatibility Matrix: All 45 Type Pairings Dec… | `/enneagram-corner/enneagram-compatibility-matrix` |
-| 7,552 | 8.7 | 195 (15/180) | 41 (7/34) | Enneagram Wings: Compare All 18 Combinations and Find Your Pattern | `/enneagram-corner/enneagram-wings-complete-guide` |
+| 7,552 | 8.7 | 194 (15/179) | 41 (7/34) | Enneagram Wings: Compare All 18 Combinations and Find Your Pattern | `/enneagram-corner/enneagram-wings-complete-guide` |
 | 6,647 | 9.3 | 20 (20/0) | 19 (19/0) | Toxic Traits of Each Enneagram Type (and Which One Is the Worst) | `/enneagram-corner/toxic-traits-of-each-enneagram-type` |
 | 5,699 | 7.2 | 26 (14/12) | 3 (3/0) | Depression Patterns by Enneagram Type | `/enneagram-corner/depression-patterns-by-enneagram-type` |
 | 5,324 | 7.7 | 5 (5/0) | 9 (9/0) | How Common Is Each Enneagram Type? (Rarest to Most Common, and Why th… | `/enneagram-corner/how-common-is-each-enneagram-type` |
@@ -289,14 +288,14 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | 2,848 | 10.6 | 7 (7/0) | 4 (4/0) | Best Free Enneagram Tests (2026): An Honest Comparison | `/enneagram-corner/enneagram-test-comparison-2026` |
 | 2,678 | 27.0 | 162 (55/107) | 15 (15/0) | Enneagram Type 3: Achiever - Success Becomes Identity | `/enneagram-corner/enneagram-type-3` |
 | 2,675 | 7.1 | 5 (5/0) | 13 (13/0) | Which Enneagram Type Is Most Likely to Be a Narcissist? (Every Type H… | `/enneagram-corner/which-enneagram-type-is-most-likely-to-be-a-narcissist` |
-| 2,547 | 33.0 | 134 (55/79) | 18 (18/0) | Enneagram Type 9: Peacemaker - Finding Your Voice | `/enneagram-corner/enneagram-type-9` |
+| 2,547 | 33.0 | 133 (55/78) | 18 (18/0) | Enneagram Type 9: Peacemaker - Finding Your Voice | `/enneagram-corner/enneagram-type-9` |
 | 2,507 | 8.5 | 4 (4/0) | 20 (20/0) | Your Enneagram Guide to Toxic Traits in a Relationship (and the Early… | `/enneagram-corner/toxic-traits-relationships-warning-signs` |
 | 2,496 | 9.2 | 19 (19/0) | 6 (6/0) | Is the Enneagram Scientifically Valid? What Research Says | `/enneagram-corner/mental-health/enneagram-science-mental-health` |
 | 2,356 | 38.7 | 138 (50/88) | 16 (16/0) | Enneagram Type 4: Individualist - The Missing Piece | `/enneagram-corner/enneagram-type-4` |
 | 2,257 | 31.3 | 63 (51/12) | 25 (25/0) | Relationship Communication Guide: The Enneagram Key | `/enneagram-corner/relationship-communication-guide` |
 | 2,066 | 12.6 | 9 (8/1) | 13 (13/0) | Enneagram Careers: Find the Working Conditions That Fit You | `/enneagram-corner/enneagram-types-and-career-choices` |
 | 2,034 | 8.5 | 15 (15/0) | 6 (6/0) | The Enneagram's Place in Personality Science: An Honest Audit | `/enneagram-corner/enneagram-vs-personality-frameworks-comparison` |
-| 1,895 | 11.8 | 130 (55/75) | 14 (14/0) | Enneagram Type 5: Observer - Inside the Fortress Mind | `/enneagram-corner/enneagram-type-5` |
+| 1,895 | 11.8 | 129 (55/74) | 14 (14/0) | Enneagram Type 5: Observer - Inside the Fortress Mind | `/enneagram-corner/enneagram-type-5` |
 | 1,892 | 8.1 | 12 (7/5) | 15 (15/0) | Enneagram and Addiction: Why Each Type Self-Medicates Differently | `/enneagram-corner/mental-health/enneagram-addiction-recovery-guide` |
 | 1,870 | 18.2 | 214 (72/142) | 17 (17/0) | Enneagram Types in Stress: Stress Points, Arrows, and the Loop Undern… | `/enneagram-corner/enneagram-types-in-stress` |
 | 1,560 | 11.1 | 30 (15/15) | 9 (9/0) | Why Type 6 Isn't the Only Anxious Type (Every Type's Hidden Anxiety P… | `/enneagram-corner/mental-health/enneagram-anxiety-complete-guide` |
@@ -331,7 +330,7 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | 478 | 6.6 | 7 (7/0) | 8 (8/0) | Dark Triad Celebrities and the Enneagram: What We Can Actually Say | `/pop-culture/dark-triad-meets-enneagram` |
 | 456 | 18.4 | 35 (35/0) | 10 (10/0) | Find Your Enneagram Type in 10 Minutes (4 Simple Steps) | `/enneagram-corner/beginners-guide-to-determining-your-enneagram-type` |
 | 430 | 14.9 | 3 (3/0) | 10 (7/3) | The Psychology of Jeffrey Epstein: Understanding the Dark Helper (Par… | `/pop-culture/epstein-psychology-part-1` |
-| 422 | 19.6 | 141 (53/88) | 13 (13/0) | Enneagram Type 7: Enthusiast - The Possibility Engine | `/enneagram-corner/enneagram-type-7` |
+| 422 | 19.6 | 142 (53/89) | 13 (13/0) | Enneagram Type 7: Enthusiast - The Possibility Engine | `/enneagram-corner/enneagram-type-7` |
 | 405 | 16.2 | 3 (3/0) | 10 (10/0) | How Each Enneagram Type Resists Therapy | `/enneagram-corner/mental-health/enneagram-therapy-resistance-guide` |
 | 400 | 8.5 | 12 (12/0) | 19 (19/0) | Enneagram Types on a First Date: What to Expect | `/enneagram-corner/enneagram-types-on-a-first-date` |
 | 395 | 10.8 | 27 (27/0) | 21 (21/0) | The Party Test: What Your Social Style Reveals About Your Type | `/enneagram-corner/enneagram-types-at-party` |
