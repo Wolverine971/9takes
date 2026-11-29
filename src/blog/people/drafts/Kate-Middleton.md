@@ -6,12 +6,12 @@ description: >-
   Kate Middleton's personality type is Enneagram 9. Her own words, from the 2007
   split to cancer, show a woman who keeps the peace and plays her own pain down.
 author: DJ Wayne
-date: '2026-11-25'
+date: '2026-11-28'
 loc: 'https://9takes.com/personality-analysis/kate-middleton'
-lastmod: '2026-11-25'
+lastmod: '2026-11-28'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '9'
 type:
   - politician

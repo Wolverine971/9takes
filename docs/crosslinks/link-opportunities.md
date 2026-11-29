@@ -77,9 +77,12 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-2 unlinked mentions found; top 2 after caps.
+5 unlinked mentions found; top 5 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
 | `/personality-analysis/hunter-biden` (0, 14) | `src/blog/people/drafts/Andrew-Callaghan.md` (L283) | "Hunter Biden" | In July 2025, Channel 5 posted a three-hour interview with Hunter Biden that made national news. Biden tore into George Clooney and the Dem… |
+| `/personality-analysis/kate-middleton` (0, 0) | `src/blog/people/drafts/Keira-Knightley.md` (L224) | "Kate Middleton" | She opened a second front in 2018 with "The Weaker Sex," an essay about her daughter's 2015 birth, published in the collection <em>Feminist… |
+| `/personality-analysis/amanda-seyfried` (0, 0) | `src/blog/people/drafts/Sydney-Sweeney.md` (L383) | "Amanda Seyfried" | Her public response was characteristically contained. She tagged Amanda Seyfried on Instagram: "So happy everyone has been enjoying it." No… |
+| `/personality-analysis/kate-middleton` (0, 0) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |
 | `/personality-analysis/geoffrey-hinton` (2, 0) | `src/blog/people/drafts/Sam-Altman.md` (L406) | "Geoffrey Hinton" | Geoffrey Hinton, Stuart Russell, Nobel economists Oliver Hart and Joseph Stiglitz, and dozens of other prominent figures [signed an open le… |

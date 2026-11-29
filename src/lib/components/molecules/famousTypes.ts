@@ -264,6 +264,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 	],
 	6: [
 		{ name: 'alexandria-ocasio-cortez', link: true, hasImage: true, lastmod: '2026-03-27', personaTitle: 'Congress\'s Vigilant Insurgent', contentGrade: 8.4, types: ['politician', 'campaign-politician'], field: 'politics' },
+		{ name: 'amanda-seyfried', link: true, hasImage: true, lastmod: '2026-11-28', personaTitle: 'The Homebody Who Keeps Choosing What Scares Her', contentGrade: 8.3, types: ['movieStar', 'screen-icon', 'celebrity'], field: 'screen' },
 		{ name: 'andrew-ross-sorkin', link: true, hasImage: true, lastmod: '2026-07-03', personaTitle: 'Wall Street\'s Loyal Skeptic', contentGrade: 8.5, types: ['author', 'creator', 'news-commentator', 'business-interpreter'], field: 'media' },
 		{ name: 'aubrey-plaza', link: true, hasImage: true, lastmod: '2026-02-17', personaTitle: 'Comedy\'s Deadpan Skeptic', contentGrade: 9, types: ['comedian', 'movieStar', 'tv-comedy-crossover', 'sketch-comic'], field: 'screen' },
 		{ name: 'ben-horowitz', link: true, hasImage: true, lastmod: '2026-04-25', personaTitle: 'Silicon Valley\'s Wartime Watchman', contentGrade: 9.1, types: ['techie', 'entrepreneur', 'author', 'business-operator'], field: 'tech' },
@@ -461,6 +462,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'ibai-llanos', link: true, hasImage: true, lastmod: '2026-08-15', personaTitle: 'Streaming\'s Tranquil Giant', contentGrade: 8.6, types: ['creator', 'streamer'], field: 'creators' },
 		{ name: 'jason-sudeikis', link: true, hasImage: true, lastmod: '2026-07-30', personaTitle: 'Comedy\'s Reluctant Peacekeeper', contentGrade: 8.5, types: ['comedian', 'movieStar', 'sketch-comic'], field: 'screen' },
 		{ name: 'jelly-roll', link: true, hasImage: true, lastmod: '2026-03-03', personaTitle: 'Nashville\'s Reluctant Giant', contentGrade: 8.8, types: ['musician', 'singer-songwriter'], field: 'music' },
+		{ name: 'kate-middleton', link: true, hasImage: true, lastmod: '2026-11-28', personaTitle: 'The Peacemaker Who Picked the Soggy Bonfire', contentGrade: 8.3, types: ['politician', 'royalty'], field: 'famous' },
 		{ name: 'keanu-reeves', link: true, hasImage: true, lastmod: '2026-04-10', personaTitle: 'Hollywood\'s Gentle Vanishing Act', contentGrade: 8.9, types: ['movieStar', 'screen-icon'], field: 'screen' },
 		{ name: 'keith-lee', link: true, hasImage: true, lastmod: '2026-06-25', personaTitle: 'The Quiet Killa', contentGrade: 8.6, types: ['creator', 'tiktoker', 'lifestyle-builder'], field: 'style' },
 		{ name: 'kylie-jenner', link: true, hasImage: true, lastmod: '2026-04-03', personaTitle: 'America\'s Most Visible Ghost', contentGrade: 9, types: ['celebrity', 'lifestyleInfluencer', 'celebrity-image', 'lifestyle-builder'], field: 'famous' },

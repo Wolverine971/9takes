@@ -262,6 +262,18 @@
 		"why": "Olympic figure skater and US national champion.",
 		"source": "agent-draft"
 	},
+	"amanda-seyfried": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1985,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"amber-heard": {
 		"home": ["screen", "actors"],
 		"also": [],
@@ -2955,6 +2967,18 @@
 		"confidence": "high",
 		"why": "Actress in Almost Famous and How to Lose a Guy in 10 Days.",
 		"source": "agent-draft"
+	},
+	"kate-middleton": {
+		"home": ["famous", "royals"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1982,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
 	},
 	"katy-perry": {
 		"home": ["music", "pop"],

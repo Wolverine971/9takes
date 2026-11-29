@@ -6,12 +6,12 @@ description: >-
   Amanda Seyfried calls herself "very controlling" and keeps choosing roles that
   terrify her. From her farm to Ann Lee, why she's an Enneagram 6, not a 7.
 author: DJ Wayne
-date: '2026-11-20'
+date: '2026-11-28'
 loc: 'https://9takes.com/personality-analysis/amanda-seyfried'
-lastmod: '2026-11-20'
+lastmod: '2026-11-28'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '6'
 type:
   - movieStar

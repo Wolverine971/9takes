@@ -17,7 +17,7 @@
 		"gateDebt": 0,
 		"topBlog": 37,
 		"peopleBridge": 14,
-		"peopleToPeople": 2,
+		"peopleToPeople": 5,
 		"skipped": 388
 	},
 	"gateDebt": [],
@@ -1420,6 +1420,63 @@
 			"line": 283,
 			"anchor": "Hunter Biden",
 			"excerpt": "In July 2025, Channel 5 posted a three-hour interview with Hunter Biden that made national news. Biden tore into George Clooney and the Democrats who pushed his father out, and repeated a claim, which he credited to the writer Michael Wolff, that Jeffrey Epstein introduced Melania to Donald Trump.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/keira-knightley -> /personality-analysis/kate-middleton",
+			"source": {
+				"url": "/personality-analysis/keira-knightley",
+				"file": "src/blog/people/drafts/Keira-Knightley.md",
+				"outCount": 6
+			},
+			"target": {
+				"url": "/personality-analysis/kate-middleton",
+				"name": "Kate Middleton",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 224,
+			"anchor": "Kate Middleton",
+			"excerpt": "She opened a second front in 2018 with \"The Weaker Sex,\" an essay about her daughter's 2015 birth, published in the collection <em>Feminists Don't Wear Pink (and Other Lies)</em>. Her daughter arrived the day before Princess Charlotte, and Knightley watched Kate Middleton stand outside the hospital \"seven hours later with her face made up and high heels on.\" Then she named the instruction hiding inside that image: \"Hide. Hide our pain, our bodies splitting, our breasts leaking, our hormones raging.\" The retouching battle and the essay are the same battle. Somebody keeps publishing a version of women's bodies that isn't true, and she keeps filing corrections.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/sydney-sweeney -> /personality-analysis/amanda-seyfried",
+			"source": {
+				"url": "/personality-analysis/sydney-sweeney",
+				"file": "src/blog/people/drafts/Sydney-Sweeney.md",
+				"outCount": 8
+			},
+			"target": {
+				"url": "/personality-analysis/amanda-seyfried",
+				"name": "Amanda Seyfried",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 383,
+			"anchor": "Amanda Seyfried",
+			"excerpt": "Her public response was characteristically contained. She tagged Amanda Seyfried on Instagram: \"So happy everyone has been enjoying it.\" No victory lap. No exhale. The biggest commercial validation of her career got the same measured composure as everything else.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/meghan-markle -> /personality-analysis/kate-middleton",
+			"source": {
+				"url": "/personality-analysis/meghan-markle",
+				"file": "src/blog/people/drafts/Meghan-Markle.md",
+				"outCount": 8
+			},
+			"target": {
+				"url": "/personality-analysis/kate-middleton",
+				"name": "Kate Middleton",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 223,
+			"anchor": "Kate Middleton",
+			"excerpt": "The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eating avocados. A 2021 [Bot Sentinel analysis of 114,000 tweets](https://botsentinel.com/reports/documents/duke-and-duchess-of-sussex/report-10-26-2021.pdf) identified 83 accounts as responsible for about 70 percent of the hateful content it studied and described their activity as coordinated. Meghan said the Palace did not defend her.",
 			"typeClaim": null
 		},
 		{
