@@ -58,7 +58,7 @@ faqs:
     answer: "Garner is an A-list actor with the resources to produce a real cooking show. Instead she calls it 'pretend' and films it in her own kitchen, messy counters and all. The word is emotional insurance — if it flops, it was never that serious; if people like it, great, she helped. That's the bargain a Type 2 makes in one word: 'I will give you something useful so I never have to ask you to take care of me.'"
     anchor: 'the-word-she-keeps-using-pretend'
   - question: 'What did Ben Affleck say about Jennifer Garner on Howard Stern?'
-    answer: "In December 2021, Affleck told Stern that staying in his marriage to Garner was part of why he drank — 'I was like, I can't leave 'cause of my kids, but I'm not happy.' He said he was 'relieved' when it ended. Days later on Today, he walked the framing back. Both things happened. The interview pressures the conventional read: Garner's instinct to manage — refined since Vacation Bible School — was, in his telling, one of the things he was drinking against."
+    answer: "In December 2021, Affleck told Howard Stern he had felt trapped in an unhappy marriage and had turned to drinking. He subsequently clarified that he took responsibility for his drinking. His account does not identify Garner’s caregiving as its cause."
     anchor: 'what-ben-affleck-told-howard-stern'
   - question: 'Why has Jennifer Garner been a supporting actress for fifteen years?'
     answer: "She had the range — Alias asked her to be vulnerable, lethal, and funny; 13 Going on 30 proved she could carry a film. But after Elektra flopped in 2005, the parts she chose again and again were mom-coded: Yes Day, The Adam Project, Family Switch, the Deadpool & Wolverine cameo. The Type 2 reading: a leading lady has to demand the room. A supporting actor can be helpful, valuable, indispensable — without ever asking the audience to need her back."
@@ -90,7 +90,7 @@ FEEDBACK (2026-02-18):
 - TO REACH B+: (1) Source all quotes — add publication name and year to every direct quote. (2) Add counter-typing paragraph addressing Type 9 (peacemaker) or Type 6 (loyalist) objection. (3) Explore core emotion (shame for heart type 2) — where does Garner's shame surface? The "pretend" section hints at it but never names it. (4) Reduce "the Helper" usage to once; invent person-specific language for the rest.
 -->
 
-> "I am the model middle child. I am patient and I like to take care of everyone. Being called nice is a compliment. It's not a boring way to describe me." — Jennifer Garner, _People_ magazine
+> "I am the model middle child. I am patient and I like to take care of everyone. Being called nice is a compliment. It's not a boring way to describe me." — Jennifer Garner, [Parade](https://parade.com/28971/jeannewolf/jennifer-garner-4/), 2010
 
 <p class="firstLetter">In 2018, photographers caught Jennifer Garner driving [Ben Affleck](/personality-analysis/ben-affleck) to rehab. The marriage was over. The caretaking wasn't.</p>
 
@@ -109,7 +109,7 @@ The interesting part is what it costs.
 <li><b>Identity through caretaking:</b> Garner describes herself as the "model middle child" who likes taking care of everyone — the kind of self-definition Type 2s cling to.</li>
 <li><b>Warmth with standards (2w1):</b> She doesn't just want to help; she wants to do it <i>right</i>. Her West Virginia upbringing reads like a blueprint for a strong Type 1 wing.</li>
 <li><b>Help as a public language:</b> Her "Pretend Cooking Show," Save the Children work, and Once Upon a Farm aren't random side projects — they're how she relates to the world.</li>
-<li><b>The complication Affleck named on Howard Stern in 2021:</b> the same caretaking that gets called saintly was, in his telling, part of what he was drinking to escape. The Type 2 read has to hold both.</li>
+<li><b>Affleck’s account:</b> He told Howard Stern he felt trapped in an unhappy marriage and later took responsibility for his drinking.</li>
 <li><b>The boundary lesson:</b> Al‑Anon and co-parenting forced her to learn the difference between showing up and managing the outcome.</li>
 </ul>
 </div>
@@ -231,11 +231,10 @@ The press cycle was immediate. Garner reportedly objected. Affleck went on _Toda
 
 Both things happened. The original framing did damage anyway.
 
-This is the part the conventional read can't quite metabolize. The conventional read makes Garner the long-suffering caretaker and Affleck the addict who couldn't get out of his own way. Stern's interview pressures that read. It suggests Garner's instinct to manage — the instinct she'd been refining since Vacation Bible School — was itself one of the things he needed to escape.
+Affleck spoke about feeling trapped. Garner, in her own accounts, described learning the limits of what she could do for someone else.
 
-The Al-Anon "changed the dance" line reads differently in that light. Al-Anon exists because partners of people with addiction can become so committed to managing the outcome that the management itself becomes the dynamic the addict drinks against. The literature has a phrase for it: "loving someone to death."
 
-The honest read can't end at Garner's growth. It has to acknowledge that the growth came after the marriage, not during it. The driving-Affleck-to-rehab moment looks heroic in a paparazzi photo. From inside the marriage, by his account, it was already too late and the management was already part of the problem.
+Garner drove Affleck to rehab after their separation. Affleck later spoke about his unhappiness in the marriage and took responsibility for his drinking.
 
 ---
 
@@ -265,11 +264,11 @@ The tell is in the kind of partner she chose. Miller is, by every visible signal
 
 ## April 2026: where the lesson is finally landing
 
-Garner was born in 1972. The Affleck-Lopez divorce was finalized in early 2025. The 67-day, 67-mile run for child malnutrition has reportedly become an annual rhythm. _Once Upon a Farm_ raised a $52M Series C in 2024 — a number most of her press has soft-pedaled because the scale complicates the helpful-mom framing.
+Garner was born in 1972. The Affleck-Lopez divorce was finalized in early 2025. The 67-day, 67-mile run for child malnutrition has reportedly become an annual rhythm. _Once Upon a Farm_ raised a $52 million Series D in March 2022 — a number most of her press has soft-pedaled because the scale complicates the helpful-mom framing.
 
 The change worth naming in her 2026 is tempo, not transformation. There's no rehab drive this year. There's a quiet engagement, a non-Hollywood partner, a co-parenting setup that has outlasted both Bennifers, and a public posture that no longer requires her to be the one holding it all together.
 
-On _The Ellen DeGeneres Show_ in 2019, she deadpanned: "I am not type A, I'm type Z. I forget things. I send the kids to school without the very homework that I was supposed to sign... But at the same time, I think I might be a little bit of a perfectionist sometimes and get in my own way."
+Talking with Adam Grant on ReThinking in 2024, Garner joked about her disorganization before admitting that perfectionism sometimes gets in her way.
 
 That isn't a charming bit. That's the engine showing: warmth on the outside, pressure underneath, the perfectionism that makes "helpful" feel obligatory. For someone who built an identity on being the reliable one, saying _I lose it too_ is the harder admission. It's the closest she's come on a public stage to naming the shame Type 2s carry — the worry that without the helpfulness, there's nothing there to love.
 

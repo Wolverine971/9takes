@@ -100,11 +100,11 @@ FEEDBACK (2026-04-03):
 - TO REACH A+: (1) The 2-wing evidence section (Reddit response, Special Olympics comment, flying-kick response) uses well-known Arnold moments — finding a lesser-known private act of generosity would elevate originality. (2) The meditation section, while interesting, feels slightly disconnected from the main narrative arc — a stronger transition linking it to the denial/freeze pattern would tighten the piece.
 -->
 
-> "When I look in the mirror, I throw up."
+In a 2017 *Cigar Aficionado* cover story, Schwarzenegger recalled his dissatisfaction with his physique even after winning Mr. Olympia.
 
-<p class="firstLetter">That's not some washed-up has-been talking. That's <b>Arnold Schwarzenegger</b>, seven-time Mr. Olympia, two-term Governor of California, describing how he's felt about his own body for most of his life. Even at the peak. Even when the body in question was, by most objective measures, the most famous physique on the planet.</p>
+<p class="firstLetter">Even at his peak, <b>Arnold Schwarzenegger</b> looked in the mirror and saw room for improvement. Winning Mr. Olympia seven times did little to quiet that instinct.</p>
 
-After winning the Mr. Olympia title, the highest achievement in his sport, he looked at himself and thought: **"How did this pile of sh\*t win?"**
+In Cigar Aficionado’s 2017 cover story, Schwarzenegger described looking in the mirror after a Mr. Olympia win and asking, “How did this pile of shit win?”
 
 Something doesn't add up. The most successful bodybuilder in history. The immigrant who became the biggest movie star in the world. The actor who became governor of the world's fifth-largest economy. A man who won everything he ever attempted. And every morning, he wakes up and thinks: **"Yep, you suck."**
 
@@ -226,7 +226,7 @@ The 2 wing is what makes Arnold a person people actually like rather than just a
 
 Arnold has described his emotional processing style with unusual clarity for a man so famously guarded.
 
-**"I put my emotions on deep freeze,"** he told Lesley Stahl on 60 Minutes. He traced this to bodybuilding: emotions make athletes lose. **"The thing that can really make you lose is if you get emotionally unbalanced."**
+On *60 Minutes* in 2012, Schwarzenegger told Lesley Stahl that he had put his emotions “on deep freeze.” He connected that habit with the discipline he learned in bodybuilding.
 
 This wasn't an accident. It was a system. A system that worked brilliantly in competition, in business, in politics, and catastrophically in the one domain where emotional access matters most.
 
@@ -248,7 +248,7 @@ In 1996, Arnold had an affair with the family's housekeeper, Mildred Baena. Thei
 
 Arnold didn't tell Maria. Not for months. Not for years. For fourteen years.
 
-**"I became an expert in living in denial,"** he told Lesley Stahl. **"That's the way I handled things, and it always has worked. But it's not the best thing for people around me."**
+“That’s the way I handle things,” Schwarzenegger told Lesley Stahl on 60 Minutes in 2012. He admitted the cost to people around him.
 
 The pattern was larger than one affair. He didn't tell Maria about his first major heart surgery. He didn't tell her about his decision to run for governor until the announcement was imminent. He feared she would overreact and tell her well-connected family and friends.
 
@@ -294,7 +294,7 @@ After January 6th, Arnold released a video comparing the Capitol attack to Krist
 
 In the 1970s, at the height of his bodybuilding career, Arnold practiced Transcendental Meditation for a year. Twenty minutes in the morning, twenty minutes at night.
 
-**"Within 14 days to 3 weeks,"** he has said, he learned to disconnect his mind and focus. The technique taught him something specific: his anxiety came from seeing all of his responsibilities as one massive, interconnected problem. TM taught him to compartmentalize, to address one thing at a time, then move on.
+On *The Tim Ferriss Show* in 2015, Schwarzenegger said he noticed a difference after about two or three weeks. The technique taught him something specific: his anxiety came from seeing all of his responsibilities as one massive, interconnected problem. TM taught him to compartmentalize, to address one thing at a time, then move on.
 
 He stopped after a year. Not because it didn't work. Because he'd internalized the lesson. He still compartmentalizes. He still treats his own psychology like a machine that needs occasional maintenance.
 
@@ -337,8 +337,8 @@ Strong enough to be vulnerable. He says it with conviction. He confessed the aff
 
 His children have become the new metric. **"Watching my kids become their own people, finding their strength, their voice, their purpose, building their own families. That's the kind of legacy I care about now."** Including Joseph Baena, the son from the affair, whom Arnold calls "extraordinary" and with whom he is close. Joseph earned his real estate license. He works out at Gold's Gym. He looks, in photographs, almost exactly like his father did at the same age.
 
-Watch what Arnold does when he looks at his reflection now: **"Look at those pectoral muscles that used to be firm and powerful with a striation in there. Now they're just hanging there. What the hell is going on here?"** He's not joking. He is genuinely distressed by the body that has served him for nearly eight decades.
+Speaking with Howard Stern in 2023, Schwarzenegger described how strange it felt to see his once-celebrated physique change with age. He also told listeners to keep a sense of humor about it.
 
-But here's what's different from the 23-year-old who won Mr. Olympia and thought he was looking at a pile of garbage: today's Arnold also knows what to do with the distress. He doesn't freeze it. He bikes to the gym. He writes the newsletter. He calls his kids. He feeds the horse. The program Gustav installed is still running. But Arnold has been slowly, imperfectly, writing new code alongside it — and for the first time in his life, the new code is starting to compile.
+But here's what's different from the 23-year-old who won Mr. Olympia and thought he was looking at a pile of garbage: today's Arnold also can laugh about what he sees. He doesn't freeze it. He bikes to the gym. He writes the newsletter. He calls his kids. He feeds the horse. The program Gustav installed is still running. But Arnold has been slowly, imperfectly, writing new code alongside it — and for the first time in his life, the new code is starting to compile.
 
 > **Disclaimer:** This analysis of Arnold Schwarzenegger's Enneagram type is speculative, based on publicly available information, and may not reflect his actual personality type.

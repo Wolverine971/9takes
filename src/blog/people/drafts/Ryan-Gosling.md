@@ -52,7 +52,7 @@ citations:
   - 'https://www.imdb.com/name/nm0331516/'
 faqs:
   - question: "What is Ryan Gosling's personality type?"
-    answer: "Ryan Gosling is an Enneagram Type 9 (The Peacemaker). The pattern shows in his total merging with roles — building The Notebook's kitchen table by hand, practicing piano two hours a day for three months for La La Land, gaining sixty pounds for The Lovely Bones — plus the quiet stubbornness of picks like Half Nelson and Blue Valentine, the 'Hey Girl' and 'Literally Me' projections he never corrected, and his answer on Colbert, reported by HELLO!, that he would consult Eva Mendes first."
+    answer: "Ryan Gosling is an Enneagram Type 9 (The Peacemaker). The pattern shows in his total merging with roles — building The Notebook's kitchen table by hand, practicing piano two hours a day for three months for La La Land, gaining sixty pounds for The Lovely Bones — plus the quiet stubbornness of picks like Half Nelson and Blue Valentine, the 'Hey Girl' and 'Literally Me' projections he never corrected, and his five-word answer to Stephen Colbert about the rest of his life: 'Run it by Eva first.'"
     anchor: 'what-is-ryan-goslings-personality-type'
   - question: 'Why did Ryan Gosling take a four-year break from acting?'
     answer: "After his daughters Esmeralda (2014) and Amada (2016) were born, Gosling stopped acting for four years — no nannies, then a maximum of one film per year. He never announced it; in classic Nine fashion he just quietly stopped showing up until people noticed. He routes career decisions through Eva Mendes, who was the first person he told about the Barbie offer."
@@ -93,7 +93,7 @@ Ken is a man who exists only in relation to someone else. His job is Beach. His 
 
 That's the line that cracks Gosling open. He doesn't observe characters from a distance. He merges with them so completely that the humiliation becomes his humiliation, the loneliness his loneliness. And then (this is the part that doesn't add up) the most private man in Hollywood delivers the most public performances of anyone working today. The Oscar night "I'm Just Ken." The SNL monologues where he physically cannot stop laughing. The viral GQ Ken video where he commits to the bit so fully that the satire becomes indistinguishable from sincerity.
 
-The boy who had no friends until he was fifteen became the man the entire internet calls its boyfriend. The serious dramatic actor who built his career on suffering discovered his greatest gift is being funny. The deeply private father who joked on Colbert about consulting Eva Mendes first became the face of a meme he never created and a catchphrase he never said.
+The boy who had no friends until he was fifteen became the man the entire internet calls its boyfriend. The serious dramatic actor who built his career on suffering discovered his greatest gift is being funny. The deeply private father who describes his life in five words ("Run it by Eva first") became the face of a meme he never created and a catchphrase he never said.
 
 Something doesn't add up. Unless you understand what's underneath.
 
@@ -121,7 +121,7 @@ He couldn't read.
 
 The trouble wasn't minor. In grade one, after watching _First Blood_, he brought steak knives to school in a Fisher-Price Houdini kit and threw them at classmates during recess. He told Jay Leno: "The movie put a spell on me, and I thought I was Rambo. I even thought my face felt like Sylvester Stallone's."
 
-Years later, on _The Late Show with Stephen Colbert_, he returned to Rambo unprompted. "He just wanted a cup of coffee. They made him be Rambo. They forced him to be Rambo. He did not want to be Rambo. He just wanted a cup of coffee but he had long hair and had to get out of town. Don't make me tie the headband."
+Years later, on _The Late Show with Stephen Colbert_, he returned to Rambo after Colbert raised *First Blood*. "He just wanted a cup of coffee. They made him be Rambo. They forced him to be Rambo. He did not want to be Rambo. He just wanted a cup of coffee but he had long hair and had to get out of town. Don't make me tie the headband."
 
 He wasn't quoting a film. He was describing the experience of being misread, of having something forced onto you because people can't see past the surface. He was six when the knives happened. He's been telling this story for forty years.
 
@@ -192,7 +192,7 @@ The evidence runs in every direction:
 - **The "Hey Girl" projection.** The internet invented a persona for him, the sensitive feminist boyfriend, and he never corrected it. He didn't have to. The Nine is the most comfortable type being projected onto. Other people's fantasies don't feel like an imposition. They feel like relief.
 - **The "Literally Me" phenomenon.** Something stranger happened with _Drive_ and _Blade Runner 2049_. Young men began calling his characters "literally me," projecting their own loneliness, stoicism, and quiet intensity onto a man who barely speaks on screen. The meme became a documented cultural phenomenon, and Gosling is its central figure. It's the Type 9 thesis in real time: he gives so little of himself away that everyone fills the silence with their own story.
 
-HELLO! reported that, when Stephen Colbert asked him to sum up the rest of his life, Gosling said he would consult Eva Mendes first.
+Stephen Colbert asked Gosling to describe the rest of his life in five words. “Run it by Eva first,” he replied. [The Late Show with Stephen Colbert](https://www.youtube.com/watch?v=SNRJZeenTus&t=585s).
 
 He wasn't being cute. He was telling you exactly who he is.
 
@@ -242,7 +242,7 @@ What's revealing is how Eva became his reference point for everything. On _Happy
 
 "Women are better than men. My home life is mostly women, and they are better than me and make me better."
 
-This is the Nine's deepest pattern in relationships: they don't just love their partner, they orient around them. Eva didn't just become his girlfriend. She became the gravitational center he orbits. His joke about checking with Mendes first isn't just devotion. It's a man who found someone whose judgment he trusts more than his own, and was relieved to stop navigating alone.
+This is the Nine's deepest pattern in relationships: they don't just love their partner, they orient around them. Eva didn't just become his girlfriend. She became the gravitational center he orbits. "Run it by Eva first" — the rest of his life in five words — isn't just devotion. It's a man who found someone whose judgment he trusts more than his own, and was relieved to stop navigating alone.
 
 In March 2026, they made their first public appearance together in over a decade, on _The Tonight Show_ with Jimmy Fallon. Gosling was promoting _Project Hail Mary_. He surprised Eva for her 52nd birthday by bringing out a high school marching band to lead the audience in "Happy Birthday." The most private couple in Hollywood, and he chose a marching band.
 

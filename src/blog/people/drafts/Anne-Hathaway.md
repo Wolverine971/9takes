@@ -54,7 +54,7 @@ citations:
   - 'https://en.wikipedia.org/wiki/The_Devil_Wears_Prada_(film)'
 faqs:
   - question: "What is Anne Hathaway's personality type?"
-    answer: "Anne Hathaway is an Enneagram Type 1 (The Reformer). The pattern shows in her preparation-as-armor against her own anxiety ('how hard I can work is something I can control'), the no-half-measures conversions (Catholic to Episcopalian after her brother came out, sobriety after one bad morning, confronting producers about skeletal models), the locked-up body that couldn't take a deep breath, and the line that names the whole operating system — 'perfectionism is a form of self-harm.'"
+    answer: "Anne Hathaway is an Enneagram Type 1 (The Reformer). The pattern shows in her preparation-as-armor against her own anxiety (she told Harper’s Bazaar she could control how hard she worked), the no-half-measures conversions (Catholic to Episcopalian after her brother came out, sobriety after one bad morning, confronting producers about skeletal models), the locked-up body that couldn't take a deep breath, and the line that names the whole operating system — 'perfectionism is a form of self-harm.'"
     anchor: 'what-is-anne-hathaways-personality-type'
   - question: 'Why was Anne Hathaway hated online (Hathahate)?'
     answer: "After winning the 2013 Best Supporting Actress Oscar for Les Misérables, critics and social media called her 'inauthentic' and 'too perfect.' For a Type 1 whose core fear is being seen as corrupt or defective despite trying to be good, being called fake while working harder than anyone was a scalpel aimed at the only nerve that mattered. She retreated from press for nearly a year and later said, 'I had no desire to have anything to do with this line of energy.'"
@@ -111,11 +111,11 @@ Growing up Catholic with "really strong values," Anne considered becoming a nun 
 
 But that framework shattered when she was 15. Her older brother Michael came out as gay, and the collision between doctrine and love forced a choice.
 
-"The whole family converted to Episcopalianism after my elder brother came out," Anne told Britain's GQ. "Why should I support an organization that has a limited view of my beloved brother?"
+Hathaway told British GQ that she objected to the church’s position on her brother.
 
 The whole family. Not a quiet disagreement. Not staying and hoping for reform. A complete departure, because the moral system had proven itself flawed — and Anne doesn't do half-measures.
 
-## "How Hard I Can Work Is Something I Can Control"
+## How Working Hard Helped Her Manage Anxiety
 
 "I've always just felt defined by my work ethic, because my skill set is what it is and I have to work with what I have, but how hard I can work is something that I can control," Anne told Harper's Bazaar in March 2026. "And so I never want to pull up short and feel like I could have worked harder. If I know that I'm working hard, I can live with who I am."
 
@@ -150,7 +150,7 @@ The most revealing detail is the physical one. Type 1s are known for holding ten
 
 For _Les Misérables_, Anne didn't just diet. She ate "two thin squares of dried oatmeal paste a day" during a two-week filming break to physically experience Fantine's desperation. She lost 25 pounds.
 
-"I had to be obsessive about it — the idea was to look near death," she told Vogue. "Looking back at the whole experience — and I don't judge it in any way — it was definitely a little nuts."
+In Vogue in 2012, Hathaway described the experience as obsessive and difficult to put in perspective.
 
 The results? An Academy Award. And consequences she's rarely discussed.
 
@@ -194,7 +194,7 @@ Here's what mattered about this period: it broke the model. No amount of prepara
 
 She said this matter-of-factly in a 2024 Women's Wear Daily interview. An Oscar-winning actress couldn't get hired because of internet sentiment.
 
-"I had an angel in Christopher Nolan, who didn't care about that and gave me one of the most beautiful roles I've had in one of the best films I've been a part of."
+In Vanity Fair in 2024, Hathaway called Christopher Nolan “an angel” for casting her in Interstellar.
 
 Nolan cast her in _Interstellar_ (2014) when others wouldn't touch her. "I don't know if he knew that he was backing me at the time, but it had that effect. And my career did not lose momentum the way it could have if he hadn't backed me."
 

@@ -149,13 +149,13 @@ Interior beat: Venice, September 2024, learning her mother died minutes before w
 Ending swap-test: pass — the "heartbreak isn't hers" close ties her method to the AMC line and her grief; belongs only to Kidman
 -->
 
->"I would describe myself as emotional and highly strung. If something upsets me, it really upsets me. If something makes me angry, I get really angry. But it's all very upfront. I can't hide it."
+In a 2008 interview reported by [Marie Claire UK](https://www.marieclaire.co.uk/news/celebrity-news/nicole-kidman-on-marriage-and-life-180967), Kidman described her emotions as intense and difficult to hide.
 
-<p class="firstLetter">On the set of <em>Big Little Lies</em>, Nicole Kidman told Alexander Skarsgard to throw her harder. Director Jean-Marc Vallee had already decided to reshoot the scene because the violence looked fake. So she let a man twice her strength slam her into a wardrobe, again, for real. When it was done she lay on the floor in her underwear, bruised, unable to stand up. Vallee draped a towel over her between takes. She has said she felt "completely humiliated and devastated." That night she called her co-star Reese Witherspoon and told her she had just thrown a rock through a hotel window.</p>
+<p class="firstLetter">On the set of <em>Big Little Lies</em>, Nicole Kidman told Alexander Skarsgard to throw her harder. Director Jean-Marc Vallee had already decided to reshoot the scene because the violence looked fake. So she let a man twice her strength slam her into a wardrobe, again, for real. When it was done she lay on the floor in her underwear, bruised, unable to stand up. Vallee draped a towel over her between takes. She has said she felt "completely humiliated and devastated." That night she called her co-star Reese Witherspoon and told her she had just thrown a rock through a glass door.</p>
 
 This is the woman the internet calls porcelain. Frozen. An ice queen with a face that supposedly can't move. The most-repeated joke about Nicole Kidman is that she doesn't feel anything.
 
-She has spent four decades disagreeing with a career. Kidman built her life out of disappearing into other women, and every time she does it, she loses the seam between where they end and she begins. The porcelain is the performance. The rock through the window is the person.
+She has spent four decades disagreeing with a career. Kidman built her life out of disappearing into other women, and every time she does it, she loses the seam between where they end and she begins. The porcelain is the performance. The rock through the glass door is the person.
 
 <details>
 <summary class="accordion">TL;DR: Why Nicole Kidman is an Enneagram Type 4</summary>
@@ -210,7 +210,7 @@ It also earns her the sharpest criticism she gets. The frozen-face jokes, the "s
 
 ## The AMC ad everyone memed, and why Nicole Kidman refused to flinch
 
-In 2021, Kidman walked into an empty theater in a gold coat and delivered a 60-second monologue that would follow her forever. "We come to this place for magic," she intoned. "Somehow, heartbreak feels good in a place like this." The screenwriter, Billy Ray, called that line "the best line I ever wrote in my life," and it went on to be seen by hundreds of millions of people.
+In 2021, Kidman walked into an empty theater in a gold coat and delivered a 60-second monologue that would follow her forever. "We come to this place for magic," she intoned. "Somehow, heartbreak feels good in a place like this." The screenwriter, Billy Ray, called that line “the best line I ever wrote” in [GQ](https://www.gq.com/story/nicole-kidman-amc-commercial-making-of) and it went on to be seen by hundreds of millions of people.
 
 Then the internet did what the internet does. The spot became a camp artifact, a meme, a <em>Saturday Night Live</em> parody, a thing people recited in theaters like a pledge. Somewhere in the pile-on, "we come to this place for magic" turned from earnest to punchline.
 
@@ -262,7 +262,7 @@ Her behavior points to a sexual-instinct-dominant Four. The <a href="/enneagram-
 
 ### Stress and Growth Arrows
 
-Under stress, Fours move to Type 2, and you can see it: the caretaking reflex, the "trusting to a fault" self-description Jane Campion has noted, the way she took a massage course at 17 to physically care for her mother during cancer treatment. She over-gives and over-merges when frightened. In growth, Fours move to Type 1, and this is arguably her healthiest engine: the ferocious discipline, the professionalism, the ability to show up and work through grief with structure rather than drowning in feeling. The Nicole who never stops working is a Four borrowing the One's spine.
+Under stress, Fours move to Type 2, and you can see it: the caretaking reflex, the risk of trusting directors that *TIME* described in its 2025 profile, the way she took a massage course at 17 to physically care for her mother during cancer treatment. She over-gives and over-merges when frightened. In growth, Fours move to Type 1, and this is arguably her healthiest engine: the ferocious discipline, the professionalism, the ability to show up and work through grief with structure rather than drowning in feeling. The Nicole who never stops working is a Four borrowing the One's spine.
 
 ### Counterarguments: Why Nicole Kidman might not be a Four
 

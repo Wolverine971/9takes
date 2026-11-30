@@ -154,7 +154,7 @@ Usha Chilukuri was not the kind of person JD Vance was supposed to end up with.
 
 The daughter of Telugu Brahmin immigrants, her father an aerospace engineer, her mother a molecular biologist at UC San Diego, she was raised in the quiet academic comfort of Rancho Penasquitos, California. Yale undergraduate, summa cum laude. Gates Cambridge Scholar. Yale Law School. She clerked for Judge Brett Kavanaugh, then for Chief Justice John Roberts. A legal trajectory arguably more impressive than her husband's political one.
 
-They were paired as writing partners at Yale Law School by professor Amy Chua, who later said the match was "extremely unlikely, almost opposites of personality." Chua told NBC that JD's reaction was immediate: "I've never seen anybody so starstruck. It was love at first sight." Usha's take was cooler; she told NBC the feelings "were not initially mutual."
+They were paired as writing partners at Yale Law School by professor Amy Chua, who later said the match was "extremely unlikely, almost opposites of personality." In a 2017 NBC account, Chua recalled how immediately taken Vance was with Usha. Usha's take was cooler; she told NBC the feelings "were not initially mutual."
 
 The relationship reveals something crucial about Vance's psychology. A Type 3 who only wanted validation would have chosen a partner who mirrored his performance back to him. Instead, he chose someone who could see straight through it.
 
@@ -212,7 +212,7 @@ The reason he gave is telling. He was drawn to Catholicism for "its rules and re
 
 The second transformation is political, and the irony at its center is hiding in plain sight.
 
-In 2016, Vance wrote a piece for _The Atlantic_ headlined "Opioid of the Masses." In it, he called Trump **"cultural heroin."** The full passage: "Trump is cultural heroin. He makes some feel better for a bit. But he cannot fix what ails them, and one day they'll realize it." The word choice was not accidental. His mother Beverly had struggled with actual heroin since his childhood. Calling Trump "cultural heroin" wasn't a casual insult. It was a man who had watched addiction destroy his family reaching for the most devastating comparison he could make.
+In 2016, Vance wrote a piece for _The Atlantic_ headlined "Opioid of the Masses." In it, he called Trump **"cultural heroin."** In the [republished essay](https://www.rsn.org/001/opioid-of-the-masses-from-2016.html?print=1), he argued that the relief Trump offered was temporary and left underlying problems unresolved. The word choice was not accidental. His mother Beverly had struggled with actual heroin since his childhood. Calling Trump "cultural heroin" wasn't a casual insult. It was a man who had watched addiction destroy his family reaching for the most devastating comparison he could make.
 
 He called Trump "a moral disaster" and privately messaged a Yale roommate wondering whether Trump was "America's Hitler." He voted for Evan McMullin. After the Access Hollywood tape, he tweeted: "Fellow Christians, everyone is watching us when we apologize for this man." As late as June 2020, he was still privately writing: "I think Trump will probably lose."
 
@@ -248,7 +248,7 @@ The adaptation works. Trump and Vance talk **almost every day**. NBC News report
 
 ### The Zelensky Moment
 
-On February 28, 2025, Vance sat in the Oval Office as Ukrainian president Volodymyr Zelensky met with Trump. Forty minutes in, with the cameras rolling, Vance cut in. _"Have you said thank you once?"_ he asked. When Zelensky insisted he had, Vance pushed: "It's disrespectful for you to come to the Oval Office and try to litigate this in front of the American media." Within an hour, Zelensky's motorcade left the White House without the rare-earth minerals deal he had come to sign. By that evening, European leaders were on the phones.
+On February 28, 2025, Vance sat in the Oval Office as Ukrainian president Volodymyr Zelensky met with Trump. With the cameras rolling, Vance objected to Zelensky making his case in front of reporters. Later in the exchange, he asked whether Zelensky had thanked anyone. Within an hour, Zelensky's motorcade left the White House without the rare-earth minerals deal he had come to sign. By that evening, European leaders were on the phones.
 
 The moment was the clearest on-camera view of what the Vance vice presidency actually is. He wasn't improvising. He had opposed U.S. aid for Ukraine since 2022 and had been publicly skeptical of Zelensky's gratitude for months. When the cameras caught the play, he ran it. For Trump, he performed loyalty at the highest possible stakes. For the European audience that already disliked him, he confirmed the caricature. For the MAGA audience that had been ambivalent about him since 2021, he finally earned the uniform. A Three at peak pattern: the room was the world, and he read it exactly the way his principal wanted it read.
 

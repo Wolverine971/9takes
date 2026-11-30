@@ -147,7 +147,7 @@ The employees who survived his standards describe something that sounds impossib
 
 Bud Tribble coined the famous term: "In his presence, reality is malleable. He can convince anyone of practically anything. It wears off when he's not around, but it makes it hard to have realistic schedules."
 
-Steve Wozniak put it differently: "His reality distortion is when he has an illogical vision for the future, such as telling me that I could design the Breakout game in only a few days. You realize it can't be true, but he somehow makes it true."
+In Isaacson’s 2011 biography, Wozniak recalled how Jobs persuaded him he could design Breakout in a few days.
 
 The reality distortion field wasn't manipulation. It was the overflow of an inner conviction so absolute it bent the people around it. Jobs didn't think the impossible was possible. He thought it was _required_.
 
@@ -197,7 +197,7 @@ Jobs found Zen Buddhism in his late teens. He read Shunryu Suzuki's _Zen Mind, B
 
 "I ended up spending as much time with him as I could," Jobs told Isaacson. "Zen has been a deep influence in my life ever since."
 
-A friend described the connection: "Steve is very much Zen. You see it in his whole approach of stark, minimalist aesthetics, intense focus."
+Daniel Kottke told Isaacson in 2011 that Zen shaped Jobs’s taste and focus.
 
 Kobun would remain central to his life for decades — guiding his practice, officiating his wedding. The Zen influence was everywhere: in the stripped-down products, the white space, the obsession with simplicity so deep it curved back into complexity. "Simple can be harder than complex," Jobs said. "You have to work hard to get your thinking clean to make it simple."
 
@@ -215,11 +215,11 @@ He extracted from Buddhism precisely what a Type 1 would extract: the standard. 
 
 In 1978, Chrisann Brennan gave birth to a girl she named Lisa on a commune outside Portland, Oregon. Steve Jobs was 23 years old. He denied the child was his.
 
-He filed a sworn court document stating he was sterile and infertile. A DNA test established 94.41% probability of paternity. He told reporters: "28% of the male population of the United States could be the father." When the state of California came after him for child support reimbursement, the settlement was $385 a month.
+He filed a sworn court document stating he was sterile and infertile. A DNA test established 94.41% probability of paternity. Isaacson wrote that Jobs disputed the test in a conversation with *Time* reporter Michael Moritz. When the state of California came after him for child support reimbursement, the settlement was $385 a month.
 
 Meanwhile, he named a computer the Apple Lisa.
 
-When confronted about the name, he insisted it stood for "Local Integrated System Architecture." Nobody believed him. Years later, he admitted to Isaacson: "Obviously, it was named for my daughter."
+According to [Walter Isaacson’s biography](https://cpcglobal.org/publications/Steve%20Jobs.pdf), Apple explained the name as “local integrated systems architecture.” Years later, he admitted to Isaacson: "Obviously, it was named for my daughter."
 
 A man who could not say _she's mine_ named his creation after her. The product got the acknowledgment the person was denied. The object could be claimed. The child could not.
 
@@ -227,7 +227,7 @@ Lisa Brennan-Jobs wrote about this in her memoir _Small Fry_, which the New York
 
 In one moment of rare tenderness, on vacation in Hawaii, he noticed their shared features: "Look how we both have eyebrows that come together in the middle," he said. "And how we have the same nose."
 
-In another, near the end of his life: "Lis? You smell like a toilet."
+In a [2018 Vanity Fair memoir excerpt](https://www.vanityfair.com/news/2018/08/lisa-brennan-jobs-small-fry-steve-jobs-daughter), Lisa recalled her father calling her name. She answered, and he commented on her smell.
 
 He later acknowledged the damage. On his deathbed, he told Isaacson: "I wanted my kids to know me. I wasn't always there for them, and I wanted them to know why and to understand what I did."
 
@@ -263,7 +263,7 @@ And: "I don't really care about being right, I just care about success. You'll f
 
 That second quote is the sound of a 1 integrating. The inner critic, loosening its grip just enough to let new information in.
 
-In 1996, Apple — teetering near bankruptcy — bought NeXT for $427 million. Within a year, Jobs was CEO. He told his biographer that getting fired was the best thing that ever happened to him: "The heaviness of being successful was replaced by the lightness of being a beginner again, less sure about everything. It freed me to enter one of the most creative periods of my life."
+In 1996, Apple — teetering near bankruptcy — bought NeXT for $427 million. Within a year, Jobs was CEO. At [Stanford’s 2005 commencement](https://news.stanford.edu/stories/2005/06/youve-got-find-love-jobs-says), Jobs said losing his position at Apple had freed him to begin again.
 
 ---
 
@@ -303,7 +303,7 @@ He had the surgery in July 2004. By then, the cancer had spread.
 
 On October 5, 2011, Steve Jobs died at home in Palo Alto, surrounded by his family. He was 56.
 
-His sister Mona Simpson described the scene: he was "someone whose luggage was already strapped onto the vehicle, who was already on the beginning of his journey, even as he was sorry, truly deeply sorry, to be leaving us."
+His sister Mona Simpson recalled his voice on the phone when he asked her to hurry to Palo Alto. To her he sounded like "someone whose luggage was already strapped onto the vehicle, who was already on the beginning of his journey, even as he was sorry, truly deeply sorry, to be leaving us."
 
 Before the end, he looked at his sister Patty, then for a long time at his children, then at his wife Laurene, and then over their shoulders past them.
 

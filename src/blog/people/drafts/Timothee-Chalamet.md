@@ -50,7 +50,7 @@ faqs:
     answer: "Timothée Chalamet is an Enneagram Type 6 (The Loyalist), specifically a 6w5. The pattern shows in Denis Villeneuve's observation that his Dune lead 'needed to be protected,' seven years of ping pong training for Marty Supreme, five years studying Bob Dylan, six figures of his own money spent on a single SNL performance, the Columbia backup plan, and a career built around directors he has decided to trust — Guadagnino, Gerwig, Villeneuve."
     anchor: 'what-is-timothee-chalamets-personality-type'
   - question: 'Why does Timothée Chalamet over-prepare for every role?'
-    answer: "His own words are the tell: 'I knew I wouldn't be able to live with myself if I remember that I was lazy on a day where something went wrong.' The fear is procedural — that a future disaster could be traced back to insufficient preparation. So he lost 18 pounds for Beautiful Boy against a 15-pound target, sang every Dylan song live on set, and wore vision-blurring contact lenses because Josh Safdie asked. Catastrophizing as craft."
+    answer: "Chalamet told Anderson Cooper he wanted to look back on the Dylan shoot knowing he had prepared. The fear is procedural — that a future disaster could be traced back to insufficient preparation. So he lost 18 pounds for Beautiful Boy against a 15-pound target, sang every Dylan song live on set, and wore vision-blurring contact lenses because Josh Safdie asked. Catastrophizing as craft."
     anchor: 'how-timothée-chalamet-over-prepares-for-roles'
   - question: "Is Timothée Chalamet a Type 3 instead of a Type 6?"
     answer: "The Achiever case looks obvious — the SAG 'pursuit of greatness' speech, the 'top-level shit' self-assessment, a billion-dollar box office year. But the follow-up is the tell: he backpedals, worries about being misread ('Sometimes I feel like I've been misinterpreted in my quest'), and keeps exposing uncertainty. A core 3 commits to the image. Chalamet charges, then checks whether the charge was safe."
@@ -99,7 +99,7 @@ REMAINING IMPERFECTIONS (acknowledged):
 
 <p class="firstLetter">In 2020, Denis Villeneuve began shooting Dune — the most ambitious science fiction film in a generation. His lead, the 24-year-old tasked with carrying a $165 million franchise, arrived on set in Jordan. Villeneuve noticed something immediately.</p>
 
-"I felt quickly that he was not used to a movie of that size," Villeneuve told Variety. "He was a young adult whose identity was not solidified. Outside the camera, I felt he needed to be protected and taken care of."
+In 2024, Villeneuve told [Variety](https://au.variety.com/2024/film/features/denis-villeneuve-luca-guadagnino-interview-dune-2-chalamet-19188/) he quickly realized how new a movie of *Dune*’s scale was to Chalamet and recalled wanting to protect the young actor.
 
 The director of the year's biggest blockbuster thought his star needed protecting.
 
@@ -113,7 +113,7 @@ That's [Type 6](/enneagram-corner/enneagram-type-6) psychology running at full t
 <summary class="accordion">TL;DR: Why Timothée Chalamet is an Enneagram Type 6</summary>
 <div class="panel">
 <ul>
-<li><b>Fear as foundation:</b> He grew up in Manhattan Plaza watching artists struggle — "This building truthfully made me scared of acting because it's a tough lifestyle." Chalamet was terrified by what talent alone could not protect.</li>
+<li><b>Fear as foundation:</b> He grew up in Manhattan Plaza watching artists struggle. He told *60 Minutes* that growing up around working actors made him wary of the profession. Chalamet was terrified by what talent alone could not protect.</li>
 <li><b>Preparation as anxiety management:</b> Seven years of ping pong training. Five years studying Bob Dylan. Six figures of his own money on a single SNL performance. Wearing blinding contact lenses because a director asked. This isn't ambition — it's catastrophe prevention.</li>
 <li><b>Charging at Fear:</b> The SAG "pursuit of greatness" speech, the "top-level shit" self-assessment — then immediately walking it back: "Sometimes I feel like I've been misinterpreted in my quest." He charges at the fear, then questions whether he went too far.</li>
 <li><b>Authority-seeking:</b> [Tom Cruise](/personality-analysis/tom-cruise) sent him a training "war cry" email and he followed it to the letter. He told Josh Safdie "I'll do anything you ask me to do." Villeneuve said he "needed to be protected." He doesn't trust his own instincts alone — he anchors against people he's decided to trust.</li>
@@ -211,11 +211,11 @@ He was 22 when the film released. Golden Globe, BAFTA, SAG, and Critics' Choice 
 
 For _A Complete Unknown_, Chalamet studied Dylan for five years. Learned guitar and harmonica to performance standard. Studied 40 Dylan songs. Traveled to Dylan's hometown of Hibbing, Minnesota. Retraced his steps through Chicago and Madison. Sang everything live on set — "There's not a single prerecord in the movie."
 
-"I've never approached a character so intensely as Bob," he told 60 Minutes, "because I had such respect for the material and I knew I wouldn't be able to live with myself if I remember that I was lazy on a day where something went wrong."
+On 60 Minutes, Chalamet told Cooper he wanted to be able to look back on the shoot knowing he had prepared.
 
-_"If I was lazy on a day where something went wrong."_ Not "if I wasn't good enough." Not "if the performance failed." His fear is specific and procedural: that a future disaster could be traced back to a moment of insufficient preparation. Catastrophizing as craft.
+His fear was specific: looking back at a moment when more preparation might have helped.
 
-He's never met Bob Dylan. When asked what he'd say if they met, his answer was telling: "I would try to 'out-Bob' him. Not even mention the movie, maybe talk about the weather." Then, more honestly: "My respect for Bob Dylan is greater than my desire to meet him."
+Speaking French to *Numéro* in 2025, Chalamet said his respect for Dylan outweighed his desire to meet him.
 
 ### Ping Pong (2018-2025)
 
@@ -263,9 +263,9 @@ The film itself earned 95% on Rotten Tomatoes and an A24 record opening. IndieWi
 
 Viola Davis — named in the SAG speech itself — defended him on _Good Morning America_: "It was a speech about excellence. It wasn't about celebrity, it wasn't about ego."
 
-Then the retreat: "Sometimes I feel like I've been misinterpreted in my quest."
+At a London Q&A reported in February 2026, Jamie Lee Curtis asked whether he wanted an Oscar. Chalamet replied: "Sometimes I feel like I've been misinterpreted in my quest."
 
-This oscillation — bold declaration, public backlash, immediate qualification — is the stress pattern made visible. The fear of not being taken seriously pushes him toward self-promotion. The fear of being seen as arrogant pulls him back. Both directions run on the same engine: the terror of being misjudged.
+This oscillation — bold declaration, public backlash, later qualification — is the stress pattern made visible. The fear of not being taken seriously pushes him toward self-promotion. The fear of being seen as arrogant pulls him back. Both directions run on the same engine: the terror of being misjudged.
 
 "I don't want to look back on life and career and go, 'I pretended to care less about this than I did,'" he told The Curb. That sentence contains the entire conflict. He's afraid of hiding his ambition _and_ afraid of showing it.
 
@@ -291,11 +291,11 @@ The trajectory is visible.
 
 2018, [Harry Styles](/personality-analysis/harry-styles) interview in i-D: "Whatever bone gets electrified when I act, there's always a feeling that I'm a little bit out of my depth or out of control."
 
-2025, Numero magazine: "I'm almost 30 years old, and I have fewer and fewer fears. The world is strange enough, so why choose to live a life that comes with fears?"
+In a 2025 French-language interview with Numéro, Chalamet said he had fewer fears as he approached thirty.
 
 2025, wrapping _Dune 3_: "It's moving to me that something as out there as _Dune_ has taken this personal resonance on... I'm tearing up watching that scene. I've grown up through those movies."
 
-Villeneuve confirmed the shift. After seeing the same actor who "needed to be protected" on _Dune 1_ return for the sequel, he observed: "I felt how he grew up between both films. He was really a leading man, more assured, and knew his limits and how to focus."
+In Variety in 2024, Villeneuve recalled that Chalamet returned for Dune: Part Two with more assurance.
 
 In Chalamet's own words: "When you really release yourself of the responsibility to be enjoying things, that's when you actually do."
 
@@ -325,7 +325,7 @@ Social sits second and carries the ambition to belong among the greats. The SAG 
 
 Under stress, Type 6 moves toward Type 3. Chalamet's 2025 press tour shows it: "pursuit of greatness," "top-level shit," public comparison to elite performers, then immediate concern that he had been misunderstood. See <a href="/enneagram-corner/enneagram-connecting-lines">the connecting lines</a> for how 6s can borrow 3's image-and-performance drive when fear becomes overcompensation.
 
-In growth, Type 6 moves toward Type 9. The calmer late-2025 quotes matter because they are not bravado. "I have fewer and fewer fears." "When you really release yourself of the responsibility to be enjoying things, that's when you actually do." Villeneuve's observation that he returned to _Dune_ more assured and aware of his limits is the same movement: vigilance softening into presence.
+In growth, Type 6 moves toward Type 9. The calmer late-2025 quotes matter because they are not bravado. In his French interview with *Numéro*, he spoke about feeling less fearful as he approached thirty. "When you really release yourself of the responsibility to be enjoying things, that's when you actually do." Villeneuve's observation that he returned to _Dune_ more assured and aware of his limits is the same movement: vigilance softening into presence.
 
 ### Counterarguments: Why Timothée Chalamet Might Not Be Type 6
 

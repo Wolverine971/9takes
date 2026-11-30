@@ -164,7 +164,7 @@ But what came next wasn't luck. When SKIMS launched under the name "Kimono" and 
 
 That's not panic. That's process. Acknowledge the mistake, calculate the cost, execute the fix, move forward. This is how her mind works across every domain: relationships, scandals, public criticism. Action first, then statement.
 
-Kardashian told Call Her Daddy in 2025 that she wanted to arrive on set prepared to work alongside experienced actors.
+Kardashian told [Alex Cooper](https://www.youtube.com/watch?v=I6wCuvvaRPI&t=5415s) that she wanted to be prepared to work alongside experienced actresses. “The last thing I’m going to do,” she said, was show up unprepared.
 
 This is someone who has spent her entire life being underestimated and has converted that into fuel. When she started working with Ryan Murphy on _All's Fair_, preparation wasn't optional. It was the price of admission to a world that hadn't invited her.
 
@@ -250,11 +250,10 @@ On the Call Her Daddy podcast, she said the quietest and most devastating thing:
 
 > "It's probably been a couple months since we've heard from him."
 
-And then:
 
-Kardashian told Alex Cooper on Call Her Daddy in 2025 that she had encouraged them to spend time together.
+On [Call Her Daddy](https://www.youtube.com/watch?v=I6wCuvvaRPI&t=3771s), Kardashian said, “I begged them, you know, to go hang out or things like that.”
 
-That word, _beg_, from someone who controls every other aspect of her life. She is not withholding the children. She is pushing them toward their father and being publicly accused of the opposite.
+That word, _begged_, from someone who controls every other aspect of her life. She is not withholding the children. She is pushing them toward their father and being publicly accused of the opposite.
 
 And then the Angie Martinez interview. The moment the composure broke entirely. Kim was talking about protecting her children from things they shouldn't have to see, and she couldn't finish the sentence.
 
@@ -264,7 +263,7 @@ What triggers it isn't self-pity. It's empathy for other children. She redirects
 
 ### North Sees Through It
 
-The sharpest moment in any of these interviews comes not from Kim but from her daughter.
+The sharpest moment in the interview comes when Kim recalls a conversation with her daughter.
 
 On Call Her Daddy in 2025, Kardashian recalled North encouraging her to move on and date again.
 

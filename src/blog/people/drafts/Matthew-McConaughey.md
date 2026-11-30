@@ -54,14 +54,14 @@ faqs:
     answer: "Matthew McConaughey is an Enneagram Type 9 (The Peacemaker). The pattern shows in his own admission that the laid-back calm is 'a state of being that I work at, continuously, daily, and I break a sweat to get it,' in disappearing from Hollywood for twenty months rather than fighting it, in going quiet for an eight-year estrangement from his mother instead of confronting her, and in walkabouts to places where nobody speaks his language so he can 'hear the background signals' of his own mind."
     anchor: 'what-is-matthew-mcconaugheys-personality-type'
   - question: 'Why did Matthew McConaughey turn down $14.5 million?'
-    answer: "After he quit rom-coms, his phone went quiet and he considered becoming a teacher or wildlife guide. In the middle of that roughly twenty-month drought, an action-comedy offer escalated from $8 million to $14.5 million — 'the same words that were in the $8 million offer I said no to, but it was better written' — and he turned it all down to 'unbrand' himself from the rom-com image. About two months later, the dramatic offers arrived: The Lincoln Lawyer, Mud, Magic Mike, Killer Joe, and finally Dallas Buyers Club, for which he lost 47 pounds and won the 2014 Best Actor Oscar."
+    answer: "After he quit rom-coms, his phone went quiet and he considered becoming a teacher or wildlife guide. In the middle of that roughly twenty-month drought, an action-comedy offer escalated from $8 million to $14.5 million. On The Diary of a CEO, he joked that the same script seemed better at the higher price, and he turned it all down to 'unbrand' himself from the rom-com image. About two months later, the dramatic offers arrived: The Lincoln Lawyer, Mud, Magic Mike, Killer Joe, and finally Dallas Buyers Club, for which he lost 47 pounds and won the 2014 Best Actor Oscar."
     anchor: '145-million-to-keep-sleeping'
   - question: "What are Matthew McConaughey's walkabouts?"
     answer: "After A Time to Kill made him famous overnight in 1996, he flew to Peru and spent weeks on the Amazon instead of doing press. He later hitchhiked through Mali to find his favorite musician, Ali Farka Toure, then hiked the Bandiagara Escarpment for eighteen days — and returned five and a half years later to do it again. His explanation: 'We all need a walkabout. We need to put ourselves in places of decreased sensory input so we can hear the background signals of our psychological processes.'"
     anchor: '21-days-where-nobody-speaks-his-language'
   - question: 'What did Matthew McConaughey reveal in Greenlights?'
-    answer: "He disclosed that he was blackmailed into sex at fifteen and molested by a man at eighteen — experiences he'd carried privately for decades. He never sought therapy, relying instead on friends, mentors, and married couples, and frames it without a victim identity: 'I've never felt like a victim. I have a lot of proof that the world is conspiring to make me happy.'"
-    anchor: 'ive-never-felt-like-a-victim'
+    answer: "As Variety reported from his memoir Greenlights in 2020, he disclosed that he was blackmailed into sex at fifteen and molested by a man at eighteen — experiences he'd carried privately for decades. He never sought therapy, relying instead on friends, mentors, and married couples, and described himself as fortunate."
+    anchor: 'what-he-disclosed-in-greenlights'
   - question: 'Why did Matthew McConaughey decide not to run for Texas governor?'
     answer: "He admitted being vague about policy 'on purpose,' arguing that taking sides 'precedes the discussion of something larger and much more important' — and ultimately decided a political arena built on division was incompatible with his instinct to listen rather than take sides. The exception was Uvalde: after the shooting in his hometown, he stood at the White House podium holding the green Converse shoes of a ten-year-old victim and called for raising the minimum age for assault rifle purchases."
     anchor: 'vague-on-purpose'
@@ -95,7 +95,7 @@ FEEDBACK (2026-02-19):
 
 > "It's always been obvious to me that I do not have a laissez-faire attitude. It's a state of being that I work at, continuously, daily, and I break a sweat to get it."
 
-<p class="firstLetter">Matthew McConaughey had told Hollywood he was done with romantic comedies, and Hollywood had stopped calling. Then his agent called with an offer: $8 million for an action-comedy. McConaughey said no. The offer rose to $10 million. No. $12 million. No. Then $14.5 million, nearly double what he'd been paid for previous rom-coms. He read the script again and laughed: "It's the same words that were in the $8 million offer I said no to, but it was better written." He turned it down.</p>
+<p class="firstLetter">Matthew McConaughey had told Hollywood he was done with romantic comedies, and Hollywood had stopped calling. Then his agent called with an offer: $8 million for an action-comedy. McConaughey said no. The offer rose to $10 million. No. $12 million. No. Then $14.5 million, nearly double what he'd been paid for previous rom-coms. On *The Diary of a CEO* he later joked that the higher offer made the same script seem better written. He turned it down.</p>
 
 The drought lasted about twenty months. His agent's updates never changed: "Buddy, no one is even mentioning your name. I bring up your name, they say, 'Don't even want to talk about it.'" His brothers were furious: "Little brother, what is your major mal-fucking-function?" He considered quitting acting entirely: becoming a school teacher, a wildlife guide, or finally going to law school.
 
@@ -233,9 +233,9 @@ The twenty-month silence wasn't peace — it was a Nine disintegrating toward [T
 
 The integration toward [Type 3](/enneagram-corner/enneagram-type-3) came differently. When the dramatic roles arrived, McConaughey didn't coast into them — he attacked. Losing 47 pounds for _Dallas Buyers Club_ wasn't the Nine's typical approach to anything. It was deliberate, physical, extreme. He campaigned for the Oscar. He took control of his image with the precision of a brand strategist. These are not the moves of a man simply going with the flow; they're the moves of a Nine who has remembered how to want something badly enough to work for it specifically. The McConaissance wasn't accidental reinvention. It was what happens when a Nine finally stops merging with the world's expectations and starts pursuing his own.
 
-He won the Oscar. In his acceptance speech, he shared a philosophy he'd been refining since he was fifteen:
+In his 2014 Oscars acceptance speech, McConaughey described how he chose a hero.
 
-"When I was 15 years old I had a very important person in my life come to me and say, 'Who's your hero?' ... I said, it's me in 10 years. So I turned 25; ten years later that same person comes to me and goes, 'So, are you a hero?' And I was like, not even close! ... because my hero's me at 35. So you see every day, every week, every month and every year of my life, my hero's always 10 years away. I'm never gonna be my hero. I'm not gonna attain that; I know I'm not. And that's just fine with me, because that keeps me with somebody to keep on chasin'."
+At the 2014 Oscars, McConaughey said he chose the person he hoped to be ten years later as his hero.
 
 That's not an achiever's hunger. It's not an adventurer's restlessness. It's a man who has made peace with forward movement without arrival, a chase he knows will never end, and that's exactly the point.
 
@@ -272,9 +272,9 @@ The walkabouts and the bongos are two versions of the same impulse, a man period
 
 ---
 
-## "I've Never Felt Like a Victim"
+## What He Disclosed in Greenlights
 
-In _Greenlights_, McConaughey disclosed two experiences he'd carried privately for decades. "I was blackmailed into having sex for the first time when I was fifteen." At eighteen, he was knocked unconscious and molested by a man in the back of a van.
+As [Variety](https://variety.com/2020/film/news/matthew-mcconaughey-sexual-abuse-memoir-1234812656/) reported from his 2020 memoir *Greenlights*, McConaughey wrote about being blackmailed into sex at fifteen and sexually assaulted at eighteen.
 
 He chose not to share details. "I thought the details would be exploited in the press as a dramatized event for fans to look up."
 
@@ -284,7 +284,7 @@ What he did share was his framework for processing it: "When they happened to me
 "I'm not going to be afraid of relationships because my first experience was blackmail. That's an aberration. No, no, that's not the way it is... and I'm not going to let it beat me."
 </div>
 
-He never sought therapy for these experiences. Instead, he relied on "very good friends, good mentors, elder men, elder women, married couples." He has said, "I've never felt like a victim. I have a lot of proof that the world is conspiring to make me happy."
+McConaughey described turning to friends, mentors and married couples for support.
 
 There is no rage in this response. No activism. No crusade. He doesn't use the experiences for sympathy or as an origin story for his resilience. He acknowledges them, classifies them as aberrations rather than defining wounds, and moves on.
 

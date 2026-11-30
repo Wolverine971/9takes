@@ -120,7 +120,7 @@ Then she found community theater at the Wilmington Drama League, following an ol
 
 "I really wanted to be Cinderella," she admitted on _Good Hang_. "And then they were like, ugly stepsister. And I was like, damn it." But she brought down the house with her song, and something clicked. "Comedy is where it's at. I was like, Cinderella sucks."
 
-That first intentional laugh changed everything. "When you get a laugh that you mean to get," she told Poehler, "it's like becoming a vampire. You're like, I'm fully realized. I have all the power." For someone whose nervous system is wired to scan for threats, comedy is a revelation: you can control the room's emotional temperature.
+That first intentional laugh changed everything. On *Good Hang*, Plaza and Poehler compared getting a laugh on purpose to the sudden power of becoming a vampire. For someone whose nervous system is wired to scan for threats, comedy is a revelation: you can control the room's emotional temperature.
 
 By prom, the pattern was locked in. She dressed as Mary Wollstonecraft, full historical cosplay, to a formal dance. She brought a Swedish exchange student as her date "as a joke," then caught real feelings.
 
@@ -184,7 +184,7 @@ Sixes don't trust easily. But once they do, their loyalty is absolute, and the p
 
 Plaza met Amy Poehler for the first time on a swingset. They were shooting promos before the rest of the cast had even been hired. "I was literally on a swing like a child," Plaza recalled, "and I was like, just don't make any sudden movements."
 
-April Ludgate's secret, as Plaza saw it, was simple: "It's a game of not showing anyone that I really care." And once she locked into that, the possibilities felt endless. "Even though it feels really subtle and simple," she told Poehler, "I felt like, oh, there's so much to play with."
+April Ludgate's secret, as Plaza saw it, was simple: "It's a game of not showing anyone that I really care." And once she locked into that, the possibilities felt endless. She told Poehler that there was a lot to play with in April, even though the performance looked subtle and simple.
 
 The April-Andy love story happened almost by accident. The writers put Plaza and [Chris Pratt](/personality-analysis/chris-pratt) together in the office bullpen for an episode, and the chemistry was instant. "We had a whole day where we were just playing," Plaza said. "I have an image of us sitting under the table. I don't even know what we were doing down there."
 
@@ -244,7 +244,7 @@ In January 2025, Jeff Baena died by suicide. He was 47. The two had been separat
 
 Months later, on _Good Hang_, she described her grief through a movie analogy, because of course she did. She'd watched _The Gorge_, with Miles Teller and Anya Taylor-Joy, and saw her own experience in it: "There's a cliff on one side and a cliff on the other side and then there's a gorge in between filled with all these monster people trying to get them. And I swear, that feels like what my grief is. At all times there's a giant ocean of just awfulness that's right there, and I can see it. And sometimes I just want to dive into it and be in it. And sometimes I just look at it. And sometimes I try to get away from it. But it's always there."
 
-Plaza told Amy Poehler on Good Hang in 2025 that getting through the day was still a struggle.
+Speaking about grief on [Good Hang](https://www.youtube.com/watch?v=gLe9yRkrfCE) in 2025, Plaza called it a “daily struggle.”
 
 What keeps her above water, she says, are the people who've known her longest. Her improv group turned into a coven of sorts; they call themselves "Bombardo." Text chains, Zoom calls, trips. "Those girls make me laugh really, really hard," she said. "My oldest friends, that's the best thing that makes me laugh. Just funny. All my funny friends."
 

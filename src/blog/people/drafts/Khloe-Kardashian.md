@@ -177,7 +177,7 @@ Here's what the Enneagram illuminates that the tabloid narrative doesn't:
 
 Under [stress](/enneagram-corner/enneagram-types-in-stress), Twos move toward [Type 8](/enneagram-corner/enneagram-type-8) — they get aggressive, confrontational, dominating. This is the Khloé who punched Lamar in the face when she found him smoking crack after his recovery. The Khloé who describes herself as "the one who says what everyone is thinking but is afraid to say." That directness isn't her natural state — it's what happens when a Two has given everything and been burned anyway.
 
-In growth, Twos move toward [Type 4](/enneagram-corner/enneagram-type-4) — they access authentic emotional depth, stop performing strength, and learn to feel their own feelings instead of managing everyone else's. The 2025 *On Purpose* episode notes describe how distant she felt when she began to talk about her experiences in therapy. She later admitted she couldn't bond with her own son for months and didn't hide it.
+In growth, Twos move toward [Type 4](/enneagram-corner/enneagram-type-4) — they access authentic emotional depth, stop performing strength, and learn to feel their own feelings instead of managing everyone else's. The 2025 *On Purpose* episode notes describe how distant she felt when she first spoke about her experiences in therapy. She later spoke publicly about how long it took to bond with her son.
 
 ---
 

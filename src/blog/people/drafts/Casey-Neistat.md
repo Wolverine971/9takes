@@ -71,7 +71,7 @@ faqs:
 path: src/blog/people/drafts/Casey-Neistat.md
 ---
 
-> "I've got an addictive personality. I focus on the things in life I can let myself get addicted to. That's family, that's work, and that's running."
+In his 2017 running film, Neistat says he channels his addictive tendencies into family, work and running.
 
 <p class="firstLetter">When Casey Neistat was 25, a car slammed into his Vespa on a New York City street. His femur shattered in 27 places. Surgeons bolted a titanium rod directly into his hip. The doctor's verdict was simple: you will never run again.</p>
 
@@ -97,7 +97,7 @@ Casey Owen Neistat was born in 1981 in Gales Ferry, Connecticut. His father, Bar
 
 What tells you everything is how he describes his childhood.
 
-"My whole childhood was completely unsupervised," he told Steven Bartlett on The Diary of a CEO. "No set dinner times, just 'Be home before dark or you're going to be in trouble.' Trouble and dark were never defined. A very loose, fucked up wandering childhood of exploration."
+Neistat told Steven Bartlett in 2023 that his parents gave him one instruction when he went out as a child: get home before dark. He recalled having little supervision otherwise.
 
 No structure. No script. No safety net.
 
@@ -151,7 +151,7 @@ Nike hired Casey to make a commercial for the FuelBand fitness tracker. They agr
 
 Casey looked at the slogan on the packaging: "Life is a Sport. Make It Count."
 
-"My vision for it was forget about what Nike is, forget about sneakers, forget everything," he explained. "What does 'make it count' mean to me? And what it means to me is take a huge chance. Consequences aside, if I could do anything in the world, what would it be? I would take this production budget and go around the world and see all these places I want to see."
+In Fast Company in 2012, Neistat said he chose to spend the production budget traveling with Max Joseph.
 
 So he did. He and his friend Max Joseph went to the airport, took the next outgoing flight on the departures board, and kept doing that until the budget ran out. Ten days. Zambia, Doha, Bangkok, and a dozen other places. Running through streets, jumping off cliffs, getting tattoos.
 
@@ -224,7 +224,7 @@ He was $200,000 in debt. He was running on fumes. And the streak nearly ended hi
 
 The daily vlog turned Casey Neistat into a global brand. It also turned him into someone his wife barely recognized. The man preaching "Do What You Can't" was discovering what he couldn't do: be present for the people sitting in the same room as the camera.
 
-Years later, Casey looked back at the vlog era with discomfort. The persona he'd created (the tireless hustler who never stopped, who turned sleep deprivation into a badge of honor) wasn't who he actually was. It was a performance the algorithm rewarded. "It feels like influence is much more valued than creativity," he told Rich Roll, "and that sucks. When influence is valued above creativity, craft is supplanted by self-marketing. Creativity is replaced by serving algorithms. And art is dead."
+Years later, Casey looked back at the vlog era with discomfort. The persona he'd created (the tireless hustler who never stopped, who turned sleep deprivation into a badge of honor) wasn't who he actually was. It was a performance the algorithm rewarded. In a 2022 conversation with Rich Roll, Neistat worried that influence was valued more highly than creativity. The episode’s written introduction was Roll’s framing of the cost to craft.
 
 The irony: the man who started vlogging to express something authentic had spent 800 days performing something manufactured.
 
@@ -266,7 +266,7 @@ It was a marriage doomed from the start. CNN wanted a media brand that fit their
 
 "I think what I wanted it to be and what they wanted it to be didn't exactly look the same," Casey said on the Vergecast. "CNN is a case study for the innovator's dilemma. That kind of entrepreneurial thinking, that kind of innovator's thinking, just doesn't really mesh with a larger entity like Turner."
 
-The numbers told the story. Beme's 22-person team produced only 40 videos during the CNN era. Most had fewer than 100,000 views, a fraction of the millions Casey's personal channel drew. Casey admitted he would "disappear and hide" from the CNN work, retreating to his own YouTube channel because "at least I would be able to yield something."
+The numbers told the story. Beme's 22-person team produced only 40 videos during the CNN era. Most had fewer than 100,000 views, a fraction of the millions Casey's personal channel drew. Neistat told BuzzFeed News in 2018 that he retreated to his own videos when he couldn’t find his way at CNN.
 
 He walked away in January 2018, less than 14 months after the acquisition. "I don't think I'm giving CNN what I want to give them," he said, "and I don't think they're getting value from me."
 
@@ -336,7 +336,7 @@ The documentary examines the creator economy that incentivized Dobrik's worst in
 
 It's a striking film for Casey to make. Because in many ways, the creator economy he's dissecting is the one he helped build. His daily vlog format. His "Do What You Can't" ethos. His demonstration that a single person with a camera could build an empire. He built the template. Then he watched what happened when other people used it without the one thing he happened to have: an internal compass that eventually said stop.
 
-Casey hasn't explicitly said "I see myself in Dobrik." But he's said enough. "It feels like influence is much more valued than creativity and that sucks," he told Rich Roll. And the admission that his own vlog persona was "bullshit," that the hustle he glorified was a performance, suggests a man who understands the template's dangers from the inside.
+Casey hasn't explicitly said "I see myself in Dobrik." But he's said enough. In 2022 he told Rich Roll that he worried influence had become more valuable than creativity. And the admission that his own vlog persona was "bullshit," that the hustle he glorified was a performance, suggests a man who understands the template's dangers from the inside.
 
 The documentary remains in limited release.
 

@@ -54,7 +54,7 @@ citations:
   - 'https://people.com/tv/who-is-natalie-viscuso-henry-cavill/'
 faqs:
   - question: "What is Henry Cavill's personality type?"
-    answer: "Henry Cavill is an Enneagram Type 2 (The Helper), specifically a 2w1. The pattern shows in the WoW raid he refused to bail on while Zack Snyder was calling about Superman, the 12-year silence about meeting Russell Crowe at Stowe before they played father and son in Man of Steel, the 300 lines of Warhammer 40K dialogue he personally audited as producer, and the mirror that still occasionally tells him 'Look at you, you fat fuck' even after the cape."
+    answer: "Henry Cavill is an Enneagram Type 2 (The Helper), specifically a 2w1. The pattern shows in the WoW raid he refused to bail on while Zack Snyder was calling about Superman, the 12-year silence about meeting Russell Crowe at Stowe before they played father and son in Man of Steel, his work developing the Warhammer 40K adaptation as an executive producer, and the mirror that still occasionally tells him 'Look at you, you fat fuck' even after the cape."
     anchor: 'fat-cavill-was-the-actual-name'
   - question: 'Why did Henry Cavill almost miss the Superman role?'
     answer: "Cavill was deep in a World of Warcraft dungeon when Zack Snyder called to offer him Superman. He ignored the phone because he wouldn't bail on his anonymous teammates mid-raid. When he finally returned the call, he opened with 'I'm really sorry, I was saving someone's life' — a joke, but not entirely. For a Type 2, the Helper's operating system doesn't distinguish between teammates in a dungeon and a director on the phone. Both need you. You don't bail."
@@ -66,7 +66,7 @@ faqs:
     answer: "Cavill had read every Sapkowski novel, played the games, and campaigned for Geralt as the fan in the room. Sources told The Hollywood Reporter he repeatedly clashed with showrunner Lauren Schmidt Hissrich over tonal and character departures from the books, particularly in Season 2. His own line was diplomatic but pointed: 'I always had it in the back of my mind that if this was going to work, it had to be the books.' For a Type 2, the Helper becomes forceful when service to the people he feels responsible to is no longer possible. He didn't trash the show. He left."
     anchor: 'the-witcher-when-helpers-read-every-book'
   - question: 'Why did Henry Cavill take on Warhammer 40K as a producer?'
-    answer: "Amazon tapped Cavill as executive producer for the Warhammer 40,000 cinematic universe, and he personally audited over 300 individual lines of dialogue, terminology, and world-building detail. 'This is the stuff I've been dealing with since I was a kid,' he said. 'It is the greatest privilege of my professional career.' For a Type 2 who has spent his career acting out other people's visions, Warhammer is the first time his hand is on the tiller — and the instinct, even with creative authority, is to serve the lore and the community rather than impose."
+    answer: "Amazon named Cavill an executive producer of its Warhammer 40,000 adaptation. On Happy Sad Confused in 2024 he said Warhammer had occupied his imagination since childhood and described the opportunity as the greatest privilege of his professional career."
     anchor: 'lines-of-lore-how-a-helper-becomes-a-producer'
 path: src/blog/people/drafts/Henry-Cavill.md
 content_quality:
@@ -96,11 +96,11 @@ FEEDBACK (2026-02-18):
 
 Henry Cavill was deep in a dungeon, teammates relying on him, the kind of moment gamers know you can't pause. The phone kept buzzing. He ignored it.
 
-"The phone's ringing and I'm ignoring it," he later told Jay Leno, "because I'm not going to bail on these guys."
+In coverage of his 2013 *Tonight Show* appearance, Cavill recalled ignoring the phone because his teammates were relying on him.
 
 The caller was Zack Snyder. The message: you're Superman.
 
-By the time Cavill saw the missed call and rang back, Snyder had already hung up. He called again immediately. "I'm really sorry," he said. "I was saving someone's life."
+As Cavill told Conan in 2016, he called Snyder back and joked, “I’m really sorry, I was saving someone’s life.”
 
 It was a joke. But it wasn't entirely a joke. Because Henry Cavill, the man who would spend a decade embodying the most powerful being on Earth, almost missed the role because abandoning anonymous strangers in a video game felt wrong to him on a cellular level.
 
@@ -113,7 +113,7 @@ That instinct has a name in personality psychology. The [Enneagram Type 2](/enne
 <li><b>The WoW Call:</b> Nearly missed the Superman role because he wouldn't abandon his online teammates mid-raid. The Helper's loyalty in miniature.</li>
 <li><b>The Silent Reunion:</b> Worked alongside Russell Crowe for months on Man of Steel without ever mentioning they'd met 12 years earlier. The Helper who never wants to impose.</li>
 <li><b>Bullying → Empathy:</b> "Fat Cavill" at boarding school didn't produce bitterness. It produced an actor who says the cruelty "helped me read people very well."</li>
-<li><b>300 Lines of Lore:</b> As Warhammer 40K producer, personally audited over 300 lines of dialogue and world-building detail. The Helper stewarding what millions of fans care about.</li>
+<li><b>Stewarding Warhammer:</b> As an executive producer, Cavill is helping adapt a world he has imagined since childhood.</li>
 <li><b>The Mirror Paradox:</b> Superman himself looks in the mirror and says "Look at you, you fat fuck." The Helper whose self-worth never catches up to what he gives.</li>
 <li><b>Family of Five:</b> Calls his daughter's birth "the most important time of his life" and counts his two dogs in the family headcount. The Helper whose circle of care keeps expanding.</li>
 </ul>
@@ -146,7 +146,7 @@ Between setups, he walked up to one of the biggest movie stars in the world and 
 
 Henry kept the note.
 
-Twelve years later, the two men were in a gym in Naperville, Illinois, training side by side every day for months. Crowe was playing Jor-El in Man of Steel. Cavill was playing his son, Superman.
+Twelve years later, the two men were in a gym in Los Angeles, training side by side every day for months. Crowe was playing Jor-El in Man of Steel. Cavill was playing his son, Superman.
 
 Cavill never said a word about their previous meeting.
 
@@ -164,9 +164,9 @@ Most actors would have led with that story on day one. Cavill swallowed it for m
 
 Before Superman, Henry Cavill was Empire magazine's "unluckiest man in Hollywood."
 
-The list of near-misses is almost comical. He was the final choice for James Bond in Casino Royale; the director reportedly preferred him, but Barbara Broccoli chose Daniel Craig because Cavill, at twenty-two, looked too young. Stephenie Meyer wrote Twilight with Cavill as her mental model for Edward Cullen, later mourning publicly: "Henry Cavill is now twenty-four years old. Let us have a moment of quiet in which to mourn." He was in consideration for Batman Begins. He auditioned for Cedric Diggory in Harry Potter. He was passed over for Superman Returns in 2006.
+The list of near-misses is almost comical. He was the final choice for James Bond in Casino Royale; the director reportedly preferred him, but Barbara Broccoli chose Daniel Craig because Cavill, at twenty-two, looked too young. Stephenie Meyer named Cavill as her personal choice for Edward Cullen and said she had no say in casting. She later wrote: "Henry Cavill is now twenty-four years old. Let us have a moment of quiet in which to mourn." He was in consideration for Batman Begins. He auditioned for Cedric Diggory in Harry Potter. He was passed over for Superman Returns in 2006.
 
-Seven franchise-defining roles. Seven rejections.
+Some of those roles were auditions. Edward Cullen was a novelist’s wish.
 
 For a Type 2, whose core fear is being unwanted, being told _you're not needed here_, this should have been devastating. And it probably was, privately. But Cavill's public response was unfailingly gracious. No bitter interviews. No "they made a mistake" energy.
 
@@ -214,13 +214,13 @@ And perhaps most endearingly: "I'm a serious geek. I mean I seriously want to ow
 
 Even his fantasies involve creatures he'd have to take care of.
 
-## 300 Lines of Lore: How a Helper Becomes a Producer
+## How a Warhammer Fan Became a Producer
 
 The Warhammer hobby evolved into something larger. Amazon tapped Cavill as executive producer on their Warhammer 40,000 cinematic universe, and his approach to the role reveals what happens when a Type 2 moves from serving someone else's vision to stewarding a community's dream.
 
-"It is the greatest privilege of my professional career to have this opportunity," Cavill said. "This is the stuff I've been dealing with since I was a kid. This is the stuff I spend my free time daydreaming about."
+On Happy Sad Confused in 2024, Cavill said Warhammer had occupied his imagination since childhood and still did as an adult.
 
-The work has been meticulous. Cavill personally audited more than 300 individual lines of dialogue, terminology, and world-building detail, a lore review that most producers would delegate. He described the process with the exhaustive care of someone who takes the responsibility personally: "Together, we've been sifting through the plethora of incredible characters and poring over old tomes and texts."
+He described the process with the exhaustive care of someone who takes the responsibility personally: "Together, we've been sifting through the plethora of incredible characters and poring over old tomes and texts."
 
 "It is a tricky IP, and a very complex IP, and that's what I love about it," he told Esquire. "The challenges that come with putting this on the page in a way that is doing justice to that complexity, that trickiness, and that nuance, is a challenge I'm enjoying enormously."
 
@@ -329,7 +329,7 @@ Not because he didn't want the role. Not because he wasn't ambitious. Because pe
 
 Twelve years before that call, a chubby sixteen-year-old approached Russell Crowe between takes and asked for career advice. Twelve years after, that same kid stood next to Crowe every day and never once brought it up.
 
-The thread connecting those moments is the same thread that runs through the bullying he forgave, the rejections he absorbed, the mirror that still sometimes says _fat fuck_, the dog named after Superman's real identity, the 300 lines of lore he audited by hand, the daughter he counts alongside his dogs as family.
+The thread connecting those moments is the same thread that runs through the bullying he forgave, the rejections he absorbed, the mirror that still sometimes says _fat fuck_, the dog named after Superman's real identity, the Warhammer adaptation he took on as a producer, the daughter he counts alongside his dogs as family.
 
 Henry Cavill's whole life is a study in what it looks like when a Helper finally gets the call — and what it costs to be the kind of person who almost didn't answer it.
 

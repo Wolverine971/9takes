@@ -224,7 +224,7 @@ He dated [Zendaya](/personality-analysis/zendaya) during _Euphoria_ but publicly
 
 He paints, but won't discuss what he paints, because he worries that talking about it would "jeopardize what he gets out of it." He photographs everything on set, a habit that started after watching a documentary about Heath Ledger told entirely through Ledger's own photos and Super 8 footage. He reads voraciously: Sartre, Beckett, Joan Didion. He writes in Moleskine journals. He once co-wrote a one-act play. This is the 4w5 wing in daily operation: the emotional intensity turned inward, channeled through intellectual accumulation and private creative ritual. He doesn't just feel things. He builds private systems for processing what he feels.
 
-He calls his favorite part of any job the private research phase ("You're like the detective with the red string") where references multiply until everyday life starts echoing the character. Then you show up to set and fear it was all coincidence. "Why did I study how a cheetah walks?" he joked.
+He calls his favorite part of any job the private research phase ("You're like the detective with the red string") where references multiply until everyday life starts echoing the character. Then you show up to set and fear it was all coincidence. He joked about second-guessing how long he had spent studying a cheetah’s walk.
 
 When asked if he collects anything, he said: "Curiosities, the little tickets and weighted things. Little bags of treasure." Small, tactile objects that carry personal meaning, the kinds of things that anchor you to specific moments in time. It's a collector's instinct that isn't about value. It's about memory.
 

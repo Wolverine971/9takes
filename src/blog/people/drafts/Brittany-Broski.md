@@ -62,7 +62,7 @@ faqs:
     answer: "Most creators find a niche and optimize it. Brittany has gone from TikTok to YouTube to TikTok's official podcast to 'Violating Community Guidelines' to 'The Broski Report' to 'Royal Court' to releasing original music — each move once the prior format felt mastered or limiting. Type 7s expand rather than deepen because staying in one place feels like being trapped."
     anchor: 'building-an-empire-on-enthusiasm'
   - question: 'What happened between Brittany Broski and Sarah Schauer?'
-    answer: "Their podcast 'Violating Community Guidelines' ended abruptly with a 'Series Finale' in December 2023, and Sarah hinted on Instagram that the decision was 'out of her and Broski's hands.' Neither has publicly explained what happened. For a Type 7 who processed getting fired live on camera and turned a situationship into her debut single, the silence is the giveaway — it's the only chapter she hasn't made into content."
+    answer: "Their podcast 'Violating Community Guidelines' ended abruptly with a 'Series Finale' in December 2022, and Sarah hinted on Instagram that the decision was 'out of her and Broski's hands.' Neither has publicly explained what happened. For a Type 7 who processed getting fired live on camera and turned a situationship into her debut single, the silence is the giveaway — it's the only chapter she hasn't made into content."
     anchor: 'the-sarah-schauer-chapter'
   - question: 'Why is Brittany Broski''s health journey a Type 7 stress signal?'
     answer: "In 2024 she documented her PCOS diagnosis and a 27-pound transformation through Metformin, Semaglutide, dietary changes, and consistent exercise. The systematic self-examination — tracking diet against mood, naming seasonal depression, building 'safety systems' — is the Type 7 stress move toward Type 1 perfectionism. The body forced her to confront symptoms she couldn't outrun with distraction."
@@ -167,7 +167,7 @@ Despite frequent relocations, Texas remained home base. Her mother Heather's Tex
 
 Her mother Heather runs "Texas Ghost Gals," a professional ghost hunting operation. That comfort with the unconventional clearly got passed down. Meanwhile, her father's musical taste became part of Brittany's emotional DNA.
 
-**"Mom loved The Monkees, and dad dug bluegrass and classic fifties pop,"** Brittany has shared.
+Atlantic Records’ 2025 biography says Broski grew up hearing the Monkees, bluegrass and 1950s pop.
 
 This musical heritage shows up in her artistic choices decades later. It explains why her debut single "The Sun" leans into vintage rock influences and why she cites Hozier, Florence + the Machine, and Mumford and Sons as inspirations.
 
@@ -241,7 +241,7 @@ The timeline tells the story:
 
 **2021:** Hosted TikTok's official podcast "For You"
 
-**2022-2023:** Co-hosted "Violating Community Guidelines" podcast with Sarah Schauer (ended abruptly in December 2023)
+**2022:** Co-hosted "Violating Community Guidelines" podcast with Sarah Schauer (ended abruptly in December 2022)
 
 **2023-present:** Launched "The Broski Report" solo podcast (reached #4 on Spotify's USA Top Podcasts, now over 1 million YouTube followers)
 
@@ -259,7 +259,7 @@ When Brittany moved to LA in December 2019, she moved with fellow TikToker Sarah
 
 The podcast explored the internet's weirdest corners (firearm sales on Facebook Marketplace, AI influencers, deep fakes) with the chemistry of two friends who genuinely enjoyed each other's company. It reached impressive numbers and solidified their status as a comedy duo.
 
-Then in December 2023, things ended abruptly.
+Then in December 2022, things ended abruptly.
 
 They uploaded a "Series Finale" episode, and fans were left without explanation. Sarah hinted on Instagram Story that the decision was "out of her and Broski's hands" and that she was "upset but there was nothing I could do."
 
@@ -277,7 +277,7 @@ The show started in her spare bedroom. Now in its third season, it features gues
 
 When Paul Mescal appeared in November 2025, Brittany called it a dream fulfilled. He'd been at the top of her wish list since the show's inception. She flew to London to recreate her Royal Court set for the interview.
 
-**"By the end of the episode we were giggling like little girls,"** she said. **"A big goal of mine is to keep legitimizing 'Royal Court' because I still feel like with old Hollywood, there's this snooty attitude sometimes towards content creators. It's a new version of the same job, and it's just as legitimate as any of the traditional white guy late night hosts."**
+Broski told TheWrap in 2025 that she and Paul Mescal were laughing together by the end of Royal Court.
 
 ## Brittany's Mind: Etymology, Knitting, and Controlled Chaos
 
@@ -321,9 +321,8 @@ This reveals the Type 7's growing awareness of vulnerability costs. The very ope
 
 ### "Broski Nation" and Parasocial Reciprocity
 
-In a September 2025 Bustle interview, Brittany made a striking admission about her relationship with her audience:
 
-**"Broski Nation is why I do this sh*t. I am as parasocially attached to them as they are to me... I know the power of a community and finding someone online who you just f*cking love, so I try to be really thoughtful and careful with that."**
+In Bustle in 2025, Broski said she feels attached to her fans and gets something out of the community herself.
 
 Unusual language for a creator. She's not just acknowledging that fans feel connected to her. She feels equally connected to them. This reflects the Type 7w6's deep need for belonging and mutual loyalty. The enthusiasm isn't just broadcast. It's a two-way street of genuine attachment.
 
@@ -347,7 +346,7 @@ This reveals the Type 7's hidden insecurity. The exuberant persona isn't armor. 
 
 **"It was difficult at first,"** she admitted. **"I'm such a people pleaser, I'm a Taurus. It's hard to change everything about yourself immediately so that people will like you and that's just a never-ending spiral."**
 
-But she's found her footing: **"I genuinely don't care if you don't like me because I know my worth."**
+The Hollywood Reporter described Broski in 2025 as confident enough to accept that some people dislike her.
 
 ## The Health Journey: When Type 7 Meets Type 1
 

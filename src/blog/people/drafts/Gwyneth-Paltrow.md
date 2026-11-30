@@ -54,10 +54,10 @@ citations:
   - 'https://en.wikipedia.org/wiki/Conscious_uncoupling'
 faqs:
   - question: "What is Gwyneth Paltrow's personality type?"
-    answer: "Gwyneth Paltrow is a self-identified Enneagram Type 1, The Perfectionist. She told The Hollywood Reporter in 2024 that 'especially as an Enneagram 1' she fixates on being morally misread. The pattern shows in her therapist's framing of her 'evil shadow' suppressed rage, the optimization-as-mission engine behind Goop, the 'conscious uncoupling' framework applied to divorce, and the burnout from making fifteen films in five years because she 'didn't know how to say no.'"
+    answer: "Gwyneth Paltrow is a self-identified Enneagram Type 1, The Perfectionist. She told The Hollywood Reporter in December 2025 that she was an Enneagram One and described her frustration at being misrepresented. The pattern shows in her therapist's framing of her 'evil shadow' suppressed rage, the optimization-as-mission engine behind Goop, the 'conscious uncoupling' framework applied to divorce, and the burnout from making fifteen films in five years because she 'didn't know how to say no.'"
     anchor: 'what-is-gwyneth-paltrows-personality-type'
   - question: 'What does Gwyneth Paltrow mean by the "evil shadow"?'
-    answer: "Her therapist coined the term for 'the part of you where rage lives.' Type 1s believe good people don't get angry, so they bottle it, simmer, and perfect. Paltrow's therapeutic work centers on actually accessing that shadow — 'there's a freedom there.' Naming and meeting the suppressed anger is the integration arrow for a 1, the move toward Type 7's freedom rather than rigid self-control."
+    answer: "Paltrow says her therapist uses the term for the part of her that holds rage. Type 1s believe good people don't get angry, so they bottle it, simmer, and perfect. Paltrow's therapeutic work centers on actually accessing that shadow — 'there's a freedom there.' Naming and meeting the suppressed anger is the integration arrow for a 1, the move toward Type 7's freedom rather than rigid self-control."
     anchor: 'the-evil-shadow'
   - question: 'Why did Gwyneth Paltrow start Goop?'
     answer: 'Goop launched in 2008, six years after her father Bruce died of oral cancer. Type 1s convert grief into mission: if she could optimize wellness, maybe she could spare other women her loss. The same compulsion that made her fly to Italy on her thirtieth birthday and lose her father to a sudden hemorrhage now drives the $250 million crusade — jade eggs, vagina candles, ghost-kitchen Goop pizza, all stamped with the same belief that the right routine can fix what grief cannot.'
@@ -106,7 +106,7 @@ But behind the curated minimalism and $75 candles lies a woman in constant battl
 <summary class="accordion">TL;DR: Why Gwyneth Paltrow is an Enneagram Type 1</summary>
 <div class="panel">
 <ul>
-<li><b>Self-Identified Type 1:</b> Gwyneth explicitly identifies as "an Enneagram 1" in interviews, describing herself as someone characterized by "a desire to be good."</li>
+<li><b>Self-identified Type 1:</b> Paltrow called herself an Enneagram One in a December 2025 Hollywood Reporter interview.</li>
 <li><b>The Inner Critic:</b> Her therapeutic work centers on what she calls the "evil shadow," the suppressed rage that Type 1s bottle up because good people shouldn't be angry.</li>
 <li><b>Perfectionism as Mission:</b> From wellness optimization to "conscious uncoupling," everything must be done the right way. Goop isn't just a business. It's a crusade to help women live better.</li>
 <li><b>Criticism Cuts Deep:</b> When her good intentions are questioned, it wounds her core identity. Her trauma isn't about being disliked. It's about being morally misconstrued.</li>
@@ -125,7 +125,7 @@ The childhood wound: believing you must be perfect to be worthy of love. This of
 
 The 1's signature emotion is anger. But you'd never know it. Unlike [Type 8s](/enneagram-corner/enneagram-type-8) who express anger openly, Type 1s believe good people don't get angry. So they repress it, simmer, and perfect.
 
-Gwyneth embodies this pattern with striking clarity. In a 2024 interview with The Hollywood Reporter, she revealed: "Especially as an Enneagram 1 (a personality type characterized by a desire to be good), you're like, 'I never said that. I didn't mean that. Stop using my life as clickbait.'"
+In a December 2025 Hollywood Reporter interview, Paltrow identified herself as an Enneagram One and described her response to feeling misrepresented.
 
 That response captures her core need: to be understood correctly, to have her good intentions acknowledged.
 
@@ -213,7 +213,7 @@ Within a year, they'd married. By May 2004, they'd welcomed Apple. Two years lat
 
 The relationship was different from her Hollywood romances. Chris was private where Gwyneth was public. Spiritual where she was entrepreneurial. He wanted meditation retreats; she was building a lifestyle empire.
 
-"We were close, though we never fully settled into being a couple," she later reflected. "We just didn't quite fit together. There was always a bit of unease and unrest. But man, did we love our children."
+In British Vogue in 2020, Paltrow wrote that she and Martin “had never fully settled into being a couple.”
 
 Her response to grief: channeling it into mission.
 
@@ -315,7 +315,7 @@ The quintessentially Gwyneth detail: they didn't move in together until a year a
 
 A Type 1 optimizing even the timeline of cohabitation. Making sure the blended family transition was done correctly.
 
-"I know my ex-husband was meant to be the father of my children," she wrote, "and I know my current husband is meant to be the person I grow very old with. Conscious uncoupling lets us recognize those two different loves can coexist."
+In British Vogue in 2020, Paltrow wrote that the two kinds of love could “coexist and nourish each other.”
 
 ### Parenting Without Passing on the Perfectionism
 
@@ -341,7 +341,7 @@ Both children are pursuing creative careers. Apple describes herself as "born a 
 
 Amy Odell's biography describes Gwyneth as "one of the most resented celebrities in the world." The backlash began, Gwyneth believes, with that first Goop newsletter in 2008.
 
-"People were like, 'What the f--- is she doing? We don't like this. This is weird,'" she recalled. "I challenged a very comfortable perception of who I was."
+In The Hollywood Reporter in 2025, Paltrow recalled that people had found her move into wellness strange.
 
 "Being the person that people perceive me to be is inherently traumatic," she told Harper's Bazaar.
 

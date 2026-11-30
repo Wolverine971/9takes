@@ -57,12 +57,12 @@ faqs:
     answer: 'Churchill maps onto Enneagram Type 8, the Challenger — a leader whose iron will and public tears came from the same source: a refusal to be invisible. The boy who wrote desperate letters to a mother who never answered grew into the man who made sure no one could ever ignore him again.'
     anchor: 'what-is-winston-churchills-personality-type'
   - question: "What was Winston Churchill's 'Black Dog' and how did depression affect him?"
-    answer: "The Black Dog was Churchill's term for the severe depression that stalked him for most of his adult life. For a Type 8, depression is especially disorienting because the Challenger's operating system runs on action; when the fuel drops out, the 8 is left with a body built for confrontation and nothing to confront. Churchill's painting, writing, and bricklaying were literal coping structures."
+    answer: "Churchill used the phrase “Black Dog” in a 1911 letter to Clementine about a low period that had lifted. The extent and duration of his depression remain disputed. His daughter later described painting as a lasting source of consolation."
     anchor: 'winston-churchills-black-dog-and-depression'
 path: src/blog/people/drafts/Winston-Churchill.md
 ---
 
-<p class="firstLetter">Churchill wept. Openly, repeatedly, at funerals, during films, upon walking through bombed neighborhoods. The man who stared down Hitler and addressed the Commons with "We shall fight on the beaches" would cry at a school choir. He battled what he called his "Black Dog" of depression for most of his adult life. He kept a photograph of his childhood nanny on his nightstand until the day he died — seventy years after her death.</p>
+<p class="firstLetter">Churchill wept. Openly, repeatedly, at funerals, during films, upon walking through bombed neighborhoods. The man who stared down Hitler and addressed the Commons with "We shall fight on the beaches" would cry at a school choir. In 1911 he wrote to Clementine about his relief that what he called his “Black Dog” had lifted. He kept a photograph of his childhood nanny on his nightstand until the day he died — seventy years after her death.</p>
 
 This is not the bronze statue Churchill. This is the one who admitted, "I've always been blubbery. You have to get used to it."
 
@@ -86,7 +86,7 @@ The letters often went unanswered.
 
 But one person loved him without conditions: Elizabeth Everest, his nanny. He called her "Woom" (the closest he could get to "Woman" as a toddler), and she became his entire world.
 
-As Churchill wrote in his autobiography: "**My nurse was my confidante. Mrs Everest it was who looked after me and tended all my wants. It was to her I poured out all my many troubles.**"
+America’s National Churchill Museum quotes Churchill remembering his nanny as the person he confided in.
 
 Violet Asquith captured Mrs. Everest's role precisely: "She was his comforter, his strength and stay, his one source of unfailing human understanding. She was the fireside at which he dried his tears and warmed his heart. She was the night-light by his bed. She was security."
 
@@ -102,13 +102,13 @@ This documentary clip captures the emotional architecture of Churchill's early y
 
 ## Winston Churchill's Black Dog and Depression
 
-Churchill famously called his depression his "Black Dog." The phrase came from Victorian nannies describing bad moods, but Churchill applied it to something far more serious.
+In a 1911 letter, Churchill used the image of a “Black Dog” when writing to Clementine about his own low moods.
 
 In 1911, he wrote to Clementine: "**I think this man might be useful to me, if my Black Dog returns. He seems quite away from me now. It is such a relief. All the colours came back into the picture.**"
 
-The colors going out of the picture. That's depression — not as metaphor, but as physical experience.
+Churchill’s image of colors returning gives a sense of the relief he felt.
 
-His doctor, Lord Moran, observed "prolonged fits of depression" throughout Churchill's life and later diagnosed him with what we'd now call bipolar tendencies. For decades, Churchill avoided standing too close to train platforms and ship railings.
+Lord Moran later discussed Churchill’s moods in his account as his physician. What the surviving evidence establishes about their severity and duration remains disputed.
 
 As he confessed: "**I don't like standing near the edge of a platform when an express train is passing through... A second's action would end everything.**"
 
@@ -204,9 +204,9 @@ She sat down and wrote a letter. Tore it up. Rewrote it.
 
 She reported that his private secretaries had agreed to "**behave like schoolboys and 'take what's coming to them' and then escape out of your presence shrugging their shoulders.**" That at conferences, he was so contemptuous that "**presently no ideas, good or bad, will be forthcoming.**"
 
-Then her own observation: "**My Darling Winston, I must confess that I have noticed a deterioration in your manner; and you are not as kind as you used to be.**"
+In her June 1940 letter, Clementine told him, “you are not so kind as you used to be.”
 
-Her counsel: "**It is for you to give the Orders... with this terrific power you must combine urbanity, kindness, and if possible Olympic calm.**"
+In June 1940, Clementine reminded Winston how much power he held over colleagues and urged him to temper it with kindness.
 
 No written reply exists. Their daughter Mary speculated they spoke about it in person — and that Winston took it to heart. Many people who subsequently served under him recorded their admiration for him as a leader and their affection for him as a human being.
 
@@ -272,7 +272,7 @@ Churchill showed this pattern his whole life. The painting. The prolific writing
 
 In genuine growth, 8s move toward Type 2. They become more attuned to others' needs. More willing to be seen without the shell on.
 
-Churchill had this too. His devotion to Clementine. His fierce loyalty to friends. His capacity for tears — at school choirs, at films, at bomb sites. The June 1940 letter from Clementine worked precisely because the 2-direction was already there. He could hear "you are not as kind as you used to be" and actually change, because kindness wasn't foreign to him — just buried under the armor.
+Churchill had this too. His devotion to Clementine. His fierce loyalty to friends. His capacity for tears — at school choirs, at films, at bomb sites. The June 1940 letter from Clementine worked precisely because the 2-direction was already there. He could hear "you are not so kind as you used to be" and actually change, because kindness wasn't foreign to him — just buried under the armor.
 
 The man who could be brutal and domineering could also be tender and undone. That is the 8's actual range.
 
@@ -280,7 +280,7 @@ The man who could be brutal and domineering could also be tender and undone. Tha
 
 Churchill learned at Blenheim Palace that no one was coming to save him. He built an identity that would never again need anyone the way that boy needed his parents. And then he spent 57 years needing Clementine, kept Mrs. Everest's photograph by his bed, and cried at films.
 
-"**History will be kind to me,**" he once said, "**for I intend to write it.**"
+In the [House of Commons in 1948](https://api.parliament.uk/historic-hansard/commons/1948/jan/23/foreign-affairs), Churchill suggested MPs “leave the past to history, especially as I propose to write that history myself.”
 
 He did. Both ways. The defender of freedom who let millions starve. The man who focused a nation's courage while privately edging away from train platforms. For all his failures — and they killed people — when Western civilization needed someone willing to stand alone against something genuinely evil, Churchill was there.
 

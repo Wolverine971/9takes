@@ -57,7 +57,7 @@ faqs:
     answer: "Kanye West is an Enneagram Type 7 (The Enthusiast) with an 8 wing. The pattern shows in recording 'Through the Wire' two weeks after a near-fatal crash with his jaw wired shut, twelve studio albums that never repeat a sound, the serial pivots into fashion, architecture, religion, and politics, and the stress collapse into rigid moral absolutism — the most flexible mind in music gripping fixed points when the reframing engine stalls."
     anchor: 'what-is-kanye-wests-personality-type'
   - question: "How did the 2002 car crash shape Kanye West's career?"
-    answer: "He fell asleep at the wheel after a late Roc-A-Fella session and shattered his jaw. Within three days of nearly dying he was writing 'Through the Wire,' and within two weeks he recorded it through the metal holding his mouth together. In his January 2026 Wall Street Journal apology, he revealed the crash also injured his right frontal lobe — a possibility never raised at the time and not properly diagnosed until 2023."
+    answer: "He fell asleep at the wheel after a late Roc-A-Fella session and shattered his jaw. Within three days of nearly dying he was writing 'Through the Wire,' and within two weeks he recorded it through the metal holding his mouth together. In his January 2026 Wall Street Journal apology, he said he believed the crash had also injured his right frontal lobe and that this had gone undiagnosed until 2023. This is West’s account of his medical history."
     anchor: 'the-wire-that-never-came-off'
   - question: 'Why did Adidas drop Kanye West?'
     answer: "In October 2022 he wore a 'White Lives Matter' shirt at Paris Fashion Week, posted he was going 'death con 3 on JEWISH PEOPLE,' praised Hitler on Alex Jones's show, and denied the Holocaust. Adidas, Gap, Balenciaga, Vogue, Universal, and CAA all severed ties, and Forbes estimated his net worth fell from roughly $2 billion to $400 million. For a man whose identity is built on the next creation, losing the platform to create was amputation, not just bankruptcy."
@@ -83,7 +83,7 @@ content_quality:
 path: src/blog/people/drafts/kanye.md
 ---
 
-> "Creative output, you know, is just pain. I'm going to be cliché for a minute and say that great art comes from pain."
+In a June 2013 *New York Times* interview, West connected his creative work with his experience of pain.
 
 <p class="firstLetter">Two weeks after his jaw was wired shut from a near-fatal car crash, Kanye West walked into Record Plant Studios and pressed record. October 2002. His face was still swollen. He took pain medication between takes. The words came out garbled, distorted, barely intelligible through the metal holding his mouth together.</p>
 
@@ -143,7 +143,7 @@ But even then, even in triumph, the restlessness was visible. He wasn't satisfie
 
 On November 10, 2007, Donda West died at age 58 from complications following cosmetic surgery: liposuction, a tummy tuck, breast reduction. Five and a half hours on the table.
 
-"If I had never moved to L.A., she'd be alive," Kanye said.
+In a 2015 *Q* interview reported by [E!](https://www.eonline.com/news/670934/kanye-west-talks-about-mother-donda-west-s-death-in-q-interview-quot-if-i-had-never-moved-to-l-a-she-d-be-alive-quot), West said he blamed the move to Los Angeles for his mother’s death.
 
 That sentence carries more weight than any lyric he's ever written. The guilt is embedded in the geography. He moved to the city famous for its obsession with appearance, and his mother followed, and the pressure of that city's beauty standards may have led to the surgery that killed her.
 
@@ -236,7 +236,7 @@ In November 2016, Kanye was hospitalized for a psychiatric emergency during the 
 
 In the Charlamagne Tha God interview in 2018, he talked about it for the first time with genuine candor.
 
-"Fear, stress, control, being controlled, manipulation... like being a pawn in a chess piece [sic] of life." That's what caused the breakdown.
+In his 2018 conversation with Charlamagne Tha God, West described feeling manipulated and controlled.
 
 But then he said something more revealing: "I never had the empathy for people who lacked confidence. I had so much of it, I didn't know what it was like to be without it."
 
@@ -246,7 +246,7 @@ That sentence is a window into the architecture of his mind. For decades, Kanye'
 
 That was his account of the breakthrough. The lesson didn't hold. Within two years, the engine was running again, faster, louder, more erratic. The presidential campaign announced from the shower. The increasingly unpredictable public behavior. Each new venture arriving right as the previous one became untenable.
 
-The bipolar diagnosis adds another dimension. In his January 2026 Wall Street Journal apology, Kanye connected dots that had been floating for twenty-four years: the 2002 car crash fractured his jaw _and_ injured his right frontal lobe, but "comprehensive scans were not done, neurological exams were limited, and the possibility of a frontal-lobe injury was never raised." He said it wasn't properly diagnosed until 2023.
+In a January 2026 advertisement in *The Wall Street Journal*, West said he believed the 2002 crash that fractured his jaw had also injured his right frontal lobe. He said that injury went undiagnosed until 2023. The account comes from West himself.
 
 He described a "four-month-long manic episode of psychotic, paranoid and impulsive behavior that destroyed my life," and dated it to early 2025.
 
@@ -286,7 +286,7 @@ But even the new world started showing cracks. Reports of rough patches. Bianca 
 
 The apology, when it came in January 2026, was delivered the way Kanye delivers everything. As a production. A full-page Wall Street Journal ad titled "To Those I've Hurt." He attributed the behavior to the brain injury from the 2002 crash and a "four-month-long manic episode" in early 2025, the period of the swastika shirts. "I am not a Nazi or an antisemite. I love Jewish people," he wrote. He said he was committed to "accountability, treatment, and meaningful change."
 
-The ADL answered that the apology was "long overdue and doesn't automatically undo his long history of antisemitism," and listed the song, "the hundreds of tweets, the swastikas." Its point was the length of the record, which runs from 2022 through 2025, well past the four months the ad describes. "The truest apology would be for him to not engage in antisemitic behavior in the future," a spokesperson added.
+In a January 2026 statement to [Billboard](https://ca.billboard.com/music/music-news/kanye-west-apology-antisemitism-overdue-adl-1236162716/), the ADL called the apology overdue and said it did not undo the preceding years of antisemitism. The organization said West’s future behavior would matter.
 
 Two months later, he announced _Bully_, his twelfth studio album, and a world tour.
 

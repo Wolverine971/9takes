@@ -125,11 +125,11 @@ Ending swap-test: Hoboken / can't read a room / bone perfect / room unreadable /
 -->
 
 
-> "It's like a cheat code. Why would I not do this?"
+According to [People’s coverage](https://www.aol.com/articles/clavicular-know-controversial-looksmaxxing-influencer-200226000.html) of his *New York Times* interview, Peters recalled thinking he had found a shortcut.
 
 <p class="firstLetter">Shortly before his fifteenth birthday, Braden Peters ordered testosterone off the internet. He was a boy in suburban New Jersey who struggled with social cues. Small talk bewildered him. He didn't know how to read a room. But he'd found something on bodybuilding forums that promised a shortcut past all of it, a way to make the room read <em>him</em> instead.</p>
 
-His parents found the vials. They threw them away. He ordered more to a post office box. They kicked him out. He moved in with his grandmother. They "realised that there was kind of nothing that they could do to stop my ascension," he later said, using the looksmaxxing community's term for climbing a rigid genetic hierarchy — from "subhuman" at the bottom to "Chad" and, in Clavicular's own aspirational endpoint, "True Adam," a category so rare the forums consider it mythological.
+In Peters’s account, his parents found the vials. They threw them away. He ordered more to a post office box. They kicked him out. He moved in with his grandmother. They "realised that there was kind of nothing that they could do to stop my ascension," he later said, using the looksmaxxing community's term for climbing a rigid genetic hierarchy — from "subhuman" at the bottom to "Chad" and, in Clavicular's own aspirational endpoint, "True Adam," a category so rare the forums consider it mythological.
 
 He is twenty years old. He earns more than $100,000 a month streaming on Kick. He walked the runway at New York Fashion Week. He has made himself infertile. He named himself after a bone.
 
@@ -316,7 +316,7 @@ He told Piers Morgan he wasn't apologizing. He told Michael Knowles that vanity 
 
 ## The Strongest Counterargument
 
-The most sophisticated defense of Clavicular — and it exists, primarily among cultural commentators rather than fans — frames him as a diagnostic instrument rather than a disease. The Spectator called his transformations "authentic works of performance art." GQ called him "the greatest performance artist alive." A Substack essayist wrote that he was "darkly fascinated to see how far he can go because the distance he travels will be an exact measurement of how broken the old world is."
+The most sophisticated defense of Clavicular — and it exists, primarily among cultural commentators rather than fans — frames him as a diagnostic instrument rather than a disease. The Spectator called his transformations "authentic works of performance art." [GQ](https://www.gq.com/story/inside-claviculars-thirsty-tour-of-new-york-city) reported that a user on X called him “the greatest performance artist alive.” A Substack essayist wrote that he was "darkly fascinated to see how far he can go because the distance he travels will be an exact measurement of how broken the old world is."
 
 Under this reading, Clavicular is simply being honest about what society has always rewarded. Studies in social psychology confirm the Halo Effect: attractive people receive higher earnings, lighter criminal sentences, greater social influence. If the game is rigged toward beauty, optimizing for beauty is rational. He's not the problem. He's the mirror.
 

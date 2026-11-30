@@ -52,7 +52,7 @@ citations:
   - 'https://www.theovon.com'
 faqs:
   - question: 'What is Theo Von''s Personality Type?'
-    answer: 'Start here: "Sometimes you always feel eight years old, don''t you?" Theo told Dax Shepard. "I have to actively remind myself I''m not. It''s like a mantra." The forty-five-year-old podcast host, fronting one of the biggest shows on the planet, still has to run a daily checklist to convince himself he isn''t the tiny kid he once was.'
+    answer: "We read Von as an Enneagram Type 7 because he keeps finding a comic angle on painful memories. In his interview with Dax Shepard, Von asked whether Shepard sometimes still felt eight years old. It was Shepard who described the checklist he used to remind himself he was 49."
     anchor: 'what-is-theo-vons-personality-type'
   - question: 'Why is Theo Von typed as an Enneagram Type 7?'
     answer: 'The Type 7 case rests on the reframing-as-survival pattern that runs through his life: a childhood that should have broken him became his comedy goldmine, every wound got transformed into a bit before it could settle, and his deepest fear shows up as commitment terror — the 7''s anti-trap reflex misfiring inside relationships. His current crisis — quitting antidepressants to feel something real — is exactly the move a 7 spends a lifetime avoiding.'
@@ -302,7 +302,7 @@ But what happens when the man who built everything on transforming pain decides 
 
 ### Theo Von is an Enneagram Type 7
 
-Start here. "Sometimes you always feel eight years old, don't you?" Theo asked Dax Shepard. "I have to actively remind myself I'm not. It's like a mantra." A daily checklist to convince a forty-five-year-old comedian, fronting one of the biggest podcasts on the planet, that he isn't still the tiny kid he started as.
+“Sometimes you always feel eight years old, don’t you?” Von asked Dax Shepard on [This Past Weekend](https://www.youtube.com/watch?v=IOMZaQr9mPk). Shepard said he had to remind himself he was 49. Von recognized the childhood feeling quickly enough to ask about it.
 
 That's the voice of an [Enneagram Type 7](/enneagram-corner/enneagram-type-7). The core wound forms in childhood: the world can't meet your needs, pain is coming, and the only option is to stay ahead of it. The response? Become the person who doesn't need anyone or anything too much. Stay light. Stay moving. If something hurts, reframe it before it can settle.
 

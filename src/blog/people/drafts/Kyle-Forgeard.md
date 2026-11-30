@@ -44,7 +44,7 @@ faqs:
     answer: 'Enneagram Sevens are called "The Enthusiast," but the label undersells the psychology. Sevens don''t just enjoy new experiences. They need them. Their minds constantly generate alternatives, reframe negatives into positives, sprint toward the next horizon before the current one has fully landed. The core fear is being trapped: in pain, in boredom, in limitation.'
     anchor: 'what-is-kyle-forgeards-personality-type'
   - question: 'Why is Kyle Forgeard typed as an Enneagram Type 7?'
-    answer: 'Kyle shows the classic Type 7 pattern of using stimulation to outrun pain. He dropped out of Ryerson because the structure was slower than he was, drove 36 hours to LA on fumes at 20, turned arrests into content, launched an NFT before he had an operating plan for it, and partied his liver to 2/10 before agreeing to slow down. The "Full Send" philosophy is the Seven appetite given a brand name. His move toward Type 1 discipline after the health crisis (two-a-day training, public bloodwork, a 101-mile ultramarathon) is the Seven''s textbook integration path. The 8 wing shows up in his refusal to depend on any platform he doesn''t own.'
+    answer: 'Kyle shows the classic Type 7 pattern of using stimulation to outrun pain. He dropped out of Ryerson because the structure was slower than he was, drove 36 hours to LA on fumes at 20, turned arrests into content, launched an NFT before he had an operating plan for it, and described a conversation about his liver health as a reason to slow down. The "Full Send" philosophy is the Seven appetite given a brand name. His move toward Type 1 discipline after the health crisis (two-a-day training, public bloodwork, a 101-mile ultramarathon) is the Seven''s textbook integration path. The 8 wing shows up in his refusal to depend on any platform he doesn''t own.'
     anchor: 'why-is-kyle-forgeard-typed-as-an-enneagram-type-7'
 twitter: 'https://twitter.com/KyleForgeard'
 instagram: 'https://instagram.com/kyle'
@@ -73,11 +73,11 @@ FEEDBACK (2026-04-03):
 - TO REACH A (9.0): (1) Rewrite the opening — lead with the liver detail or a more surprising quote, not the generic health epiphany line. (2) Tighten the business metrics section — pick the 2-3 most revealing numbers and weave them into story. (3) The "Man Off Camera" section's speculation about romantic life ("relationships require sitting still") is insightful but slightly hedged — commit to the observation or cut it. (4) The Drake/ultramarathon digression about 416 vs 905 area codes is interesting but breaks momentum mid-run.
 -->
 
-> "I need to make a change or I'm not going to last. Everything I'm doing is going to be for nothing if I don't have my mental health and my physical health."
+On The Ultimate Human in 2024, Forgeard recalled realizing he had to change how he was living.
 
-<p class="firstLetter">Kyle Forgeard's liver was functioning at 2 out of 10. His testosterone had cratered to the mid-300s, the levels of a man twice his age. His blood sugar was high, his vitamin D was low, and years of being the guy who would do anything had quietly eaten him alive from the inside.</p>
+<p class="firstLetter">On *The Ultimate Human*, Kyle Forgeard asked Gary Brecka to rate his liver health on a ten-point scale. Brecka answered roughly two or three, a conversational estimate. His testosterone had cratered to the mid-300s, the levels of a man twice his age. His blood sugar was high, his vitamin D was low, and years of being the guy who would do anything had quietly eaten him alive from the inside.</p>
 
-This was summer 2023. Kyle was 29, co-owner of a hard seltzer brand valued at a quarter of a billion dollars, host of a podcast that had platformed a sitting president three times, and the architect of a merchandise operation that once moved $30 million in 30 minutes. By every external measure, he was winning.
+This was summer 2023. Kyle was 29, co-owner of a hard seltzer brand valued at a quarter of a billion dollars, host of a podcast that had interviewed Donald Trump after his first term, and the architect of a merchandise operation that once moved $30 million in 30 minutes. By every external measure, he was winning.
 
 His body disagreed.
 
@@ -90,7 +90,7 @@ The man who coined "Full Send" had discovered that the philosophy works beautifu
 <li><b>The filmmaker under the frat boy:</b> Kyle's deepest skill isn't partying. It's directing. He went to Ryerson for film, started shooting at ten, and runs NELK from the edit bay. The bro-persona is the product. The cut is where he lives.</li>
 <li><b>Reframe as the operating system:</b> Demonetized? Sell merch. Arrested at a Target? It's content. Co-founder sobers up? Restructure. Sevens metabolize threat by recasting it as opportunity. Kyle does it faster than most.</li>
 <li><b>Hire adults, then go fast:</b> Happy Dad works because the Shahidi brothers run it. The Metacard NFT didn't, because nobody adult was running that. The pattern explains both his wins and his blowups.</li>
-<li><b>Integration or the latest chase?</b> A liver at 2/10 forced the question. He answered with twice-a-day training and a hundred miles through the Nevada desert. Whether that's growth or a new costume for Full Send is the open question the trajectory hasn't yet closed.</li>
+<li><b>Integration or the latest chase?</b> His concerns about his health forced the question. He answered with twice-a-day training and a hundred miles through the Nevada desert. Whether that's growth or a new costume for Full Send is the open question the trajectory hasn't yet closed.</li>
 </ul>
 </div>
 </details>
@@ -147,7 +147,7 @@ The same appetite that built Happy Dad also produced the Full Send Metacard, and
 
 In January 2022, NELK launched a 10,000-piece NFT collection at 0.8 ETH each. It sold out in minutes and grossed roughly $23 million. Holders were promised exclusive content, celebrity meet-and-greets, business investment opportunities, and a $250,000 giveaway. What they actually received was sporadic merch discounts, a single Snoop Dogg event, and entry into a beef jerky venture called Bored Jerky.
 
-By 2025, the floor price had collapsed 95%, from a mint price of roughly $2,300 to roughly $111. A class-action lawsuit filed in January 2025 called the NELK team "snake-oil salesmen masquerading as entrepreneurs." The defense's response was characteristically blunt: "Plaintiff may regret his purchase, and turning down a full refund. But regret does not plead fraud."
+By 2025, the floor price had collapsed 95%, from a mint price of roughly $2,300 to roughly $111. A class-action lawsuit filed in January 2025 called the NELK team "snake-oil salesmen masquerading as entrepreneurs." In its motion, the defense argued: "Plaintiff may regret his purchase, and turning down a full refund. But regret does not plead fraud."
 
 The Metacard is the dark mirror of the merch drops. Same launch mechanics, same hype apparatus, same fans hitting the same site at the same minute. But the merch delivered a hoodie. The NFT promised a relationship: ongoing access, sustained engagement, long-term value, a multi-year backend. Happy Dad had John and Sam Shahidi sitting behind it. The Metacard had a launch and a vibe. When the appetite outran the operating plan, holders got Bored Jerky.
 
@@ -251,15 +251,15 @@ The partying was load-bearing. As long as the next drink, the next drop, the nex
 
 The NFT that over-promised. The interview with a world leader he wasn't prepared for. The co-founders who couldn't sustain the pace. The Seven's engine is calibrated for acceleration, not for endurance.
 
-And then his liver hit 2 out of 10. And the Seven did something Sevens rarely do: he stopped.
+Then a conversation about his liver health gave him pause. And the Seven did something Sevens rarely do: he stopped.
 
 ### The Seven's Transformation: Chaos to Discipline
 
 Type 7s, when they hit genuine crisis, move toward the healthy qualities of [Type 1](/enneagram-corner/enneagram-type-1), the Perfectionist. The scattered, experience-chasing energy contracts into discipline, structure, and moral purpose. It's the Seven's path to integration: discovering that saying no to everything creates more freedom than saying yes to everything.
 
-Kyle's health transformation followed this path precisely. Two-a-day workouts, strict dietary overhaul, targeted supplementation, limited partying to once a week, weekly progress photos posted publicly for accountability. Liver function recovered from 2/10 to 9.5/10. Testosterone doubled.
+Kyle's health transformation followed this path precisely. Two-a-day workouts, strict dietary overhaul, targeted supplementation, limited partying to once a week, weekly progress photos posted publicly for accountability. He later described improvements in his test results.
 
-But the line that matters most is what Kyle said about the shift: he was "feeling less anxious and more confident" from "being more consistent with his health routine and making fewer excuses."
+Forgeard described feeling more confident and less anxious as he grew more consistent about taking care of his health.
 
 Making fewer excuses. Sevens are masters of the creative excuse: the reframe, the pivot, the "it's fine because we'll do it differently next time." When a Seven starts calling their own reframes what they actually are, something fundamental has shifted. No supplement does that. That's integration.
 
@@ -279,7 +279,7 @@ ICEMAN is a Drake reference, a nod to his upcoming album. The "6'ers" are the ki
 
 It was the same thread Andrew Schulz had pulled on years earlier when he caught Kyle calling himself a Toronto guy. The 905 is real. The pull of it is real. The kid with the camera in Mississauga grew up, moved to LA, moved to Miami, ran a hundred miles in a desert, and the place he started from still had a vote in how the night ended.
 
-Kyle later told Gary Brecka that the experience taught him "why structured training plans mirror successful product launches." Even in reflection, the Seven's mind was generating connections, reframing suffering into strategic insight. But underneath the business metaphor, something simpler happened. Kyle proved to himself that he could choose not to run away.
+The 2026 *Ultimate Human* episode notes draw a parallel between training plans and product launches. Forgeard’s own story is simpler: he stuck with the training even when he wanted to stop.
 
 ---
 
@@ -297,7 +297,7 @@ The unresolved tension is the brand itself. "Full Send" was built on chaos and p
 
 ## How Kyle Forgeard Built Full Send for Freedom
 
-When defining an "ultimate human" on Gary Brecka's podcast, Kyle said it meant "being the best version of oneself and performing at the highest level in one's field" while "being a leader and setting an example for others."
+On *The Ultimate Human* in 2024, Forgeard agreed with Brecka’s suggestion about becoming the best version of yourself. Forgeard added that he wanted to be a better leader for his group.
 
 Notice what's missing. No mention of happiness. No mention of connection. No mention of rest. The ultimate human, in Kyle's framework, is someone who performs and leads. It's the Seven filtered through the [8 wing](/enneagram-corner/enneagram-type-8), the Challenger's assertiveness bolted onto the Enthusiast's hunger.
 

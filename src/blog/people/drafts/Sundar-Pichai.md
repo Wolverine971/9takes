@@ -125,7 +125,7 @@ But the pattern breaks on anger. Fives disengage from anger. They intellectualiz
 
 The deeper distinction: Fives withdraw from people to conserve energy. Pichai's entire career was built by **moving toward people**: merging with teams, synthesizing viewpoints, making himself the connective tissue between warring factions. A Five CEO gets criticized for being cold or detached. Pichai's criticism from fifteen former executives was the opposite: "too many competing voices and not enough perspective from Sundar on what we actually need to do." That's not withdrawal. That's a Nine _drowning in the need to accommodate everyone_.
 
-And his body tells the story. He has to pace to think. "I love to pace, and actually to think I have to start walking." He uses a somatic metaphor for his mental state: "Do you scuba dive? Sometimes you jump in the ocean, it's so choppy, but you go down one feet under, it's the calmest thing." Fives live in their heads. Pichai's cognition runs through his body. He's a Nine.
+And his body tells the story. He has to pace to think. "I love to pace, and actually to think I have to start walking." On [Lex Fridman’s podcast](https://lexfridman.com/sundar-pichai-transcript), he likened his response to criticism to finding calmer water below a choppy surface. Fives live in their heads. Pichai's cognition runs through his body. He's a Nine.
 
 ## Sundar Pichai's Upbringing
 
@@ -135,7 +135,7 @@ The family didn't have a car until Sundar was twelve. No refrigerator. Years lat
 
 ### Street Cricket and the Captain's Instinct
 
-What they lacked materially, they redirected into education. Regunatha's engineering work exposed young Sundar to technology early, and it stuck. But the street cricket in Chennai left its own mark. "I'm fond of playing cricket outside the home," Pichai recalled. "We just used to play on the streets... barefoot. Traffic would come. We would just stop the game." Not competitive glory, not tournament victories. The memory is about **flow and adaptation**, about the game bending around whatever interrupts it. He captained his school cricket team and won tournaments. What captaincy taught him wasn't how to dominate. It was how to _read the field_, manage temperaments, keep everyone playing.
+What they lacked materially, they redirected into education. Regunatha's engineering work exposed young Sundar to technology early, and it stuck. But the street cricket in Chennai left its own mark. Pichai told [Lex Fridman](https://lexfridman.com/sundar-pichai-transcript) that the children played barefoot until dark and stopped when traffic came through. Not competitive glory, not tournament victories. The memory is about **flow and adaptation**, about the game bending around whatever interrupts it. He captained his school cricket team and won tournaments. What captaincy taught him wasn't how to dominate. It was how to _read the field_, manage temperaments, keep everyone playing.
 
 ### From IIT Kharagpur to Stanford
 
@@ -191,7 +191,7 @@ That's not passivity. That's discipline. But discipline has limits — and those
 
 "You're not just a manager," Pichai said in one interview. "You're a coach, trying to get the best out of others. It's about empowering other people to succeed... To lead effectively, you have to understand the person you're working with, not just the role they play."
 
-He draws from sports directly: "In soccer, people often talk about man management. Great coaches do. I think there is an element of that in our lives." What the street cricket in Chennai taught him about conflict isn't what it taught most captains. It taught him that the game continues. That you stop for traffic and start again. That holding the team together matters more than any individual at-bat.
+Speaking with [Lex Fridman](https://lexfridman.com/sundar-pichai-transcript), he compared his management style to the way soccer coaches bring out the best in their players. What the street cricket in Chennai taught him about conflict isn't what it taught most captains. It taught him that the game continues. That you stop for traffic and start again. That holding the team together matters more than any individual at-bat.
 
 Compare this to [Donald Trump](/personality-analysis/donald-trump)'s combative approach or [Elon Musk](/personality-analysis/elon-musk)'s pressure-through-chaos style. Pichai leads by creating conditions where people feel safe enough to do their best work. He goes around the table one by one to draw out quieter voices. He sits quietly through meetings, absorbs every perspective, then offers ideas that synthesize what he's heard. That's not a technique he learned from a management book. It's the instinct of someone who spent years in rooms where the loudest voice won, and decided to build something different.
 

@@ -57,10 +57,10 @@ faqs:
     answer: "At ten, a casting director told her she was too mature to make it as a child actress — after her parents had sold their Bournemouth house, lived in one room, and neared bankruptcy chasing her career. Her parents allowed one last audition. The Duffer Brothers were looking for exactly the emotional weight that had disqualified her everywhere else, and cast her as Eleven in Stranger Things."
     anchor: 'shed-belt-out-a-tune'
   - question: "How did Millie Bobby Brown respond to the 2025 'aging badly' headlines?"
-    answer: "After the Daily Mail asked why Gen Zers like her were 'ageing so badly' and Matt Lucas compared her to his Vicky Pollard character, she was depressed and crying for days. Then she posted an Instagram video calling out the writers by name: 'This isn't journalism. This is bullying.' She refused to apologize for growing up — and framed the fight as being for 'every other girl,' not just herself. Matt Lucas apologized."
+    answer: "After the Daily Mail asked why Gen Zers like her were 'ageing so badly' and Matt Lucas compared her to his Vicky Pollard character, she was depressed and crying for days. TheWrap reported that in a March 2025 Instagram video she named the writers and called their coverage bullying. She refused to apologize for growing up — and framed the fight as being for 'every other girl,' not just herself. Matt Lucas apologized."
     anchor: 'get-off-my-f---ing-case'
   - question: 'Why did Millie Bobby Brown change her name?'
-    answer: "After marrying Jake Bongiovi in May 2024, she changed her legal name to Millie Bonnie Bongiovi, dropping both 'Bobby' and 'Brown.' Jake's role in her life explains it: 'When I met Jake I just felt I could be loud,' she said, and his own summary — 'She gives so much to everyone else. I just try to be the person who doesn't want anything from her' — is the inverse of everything the industry taught her."
+    answer: "After marrying Jake Bongiovi in May 2024, she changed her legal name to Millie Bonnie Bongiovi, dropping both 'Bobby' and 'Brown.' In Glamour in 2023, Brown said Bongiovi encouraged her to feel comfortable being loud."
     anchor: 'why-do-you-love-me'
   - question: 'Did Millie Bobby Brown adopt a child?'
     answer: "Yes — in August 2025, she and Jake Bongiovi announced they had adopted a baby girl, with an Instagram post showing only a willow tree. No face, no name: 'It's not my place to purposefully put her in the spotlight unwillingly,' she said. Noah Schnapp, her friend since the Stranger Things set in 2015, is the godfather."
@@ -88,11 +88,11 @@ The verdict left her in tears. Her parents had sold their house in Bournemouth, 
 
 Her parents said: do one last audition, then you can go outside and play.
 
-The Duffer Brothers handed her a box of clothes and said, "Try to imagine you don't know what clothes are." She had no idea she was auditioning for Eleven. The next day they called: "Millie, would you like to be our Eleven?"
+In an *Empire* interview, Brown recalled the Duffer brothers asking her to imagine encountering clothes for the first time. She said they called the next day to offer her the role of Eleven.
 
 She fell on the floor.
 
-Thirteen years later, in March 2025, the Daily Mail ran a headline: "Why Are Gen Zers Like Millie Bobby Brown Ageing So Badly?"
+In March 2025, Brown responded publicly to press coverage of her appearance, including a *Daily Mail* headline about how she was aging.
 
 At ten, she was too old in spirit. At twenty-one, too old in appearance. **The verdict is always the same: Millie Bobby Brown is too much of what she naturally is.** Too mature. Too warm. Too loud. Too giving. And the story of her life is the story of what happens when a person wired to love the world keeps learning that the world will punish her for it.
 
@@ -122,7 +122,7 @@ Small guest spots followed — Grey's Anatomy, Modern Family, NCIS. Not enough. 
 
 Then the "too mature" rejection. She nearly quit.
 
-"I always knew that I was mature and I couldn't really help that," she said later. "Being told that I wouldn't make it in this industry — it was so hurtful."
+Brown told Allure in 2022 that a casting director saw her maturity as a problem. She remembered how hurtful that was.
 
 The family moved back to England. Defeated.
 
@@ -148,7 +148,7 @@ The warmth was instinctive. Unstoppable. And the industry punished her for it.
 
 During press tours, Millie was exuberant — chatty, animated, beaming. She was thirteen. The response from the adults around her was not warmth in return.
 
-"They called me an idiot, stupid, a brat," she told Glamour in 2023. "They said I was trying to steal the thunder of my co-stars. It's hard to hear that at 13."
+Glamour reported in 2023 that adults called Brown names. “It’s hard to hear that at 13,” she said.
 
 The effect was immediate. "I was just penalized for overtalking and oversharing and being too loud." And then, quietly: "I don't want to ever talk again."
 
@@ -176,9 +176,8 @@ Type 2 sits in the heart triad of the Enneagram, where the core emotion is **sha
 
 "Who am I meant to be? Who do they need me to be for them?"
 
-"I always struggled with self-identity and knowing who I was. I always felt like I didn't quite belong in every room."
+Brown told Allure in 2022 that playing characters other people understood helped her when she felt out of place.
 
-"I enjoyed playing characters that people could relate to because I felt like no one could relate to Millie."
 
 That last line is the wound in three dimensions. She didn't just love acting. She needed it. Characters gave her permission to exist — because characters are useful, characters serve a purpose, characters are loved for what they provide. Millie, without a role to play, wasn't sure anyone would want her.
 
@@ -214,7 +213,7 @@ At sixteen, her ex-boyfriend Hunter Ecimovic — a twenty-year-old TikTok person
 
 She described the relationship as "unhealthy" and processed it while filming Stranger Things. Quietly. On set. Performing. The one thing she knew how to do.
 
-"I started in this industry when I was 10 years old," she wrote on Instagram in 2025. "I grew up in front of the world, and for some reason, people can't seem to grow with me. Instead, they act like I'm supposed to stay frozen in time."
+In her March 2025 Instagram video, as [TheWrap](https://www.thewrap.com/millie-bobby-brown-condemsn-journalists-bullying-over-her-appearance/) reported, Brown said audiences had seen her grow up but still seemed to expect her appearance to stay the same.
 
 On turning eighteen and the shift in how the press treated her body: "I believe that shouldn't change anything, but it's gross and it's true."
 
@@ -234,16 +233,9 @@ What Jake did for Millie cannot be overstated.
 
 The girl who had been silenced for being too much found someone who wanted all of it.
 
-Then this:
 
-"I asked him, 'Why do you love me?' And then he listed all these things that I hated about myself. I was like, 'You see good in those things?' And he was like, 'Of course I do.' Those are things that I love about myself now."
+In *Glamour* in 2023, Brown recalled asking Bongiovi why he loved her. He named qualities she disliked in herself. Over time, she came to value them too.
 
-<div class="pull-quote">
-"She gives so much to everyone else. I just try to be the person who doesn't want anything from her."
-<br><span style="font-size: 0.85em; opacity: 0.7;">— Jake Bongiovi</span>
-</div>
-
-That single sentence is the most psychologically revealing thing anyone has said about Millie Bobby Brown. A person who has spent her entire life earning love through usefulness married someone whose entire contribution is: _I don't need anything from you._
 
 She changed her legal name to Millie Bonnie Bongiovi. Dropped both "Bobby" and "Brown." Told Noah Schnapp on camera: "Drop the Bobby, drop the Brown." She wasn't keeping any of it.
 
@@ -269,7 +261,7 @@ Then something shifted.
 
 She posted an Instagram video calling out the writers by name. "The fact that adult writers are spending their time dissecting my face, my body, my choices — it's disturbing. This isn't journalism. This is bullying."
 
-"I refuse to apologize for growing up. I refuse to make myself smaller to fit the unrealistic expectations of people who can't handle seeing a girl become a woman. I will not be shamed for how I look, how I dress, or how I present myself."
+In the same March statement, Brown said she would not apologize for growing up or change her appearance to meet those expectations.
 
 And in British Vogue, without the polish of a prepared statement: "If me being blonde or wearing more make-up really bothers you, I'm going to address it — not just for myself, but for every other girl who wants to try a new hairstyle or wear a red lip. It's, like, get off my f---ing case, you know?"
 

@@ -41,16 +41,16 @@ citations:
   - 'https://www.acquisition.com/bio-alex'
 faqs:
   - question: "What is Alex Hormozi's Enneagram type?"
-    answer: "Alex Hormozi reads as an Enneagram Type 3 with a strong 8 wing (3w8). His brand is literally built on measurable success: $100M Offers, $100M Leads, $100M Money Models. Same three meals daily, same black t-shirt, 4am wake-ups, and a stated philosophy that 'Grow or Die.' The 8 wing adds the directness and confrontational edge, but the core engine is the Achiever's fear of being worthless without accomplishment."
+    answer: "Alex Hormozi reads as an Enneagram Type 3. His brand is literally built on measurable success: $100M Offers, $100M Leads, $100M Money Models. Same three meals daily, same black t-shirt, 4am wake-ups, and a stated philosophy that 'Grow or Die.' His directness and confrontational style accompany the Achiever's fear of being worthless without accomplishment."
     anchor: 'what-is-alex-hormozis-personality-type'
   - question: 'Why is Alex Hormozi typed as a 3 and not an 8 or a 1?'
-    answer: "Type 8s seek power and dominance; Hormozi talks about being valuable, not powerful. Type 1s perfect things because imperfection feels morally wrong; Hormozi ships 'good enough' and iterates, bothered by inefficiency rather than incorrectness. The tell is what happens when he fails: he gets curious about the system rather than angry (8) or self-critical (1). The 8 wing explains the force, but Type 3 explains the need to win."
+    answer: "Type 8s seek power and dominance; Hormozi talks about being valuable, not powerful. Type 1s perfect things because imperfection feels morally wrong; Hormozi ships 'good enough' and iterates, bothered by inefficiency rather than incorrectness. The tell is what happens when he fails: he gets curious about the system rather than angry (8) or self-critical (1). His directness can resemble an Eight; his account of what drives him centers on achievement."
     anchor: 'why-type-3-and-not-type-8-or-type-1'
   - question: "How did Alex Hormozi's Iranian-American background shape him?"
     answer: "Hormozi's father fled Iran during the revolution, landed in Paris, and failed the first year of French medical school twice because he didn't speak the language — then made it to America and finished his medical training anyway. Alex was raised by his father; his mother doesn't appear in his public story. That immigrant inheritance, carried by one parent, turned success into obligation rather than option. Alex has said he was 'pursuing what my father would have liked me to do, not what I really wanted to do,' and the pressure to honor that journey shaped every decision from Gilman School to Vanderbilt to the government job he eventually quit."
     anchor: 'the-iranian-american-drive-how-his-father-shaped-everything'
   - question: 'What did Tony Robbins tell Alex Hormozi about duty versus devotion?'
-    answer: "In their January 2025 conversation, Hormozi admitted he doesn't find joy in most of what he does but can't see himself doing anything else. Tony Robbins, a fellow Type 3 thirty years further down the road, offered a reframe: duty is pushing yourself from obligation and fear (exhausting because the fuel is self-generated), while devotion is being pulled by a cause larger than yourself (sustainable because the fuel comes from outside). It maps the Type 3 growth edge from 'I achieve to prove I'm worthy' to 'I achieve because it serves something larger.'"
+    answer: "In their January 2026 conversation, Hormozi admitted he doesn't find joy in most of what he does but can't see himself doing anything else. Tony Robbins, a fellow Type 3 thirty years further down the road, offered a reframe: duty is pushing yourself from obligation and fear (exhausting because the fuel is self-generated), while devotion is being pulled by a cause larger than yourself (sustainable because the fuel comes from outside). It maps the Type 3 growth edge from 'I achieve to prove I'm worthy' to 'I achieve because it serves something larger.'"
     anchor: 'the-tony-robbins-conversation-when-a-type-3-confronts-his-shadow'
   - question: 'How does Leila Hormozi fit into Alex Hormozi psychology?'
     answer: "Leila is the operator, not the supportive spouse. Alex sees the end state — the audience, the frameworks, the brand; Leila sees all the steps to get there — the team, the systems, the operational machinery. She ran Acquisition.com as CEO for years before stepping down to Executive Chair in early 2026. Both are Type 3s with the same core fear, expressed differently: his manifests as charisma and content, hers as competence and systems. The healthy version of Type 3 partnership isn't mutual support — it's two people who hold each other accountable to the work without becoming an audience for the performance."
@@ -109,7 +109,7 @@ EDIT LOG — 2026-05-19 + 2026-06-10 review passes (all items closed)
 
 > "Volume negates luck."
 
-<p class="firstLetter">In January 2025, Alex Hormozi sat across from Tony Robbins and admitted something his millions of followers had never heard him say: he doesn't find joy in most of what he does.</p>
+<p class="firstLetter">In January 2026, Alex Hormozi sat across from Tony Robbins and admitted something his millions of followers had never heard him say: he doesn't find joy in most of what he does.</p>
 
 He works because he can't see himself doing anything else.
 
@@ -127,7 +127,7 @@ Understanding Hormozi means understanding why some people can never feel like th
 <li><b>Image Consciousness:</b> He admits to early struggles with FOPO (Fear of People's Opinions) and seeking his father's approval through external achievements.</li>
 <li><b>Decision Elimination:</b> Same three meals every day. 4am wake-ups. Wardrobe that fits in two drawers. Every repeated choice is cognitive load he's already refused to pay.</li>
 <li><b>Core Fear:</b> The Type 3 fear of worthlessness without accomplishment drives his "Grow or Die" philosophy.</li>
-<li><b>8 Wing Influence:</b> His direct, sometimes abrasive communication style shows strong 8 wing energy. He'd rather be respected than liked.</li>
+<li><b>Confrontation:</b> His blunt communication can resemble Type 8, while he describes his work in terms of measurable achievement.</li>
 <li><b>The Duty Confession:</b> In his 2025 podcast with Tony Robbins, Alex admitted he works from duty, not delight — and Tony offered a reframe that cuts to the heart of Type 3's deepest struggle.</li>
 </ul>
 </div>
@@ -141,7 +141,7 @@ Understanding Hormozi means understanding why some people can never feel like th
 
 Hormozi's brand is literally built on numbers: $100M Offers, $100M Leads, $100M Money Models. Even his personal habits are engineered around a single question: what produces more output per hour?
 
-His particular expression includes a strong 8 wing, making him a 3w8. The wing adds aggression, directness, and a willingness to confront rather than charm his way to success. Compare him to [Taylor Swift](/personality-analysis/taylor-swift), another Type 3 who leans on charm and adaptation. Same core drive, opposite tactics.
+Hormozi’s directness can call Type 8 to mind. In the Enneagram, the adjacent wings for Type 3 are 2 and 4. The stronger evidence here concerns the core type: he measures progress in results.
 
 ### Why Type 3 and Not Type 8 or Type 1?
 
@@ -151,7 +151,7 @@ An 8 gets angry and attacks the obstacle. A 1 turns the anger inward and self-cr
 
 The vocabulary settles the rest. Listen to a few hours of his content and you'll notice he almost never talks about power, the 8's native currency. He talks about being _valuable_: "become more valuable, get paid more." And for all the discipline, he ships "good enough" products and iterates, something a true 1 can't stomach because imperfection feels morally wrong. What bothers Hormozi isn't incorrectness. It's inefficiency.
 
-His 8 wing supplies the directness and the confrontational style. The core motivation is pure Achiever.
+His confrontational style sits alongside a recurring emphasis on achievement.
 
 ## The Iranian-American Drive: How His Father Shaped Everything
 
@@ -181,7 +181,7 @@ At Vanderbilt, he was vice-president of the Powerlifting club. The kid who train
 
 After college, Hormozi landed what most would call a dream job: management consultant working on space cyber intelligence for the U.S. military.
 
-"It sounds much cooler than it really was," he's said. "But I had a top-secret clearance."
+In a 2022 Inc. interview, Hormozi said his military consulting work sounded more exciting than it was.
 
 Prestigious. Secure. Exactly the kind of stable success that would make an immigrant father proud.
 
@@ -239,7 +239,7 @@ The frameworks that made him famous run on the same instinct. The Value Equation
 
 ## The Tony Robbins Conversation: When a Type 3 Confronts His Shadow
 
-The January 2025 episode with <a href="/personality-analysis/tony-robbins">Tony Robbins</a> was titled "How To Find Meaning When Success Feels Empty." That title alone tells you this wasn't a business tactics conversation.
+In a January 2026 episode of The Game, Alex Hormozi asked Tony Robbins about finding meaning after financial success.
 
 Underneath the confession — duty, not delight — was something deeper. When identity fuses with productivity, rest becomes impossible. "Grow or Die" isn't just a philosophy. It's survival. Without achievement, who is he?
 
@@ -247,7 +247,7 @@ Underneath the confession — duty, not delight — was something deeper. When i
 
 Tony, a fellow [Type 3](/enneagram-corner/enneagram-type-3) who's 30 years further down the road, offered a distinction that cuts to the heart of the issue.
 
-"Willpower only goes so far," Tony told Alex. "That's push pull. Motivation is where there's something out there that you want to serve more than yourself."
+On the January 2026 episode of *The Game*, Robbins distinguished pushing yourself through willpower from being drawn toward something you want to serve.
 
 The difference between duty and devotion:
 
@@ -255,7 +255,7 @@ The difference between duty and devotion:
 
 **Devotion** is being pulled. The energy comes from serving a cause larger than your ego. Sustainable because the fuel comes from outside yourself. You're running TOWARD something.
 
-When you find what you're devoted to, Tony said, "your energy level will explode. Your contribution will explode."
+Robbins linked that sense of devotion to the energy people bring to their work.
 
 This is the Type 3 growth edge. The transition from "I achieve to prove I'm worthy" to "I achieve because it serves something larger."
 
@@ -369,7 +369,7 @@ To his credit, Hormozi's public content has evolved. He now emphasizes creating 
 
 The most persistent criticism: Hormozi oversimplifies what success requires. "Do what I did" without fully acknowledging the massive team, capital, market timing, or advantages behind the scenes.
 
-Type 3s genuinely believe their success came from their actions. Acknowledging external factors feels like diminishing their achievement. His free content and stated mission, "making real business education accessible to everyone," shows movement toward healthier expression. But the tension between "I did it, you can too" and systemic advantages remains.
+Type 3s genuinely believe their success came from their actions. Acknowledging external factors feels like diminishing their achievement. Acquisition.com says Hormozi began creating content to make business education more accessible. That aim shows movement toward healthier expression. But the tension between "I did it, you can too" and systemic advantages remains.
 
 ## The Partnership Behind the Achievements
 
@@ -393,7 +393,7 @@ In Enneagram terms, the partnership is two Threes — same fear, different expre
 
 There's a deeper layer under the growth philosophy, and he names it more often than the business clips suggest: he thinks about dying.
 
-_"I think about death all the time,"_ he told [Modern Wisdom](https://podscripts.co/podcasts/modern-wisdom/670-alex-hormozi-23-controversial-truths-about-life), _"because it's probably the central theme."_ The most-shared version of the idea is an [X post](https://x.com/AlexHormozi/status/1755343009376592019) that reads like a eulogy for people-pleasing: _"You're going to die. And a few months later, no one will think about the risks you took or didn't take. What a waste to live your entire life to please people who will never think of you again."_
+In his 2023 *Modern Wisdom* conversation, Hormozi said death was probably the central theme of his thoughts. The most-shared version of the idea is an [X post](https://x.com/AlexHormozi/status/1755343009376592019) that reads like a eulogy for people-pleasing: _"You're going to die. And a few months later, no one will think about the risks you took or didn't take. What a waste to live your entire life to please people who will never think of you again."_
 
 He runs the death math in both directions. Backward: in three generations, everyone who knew you will be dead, including the people whose opinions stopped you. Forward: his self-described most powerful gratitude frame is imagining his 85-year-old self waking up one morning as his 30-year-old self. The body doesn't hurt. The energy is back. The decades are returned.
 

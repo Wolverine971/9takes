@@ -55,10 +55,10 @@ faqs:
     answer: "Zara Larsson is an Enneagram Type 3 (The Achiever) with a strong 2 wing. The pattern shows in refusing choir school at ten because she had to be a solo artist, winning Sweden's Talang that same year, writing 'The Ambition' about 3 AM scrolling through other women's success, deleting Twitter because she couldn't stop searching her own name, and her confession that hitting goals brings 'relief, not joy.'"
     anchor: 'what-is-zara-larssons-personality-type'
   - question: 'Why did Zara Larsson turn down Eurovision?'
-    answer: "When Eurovision 2024 came to Malmö in her home country, she was invited to perform the halftime show in front of over 100 million viewers — and said no. 'I didn't feel like I could go on that stage and stand for those who competed, Israel. It didn't feel right there and then,' she explained in her documentary Up Close. It's the same conviction that cost her a $3 million brand deal over an abortion comment she refused to walk back."
+    answer: "When Eurovision 2024 came to Malmö in her home country, she was invited to perform the halftime show in front of over 100 million viewers — and said no. In her documentary Up Close, Larsson explained that she felt unable to take that stage while Israel was competing. It's the same conviction that cost her a $3 million brand deal over an abortion comment she refused to walk back."
     anchor: 'the-3-million-mouth'
   - question: 'Does Zara Larsson own her music?'
-    answer: "Yes. She left TEN Music Group after eleven years and bought back her entire recording catalogue — nine billion streams' worth — partly catalyzed by Taylor Swift's masters battle. Label head Ola Håkansson told her, 'I don't want to be that person.' She then launched her own label, Sommer House, with Epic Records, calling the ownership 'such a safety net... I can be more free in my artistic choices.'"
+    answer: "Yes. She left TEN Music Group after eleven years and bought back her entire recording catalogue — nine billion streams' worth — partly catalyzed by Taylor Swift's masters battle. Label head Ola Håkansson told her, 'I don't want to be that person.' She then launched her own label, Sommer House, with Epic Records, and told Capital Buzz in 2025 that ownership gave her security and artistic freedom."
     anchor: 'the-machine-she-built-to-set-herself-free'
   - question: 'How did Zara Larsson become famous?'
     answer: "At ten she won Talang, Sweden's Got Talent, closing the final with Celine Dion's 'My Heart Will Go On' for a 500,000 kronor prize — with no vocal training, having taught herself by studying Beyoncé. After years of worrying her career was over, 'Lush Life' broke globally in 2015 with over a billion Spotify streams when she was seventeen."
@@ -107,9 +107,9 @@ FEEDBACK (2026-04-03):
 
 > "I don't know if I'm going through some psychosis of me thinking I'm the best in the world, because that's how I feel."
 
-<p class="firstLetter">Zara Larsson deleted Twitter. Not because she was losing followers or getting canceled (she'd survived worse) but because she couldn't stop searching for her own name. She knew the machine she'd built to measure her worth was eating her alive. So she unplugged it.</p>
+<p class="firstLetter">In 2025 Zara Larsson described deleting Twitter. Not because she was losing followers or getting canceled (she'd survived worse) but because she couldn't stop searching for her own name. She knew the machine she'd built to measure her worth was eating her alive. So she unplugged it.</p>
 
-Then she went on Vogue Scandinavia and said, with total sincerity: "Why would I ever doubt myself? Like, I'm amazing."
+Two years earlier, while she was still reading her mentions, she told Vogue Scandinavia, with total sincerity: "Why would I ever doubt myself? Like, I'm amazing."
 
 Both statements are true. Both are Zara Larsson. And the distance between them, the woman who deleted an app because it was destroying her ego and the woman who genuinely believes she's the best in the world, is where one of the most psychologically interesting pop artists working today lives.
 
@@ -135,7 +135,7 @@ The achiever who won't play the game. That tension, the hunger versus the refusa
 
 Zara Maria Larsson was born on December 16, 1997, in Stockholm. Her mother Agnetha was a nursing assistant. Her father Anders was a military officer, away "on a mission" more often than he was home. Zara has one younger sister, Hanna.
 
-The household dynamic tells you something. Her mother ran the house. Her father, by Zara's account, was "very disciplined" but emotionally closed off in those early years: "always on a mission or I don't know what he was doing. He was just gone pretty much." "He's definitely, like, a different man today than he was growing up," she said on the Great Company podcast. "It's cute to see him like, 'Love you'... I'm like, 'That's crazy.'"
+The household dynamic tells you something. Her mother ran the house. Her father, by Zara's account, was "very disciplined" but emotionally closed off in those early years: "always on a mission or I don't know what he was doing. He was just gone pretty much." On *Great Company* in 2024, Larsson said her father had changed since her childhood and now expressed affection more freely.
 
 Zara has never drawn the line publicly, but you can see it: a girl whose father was physically absent and emotionally guarded, who responded by becoming someone impossible to ignore. The discipline she inherited from him turned outward. Not into military precision, but into the relentless drive to be seen.
 
@@ -147,7 +147,7 @@ That same year, she entered Talang, Sweden's Got Talent. She performed Whitney H
 
 She had no vocal training. She'd taught herself by listening to Beyoncé, studying the runs, the control, the stage command. When asked about this later, she didn't frame it as talent. She framed it as work.
 
-"I worried my career might be over," she told NME about the years after the talent show. The win came and went. The attention faded. She was eleven, twelve, thirteen. A former child star in a country that produces pop icons the way other countries produce wheat. The gap between winning Talang and her actual career breakthrough would stretch for years.
+"I worried my career might be over," she told [The Guardian](https://www.theguardian.com/lifeandstyle/2024/feb/17/zara-larsson-interview) in 2024 about the years after the talent show. The win came and went. The attention faded. She was eleven, twelve, thirteen. A former child star in a country that produces pop icons the way other countries produce wheat. The gap between winning Talang and her actual career breakthrough would stretch for years.
 
 ## The Ambition Engine
 
@@ -159,13 +159,13 @@ That's how Zara describes the drive. Not as something she cultivated or chose. S
 
 She deleted Twitter (or X) because the measurement was corroding her. "It invalidates me," she told Line of Best Fit. "I start searching for my name." She recognized that the validation loop was "like a drug" and that the platform wasn't something "our brains are meant to be doing."
 
-But killing the feed doesn't kill the hunger. When asked if she still wants to be number one despite knowing it's temporary, she didn't hesitate: "I know it's a brief moment in time... but I just want to be it once, please just once. I just want to taste it."
+Larsson told The FADER in 2025 she wanted to reach number one once, even knowing she could not stay there.
 
 And when Vogue Scandinavia asked about self-doubt, she delivered two contradictions in the same interview. To her manager: "This was a mistake. I hate the song, I hate the video, I hate my face, I hate my clothes. Scrap it." To the camera: "I think I am very entitled to success."
 
 Both things live in her simultaneously. The anxiety and the entitlement. The self-doubt and the self-belief. She doesn't experience one and then the other. She experiences them at the same time, all the time, and runs harder because the only way to quiet either voice is to keep achieving.
 
-"I don't feel happy about the good things," she admitted. "I feel relieved."
+In Vogue Scandinavia in 2023, Larsson said praise made her feel relieved.
 
 That single sentence. Relief, not joy. The finish line doesn't bring celebration. It brings a momentary absence of pressure. Then the pressure rebuilds. Then she runs again.
 
@@ -207,7 +207,7 @@ A TikTok reply about abortion sparked outrage and cost her a $3 million brand de
 
 When the 2024 Eurovision Song Contest came to her home country of Sweden, to Malmö, she was invited to perform the halftime show. Over 100 million viewers. The biggest stage in European entertainment. She said no.
 
-"It's a super big stage, over 100 million people watching," she explained in her Amazon Prime documentary Up Close. "But I didn't feel like I could go on that stage and stand for those who competed, Israel. It didn't feel right there and then."
+In *Up Close*, Larsson explained that the scale of Eurovision mattered to her, but Israel’s participation made her unwilling to perform.
 
 "The older I get, the less I care."
 

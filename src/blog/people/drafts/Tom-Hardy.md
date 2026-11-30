@@ -52,7 +52,7 @@ faqs:
     answer: "Tom Hardy is an Enneagram Type 8 (The Challenger). The pattern shows in his own admission that 'everything that I play is what scared me' — the boy who felt small, skinny, and preyed upon built armor through 42 pounds of muscle for Bronson, voices engineered as psychological weapons, a crack addiction pushed to the limit before 20-plus years of sobriety, and a competitive Brazilian jiu-jitsu purple belt in his late forties."
     anchor: 'tom-hardy-is-an-enneagram-type-8'
   - question: 'Why does Tom Hardy physically transform for every role?'
-    answer: "Hardy traced it to childhood fear: 'I remember being frightened a lot, of being small and skinny and vulnerable... everything that I play is what scared me.' Rebuilding his body — 42 pounds of muscle for Bronson, 30 for Bane, lean and sinewy for Warrior — constructs external armor, the psychological fortification made visible."
+    answer: "Hardy told The Hollywood Reporter in 2017 that he plays characters who frightened him as a boy. Rebuilding his body — 42 pounds of muscle for Bronson, 30 for Bane, lean and sinewy for Warrior — constructs external armor, the psychological fortification made visible."
     anchor: 'the-body-as-armor'
   - question: 'Was Tom Hardy addicted to drugs?'
     answer: "Yes. By 25 he had bottomed out on alcohol and crack cocaine — his own words: 'I would have sold my mother for a rock of crack.' His five-year first marriage to Sarah Ward collapsed during that period, ending the same year he got sober. He has been clean since 2003 and credits the battle for sobriety as the foundation for everything that followed."
@@ -150,7 +150,7 @@ Not the way actors usually "disappear into roles." Hardy physically reconstructs
 
 That degree of self-erasure isn't commitment. It runs on something older.
 
-In a 2025 Esquire interview, Hardy finally explained the engine driving it all: "When I was younger I remember being frightened a lot, of being small and skinny and vulnerable and feeling that I could have been preyed upon easily. So, everything that I play is what scared me."
+In The Hollywood Reporter in 2017, Hardy connected the characters he plays with what frightened him as a boy.
 
 That single admission unlocks Hardy's entire career. He's been building armor ever since.
 
@@ -272,9 +272,9 @@ REORG is the one that gives it away. The charity helps military personnel and fi
 
 ## Why Tom Hardy Says He Feels "Intrinsically Feminine"
 
-Hardy plays the most dominant men in modern cinema. Then he says this:
+The public image of Hardy as a tough guy sits uneasily with his own account.
 
-> "A lot of people say I seem masculine, but I don't feel it. I feel intrinsically feminine. I'd love to be one of the boys but I always felt a bit on the outside."
+As [PinkNews](https://www.thepinknews.com/2010/07/29/INCEPTION-STAR-TOM-HARDY-REVEALS-AFFAIRS-WITH-MEN/) reported from his interview with *Now*, Hardy described a difference between the masculinity people saw in him and how he felt about himself.
 
 Sit with the gap. The man audiences read as pure threat describes his own interior as soft, unarmored, standing at the edge of a group he never quite joined. He has credited his mother as his "primary emotional caregiver," the source of his ease with feminine energy. The armor faces out. The feeling it protects points the other way.
 
@@ -296,7 +296,7 @@ The "Mad Max: Fury Road" shoot became legendary for the wrong reasons. Hardy arr
 
 George Miller's verdict: "There's no excuse for it."
 
-But the story didn't end there. Years later, both actors showed growth. Hardy: "In hindsight, I was in over my head in many ways. The pressure on both of us was overwhelming at times. What she needed was a better, perhaps more experienced partner in me. I'd like to think that now that I'm older and uglier, I could rise to that occasion."
+In Kyle Buchanan’s 2022 Vanity Fair excerpt, Hardy acknowledged that Theron needed a more experienced partner.
 
 At Cannes, he apologized publicly: "I have to apologize to you because I got frustrated and there is no way that George could have explained what he conceived in the sand while we were out there."
 
@@ -335,7 +335,7 @@ The <a href="/enneagram-corner/enneagram-connecting-lines">connecting lines</a> 
 
 ### Counterarguments: Why Tom Hardy Might Not Be Type 8
 
-Type 6 counterphobic is the strongest alternate. The childhood fear, the "I could have been preyed upon," the compulsive preparation, all read as Six anxiety managed by attacking first. But Hardy's default is not vigilance or doubt; it is appetite and confrontation. He pushes into danger for its own sake, not to neutralize a threat. Type 4 also tempts, given "I feel intrinsically feminine" and the artistic self-erasure. But the operating system is control and impact, not identity and longing. The feeling is real; the engine is still Eight.
+Type 6 counterphobic is the strongest alternate. The childhood fear, his memories of vulnerability, the compulsive preparation, all read as Six anxiety managed by attacking first. But Hardy's default is not vigilance or doubt; it is appetite and confrontation. He pushes into danger for its own sake, not to neutralize a threat. Type 4 also tempts, given his account of feeling feminine and the artistic self-erasure. But the operating system is control and impact, not identity and longing. The feeling is real; the engine is still Eight.
 
 </div>
 </details>

@@ -63,10 +63,10 @@ faqs:
     answer: "Hugh Jackman is an Enneagram Type 2 (The Helper), specifically a 2w3 — what the system calls 'The Host.' The pattern shows in the eight-year-old who couldn't enter his own empty house after his mother's telegram from England, the adolescent 'white rage' that became Wolverine fuel (the Two's stress arrow to Eight), the morning tea ritual of a 27-year marriage, and a stage philosophy that 'all spiritual moments in my life have been on stage' — connection as both calling and survival mechanism."
     anchor: 'what-is-hugh-jackmans-personality-type'
   - question: 'How did Hugh Jackman channel his childhood anger into Wolverine?'
-    answer: "His mother left for England when he was eight; the rage didn't surface until 12 or 13, when a planned reconciliation fell apart. He headbutted lockers, went into 'white rage' in rugby rucks, and identified the source himself: 'Isn't most anger fear-based, ultimately? It emanates from some kind of powerlessness.' Preparing for Wolverine, he stood in a Toronto apartment at 3 AM under a freezing shower and felt the rage rise — the same fury, stored in his body for decades, finally with a controlled place to go across ten films and twenty-four years."
+    answer: "His mother left for England when he was eight; the rage didn't surface until 12 or 13, when a planned reconciliation fell apart. He headbutted lockers, went into 'white rage' in rugby rucks, and later connected that anger to a sense of powerlessness in a 2015 Parade interview. Preparing for Wolverine, he stood in a Toronto apartment at 3 AM under a freezing shower and felt the rage rise — the same fury, stored in his body for decades, finally with a controlled place to go across ten films and twenty-four years."
     anchor: 'white-rage-and-the-diving-board'
   - question: 'What happened with Hugh Jackman and Deborra-Lee Furness?'
-    answer: "They married in 1996 after meeting on the set of Correlli, adopted Oscar and Ava after multiple miscarriages, and announced their separation in September 2023 citing 'individual growth.' By 2024, Jackman was linked to his Music Man co-star Sutton Foster — described by sources as 'Broadway's worst-kept secret.' Furness filed for divorce in May 2025 and days later released a statement referencing 'the traumatic journey of betrayal' — a single word that reframed twenty-seven years of public morning-tea narrative. A New York court granted the divorce on June 3, 2025."
+    answer: "They married in 1996 after meeting on the set of Correlli, adopted Oscar and Ava after multiple miscarriages, and announced their separation in September 2023 citing 'individual growth.' Jackman was later linked to his Music Man co-star Sutton Foster. In May 2025 Furness filed for divorce and spoke publicly about betrayal in general terms. She did not identify another person in the statement. A New York court granted the divorce on June 3, 2025."
     anchor: '27-years-of-morning-tea'
   - question: 'Why does Hugh Jackman call performing a spiritual practice?'
     answer: "At thirteen, his evangelical father took him to a Billy Graham crusade in Sydney, where he had a premonition he'd one day stand on stage 'like the preachers I saw.' Before every Broadway performance, he prays: 'Allow me to surrender.' He compares himself to Eric Liddell's 'When I run, I feel His pleasure.' The stage is where the boy who waited outside the empty house finally gets to be inside a room so full that absence becomes impossible."
@@ -83,7 +83,7 @@ content_quality:
 path: src/blog/people/drafts/Hugh-Jackman.md
 ---
 
-> "For many years, I carried a doubt whether there was some kind of wound or damage that would frame my entire life."
+Recalling his childhood in a recorded Unleash the Power Within interview, Jackman said he had worried that it might shape his adult decisions.
 
 <p class="firstLetter">Hugh Jackman was eight years old when he came home from school and the house was empty. No note on the table. No explanation. The next day, a telegram arrived from England. His mother was there. She wasn't coming back.</p>
 
@@ -121,7 +121,7 @@ It wasn't supposed to be permanent. Grace suffered from undiagnosed postpartum d
 
 She didn't come back. The family split — Hugh and his brothers stayed in Sydney with their father. His two sisters went to England with their mother. And the youngest boy in the house developed a terror of empty rooms.
 
-"I used to be the first one home and I was frightened to go inside," he told interviewers. "I couldn't go into the house on my own. I'd wait outside, scared, frustrated."
+In a 2015 *Parade* interview, Jackman recalled being the first one home and waiting outside because he was afraid to enter the empty house.
 
 Picture that for a moment. An eight-year-old sitting on the front step of his own home, afraid to open the door. Not because of what was inside. Because of what wasn't.
 
@@ -141,7 +141,7 @@ Hugh seems to have absorbed both lessons. From his mother's departure: _connecti
 
 "My Father taught me to always keep my promises," Jackman wrote on Instagram after Christopher died on Father's Day 2021, at age eighty-four. "Even if it turns out there's a better option or something that will benefit me more. Always be true to your word."
 
-Years later, Jackman reconciled with his mother. She appears on his Instagram now, cooking together. "As I grew older, I gained an understanding of why mum did leave," he has said. "We have definitely made our peace, which is important."
+Years later, Jackman reconciled with his mother. *The Independent*, citing *The Sun*, reported that as an adult he came to understand more about why she left.
 
 The peace is real. So is the wound. Both can be true.
 
@@ -151,17 +151,17 @@ The peace is real. So is the wound. Both can be true.
 
 For four years after his mother left, Hugh held it together. Then adolescence arrived and something cracked open.
 
-"My anger didn't really surface until I was 12 or 13. It was triggered because my parents were going to get reconciled and didn't. All those years I'd been holding out hope that they would." The hope died. What replaced it was fury.
+Jackman told *Parade* that his anger surfaced around twelve or thirteen, when the reconciliation he had been hoping for fell through.
 
-"I'd be somewhere in a ruck in rugby, get punched in the face and I'd just go into a white rage."
+He remembered that anger spilling out on the rugby field.
 
-He headbutted metal school lockers until they dented. He describes himself at that age as "volatile." But the line that reveals the most comes when he diagnoses the rage with the precision of someone who has spent years in therapy: "Isn't most anger fear-based, ultimately? It emanates from some kind of powerlessness. I was really feeling that."
+He recalled headbutting school lockers and connected the rage to a sense of powerlessness.
 
 The anger was real. But underneath the anger was a terrified child who had learned that the world could empty out while he was at school.
 
 What he did with the fear is more interesting than the fear itself. As a boy scared of heights, he went to the school diving boards every lunchtime — the one-meter, the three-meter, the five-meter — and jumped. Not once as a dare. Every single day. He ritualized the confrontation. He turned dread into practice.
 
-"Growing up I was scared of the dark. I was scared of heights. It limited me. I hated it, and that contributed to my anger." So he developed a policy: "If anything comes up and I feel frightened of it, I have to attack it because I know it will creep into other areas of my life and start to take over."
+Looking back, he described deliberately facing things that frightened him because he remembered how fear had limited him as a child.
 
 This policy would come to define his career, his body, and eventually his most famous role. Years later, preparing to play Wolverine, he stood in a Toronto apartment at 3 AM taking a freezing cold shower.
 
@@ -259,21 +259,21 @@ The man who performed for millions was terrified of one person's reaction.
 
 They married in April 1996. They tried to have children. Multiple rounds of IVF. Multiple miscarriages. "We struggled, a couple of miscarriages... It's tough and there's a grieving that you have to go through." They adopted Oscar in 2000 and Ava in 2005.
 
-For twenty-seven years, the marriage was central to Jackman's public identity. The guy who chose the older woman. The couple who defied Hollywood. Every morning: he made coffee for himself, tea for her. They read aloud to each other for fifteen minutes. The decision-making framework was simple: "Is this good or bad for our family? If it's bad, we won't do it."
+For twenty-seven years, the marriage was central to Jackman's public identity. The guy who chose the older woman. The couple who defied Hollywood. Every morning: he made coffee for himself, tea for her. They read aloud to each other for fifteen minutes. As Jackman told Tim Ferriss in 2020, they first asked whether a decision would be good for their family.
 
 In September 2023, they announced their separation in a joint statement citing "individual growth." It read like a mutual, conscious uncoupling. What followed was messier.
 
-Reports emerged linking Jackman to Sutton Foster, his co-star in the Broadway revival of _The Music Man_, which had run from 2021 to 2023. Sources told outlets it was "Broadway's worst-kept secret." Foster separated from her own husband around the same time. By early 2025, the two were photographed together publicly.
+Reports later linked Jackman to Sutton Foster, his co-star in the Broadway revival of *The Music Man*.
 
-In May 2025, Furness filed for divorce. Days later, her public statement cut through whatever was left of the joint-statement narrative: "My heart and compassion goes out to everyone who has traversed the traumatic journey of betrayal." A New York court granted the divorce on June 3, 2025.
+In May 2025, Furness filed for divorce. Days later, she offered sympathy to others who had experienced betrayal: "My heart and compassion goes out to everyone who has traversed the traumatic journey of betrayal." A New York court granted the divorce on June 3, 2025.
 
-One word in that sentence rewrites twenty-seven years. And it reframes the morning tea, the family decision-making framework, the public image of the guy who chose the older woman and stayed. Not as lies, necessarily — twenty-seven years is too long to be entirely performance. But as something more complicated than the story either of them had been telling.
+Furness spoke about the pain of betrayal in general terms and did not identify another person in her statement.
 
 There is an [attachment pattern in the most devoted givers](/enneagram-corner/attachment-styles-and-enneagram-types): they give and give and give, and the giving becomes so complete that neither they nor anyone around them can distinguish the giving from the person. "When I met Deb," Jackman once said, "I felt a complete trust with her to be exactly who I am. I don't have to be any other version of Hugh Jackman for her to love me."
 
 But what if "exactly who I am" was itself a version? What if the warmest man in any room had been performing warmth so long and so well that even he couldn't find the seam? That's the shadow territory. Not dishonesty — something more subtle. A person so attuned to what others need that their own needs become invisible, even to themselves.
 
-"Most importantly, it's helping me to be more relational with the people I love in my life," he said of therapy, "and really understanding and living in their shoes and being clear to be able to see them."
+In an interview with *WHO* reported by [The Independent](https://www.independent.co.uk/life-style/hugh-jackman-therapy-mental-health-b2249740.html), Jackman said therapy was helping him understand the people he loved.
 
 He started therapy late. The man who could see everyone else's shoes first had to learn to see his own.
 

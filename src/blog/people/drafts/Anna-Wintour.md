@@ -135,7 +135,7 @@ Locations: "What it actually sounds like to work for Anna Wintour" (1 paragraph 
 
 > "If one comes across sometimes as being cold or brusque, it's simply because I'm striving for the best." — Anna Wintour
 
-<p class="firstLetter">Anna Wintour cut her hair into a sharp dark bob in 1963, when she was fourteen years old. She has not significantly altered it since. Sixty-three years. Seven American presidents. Every fashion movement from Yves Saint Laurent's Le Smoking to TikTok-era luxury collapse — and the same dark line above her eyebrows.</p>
+<p class="firstLetter">Anna Wintour cut her hair into a sharp dark bob in 1963, when she was fourteen years old. She has not significantly altered it since. Sixty-three years. Every fashion movement from Yves Saint Laurent's Le Smoking to TikTok-era luxury collapse — and the same dark line above her eyebrows.</p>
 
 People remember the sunglasses. Those are the easier thing to notice.
 
@@ -236,7 +236,7 @@ Talley was Vogue's longtime creative director and one of the few people Wintour 
 > "To this day, I still want the approval and the admiration and the acceptance of Anna Wintour."
 > — André Leon Talley
 
-That is the texture of working for her. The exiled employee, hurt, still wanting the verdict to come back favorable. When Talley died in 2022, Wintour stood up at his memorial and called him _"magnificent and erudite and wickedly funny."_ Both things were true. She had stopped using him professionally years earlier — and she meant the eulogy.
+That is the texture of working for her. The exiled employee, hurt, still wanting the verdict to come back favorable. When Talley died in 2022, Wintour wrote in [Vogue’s January obituary](https://www.vogue.com/article/andre-leon-talley-obituary) that he was _"magnificent and erudite and wickedly funny."_ Both things were true. She had stopped using him professionally years earlier — and she meant the eulogy.
 
 Grace Coddington, Vogue's longtime creative director and the closest thing Wintour has had to a peer, was more matter-of-fact about the dynamic:
 

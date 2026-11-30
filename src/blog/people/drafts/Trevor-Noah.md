@@ -56,16 +56,16 @@ faqs:
     answer: "Trevor Noah is an Enneagram Type 6 (The Loyal Skeptic), specifically a 6w7. The pattern shows in a childhood where the government legislated him out of existence and his mother had to pretend he wasn't her son, the seven languages learned as a survival kit, leaving The Daily Show at peak success without telling anyone until live broadcast, and his admission that he's 'perpetually terrified' of being broke again despite a roughly $100 million fortune. The charm, the analysis argues, is a surveillance system."
     anchor: 'what-is-trevor-noahs-personality-type'
   - question: 'Why did Trevor Noah leave The Daily Show?'
-    answer: "On September 29, 2022, during a routine taping, he told his live studio audience — before his producers, network, or staff — that 'after the seven years, my time is up.' He kept it secret because 'I didn't want anybody to be the person who then tells somebody else.' Jon Stewart had advised him years earlier: 'Make sure you leave before you become cynical.' He left the way he leaves everything — at peak, before the institution becomes the identity."
+    answer: "On September 29, 2022, during a routine taping, he told his live studio audience — before his producers, network, or staff — that it was time for him to leave after seven years. He kept it secret because 'I didn't want anybody to be the person who then tells somebody else.' Jon Stewart had advised him years earlier: 'Make sure you leave before you become cynical.' He left the way he leaves everything — at peak, before the institution becomes the identity."
     anchor: 'seven-years-at-the-desk'
   - question: 'Does Trevor Noah have ADHD?'
-    answer: "Yes — and he connects it directly to his depression. On Diary of a CEO in October 2024 he said: 'My depression is created by a severe level of ADHD.' Doctors found he 'would either be hyperfocused on something that I shouldn't be, or I would have no focus for the thing that I should.' It reframed years of what he'd interpreted as purely psychological wounds as partly neurological wiring."
+    answer: "Yes. Speaking to Lesley Stahl on 60 Minutes in 2021, Noah described how he understood the relationship between his own ADHD and depression, and how difficulty directing his attention affected him."
     anchor: 'happy-and-depressed'
   - question: "What happened to Trevor Noah's mother?"
-    answer: "Patricia Noah survived being shot by her abusive ex-husband Abel Shingange — one bullet entered the back of her skull and exited through her nose, missing her brain by millimeters. Abel received probation. In the hospital, barely able to speak, she joked to her son: 'Look on the bright side. Now you're officially the best-looking person in the family.'"
+    answer: "Patricia Noah survived being shot by her abusive ex-husband Abel Shingange — one bullet entered the back of her skull and exited through her nose, missing her brain by millimeters. Abel received probation. In the hospital, barely able to speak, Noah recalled on 60 Minutes that she joked about her injured nose finally making him the best-looking person in the family."
     anchor: 'patricia-noahs-one-goal'
   - question: 'How many languages does Trevor Noah speak?'
-    answer: "Seven: Zulu, Xhosa, Sotho, Tswana, Tsonga, Afrikaans, and English — a survival kit dressed up as a curriculum. When Zulu boys cornered him in Soweto and plotted to mug him in Zulu, he replied in their language and suggested they all go mug someone else together. 'Maybe I didn't look like them, but if I spoke like them, I was them.'"
+    answer: "Seven: Zulu, Xhosa, Sotho, Tswana, Tsonga, Afrikaans, and English — a survival kit dressed up as a curriculum. When Zulu boys cornered him in Soweto and plotted to mug him in Zulu, he replied in their language and suggested they all go mug someone else together. In Born a Crime he put it in the second person: 'Maybe I didn’t look like you, but if I spoke like you, I was you.'"
     anchor: 'the-chameleons-toolkit'
 twitter: 'Trevornoah'
 instagram: 'trevornoah'
@@ -104,8 +104,7 @@ TO REACH A+ (9.5+):
 -->
 
 
-
-> "I've lived a life where I've never really fitted in any particular way. Even now, people still debate on what I am... I've been everyone and no one."
+In its 2015 account of a documentary about Noah, [The Guardian](https://www.theguardian.com/world/2015/jul/01/trevor-noah-daily-show-south-africa) described his recollection of growing up without fitting into any one group.
 
 <p class="firstLetter">Trevor Noah's grandmother used to beat his cousins with a belt. Standard discipline in Soweto. A smack for talking back, a lash for fighting. But when young Trevor perforated his cousin Bulelwa's eardrum during a game of "surgery" with a lit match, his grandmother Frances froze. Patricia, his mother, asked why he wasn't getting the same treatment.</p>
 
@@ -180,7 +179,7 @@ The proof came violently. A group of Zulu boys cornered him in Soweto, plotting 
 
 They accepted him immediately.
 
-"Maybe I didn't look like them," Trevor wrote, "but if I spoke like them, I was them."
+In Born a Crime (2016), Noah wrote about belonging through language: “Maybe I didn’t look like you, but if I spoke like you, I was you.”
 
 <p class="inner-thought">Whatever you are, I can be that. Whatever they want, I can match it. The version of me that survives is the version that fits.</p>
 
@@ -241,7 +240,7 @@ In 2019, on the podcast Death, Sex & Money, an interviewer pressed Trevor about 
 
 That sentence contains the entire architecture of Trevor Noah's inner life. The [Type 3](/enneagram-corner/enneagram-type-3) move would be to perform optimism over the depression — a smooth surface engineered for cameras. Trevor isn't doing that. The happiness and the depression are both running, on the same machine, at the same volume. The coexistence is what makes him hard to read. Most people pick one channel. He has never learned to.
 
-Five years later, on Steven Bartlett's Diary of a CEO in October 2024, he offered the missing piece: "I think over the years, what I've come to learn, thanks to some great therapists, is my depression is created by a severe level of ADHD."
+Speaking to Lesley Stahl on 60 Minutes in 2021, Noah described how he understood the relationship between his own ADHD and depression.
 
 The diagnosis had come a few years earlier. A friend had revealed his own ADHD and described masking the symptoms for years. "I asked him, I don't understand, I've never noticed these things in you," Trevor recounted. "And he was like, yeah, he was very good at hiding them. He was very good at masking them." It hit close enough that Trevor sought his own assessment.
 
@@ -297,7 +296,7 @@ His defining moment came in May 2020. After George Floyd's murder, Noah delivere
 
 On September 29, 2022, during a routine taping, Trevor told his live studio audience, before telling his producers, his network, or his staff, that he was leaving.
 
-"I realized that after the seven years, my time is up," he said.
+In his September 2022 Daily Show announcement, Noah told the audience it was time for him to leave after seven years.
 
 He told no one in advance. His producer Jen Flanz described the aftermath as "quick and very quiet," with Trevor "apologizing to everybody." His reason for the secrecy: "I didn't want anybody to be the person who then tells somebody else, who then tells somebody else." This is the behavior of a man who has been managing information flow since childhood, since the days when the wrong person knowing the wrong thing about his family could mean prison.
 
@@ -366,7 +365,7 @@ Eight years later, on stage in Johannesburg, the man from everywhere came back t
 
 In the hospital, after being shot in the head by the man she'd married, Patricia Noah looked at her son through a face so swollen she could barely speak.
 
-"Look on the bright side," she said. "Now you're officially the best-looking person in the family."
+On 60 Minutes in 2021, Noah recalled his mother joking that her injured nose finally made him the best-looking person in the family.
 
 That is the joke that explains Trevor Noah. The instinct, more than the punchline. The insistence — taught by his mother, ratified by his survival — that the worst thing has already happened, and that you make it funny because funny is the proof you are still here.
 

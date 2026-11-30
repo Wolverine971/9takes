@@ -92,7 +92,7 @@ FEEDBACK (2026-02-20):
 - TO REACH A+: (1) Add core emotion exploration — where does Madison's anger live? The fight scenes in Anora, the acid-trip painting's aggression, the "all-or-nothing" personality could all connect to suppressed anger that only flows through characters. (2) Weave in stress arrow to Type 6 — the social anxiety and shyness could be explored as the Nine under stress moving toward Six's hypervigilance. (3) Add counter-typing section — why not Type 4 (artist, emotional depth) or Type 5 (withdrawn, private)?
 -->
 
-> "I was a big daydreamer as a kid. I would daydream about being different versions of myself, versions where I wasn't shy, or I had lots of friends, or I did interesting, crazy things, and felt big emotions."
+In Hollywood Authentic in 2025, Madison said she still daydreamed about different versions of herself.
 
 <p class="firstLetter">When Mikey Madison was 19, she walked into an audition for Quentin Tarantino carrying a psychedelic painting she'd made while pretending to be on acid.</p>
 
@@ -100,7 +100,7 @@ She'd researched the Manson Family and discovered they took acid trips together.
 
 She knew she'd gotten the part before anyone called. She saw the painting hanging in his office.
 
-This is the same person who told Interview Magazine she was "painfully shy," who "couldn't talk to anyone" and had to "mentally prepare myself just to raise my hand in class." The girl who homeschooled herself so she could spend all day alone at a barn with her pony.
+In [Interview](https://www.interviewmagazine.com/film/mikey-madison) in 2017, Madison recalled having to prepare herself to raise her hand in class. The girl who homeschooled herself so she could spend all day alone at a barn with her pony.
 
 How does someone like that walk into a room with Quentin Tarantino and hand him a lock of her hair sewn into an acid-trip painting?
 
@@ -128,9 +128,9 @@ For a kid who could barely speak to strangers, it was the perfect refuge. No per
 
 Her parents, both psychologists (her father specializing in schizophrenia, her mother in child psychology), gave her something unusual: an emotional vocabulary before she had the social skills to use it. Her mother's technique was direct: "Okay, what are you feeling? What are you feeling right now? Are you sad? Are you happy? Why are you sad?" Madison credits this as having "helped me a lot with character work." She knew who Freud was by age 11.
 
-But growing up in that household did more than hand her a toolkit. It made her a watcher. "My parents being psychologists, I've grown up really understanding people and why they do things and why they don't do things. They've taught me to be people-savvy, in a way." She inherited, as she puts it, "my dad's depth of emotion and his nostalgia, and my mother's vulnerability and thoughtfulness. Both of my parents are very emotional people." Processing that sensitivity wasn't easy. She called it "very tortuous for me and really difficult to deal with, but I've learned to appreciate it in myself and also in my parents."
+But growing up in that household did more than hand her a toolkit. It made her a watcher. Madison told [Interview](https://www.interviewmagazine.com/film/mikey-madison) that growing up with two psychologists helped her understand other people. She inherited, as she puts it, "my dad's depth of emotion and his nostalgia, and my mother's vulnerability and thoughtfulness. Both of my parents are very emotional people." Processing that sensitivity wasn't easy. She called it "very tortuous for me and really difficult to deal with, but I've learned to appreciate it in myself and also in my parents."
 
-She journals to work through things — the daughter of two psychologists doing what comes naturally. Her mother once told her something she still carries: "If only you could see yourself the way you see others, you'd be so much happier."
+She journals to work through things — the daughter of two psychologists doing what comes naturally. In *Vogue Italia*’s published English translation, Madison recalled her mother wishing she could see herself as generously as she saw other people.
 
 By 14, something shifted.
 
@@ -154,7 +154,7 @@ In the Enneagram, [Type 9s](/enneagram-corner/enneagram-type-9) are called the P
 
 But she didn't retreat into passivity. She found a structured way to merge — acting let her disappear into other people, borrow their courage, their rage, their desire, while her own self stayed safely offstage. And when she finally committed to something she wanted, a competitive drive kicked in that you'd never expect from someone so quiet. The discipline she brought to Anora — a full year of preparation, Russian lessons, physical training, moving to a new neighborhood — reveals the [growth line toward Type 3](/enneagram-corner/enneagram-type-3) that Nines tap into when they stop drifting and decide to fight for something.
 
-You see it in the small moments too. "I try not to be emotional around her because I don't know if she likes that," she said of her mentor Pamela Adlon. Even with someone she deeply loved, her instinct was to hide her own feelings so the relationship stayed smooth. When she needs to access emotion on camera, she calls it switching back to "my life as Michaela" — as if being herself is just another character to inhabit.
+In Hollywood Authentic in 2025, Madison distinguished her emotional life at home from what she can express on screen.
 
 But here's where most people misread the Nine: they see the peacemaker and miss the volcano. Madison told Screen Daily: "I avoid conflict like the plague." And yet — she sewed her own hair into a painting for Tarantino. She did every fight scene in Anora without a double, coming home covered in bruises. She described Anora's anger with startling precision: "Nobody is just angry or wanting to fight — there's pain underneath that. I always saw her as someone who was deeply vulnerable on the inside but is constantly protecting herself by covering it up with anger and spunk."
 
@@ -222,7 +222,7 @@ The morning the Oscar nominations were announced, Madison was in bed FaceTiming 
 
 Nobody expected her to win. Demi Moore was the presumptive Best Actress for The Substance. The industry had its narrative ready. But when Mikey Madison's name was called at the 97th Academy Awards, she walked to the podium and read from a piece of paper she'd brought, just in case.
 
-"I grew up in Los Angeles but Hollywood always felt so far away from me." A pause. "I'm probably going to wake up tomorrow."
+At the 2025 Oscars, Madison said the win still felt like a dream.
 
 She thanked Sean Baker. She honored the sex worker community, the women she'd spent months shadowing and learning from, and pledged to continue as an ally.
 
@@ -250,7 +250,7 @@ Ask Madison what a perfect day looks like and her answer could belong to anyone 
 
 She lives in Laurel Canyon, has been vegan for years, and says the only thing she's "talented at" besides acting is cooking — specifically vegan chocolate chip pancakes, the first thing she ever learned to make. "I like to feed other people." It's how she connects without performing.
 
-Her household includes three chihuahuas — Peaches, Birdie, and a rescue named Strawberry Jam ("to go with Biscuit," her Persian cat). Jam hates men and once made a sound at the vet that she described as "a cross between a distressed turkey call and Princess Peach falling from a tower."
+Her household includes three chihuahuas — Peaches, Birdie, and a rescue named Strawberry Jam ("to go with Biscuit," her Persian cat). In [Dazed](https://www.dazeddigital.com/film-tv/article/65140/1/mikey-madison-anora-winter-2025-issue-interview-oscar-best-actress), Madison imitated the sound Jam made at the vet. The reporter described it as "a cross between a distressed turkey call and Princess Peach falling from a tower."
 
 She's funnier than the shy-girl narrative suggests. When a W Magazine shoot director asked for a booster box because she's 5'3", she shot back: "Are you calling me short?" On the Anora set, her improvised monologues got so ridiculous that the cinematographer's camera was shaking because he was laughing. And during her SNL hosting debut, she explained how her horse-girl past prepared her for the role: "Instead of riding horses, I was riding a Russian twink."
 
@@ -270,8 +270,8 @@ What spoke to her instead: Frances Haugen, the Facebook whistleblower, in The So
 
 The roles keep getting bigger. The person behind them keeps withdrawing. In her mid-twenties, she still daydreams — "it kind of runs in my family; my dad is, too" — still drifts into "random little pockets of dreams." And she sees no contradiction in any of it.
 
-Six months after the Oscar, sitting for a Vogue Italia cover story, she said: "I feel like everything around me has changed, and I think that's increasing my need to withdraw into myself." When asked about the gap between who she is and who the world now expects her to be, she offered this:
+In *Vogue Italia*’s published English translation, Madison described the attention after her Oscar win as making her want to withdraw.
 
-"We pretend to be who we're not to make others feel comfortable. I think shyness should be considered a form of poetry."
+In Vogue Italia’s 2025 English translation, Madison compared shyness to poetry.
 
 > **Disclaimer:** This analysis of Mikey Madison's Enneagram type is speculative, based on publicly available information, and may not reflect the actual personality type of Mikey Madison.

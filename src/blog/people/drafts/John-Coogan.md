@@ -298,7 +298,7 @@ That feedback loop led toward Founders Fund. Coogan had made videos about Flexpo
 
 John Coogan and [Jordi Hays](/personality-analysis/jordi-hays) launched the show that became TBPN in October 2024. It grew into a weekday broadcast with roughly six hours of preparation feeding three hours live. A June 2026 Television Academy profile reported about [70,000 unique viewers per episode](https://www.televisionacademy.com/features/online-originals/tbpn-john-coogan-jordi-hays) and a staff of about ten.
 
-The partnership divides attention cleanly. In a 2025 [Dialectic interview](https://jacksondahl.com/dialectic/tbpn), Hays said Coogan was drawn more to technology while he was drawn more to business. Hays also described John as someone "consistently bringing ideas that are better than my own" even in areas Hays considers personal strengths.
+The partnership divides attention cleanly. In a 2025 [Dialectic interview](https://jacksondahl.com/dialectic/tbpn), Hays said, “I think John loves technology more, and I love business more.” Hays also described John as someone "consistently bringing ideas that are better than my own" even in areas Hays considers personal strengths.
 
 John supplies technical depth, production knowledge, and the odd association that makes a segment move. Jordi supplies business instinct, audience positioning, and brand direction. Their shared humor keeps the seriousness from hardening into corporate television.
 

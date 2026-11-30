@@ -71,10 +71,10 @@ citations:
   - 'https://www.hotnewhiphop.com/678711-50-cent-reacts-author-applauding-realistic-outlook'
 faqs:
   - question: "What is Robert Greene's personality type?"
-    answer: "Robert Greene is an Enneagram Type 5 (the Investigator) with a 4 wing. The pattern shows in the hundreds of books and thousands of handwritten notecards behind each project, his vow after a boss turned on him in his twenties to 'become a master observer of the game of power,' routines he calls 'liberating,' and the fear he named in 2026: 'being incapacitated and feeling like I have no more control... I don't fear death itself.'"
+    answer: "Robert Greene is an Enneagram Type 5 (the Investigator) with a 4 wing. The pattern shows in the hundreds of books and thousands of handwritten notecards behind each project, his vow after a boss turned on him in his twenties to 'become a master observer of the game of power,' routines he calls 'liberating,' and his account to Jack Neel in 2026 of fearing dependence after his stroke."
     anchor: 'what-is-robert-greenes-personality-type'
   - question: 'Why did Robert Greene write The 48 Laws of Power?'
-    answer: "Revenge, by his own account. 'That book came from a lot of pain inside of me, of bad experiences,' he told Rick Rubin in 2023, and 'from that kind of power of almost wanting revenge on that world.' After a boss turned on him in his twenties and years of dead-end jobs, he pitched book packager Joost Elffers on a modern Machiavelli in 1995. Elffers chose the number 48, and the book came out in 1998."
+    answer: "In a December 2023 conversation with Rick Rubin, Greene connected the book to painful experiences at work and the wish for revenge. After a boss turned on him in his twenties and years of dead-end jobs, he pitched book packager Joost Elffers on a modern Machiavelli in 1995. Elffers chose the number 48, and the book came out in 1998."
     anchor: 'eighty-jobs-and-a-revenge-fantasy'
   - question: 'Is The 48 Laws of Power really banned in prisons?'
     answer: "Yes. Per PEN America's 2023 report, it was banned in 18 state prison systems, second only to a cookbook called Prison Ramen. The same report found prisons banning medical textbooks, dictionaries and works by celebrated Black authors, so the ban proves little either way. The harder critique is that the book is sold to be used as a weapon; Greene has admitted he wrote it to provoke ('I own it') while calling it 'the antidote.'"
@@ -140,7 +140,7 @@ That kid grew up to write the books millions now use to read other people's mask
 
 Robert Greene is an Enneagram Type 5, the Investigator, with a 4 wing. His life runs on the Five's defense against feeling unprepared: years of solitary research per book, distance from the people he studies, and strict daily routines. The fear he names himself, in 2026, is being incapacitated. Death, he says, doesn't scare him.
 
-You're six years old. Your mother's anxiety fills the room like weather. You can't see it, but your body registers every shift. "My mother's a very anxious person, and she'll admit it," Greene told [Rick Rubin](/personality-analysis/rick-rubin) on [Tetragrammaton](https://podscripts.co/podcasts/tetragrammaton-with-rick-rubin/robert-greene) in 2023. "And so you absorb the energy patterns of people you were around when you're that young." What he absorbed, he said, was "kind of an anxiety about death, about things that have to get done, about scheduling." Your father comes home from selling chemical supplies, the job he held with one company for forty years. Nobody explains the rules.
+You're six years old. Your mother's anxiety fills the room like weather. You can't see it, but your body registers every shift. In a [transcript of his December 2023 conversation with Rick Rubin](https://podscripts.co/podcasts/tetragrammaton-with-rick-rubin/robert-greene), Greene recalled absorbing his mother’s anxieties about death, schedules and unfinished tasks. Your father comes home from selling chemical supplies, the job he held with one company for forty years. Nobody explains the rules.
 
 Left alone, he became, in his words, "sort of an introvert" whom "books kind of shaped" (Diary of a CEO, 2023). That is the [Type 5](/enneagram-corner/enneagram-type-5) move when the world feels unreadable and the fear is being caught unprepared: stockpile. Knowledge. Distance. Routine.
 
@@ -170,7 +170,7 @@ In growth, Fives move toward Type 8, decisive and embodied. You can see it in th
 
 The strongest alternate case is **Type 3**. "A compulsion to please people" (Young and Profiting, 2019) and a lifelong sense of being "never smart enough" (Jay Shetty, 2026) sound like a Three chasing worth through output. The difference is the audience. Threes work the room; Greene withdraws from it. [Ryan Holiday](/personality-analysis/ryan-holiday), his former research assistant, says he won't answer the phone during working hours; he takes years between books, and told Sari Azout of the new one, "I don't care if anybody reads this book." A Three would struggle to say that and mean it.
 
-**Type 6** is the other serious read. The anxiety he inherited from his mother, "about death, about things that have to get done, about scheduling" (Tetragrammaton, 2023), is close to a Six's signature. But a Six answers anxiety by finding something solid to lean on, an authority or a group. Greene answers it alone: meditation at dawn, a research system nobody else touches, and a stated wish to need no one. That is the Five's answer to fear: withdraw and know more.
+**Type 6** is the other serious read. The anxiety he inherited from his mother, including worries about death and schedules, (Tetragrammaton, 2023), is close to a Six's signature. But a Six answers anxiety by finding something solid to lean on, an authority or a group. Greene answers it alone: meditation at dawn, a research system nobody else touches, and a stated wish to need no one. That is the Five's answer to fear: withdraw and know more.
 
 **Type 8** describes the books, which read like an Eight's field manual. But Eights fear being controlled by other people. Greene fears his own body and brain failing him, and Holiday has never seen him raise his voice.
 
@@ -183,10 +183,10 @@ The strongest alternate case is **Type 3**. "A compulsion to please people" (You
 
 After graduating from the University of Wisconsin-Madison with a degree in classical studies, Greene went to work in magazines and found the real world incomprehensible. "I had no idea of how things operated in the real world," he said in that Yale speech, "and I was very much shocked by all of the egos and the insecurities."
 
-At about 26 or 27, in a job finding stories for film and magazines, he was outproducing everyone, and his boss turned on him. She decided he had an attitude and spent weeks needling him about it. He resented her, grew the attitude she'd accused him of, and quit, "probably a week before they were going to fire me anyway." Years later he named the lesson: "I had violated a law of power 12 years before I ever wrote the book. Law number one: Never outshine the master."
+In his 2010 Yale speech, Greene recalled a boss turning on him despite his productivity. He thought he had quit about a week before he would have been fired.
 
 <div class="pull-quote">
-"I'm never going to let this happen again. I'm never going to get emotional... I'm just going to become a master observer of the game of power."
+In his 2010 Yale speech, Greene recalled vowing to “become a master observer of the game of power.”
 </div>
 
 He would watch the power players around him, he told the Yale audience, "as if they were mice in a laboratory, with some distance."
@@ -248,7 +248,7 @@ The resentment from bad bosses and dead-end jobs goes into the books, and in per
 
 Per [PEN America's 2023 report](https://pen.org/report/reading-between-the-bars/), *The 48 Laws of Power* was banned in 18 state prison systems, second only to a cookbook called *Prison Ramen*. It sounds like a credential until you read the rest of the report: prisons also ban medical textbooks, foreign-language dictionaries and works by celebrated Black authors. Landing on that list proves little either way.
 
-The harder critique is that, by chapter title and visual real estate, the book *is* a manipulation handbook. "Crush Your Enemy Totally." "Pose as a Friend, Work as a Spy." "Use Selective Honesty and Generosity to Disarm Your Victim." Greene doesn't fully dodge it. "I have to be honest, because I like to be honest," he said on Tetragrammaton in 2023. "There is a naughty element in there." Some readers use it exactly as feared, he conceded, "so it would be very disingenuous of me to act like I'm a saint... I was playing a double-edged game." Asked if he wrote it to provoke: "I did. Yeah. I can't deny it. Yeah. I own it." His defense is that the book works as "the antidote," a map of the methods for the people they're used on.
+In his December 2023 conversation with Rick Rubin, Greene acknowledged the book’s appeal to people who wanted to manipulate others. He also saw it as a way for readers to recognize those tactics when others used them.
 
 In 2026 he was still telling young writers the book "came out of deep wells of anger" and that they should "bring your anger into play." A Five who built his whole defense from this material would rather explain the architecture than disown it.
 
@@ -256,7 +256,7 @@ In 2026 he was still telling young writers the book "came out of deep wells of a
 
 ## The Hustler's Philosopher
 
-Greene's pull toward hustlers started in junior high. He went to Paul Revere in West Los Angeles, a school with no Black students until busing brought them in from the inner city. "I know it can sound patronizing, and I don't mean it to," he said on How I Write. "I was so excited... I loved the aliveness." A new friend kept roasting him for being skinny, and Greene loved that too, because "white people are so tense. They're so worried... They don't smile. They don't laugh." It's hard not to hear his anxious mother in that "so worried." Later came Coltrane and Malcolm X, whom he "deeply identified with" more than Martin Luther King: "I just love the spirit of rebellion, of anger, of realness."
+Greene's pull toward hustlers started in junior high. He went to Paul Revere in West Los Angeles, a school with no Black students until busing brought them in from the inner city. Speaking to David Perell, Greene recalled his excitement at the new arrivals and said, “I loved the aliveness.” A new friend kept roasting him for being skinny, and Greene loved that too, because "white people are so tense. They're so worried... They don't smile. They don't laugh." It's hard not to hear his anxious mother in that "so worried." Later came Coltrane and Malcolm X, whom he "deeply identified with" more than Martin Luther King: "I just love the spirit of rebellion, of anger, of realness."
 
 In 2007, 50 Cent, a fan of *The 48 Laws*, asked to meet him. What Greene found, he wrote in 2009, was a "Zen-like calmness." Years later he put it another way: "When it comes to 50, there is something about him that's different. There is an energy and I think the energy is his realistic outlook." *The 50th Law* came out in 2009 and debuted at #5 on the New York Times list.
 
@@ -270,13 +270,13 @@ In May 2018, Greene finished The Laws of Human Nature, his most ambitious work. 
 
 Back in Los Angeles, he was hiking in Griffith Park when a wasp stung him in the neck. Four or five days later, the sting became massively inflamed. His neurologist later theorized that the sting released cholesterol that formed a blood clot.
 
-On August 17, 2018, Greene was driving with Biller when she saw his face change. "Robert, pull over." He insisted he was fine. "She like grabbed this steering wheel," he recalled on Tetragrammaton. His voice didn't sound the same. His vision distorted. He got out of the car, and she pulled him back in. What felt to him like a minute, she told him later, had been ten. She called 911.
+On *Tetragrammaton*, Greene recalled driving with Biller when she noticed his face change. He initially insisted he was fine. She intervened and called 911.
 
 Everything went blank. Along with the funeral image came something stranger. "There are like 50 different selves inside of you that are all competing and you think there's just one," he said later on Huberman Lab. "The self is literally an illusion that your brain constructs."
 
-He woke on a gurney with the left side of his body barely functional. "My left side of my body is completely dead," he recalled on Tetragrammaton. "And I'm somebody who is very physically oriented, hiking, swimming... Suddenly it's all taken away from me." Besides meditation, his body had been what "de-stressed me a lot." Losing it was "the most painful, painful part."
+Greene recalled waking on a gurney with little use of the left side of his body. Hiking and swimming had helped him manage stress, and losing that outlet was especially painful.
 
-"I still can't make my own breakfast, so my wife has been making my breakfast, which is quite a burden on her," he told My Morning Routine about four months after the stroke. "I also can't wash dishes, so we have a caregiver here who helps me." The great analyst of power needed someone else to wash his dishes. For a man who had built his life around needing no one, the help was now in his kitchen.
+In a 2019 *My Morning Routine* interview, Greene said his wife made breakfast and that a caregiver helped them with the dishes. The help he needed was now in his kitchen.
 
 He fought, with at least three hours of physical therapy a day, because "the alternative was losing hope and becoming suicidal" (Lewis Howes, 2020). The depression that followed lasted, he says, "about a year and a half."
 
@@ -288,11 +288,11 @@ Asked since what caused the stroke, Greene points past the wasp. "The Laws of Hu
 
 *The Law of the Sublime* (Viking, November 10, 2026) took seven years. He'd meant to write it in 2006 and got pulled into 50 Cent and *Mastery*. Then the stroke. "The fates or the gods are telling me that now's the time to write this book," he told [Sari Azout](https://sublimeinternet.substack.com/p/the-age-of-the-sublime) in March 2026.
 
-He couldn't type, so he built a system. He drafted every chapter by hand, about a hundred notebooks' worth, recopied each draft into a "mirror" notebook, then dictated, printed, hand-edited, and made the last pass "on the computer with one hand." It was "excruciating and exciting at the same time." Midway through, in 2023, he told Rubin the project had "saved me," and that the sublime now "has to be something you can access from your chair, from your bed, in your daily life."
+Greene described his writing process on [How I Write with David Perell](https://www.youtube.com/watch?v=nBPUOiv7M0U&t=204s). After his stroke he drafted by hand, dictated, edited on paper and made his last pass “on the computer with one hand.” Speaking separately with Rick Rubin in 2023, he described the project as sustaining him while he learned to work within those limits.
 
 The book's image is a circle. Every culture draws one around what its people may think, and the twelve chapters are twelve points outside it, from animals and childhood to the "daimon" (his icon for it is [Nietzsche](/personality-analysis/friedrich-nietzsche)) and, last, death. He won't let the word go soft. The sublime, he told Perell, is "a mix of terror and exhilaration, of awe and fear," and "if you don't have the terror when you look up at the night sky, you're not going to have the sublime feeling."
 
-So what does he fear? Neel asked. "What I fear is being incapacitated and feeling like I have no more control, like I'm in a hospital," Greene said. "I don't fear death itself." Later in the same answer he put it more plainly: "I fear being dependent and losing, you know, the little bit of independence that I have." Part of it is already his life: "It takes me like 20 minutes to get dressed in the morning."
+In his 2026 interview with Jack Neel, Greene said he feared depending on others after his stroke. He added, “I don’t fear death itself.”
 
 Almost anyone would fear that after a stroke. What marks it as a Five's fear is the history. He had been arranging his life against it long before 2018: the routines that kept chaos out, the solitary research, the vow never to "get emotional." Death has lost its grip. On hard days, "I could almost welcome it," he said, quick to add that he would never act on it: "I'm not at that point at all." The control part is what's left. A man who fears losing control spent seven years on a book that, by his telling, asks readers to give it up on purpose.
 

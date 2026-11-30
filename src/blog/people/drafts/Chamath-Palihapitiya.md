@@ -68,7 +68,7 @@ faqs:
 path: src/blog/people/drafts/Chamath-Palihapitiya.md
 ---
 
-> "I feel tremendous guilt. I think we have created tools that are ripping apart the social fabric of how society works."
+At Stanford in 2017, Palihapitiya described feeling guilty about the social effects of products he had helped build.
 
 <p class="firstLetter">The same man who said that helped build those tools as Facebook's VP of User Growth. The same man went on to pocket hundreds of millions from SPACs while retail investors watched their holdings evaporate. The same man now advises a president. How does someone hold all these contradictions? The answer lies in understanding the psychological machinery of an Enneagram Type 3.</p>
 
@@ -145,7 +145,7 @@ Then, in 2017, speaking at Stanford, he unleashed the confession that would defi
 
 > "The short-term, dopamine-driven feedback loops that we have created are destroying how society works. No civil discourse, no cooperation, misinformation, mistruth."
 
-> "I think we all knew in the back of our minds, even though we feigned this whole line of there probably aren't any really bad unintended consequences. I think in the back recesses of our mind, we kind of knew. Something bad could happen."
+At Stanford in 2017, Palihapitiya said people at Facebook had privately considered that their work might have harmful effects.
 
 For a Type 3, publicly condemning your own greatest achievement is remarkable. The Achiever's instinct is to spin success stories, to maintain the winning narrative. But watch what the confession bought him: it made him the most interesting person in any room full of tech executives who would never admit any of this. The guilty insider became a more compelling character than the successful executive ever was.
 
@@ -257,7 +257,7 @@ The man who engineered Facebook's dopamine loops won't let his own kids near the
 
 In Enneagram theory, Type 3s move toward [Type 6](/enneagram-corner/enneagram-type-6) in health — becoming more loyal, collaborative, and committed to causes beyond personal success. They shift from "What makes me look good?" to "What serves the group?"
 
-The evidence for genuine integration in Chamath is real, if complicated. He has spent four years in consistent collaboration with the All-In co-hosts — not ditching the format when something shinier came along, which is notable for someone who moves this fast. He genuinely protects his children from social media, a choice with no strategic upside. His belief in social safety nets has survived a full political conversion, suggesting something deeper than positioning: "I owe my success to an enormous number of progressive ideals, including universal health care, almost-free basic education, a social welfare policy to take care of the lowest rungs of society."
+The evidence for genuine integration in Chamath is real, if complicated. He has spent four years in consistent collaboration with the All-In co-hosts — not ditching the format when something shinier came along, which is notable for someone who moves this fast. He genuinely protects his children from social media, a choice with no strategic upside. His belief in social safety nets has survived a full political conversion, and in *Institutional Investor* in 2020 he credited Canada’s public services with helping families like his move up.
 
 There's a distinction worth making about his relationship with money. For someone who grew up on welfare, wealth could mean two very different things: "I'll never be that vulnerable again" (security) or "this number proves I matter" (achievement). The first is a [Type 6](/enneagram-corner/enneagram-type-6) motivation — the integration direction. The second is pure Type 3. Chamath almost certainly carries both. And the tension between them explains why a billionaire who cleared $750 million from SPACs also says things like "capitalism is fundamentally broken" and "we've bastardized and perverted the ability for a few of us with capital to completely change the system."
 

@@ -52,19 +52,19 @@ citations:
   - 'https://www.imdb.com/name/nm0430107/'
 faqs:
   - question: "What is Michael B. Jordan's personality type?"
-    answer: "Michael B. Jordan is an Enneagram Type 3 (The Achiever), specifically a 3w2. The pattern shows in the name wound — teased so relentlessly over sharing Michael Jordan's name that he 'wanted to be great at something... just to feel like I had my own identity' — in calling it 'the biggest compliment' that his own mother couldn't recognize him in Sinners, in wearing different shoe sizes to become each twin, in the depression that followed dissolving into Killmonger, and in the 2-wing that built Outlier Society around inclusion riders."
+    answer: "Michael B. Jordan is an Enneagram Type 3 (The Achiever), specifically a 3w2. The pattern shows in the name wound — teased so relentlessly over sharing Michael Jordan's name that he told CBS he wanted to build an identity of his own — in calling it 'the biggest compliment' that his own mother couldn't recognize him in Sinners, in wearing different shoe sizes to become each twin, in the depression that followed dissolving into Killmonger, and in the 2-wing that built Outlier Society around inclusion riders."
     anchor: 'what-is-michael-b-jordans-personality-type'
   - question: 'How did playing Killmonger affect Michael B. Jordan?'
-    answer: "He isolated himself for months, cutting off family and friends to inhabit a character defined by abandonment and rage — and had no process for leaving the role behind. The result was depression: 'Readjusting to people caring about me, getting that love that I shut out — I shut out love. I didn't want love.' Recovery meant therapy, which he talks about openly, and he later called directing Creed III 'my therapy session.'"
-    anchor: 'i-shut-out-love'
+    answer: "He isolated himself for months, cutting off family and friends to inhabit a character defined by abandonment and rage — and had no process for leaving the role behind. In a 2019 SuperSoul conversation, he described how hard it was to accept affection again after isolating himself for the role. Recovery meant therapy, which he talks about openly, and he later called directing Creed III 'my therapy session.'"
+    anchor: 'coming-back-from-killmonger'
   - question: 'How did Michael B. Jordan play the twins in Sinners?'
-    answer: "He kept separate journals for Smoke and Stack, did chakra work to locate each twin's childhood trauma in the body, and wore a half-size-too-small shoe for Stack ('I wanted him to feel a bit uneasy') and a half-size-too-big shoe for Smoke ('planted and grounded'), plus gold caps and distinct vocal registers. Co-star Wunmi Mosaku said she could tell which twin he was from behind. The film earned 16 Oscar nominations — the most ever for a single film — and his mother couldn't recognize him in it."
+    answer: "He kept separate journals for Smoke and Stack, did chakra work to locate each twin's childhood trauma in the body, and wore a half-size-too-small shoe for Stack and a half-size-too-big shoe for Smoke, which he told NPR helped slow him down, plus gold caps and distinct vocal registers. Co-star Wunmi Mosaku said she could tell which twin he was from behind. The film earned 16 Oscar nominations — the most ever for a single film — and his mother couldn't recognize him in it."
     anchor: 'two-sizes-of-shoes'
   - question: 'How did Michael B. Jordan and Ryan Coogler meet?'
     answer: "In 2012, at a Starbucks near Forest Whitaker's production office, the 27-year-old Coogler told him: 'I think you're a star. Let's do this project together and show the world.' Jordan, who had been acting since age twelve, said it was the first time any filmmaker had ever told him that. Fruitvale Station won both the Grand Jury Prize and Audience Award at Sundance, and the partnership has now run twelve years and five theatrical films."
     anchor: 'i-dont-think-this-guy-knows-who-he-is'
   - question: 'Is Michael B. Jordan related to Michael Jordan the basketball player?'
-    answer: "No — he was born Michael Bakari Jordan in 1987, the year the basketball Jordan won his first scoring title, and the shared name brought relentless teasing: 'I got teased so much, to the point where I almost changed my name.' He considered going by Bakari, his middle name, which means 'noble promise' in Swahili. Instead the name became fuel: 'I'm gonna be compared with Michael Jordan for the rest of my life? F--k that, I gotta figure this sh-t out!'"
+    answer: "No. He was named after his father. He told A Rabbit’s Foot that comparisons to the basketball player made him determined to establish his own identity. He considered going by his middle name, Bakari, before deciding to make a name for himself as an actor."
     anchor: 'noble-promise'
 twitter: 'michaelb4jordan'
 instagram: 'michaelbjordan'
@@ -94,7 +94,7 @@ FEEDBACK (2026-02-20):
 - TO REACH A+: (1) Explore the core shame more explicitly — the heart triad emotion is present but could be named and sat inside more deeply, especially in the loneliness section. (2) Tighten the career chronology into more narrative-driven storytelling. (3) The Fantastic Four section is solid but doesn't add as much depth as other sections — could be sharper or folded into the name-wound thread.
 -->
 
-> "It's always been about proving things to myself more than anything. What are my limits? Where's my ceiling at?"
+“What are my limits?” Jordan asked in A Rabbit’s Foot in 2025. “Where’s my ceiling at?”
 
 <p class="firstLetter">After watching <em>Sinners</em>, Michael B. Jordan's mother couldn't recognize her own son on screen. She knew, intellectually, that her child was playing twins named Smoke and Stack in a vampire movie set in the Mississippi Delta. But watching the film, she couldn't see him. "She didn't see me, her child," Jordan said. "Which is the biggest compliment."</p>
 
@@ -108,7 +108,7 @@ This is the engine of an [Enneagram Type 3](/enneagram-corner/enneagram-type-3).
 <summary class="accordion">TL;DR: Why Michael B. Jordan is an Enneagram Type 3</summary>
 <div class="panel">
 <ul>
-<li><b>Born with someone else's name:</b> Named Michael Jordan, teased so relentlessly he almost changed it. "I'm gonna be compared with Michael Jordan for the rest of my life? F--k that, I gotta figure this sh-t out!" The Type 3 wound — needing to prove your own identity is worth something — was built into his birth certificate.</li>
+<li><b>Sharing a famous name:</b> Jordan was named after his father. Growing up with the basketball comparisons made him determined to build an identity of his own, he told A Rabbit’s Foot.</li>
 <li><b>The disappearing act:</b> He doesn't just play characters. He absorbs them so completely that his mother can't recognize him, co-stars can identify which twin he's playing from behind, and he needs therapy to find his way back. The Type 3's gift and prison: becoming anyone, at the cost of losing yourself.</li>
 <li><b>The Killmonger crash:</b> Playing Erik Killmonger sent him into depression. He isolated from family, shut out love, and couldn't reconnect with himself afterward. This is the Type 3's stress arrow to Type 9 — under extreme pressure, they don't explode. They withdraw.</li>
 <li><b>The strategic builder:</b> Actor → producer → director → production company with inclusion riders. Every career move expands his range of proof. The Type 3 doesn't just want to succeed in one dimension.</li>
@@ -129,11 +129,10 @@ He was born Michael Bakari Jordan on February 9, 1987 — the same year Michael 
 
 He didn't change it. Instead, something happened that reveals the Type 3 engine with perfect clarity:
 
-"It definitely made me want to be competitive. I wanted to be great at something, if not for nothing else at that time, just to feel like I had my own identity."
+Jordan told CBS Sunday Morning in 2026 that he wanted an identity of his own.
 
-There it is. Not _I want to be famous._ Not _I want to be rich._ "I wanted to feel like I had my own identity." A Type 3's entire psychology compressed into one sentence: achievement as the vehicle for selfhood. If I'm not extraordinary at something, do I even exist?
+Achievement gave him a way to make the name his own.
 
-"I'm gonna be compared with Michael Jordan for the rest of my life? F--k that, I gotta figure this sh-t out!"
 
 He figured it out. But the figuring never stops.
 
@@ -147,7 +146,7 @@ Newark in the early '90s was, in Jordan's words, "one of the worst places in the
 
 What kept him grounded: parents who were, in his words, "compassionate yet strict." His father Michael A. Jordan, a former Marine, worked nights at JFK Airport before starting a catering business. His mother Donna, an artist-turned-guidance-counselor later diagnosed with lupus, made their home "the house" — the place where every kid on the block came for sleepovers and home-cooked meals and basketball in the driveway.
 
-"There's nobody in my family that came from this," he told CBS. "Nobody that looked at it as a potential career."
+On CBS Sunday Morning in 2026, Jordan said his family had little experience of acting as a career.
 
 The acting started by accident. A receptionist at a doctor's office noticed the boy and told his mother about modeling auditions in New York. He was cast in Toys "R" Us and Modell's Sporting Goods ads. He pivoted to acting. By twelve, he had his first TV roles.
 
@@ -201,7 +200,7 @@ When Coogler pitched _Sinners_ — "It's twins, it's period, it's vampires" — 
 
 "Finding a collaborator like him early in my career changed everything for me," Jordan said at his American Cinematheque Award ceremony, with Coogler presenting. "I may be running out of challenges for you one day," Coogler replied.
 
-## "I Shut Out Love"
+## Coming Back from Killmonger
 
 Playing Erik Killmonger in _Black Panther_ nearly broke him.
 
@@ -219,7 +218,7 @@ The result was one of Marvel's greatest villains — and a depression that ambus
 
 Then the sentence that cracks the whole analysis open:
 
-"Readjusting to people caring about me, getting that love that I shut out — I shut out love. I didn't want love. I wanted to be in this lonely place as long as I could."
+In a 2019 *SuperSoul* conversation, Jordan described having to readjust to other people caring for him after he had shut himself off to play Killmonger.
 
 **This is the Type 3's stress arrow to [Type 9](/enneagram-corner/enneagram-type-9) made visible.** Under extreme pressure, Threes don't rage or fight. They withdraw into a blank, detached place where nothing can reach them. Jordan didn't just play Killmonger's isolation. He _became_ it. The same mechanism that makes him extraordinary — the ability to dissolve into a character — nearly swallowed him whole.
 
@@ -239,13 +238,13 @@ He kept separate journals for each brother. He did chakra work to determine wher
 
 Then there were the shoes.
 
-"I wore a half-size too-small shoe for Stack because I wanted him to feel a bit uneasy. And Smoke wore a half-size too big, because I wanted him to feel a bit planted and grounded."
+Jordan told NPR that Smoke’s looser shoes helped slow him down.
 
 A man who literally changes his physical foundation to become someone else. Stack's tight shoes made him antsy, unable to sit still. Smoke's loose shoes kept him heavy, planted. Two different people, built from the feet up.
 
 On set, Jordan didn't just switch characters. He switched entire personalities: "When I'm Smoke, I'm really quiet but I observe a lot. I'm looking at everything, taking everything in. When I'm Stack, I'm much more in the mix — talking to the crew, talking to the cast, bouncing from one department to another."
 
-He invented arguments between the twins that never appeared on camera, building an invisible history of rivalry and love that informed every glance. He wore gold caps for one twin that changed how his mouth sat and how he spoke. He created distinct vocal registers — Smoke's "lower octave, tired and raspy" versus Stack's "buoyant, more whimsical."
+He invented arguments between the twins that never appeared on camera, building an invisible history of rivalry and love that informed every glance. He wore gold caps for one twin that changed how his mouth sat and how he spoke. He also told NPR that Smoke’s voice reflected the character’s smoking.
 
 Co-star Wunmi Mosaku: "Even from my back, I could tell if he was Smoke or if he was Stack. His character was so detailed — his cadence, his rhythm, his energy, his spirit, his face."
 
@@ -305,11 +304,11 @@ The loyalty to Coogler isn't just loyalty. It's a partnership with the one perso
 
 ## Noble Promise
 
-In his late thirties, Michael B. Jordan has 16 Oscar nominations for a vampire movie, a directorial career in motion, a production company that changed how Hollywood thinks about inclusion, and People's Sexiest Man Alive on his résumé — because Type 3s even achieve in categories they didn't pursue.
+In his late thirties, Michael B. Jordan earned an acting nomination for *Sinners*, which received 16 nominations in all, a directorial career in motion, a production company that changed how Hollywood thinks about inclusion, and People's Sexiest Man Alive on his résumé — because Type 3s even achieve in categories they didn't pursue.
 
 But the question that haunts every Type 3 still echoes.
 
-Consider: a man named after the greatest athlete alive, who spent his childhood proving the name could mean something else. A man who transforms so completely that his own mother can't find him on screen — and calls that a compliment. A man who shut out love to play a villain, who describes his life as lonely even as the world won't stop watching, who still drives twenty minutes on Sundays for his mom's home cooking.
+Consider: a man named after his father who shared a name with a celebrated athlete, who spent his childhood proving the name could mean something else. A man who transforms so completely that his own mother can't find him on screen — and calls that a compliment. A man who shut out love to play a villain, who describes his life as lonely even as the world won't stop watching, who still drives twenty minutes on Sundays for his mom's home cooking.
 
 "I still feel like I have something to prove," he said during _Creed III_. "I still feel like I want to make people proud. I want to make myself proud."
 

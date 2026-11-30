@@ -208,7 +208,7 @@ The evidence for Pete as a Type 9 runs deep:
 - **Becoming whoever he's with**: Pete doesn't just date people; he becomes them. With Grande, he tattooed her brand onto his body. With [Kim Kardashian](/personality-analysis/kim-kardashian), he showed up in Skims underwear and bleached blonde hair. Jennifer Coolidge called him "one of the most unpredictable people I've ever met," adding, "You can't really get a take on him because he's like this chameleon."
 - **The stranger in his own photos**: "I don't belong here." "I'm garbage." "I don't want to be this f---ing loser who just dates people." And to [Theo Von](https://www.youtube.com/watch?v=EmxcNhJSvzM): "Everybody's always like, 'Oh, that guy just has an I don't give a f--- attitude.' I'm like, no, I'm miserable. I want to be that dude too. I don't even know that guy. I look at pictures and I'm like, 'Who is this guy that everybody's talking about?' It's not me."
 - **People-pleasing as survival**: "It was like 25 years of people-pleasing and that's why I live," he told [Theo Von](https://www.youtube.com/watch?v=EmxcNhJSvzM). "We're people pleasers. 'Laugh at me, please.' Watch my movie. When I go outside, take a picture."
-- **The daily anesthetic**: Daily marijuana use from age 16 to 23 that eventually caused psychosis. Ketamine every day for four years. Davidson described his experience to [Marc Maron](https://www.youtube.com/watch?v=-M34WZSZA_M).
+- **The daily anesthetic**: Davidson described years of daily marijuana and ketamine use. On [WTF with Marc Maron](https://www.youtube.com/watch?v=-M34WZSZA_M), he illustrated his all-or-nothing thinking with a different example: when he thought about having a beer, he asked, “Why would you not do it every day?”
 - **Allergic to calm**: "I'm so afraid to be happy. Because it's uncomfortable," Pete told [Theo Von](https://www.youtube.com/watch?v=EmxcNhJSvzM). And to [Bernthal](https://www.youtube.com/watch?v=NxI92Mxpb1s): "It's weird being happy. I was at home the other day, and I was talking to my girl and my friends, and I was like, 'I feel weird. Like something's wrong.' And they're like, 'What?' I'm like, 'Nothing's wrong.'" He described crying on the floor of his new apartment because he couldn't get the TV to work: "I have everything and nothing. I have everything and nothing. And that's what it's like."
 - **The desire for peace**: In messages Dave Sirus shared, Davidson asked [West](/personality-analysis/kanye) to talk privately. His decision to step back from Hollywood entirely: "I'm happy where I am right now, mentally."
 
@@ -226,7 +226,7 @@ Remember the Volcano Room at America's Camp? A room full of punching bags, "sold
 
 Pete has an edge most Peacemakers don't carry. It's what lets his comedy turn sharp when it needs to, what made [Bill Burr](/personality-analysis/bill-burr) consider him "a peer" rather than a pushover, and what made the Kanye West conflict the most revealing public episode of Pete's personality.
 
-Before Kanye, the edge had already surfaced in private. Pete told [Maron in 2017](https://www.youtube.com/watch?v=-M34WZSZA_M) about the blind rages that led to his BPD diagnosis, episodes he struggled to remember afterward. He reenacted his girlfriend’s alarm in the interview. He described coming to after these episodes the way someone describes waking from a blackout, piecing things together from broken objects and fog.
+Davidson told [WTF with Marc Maron](https://www.youtube.com/watch?v=-M34WZSZA_M) about episodes of rage that he could not fully remember afterward. In his account, his girlfriend had to tell him what she had witnessed.
 
 The Kanye timeline put this dynamic on a public stage. In early 2022, [Kanye](/personality-analysis/kanye) spent months publicly harassing Pete over his relationship with Kim Kardashian. He released a song threatening to "beat Pete Davidson's ass." He dubbed Pete "Skete" on Instagram. He released an animated music video depicting himself kidnapping and burying a Pete-like figure.
 
@@ -293,7 +293,7 @@ Pete could name the psychology behind it with clinical precision. He told [Theo 
 
 He described calling bluffs, pushing people away to test whether they'd leave. "Anybody that's ever loved me or cared about me has gotten the worst wrath from me."
 
-On [_WTF_](https://www.youtube.com/watch?v=-M34WZSZA_M), he described the manipulative conversational loops: engineering conversations to get specific reassurances, then disbelieving those reassurances, creating exhausting cycles for partners. He reenacted both sides of the exchange for Maron.
+On [WTF with Marc Maron](https://www.youtube.com/watch?v=-M34WZSZA_M), Davidson and Maron acted out both sides of a conversation in which someone keeps asking for reassurance and then doubts the answer. It is the two men demonstrating the pattern together.
 
 The whole spiral is a reversal of his default. The man whose baseline is "OK, cool" becomes the person who can't stop scanning for betrayal. Pete described it himself: engineer a reassurance, disbelieve it, treat the breakdown as proof. Instead of falling asleep to the threat, he couldn't stop seeing threats everywhere.
 
@@ -303,7 +303,7 @@ Pete named the broader pattern himself in a 2024 W Magazine interview: "I don't 
 
 ## The King of Staten Island
 
-Pete has always been tied to Staten Island, as both origin and albatross. He described it to [Maron](https://www.youtube.com/watch?v=-M34WZSZA_M) as a place where the pressures of high school could follow people into adulthood. He’d never visited Manhattan until he was fourteen.
+Davidson described Staten Island to [WTF with Marc Maron](https://www.youtube.com/watch?v=-M34WZSZA_M) as a place where high-school hierarchies could outlast high school itself. “The town is filled with people who peaked in high school,” he said. He recalled being fourteen before he visited Manhattan.
 
 But the place also shaped him. His dad's firehouse across the bridge in Brooklyn Heights, his mom's hospital shifts, the ferry rides to Manhattan for open mics that became his escape route. Staten Island was the thing he had to leave and the thing he couldn't stop writing about.
 

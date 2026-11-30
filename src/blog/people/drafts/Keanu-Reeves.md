@@ -53,10 +53,10 @@ citations:
   - 'https://www.imdb.com/name/nm0000206/'
 faqs:
   - question: "What is Keanu Reeves's personality type?"
-    answer: "Keanu Reeves is an Enneagram Type 9 (The Peacemaker). The pattern shows in his giving away roughly $75 million of his Matrix earnings to the effects and stunt teams, cutting his own salary so Al Pacino and Gene Hackman could be cast, the decade he spent as his sister Kim's primary caretaker during her leukemia treatment, the unnamed private foundation he refuses to attach his name to, and his self-description: 'I'm Mickey Mouse. They don't know who's inside the suit.'"
+    answer: "Keanu Reeves is an Enneagram Type 9 (The Peacemaker). The pattern shows in his decision to give up Matrix sequel profit-sharing points for the effects and costume departments, cutting his own salary so Al Pacino and Gene Hackman could be cast, the decade he spent as his sister Kim's primary caretaker during her leukemia treatment, the unnamed private foundation he refuses to attach his name to, and his self-description: 'I'm Mickey Mouse. They don't know who's inside the suit.'"
     anchor: 'what-is-keanu-reeves-personality-type'
   - question: 'Why did Keanu Reeves give away his Matrix money?'
-    answer: "He handed roughly $75 million of his Matrix earnings to the special effects and stunt teams because, in his words, 'These guys made the movie.' It wasn't a one-off: he took a 90% pay cut on The Replacements so Gene Hackman could be cast, gave a Matrix set builder a $20,000 Christmas bonus, and gifted the John Wick 4 stunt team engraved Rolex Submariners. The piece reads this as Type 9 self-erasure, not simple generosity — a man whose own claims on the world have been turned down to zero."
+    answer: "In 2001, ABC reported that he gave up profit-sharing points on the Matrix sequels for the effects and costume departments. An unnamed executive explained the decision. It wasn't a one-off: he took a 90% pay cut on The Replacements so Gene Hackman could be cast, gave a Matrix set builder a $20,000 Christmas bonus, and gifted the John Wick 4 stunt team engraved Rolex Submariners. The piece reads this as Type 9 self-erasure, not simple generosity — a man whose own claims on the world have been turned down to zero."
     anchor: 'hes-a-listener-and-it-drives-people-crazy'
   - question: 'What losses has Keanu Reeves experienced?'
     answer: "His father left when he was three and vanished entirely after Keanu was thirteen. His best friend River Phoenix died outside the Viper Room in 1993. His daughter Ava was stillborn on December 24, 1999, and her mother, Jennifer Syme, died in a car accident eighteen months later. Through it all he was also his sister Kim's caretaker during her decade-long leukemia battle — and he processed each loss by becoming quieter, not louder."
@@ -84,7 +84,7 @@ path: src/blog/people/drafts/Keanu-Reeves.md
 
 > "I'm Mickey Mouse. They don't know who's inside the suit."
 
-<p class="firstLetter">Keanu Reeves is worth an estimated $380 million. He takes the subway. He eats alone on park benches. He gave away roughly $75 million of his Matrix earnings to the special effects and stunt teams because, as he put it, "These guys made the movie." He has no social media presence. He once described himself as "a meathead" who "just happens to be dumb."</p>
+<p class="firstLetter">Keanu Reeves is worth an estimated $380 million. He takes the subway. He eats alone on park benches. In 2001, [ABC](https://abcnews.com/Entertainment/story?id=102554&page=1) reported that he gave up profit-sharing points on the *Matrix* sequels for the effects and costume departments. An unnamed executive explained the decision. He has no social media presence. He once described himself as "a meathead" who "just happens to be dumb."</p>
 
 This is a man the entire internet has declared its boyfriend, a global icon of kindness, humility, and quiet cool. But underneath the mythology, there's a question nobody asks: what kind of person gives himself away that completely? Not the way [Tom Cruise](/personality-analysis/tom-cruise) gives everything to a performance, or the way [Johnny Depp](/personality-analysis/johnny-depp) disappears into characters. Keanu gives away the self itself.
 
@@ -114,7 +114,7 @@ Keanu Charles Reeves was born in Beirut, Lebanon, in 1964. His mother Patricia w
 
 Samuel left when Keanu was three.
 
-Some accounts say two. Samuel himself claimed he moved out when Keanu was five. The specifics shift depending on who's telling the story, which is fitting. The absence was the defining fact, not its timing. Keanu last saw his father at thirteen. "The story with me and my dad's pretty heavy," he told Rolling Stone. "It's full of pain and woe and loss."
+Some accounts say two. Samuel himself claimed he moved out when Keanu was five. The specifics shift depending on who's telling the story, which is fitting. The absence was the defining fact, not its timing. Keanu last saw his father at thirteen. He told [Rolling Stone](https://www.rollingstone.com/movies/movie-news/the-quiet-man-the-riddle-of-keanu-reeves-97442/) that the relationship carried pain and loss.
 
 After the divorce, Patricia moved the family to Sydney, then to New York, where she married Paul Aaron, a Broadway director. That marriage lasted a year. Then came Robert Miller, a rock promoter, who lasted four. Then Jack Bond. Three stepfathers by the time Keanu was a teenager. Toronto became home by default. Not by choice, but because the moving stopped.
 
@@ -132,17 +132,17 @@ Keanu became her primary caretaker. He cooked her meals. He cleaned the house. H
 
 The Matrix sequels were put on hold so he could make more time for Kim. He donated generously to leukemia research and started a private foundation to fund children's hospitals and cancer treatment, refusing to attach his name to it.
 
-"I have a private foundation that's been running for five or six years," he told Ladies' Home Journal in 2009, "and it helps aid a couple of children's hospitals and cancer research. I don't like to attach my name to it; I just let the foundation do what it does."
+According to coverage of a 2009 *Ladies’ Home Journal* interview, Reeves said he supported children’s hospitals and cancer research through a private foundation.
 
 In 1993, Keanu lost his closest friend. River Phoenix died outside the Viper Room on October 31. Keanu was twenty-nine.
 
 Then came the cruelest year. On December 24, 1999, Keanu's girlfriend Jennifer Syme gave birth to their daughter, Ava Archer Syme-Reeves. Ava was stillborn.
 
-"I miss being a part of their lives and them being part of mine," he said years later. "I wonder what the present would be like if they were here — what we might have done together. I miss all the great things that will never be."
+In a 2006 *Parade* interview, Reeves spoke about missing the lives he and the people he loved might have shared.
 
 The grief shattered the relationship. Jennifer died eighteen months later in a car accident.
 
-"Grief changes shape, but it never ends," Keanu said. "People have a misconception that you can deal with it and say, 'It's gone, and I'm better.' They're wrong. When the people you love are gone, you're alone."
+In the same interview, he described grief as something that changes over time and stays with him.
 
 Most people who endure this sequence become hardened or bitter or loud about their pain.
 
@@ -170,7 +170,7 @@ There's a word the Enneagram uses for the Type 9 pattern that gets wildly misund
 
 Under sustained pressure, Nines shift toward the anxious, security-seeking patterns of [Type 6](/enneagram-corner/enneagram-type-6). The easygoing trust that things will work out flips into worry, vigilance, and a desperate need for something stable to hold onto.
 
-You can hear this in Keanu after the losses stacked up. He once told an interviewer he wanted marriage, children, family: "That's at the top of the mountain. I've got to climb the mountain first. I'll do it. Just give me some time." The yearning is there. But so is something that sounds like superstition: the fear that wanting something is dangerous, because everything he's wanted has been taken.
+You can hear this in Keanu after the losses stacked up. In his 2006 *Parade* interview, Reeves spoke about wanting a family and feeling he still had a way to go. The yearning is there. But so is something that sounds like superstition: the fear that wanting something is dangerous, because everything he's wanted has been taken.
 
 After Ava and Jennifer, he didn't spiral outward. He locked down. He disappeared into work, filming back-to-back for years, never taking vacations, never letting the schedule go quiet. He described his last visit with his father like a man still conducting surveillance on an old wound: "On our last day we sat on the veranda and stared at the dark sky. He hardly said anything that evening. The next day he brought us to the airport. Then we didn't hear anything from him for 10 years. No calls, no letters, nothing."
 
@@ -246,7 +246,7 @@ The interviewer paused. People tend to pause around Keanu. He fills silences the
 
 "Hopefully it's not crippling, but hopefully it's sensitized us to an appreciation of the breath we have, and the relationships that we have the potential to have."
 
-"Much of my appreciation of life has come through loss," he said. "Life is precious. It's worthwhile."
+In a 2006 Parade interview, Reeves connected his appreciation of life with the losses he had experienced.
 
 He's not being philosophical in the abstract. He's reporting from the field. And the thing about [grief processed through a Nine's wiring](/enneagram-corner/enneagram-types-in-stress) is that it doesn't come out as rage or performance or memoir. It comes out as _presence_. An uncanny capacity to be right here, right now, because right here is the only place that's guaranteed.
 
@@ -296,7 +296,7 @@ He found someone who speaks in commas too.
 
 ## The Suit and the Man Inside It
 
-The "Sad Keanu" meme happened in 2010 when a paparazzi shot of him eating alone on a bench went viral. The world saw sadness. But for someone wired the way Keanu is wired, solitude isn't sadness. It's the only place where you don't have to manage anyone else's comfort. When Colbert asked him about the photo, he shrugged: "I was just eating a sandwich, man."
+The "Sad Keanu" meme happened in 2010 when a paparazzi shot of him eating alone on a bench went viral. The world saw sadness. But for someone wired the way Keanu is wired, solitude isn't sadness. It's the only place where you don't have to manage anyone else's comfort. When Colbert asked him about the photo, Reeves said, “I’m just eating a sandwich!”
 
 There's a suit: Neo, John Wick, Ted Theodore Logan, the internet's boyfriend, Hollywood's nicest man. And there's the man inside it. The one who thinks about death all the time, who gave away millions without telling anyone, who cooked meals for his dying sister, who refused to make Winona Ryder cry, who cut his own paycheck so a legend could be in the movie.
 

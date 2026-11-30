@@ -2,7 +2,7 @@
 title: 'Liang Wenfeng: An Enneagram Type 5 Analysis of the DeepSeek Founder Who Takes Less'
 meta_title: "Why Liang Wenfeng Won't Take More: DeepSeek's Type 5 Founder"
 persona_title: 'The Quant Who Takes Less'
-description: "Why did 2026's richest AI founder price DeepSeek to a ten-month payback and call restraint a strategy? Liang Wenfeng's Enneagram Type 5 pattern, decoded."
+description: "Liang Wenfeng’s interviews and a disputed investor transcript offer two accounts of DeepSeek’s pricing, curiosity and the value he places on restraint."
 author: 'DJ Wayne'
 date: '2026-08-24'
 loc: 'https://9takes.com/personality-analysis/liang-wenfeng'
@@ -87,7 +87,7 @@ citations:
   - 'https://lukefan.com/2026/07/27/liang-wenfeng-deepseek-investor-meeting-analysis/'
 faqs:
   - question: "What is Liang Wenfeng's personality type?"
-    answer: 'Liang Wenfeng reads as an Enneagram Type 5, the Investigator. His stated motive for building DeepSeek and for buying 10,000 GPUs in 2021 was curiosity, he gave two long interviews between 2013 and 2026, and he treats restraint as a strategy: pricing to a hardware payback, no KPIs, and a team whose stability he calls his only core interest.'
+    answer: 'Liang Wenfeng reads as an Enneagram Type 5, the Investigator. His stated motive for building DeepSeek and for buying 10,000 GPUs in 2021 was curiosity, he gave two long interviews between 2013 and 2026, and he described running without KPIs. A purported investor transcript attributes the ten-month hardware payback and the emphasis on team stability to him.'
     anchor: 'what-is-liang-wenfengs-personality-type'
   - question: 'How old is Liang Wenfeng?'
     answer: 'Liang Wenfeng was born in 1985 in Mililing village, Wuchuan, in Guangdong province. As of August 2026, no reputable source had published his exact birth date, only the year.'
@@ -105,10 +105,10 @@ faqs:
     answer: "The Bloomberg Billionaires Index put Liang Wenfeng's net worth at about $36 billion in July 2026, making him the richest founder of an AI model company, and Fortune cited a Bloomberg figure of $37.9 billion on August 1, 2026. The number moves daily with DeepSeek's valuation."
     anchor: 'what-is-liang-wenfengs-net-worth'
   - question: 'How does Liang Wenfeng say DeepSeek sets its prices?'
-    answer: "In 2024 Liang Wenfeng said DeepSeek neither subsidizes nor takes exorbitant profits. In a purported May 2026 investor transcript he described the rule as recovering hardware costs in ten months and called it 'not profit-maximizing,' since doubling the price would barely change demand. In August 2026 DeepSeek raised API prices and moved to peak and off-peak billing, citing resource allocation."
+    answer: "In 2024 Liang Wenfeng said DeepSeek neither subsidizes nor takes exorbitant profits. In Fred Gao’s translation of a purported May 2026 investor transcript, Liang is described as explaining the rule as recovering hardware costs in ten months and called it 'not profit-maximizing,' since doubling the price would barely change demand. In August 2026 DeepSeek raised API prices and moved to peak and off-peak billing, citing resource allocation."
     anchor: 'how-does-liang-wenfeng-say-deepseek-sets-its-prices'
   - question: 'What did the leaked Liang Wenfeng transcript say?'
-    answer: 'A 118-point transcript of a purported May 20, 2026 investor meeting leaked on July 23, 2026. It has Liang saying China is about two years behind the United States on roughly one-twentieth of the compute, that DeepSeek still relies on Nvidia, that restraint is a strategy, and that team stability is the company’s only core interest. As of August 2026 DeepSeek had neither confirmed nor denied it; an institution that invested in the company told National Business Daily the meeting happened and the content was credible.'
+    answer: 'A 118-point transcript of a purported May 20, 2026 investor meeting leaked on July 23, 2026. Fred Gao’s English rendering has Liang saying China is about two years behind the United States on roughly one-twentieth of the compute, that DeepSeek still relies on Nvidia, that restraint is a strategy, and that team stability is the company’s only core interest. As of August 2026 DeepSeek had neither confirmed nor denied it; an institution that invested in the company told National Business Daily the meeting happened and the content was credible.'
     anchor: 'what-did-the-leaked-liang-wenfeng-transcript-say'
 production_pretext:
   status: draft
@@ -203,7 +203,7 @@ That dinner was before anyone outside Chinese finance knew the name. Liang Wenfe
 
 Then, on July 23, a 42-page transcript leaked, claiming to record Liang talking to prospective investors for nearly four hours in May. The viral lines were blunt: China is about two years behind the United States on roughly one-twentieth of the compute, and DeepSeek still runs almost entirely on Nvidia. Two days later Bloomberg reported that Liang himself had told the next set of backers, a round Chinese financial media sized at 50 billion yuan (about $7 billion), that they would not be signing in the coming days, a pause Bloomberg's sources put down partly to his frustration that the remarks had leaked.
 
-The same transcript, in the Tencent News edit of the purported May 2026 recording, holds the sentence people quoted back at him all summer: "Restraint is a strategy." As of August 2026 DeepSeek had neither confirmed nor denied the document; an institution that invested in the company told National Business Daily the meeting happened and the content was credible. It describes a lab that priced its product to pay back its hardware in ten months, a rule its founder calls "not profit-maximizing," run by a man who says money "is definitely not a problem" (Tencent News, 2026).
+[Fred Gao’s English translation](https://www.fredgao.com/p/deepseeks-liang-wenfeng-breaks-his) of the Tencent News edit of the purported May 2026 conversation holds the sentence people quoted back at him all summer: "Restraint is a strategy." As of August 2026 DeepSeek had neither confirmed nor denied the document; an institution that invested in the company told National Business Daily the meeting happened and the content was credible. It describes a lab that priced its product to pay back its hardware in ten months, a rule its founder calls "not profit-maximizing," run by a man who says money "is definitely not a problem" (Tencent News, 2026).
 
 A quant fund exists to find mispriced things and take the difference. Liang got rich doing exactly that. Then he built the most mispriced asset in his industry, a frontier model sold for a fraction of what buyers would pay, and walked away from the difference. The pattern first shows up in a stamp album in a Wuchuan primary school.
 
@@ -229,7 +229,7 @@ A Five feels safe in proportion to how much he has figured out, and guards whate
 
 Luo Yonghao, the Smartisan founder turned livestream seller, whose team Liang had helped with model access, came away with the same reading from the outside. Liang, he told The Paper in June 2025, in an interview SCMP carried, "carries enormous curiosity and very seriously chases a question to the end," asks "very directly, never circles," and has not been "domesticated" by the high-EQ social style that usually arrives with money.
 
-What makes him a distinctive Five is what he did with the wealth. Most people who get rich expand. He used the money to need less. "I only want to eat one piece, only the piece I'm best at," he told investors in the purported May 2026 transcript, as Tencent News edited it. No overtime, "because it's just not that hard." No sales staff for the API; "users come on their own." No finished consumer products: "we haven't gone to fill them in. This is also a culture of ours."
+What makes him a distinctive Five is what he did with the wealth. Most people who get rich expand. He used the money to need less. "I only want to eat one piece, only the piece I'm best at," reads Fred Gao’s translation of the purported May 2026 investor conversation. No overtime, "because it's just not that hard." No sales staff for the API; "users come on their own." No finished consumer products: "we haven't gone to fill them in. This is also a culture of ours."
 
 That is half of the quant puzzle. A quant exploits mispricing because the money is the point. Liang built the fund to afford the experiment, and once the experiment was funded, taking more turned into a cost: more products to maintain, more people to manage, more attention pulled off the one question he cares about. The same transcript, in the Tencent News edit of 2026, has him say it plainly: "Those who take more will be defeated by those who take less."
 
@@ -257,7 +257,7 @@ Self-taught, self-funded, self-transported. He finished a master's in 2010 with 
 
 After graduating he moved into what the 36Kr interviewer called "a cheap rental in Chengdu" and spent the next few years applying AI to one field after another and failing at each (36Kr Waves, 2023). A friend building "unreliable" flying devices in Shenzhen asked him to join; he declined, and the friend's company became DJI.
 
-Finance was the field where the failures stopped. High-Flyer, the quant fund he co-founded in 2015, managed more than 100 billion yuan by 2021 and set no quotas. "We don't have KPIs or so-called quotas," Liang said in 2023, years before that line went viral.
+Finance was the field where the failures stopped. High-Flyer, the quant fund he co-founded in 2015, managed more than 100 billion yuan by 2021 and set no quotas. "We don't have KPIs or so-called quotas," Liang said in Zihan Wang’s translation of the 2023 36Kr interview, years before that line went viral.
 
 In December 2021, after its worst drawdown on record, High-Flyer published an apology: "We feel deeply guilty." The letter blamed its own AI, which, "when market style switches violently," had "tended to take bigger risks to chase more return" (Tencent News, December 2021). The machine had done the one thing its owner refuses to do. It reached for more, and the firm said sorry for it in public. The lab it announced sixteen months later already had the hardware to run on.
 
@@ -302,7 +302,7 @@ In April 2023 High-Flyer announced it would build large models. DeepSeek was reg
 
 Less than a year old, in May 2024, DeepSeek released V2 and priced it at one yuan per million input tokens, a fraction of what ByteDance, Alibaba, Baidu, and Tencent were charging. Within weeks all four cut prices (Forbes, January 2025). Chinese media called DeepSeek the industry's catfish, the fish dropped into the tank to make the others swim.
 
-"We didn't mean to become a catfish," Liang told 36Kr that summer. "We just accidentally became a catfish." The principle was arithmetic, "we don't subsidize nor make exorbitant profits," and the model had simply become cheaper to run.
+"We didn't mean to become a catfish," Liang told 36Kr that summer, in the English translation published by ChinaTalk. "We just accidentally became a catfish." The principle was arithmetic, "we don't subsidize nor make exorbitant profits," and the model had simply become cheaper to run.
 
 Eight months later R1 shipped, matching the best American models on public benchmarks, weeks after a V3 paper had put one training run at about $5.6 million. The market concluded the world might need fewer chips. On January 27, 2025, Nvidia lost about $589 billion of market value, the largest one-day drop for any company up to that point (CNBC). Liang was home in Wuchuan for Spring Festival, and spent that afternoon playing football with his old classmates, according to his middle-school teacher (Zhanjiang Release, January 2025). The village had put up a welcome arch; within days he was gone again (Jimu News, January 2025).
 
@@ -320,7 +320,7 @@ The behavior people mock most, the price-slashing that wrecked rivals' margins a
 
 ## Four of the 118 points: what the leaked Liang Wenfeng transcript says about restraint
 
-What the investors heard, in Tencent News's edit of the purported May 20 recording, runs to 118 numbered remarks; four of them do the most work.
+The following four passages come from Fred Gao’s English translation of Tencent News’s 118-point edit of the purported May 20 investor conversation. DeepSeek had not authenticated the transcript.
 
 **#4 and #46. "Actually, we have no organization."** The company, he says, is "vision-driven, organized by a vision," and "this vision isn't even written down." Bottom-up, "each person does whatever they want to do themselves, no one manages them, no KPIs."
 
@@ -335,11 +335,11 @@ What the investors heard, in Tencent News's edit of the purported May 20 recordi
 <span class="key-stat__label">the hardware payback DeepSeek priced its API to through mid-2026, per the purported transcript; the company's own Open Source Week disclosure (March 2025) put its theoretical daily margin at 545%, assuming every token billed at R1 list price</span>
 </div>
 
-Mid-session he calls a break. "Let's rest for five minutes. Let me write quickly." Someone types a message on screen: a ten-month payback is too much profit. He agrees. "Indeed there's still room for price cuts."
+In the purported transcript, he calls a break. "Let's rest for five minutes. Let me write quickly." Someone types a message on screen: a ten-month payback is too much profit. He agrees. "Indeed there's still room for price cuts."
 
 <p class="inner-thought">They dialed in to hand me fifty billion yuan, and the message in the chat says charge less. Good. Those are the ones to keep.</p>
 
-He had said so out loud: the round was "carefully selected" for backers "with the least hostility toward us," because "not everyone hopes we can succeed."
+Gao’s translation of the purported transcript gives this explanation: the round was "carefully selected" for backers "with the least hostility toward us," because "not everyone hopes we can succeed."
 
 On August 6, 2026 Bloomberg reported the round had reopened at a valuation near $74 billion, with signing expected late in the month. Nothing in the document had been retracted.
 
@@ -358,7 +358,7 @@ The 6 <a href="/enneagram-corner/enneagram-wings-complete-guide">wing</a> shows 
 
 ### Liang Wenfeng's Instinctual Subtype: Self-Preservation (sp/so)
 
-The self-preservation instinct runs the whole frugality chain: the stamp loop, the bicycle trip, the cheap Chengdu flat, GPUs that "hold their value well," an API priced to a hardware payback. Sp-Fives minimize needs so that nothing can be withdrawn from them. The social instinct runs second and explains what a pure sp-Five would skip: the open weights, and the insistence that China become "a contributor instead of freeriding" (36Kr, 2024). He hoards the private resource and gives away the public one. More on <a href="/enneagram-corner/enneagram-instinctual-subtypes">instinctual subtypes</a>.
+The self-preservation instinct runs the whole frugality chain: the stamp loop, the bicycle trip, the cheap Chengdu flat, GPUs that retained resale value in Wang’s translation, an API priced to a hardware payback. Sp-Fives minimize needs so that nothing can be withdrawn from them. The social instinct runs second and explains what a pure sp-Five would skip: the open weights, and the insistence that China become "a contributor instead of freeriding" (36Kr, 2024). He hoards the private resource and gives away the public one. More on <a href="/enneagram-corner/enneagram-instinctual-subtypes">instinctual subtypes</a>.
 
 ### Stress and Growth Arrows
 
@@ -366,7 +366,7 @@ Under stress a Five slides toward 7: expansion, acquisition, more options. The p
 
 ### Counterarguments: Why Liang Wenfeng Might Not Be Type 5
 
-The serious rival is Type 9. "We have no organization," consensus-based authority, "unwilling to become adversaries with any internet giant": every phrase is a Nine's. The difference is what happens at the point of conflict. A Nine smooths it; Liang ignores it. He detonated a price war in 2024, told the premier in January 2025 that his policy was the bottleneck, and let a leaked transcript stand in July 2026 without retracting a line. Type 6 is the rival this page's own vocabulary invites: "insurance," backers selected for "the least hostility," cards bought before the ban. A Six builds security out of alliances; Liang builds it out of self-sufficiency: he declined the friend whose company became DJI, listed one university, took no outside equity until 2026, and the 2024 interview carries no threat language ("moats created by closed source are temporary"). Type 3 fails on image: mistaken for an assistant, no video, no PR, unfinished products he calls a culture. Type 1 fails on tolerance; a One could not call innovation "inherently expensive and inefficient, often accompanied by waste." Type 5 remains over-represented among the site's tech founders and executives, while Type 3 remains the largest group ([corpus stats](/corpus-stats)); the room does not settle his case. Without the purported transcript, the call still stands on the verified 2023 and 2024 record: curiosity, "verifying whether our hypotheses are correct," no KPIs, the piano, the open weights. The honest anomaly, curiosity in 2023 against "greatest return" in 2026, and the falsifier, a post-listing rise that capacity cannot explain, are both argued in the body above.
+The serious rival is Type 9. Gao’s translation of the purported investor conversation supplies some of the language for that reading. "We have no organization," consensus-based authority, "unwilling to become adversaries with any internet giant": every phrase is a Nine's. The difference is what happens at the point of conflict. A Nine smooths it; Liang ignores it. He detonated a price war in 2024, told the premier in January 2025 that his policy was the bottleneck, and let a leaked transcript stand in July 2026 without retracting a line. Type 6 is the rival this page's own vocabulary invites: "insurance," backers selected for "the least hostility," cards bought before the ban. A Six builds security out of alliances; Liang builds it out of self-sufficiency: he declined the friend whose company became DJI, listed one university, took no outside equity until 2026, and the 2024 interview carries no threat language ("moats created by closed source are temporary"). Type 3 fails on image: mistaken for an assistant, no video, no PR, unfinished products he calls a culture. Type 1 fails on tolerance; a One could not call innovation "inherently expensive and inefficient, often accompanied by waste." Type 5 remains over-represented among the site's tech founders and executives, while Type 3 remains the largest group ([corpus stats](/corpus-stats)); the room does not settle his case. Without the purported transcript, the call still stands on the verified 2023 and 2024 record: curiosity, "verifying whether our hypotheses are correct," no KPIs, the piano, the open weights. The honest anomaly, curiosity in 2023 against "greatest return" in 2026, and the falsifier, a post-listing rise that capacity cannot explain, are both argued in the body above.
 
 </div>
 </details>
@@ -387,7 +387,7 @@ Zihan Wang, a former DeepSeek researcher who also translated the 2023 interview 
 
 ## The watermelons behind Liang Wenfeng
 
-The transcript contains one remark that reads as an accidental self-portrait. "One strange thing is, the thing you most want to get, you can't get. Whereas the thing you don't care much about, is actually fairly easy to get." He meant users. Chinese internet giants fought "bloody battles" for consumer attention in 2024, and the traffic went to the company that did not want it. "The users just couldn't be driven away."
+Gao’s translation of the purported investor transcript contains one remark that reads as an accidental self-portrait. "One strange thing is, the thing you most want to get, you can't get. Whereas the thing you don't care much about, is actually fairly easy to get." He meant users. Chinese internet giants fought "bloody battles" for consumer attention in 2024, and the traffic went to the company that did not want it. "The users just couldn't be driven away."
 
 The fortune arrived the same way. He built a fund to pay for chips, chips to test a hypothesis, and a lab that, through the summer of 2026, charged ten months of hardware. The market, unable to find the price he declined to set, set it for him: $36 billion in July 2026, the richest AI-model founder alive by Bloomberg's count.
 
