@@ -391,6 +391,176 @@
         "/types/6s/Sadie-Sink.webp",
         "/types/6s/s-Sadie-Sink.webp"
       ]
+    },
+    {
+      "person": "julia-roberts",
+      "author": "Colleen Sturtevant",
+      "source": "https://commons.wikimedia.org/wiki/File:Julia_Roberts_2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publicationRightsPending": false,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/7s/Julia-Roberts.webp",
+        "/types/7s/s-Julia-Roberts.webp"
+      ]
+    },
+    {
+      "person": "stavros-halkias",
+      "author": "Chris Maggio / GQ",
+      "source": "https://www.gq.com/story/dirtbags-made-comedian-stavros-halkias-famous-now-hes-helping-them-remake-their-lives",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/7s/Stavros-Halkias.webp",
+        "/types/7s/s-Stavros-Halkias.webp"
+      ]
+    },
+    {
+      "person": "yang-zhilin",
+      "author": "Zhongguancun Forum; photographer unidentified",
+      "source": "https://www.zgcforum.com.cn/en2026/guest/t23806/962869",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/5s/Yang-Zhilin.webp",
+        "/types/5s/s-Yang-Zhilin.webp"
+      ]
+    },
+    {
+      "person": "brittany-broski",
+      "author": "Photographer unidentified; Gladiator II Los Angeles premiere, November 2024, via CelebMafia",
+      "source": "https://celebmafia.com/brittany-broski-at-gladiator-ii-premiere-in-los-angeles-4349889/",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/7s/Brittany-Broski.webp",
+        "/types/7s/s-Brittany-Broski.webp"
+      ]
+    },
+    {
+      "person": "tom-cruise",
+      "author": "Eva Rinaldi",
+      "source": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_(53019318135).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+      "publicationRightsPending": false,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": "CC BY-SA 2.0",
+      "images": [
+        "/types/3s/Tom-Cruise.webp",
+        "/types/3s/s-Tom-Cruise.webp"
+      ]
+    },
+    {
+      "person": "margaret-qualley",
+      "author": "Gabriel Hutchinson / WikiPortraits",
+      "source": "https://commons.wikimedia.org/wiki/File:Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publicationRightsPending": false,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/3s/Margaret-Qualley.webp",
+        "/types/3s/s-Margaret-Qualley.webp"
+      ]
+    },
+    {
+      "person": "richard-simmons",
+      "author": "Harry Langdon / Getty Images",
+      "source": "https://www.prevention.com/life/a61598060/stars-remember-richard-simmons-death/",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/2s/Richard-Simmons.webp",
+        "/types/2s/s-Richard-Simmons.webp"
+      ]
+    },
+    {
+      "person": "pamela-anderson",
+      "author": "Norman Wong",
+      "source": "https://commons.wikimedia.org/wiki/File:Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publicationRightsPending": false,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/7s/Pamela-Anderson.webp",
+        "/types/7s/s-Pamela-Anderson.webp"
+      ]
+    },
+    {
+      "person": "dalton-caldwell",
+      "author": "Photographer unidentified; retained original local photograph",
+      "source": null,
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/3s/Dalton-Cadwell.webp",
+        "/types/3s/s-Dalton-Cadwell.webp",
+        "/types/3s/Dalton-Caldwell.webp",
+        "/types/3s/s-Dalton-Caldwell.webp"
+      ]
+    },
+    {
+      "person": "john-krasinski",
+      "author": "Doug Inglish",
+      "source": "https://www.douginglish.com/new-gallery-33",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/6s/John-Krasinski.webp",
+        "/types/6s/s-John-Krasinski.webp"
+      ]
+    },
+    {
+      "person": "halle-berry",
+      "author": "Gabriel Hutchinson / WikiPortraits",
+      "source": "https://commons.wikimedia.org/wiki/File:Halle_Berry_at_the_2025_Cannes_Film_Festival_33.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "publicationRightsPending": false,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/3s/Halle-Berry.webp",
+        "/types/3s/s-Halle-Berry.webp"
+      ]
+    },
+    {
+      "person": "frank-ocean",
+      "author": "Getty Images; individual photographer not identified on source page",
+      "source": "https://www.wmagazine.com/gallery/frank-ocean-best-fashion-moments",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/4s/Frank-Ocean.webp",
+        "/types/4s/s-Frank-Ocean.webp"
+      ]
     }
   ]
 }

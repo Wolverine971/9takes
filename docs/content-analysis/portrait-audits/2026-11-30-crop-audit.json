@@ -233,5 +233,13 @@
     "White hair, stage lighting, and natural highlights were not automatically classified as background contamination."
   ],
   "limitations": "This is an asset-level visual triage, not a claim that every portrait was reviewed at native resolution, that every source photo is authentic, or that all page-specific CSS crops were exercised. Lower-priority fringe findings should be compared with the originals before editing.",
-  "repairConstraint": "Use actual sourced photographs. Do not use generative face/hair edits or outpainting. Historical Julia Roberts and Stavros Halkias processing notes explicitly record image-generation edits; fetch or recover original real photos rather than treating their saved processed PNGs as photographic originals."
+  "repairConstraint": "Use actual sourced photographs. Do not use generative face/hair edits or outpainting. Historical Julia Roberts and Stavros Halkias processing notes explicitly record image-generation edits; fetch or recover original real photos rather than treating their saved processed PNGs as photographic originals.",
+  "resolution": {
+    "date": "2026-11-30",
+    "status": "all 12 findings repaired locally",
+    "record": "docs/content-analysis/portrait-sources/2026-11-30-crop-repairs.json",
+    "people": 12,
+    "imagePairs": 13,
+    "deployed": false
+  }
 }

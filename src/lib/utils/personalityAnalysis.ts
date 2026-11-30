@@ -74,7 +74,20 @@ const PERSONALITY_IMAGE_CACHE_VERSIONS: Record<string, string> = {
 	'salome-andrea': '20261130-real',
 	'stella-lefty': '20261028a',
 	'steve-wozniak': '20261128-real',
-	'tom-rhys-harries': '20261130-real'
+	'tom-rhys-harries': '20261130-real',
+	'brittany-broski': '20261130-crop',
+	'dalton-cadwell': '20261130-crop',
+	'dalton-caldwell': '20261130-crop',
+	'frank-ocean': '20261130-crop',
+	'halle-berry': '20261130-crop',
+	'john-krasinski': '20261130-crop',
+	'julia-roberts': '20261130-crop',
+	'margaret-qualley': '20261130-crop',
+	'pamela-anderson': '20261130-crop',
+	'richard-simmons': '20261130-crop',
+	'stavros-halkias': '20261130-crop',
+	'tom-cruise': '20261130-crop',
+	'yang-zhilin': '20261130-crop'
 };
 
 export function normalizePersonalitySlug(slug: string | null | undefined): string {

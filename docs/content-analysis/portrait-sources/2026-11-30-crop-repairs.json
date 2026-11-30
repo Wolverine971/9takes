@@ -1,0 +1,1325 @@
+{
+  "date": "2026-11-30",
+  "status": "repaired_installed_locally",
+  "deployed": false,
+  "scope": {
+    "people": 12,
+    "imagePairs": 13
+  },
+  "template": {
+    "path": "scripts/assets/face-line-template.png",
+    "sha256": "74b6538bbdbf61cb61ce29a7c8e7a97041108f7fdc20851291c1cd388da09344",
+    "eyeCenter": {
+      "x": 540,
+      "y": 490
+    }
+  },
+  "beforeAfterGallery": "output/portrait-repairs/2026-11-30/index.html",
+  "portraits": [
+    {
+      "name": "Julia Roberts",
+      "slug": "julia-roberts",
+      "fix": "Replaced the perforated hair cutout with a verified real 2025 photograph and natural hair edges.",
+      "source": {
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "publicationRightsPending": false,
+        "author": "Colleen Sturtevant",
+        "page": "https://commons.wikimedia.org/wiki/File:Julia_Roberts_2025.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/d/d3/Julia_Roberts_2025.jpg",
+        "localOriginal": "output/portrait-repairs/2026-11-30/sources/julia-2025.jpg",
+        "sha256": "97c3e27fe586f6df3fefa3d1ef9f5a575bd578441bd696b015cde1988539551f",
+        "width": 1817,
+        "height": 2726,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30/sources/julia-2025.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -1.5037332797555067,
+        "height": 1401,
+        "anchorX": 818.8470690468573,
+        "anchorY": 677.9698046356306,
+        "eyeDistance": 160,
+        "topHeadroom": 144.94626576842086
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/julia-roberts/master.png",
+        "sha256": "33f3a9a5faaca733dc811ac5d10464c19d98b0795575bab3eed7630f72a29a87"
+      },
+      "pairs": [
+        {
+          "filename": "Julia-Roberts",
+          "type": 7,
+          "assets": {
+            "full": {
+              "path": "static/types/7s/Julia-Roberts.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/7s/Julia-Roberts.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 67986,
+              "sha256": "86c4a1e908a0350d7f65ab52f16b3f4fba67df6e003757aa13c26dcf975a20dc",
+              "previousSha256": "d051ebf4f35443b3178bd4e85bb6da75ede1ff0a83b2a448ed8b2bc099c22d70"
+            },
+            "thumbnail": {
+              "path": "static/types/7s/s-Julia-Roberts.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/7s/s-Julia-Roberts.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 15554,
+              "sha256": "294ca51ad81e68b5ce71c3579f34e5bbd914390efdcf2734aeb4b8650e743dbe",
+              "previousSha256": "98dcbc6ad3648ccdefdf836ffca94dabe7648c5490439a7d69537964dc97df76"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 7,
+            "slug": "Julia-Roberts",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/7s/Julia-Roberts.webp",
+              "bytes": 67986,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/7s/s-Julia-Roberts.webp",
+              "bytes": 15554,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=Julia-Roberts#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/7s/Julia-Roberts.avif",
+            "sha256": "db0679109e2919afef49f046121d4c59c5b416502d97c8073936f822b1508f1e",
+            "width": 640,
+            "height": 640,
+            "bytes": 21647
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "Stavros Halkias",
+      "slug": "stavros-halkias",
+      "fix": "Replaced the damaged crown and side curls with a real GQ photograph and a clean person mask.",
+      "source": {
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "author": "Chris Maggio / GQ",
+        "page": "https://www.gq.com/story/dirtbags-made-comedian-stavros-halkias-famous-now-hes-helping-them-remake-their-lives",
+        "image": "https://media.gq.com/photos/68bf170d8011f33fb209f934/master/w_1600,c_limit/GQ1025_VoicesHalkias_04.jpg",
+        "localOriginal": "output/portrait-repairs/2026-11-30/sources/stavros-04.jpg",
+        "sha256": "db69c11debf2ffe02589597c6ed693dcc0ac8e8b54714f6d305cbf2e90021081",
+        "width": 1600,
+        "height": 2000,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30/sources/stavros-04.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 11.477796433840847,
+        "height": 1570,
+        "anchorX": 975.0561960389946,
+        "anchorY": 721.7519467119303,
+        "eyeDistance": 160,
+        "topHeadroom": 77.47683453815938,
+        "maskMethod": "Apple Vision accurate person segmentation; original RGB restored",
+        "compositedInput": "person-aligned.png"
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/stavros-halkias/master.png",
+        "sha256": "08a6d6e680fb988f632f7e91f1a01349e185b3b121746c1b026120b20cdf6c3a"
+      },
+      "pairs": [
+        {
+          "filename": "Stavros-Halkias",
+          "type": 7,
+          "assets": {
+            "full": {
+              "path": "static/types/7s/Stavros-Halkias.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/7s/Stavros-Halkias.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 166352,
+              "sha256": "627b212dc891cedcc002f019e5c8edfe0a30300f6fa4e1e1cace52f523094d8f",
+              "previousSha256": "255275d38dff36efe506f90b106567e0764f14aee5a56bf4ec9162656a3a8384"
+            },
+            "thumbnail": {
+              "path": "static/types/7s/s-Stavros-Halkias.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/7s/s-Stavros-Halkias.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 32712,
+              "sha256": "93d3316a976f81e92548f9fc34e2b90192036ccd2f382402bef4a813c30b37ef",
+              "previousSha256": "e85b6cec52a2c5eb0b044d9eb00fa72ad6248e18def57b741504238fc22b4063"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 7,
+            "slug": "Stavros-Halkias",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/7s/Stavros-Halkias.webp",
+              "bytes": 166352,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/7s/s-Stavros-Halkias.webp",
+              "bytes": 32712,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=Stavros-Halkias#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/7s/Stavros-Halkias.avif",
+            "sha256": "db4d21c9b99500293b867076bbd554d8c764676e50eee50804522d191368b9fc",
+            "width": 640,
+            "height": 640,
+            "bytes": 35325
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "Yang Zhilin",
+      "slug": "yang-zhilin",
+      "fix": "Reframed the same official photo to restore the entire crown and headroom.",
+      "source": {
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "author": "Zhongguancun Forum; photographer unidentified",
+        "page": "https://www.zgcforum.com.cn/en2026/guest/t23806/962869",
+        "image": null,
+        "sourceNote": "Reused the saved official 2026 event photograph documented in 2026-08-25-real-photo-replacements.md.",
+        "localOriginal": "output/portrait-sources/2026-08-25-real/Yang-Zhilin-ZGC-source.png",
+        "sha256": "a7c54d778633c0949de9859fec98f8368080ac9cf37562a77a46a0a736ef1903",
+        "width": 873,
+        "height": 873,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/portrait-sources/2026-08-25-real/Yang-Zhilin-ZGC-source.png",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -1.6797622785211548,
+        "height": 1077,
+        "anchorX": 468.6379007974954,
+        "anchorY": 448.75515486017304,
+        "eyeDistance": 196.81821761339995,
+        "topHeadroom": 20,
+        "alphaRefinement": {
+          "method": "Protected inner alpha; pale background spill attenuated through boundary alpha only",
+          "radius": 12,
+          "white": 246,
+          "span": 65,
+          "chroma": 65,
+          "changedAlphaPixels": 13298
+        },
+        "compositedInput": "aligned-refined.png",
+        "compositedHeight": 1077
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/yang-zhilin/master.png",
+        "sha256": "eaa1c3efbfe9947eaa6e98c36840c06b14f1d28928bebd8ee2cad8aaa5f0c696"
+      },
+      "pairs": [
+        {
+          "filename": "Yang-Zhilin",
+          "type": 5,
+          "assets": {
+            "full": {
+              "path": "static/types/5s/Yang-Zhilin.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/5s/Yang-Zhilin.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 64644,
+              "sha256": "0dfce22896e5688cb40835da5c7a78b23910cd3f38618ff572161bf3e38588fa",
+              "previousSha256": "8fec3b1c8846a076fa7cd43a258c2c7badfafd2a55b416cfd59f9f7baf1778b5"
+            },
+            "thumbnail": {
+              "path": "static/types/5s/s-Yang-Zhilin.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/5s/s-Yang-Zhilin.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 18020,
+              "sha256": "3495306fd127a9541549e84111f8fa21bd6846ef75bf814fcc0c740735909bb9",
+              "previousSha256": "f5df6145e6839c9108a61d3f1167d662e527f1d885dbdd3c26274e91dc84f484"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 5,
+            "slug": "Yang-Zhilin",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/5s/Yang-Zhilin.webp",
+              "bytes": 64644,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/5s/s-Yang-Zhilin.webp",
+              "bytes": 18020,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=5&portraitSlug=Yang-Zhilin#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/5s/Yang-Zhilin.avif",
+            "sha256": "e56e298304aed1e246facd2d1a7aa524ced0c281328affcded8cfb2c86fe925a",
+            "width": 640,
+            "height": 640,
+            "bytes": 19665
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "Brittany Broski",
+      "slug": "brittany-broski",
+      "fix": "Used a sharper photograph from the same event and kept the full ponytail inside the canvas.",
+      "source": {
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "author": "Photographer unidentified; Gladiator II Los Angeles premiere, November 2024, via CelebMafia",
+        "page": "https://celebmafia.com/brittany-broski-at-gladiator-ii-premiere-in-los-angeles-4349889/",
+        "image": "https://celebmafia.com/wp-content/uploads/2024/11/brittany-broski-at-gladiator-ii-premiere-in-los-angeles-1.jpg",
+        "localOriginal": "output/portrait-repairs/2026-11-30/sources/brittany-gallery-4.jpg",
+        "sha256": "a48ab0e23cf071f5c6f63b1e0f118235a61e7bfa5aaab450fb60babe5cd064bd",
+        "width": 1280,
+        "height": 1920,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30/sources/brittany-gallery-4.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 6.658900304190983,
+        "height": 1367,
+        "anchorX": 803.8335836533363,
+        "anchorY": 670.807218928682,
+        "eyeDistance": 136.6982528052963,
+        "topHeadroom": 60
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/brittany-broski/master.png",
+        "sha256": "8754946c70de95834b6bccc005e4f026f270221b1d8bf07ed04384acaf6d86e0"
+      },
+      "pairs": [
+        {
+          "filename": "Brittany-Broski",
+          "type": 7,
+          "assets": {
+            "full": {
+              "path": "static/types/7s/Brittany-Broski.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/7s/Brittany-Broski.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 81512,
+              "sha256": "5181dd165164d3c917cc7450d452d9f2fc751dfe3358994e1d7f79e17185199f",
+              "previousSha256": "64de05334151ddc0fc16744b68b24b9efa9893d9b60977d1be1e178deb372d6c"
+            },
+            "thumbnail": {
+              "path": "static/types/7s/s-Brittany-Broski.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/7s/s-Brittany-Broski.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 20672,
+              "sha256": "c2c4f02ccad1d8c0750a1f36f98b358844f24c1c2f4b619021ac397636e0a297",
+              "previousSha256": "32d5e7b65f600274a117e56268d3f76a82c6076650e63e8d3c3bbbb8a45d0c74"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 7,
+            "slug": "Brittany-Broski",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/7s/Brittany-Broski.webp",
+              "bytes": 81512,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/7s/s-Brittany-Broski.webp",
+              "bytes": 20672,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=Brittany-Broski#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/7s/Brittany-Broski.avif",
+            "sha256": "a386341fdbfbcef7d2326a6a2d6ac4d6e94ff4d06969db3b2abca39819495f43",
+            "width": 640,
+            "height": 640,
+            "bytes": 24591
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "Tom Cruise",
+      "slug": "tom-cruise",
+      "fix": "Replaced the angular hair outline with a real 2023 premiere photograph.",
+      "source": {
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "publicationRightsPending": false,
+        "author": "Eva Rinaldi",
+        "page": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_(53019318135).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/f/fb/Tom_Cruise_%2853019318135%29.jpg",
+        "localOriginal": "output/portrait-repairs/2026-11-30/sources/tom-2023.jpg",
+        "sha256": "0721d4499c514f0cfb30aa518239dca92b50786ab7613150ec34773bd58e142e",
+        "width": 1290,
+        "height": 1940,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30/sources/tom-2023.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -10.812561292485793,
+        "height": 1598,
+        "anchorX": 465.6369430023583,
+        "anchorY": 415.9268982909721,
+        "eyeDistance": 170,
+        "topHeadroom": 94.68225328396687
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/tom-cruise/master.png",
+        "sha256": "df3488c0159bfaffa03d27982beabc61d99254a67423699be1dbe7de1c8de348"
+      },
+      "pairs": [
+        {
+          "filename": "Tom-Cruise",
+          "type": 3,
+          "assets": {
+            "full": {
+              "path": "static/types/3s/Tom-Cruise.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/3s/Tom-Cruise.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 47494,
+              "sha256": "c7505a1323daad751b9305a37f85e0d57d517157b1f19425e123991c3c67fde4",
+              "previousSha256": "03f5e0b63bd04343d562fe2aed01adf3b7dd97cd3e73814ceb96b274931019e6"
+            },
+            "thumbnail": {
+              "path": "static/types/3s/s-Tom-Cruise.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/3s/s-Tom-Cruise.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 13646,
+              "sha256": "60e2051f9b67fe42cb9bc74ef6fcc4b028fe844559005a12fd53958685d308b5",
+              "previousSha256": "356dd80f0a5f34edb938116b2be6288c23caa7f533f1aa35d5b9becfdf59ea1a"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 3,
+            "slug": "Tom-Cruise",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/3s/Tom-Cruise.webp",
+              "bytes": 47494,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/3s/s-Tom-Cruise.webp",
+              "bytes": 13646,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=3&portraitSlug=Tom-Cruise#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/3s/Tom-Cruise.avif",
+            "sha256": "f89e88c5e107eb14caeeedf86e2ca8d494c8a38b177a1a02742c159e944eef2d",
+            "width": 640,
+            "height": 640,
+            "bytes": 15444
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "Margaret Qualley",
+      "slug": "margaret-qualley",
+      "fix": "Replaced the narrow chest rectangle with a 2025 photograph showing complete shoulders.",
+      "source": {
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "publicationRightsPending": false,
+        "author": "Gabriel Hutchinson / WikiPortraits",
+        "page": "https://commons.wikimedia.org/wiki/File:Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/30/Margaret_Qualley_at_the_2025_Cannes_Film_Festival_01.jpg",
+        "localOriginal": "output/portrait-repairs/2026-11-30/sources/margaret-2025.jpg",
+        "sha256": "81c9dc4c0e0af8830efac8944b9b6e24a431510c27013b181bee7ba9fef1b52d",
+        "width": 5035,
+        "height": 7048,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30/sources/margaret-2025.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 6.560467005513876,
+        "height": 1458,
+        "anchorX": 1350.3302178512151,
+        "anchorY": 1066.6809019079196,
+        "eyeDistance": 160,
+        "topHeadroom": 125.16446419619098
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/margaret-qualley/master.png",
+        "sha256": "15b1f43a17f66f384b317a01fa6ebf8c331e643cd75a56657bffe9966a270482"
+      },
+      "pairs": [
+        {
+          "filename": "Margaret-Qualley",
+          "type": 3,
+          "assets": {
+            "full": {
+              "path": "static/types/3s/Margaret-Qualley.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/3s/Margaret-Qualley.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 58900,
+              "sha256": "b2f194c6baa06531c9f55a6722924cae2ed2e8877322561dc80bca1c8ae68b63",
+              "previousSha256": "55ab71e2429f4f725c80d1b1aa177011c1ec1e6c47af51e143c5f2f59e72f486"
+            },
+            "thumbnail": {
+              "path": "static/types/3s/s-Margaret-Qualley.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/3s/s-Margaret-Qualley.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 13958,
+              "sha256": "aa782fa6ace6f6326f933c6661e7d990e5f098d52f6a903e308a81c525a8844b",
+              "previousSha256": "a7716753632700615a5ea036f723ddf80747fd3df8b1f4235428a11e9fa37cc2"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 3,
+            "slug": "Margaret-Qualley",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/3s/Margaret-Qualley.webp",
+              "bytes": 58900,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/3s/s-Margaret-Qualley.webp",
+              "bytes": 13958,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=3&portraitSlug=Margaret-Qualley#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/3s/Margaret-Qualley.avif",
+            "sha256": "0f4982ffc9f97f1539d053514725c29cb3765cf04e08b97105add43c53728a45",
+            "width": 640,
+            "height": 640,
+            "bytes": 15592
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "Richard Simmons",
+      "slug": "richard-simmons",
+      "fix": "Used the uncropped original studio photograph and reduced pale background fringe around the curls.",
+      "source": {
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "author": "Harry Langdon / Getty Images",
+        "page": "https://www.prevention.com/life/a61598060/stars-remember-richard-simmons-death/",
+        "image": "https://hips.hearstapps.com/hmg-prod/images/actor-richard-simmons-poses-for-a-portrait-in-1992-in-los-news-photo-1721053196.jpg",
+        "sourceNote": "Uncropped, higher-resolution version of the same 1992 studio photograph.",
+        "localOriginal": "output/portrait-repairs/2026-11-30/sources/richard-original.jpg",
+        "sha256": "76b8e08f3ea38a850175792ba76bfea7d0834afa19ea57de618259eb7f4f4378",
+        "width": 2400,
+        "height": 3300,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30/sources/richard-original.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 0.7323950383248968,
+        "height": 1607,
+        "anchorX": 767.2007192497501,
+        "anchorY": 673.9205532803098,
+        "eyeDistance": 175,
+        "topHeadroom": 30.256258541495527,
+        "alphaRefinement": {
+          "method": "Protected inner alpha; pale background spill attenuated through boundary alpha only",
+          "radius": 24,
+          "white": 232,
+          "span": 95,
+          "chroma": 1000,
+          "fadeFromY": 900,
+          "maximumY": 1000,
+          "changedAlphaPixels": 38090
+        },
+        "compositedInput": "aligned-refined.png",
+        "compositedHeight": 1609,
+        "maskMethod": "Apple Vision accurate person segmentation with alpha-only hair-boundary refinement; shoulders retain native person alpha"
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/richard-simmons/master.png",
+        "sha256": "0bcb23fd7a7196544e2ce4b6705695d6b4d31439c0e25bde1c08d333ad903169"
+      },
+      "pairs": [
+        {
+          "filename": "Richard-Simmons",
+          "type": 2,
+          "assets": {
+            "full": {
+              "path": "static/types/2s/Richard-Simmons.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/2s/Richard-Simmons.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 147758,
+              "sha256": "fef57612b3c6bf11a30c8a3789e37f1c95403788975cb82e454f389779d82342",
+              "previousSha256": "ea7b3c712415c4d7dd6d51d7c6c7d2d2fd9781b529fe029087c5823c5db7abaa"
+            },
+            "thumbnail": {
+              "path": "static/types/2s/s-Richard-Simmons.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/2s/s-Richard-Simmons.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 32442,
+              "sha256": "d253c24f518796bdf8b709efe45e10d37be6ee173a1af805668e3dfa36b88662",
+              "previousSha256": "fecbdfb2b98b61e86a6b84e61ab2bee66c7b0c66e96ee56792a469755a40c63b"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 2,
+            "slug": "Richard-Simmons",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/2s/Richard-Simmons.webp",
+              "bytes": 147758,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/2s/s-Richard-Simmons.webp",
+              "bytes": 32442,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=2&portraitSlug=Richard-Simmons#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/2s/Richard-Simmons.avif",
+            "sha256": "048eac75ba0bebaf0e0718f39da110775044b7944e67e04f7ec9681c37720097",
+            "width": 640,
+            "height": 640,
+            "bytes": 33443
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "Pamela Anderson",
+      "slug": "pamela-anderson",
+      "fix": "Replaced the broad hair halo with a real official 2024 headshot and refined the edge mask.",
+      "source": {
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "publicationRightsPending": false,
+        "author": "Norman Wong",
+        "page": "https://commons.wikimedia.org/wiki/File:Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/3/3f/Pamela_Anderson_2024_Headshot_by_Norman_Wong.jpg",
+        "localOriginal": "output/portrait-repairs/2026-11-30/sources/pamela-anderson.jpg",
+        "sha256": "31280aa14592e60ac92c19ba5bc018bc519c5ba0b0c52949b8b9d2dea4b1616d",
+        "width": 5520,
+        "height": 7032,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30/sources/pamela-anderson.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 6.245169891936283,
+        "height": 1077,
+        "anchorX": 1441.699238777458,
+        "anchorY": 974.4875449941467,
+        "eyeDistance": 155,
+        "topHeadroom": 183.76397843975195,
+        "alphaRefinement": {
+          "method": "Protected inner alpha; pale background spill attenuated through boundary alpha only",
+          "radius": 35,
+          "white": 248,
+          "span": 65,
+          "chroma": 38,
+          "changedAlphaPixels": 61180
+        },
+        "compositedInput": "aligned-refined.png",
+        "compositedHeight": 1077
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/pamela-anderson/master.png",
+        "sha256": "37805b466e55072fea2a8f977220b67371768e5ec8b1f6cb17c4006d8151b756"
+      },
+      "pairs": [
+        {
+          "filename": "Pamela-Anderson",
+          "type": 7,
+          "assets": {
+            "full": {
+              "path": "static/types/7s/Pamela-Anderson.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/7s/Pamela-Anderson.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 70380,
+              "sha256": "bf5093c361b6a8b1960a6ccc8cf28d11dc4693d9d315a48d80fc23501397672e",
+              "previousSha256": "2f9140edc3e13a625179b046c938b4677ee5a7c1650dd18ec908dad53acef795"
+            },
+            "thumbnail": {
+              "path": "static/types/7s/s-Pamela-Anderson.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/7s/s-Pamela-Anderson.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 13940,
+              "sha256": "89c016995672c0e662d1d8b90622a3cb715816593e2c7163d71803e0881915d1",
+              "previousSha256": "31077d50b8819f2ee8a278c9acab429fb660d527e85bb600cad00938acb87dd3"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 7,
+            "slug": "Pamela-Anderson",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/7s/Pamela-Anderson.webp",
+              "bytes": 70380,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/7s/s-Pamela-Anderson.webp",
+              "bytes": 13940,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=Pamela-Anderson#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/7s/Pamela-Anderson.avif",
+            "sha256": "daad28504862d9e30bc1d605305fb4e62cdef68de13c8aad53a3e635efaccc02",
+            "width": 640,
+            "height": 640,
+            "bytes": 17745
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "Dalton Caldwell",
+      "slug": "dalton-caldwell",
+      "fix": "Softened the hard hair boundary and reduced pale fringe; updated both type-3 filename variants.",
+      "source": {
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "author": "Photographer unidentified; retained original local photograph",
+        "page": null,
+        "image": null,
+        "sourceNote": "Reused saved source.jpg. The current Standard Capital page shows a different pose from the same setting; its image URL is not claimed as the exact source of this pose.",
+        "relatedReference": "https://www.standardcap.com/partners/dalton",
+        "localOriginal": "output/personality-analysis-experiment/batch-next-10/dalton-caldwell/source.jpg",
+        "sha256": "725f3f9511e7f6a262f4f9cf90d968408ef71215d93d62f1e371949628895f78",
+        "width": 2000,
+        "height": 2000,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/personality-analysis-experiment/batch-next-10/dalton-caldwell/source.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -0.3032720673295057,
+        "height": 1477,
+        "anchorX": 862.3673054736084,
+        "anchorY": 657.6703830578615,
+        "eyeDistance": 176,
+        "topHeadroom": 129.21318503437413,
+        "alphaRefinement": {
+          "method": "Protected inner alpha; pale background spill attenuated through boundary alpha only",
+          "radius": 5,
+          "white": 245,
+          "span": 45,
+          "chroma": 60,
+          "changedAlphaPixels": 3075
+        },
+        "compositedInput": "aligned-refined.png",
+        "compositedHeight": 1477
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/dalton-caldwell/master.png",
+        "sha256": "c9444529b5adde08d76e184299be1d77c5f39692f5e1633b4967fd78c12e1348"
+      },
+      "pairs": [
+        {
+          "filename": "Dalton-Cadwell",
+          "type": 3,
+          "assets": {
+            "full": {
+              "path": "static/types/3s/Dalton-Cadwell.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/3s/Dalton-Cadwell.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 53284,
+              "sha256": "be58a2084ace28f9963b8bc3b59ea11b1dfaf3b52b0a2387becb6f16968885fa",
+              "previousSha256": "86f78ee39afbc0eb6944346e64b3d18799fc760082e2bca7a5ef77276b48cc3d"
+            },
+            "thumbnail": {
+              "path": "static/types/3s/s-Dalton-Cadwell.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/3s/s-Dalton-Cadwell.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 13482,
+              "sha256": "95d9d1290dc299b224866871b972aa15b11b62f750d35357c5257ed79e540f65",
+              "previousSha256": "562949f6d3da42d256ff3f1f98e31bdf6c8ce770d5efcb52dff713a5298f27c8"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 3,
+            "slug": "Dalton-Cadwell",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/3s/Dalton-Cadwell.webp",
+              "bytes": 53284,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/3s/s-Dalton-Cadwell.webp",
+              "bytes": 13482,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=3&portraitSlug=Dalton-Cadwell#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/3s/Dalton-Cadwell.avif",
+            "sha256": "4e4e855d0c6057e284e4422fa918d398c09a47705abfb49977986d7945f26eb9",
+            "width": 640,
+            "height": 640,
+            "bytes": 16370
+          }
+        },
+        {
+          "filename": "Dalton-Caldwell",
+          "type": 3,
+          "assets": {
+            "full": {
+              "path": "static/types/3s/Dalton-Caldwell.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/3s/Dalton-Caldwell.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 53284,
+              "sha256": "be58a2084ace28f9963b8bc3b59ea11b1dfaf3b52b0a2387becb6f16968885fa",
+              "previousSha256": "86f78ee39afbc0eb6944346e64b3d18799fc760082e2bca7a5ef77276b48cc3d"
+            },
+            "thumbnail": {
+              "path": "static/types/3s/s-Dalton-Caldwell.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/3s/s-Dalton-Caldwell.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 13482,
+              "sha256": "95d9d1290dc299b224866871b972aa15b11b62f750d35357c5257ed79e540f65",
+              "previousSha256": "562949f6d3da42d256ff3f1f98e31bdf6c8ce770d5efcb52dff713a5298f27c8"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 3,
+            "slug": "Dalton-Caldwell",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/3s/Dalton-Caldwell.webp",
+              "bytes": 53284,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/3s/s-Dalton-Caldwell.webp",
+              "bytes": 13482,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=3&portraitSlug=Dalton-Caldwell#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/3s/Dalton-Caldwell.avif",
+            "sha256": "4e4e855d0c6057e284e4422fa918d398c09a47705abfb49977986d7945f26eb9",
+            "width": 640,
+            "height": 640,
+            "bytes": 16370
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "John Krasinski",
+      "slug": "john-krasinski",
+      "fix": "Reduced the pale boundary while retaining photographed hair highlights and shoulder shape.",
+      "source": {
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "author": "Doug Inglish",
+        "page": "https://www.douginglish.com/new-gallery-33",
+        "image": null,
+        "sourceNote": "Reused saved original portrait from the Doug Inglish / Sharp shoot.",
+        "localOriginal": "output/personality-analysis-experiment/batch-types5-6-next-10/john-krasinski/source.jpg",
+        "sha256": "540a01422330c345ce5780cc49969e6a22267220ba67f301b69ae37719545713",
+        "width": 1000,
+        "height": 1500,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/personality-analysis-experiment/batch-types5-6-next-10/john-krasinski/source.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -7.639224135648081,
+        "height": 1482,
+        "anchorX": 370.30887172372,
+        "anchorY": 366.71700697541087,
+        "eyeDistance": 160,
+        "topHeadroom": 118.71043976716197,
+        "alphaRefinement": {
+          "method": "Protected inner alpha; pale background spill attenuated through boundary alpha only",
+          "radius": 12,
+          "white": 244,
+          "span": 70,
+          "chroma": 90,
+          "changedAlphaPixels": 4620
+        },
+        "compositedInput": "aligned-refined.png",
+        "compositedHeight": 1482
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/john-krasinski/master.png",
+        "sha256": "1faa77751a3d9695491047a9e1d9a73d88e0410a588112e948b6e359c8d00155"
+      },
+      "pairs": [
+        {
+          "filename": "John-Krasinski",
+          "type": 6,
+          "assets": {
+            "full": {
+              "path": "static/types/6s/John-Krasinski.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/6s/John-Krasinski.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 59880,
+              "sha256": "0384ae6034a47144a54f16cee9650f26fecf17d5b80dcce76bd6d606b7851a00",
+              "previousSha256": "0204843726ed4a6123873d76d95e02857d7d738c33207ade7e2f52862db43b76"
+            },
+            "thumbnail": {
+              "path": "static/types/6s/s-John-Krasinski.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/6s/s-John-Krasinski.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 16596,
+              "sha256": "69c0e4e618c3e02a1e821ac78a21431b56acb50c9fde59e7a925c0f61ce41247",
+              "previousSha256": "285cc7fad0ee013acce29952a93cb02a30a3e08196686d7e361eebabb59092b1"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 6,
+            "slug": "John-Krasinski",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/6s/John-Krasinski.webp",
+              "bytes": 59880,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/6s/s-John-Krasinski.webp",
+              "bytes": 16596,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=6&portraitSlug=John-Krasinski#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/6s/John-Krasinski.avif",
+            "sha256": "686b5cf9bc1f3d656f031cff9eaf646d3caf4b1b1c3176e8c7c075f54b5fd9a6",
+            "width": 640,
+            "height": 640,
+            "bytes": 18882
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "Halle Berry",
+      "slug": "halle-berry",
+      "fix": "Replaced the floating rectangular crop with a real 2025 photograph showing full shoulders.",
+      "source": {
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "publicationRightsPending": false,
+        "author": "Gabriel Hutchinson / WikiPortraits",
+        "page": "https://commons.wikimedia.org/wiki/File:Halle_Berry_at_the_2025_Cannes_Film_Festival_33.jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/0/09/Halle_Berry_at_the_2025_Cannes_Film_Festival_33.jpg",
+        "localOriginal": "output/portrait-repairs/2026-11-30/sources/halle-2025.jpg",
+        "sha256": "0a2fe1ef0f092ed8006d3b4cf1ef625c39b700854bef4113c7efe2a559c4fa98",
+        "width": 3678,
+        "height": 5150,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30/sources/halle-2025.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 0.8672265005410037,
+        "height": 1284,
+        "anchorX": 991.3213883651508,
+        "anchorY": 1073.762455618698,
+        "eyeDistance": 160.00000000000003,
+        "topHeadroom": 150.70892871182144,
+        "alphaRefinement": {
+          "method": "Protected inner alpha; pale background spill attenuated through boundary alpha only",
+          "radius": 35,
+          "white": 241,
+          "span": 65,
+          "chroma": 65,
+          "changedAlphaPixels": 45268
+        },
+        "compositedInput": "aligned-refined.png",
+        "compositedHeight": 1284
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/halle-berry/master.png",
+        "sha256": "a6864526389bdd588d6a20ba80ce20550ce77c87b22c003909d15847b7b22aa8"
+      },
+      "pairs": [
+        {
+          "filename": "Halle-Berry",
+          "type": 3,
+          "assets": {
+            "full": {
+              "path": "static/types/3s/Halle-Berry.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/3s/Halle-Berry.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 135058,
+              "sha256": "30c7649d1075333aaef95946d9bd12669785a56da21e925a033402cc3960fd68",
+              "previousSha256": "47a6ec9c2ef90168353fdeb7f15646b7219a57fa02144bdca55e0e449579eabd"
+            },
+            "thumbnail": {
+              "path": "static/types/3s/s-Halle-Berry.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/3s/s-Halle-Berry.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 27766,
+              "sha256": "7f96c7b464da27bbc7ee5531b48aeb46c583bc0d4c69a024b3548f50c0f02a75",
+              "previousSha256": "fa10f4b3a9a5facff28e9c08dcd44a366dd6bc33a186186f15250e6f569b5637"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 3,
+            "slug": "Halle-Berry",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/3s/Halle-Berry.webp",
+              "bytes": 135058,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/3s/s-Halle-Berry.webp",
+              "bytes": 27766,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=3&portraitSlug=Halle-Berry#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/3s/Halle-Berry.avif",
+            "sha256": "7d35eb4cbc6fed8e993710d09cbaf541574819e8bce4020531c95ac5a32db76d",
+            "width": 640,
+            "height": 640,
+            "bytes": 33475
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    },
+    {
+      "name": "Frank Ocean",
+      "slug": "frank-ocean",
+      "fix": "Replaced the narrow crop with a wider real photograph showing both shoulders.",
+      "source": {
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "author": "Getty Images; individual photographer not identified on source page",
+        "page": "https://www.wmagazine.com/gallery/frank-ocean-best-fashion-moments",
+        "image": "https://imgix.bustle.com/wmag/2019/09/26/5d8cea2ab13104000836b0fd_GettyImages-488344027.jpg",
+        "sourceNote": "W Magazine gallery item 13: 2014 Met Gala; wider photograph restores shoulders.",
+        "localOriginal": "output/portrait-repairs/2026-11-30/sources/frank-ocean-wide.jpg",
+        "sha256": "ad74f98048e237b217838dcb7bdb52ddb9914e77c2d8795e1da7748b7d922550",
+        "width": 2718,
+        "height": 4162,
+        "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30/sources/frank-ocean-wide.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 6.401648557078403,
+        "height": 1527,
+        "anchorX": 657.0348719066275,
+        "anchorY": 564.8691797847462,
+        "eyeDistance": 165,
+        "topHeadroom": 108.59480451979834
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30/frank-ocean/master.png",
+        "sha256": "7ecadba9c183d81a4c293da704a0d8ce95221396f392c2d2bc8b482368adf8ee"
+      },
+      "pairs": [
+        {
+          "filename": "Frank-Ocean",
+          "type": 4,
+          "assets": {
+            "full": {
+              "path": "static/types/4s/Frank-Ocean.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/4s/Frank-Ocean.webp",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 44872,
+              "sha256": "360f8534110695de51f90a303843a20e77c55db6d354b6028af2ba5ee2a25592",
+              "previousSha256": "91e353c9d82ac5e6b95653b4faed196b16e16f110573bac7fba30fb533895b01"
+            },
+            "thumbnail": {
+              "path": "static/types/4s/s-Frank-Ocean.webp",
+              "staged": "output/portrait-repairs/2026-11-30/staged/types/4s/s-Frank-Ocean.webp",
+              "width": 480,
+              "height": 480,
+              "bytes": 12564,
+              "sha256": "91c8c93d3c8057286b36c362d541bb3b1187ac20a0bd3ea9c4135bd96a5bab92",
+              "previousSha256": "daf413b66cad78c290d5672bd14f56b919879e766cba2125bc92e0061c888bdd"
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 4,
+            "slug": "Frank-Ocean",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/4s/Frank-Ocean.webp",
+              "bytes": 44872,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30/staged/types/4s/s-Frank-Ocean.webp",
+              "bytes": 12564,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=4&portraitSlug=Frank-Ocean#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/4s/Frank-Ocean.avif",
+            "sha256": "6ddc6151909f0317cf199dd69fa911b84cf8211cb503a8fe23d4d5ee894f76b5",
+            "width": 640,
+            "height": 640,
+            "bytes": 14098
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop"
+    }
+  ],
+  "verification": {
+    "portraitPairsPassed": 13,
+    "sourceRgbEqualityPassed": 12,
+    "exactOpaqueTemplatePixelsPerMaster": 22457,
+    "lightAndDarkVisualReviewPassed": 12,
+    "targetedTestsPassed": 15,
+    "testFiles": [
+      "src/lib/utils/personalityAnalysis.spec.ts",
+      "src/lib/server/personalityPortraitPreflight.spec.js",
+      "src/lib/server/personalityImageRedirect.spec.ts"
+    ],
+    "currentPhoneVariants": 824,
+    "buildBudgetsPassed": true,
+    "formatAndDiffChecksPassed": true
+  }
+}

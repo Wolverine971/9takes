@@ -40,3 +40,7 @@ The archive has useful source material for Yang Zhilin, John Krasinski, Richard 
 Natural gaps between curls are not defects by themselves. Sam Bankman-Fried’s dense curls looked suspicious in the transparency scan, but the light-background review shows coherent strands; he is not on the repair list. Pale edges may include genuine highlights, so the lower-priority fringe cases need comparison with their originals.
 
 This scan covers installed image assets. It does not certify every source’s authenticity or rights, and it does not exercise every page-specific CSS crop. Overview screening is not equivalent to reviewing all 638 portraits at native resolution.
+
+## Resolution — November 30, 2026
+
+All 12 findings were repaired from real photographs and installed locally (13 image pairs, including both Dalton filename variants). The original findings and hashes above are retained as the before state. See the [repair source record](../portrait-sources/2026-11-30-crop-repairs.json) and [complete before/after gallery](../../../output/portrait-repairs/2026-11-30/index.html).
