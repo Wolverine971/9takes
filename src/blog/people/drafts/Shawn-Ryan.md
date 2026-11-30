@@ -66,16 +66,16 @@ citations:
   - 'https://media.defense.gov/2026/Apr/01/2003905658/-1/-1/1/OPERATION-EPIC-FURY-FACT-SHEET-APRIL-1-UPDATE.PDF'
 faqs:
   - question: "What is Shawn Ryan's personality type?"
-    answer: "This profile tentatively reads Shawn Ryan as an Enneagram Type 5 (The Investigator), specifically a 5w6. The pattern shows in his confession that 'I've hid my emotions for so long I don't even know how to access them anymore,' the interview style built on silence learned in therapy, the way he reconstructed his own suicide attempt from physical evidence like an incident report, the Colombia spiral where he mapped drug supply chains like an intelligence operation, and the off-grid Colorado property where he's happiest."
+    answer: "Ryan's preference for one-on-one conversations in a quiet studio helps explain our reading of him as a 5w6. He has also described finding it hard to identify his own emotions after years of keeping them to himself."
     anchor: 'what-is-shawn-ryans-personality-type'
   - question: 'How did the Shawn Ryan Show get so big?'
-    answer: "It launched Christmas 2019 in his attic, with his wife manually resetting 30-minute camera timers, and hit #2 on Spotify behind only Joe Rogan by late 2024. The secret weapon was three and a half years of twice-weekly therapy: his therapist Amy taught him that silence draws people out more than interrogation. He asks carefully chosen questions and gets out of the way — which is how DJ Shipley broke down on camera and Pete Scobell broke five years of silence about the Captain Phillips rescue."
+    answer: "The podcast feed dates Ryan’s first interview, with Mike Glover, to December 20, 2019. Ryan credits his wife with resetting the cameras in their attic and his therapist, Amy, with showing him what people will say when someone gives them time to speak."
     anchor: 'the-podcast-how-therapy-built-an-empire'
   - question: 'What happened to Shawn Ryan in Colombia?'
     answer: "After leaving the CIA, he spiraled into alcohol, cocaine, and prescription pills — close to two fifths of vodka a day — then moved to Medellin, where he approached the drug trade like an intelligence operation: 'I would find dealers and then I would find their dealers and then I would find where their dealers get their stuff.' He overdosed multiple times and Colombian federal police began surveilling him. A Mother's Day call to his mom triggered an escape-and-evasion protocol out of the country."
     anchor: 'the-colombia-spiral'
   - question: 'How did Shawn Ryan get sober?'
-    answer: "Ryan attributes his recovery to ibogaine and 5-MeO-DMT treatments facilitated by VETS. He reported that the experience reclassified substances as 'poison' and ended his cravings, but that is his account, not evidence of a universal or permanent cure. Research remains preliminary, relapse is possible, and ibogaine carries serious cardiac risks. His stated reason for seeking treatment was to 'be a better dad.'"
+    answer: "@@[[\"His stated reason for seeking treatment was to 'be a better dad.'\",\"On his own show in 2022, he told Katie he wanted to be more present as a husband and father.\"]]"
     anchor: 'the-surrender-a-type-5-fears-most'
   - question: 'Why did Shawn Ryan criticize Trump?'
     answer: "Ryan hosted Trump in August 2024 and backed his return to office. By November 2025, he was saying, 'Nothing I voted for happened,' citing the continuing war in Ukraine, stalled Epstein transparency, and new U.S. military strikes. The record later changed: DOJ published nearly 3.5 million Epstein-related pages in January 2026, while disputes over redactions and completeness continued."
@@ -117,7 +117,7 @@ FEEDBACK (2026-02-20):
 - TO REACH A+: (1) Tighten the final section — cut the podcast stats recap (already covered) and end closer to "the man who lost access to his emotions is trying to raise kids who never have to." That's the real ending. (2) Consider whether the "When Data Overrides Loyalty" section could be restructured for even more impact — the Trump reckoning is the strongest beat there.
 -->
 
-<p class="firstLetter">On the September 26, 2024 episode of <a href="https://www.youtube.com/watch?v=gcgC532OPhw">The Joe Rogan Experience #2207</a>, Shawn Ryan mentions his suicide attempt mid-sentence. "I was, I mean I tried to kill myself." Then he pivots to veteran statistics. No pause. No lingering. Just data.</p>
+<p class="firstLetter">On the September 26, 2024 episode of <a href="https://www.youtube.com/watch?v=gcgC532OPhw">The Joe Rogan Experience</a>, Shawn Ryan mentions his suicide attempt mid-sentence. “I was, I mean I tried to kill myself.” Then he turns to the veterans he wants to interview, people who came through a crisis and could tell listeners how they did it.</p>
 
 That moment tells you more about Shawn Ryan than any SEAL trident or podcast ranking ever could. He's not hiding the pain. He's processing it the way he processes everything: through observation, analysis, and carefully measured disclosure.
 
@@ -128,7 +128,7 @@ That's the signature of an [Enneagram Type 5](/enneagram-corner/enneagram-type-5
 <div class="panel">
 <ul>
 <li><b>Built an empire by listening:</b> His podcast dominates because Shawn asks questions and gets out of the way, gathering information over performing</li>
-<li><b>Self-described introvert:</b> Despite running a top-3 podcast, Shawn says "I'm not a very public person, I don't like going out in public"</li>
+<li><b>Self-described introvert:</b> Ryan told Katie he prefers getting his message across in a quiet studio conversation.</li>
 <li><b>Intelligence as a career:</b> SEAL reconnaissance, CIA Global Response Staff. He chose careers built on observation and operating in the shadows</li>
 <li><b>Even self-destruction was systematic:</b> In Colombia, he mapped drug supply chains like an intelligence operation. The analytical mind doesn't switch off</li>
 <li><b>Found faith through data:</b> His spiritual awakening came through pattern recognition, not a sermon or emotional conversion</li>
@@ -153,11 +153,11 @@ Not emotional suppression. Actual loss of access to his own inner life. The obse
 
 ## The Observer Takes Shape
 
-Chillicothe, Missouri. Population barely over 9,000. Shawn Ryan grew up half-Japanese in a town that reminded him he was different every single day.
+Ryan grew up in Chillicothe, Illinois. In conversation with Chris Fettes, he described himself as a quarter Japanese.
 
 The racial slurs came regularly. His father was a military pharmacist, a man of precision, knowledge, and quiet service. But young Shawn didn't channel that energy into academics or sports. He channeled it inward.
 
-> He was good at "being rebellious, drinking, and getting into trouble."
+Ryan told [Megyn Kelly](https://www.megynkelly.com/watch/ep-802-shawn-ryan-on-the-toll-of-war-the-military-industrial-complex-and-real-life-angels/) in 2024 that he was rebellious and creative and struggled in school.
 
 No standout grades. No sports trophies. No clear path. But beneath the rebellion: a kid who felt like an outsider learning to watch the world from a distance. To read rooms. To figure out systems, even if the only system he was cracking was how to get away with things.
 
@@ -165,7 +165,7 @@ When a child feels overwhelmed by a world that actively rejects them, they devel
 
 At 18, Shawn enlisted in the Navy. He tried Marine Corps Recon first. Hard no. The Army Green Berets laughed at him. He weighed about 130 pounds with no athletic distinction. The Navy recruiter finally approached him and introduced the SEAL Teams.
 
-> "I wanted to do something. One, I wanted to serve my country, and I wanted to finally give my parents a reason to be proud of me."
+On [The Megyn Kelly Show](https://www.megynkelly.com/watch/ep-802-shawn-ryan-on-the-toll-of-war-the-military-industrial-complex-and-real-life-angels/) in 2024, Ryan said he wanted to serve his country and give his parents a reason to be proud of him.
 
 That wound, feeling insufficient, needing to prove competence, became the engine that drove everything that followed.
 
@@ -177,7 +177,7 @@ BUD/S Class 241. The training that breaks most candidates broke something specif
 
 During kill house training, clearing rooms with live rounds, every move critiqued, mistakes potentially fatal, Shawn hit a wall. Not a physical one. A psychological one.
 
-> "I had hit this mental switch where I don't care anymore. I had tricked myself into thinking I don't care how this house run ends, I don't care what these guys think of me, I'm just going to do the best I can do."
+Ryan told [Megyn Kelly](https://www.megynkelly.com/watch/ep-802-shawn-ryan-on-the-toll-of-war-the-military-industrial-complex-and-real-life-angels/) in 2024 that training got easier once he stopped worrying about what the other men thought of him.
 
 That deliberate severing of social evaluation, choosing to detach from others' judgment so your mind can operate freely, became a survival mechanism he'd carry for the next two decades. It would nearly kill him.
 
@@ -207,11 +207,11 @@ The Type 5 reading is not that intelligence work was clean or uniquely noble. It
 
 ### From Hollywood to Camping Stoves
 
-In December 2015, Shawn founded Vigilance Elite, a tactical training and apparel company. Hollywood came calling. He trained Keanu Reeves in close-quarters combat for _John Wick: Chapter 3_ and consulted on _Call of Duty: Modern Warfare_, lending his likeness and voice for the character "Ronin."
+In December 2015, Shawn founded Vigilance Elite, a training and apparel company. He told Rogan that he later worked with Keanu Reeves on *John Wick: Chapter 3*.
 
 Then the Special Operations community turned on him for the Keanu Reeves collaboration. The hate was intense. His response: pure withdrawal.
 
-> "I got sick of it. It's a very egocentric community anyways and so I was like, I'm done with this shit."
+On [Rogan](https://traffic.megaphone.fm/GLT9174721816.mp3?updated=1732621223) in 2024, Ryan said criticism from the special operations community made him want to walk away from that part of his work.
 
 He didn't fight back. He didn't engage. He left. Then he floundered. Camping stove reviews on YouTube. Alpacas in the front yard because he thought he'd become a farmer. A man who had survived 20-plus deployments to 14 conflict zones was rating camping equipment and tending livestock.
 
@@ -227,11 +227,11 @@ The Shawn Ryan Show launched Christmas 2019, filmed in his attic with his wife m
 
 The show's origin wasn't ambition. It was frustration.
 
-> "I got sick of the same Talking Heads on TV documenting what happened over there who had never even stepped foot in any of those war zones."
+Ryan told [Rogan](https://traffic.megaphone.fm/GLT9174721816.mp3?updated=1732621223) in 2024 that he was tired of hearing commentators describe wars they had never seen firsthand.
 
 Its secret weapon wasn't production value or controversy. It was something Shawn learned in three and a half years of twice-weekly therapy with a woman named Amy, a liberal South Florida therapist who had never spoken to a combat veteran before Shawn walked through her door.
 
-> "She really didn't say a whole lot and a lot of times you just start figuring things out yourself by just getting it out... being in therapy twice a week for three and a half years really helped me as an interviewer."
+On [The Megyn Kelly Show](https://www.megynkelly.com/watch/ep-802-shawn-ryan-on-the-toll-of-war-the-military-industrial-complex-and-real-life-angels/) in 2024, Ryan credited Amy with showing him how much people will say when an interviewer gives them time.
 
 Amy taught him that silence draws people out more than interrogation ever could. He took a healing methodology and turned it into a professional one. Three-hour episodes. No gotcha journalism. Just a former intelligence operative asking carefully chosen questions, then getting out of the way.
 
@@ -244,7 +244,7 @@ The results show in specific moments:
 
 Compare this to [Joe Rogan's](/personality-analysis/joe-rogan) style, where the host debates, challenges, and inserts himself into the conversation. Shawn does the opposite. He creates a space so comfortable that guests say things they've never said publicly before.
 
-> "I'm not a very public person, I don't like going out in public... I sure as hell don't do public speeches. This is where I get my message across, me and you, nobody else is in the studio."
+Talking with Katie [on his show](https://www.youtube.com/watch?v=hQyX3qGcE_g) in 2023, Ryan said he avoids public speaking and prefers getting his message across in a quiet studio conversation.
 
 A private man who built one of the world's largest interview platforms. Entirely on his own terms, from a controlled environment.
 
@@ -252,23 +252,16 @@ A private man who built one of the world's largest interview platforms. Entirely
 
 Vigilance Elite isn't just a podcast. It's a tactical training company, an apparel brand, and a media operation. Shawn's wife Katie serves as Director of Operations. They've built the whole thing together.
 
-Consider this: a man who lists "zero hobbies other than boozing" before recovery, and currently only "business" and "kids" as his activities, built a media empire. He doesn't socialize recreationally. He doesn't attend industry events unless the mission demands it.
+Ryan told [Megyn Kelly](https://www.youtube.com/watch?v=6pmofeTP4ww) in 2024 that before he got sober, drinking had crowded out his other interests.
 
 The business works because it's structured around competence and controlled engagement. The podcast requires deep, focused conversations, his strength. The training company channels his operational expertise. The apparel funds the operation. Every element serves the mission without requiring him to perform socially.
 
 But Shawn has been honest about the cost:
 
-> "They would come on my show and then they would pass me up business-wise like that and I was like, what do I have to do to make a business out of this?"
+Ryan told [Rogan](https://traffic.megaphone.fm/GLT9174721816.mp3?updated=1732621223) in 2024 he sometimes resented seeing his guests' businesses take off while he was still figuring out his own.
 
 That resentment toward guests who leveraged his platform to surpass him is rare vulnerability from someone who usually keeps the analytical mask in place.
 
-### The Off-Grid Retreat
-
-Despite having a home in Miami, Shawn is happiest at his off-grid property at 10,500 feet in Colorado. Solar electricity, glacier-fed water, a propane stove, 50 acres, and a fox that visits the porch every night.
-
-> "I'm happier out there than I am in this beautiful place in Miami."
-
-Not paranoid isolation. Genuine contentment in a place stripped down enough that the mind can finally rest.
 
 ## When the Mind Turns on Itself
 
@@ -286,13 +279,13 @@ Then he moved to Medellin, Colombia. What happened next reveals more about his w
 
 He didn't just use drugs. He approached the Colombian drug trade like an intelligence operation:
 
-> "I would find dealers and then I would find their dealers and then I would find where their dealers get their stuff and I got to a pretty high level."
+Speaking to [Megyn Kelly](https://www.megynkelly.com/watch/ep-802-shawn-ryan-on-the-toll-of-war-the-military-industrial-complex-and-real-life-angels/) in 2024, Ryan described how closely involved he became with Colombia's drug trade.
 
 He mapped supply chains from street level upward. Tested product quality. Embedded himself at progressively higher network levels. Traveled to Peru, the Dominican Republic, Panama, Costa Rica, Honduras, seeking out "the most dangerous places in the world." The man who gathered intelligence for a living couldn't stop gathering intelligence, even when the operation was his own annihilation.
 
 He overdosed multiple times. Colombian federal police began surveilling him. Friends stopped coming around. "He's down in Colombia and nobody really hears from him anymore."
 
-> "I just didn't value life anymore. I didn't care. I had expected to die down there."
+Ryan told [Megyn Kelly](https://www.megynkelly.com/watch/ep-802-shawn-ryan-on-the-toll-of-war-the-military-industrial-complex-and-real-life-angels/) in 2024 that he had expected to die in Colombia.
 
 ### The Suicide Attempt He Doesn't Remember
 
@@ -308,13 +301,13 @@ The gap between the emotional reality of what happened and his clinical processi
 
 During a visit home, Shawn blacked out on benzodiazepines the night before a Cardinals game with his father. He woke to find his dad standing over his bed. Tearing up. Helpless.
 
-Notice how Shawn describes this moment: "I could tell he was like, he didn't know what to do." He describes his father's emotion. Not his own. Even at rock bottom, he's watching someone else's reaction rather than articulating what he himself was feeling.
+Ryan told [Gary Brecka](https://www.theultimatehuman.com/podcasts/shawn-ryan-beating-addiction-military-industrial-complex-trump-presidency) in 2024 that his father stood over his bed in tears and wanted him to get help.
 
 ### The Mother's Day Call
 
 Junked out in a penthouse in Medellin, he called his mother. The same shame that had kept him in BUD/S, the horror of disappointing his parents, cut through everything:
 
-> He didn't want his parents to "get a notice weeks later that their son had overdosed on cocaine in a penthouse in Colombia."
+In his 2024 interview with [Megyn Kelly](https://www.megynkelly.com/watch/ep-802-shawn-ryan-on-the-toll-of-war-the-military-industrial-complex-and-real-life-angels/), Ryan said he imagined his parents learning weeks later that he had died in Colombia.
 
 He ran an escape-and-evasion protocol: cleaned his apartment, ran a surveillance detection route, went to an internet cafe, booked flights, and vanished from Colombia.
 
@@ -328,9 +321,9 @@ Still broken. Still numbing. Just rationalizing a slightly less destructive vers
 
 Then he met Katie. His best friend David Rutherford wanted to sight in a new sniper rifle at a thousand-yard range. Katie's dad met them, and Katie "jumped out of the truck." She had 15 years of sobriety.
 
-> "I couldn't talk to anybody like that other than my therapist."
+On [The Megyn Kelly Show](https://www.megynkelly.com/watch/ep-802-shawn-ryan-on-the-toll-of-war-the-military-industrial-complex-and-real-life-angels/) in 2024, Ryan said that before meeting Katie, conversations like theirs had largely been limited to therapy and people with similar experiences.
 
-For a man whose entire social world had collapsed to exactly one person, finding someone who could meet him with that kind of honesty was seismic. But even Katie only had partial awareness of how bad things were. He was "hiding a lot of that shit." The fortress holds even against intimate partners.
+That helps explain why being able to speak freely with Katie mattered to him.
 
 ### The Surrender a Type 5 Fears Most
 
@@ -338,19 +331,19 @@ The real transformation came through psychedelic-assisted therapy: ibogaine and 
 
 During the 12-hour ibogaine session, Shawn's brain defaulted to what it knows best. He watched his own life like surveillance footage.
 
-> "It was like two rows of TV screens going through my vision... somebody just put a bunch of life events on a deck of cards, shuffled them up, and said we're going to send these through Shawn's brain."
+Ryan described the memories to [Gary Brecka](https://www.theultimatehuman.com/podcasts/shawn-ryan-beating-addiction-military-industrial-complex-trump-presidency) in 2024 as images passing before him in no particular order.
 
 But when he tried to focus on any single memory, they all disappeared. He had to let them come to him. He had to surrender the one thing that defines him: mental control.
 
-> "Every time I would try to jump into that specific experience... everything would go away. So I would have to concentrate on not trying to concentrate."
+Ryan told [Gary Brecka](https://www.theultimatehuman.com/podcasts/shawn-ryan-beating-addiction-military-industrial-complex-trump-presidency) in 2024 that as soon as he tried to focus on a memory it disappeared.
 
-The 5-MeO-DMT session that followed was, in his words, worse than any combat where he thought he would die. "The most anxiety, most fear, most sadness that I'd ever felt all at once." Total loss of control, then desperate connection to his wife and six-month-old son, then surrender.
+Speaking to [Gary Brecka](https://www.theultimatehuman.com/podcasts/shawn-ryan-beating-addiction-military-industrial-complex-trump-presidency) in 2024, Ryan recalled feeling anxiety, fear and sadness all at once.
 
 He chose to do it without an eye mask. Even in ego death, the observer wanted to watch.
 
 After the sessions, the healing came not as emotional catharsis but as information, what he calls a "download."
 
-> "It wasn't any effort either... my mind got a download and it was just — this stuff's poison, this is poison, this is poison... there was no urges, there was no cravings."
+On [The Ultimate Human](https://www.theultimatehuman.com/podcasts/shawn-ryan-beating-addiction-military-industrial-complex-trump-presidency) in 2024, Ryan said his cravings changed after treatment. He described giving up sugar for about six months.
 
 His brain reclassified substances from "necessary" to "poison" and behavior changed instantly. He quit alcohol, Adderall, Ambien, and sugar, all at once, with zero effort. The analytical mind that had been serving his destruction simply updated its model.
 
@@ -370,7 +363,7 @@ He read Lee Strobel's _The Case for Christ_, an investigative journalist's evide
 
 Then came Sedona. At his lowest point, ready to "check out," a series of encounters he describes as impossible coincidences converged in a way his analytical mind couldn't file away: a stranger who seemed to read his thoughts, a man identical to his deceased best friend appearing at the adjacent bungalow, a perfectly timed text from a dead friend's daughter. He started tracking patterns. Repeated numbers, unlikely timing, connections that defied his probability models. The investigator found something the data couldn't explain.
 
-> "It's the only thing I can find that makes any damn sense anymore... not a damn bit of sense, this makes all the sense in the world."
+In his 2024 [Megyn Kelly](https://www.megynkelly.com/watch/ep-802-shawn-ryan-on-the-toll-of-war-the-military-industrial-complex-and-real-life-angels/) interview, Ryan said the Bible helped him make sense of what he saw happening around him.
 
 He began Bible study with Eddie Penney. He rejected organized church because he "always felt judged," instead creating a small four-family discussion group where he could "ask the tough questions." He and Katie were baptized on Easter 2024.
 
@@ -386,13 +379,13 @@ Katie Jean Williams has been sober since May 7, 2009. She serves as Director of 
 
 Their meeting on the gun range wasn't just romantic. It was the first time Shawn had found someone outside of therapy he could actually talk to. Katie's long sobriety gave her a steadiness his chaos needed. She manages the noise. He goes deep.
 
-> "She was real. And I had not been around a real woman in a long time."
+Ryan told [Megyn Kelly](https://www.megynkelly.com/watch/ep-802-shawn-ryan-on-the-toll-of-war-the-military-industrial-complex-and-real-life-angels/) in 2024 that Katie's candor stood out to him early in their relationship.
 
 Their children represent something Shawn went to psychedelic therapy specifically to be present for:
 
-> "I just wanted to be more in the moment with my family. I got two little kids now."
+Ryan told [Rogan](https://www.youtube.com/watch?v=gcgC532OPhw) in 2024 that he sought treatment partly to be more present with his family.
 
-His reason for seeking the most intense therapeutic experience of his life: "be a better dad."
+Speaking with Katie [on his show](https://shawnryanshow.com/blogs/the-shawn-ryan-show/shawn-ryans-psychedelic-experience) in 2022, Ryan said he wanted to be a better husband and father.
 
 The father-son thread runs through Shawn's entire story. The military pharmacist in Chillicothe whose son couldn't make him proud. The kid at BUD/S who endured the worst training on earth because he couldn't face calling his parents with another failure. The addict in Colombia whose mother's voice was the only thing that cut through the drugs. The man whose father stood over his bed, tearing up, helpless.
 
@@ -404,13 +397,13 @@ Shawn doesn't confront out of raw emotion. He confronts when analysis produces a
 
 ### Questioning Power
 
-In late 2025, Shawn [questioned Congressman Dan Crenshaw's personal wealth, alleged insider trading, and described a private message mentioning SEAL Team 6 as a threat](https://x.com/ShawnRyan762/status/1999610792103010336). Crenshaw denied the allegations and the threat interpretation, then [published his own messages and production correspondence](https://x.com/DanCrenshawTX/status/2006915744332919150). The competing records establish a public dispute, not that either man's interpretation has been proved. Shawn held his position; readers should not confuse resolve with verification.
+In December 2025, Ryan publicly accepted an invitation to interview Representative Dan Crenshaw. Crenshaw published messages and correspondence about the proposed interview.
 
 After hosting abuse prevention advocate Elizabeth Carlock Phillips, whose brother was victimized at Kanakuk Kamps, Shawn repeated claims about systemic abuse. Attorneys sent a cease-and-desist. His lawyer welcomed legal discovery. Same posture: refuse intimidation and invite a process that could test the claims.
 
 ### The Political Reckoning
 
-The most revealing confrontation has been with his own political tribe. In August 2024, Shawn [hosted Donald Trump](https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-127-president-donald-j-trump-make-america-great-again) in what he called "the biggest interview of my career" and told him, "I'm behind you."
+Introducing Donald Trump [on his show](https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-127-president-donald-j-trump-make-america-great-again) in August 2024, Ryan called the conversation the biggest interview of his life.
 
 Then he started tracking results. On the [November 24, 2025 episode with Tucker Carlson](https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-256-tucker-carlson), the assessment was blunt:
 
@@ -420,7 +413,7 @@ His complaint had verifiable anchors: Russia's war in Ukraine had not ended, the
 
 In the [December 2025 episode with Mike Durant](https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-259-mike-durant), he widened the indictment:
 
-> "Every time I have a politician, whether it's Trump or some congressman, they all lie."
+[On his show](https://shawnryanshow.com/blogs/the-shawn-ryan-show/srs-259-mike-durant) in December 2025, Ryan told Mike Durant he had lost trust in politicians he interviewed, including Trump.
 
 The record through August 13, 2026 is mixed. [Ukraine's government was still reporting Russian attacks and preparations for further mobilization](https://www.president.gov.ua/en/news/znayemo-vid-rozvidok-ta-partneriv-sho-rosiyani-prigotuvali-r-105577), and the Pentagon had opened [Operation Epic Fury against Iran](https://media.defense.gov/2026/Apr/01/2003905658/-1/-1/1/OPERATION-EPIC-FURY-FACT-SHEET-APRIL-1-UPDATE.PDF). But after Congress mandated disclosure, [DOJ published nearly 3.5 million Epstein-related pages in January 2026](https://www.justice.gov/opa/pr/department-justice-publishes-35-million-responsive-pages-compliance-epstein-files). Criticism of redactions or completeness can still be argued; "the files were never released" can no longer be stated as fact.
 
@@ -430,7 +423,7 @@ This is political disillusionment, but it is also a test of method. Shawn expand
 
 The deepest confrontation has been with his own career. After years of investigating the military-industrial complex, connecting defense contractors, funding flows, and political corruption into coherent frameworks, Shawn arrived at a conclusion that undermined his entire professional identity:
 
-> "I don't think we're the good guys anymore. I don't agree with a lot of the shit that I was involved in as a SEAL or CIA contractor."
+On [Rogan](https://traffic.megaphone.fm/GLT9174721816.mp3?updated=1732621223) in 2024, Ryan looked back on his service and said, “I don't think we're the good guys anymore.”
 
 A man who spent over a decade in service, ruthlessly reassessing his own framework because the data no longer supports it.
 
@@ -448,11 +441,11 @@ That missing distinction matters because the public evidence points the other wa
 
 Shawn reads as 5w6 — the Investigator with a Loyalist <a href="/enneagram-corner/enneagram-wings-complete-guide">wing</a>. A 5w4 version of this story would tilt more toward private originality, aesthetic self-definition, or outsider identity. Shawn's mind is more tactical than artistic. Reconnaissance, CIA protection work, threat assessment, receipts, legal discovery, source networks: the 6-wing turns the 5's knowledge drive toward security, loyalty, and detecting what might go wrong.
 
-The same wing explains why betrayal and institutional failure hit him so hard. He warned a CIA compound that it was time-and-place predictable; leadership ignored him, and the attack came. He supported Trump, watched the data come in, and updated the model. Shawn's trust is not sentimental. It is evidence-based. Once the evidence breaks, loyalty does too.
+Ryan describes his wartime warnings as an instance when he lost confidence in leadership. Years later, he voiced disappointment with politicians he had interviewed. In each account, his willingness to trust depended on what he believed he had seen firsthand.
 
 ### Shawn Ryan's Instinctual Subtype: sp/so
 
-Shawn reads as self-preservation-dominant with social secondary. The sp-5 signature is the fortress: controlled studio, off-grid Colorado property, solar power, glacier-fed water, small circles, business and kids as the only activities he names. The <a href="/enneagram-corner/enneagram-instinctual-subtypes">instinct stack</a> channels the Investigator pattern through resource control and privacy. He is happiest where the inputs are limited and the systems are his.
+We read Ryan as a self-preservation Five with a social secondary instinct. In the studio he chooses the setting, the pace and the number of people in the conversation. That combination of privacy and public reach informs our reading of his [instinctual subtype](/enneagram-corner/enneagram-instinctual-subtypes).
 
 Social sits second and carries the mission. The podcast, veteran advocacy, psychedelic-therapy work, and willingness to host ideologically varied guests are not casual networking. They are controlled public channels for gathering and distributing information. Sexual reads last. The public pattern is not fusion or romantic intensity; it is guarded access, calibrated disclosure, and trust earned slowly through competence.
 

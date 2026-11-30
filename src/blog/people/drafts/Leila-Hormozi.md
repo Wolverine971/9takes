@@ -63,7 +63,7 @@ faqs:
     answer: 'Leila Hormozi graduated from Western Michigan University with a degree in kinesiology and exercise science. After graduating, she moved to Orange County, California, in 2015 to begin her career as a personal trainer.'
     anchor: 'where-did-leila-hormozi-go-to-college'
   - question: "What is Leila Hormozi's personality type?"
-    answer: "Leila Hormozi is an Enneagram Type 3 (The Achiever). The pattern shows in her own equation — 'I have to make all of this worth something. My life has to be worth this pain' — in performing composure ('can be nervous, scared, anxious, and still act like I'm not'), in the 5-minute rule that schedules emotions like meetings, in reframing shame itself as a performance problem, and in converting six arrests and a childhood spent keeping her mother alive into a $100 million net worth by 28."
+    answer: "We read Leila Hormozi as an Enneagram Three. In her 2022 conversation with Hala Taha, she distinguished feeling anxious from acting anxious. She describes composure as something she can practice even when the feeling itself persists."
     anchor: 'what-is-leila-hormozis-personality-type'
   - question: "What was Leila Hormozi's childhood like?"
     answer: "After her parents' divorce, her mother spiraled into alcoholism and Leila became the caretaker at ten — hiding bottles and checking that her mother was still alive. At 15 she witnessed her mother's suicide attempt and went emotionally flat for four years, then racked up six alcohol-related arrests in eighteen months in college. Her father's intervention flipped the switch: a 'friend audit,' an 85-pound weight loss, and what she calls 'complete self-development mode.'"
@@ -72,7 +72,7 @@ faqs:
     answer: "On Bumble, after roughly sixty dates she ran like a sales funnel — lunch-break swiping, one date per week. Their first date at a frozen yogurt shop lasted four and a half hours, mostly about business, and two weeks later they made a handshake deal to build the business together regardless of romance. As she put it: 'It wasn't romantic at all for the first two years.'"
     anchor: 'how-leila-hormozi-met-alex-hormozi'
   - question: 'Why did Leila Hormozi stay with Alex when he went broke?'
-    answer: "Nine months in, Alex's business partner drained the accounts and Alex told her to leave — 'I'm a sinking ship.' She grabbed his chin and said, 'I'd sleep with you under a bridge if it came to that.' What followed: launching 33 gyms in person, eating at 7-Eleven, $1,000 saved after 19 months — and then Gym Launch going from zero to $50 million in revenue in 20 months."
+    answer: "In his reading of $100M Offers, Alex remembers Leila telling him she would sleep under a bridge with him. The story is his recollection of her willingness to stay when their finances were precarious."
     anchor: 'why-leila-stayed-when-alex-lost-everything'
   - question: "What is Leila Hormozi's 5-minute rule?"
     answer: "Built from studying behavioral psychologists Albert Ellis and Stephen Hayes: when a negative emotion hits, she feels it fully for exactly five minutes — no distraction, no suppression — then dismisses the thought as 'a mere sentence' and refocuses on value-aligned action. Emotions aren't denied; they're scheduled. She architects her inner world the same way she architects businesses."
@@ -115,7 +115,6 @@ EDIT LOG — 2026-05-19 + 2026-06-10 review passes (all items closed)
 ============================================================ -->
 
 
-
 <!-- QUALITY GRADE: B+ (8.6)
 Hook: 9 | Enneagram: 9 | Evidence: 8 | Writing: 9 | Originality: 8
 
@@ -135,7 +134,7 @@ That's Leila Hormozi in [Goss Magazine](https://gossclub.com/leila-hormozi-inter
 
 Now here's the same woman nine months into dating [Alex Hormozi](/personality-analysis/alex-hormozi), after a dishonest business partner drained his accounts and left him broke. Alex told her he was a sinking ship. That she should leave.
 
-Leila grabbed his chin, tilted his head up, and said: **"I'd sleep with you under a bridge if it came to that."**
+In his 2026 reading of $100M Offers, Alex remembers Leila telling him she would sleep under a bridge with him.
 
 Assets. Bridges. The same woman said both. The [Enneagram Type 3](/enneagram-corner/enneagram-type-3) explains why, and it starts with a sentence she told Goss Magazine that most people scrolled past:
 
@@ -154,9 +153,9 @@ Hormozi graduated from Western Michigan University with a degree in kinesiology 
 <div class="panel">
 <ul>
 <li><b>Worth-Through-Pain:</b> Leila's core equation: convert suffering into proof that she matters. An alcoholic mother, a suicide attempt she witnessed at 15, six arrests by 21. The pain had to mean something — so she made it mean $100M by 28.</li>
-<li><b>The Performance of Composure:</b> "Can be nervous, scared, anxious, and still act like I'm not" (<a href="https://davidtogoliath.com/p/untold-rise-leila-hormozi">David to Goliath</a>). She doesn't suppress emotions; she performs through them. That's not Type 8 toughness. That's Type 3 image management.</li>
+On Young and Profiting in 2022, Leila said she could feel anxious and still act with composure.
 <li><b>The 5-Minute Rule:</b> She studied behavioral psychologists Albert Ellis and Stephen Hayes, then built her own system: feel the emotion fully for 5 minutes, dismiss the thought as "a mere sentence," refocus on action. She architects her inner world the same way she architects businesses.</li>
-<li><b>Shame as Engine:</b> "I was so concerned with being better all the time that it made me generally worse" (<a href="https://www.tiktok.com/@leilahormozi">TikTok</a>). Her entire podcast episode on shame (<i>Build with Leila Hormozi</i>, Ep 276) argues that "beating yourself up is not only unproductive, it's self-indulgent." She knows the engine. She's trying to rebuild it while it's still running.</li>
+On Build with Leila Hormozi in 2025, she argued that dwelling on a mistake keeps the attention on the person who made it.
 <li><b>The Bridge Moment:</b> When Alex lost everything, she didn't calculate her exit. She grabbed his chin and chose loyalty. That's Type 3 integrating toward Type 6, choosing commitment over self-preservation. The "assets" quote came later, once the bridge had been crossed.</li>
 </ul>
 </div>
@@ -172,9 +171,9 @@ Threes sit in the heart triad of the Enneagram, where the core emotion is shame,
 
 For Leila, the scoreboard is extreme. She told [X/Twitter](https://x.com/LeilaHormozi/status/1591445753267773441): _"Ten years ago, I was a total fuck up. I was fat. I was arrested six times. And I was dead broke."_
 
-That sentence isn't confession. It's a before photo. And what separates Leila from the glossy self-help version of a Three is how openly she talks about the gap between the surface and what's underneath. In Goss Magazine, she said: _"My internal world isn't those things... I'm incredibly hard on myself."_
+In Goss in 2025, Leila described how strict her inner life was and how hard she was on herself.
 
-Most Threes hide that gap. Leila names it, then keeps performing anyway. _"Can be nervous, scared, anxious, and still act like I'm not,"_ she told [David to Goliath](https://davidtogoliath.com/p/untold-rise-leila-hormozi). Not confidence. Not fearlessness. The performance of composure. The mask fits so well it looks like skin.
+On Young and Profiting in 2022, Leila said she could feel anxious and still act with composure.
 
 ### Why Leila Hormozi Is Type 3, Not Type 8
 
@@ -182,7 +181,7 @@ Watch Leila's intensity and you might see Type 8, the Challenger. Watch her disc
 
 But look at what happens when she breaks.
 
-Type 8s fight back. When cornered, they escalate. Leila didn't escalate at 15. She numbed out. After her mother's suicide attempt, she went emotionally flat for four years. _"Not feeling anger or happiness, just feeling flat,"_ she described on the [Kim Constable Podcast](https://strongandsculpted.podbean.com/e/my-mother-tried-to-commit-suicide-in-front-of-me-this-is-how-i-repaid-her-interview-with-leila-hormozi-episode-59/). That's not Eight behavior. That's a Three disintegrating toward Nine, the type that goes numb, merges with the background, disappears.
+In her interview with Lewis Howes, published in 2025, Leila recalled going emotionally numb.
 
 Type 1s are driven by moral correctness. Their inner critic says _do the right thing_. Leila's inner critic doesn't care about right. It cares about results. She gets professional hair and makeup done before work, not because it's proper but because it makes her ["feel prepared."](https://hormozi.blog/doing-my-own-hair-and-makeup/) That's image-consciousness, not moral conscience.
 
@@ -192,15 +191,15 @@ The clearest tell is the relationship framing. "Neither of us would be in this r
 
 Leila Naghshineh (her birth name, before Hormozi) grew up in Michigan. Her father, Koorosh Naghshineh, was an Iranian mechanical engineer who had escaped the Iranian Revolution, arrived in America with nothing, and rebuilt from zero. Her grandmother was the first female college professor in Iran. And her uncle spent eight years in an Iranian prison, escaped, returned to Iran, and built a multi-billion dollar oil empire from scratch.
 
-Leila has [called her uncle](https://www.linkedin.com/posts/leilahormozi_my-uncle-was-put-in-an-iranian-prison-he-activity-7245832185847422976-9ipY) _"the kind of person that I strive to emulate."_ Not for the money. For the presence: _"He commands respect without saying anything because of his demeanor. He is kind, open, honest, and listens very attentively, yet his presence is undeniably strong."_ Her aspiration: _"I would love for people to walk into a room and feel like I don't have to say anything but they just feel an aura that you only are able to have if you've really gone through some shit."_
+In a 2024 LinkedIn video, Leila described an uncle who made his presence felt in a room and still listened closely. She wanted to carry herself that way.
 
 Eight years imprisoned. Then an empire. The family blueprint was clear: suffering is the raw material. What you build from it is the proof.
 
 Her mother did not build the same way.
 
-After her parents' divorce, Leila's mother spiraled into alcoholism and addiction. Leila became the caretaker. She was ten years old. On the [Young and Profiting podcast](https://youngandprofiting.com/leila-hormozi-from-six-arrests-to-100m-net-worth-how-leila-changed-her-mind-and-built-an-empire-by-age-28-e202/), she described it plainly: _"I became the parent in the household at a very young age. It felt like living in a constant state of fear."_
+In 2022 Leila told Hala Taha that she took on the parent’s role at a young age.
 
-For five to six years, she hid bottles. She checked to make sure her mother was still alive. She cared for herself while her mother disappeared for days. _"I have to make sure she was still alive,"_ she said. _"My whole life revolved around making sure my mom was still alive."_
+On Young and Profiting in 2022, she remembered calling to find out whether her mother was alive.
 
 Then, at 15, her mother attempted suicide in front of her.
 
@@ -208,7 +207,7 @@ Leila didn't cry. She didn't rage. She went flat.
 
 For four years, from 15 to 19, she described feeling nothing. Not anger, not happiness. Just a low, steady nothing. In Enneagram terms, this is the Three's shadow move: when the shame becomes unbearable, the Three slides toward Nine. The doing stops. The performing stops. What's left is absence.
 
-At 3 AM one night, unable to reach her mother, she made a decision. She told the [YAP podcast](https://youngandprofiting.com/leila-hormozi-from-six-arrests-to-100m-net-worth-how-leila-changed-her-mind-and-built-an-empire-by-age-28-e202/): _"I am not going to change this woman... but I can change my current situation."_
+On Young and Profiting in 2022, Leila recalled realizing that she could change her own situation.
 
 She moved to her father's house. She told [Goss Magazine](https://gossclub.com/leila-hormozi-interview/) about leaving: _"Leaving her was physically painful. I loved her so much."_
 
@@ -216,13 +215,13 @@ But she'd already internalized the chaos.
 
 Six arrests in eighteen months during college. All alcohol-related: underage drinking that escalated into blackouts. One night, police found her passed out on a stranger's deck and brought her to her father's house. He came downstairs, nearly in tears, and said:
 
-_"I'm not going to try and change you, but I'm just telling you, I think that you could kill yourself if you continue with this behavior."_
+Leila told Hala Taha in 2022 that her father warned her about the danger she was in.
 
 She'd heard versions of this before. But something about her father, the man who'd escaped a revolution, who'd rebuilt from nothing, who knew what it meant to stare down destruction and choose differently, landed.
 
 She snapped out of it. Not gradually. Immediately. She conducted what she calls a "friend audit," severed ties with everyone in her destructive circles, replaced Netflix with Tony Robbins and Jim Rohn, and went into what she described as "complete self-development mode."
 
-She lost 85 pounds. The number is hers: _"You know what got me to lose 85 pounds? Not wanting to be 500 pounds,"_ she [wrote on LinkedIn](https://www.linkedin.com/posts/leilahormozi_you-know-what-got-me-to-lose-85-pounds-activity-7120797008423968771-h08T). On the [YAP podcast](https://podscripts.co/podcasts/young-and-profiting-with-hala-taha/leila-hormozi-from-six-arrests-to-100m-net-worth-how-leila-changed-her-mind-and-built-an-empire-by-age-28-e202) she named the fuel: _"I use that anger to fuel myself to lose 85 pounds, to get good grades in college."_ She overcame body dysmorphia and an eating disorder through strength training. Found, as she put it, "newfound stability and self-acceptance" in the gym.
+Leila told Hala Taha in 2022 that she put her anger into exercise and schoolwork. It gave her something to do with a feeling she had carried for years.
 
 After graduating from Western Michigan University with a degree in kinesiology, she moved to Orange County in 2015 with $5,000 in the bank, signed a lease online without a job, and started over.
 
@@ -254,17 +253,17 @@ On date number sixty-something, she matched with Alex Hormozi. He intrigued her 
 
 Their first date was at a frozen yogurt shop. The conversation lasted four and a half hours, mostly about business.
 
-_"I just finally felt like I found somebody who sees reality the same way,"_ she said.
+Speaking to Hala Taha in 2022, Leila remembered meeting someone who saw the world the way she did.
 
 Not butterflies. Not chemistry. Recognition.
 
-On their fourth day together, Alex asked Leila to collect cash from his gyms and deposit it. She questioned it. He said: _"No, you're loyal... I can just tell."_ He'd known her four days. She described him on [The Futur](https://www.thefutur.com/content/believe-in-what-youre-selling) as _"the most persistent person I've ever met."_ She believed he didn't lack ability — he lacked the right support system.
+Leila told The Futur in 2024 that when she challenged Alex about trusting her with the cash, he called her loyal.
 
 Two weeks after the froyo date, Alex proposed that she come work for him. Not a marriage proposal. A business one. They made a handshake deal: regardless of whether they liked each other romantically, they would build the business together.
 
-She told Alex: _"I feel like we can make such a great team... I think if we keep cultivating our skills, we could be unstoppable together."_
+In 2024 Leila told The Futur that she believed their complementary skills could make them a formidable team.
 
-On the [COO Alliance podcast](https://cooalliance.com/podcasts/ep-18-gym-launch-co-founder-and-president-leila-hormozi/), Leila described it honestly: _"It wasn't romantic at all for the first two years."_
+On Young and Profiting in 2022, Leila said, “It wasn't romantic at all for the first two years.”
 
 Two Threes who found each other through a value proposition, not a love story. The love came later, built through proving it could survive.
 
@@ -274,11 +273,11 @@ Nine months in, everything fell apart.
 
 Alex's business partner, a man Leila had distrusted on sight, drained the accounts and filed for bankruptcy. He had a previous fraud indictment Alex hadn't known about. Everything Alex had built was gone.
 
-He was sleeping in a spare bedroom at Leila's parents' house. Broke. Defeated. He told her: _"I'm a sinking ship. If you want to leave me — I 100% respect that."_
+In his 2026 audiobook reading, Alex remembers telling Leila that she could leave.
 
 This is where the "assets" framing meets reality. A purely transactional partner would have calculated the exit. The return-on-investment had just gone negative. The logical Three move: cut losses, optimize elsewhere.
 
-Leila grabbed his chin, tilted his head up to meet her eyes, and said: **"I'd sleep with you under a bridge if it came to that."**
+In his 2026 reading of $100M Offers, Alex remembers Leila telling him she would sleep under a bridge with him.
 
 That's not transaction. That's integration.
 
@@ -298,7 +297,7 @@ Leila's daily routine is, by her own admission, "insanely boring." She wakes at 
 
 No journaling. No ice baths. No red light therapy. No elaborate morning ritual.
 
-_"If you want to get s\*\*t done... There are no shortcuts/hacks. You just have to do the work,"_ she [posted on X](https://x.com/LeilaHormozi/status/1598693507954196480).
+In the last post of her December 2022 routine thread on X, Leila wrote, “You just have to do the work.”
 
 This anti-ritual IS the ritual. Where other influencers perform wellness, Leila performs pure output. The routine tells you exactly what a Three values: doing, not being.
 
@@ -306,7 +305,7 @@ This anti-ritual IS the ritual. Where other influencers perform wellness, Leila 
 
 The same engineering instinct shows up in the body. In a blog post titled ["How My Makeup Routine Has Changed Since Plastic Surgery"](https://hormozi.blog/how-my-makeup-routine-has-changed-since-plastic-surgery/), Leila walked through the practical consequences of her own face being different: rhinoplasty changed the focal point, so the dramatic eye makeup she used to wear to pull attention away from her nose no longer worked. The whole approach had to be rebuilt.
 
-Her own framing of the surgery is the line worth sitting with: _"I got plastic surgery because I care what I look like... whether you guys think it's bad that I did this or good that I do. This is divorced from the fact that all I care about is that I'm honest."_
+In a 2024 video, Leila explained that after her surgery the makeup she usually wore looked too dramatic to her.
 
 It's a strangely Type 3 sentence. The honesty isn't a defense of the surgery. It's the deeper currency she's trying to protect. The body is something she can engineer. So is the makeup. So is the morning routine. What she's unwilling to engineer is the story about why. A Three who decides to admit something about image-consciousness — rather than perform that she's "above" it — is a Three refusing to curate the explanation while still curating the face.
 
@@ -318,7 +317,7 @@ After her father's intervention, she didn't just change her habits. She rebuilt 
 
 When a negative emotion hits, she gives herself exactly five minutes to feel it fully. No distraction. No suppression. Just the raw feeling. Then she dismisses the thought as what Hayes would call "a mere sentence" (just words, not truth) and refocuses on value-aligned action.
 
-She described the philosophy on the [Lewis Howes podcast](https://lewishowes.com/business-2/how-ceo-leila-hormozi-went-from-broke-anxious-arrested-6-times-to-100m-net-worth/): _"When a lot of people talk about behavior change, what they're really asking for is belief or thought change... I don't need to eliminate feelings, I just need to change my relationship with them."_
+On Young and Profiting in 2022, Leila distinguished changing a behavior from changing how she related to her feelings.
 
 Five minutes of feeling. Then action. Emotions aren't denied. They're scheduled.
 
@@ -328,7 +327,7 @@ This is the inner architecture of a Three who learned the hard way that feelings
 
 In May 2025, Leila recorded a podcast episode called ["How Shame Is Hindering Your Performance"](https://podbay.fm/p/build-with-leila-hormozi/e/1747213200) (_Build with Leila Hormozi_, Episode 276).
 
-Her thesis: _"Beating yourself up is not only unproductive, it's self-indulgent."_
+On Build with Leila Hormozi in 2025, she argued that dwelling on a mistake keeps the attention on the person who made it.
 
 Listen to what she just did. She reframed shame as a performance problem. Not a feeling to process. A bug in the software. A drag on output.
 
@@ -348,17 +347,17 @@ Most people find Leila by searching "Alex Hormozi's wife."
 
 That framing misses what she actually does.
 
-Alex is the visionary. He creates content, writes books, develops frameworks that millions consume. He's the face, the energy, the spectacle. Leila has said it herself: Alex _"sees the end state."_
+In 2025, on Build with Leila Hormozi, Leila described herself as both a visionary and an operator.
 
 Leila sees all the steps to get there.
 
-She's the operator. The CEO who ran Acquisition.com's day-to-day operations across a portfolio the [company says](https://www.acquisition.com/) does more than $250M in annual revenue. In 2025 the team more than doubled, with 41 hires in the fourth quarter alone, by [her own count](https://leilahormozi.com/p/what-rising-reveals). Years earlier, when a launch underperformed expectations, she didn't spin it. She [laid off half the team](https://hormozi.blog/we-fired-half-our-teamthis-is-why/), publicly explained why, and built an accountability formula she published for anyone to use: _"Expectations + Measurement x Feedback = Accountability."_
+On Build with Leila Hormozi in 2023, she described accountability in terms of expectations, measurement and feedback.
 
 On the [Female Startup Club podcast](https://www.femalestartupclub.com/blogs/podcasts/leila-hormozi-prestige-labs), she described it without flinching: _"I had to lay off like half a team because we hired in anticipation of a launch we're going to do, and that launch didn't go nearly as well as we anticipated."_ Most founders bury that story. Leila teaches from it.
 
 But teaching from it isn't the same as the team feeling taught. In a 2026 [Foundr interview](https://foundr.com/articles/building-a-business/how-leila-hormozi-went-from-six-arrests-to-a-250-million-empire), she told the harder version of a layoff from the Gym Launch years. Inexperienced managers had made the hiring projections: _"We hired 35 people. We only needed five."_ The day before the layoff, her director of HR texted one person, who told the whole team. _"My Glassdoor went from a 4.9 to a 2.2,"_ she said — a public scoreboard moving in the wrong direction for a Type 3 who builds entire systems around the right scoreboard moving. She has named the underlying failure in her own voice: she _"desperately wanted to be liked,"_ swung too far the other way, and had to find a middle she didn't have a map for. _"Whether I'm yelling at my team, or I'm being so nice I don't tell them the truth, the same result occurs."_ It does — for the leader. For the person on the other side of a Three who's trying to engineer her way to the right calibration, the cost is real, and it's not paid by the Three. The accountability formula she published is genuinely useful. It also exists because the hiring ran ahead of what the company could hold, and the team paid for the gap first.
 
-In a [Fortune interview](https://fortune.com/2026/01/12/acquisition-com-ceo-emotional-intelligence-over-technical-skills-success/) in January 2026, she described her hiring philosophy: _"People overvalue technical skills and undervalue social and emotional skills."_ She cited the Ritz-Carlton model: hire for character, train for competence. This from the woman who built her own emotional system from behavioral psychology textbooks. She doesn't just manage teams. She selects for the emotional architecture she had to build herself.
+In January 2026, Fortune quoted an Instagram post in which Leila argued that managers underestimate emotional skills.
 
 She reads people in ways Alex doesn't. When Alex's dishonest business partner first entered the picture, Leila saw the problem immediately, just from meeting him. Alex worked alongside the man for months without noticing. She caught it in one conversation.
 
@@ -368,7 +367,7 @@ A Three voluntarily giving up the CEO title. That's not a small thing for someon
 
 ### Why Rest Feels Like Quitting to Leila Hormozi
 
-_"The price of improving yourself is loneliness,"_ Leila [posted on X](https://x.com/LeilaHormozi/status/1934265945083498953). _"You'll lose more friends to your growth than your failures,"_ she wrote on [Threads](https://www.threads.com/@leilahormozi/post/DPjJyBSD9KE/youll-lose-more-friends-to-your-growth-than-your-failures). She published a blog post called ["No New Friends"](https://hormozi.blog/no-new-friends-my-extreme-views-on-friendship/) and has said _"it's okay to shed old friends. Maybe they were meant for one season of your life and not the next."_
+In 2025 Leila wrote on Threads about friendships that fall away as a person changes. Alex made his own argument about friendship in his 2023 video *No New Friends*.
 
 She has friends — life coach [Brooke Castillo](https://www.thelifecoachschool.com/podcasts/the-life-coach-school-podcast-2/episodes/2148779712) has called Leila "one of my best friends." She says she deliberately surrounds herself with people who are _"more spontaneous and more flexible"_ than she is. But she frames friendship the way she frames everything: through the lens of growth. Friends who match the hustle stick. Friends who don't get audited out.
 
@@ -380,7 +379,7 @@ She had to be her own bridge first.
 
 ## What Leila Hormozi Learned From Burnout and Surgery
 
-In August 2025, Alex's _$100M Money Models_ set the [Guinness World Record](https://www.guinnessworldrecords.com/world-records/78599-fastest-selling-non-fiction-book) for the fastest-selling nonfiction book, a record held in his name: 2,917,443 copies on day one (August 17, 2025), generating roughly $82 million in 24 hours and crossing $106 million over the 3-day launch weekend. They bought a second building. They crossed 100 teammates at Acquisition.com.
+Guinness recognized the book launch for the number of copies sold. That record measures how many books reached buyers.
 
 And then, in January 2026, Leila published a blog post called ["What's Rising Reveals."](https://leilahormozi.com/p/what-rising-reveals)
 
@@ -390,7 +389,7 @@ She called 2025 "personally one of the hardest years I have experienced." She'd 
 
 The body had broken first. The post mentions illness and surgery only in passing; she gave the details in June 2025, on her podcast episode ["Rest, Don't Quit"](https://podcasts.apple.com/jm/podcast/rest-dont-quit-ep-283/id1663834553?i=1000712424134) (_Build with Leila Hormozi_, Ep 285). She got sick, was put on antibiotics, developed infections, and needed multiple surgeries. She recorded the episode 17 days post-surgery, having paused content production and pulled out of the workshops she'd been running a couple of times a month. Concurrently: multiple lawsuits, multiple executives she had to let go and replace.
 
-Her key distinction from that episode: _"Quitting is walking away because you don't want to finish. Resting is stepping back so that you can actually finish."_ A Three who needs to rebrand rest before she can take it.
+On Build with Leila Hormozi in June 2025, she described stepping back so she could finish work that mattered to her.
 
 And then this:
 
@@ -404,7 +403,7 @@ She's learning to sit with it anyway. _"Protecting cognitive bandwidth is no lon
 
 A Three reframing rest as a performance strategy. Even her surrender has a business case.
 
-Remember the uncle. Eight years in an Iranian prison, then an empire, and the aura Leila said you can only have _"if you've really gone through some shit."_ That was the family blueprint: suffering is the raw material, and what you build from it is the proof. Watch what she does with rest and you can see the blueprint still running. The hardest year of her life becomes a podcast episode, a published distinction between resting and quitting, a lesson taught. She isn't just recovering. She's converting the suffering into material, exactly the way the family playbook says to.
+In her 2024 LinkedIn video, Leila says she wants [people](https://www.linkedin.com/posts/leilahormozi_my-uncle-was-put-in-an-iranian-prison-he-activity-7245832185847422976-9ipY) to feel her presence when she walks into a room.
 
 Leila Hormozi is still in the middle of this story. She stepped down as CEO but not from the work. She's learning to rest without calling it quitting. She's still performing composure over chaos, still running the equation that says her life has to be worth the suffering. She hasn't resolved it. She's building inside it: one 5-minute emotion at a time, one 4 AM morning at a time, one system at a time.
 

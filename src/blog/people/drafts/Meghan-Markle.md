@@ -124,11 +124,11 @@ And the currency she chose to earn it with was giving.
 
 ## The 11-Year-Old Who Changed a Commercial
 
-At eleven, Meghan saw a TV ad for Ivory dishwashing liquid. The tagline: "Women all over America are fighting greasy pots and pans."
+In a 2022 episode of Archetypes, the archived Ivory commercial addresses women directly. Meghan remembered objecting to the assumption that washing dishes was their job.
 
 She was bothered. Not by the soap. By the word "women."
 
-So she wrote letters. To Procter & Gamble. To [Hillary Clinton](/personality-analysis/hillary-clinton). To Gloria Allred. To Nick News anchor Linda Ellerbee. She was methodical about it — her father told her to write "to the most powerful people you can find."
+On Archetypes in 2022, Meghan said she wrote to prominent [people](https://storage.googleapis.com/pr-newsroom-wp/1/2022/03/FINAL_-Ambition-x-Archetypes_-Script_8.22.pdf) she thought might help.
 
 Procter & Gamble changed the ad. "Women" became "people."
 
@@ -150,8 +150,8 @@ This fear drives a pattern that looks, from the outside, like generosity. And th
 
 The evidence for Meghan as a Type 2 is not in her accomplishments. It's in what breaks her.
 
-- She didn't frame leaving the Royal Family primarily as a career limit. She told Oprah that "everyone is obsessed with how it looks but not how it feels" ([CBS, 2021](https://www.cbsnews.com/live-updates/oprah-winfrey-interviews-meghan-markle-prince-harry/)). In the Enneagram framework, that emphasis sounds more like [Type 2](/enneagram-corner/enneagram-type-2) than Type 3: care and belonging are foregrounded over blocked achievement.
-- In that same interview, she said that when she sought help for suicidal thoughts during pregnancy, "I was told it wouldn't be good for the institution" ([CBS, 2021](https://www.cbsnews.com/live-updates/oprah-winfrey-interviews-meghan-markle-prince-harry/)). The account centers a request for care and the experience of refusal.
+- Speaking to Oprah Winfrey in 2021, Meghan recalled asking whether anyone understood how lonely she felt.
+- In the same interview, she said she asked the institution for help during her pregnancy and was told she could not obtain it that way.
 - Her first solo royal project was _Together: Our Community Cookbook_. She had visited the Hubb Community Kitchen, asked "why isn't this open seven days a week?", and helped turn that need into a fundraising project ([Food52, 2018](https://food52.com/story/23214-meghan-markle-together-cookbook-grenfell-tower-fire)).
 
 The counter-argument is Type 3 — The Achiever. The case is reasonable: the acting career, the polished image, the media savvy, the upward trajectory from briefcase model to duchess to media mogul.
@@ -198,7 +198,7 @@ She was a **UN Women's Advocate** by 2015, delivering a speech on gender equalit
 
 This wasn't celebrity cause-adoption. This was identity.
 
-"I'm consistently asked how I keep a foot in two contrasting worlds," she said — "one in the entertainment industry, predicated on wealth and indulgence, and the other in humanitarian work. To me, it's less a question of _how can you do this_ and more _how can you not?_"
+Writing on The Tig in 2016, Meghan described working in entertainment and humanitarian causes as compatible obligations.
 
 The phrasing is revealing. She doesn't say "I care about these issues." She says it would be _impossible not to_. For a Type 2, not helping isn't laziness — it's an existential failure. If I'm not giving, who am I?
 
@@ -218,13 +218,13 @@ She completed a full schedule of royal engagements while pregnant. She launched 
 
 And the institution's response, as she experienced it, was: _We don't need you to be warm. We need you to be quiet._
 
-"I'm told that in 2019 I was the most trolled person in the entire world — male or female," she said on the [*Teenager Therapy* podcast in 2020](https://www.theguardian.com/uk-news/2020/oct/11/meghan-im-told-i-was-the-most-trolled-person-in-the-world). "Now, eight months of that, I wasn't even visible. I was on maternity leave or with a baby."
+In her 2020 appearance on *Teenager Therapy*, Meghan said she had been told she was the most trolled person in the world the previous year.
 
 The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eating avocados. A 2021 [Bot Sentinel analysis of 114,000 tweets](https://botsentinel.com/reports/documents/duke-and-duchess-of-sussex/report-10-26-2021.pdf) identified 83 accounts as responsible for about 70 percent of the hateful content it studied and described their activity as coordinated. Meghan said the Palace did not defend her.
 
 Within the Type 2 frame, institutional silence can register not merely as bureaucratic failure but as abandonment: _I gave you everything, and you won't even protect me._ Meghan's public account places that unmet need for protection at the center of the rupture.
 
-"Not only was I not being protected," she told [Oprah in the 2021 CBS interview](https://www.cbsnews.com/live-updates/oprah-winfrey-interviews-meghan-markle-prince-harry/), "but they were willing to lie to protect other members of the family, but they weren't willing to tell the truth to protect me and my husband."
+In her 2021 interview with Oprah Winfrey, Meghan said she thought the family would protect other members while declining to correct false stories about her.
 
 ---
 
@@ -238,9 +238,8 @@ In [Meghan's account to Oprah](https://www.cbsnews.com/live-updates/oprah-winfre
 
 A Type 2's deepest shame is needing help. Their identity can become organized around being the one who helps others. In this reading, the refusal Meghan described turned the act of asking into part of the wound.
 
-She was scared to tell Harry. The line she gave Oprah about why is the one to sit with: "I knew that if I didn't say it, that I would do it. I just didn't want to be alive anymore." The immediate fear in that sentence is the fear of dying. The Type 2 hypothesis is narrower: needing to be carried, after building an identity around carrying others, may have made asking for help harder.
+Meghan told Oprah Winfrey in 2021 that she needed to tell Harry how she was feeling because she feared for her safety.
 
-When she eventually told the world — on [Oprah](/personality-analysis/oprah-winfrey) — Tom Bower called it a strategically deployed grievance, "the calculated centerpiece of a counter-attack on the Windsors." The platform was, undeniably, a platform. The disclosure may have been sincere, strategic, or both. What the interview establishes is what Meghan chose to emphasize; it cannot prove the private motive behind that choice.
 
 ---
 
@@ -248,11 +247,11 @@ When she eventually told the world — on [Oprah](/personality-analysis/oprah-wi
 
 The staff question cannot be waved away as tabloid noise. Former Palace employees used the phrase "Sussex Survivors Club," and *The Times* reported it in 2021. But the rolling departure counts repeated by royal-watch outlets mix Palace, Archewell, production, and personal staff across different periods. They are too unstable to carry the argument. The named complaint is the stronger evidence.
 
-In October 2018, Jason Knauf — then communications secretary to the Cambridges and Sussexes — sent an email to Simon Case, the household's most senior aide. [*The Times* later published it](https://www.thetimes.com/article/meghan-faces-bullying-claim-by-staff-at-kensington-palace-tk2v8mp9c). Knauf wrote that "the Duchess was able to bully two PAs out of the household in the past year" and that her behavior was "totally unacceptable" and was "seeking to undermine" the confidence of a third employee. Meghan's lawyers called the leak a "calculated smear campaign," and she has denied bullying anyone.
+In March 2021, [Vanity Fair](https://www.vanityfair.com/style/2021/03/meghan-markle-palace-bullying-allegations) reported that The Times had obtained an email in which Jason Knauf alleged bullying. Meghan denied the allegation.
 
 Buckingham Palace then commissioned an external review, but its scope matters: it examined the household's **handling** of the allegations, not whether each allegation was true. In 2022 the Palace said the review had led to changes in HR policies and procedures while [declining to publish its findings or identify participants](https://www.theguardian.com/uk-news/2022/jun/30/palace-not-publish-review-bullying-claims-meghan). The sealed result neither exonerates Meghan nor substantiates the allegations for the public.
 
-The honest read of the same period is that two things are documented at once. Former chief of staff Catherine St-Laurent called her time at Archewell "incredibly meaningful." Patrick J. Adams, her *Suits* co-star, described "a powerful woman with a deep sense of morality and a fierce work ethic." Abigail Spencer wrote about "the friend who insists on calling you on your birthday, who handwrites thank-you notes, who will do whatever it takes to make you feel special." And Knauf, who worked with her professionally, raised a direct workplace allegation in writing.
+People who worked with Meghan also described her warmth. Abigail Spencer wrote in a March 2021 Instagram post about handwritten notes and surprise flowers.
 
 The Type 2 frame can offer one hypothesis for how selective warmth and control might coexist: care flows easily toward the person being helped, while staff can become the infrastructure expected to execute that help. But the Enneagram cannot establish what happened inside a workplace, and it cannot turn pressure, humiliation, or bullying — if they occurred — into a personality quirk. Mission intensity is not an exemption from a manager's duty of care.
 
@@ -330,7 +329,7 @@ The fans call her a feminist icon. A barrier-breaker. A woman who exposed a raci
 
 Both miss the simpler truth.
 
-She is a woman who has been asking the same question since she was a biracial girl staring at a census form with no box to check. In her own account, the question followed her into Hollywood, where the industry labeled her "ethnically ambiguous" and she was ["not Black enough for the Black roles" or white enough for the white ones](https://www.cbsnews.com/losangeles/news/who-is-meghan-markle/). It followed her through family ruptures and into Kensington Palace, where she said her request for help was refused.
+In ELLE, Meghan wrote that casting directors treated her as too Black for some roles and insufficiently Black for others.
 
 _Am I loved for who I am?_
 
@@ -342,7 +341,7 @@ In January 2025, she and Harry volunteered during the Los Angeles wildfires. [Wo
 
 The scene captures why the public argument never settles. The labor was real enough for World Central Kitchen to document; the cameras were real too. Public service and image management can coexist. Declaring all of the work pure, or all of it fraudulent, turns analysis into fandom.
 
-Harry said the thing about it without meaning to. In *Harry & Meghan*: "She sacrificed everything she ever knew, the freedom she had, to join me in my world. And then pretty soon after that, I ended up sacrificing everything I knew to join her in hers."
+In the first episode of Harry & Meghan in 2022, Harry described what each of them had given up to enter the other’s world.
 
 Two people who left the institution now live in Montecito with their children. In July 2026, they took those children to Highgrove and sat down with Charles and Camilla. That visit does not resolve the family story. It does remove the right to write the marriage as a private tug-of-war using anonymous-source certainty.
 

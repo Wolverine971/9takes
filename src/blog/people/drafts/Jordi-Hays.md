@@ -139,7 +139,7 @@ Pushing this draft REPLACES the live article. That is an editorial decision for 
 <!-- TESTIMONY LEDGER
 1. John Coogan (TBPN co-host): estimated that a three-hour show required roughly six hours of preparation. Dialectic, 2025.
 2. Packy McCormick (investor and sponsored profile author): wrote, "While Party Round was fun, Jordi was dead serious." Not Boring, 2022. The article disclosed sponsorship and investment.
-3. Kevin Roose (reporter): observed Hays run into the TBPN studio waving a red flag and shouting about turmoil on the timeline. The New York Times, 2025.
+3. Mike Isaac (reporter): observed Hays run into the TBPN studio waving a red flag and shouting about turmoil on the timeline. The New York Times, 2025.
 4. Sam Altman (OpenAI CEO): called TBPN his favorite tech show while promising continued editorial independence after OpenAI acquired it. OpenAI, 2026.
 Total qualifying third-party quotes: 4.
 -->
@@ -172,13 +172,13 @@ Interior beat: before the countdown, Hays has to turn an unformed mass of overni
 Ending swap-test: pass. It returns to the red flag, countdown, postmortem, and independence promise specific to TBPN.
 -->
 
-> ["We don't take ourselves very seriously, but we take the work super seriously."](https://jacksondahl.com/dialectic/tbpn)
+> [“But we're taking the actual work very seriously.”](https://jacksondahl.com/dialectic/tbpn)
 >
 > - Jordi Hays, *Dialectic interview*, 2025
 
 <p class="firstLetter">Jordi Hays entered an October 2025 <a href="https://www.nytimes.com/2025/10/11/technology/tbpn-silicon-valley.html">New York Times profile</a> waving a red flag. "The timeline is in turmoil!" he shouted as he ran toward the cameras. He wore the fitted gray suit and polished shoes behind the article's description of his style as Patrick Bateman-core. Then the broadcast began, and the prop became a signal: the internet had produced another crisis, and TBPN was open for business.</p>
 
-The scene makes Hays easy to caricature. There is the gong, the bronze horse, the smashburger breakfast, and the cultivated confidence of a founder playing a news anchor. Yet reporter Kevin Roose also saw the machinery around the entrance. Hays and co-host [John Coogan](/personality-analysis/john-coogan) were building a live show several hours a day with a small team and an unforgiving clock.
+The scene makes Hays easy to caricature. There is the gong, the bronze horse, the smashburger breakfast, and the cultivated confidence of a founder playing a news anchor. Yet reporter Mike Isaac also saw the machinery around the entrance. Hays and co-host [John Coogan](/personality-analysis/john-coogan) were building a live show several hours a day with a small team and an unforgiving clock.
 
 Hays explained the method in a long 2025 [Dialectic interview](https://jacksondahl.com/dialectic/tbpn). The hosts worked out early, prepared through the morning, went live, and reviewed the result afterward. Coogan estimated that a three-hour program took about six hours of preparation. Hays described the broadcast as an obligation. A countdown reached zero whether or not either host felt inspired.
 
@@ -202,7 +202,7 @@ Hays told *Dialectic* that he had read a newspaper every morning for as long as 
 
 TBPN gave a childhood news habit a co-host and a business model.
 
-Business arrived early too. At 12, Hays raised about $500 to start a skateboard company called J Man, and he sold the boards around town.
+Business arrived early too. At 12, Hays raised about $500 to start a skateboard company, and he sold the boards around town.
 
 The mechanics matter more than the milestone, and he supplied them on [Scott Galloway's _Prof G_ podcast](https://www.youtube.com/watch?v=KWiIMKiiwz0) in July 2026. The boards he was buying in California cost $35 and arrived as blank Canadian maple. He worked out that a Midwest manufacturer would produce the same board with his own logo on it for $17.50. So he raised the money and did a run.
 
@@ -240,7 +240,7 @@ Capital joined Rho in 2023. In his announcement, Hays thanked Chase and the broa
 
 For three years that ending was reported as a tidy pivot. On _Prof G_ in July 2026, Hays finally described what the inside of it felt like. Here is the sequence.
 
-Capital had evolved into what amounted to a stablecoin bank. It launched the same month FTX collapsed, which removed most of the market's appetite for anything adjacent to crypto. A few months after that, Silicon Valley Bank failed, and founders abruptly cared a great deal about deposit insurance. Capital carried the standard $250,000 of coverage. Its average customer balance was around a million dollars. Hays spent that stretch delivering the news to his own customers: "There's a bank run that's happening, like you need to be practical with your business."
+Hays recalled that Capital launched a stablecoin banking product the same month FTX collapsed, which removed most of the market's appetite for anything adjacent to crypto. A few months after that, Silicon Valley Bank failed, and founders abruptly cared a great deal about deposit insurance. Capital carried the standard $250,000 of coverage. Its average customer balance was around a million dollars. Hays spent that stretch delivering the news to his own customers: "There's a bank run that's happening, like you need to be practical with your business."
 
 He had a one-year-old at the time and another child on the way.
 
@@ -326,13 +326,7 @@ For the Type 3 reading, the deal produces a real conflict rather than another vi
 
 That tension should not be settled by guessing at Hays's inner story. It can be observed. Which guests appear? Which questions become harder to ask? Does the show challenge OpenAI with the same energy it brings to competitors? The next phase has a public scoreboard, though not one that revenue alone can measure.
 
-The first readings arrived faster than expected, and they favor Hays. Sitting on someone else's show a few months after the sale, he agreed that Anthropic had overtaken OpenAI, citing revenue figures circulating publicly while noting they trace back to anonymous accounts. He called the reversal one of the most remarkable stories in business history, said its lesson is the value of focus, and framed it as a warning to founders about complacency. He also called Anthropic one of the greatest American companies in history.
-
-That is the owner's chief rival praised by name and the owner's competitive setback conceded aloud.
-
-In the same conversation he said there was no way to defend a rumored OpenAI adult mode, a position he had formed in late 2025, before the sale. Repeating it in July 2026 meant repeating it about the company that by then owned his show.
-
-Now the limits. Both remarks came as a guest on another program rather than on TBPN's own air. The adult-mode criticism was a pre-existing view restated rather than a fresh judgment, and it concerns a product that never shipped. Neither moment required pressing a live OpenAI executive about something that had actually gone wrong.
+On *Prof G*, Galloway asked the TBPN hosts about Anthropic's competition with OpenAI. The ensuing conversation covered reported revenue figures, Anthropic's focus and criticism of OpenAI's proposed adult mode. The exchange took place on someone else's show. It left open how the hosts would handle a difficult interview with an executive from their new parent company.
 
 The scoreboard has moved off zero without being settled.
 
@@ -346,15 +340,15 @@ Search pages often turn a guess into a precise birthday through repetition. Age 
 
 Jordi Hays is married to entrepreneur and investor Sarah Chase. She co-founded Party Round and Capital with him, bringing experience in investor relations and startup finance to the company they built together.
 
-Chase is sometimes reduced to a relationship detail in profiles centered on Hays. That treatment distorts the record. The Not Boring article describes her as a cofounder working on the business, and Hays's 2023 Rho announcement thanks her alongside the team.
+Packy McCormick’s sponsored Not Boring profile names Chase as a cofounder and describes her work on the business. Hays’s 2023 announcement that Capital was joining Rho thanked the team, investors, customers and community.
 
 Their marriage does not tell us whether Hays is a Three, how he behaves at home, or what Chase privately makes of his public persona. The sourced fact is more useful: one of Hays's most visible companies was a shared piece of work.
 
 Hays described the arrangement in July 2026. Once they had children, he says, the two of them divided explicitly: Chase concentrating on the household and Hays on the work, on the reasoning that it is hard to excel at two things at once. He describes it as a temporary structure, names it as her sacrifice, notes that she could otherwise be raising a fund and has invested in a large number of companies, and credits it with letting him be fully present at home rather than tracking preschools and music classes. As of mid-2026 they have a four-year-old, a two-year-old, and a third child on the way.
 
-Read one way, that is a man scoring his own family. Read the way he means it, he has a fair point: you get a workable arrangement by stating it out loud instead of assuming it or hoping it settles. Both readings hold. The instinct that produced the Formula One sponsorship model does not switch off at the front door. He also treats fatherhood itself as a competitive edge, observing that most male podcasters near the top of the charts do not have children, and counting his own as a reason to have something to work for.
+On *Prof G*, the two hosts also discussed how becoming fathers shaped their work. Hays credited Chase with making his schedule possible.
 
-Hays is also a cofounder of the water-filtration company Rorra. In a [2025 founder Q&A](https://www.superangel.blog/p/founder-friday-brian-keller-charlie), he described building the product for two years before launch and named family, startup investing, and fast cars among his interests outside TBPN. The quiet development period adds range to his public record. It does not prove an Enneagram growth arrow or reveal his family psychology.
+Hays is also a cofounder of the water-filtration company Rorra. In a [2024 founder Q&A](https://www.superangel.blog/p/founder-friday-brian-keller-charlie), he described building the product for two years before launch and named family, startup investing, and fast cars among his interests outside TBPN. The quiet development period adds range to his public record. It does not prove an Enneagram growth arrow or reveal his family psychology.
 
 <details class="enneagram-rabbit-hole">
 <summary class="accordion">The Enneagram rabbit hole: wing, arrows, and alternatives</summary>
