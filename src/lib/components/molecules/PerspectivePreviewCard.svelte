@@ -12,7 +12,10 @@
 	let { typeNumber, text, source, delay = 0 }: Props = $props();
 
 	let archetype = $derived(ENNEAGRAM_TYPE_COLORS[typeNumber]?.name ?? 'Enneagram perspective');
-	let sourceLabel = $derived(source === 'human' ? 'Community answer' : 'AI perspective');
+	// An AI card is a textbook version of the type, not a person: say so in the
+	// name itself ("Generic Type 4"), not only in the quiet label on the right.
+	let badge = $derived(source === 'human' ? `Type ${typeNumber}` : `Generic Type ${typeNumber}`);
+	let sourceLabel = $derived(source === 'human' ? 'Community answer' : 'AI example');
 </script>
 
 <!-- Same grammar as a take in the thread: type chip, words, quiet labels, a rule. -->
@@ -20,7 +23,7 @@
 	<span class="take-preview-card__chip" aria-hidden="true">{typeNumber}</span>
 	<div class="take-preview-card__body">
 		<header class="take-preview-card__head">
-			<span class="take-preview-card__badge">Type {typeNumber}</span>
+			<span class="take-preview-card__badge">{badge}</span>
 			<span class="take-preview-card__archetype">{archetype}</span>
 			<span class="take-preview-card__source">{sourceLabel}</span>
 		</header>

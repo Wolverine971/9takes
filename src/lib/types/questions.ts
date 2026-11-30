@@ -168,6 +168,8 @@ export interface QuestionPageData {
 	user: User | null;
 	flags: QuestionFlags;
 	aiComments: AIComment[] | null;
+	/** Types a real person has answered as; null when the server could not tell. */
+	answeredTypes?: number[] | null;
 	links: Link[] | null;
 	links_count: number;
 	flagReasons: FlagReason[];

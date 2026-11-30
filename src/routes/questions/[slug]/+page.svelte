@@ -245,6 +245,7 @@
 		commentsReady: Boolean(data.flags?.userHasAnswered),
 		comment_count: Math.max(data.comment_count || 0, mergedComments.length),
 		aiComments: data.aiComments,
+		answeredTypes: data.answeredTypes ?? null,
 		links: data.links,
 		links_count: data.links_count ?? 0,
 		flags: {

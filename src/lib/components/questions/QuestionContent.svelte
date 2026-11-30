@@ -13,6 +13,7 @@
 	import { setCommentViewObserver } from './commentViewContext';
 	import { getExistingVisitorId } from '$lib/analytics/visitorIdentity';
 	import AIComments from '$lib/components/molecules/AIComments.svelte';
+	import { missingTypeExamples } from './missingTypeExamples';
 	import AnswerGist from './AnswerGist.svelte';
 	import SealedTakes from './SealedTakes.svelte';
 	import type { SealedTakes as SealedTakesData } from './sealedTakes';
@@ -20,12 +21,7 @@
 	import ReplyNotificationReturn from './ReplyNotificationReturn.svelte';
 	import ReplyFocusThread from './ReplyFocusThread.svelte';
 	import type { ReplyFocusThread as ReplyFocusThreadData } from './newReplyTreatment';
-	import type {
-		User,
-		AIComment,
-		Comment as CommentType,
-		QuestionPageData
-	} from '$lib/types/questions';
+	import type { User, Comment as CommentType, QuestionPageData } from '$lib/types/questions';
 	import type { NextStarterLink } from './curatedReveal';
 
 	interface Props {
@@ -110,12 +106,14 @@
 	// A reply-focus thread renders its parent above the community list.
 	let replyFocusParentId = $derived(replyFocus?.parent?.id ?? null);
 	let hiddenFromCommunity = $derived(replyFocusParentId === null ? [] : [replyFocusParentId]);
-	let validAiComments = $derived((data.aiComments ?? []).filter(hasValidAiType));
-
-	function hasValidAiType(comment: AIComment): boolean {
-		const typeNumber = Number(comment.enneagram_type ?? comment.enneagram);
-		return Number.isInteger(typeNumber) && typeNumber >= 1 && typeNumber <= 9;
-	}
+	// Generic AI examples fill in only for the types no person has answered as.
+	let typeExamples = $derived(
+		missingTypeExamples({
+			aiComments: data.aiComments,
+			answeredTypes: data.answeredTypes,
+			loadedTakes: [...(data.ownComments ?? []), ...(data.comments ?? [])]
+		})
+	);
 
 	// Smooth scroll to section when tab is clicked
 	function scrollToSection(sectionId: string) {
@@ -287,18 +285,15 @@
 
 									{@render nextQuestionNudge()}
 
-									{#if validAiComments.length}
+									{#if typeExamples}
 										<details class="ai-perspectives-disclosure">
 											<summary>
-												<span>Compare with nine AI perspectives</span>
-												<small>Optional · generated examples</small>
+												<span>{typeExamples.headline}</span>
+												<small>{typeExamples.label}</small>
 											</summary>
 											<div class="ai-perspectives-disclosure__body">
-												<p>
-													These are prompts for comparison, not community posts. The real discussion
-													above always comes first.
-												</p>
-												<AIComments {data} parentType="question" />
+												<p>{typeExamples.intro}</p>
+												<AIComments examples={typeExamples.examples} />
 											</div>
 										</details>
 									{/if}

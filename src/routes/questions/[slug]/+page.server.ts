@@ -10,7 +10,7 @@ import {
 } from '$lib/server/questionAnswerSummary';
 import { CONTENT_GUARD_CACHE_CONTROL } from '$lib/server/contentAccessGuard';
 import type { AnswerSummary } from '$lib/types/questions';
-import { getSealedTakes } from '$lib/server/questionSealedTakes';
+import { getAnsweredTypes, getSealedTakes } from '$lib/server/questionSealedTakes';
 import type { SealedTakes } from '$lib/components/questions/sealedTakes';
 
 import type { Actions, PageServerLoad, RequestEvent } from './$types';
@@ -208,6 +208,7 @@ export const load: PageServerLoad = async (event) => {
 			nextStarter,
 			replyFocus: null as ReplyFocusThread | null,
 			sealedTakes,
+			answeredTypes: null as number[] | null,
 			answerSummary: lockedGist.answerSummary,
 			answerSummaryAvailable: lockedGist.answerSummaryAvailable
 		};
@@ -221,7 +222,8 @@ export const load: PageServerLoad = async (event) => {
 		flagReasons,
 		{ curation, nextStarter },
 		replyFocus,
-		answerSummaryAvailable
+		answerSummaryAvailable,
+		answeredTypes
 	] = await Promise.all([
 		isDemoTime
 			? getComments(question.id, true, false)
@@ -237,7 +239,10 @@ export const load: PageServerLoad = async (event) => {
 		),
 		// Existence only, for the paywall JSON-LD. The gist text is for
 		// IP-verified Googlebot; a reader who answered gets the takes.
-		isDemoTime ? Promise.resolve(false) : answerSummaryExists(question.id)
+		isDemoTime ? Promise.resolve(false) : answerSummaryExists(question.id),
+		// Which types a person has answered as: the AI examples under the thread
+		// fill in only for the types still missing.
+		isDemoTime ? null : getAnsweredTypes(question.id)
 	]);
 
 	return {
@@ -266,6 +271,7 @@ export const load: PageServerLoad = async (event) => {
 		nextStarter,
 		replyFocus,
 		sealedTakes: null as SealedTakes | null,
+		answeredTypes,
 		pinnedCommentIds: curation.pinnedCommentIds,
 		ownComments: 'ownComments' in comments ? comments.ownComments : [],
 		commentViewsEnabled: !isDemoTime,
