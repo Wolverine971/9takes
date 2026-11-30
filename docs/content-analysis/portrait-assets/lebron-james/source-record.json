@@ -1,0 +1,90 @@
+{
+  "slug": "lebron-james",
+  "name": "LeBron James",
+  "filename": "LeBron-James",
+  "type": null,
+  "status": "exported_awaiting_type",
+  "source": {
+    "page": "https://www.nba.com/player/2544/lebron-james",
+    "imageUrl": "https://cdn.nba.com/headshots/nba/latest/1040x760/2544.png",
+    "photographerOrCredit": "NBA official headshot; photographer not identified",
+    "localOriginal": "output/portrait-sources/2026-10-07-queue-rest/lebron-james.png",
+    "width": 1040,
+    "height": 760,
+    "sha256": "1462f7b731596d3ba879097861023e1148ee942ff6d9bcbc94358390eb82d746",
+    "rights": "No open reuse license or publication permission established. Local editorial review asset; rights clearance remains necessary before publication."
+  },
+  "transformations": {
+    "segmentation": "Original NBA image alpha retained",
+    "clockwiseRotationDegrees": 0,
+    "composition": {
+      "slug": "lebron-james",
+      "name": "LeBron James",
+      "filename": "LeBron-James",
+      "type": null,
+      "file": "lebron-james.png",
+      "nativeAlpha": true,
+      "input": "output/portrait-processed/2026-10-07-queue-rest/lebron-james-cutout.png",
+      "crop": "output/portrait-processed/2026-10-07-queue-rest/lebron-james-crop.png",
+      "bottom": 760,
+      "height": 992,
+      "anchorX": 526.1182200908661,
+      "anchorY": 215.3071138568781,
+      "erode": 3,
+      "brightness": 1,
+      "contrast": 1.04,
+      "rotation": 0,
+      "targetX": 540,
+      "targetY": 490,
+      "sourceLandmarks": "output/portrait-processed/2026-10-07-queue-rest/lebron-james-landmarks.json",
+      "estimatedHairTop": 238.19709084468553,
+      "estimatedBottom": 1230.1510415459516,
+      "master": "output/portrait-processed/2026-10-07-queue-rest/LeBron-James-master.png"
+    },
+    "grayscale": true,
+    "transparentBackground": true,
+    "template": "face-line-template.png",
+    "modifications": "Background removal, crop, resize, grayscale and contrast correction, alpha-edge cleanup, and purple eye-mark overlay."
+  },
+  "master": {
+    "path": "output/portrait-processed/2026-10-07-queue-rest/LeBron-James-master.png",
+    "width": 1080,
+    "height": 1080,
+    "sha256": "9cfa3fd6735e56f2f2caa3f96ac3b3063fae399f609859c3925ecf0048bff04e"
+  },
+  "assets": {
+    "full": {
+      "path": "output/portrait-preflight/2026-10-07-queue/LeBron-James.webp",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 58884,
+      "sha256": "3bdc12714b38239c0bd7b6df065b658092326983db6ac787c0a9cbb97e7fcfd2",
+      "alpha": true
+    },
+    "thumbnail": {
+      "path": "output/portrait-preflight/2026-10-07-queue/s-LeBron-James.webp",
+      "width": 480,
+      "height": 480,
+      "bytes": 13560,
+      "sha256": "f0668a458c3575d912a7f0dbfc83eba93272d91f45c5a911bf1ef2aeb9766008",
+      "alpha": true
+    }
+  },
+  "validation": {
+    "dimensionsAndAlpha": "pass",
+    "unchangedOpaqueTemplatePixels": 22457,
+    "visualReview": "completed",
+    "handsInFinalCrop": false,
+    "glassesInFinalCrop": false
+  },
+  "qualityNote": "1040 × 760 official transparent headshot. Existing alpha retained; enlarged slightly for eye-mark coverage.",
+  "installedPaths": [],
+  "repositoryOnly": true,
+  "productionInstalled": false,
+  "reason": "No corresponding profile draft or assigned Enneagram type exists yet; preserved outside production.",
+  "repositoryPaths": [
+    "docs/content-analysis/portrait-assets/lebron-james/lebron-james.webp",
+    "docs/content-analysis/portrait-assets/lebron-james/s-lebron-james.webp"
+  ],
+  "addedToLocalMain": "2026-11-30"
+}

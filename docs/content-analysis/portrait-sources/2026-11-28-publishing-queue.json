@@ -1,6 +1,6 @@
 {
   "date": "2026-11-28",
-  "status": "seven_approved_profiles_installed",
+  "status": "all_18_profiles_installed_locally",
   "published": false,
   "installedInStaticTypes": true,
   "counts": {
@@ -1165,7 +1165,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/9s/salome-andrea.webp",
+        "static/types/9s/s-salome-andrea.webp"
+      ],
+      "installedFilename": "salome-andrea",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 9,
+          "slug": "salome-andrea",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/9s/salome-andrea.webp",
+            "bytes": 32122,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/9s/s-salome-andrea.webp",
+            "bytes": 10832,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=9&portraitSlug=salome-andrea#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     },
     {
       "slug": "aspyn-ovard",
@@ -1264,7 +1300,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/8s/aspyn-ovard.webp",
+        "static/types/8s/s-aspyn-ovard.webp"
+      ],
+      "installedFilename": "aspyn-ovard",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 8,
+          "slug": "aspyn-ovard",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/8s/aspyn-ovard.webp",
+            "bytes": 39234,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/8s/s-aspyn-ovard.webp",
+            "bytes": 12410,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=8&portraitSlug=aspyn-ovard#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     },
     {
       "slug": "larry-ellison",
@@ -1365,7 +1437,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/8s/larry-ellison.webp",
+        "static/types/8s/s-larry-ellison.webp"
+      ],
+      "installedFilename": "larry-ellison",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 8,
+          "slug": "larry-ellison",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/8s/larry-ellison.webp",
+            "bytes": 55440,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/8s/s-larry-ellison.webp",
+            "bytes": 16968,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=8&portraitSlug=larry-ellison#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     },
     {
       "slug": "josie-totah",
@@ -1466,7 +1574,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/7s/josie-totah.webp",
+        "static/types/7s/s-josie-totah.webp"
+      ],
+      "installedFilename": "josie-totah",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 7,
+          "slug": "josie-totah",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/7s/josie-totah.webp",
+            "bytes": 80120,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/7s/s-josie-totah.webp",
+            "bytes": 13624,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=josie-totah#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     },
     {
       "slug": "qtcinderella",
@@ -1567,7 +1711,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/2s/qtcinderella.webp",
+        "static/types/2s/s-qtcinderella.webp"
+      ],
+      "installedFilename": "qtcinderella",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 2,
+          "slug": "qtcinderella",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/2s/qtcinderella.webp",
+            "bytes": 66106,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/2s/s-qtcinderella.webp",
+            "bytes": 14114,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=2&portraitSlug=qtcinderella#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     },
     {
       "slug": "chris-olah",
@@ -1666,7 +1846,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/4s/chris-olah.webp",
+        "static/types/4s/s-chris-olah.webp"
+      ],
+      "installedFilename": "chris-olah",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 4,
+          "slug": "chris-olah",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/4s/chris-olah.webp",
+            "bytes": 53404,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/4s/s-chris-olah.webp",
+            "bytes": 13578,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=4&portraitSlug=chris-olah#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     },
     {
       "slug": "tom-rhys-harries",
@@ -1773,7 +1989,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/6s/tom-rhys-harries.webp",
+        "static/types/6s/s-tom-rhys-harries.webp"
+      ],
+      "installedFilename": "tom-rhys-harries",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 6,
+          "slug": "tom-rhys-harries",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/6s/tom-rhys-harries.webp",
+            "bytes": 51328,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/6s/s-tom-rhys-harries.webp",
+            "bytes": 11784,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=6&portraitSlug=tom-rhys-harries#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     },
     {
       "slug": "dominic-fike",
@@ -1872,7 +2124,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/7s/dominic-fike.webp",
+        "static/types/7s/s-dominic-fike.webp"
+      ],
+      "installedFilename": "dominic-fike",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 7,
+          "slug": "dominic-fike",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/7s/dominic-fike.webp",
+            "bytes": 59124,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/7s/s-dominic-fike.webp",
+            "bytes": 14378,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=dominic-fike#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     },
     {
       "slug": "kareem-rahma",
@@ -1973,7 +2261,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/7s/kareem-rahma.webp",
+        "static/types/7s/s-kareem-rahma.webp"
+      ],
+      "installedFilename": "kareem-rahma",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 7,
+          "slug": "kareem-rahma",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/7s/kareem-rahma.webp",
+            "bytes": 50978,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/7s/s-kareem-rahma.webp",
+            "bytes": 15246,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=kareem-rahma#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     },
     {
       "slug": "dan-ives",
@@ -2072,7 +2396,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/7s/dan-ives.webp",
+        "static/types/7s/s-dan-ives.webp"
+      ],
+      "installedFilename": "dan-ives",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 7,
+          "slug": "dan-ives",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/7s/dan-ives.webp",
+            "bytes": 61774,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/7s/s-dan-ives.webp",
+            "bytes": 12906,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=7&portraitSlug=dan-ives#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     },
     {
       "slug": "olivia-dean",
@@ -2174,7 +2534,43 @@
         "missing_full_image",
         "missing_thumbnail_image",
         "portrait_publication_rights_pending"
-      ]
+      ],
+      "installedPaths": [
+        "static/types/2s/olivia-dean.webp",
+        "static/types/2s/s-olivia-dean.webp"
+      ],
+      "installedFilename": "olivia-dean",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 2,
+          "slug": "olivia-dean",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/2s/olivia-dean.webp",
+            "bytes": 82682,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/2s/s-olivia-dean.webp",
+            "bytes": 24290,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=2&portraitSlug=olivia-dean#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
+      }
     }
   ],
   "photoVerification": {
@@ -2317,12 +2713,28 @@
       "generatedAlphaUsed": false
     }
   ],
-  "installedProfileCount": 7,
+  "installedProfileCount": 18,
   "installation": {
-    "scope": "Seven approved real-photo profile asset pairs only; eleven earlier portraits remain staged",
+    "scope": "All eighteen portraits installed in the local main branch",
     "approvedByUser": true,
-    "date": "2026-11-28",
+    "date": "2026-11-30",
     "deployed": false,
     "blogPublicationChanged": false
-  }
+  },
+  "installationHistory": [
+    {
+      "scope": "Seven approved real-photo profile asset pairs only; eleven earlier portraits remain staged",
+      "approvedByUser": true,
+      "date": "2026-11-28",
+      "deployed": false,
+      "blogPublicationChanged": false
+    },
+    {
+      "date": "2026-11-30",
+      "approvedByUser": true,
+      "scope": "Installed eleven remaining prepared profiles",
+      "deployed": false,
+      "blogPublicationChanged": false
+    }
+  ]
 }

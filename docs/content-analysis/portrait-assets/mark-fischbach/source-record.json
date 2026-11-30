@@ -1,0 +1,107 @@
+{
+  "slug": "Mark-Fischbach",
+  "filename": "Mark-Fischbach",
+  "name": "Markiplier",
+  "type": 1,
+  "color": "#6366f1",
+  "typeName": "Perfectionist",
+  "draftDate": "2026-10-11",
+  "blog": "src/blog/people/drafts/Mark-Fischbach.md",
+  "reusedEarlierMaster": false,
+  "source": {
+    "page": "https://commons.wikimedia.org/wiki/File:Markiplier_in_Markiplier_Covered_Me_In_His_Glue_at_01_15.png",
+    "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/Markiplier_in_Markiplier_Covered_Me_In_His_Glue_at_01_15.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+    "localOriginal": "output/portrait-sources/2026-11-17-rest/Mark-Fischbach-source",
+    "sha256": "b4727efa2d883801ead3098a8e14331cd106c5cf62d6c866d7c175e9fd6c53cb",
+    "width": 891,
+    "height": 1076,
+    "credit": "Ethan Nestor",
+    "license": "CC BY 3.0",
+    "licenseUrl": "https://creativecommons.org/licenses/by/3.0",
+    "publicationRightsPending": false,
+    "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+  },
+  "segmentation": {
+    "method": "Apple Vision foreground mask applied to original RGB",
+    "sourceRgbPreserved": true,
+    "generatedRgbUsed": false,
+    "generatedAlphaUsed": false,
+    "rotationClockwiseDegrees": -9.36601513608518
+  },
+  "composition": {
+    "input": "output/portrait-processed/2026-11-17-rest/Mark-Fischbach-composition-cutout.png",
+    "height": 1185,
+    "anchorX": 533.7822090089321,
+    "anchorY": 390.9163334851127,
+    "erode": 3,
+    "contrast": 1.04,
+    "brightness": 1,
+    "targetX": 540,
+    "targetY": 490,
+    "offsetX": 0
+  },
+  "master": {
+    "path": "output/portrait-preflight/2026-11-17-rest/masters/Mark-Fischbach.png",
+    "width": 1080,
+    "height": 1080,
+    "sha256": "64a00dc0bdfd26693478d0b2729a7ce5db77a072d6da3b1b9ad13c9372e0a604"
+  },
+  "assets": {
+    "full": {
+      "path": "output/portrait-preflight/2026-11-17-rest/types/1s/Mark-Fischbach.webp",
+      "width": 1080,
+      "height": 1080,
+      "bytes": 38350,
+      "alpha": true,
+      "sha256": "ea0a5c30208429b953370c22aac0523b66bf9903ac7c24646b59dac7823daae2"
+    },
+    "thumbnail": {
+      "path": "output/portrait-preflight/2026-11-17-rest/types/1s/s-Mark-Fischbach.webp",
+      "width": 480,
+      "height": 480,
+      "bytes": 13142,
+      "alpha": true,
+      "sha256": "c5d9fdbfcb8ce183b43711b489aa031888ce924099aa77abe0567d9caa26532c"
+    }
+  },
+  "validation": {
+    "preflight": {
+      "ok": true,
+      "type": 1,
+      "slug": "Mark-Fischbach",
+      "full": {
+        "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/1s/Mark-Fischbach.webp",
+        "bytes": 38350,
+        "format": "webp",
+        "width": 1080,
+        "height": 1080,
+        "hasAlpha": true
+      },
+      "thumbnail": {
+        "path": "/Users/djwayne/9takes/output/portrait-preflight/2026-11-17-rest/types/1s/s-Mark-Fischbach.webp",
+        "bytes": 13142,
+        "format": "webp",
+        "width": 480,
+        "height": 480,
+        "hasAlpha": true
+      },
+      "errors": [],
+      "warnings": [],
+      "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=1&portraitSlug=Mark-Fischbach#portrait-preflight"
+    },
+    "opaqueTemplatePixelsPreserved": 22457,
+    "visualReview": "Completed: full master, 480px thumbnail, square profile picture, 4:5 card, light/dark background and desktop/mobile gallery"
+  },
+  "expectedInstallPaths": [
+    "static/types/1s/Mark-Fischbach.webp",
+    "static/types/1s/s-Mark-Fischbach.webp"
+  ],
+  "repositoryOnly": true,
+  "productionInstalled": false,
+  "reason": "Alternate photo for the existing Markiplier identity. The duplicate draft is type 1 while canonical Markiplier is type 7; preserved outside production without changing the canonical portrait.",
+  "repositoryPaths": [
+    "docs/content-analysis/portrait-assets/mark-fischbach/mark-fischbach.webp",
+    "docs/content-analysis/portrait-assets/mark-fischbach/s-mark-fischbach.webp"
+  ],
+  "addedToLocalMain": "2026-11-30"
+}

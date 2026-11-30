@@ -1,8 +1,8 @@
 {
   "date": "2026-11-28",
-  "status": "prepared_for_review",
+  "status": "approved_installed_locally",
   "published": false,
-  "installedInStaticTypes": false,
+  "installedInStaticTypes": true,
   "workflow": {
     "imageGenerationUsed": false,
     "generatedAlphaUsed": false,
@@ -110,6 +110,42 @@
         },
         "opaqueTemplatePixelsPreserved": 22457,
         "reviewedOnLightAndDark": true
+      },
+      "installedPaths": [
+        "static/types/4s/andrew-scott.webp",
+        "static/types/4s/s-andrew-scott.webp"
+      ],
+      "installedFilename": "andrew-scott",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 4,
+          "slug": "andrew-scott",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/4s/andrew-scott.webp",
+            "bytes": 83300,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/4s/s-andrew-scott.webp",
+            "bytes": 21224,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=4&portraitSlug=andrew-scott#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
       }
     },
     {
@@ -205,6 +241,42 @@
         },
         "opaqueTemplatePixelsPreserved": 22457,
         "reviewedOnLightAndDark": true
+      },
+      "installedPaths": [
+        "static/types/9s/caroline-ellison.webp",
+        "static/types/9s/s-caroline-ellison.webp"
+      ],
+      "installedFilename": "caroline-ellison",
+      "installation": {
+        "approvedByUser": true,
+        "approvedDate": "2026-11-30",
+        "matchesApprovedReview": true,
+        "preflight": {
+          "ok": true,
+          "type": 9,
+          "slug": "caroline-ellison",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/9s/caroline-ellison.webp",
+            "bytes": 50936,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/9s/s-caroline-ellison.webp",
+            "bytes": 16550,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=9&portraitSlug=caroline-ellison#portrait-preflight"
+        },
+        "cacheVersion": "20261130-real",
+        "scope": "Local main branch; no publication or deployment"
       }
     }
   ],
@@ -218,5 +290,13 @@
     "templateMoved": false,
     "scaleChanged": false,
     "sourcePhotographsChanged": false
+  },
+  "installedProfileCount": 2,
+  "installation": {
+    "date": "2026-11-30",
+    "approvedByUser": true,
+    "branch": "main",
+    "deployed": false,
+    "blogPublicationChanged": false
   }
 }

@@ -50,17 +50,30 @@ const PERSONALITY_DISPLAY_NAME_OVERRIDES: Record<string, string> = {
 // production so browsers do not reuse a cached missing or stale response.
 const PERSONALITY_IMAGE_CACHE_VERSIONS: Record<string, string> = {
 	'amanda-seyfried': '20261128-real',
+	'andrew-scott': '20261130-real',
+	'aspyn-ovard': '20261130-real',
+	'caroline-ellison': '20261130-real',
+	'chris-olah': '20261130-real',
+	'dan-ives': '20261130-real',
 	'daniela-amodei': '20261128-real',
 	'demis-hassabis': '20260902d',
+	'dominic-fike': '20261130-real',
 	'drew-afualo': '20261128-real',
 	'ella-beatty': '20261028a',
 	'florence-pugh': '20261128-real',
 	'freddie-mercury': '20260902b',
+	'josie-totah': '20261130-real',
+	'kareem-rahma': '20261130-real',
 	'kate-middleton': '20261128-real',
+	'larry-ellison': '20261130-real',
 	'marcus-aurelius': '20260830',
+	'olivia-dean': '20261130-real',
+	qtcinderella: '20261130-real',
 	'quenlin-blackwell': '20261128-real',
+	'salome-andrea': '20261130-real',
 	'stella-lefty': '20261028a',
-	'steve-wozniak': '20261128-real'
+	'steve-wozniak': '20261128-real',
+	'tom-rhys-harries': '20261130-real'
 };
 
 export function normalizePersonalitySlug(slug: string | null | undefined): string {

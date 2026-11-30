@@ -1,0 +1,669 @@
+{
+  "date": "2026-11-30",
+  "branch": "main",
+  "approvedByUser": true,
+  "approval": "Approved Andrew Scott and Caroline Ellison; requested all remaining prepared photos in the main local Git branch.",
+  "status": "installed_locally",
+  "deployed": false,
+  "pushed": false,
+  "blogPublicationChanged": false,
+  "portraits": [
+    {
+      "slug": "andrew-scott",
+      "name": "Andrew Scott",
+      "type": 4,
+      "filename": "andrew-scott",
+      "blog": "src/blog/people/drafts/Andrew-Scott.md",
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Andrew_Scott_at_Berlinale_2025-1.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/10/Andrew_Scott_at_Berlinale_2025-1.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-28-scott-ellison/andrew-scott-original.jpg",
+        "sha256": "a6e7e6f28901b299fd5f0d5470353b97e8a0418d4bf824edad65337de5f123c7",
+        "width": 2932,
+        "height": 3148,
+        "credit": "Elena Ternovaja",
+        "license": "CC BY-SA 3.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+        "publicationRightsPending": false,
+        "photographicEvidence": "Photographer-uploaded 18 February 2025 Berlinale event photograph, with source attribution and camera metadata on Wikimedia Commons.",
+        "modifications": "Background removed with non-generative Apple Vision alpha mask. Original RGB preserved before eye leveling, crop, grayscale, tonal adjustment, resizing, edge refinement, and unchanged purple template overlay."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28-scott-ellison/types/4s/andrew-scott.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "19dac4940bf51dd52ce11e857824e14b281ac343ba893a798dae5c1cd3a03b28",
+          "bytes": 83300
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28-scott-ellison/types/4s/s-andrew-scott.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "25b42b50024d54f73ab83b6b0fa59708065eed98bd808ff6f2550c71e800f3bc",
+          "bytes": 21224
+        }
+      },
+      "installedPaths": [
+        "static/types/4s/andrew-scott.webp",
+        "static/types/4s/s-andrew-scott.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/4s/andrew-scott.avif",
+      "sha256": {
+        "full": "19dac4940bf51dd52ce11e857824e14b281ac343ba893a798dae5c1cd3a03b28",
+        "thumbnail": "25b42b50024d54f73ab83b6b0fa59708065eed98bd808ff6f2550c71e800f3bc"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "caroline-ellison",
+      "name": "Caroline Ellison",
+      "type": 9,
+      "filename": "caroline-ellison",
+      "blog": "src/blog/people/drafts/Caroline-Ellison.md",
+      "source": {
+        "page": "https://www.seudinheiro.com/2022/criptomoedas/ex-ceo-da-alameda-admite-fraude-e-diz-que-ela-e-sbf-sabiam-sobre-o-uso-de-recursos-de-clientes-da-ftx-em-operacoes-arriscadas-julw/",
+        "imageUrl": "https://www.seudinheiro.com/uploads/2022/12/caroline-ellison-alameda-research.jpeg",
+        "localOriginal": "output/portrait-sources/2026-11-28-scott-ellison/caroline-ellison-original.jpeg",
+        "sha256": "e2410028972a7d20a5a3bdba51bab8742f525be1bb867d8ebac56ec444450e9f",
+        "width": 891,
+        "height": 665,
+        "credit": "Photographer unidentified; republished by Seu Dinheiro, credited there as Reprodução/YouTube",
+        "license": "Publication permission unverified",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "photographicEvidence": "Published and identified as Caroline Ellison in the 26 December 2022 Seu Dinheiro article; same employee headshot is described in Fortune’s 2023 profile. No generative editing used in this preparation.",
+        "modifications": "Background removed with non-generative Apple Vision alpha mask. Original RGB preserved before eye leveling, crop, grayscale, tonal adjustment, resizing, edge refinement, and unchanged purple template overlay."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28-scott-ellison/types/9s/caroline-ellison.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "4186c4d4cf2cd0211c31135efe737e50091d0e4291440ce8c4359f952ed47236",
+          "bytes": 50936
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28-scott-ellison/types/9s/s-caroline-ellison.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "66943441201e5d636d67d8b4020695ed670cc5068b1fd0e1d72765aa99650184",
+          "bytes": 16550
+        }
+      },
+      "installedPaths": [
+        "static/types/9s/caroline-ellison.webp",
+        "static/types/9s/s-caroline-ellison.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/9s/caroline-ellison.avif",
+      "sha256": {
+        "full": "4186c4d4cf2cd0211c31135efe737e50091d0e4291440ce8c4359f952ed47236",
+        "thumbnail": "66943441201e5d636d67d8b4020695ed670cc5068b1fd0e1d72765aa99650184"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "salome-andrea",
+      "name": "Salomé Andrea",
+      "type": 9,
+      "filename": "salome-andrea",
+      "blog": "src/blog/people/drafts/salome-andrea.md",
+      "source": {
+        "page": "https://openthreadnews.com/influencers/salome-andrea/",
+        "imageUrl": "https://openthreadnews.com/wp-content/uploads/2026/11/salome-andrea-get-real-house-portrait-otn.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/salome-event-source",
+        "sha256": "8c8b509daf466a7e05b14224a5edf42e8c20806c94d82c724b73591c906cfb98",
+        "width": 500,
+        "height": 500,
+        "credit": "Hulu Get Real House event portrait via OpenThread News; photographer unconfirmed",
+        "license": "Event photo; publication rights not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/9s/salome-andrea.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 32122,
+          "alpha": true,
+          "sha256": "bca7f242f5ccadac6cdd84f12470b9018c08d2d634e3a38c75ab68390226429a"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/9s/s-salome-andrea.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 10832,
+          "alpha": true,
+          "sha256": "84027d3fe79698d6912d1d9c1c8c7c12e38cac5063fdd89a4e3741054aefdbcb"
+        }
+      },
+      "installedPaths": [
+        "static/types/9s/salome-andrea.webp",
+        "static/types/9s/s-salome-andrea.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/9s/salome-andrea.avif",
+      "sha256": {
+        "full": "bca7f242f5ccadac6cdd84f12470b9018c08d2d634e3a38c75ab68390226429a",
+        "thumbnail": "84027d3fe79698d6912d1d9c1c8c7c12e38cac5063fdd89a4e3741054aefdbcb"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "aspyn-ovard",
+      "name": "Aspyn Ovard",
+      "type": 8,
+      "filename": "aspyn-ovard",
+      "blog": "src/blog/people/drafts/aspyn-ovard.md",
+      "source": {
+        "page": "https://www.promiflash.de/thema/aspyn-ovard/",
+        "imageUrl": "https://content4.promiflash.de/article-images/square1024/aspyn-ovard-laechelt.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/aspyn-event-source",
+        "sha256": "0de4d76a06954da9ccb91a22719c83d406209466c50fcad66b610731836c9ae8",
+        "width": 1024,
+        "height": 1024,
+        "credit": "Getty Images, via Promiflash; individual photographer not confirmed",
+        "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/8s/aspyn-ovard.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 39234,
+          "alpha": true,
+          "sha256": "2d9320502741312411ed97998f78eb0c9682252463d25b89d54dc0de732efa15"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/8s/s-aspyn-ovard.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 12410,
+          "alpha": true,
+          "sha256": "79c0543f45099e6b4eb9f843a2b7636f01aebb424893fc0f09d339126273e0a2"
+        }
+      },
+      "installedPaths": [
+        "static/types/8s/aspyn-ovard.webp",
+        "static/types/8s/s-aspyn-ovard.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/8s/aspyn-ovard.avif",
+      "sha256": {
+        "full": "2d9320502741312411ed97998f78eb0c9682252463d25b89d54dc0de732efa15",
+        "thumbnail": "79c0543f45099e6b4eb9f843a2b7636f01aebb424893fc0f09d339126273e0a2"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "larry-ellison",
+      "name": "Larry Ellison",
+      "type": 8,
+      "filename": "larry-ellison",
+      "blog": "src/blog/people/drafts/larry-ellison.md",
+      "source": {
+        "page": "https://www.oracle.com/corporate/executives/larry-ellison/",
+        "imageUrl": "https://www.oracle.com/a/ocom/img/cimg1x1sm-larry-ellison.webp",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/larry-official-source",
+        "sha256": "0126a354f9f8483b3028f069e39250e2a234190898b09e60f459d3b30ad96cf9",
+        "width": 608,
+        "height": 608,
+        "credit": "Oracle official executive portrait; individual photographer not identified",
+        "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/8s/larry-ellison.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 55440,
+          "alpha": true,
+          "sha256": "45eba651e22bb4eb8b3587cc0f98bff67e09831f1a7d0246da7538fc5d6e35e1"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/8s/s-larry-ellison.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 16968,
+          "alpha": true,
+          "sha256": "f3db943be49f5669ffd05e3c543db061adfb13fdb3bf42f7af0c00d317d1c6c0"
+        }
+      },
+      "installedPaths": [
+        "static/types/8s/larry-ellison.webp",
+        "static/types/8s/s-larry-ellison.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/8s/larry-ellison.avif",
+      "sha256": {
+        "full": "45eba651e22bb4eb8b3587cc0f98bff67e09831f1a7d0246da7538fc5d6e35e1",
+        "thumbnail": "f3db943be49f5669ffd05e3c543db061adfb13fdb3bf42f7af0c00d317d1c6c0"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "josie-totah",
+      "name": "Josie Totah",
+      "type": 7,
+      "filename": "josie-totah",
+      "blog": "src/blog/people/drafts/josie-totah.md",
+      "source": {
+        "page": "https://www.imdb.com/name/nm4796309/mediaviewer/rm644016128/",
+        "imageUrl": "https://m.media-amazon.com/images/M/MV5BZDY4MGJjMWItZDQ0My00NjZmLThiZWUtZmY5ZDk3Mjg3YzBkXkEyXkFqcGc%40._V1_.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/josie-totah-source",
+        "sha256": "6a6f566b2f53add8f6daf4784bf99865efc09db576f5015b125accac48973614",
+        "width": 2451,
+        "height": 2854,
+        "credit": "IMDb promotional headshot; photographer not identified",
+        "license": "Promotional portrait; publication rights not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/josie-totah.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 80120,
+          "alpha": true,
+          "sha256": "dc99b4c97ce5a31ad8ef0da1feb7085029f4cca03194c51d7a4d73afd3300e94"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/s-josie-totah.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 13624,
+          "alpha": true,
+          "sha256": "eb496a0ec56d50d918eb2ca39977f7e35218821b7561026b72f5df057c38799e"
+        }
+      },
+      "installedPaths": [
+        "static/types/7s/josie-totah.webp",
+        "static/types/7s/s-josie-totah.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/7s/josie-totah.avif",
+      "sha256": {
+        "full": "dc99b4c97ce5a31ad8ef0da1feb7085029f4cca03194c51d7a4d73afd3300e94",
+        "thumbnail": "eb496a0ec56d50d918eb2ca39977f7e35218821b7561026b72f5df057c38799e"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "qtcinderella",
+      "name": "QTCinderella",
+      "type": 2,
+      "filename": "qtcinderella",
+      "blog": "src/blog/people/drafts/qtcinderella.md",
+      "source": {
+        "page": "https://www.gq.com/story/qtcinderella-streamer-awards-profile",
+        "imageUrl": "https://media.gq.com/photos/6941be1a180decc51b3eefdd/master/w_1500/site%20social-GQ-QTCinderella-Twitch-Streamer-Claire-Farin-December-2025.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/qt-gq-source",
+        "sha256": "9231be3667138c8c5f8db47e69b3b3f87a21a0f9a01b68ea309ae7f89d2b1342",
+        "width": 1500,
+        "height": 995,
+        "credit": "Claire Farin at Actual Objects / GQ",
+        "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/2s/qtcinderella.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 66106,
+          "alpha": true,
+          "sha256": "f33c28aebd0a7619e380cf855dfeaa335188d82cac40747dc65193672dbdbfb7"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/2s/s-qtcinderella.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 14114,
+          "alpha": true,
+          "sha256": "b1c52f96ef3c118e639eac36ebfc29777a79fc3b381a8e5af74687342f9edc94"
+        }
+      },
+      "installedPaths": [
+        "static/types/2s/qtcinderella.webp",
+        "static/types/2s/s-qtcinderella.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/2s/qtcinderella.avif",
+      "sha256": {
+        "full": "f33c28aebd0a7619e380cf855dfeaa335188d82cac40747dc65193672dbdbfb7",
+        "thumbnail": "b1c52f96ef3c118e639eac36ebfc29777a79fc3b381a8e5af74687342f9edc94"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "chris-olah",
+      "name": "Chris Olah",
+      "type": 4,
+      "filename": "chris-olah",
+      "blog": "src/blog/people/drafts/chris-olah.md",
+      "source": {
+        "page": "https://www.anthropic.com/company/leadership",
+        "imageUrl": "https://assets.claude.com/fcc30d635acba82820bde8e6c8153c360a99bc26.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/chris-olah-source",
+        "sha256": "6b5ba6d6b4f9e8a801ec58bfc0bb8ae6862c7bb18837ed332f4851e6839021f5",
+        "width": 640,
+        "height": 800,
+        "credit": "Anthropic official leadership portrait; photographer not identified",
+        "license": "Official portrait; publication rights not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/4s/chris-olah.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 53404,
+          "alpha": true,
+          "sha256": "b7925731d2ade3cce54a6095c863193bf6b6577e22324d4351a7ac93f03cbe73"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/4s/s-chris-olah.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 13578,
+          "alpha": true,
+          "sha256": "455b9bf693914bf9461a8157c41ddd82b9ff0107929ea7338467540de2dc4ad3"
+        }
+      },
+      "installedPaths": [
+        "static/types/4s/chris-olah.webp",
+        "static/types/4s/s-chris-olah.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/4s/chris-olah.avif",
+      "sha256": {
+        "full": "b7925731d2ade3cce54a6095c863193bf6b6577e22324d4351a7ac93f03cbe73",
+        "thumbnail": "455b9bf693914bf9461a8157c41ddd82b9ff0107929ea7338467540de2dc4ad3"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "tom-rhys-harries",
+      "name": "Tom Rhys Harries",
+      "type": 6,
+      "filename": "tom-rhys-harries",
+      "blog": "src/blog/people/drafts/tom-rhys-harries.md",
+      "source": {
+        "page": "https://24smi.org/celebrity/378260-tom-ris-kharris.html",
+        "imageUrl": "https://24smi.org/public/media/celebrity/2024/12/04/11bhpawbikei-tom-ris-kharris.jpg",
+        "localOriginal": "output/portrait-sources/2026-10-07-queue-rest/tom-rhys-harries-front.jpg",
+        "sha256": "96997f6ea54930519d1f0d7bd04b341e1cc65099b9c1b4f25348af339ec538be",
+        "width": 1080,
+        "height": 1042,
+        "credit": "24SMI distribution; photographer not identified",
+        "license": "No open reuse license or publication permission established. Local editorial review asset; rights clearance remains necessary before publication.",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/6s/tom-rhys-harries.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 51328,
+          "alpha": true,
+          "sha256": "b10214f6c90495fb361278393357bd26c58bb7ae5bc96cb50118b5bd569f19cb"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/6s/s-tom-rhys-harries.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 11784,
+          "alpha": true,
+          "sha256": "2b1055f36de9ae8d1132b6c32da39c9e3b0bf69ba2974050e84f52f267cd317a"
+        }
+      },
+      "installedPaths": [
+        "static/types/6s/tom-rhys-harries.webp",
+        "static/types/6s/s-tom-rhys-harries.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/6s/tom-rhys-harries.avif",
+      "sha256": {
+        "full": "b10214f6c90495fb361278393357bd26c58bb7ae5bc96cb50118b5bd569f19cb",
+        "thumbnail": "2b1055f36de9ae8d1132b6c32da39c9e3b0bf69ba2974050e84f52f267cd317a"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "dominic-fike",
+      "name": "Dominic Fike",
+      "type": 7,
+      "filename": "dominic-fike",
+      "blog": "src/blog/people/drafts/dominic-fike.md",
+      "source": {
+        "page": "https://capitalfm.africa/dominic-fike-returns-with-new-single-white-keys/",
+        "imageUrl": "https://www.capitalfm.co.ke/lifestyle/files/2026/02/Press-Photo_creditLucasCreighton2-scaled.jpg",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/dominic-press-source",
+        "sha256": "95f2f9c5f3a4a2c49e1ebf5e1d022b47d4f454dedd19d49ec283d32d906604ae",
+        "width": 2048,
+        "height": 2560,
+        "credit": "Lucas Creighton / Columbia Records press photograph, via Capital FM",
+        "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/dominic-fike.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 59124,
+          "alpha": true,
+          "sha256": "a2fb8c10a04cec997d96d840b4cdd5df364e943d03a94b20d5f8857c2d8cdeb4"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/s-dominic-fike.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 14378,
+          "alpha": true,
+          "sha256": "0863207c3ebe9af040c1ac29d454c25c44e365ec446705d875391857b6a2572f"
+        }
+      },
+      "installedPaths": [
+        "static/types/7s/dominic-fike.webp",
+        "static/types/7s/s-dominic-fike.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/7s/dominic-fike.avif",
+      "sha256": {
+        "full": "a2fb8c10a04cec997d96d840b4cdd5df364e943d03a94b20d5f8857c2d8cdeb4",
+        "thumbnail": "0863207c3ebe9af040c1ac29d454c25c44e365ec446705d875391857b6a2572f"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "kareem-rahma",
+      "name": "Kareem Rahma",
+      "type": 7,
+      "filename": "kareem-rahma",
+      "blog": "src/blog/people/drafts/kareem-rahma.md",
+      "source": {
+        "page": "https://time.com/collections/time100-creators-2025/7299143/kareem-rahma/",
+        "imageUrl": "https://gcp-na-images.contentstack.com/v3/assets/bltea6093859af6183b/blt391e8eeca3d28c21/6998c81ba97fc0396aa7481e/TIME100-Creators-2025-Kareem-Rahma-073.jpg?branch=production",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/kareem-time-source",
+        "sha256": "3da64256460c09c8a9f35d67d01d72af5291bb41fbe824a64c7d7be22daf0d26",
+        "width": 1080,
+        "height": 1350,
+        "credit": "Jason Mendez — Amazon MGM Studios/Getty Images, via TIME",
+        "license": "Editorial photo; publication rights not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/kareem-rahma.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 50978,
+          "alpha": true,
+          "sha256": "d0160840f96e595f76b0b647f27dfdfd41e58458756c47c56ebb3ebfae9d915e"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/s-kareem-rahma.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 15246,
+          "alpha": true,
+          "sha256": "7fda3ec832f62fa28045b8ffa9dccb48a4d4c753f44faf7467c9249887bf900a"
+        }
+      },
+      "installedPaths": [
+        "static/types/7s/kareem-rahma.webp",
+        "static/types/7s/s-kareem-rahma.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/7s/kareem-rahma.avif",
+      "sha256": {
+        "full": "d0160840f96e595f76b0b647f27dfdfd41e58458756c47c56ebb3ebfae9d915e",
+        "thumbnail": "7fda3ec832f62fa28045b8ffa9dccb48a4d4c753f44faf7467c9249887bf900a"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "dan-ives",
+      "name": "Dan Ives",
+      "type": 7,
+      "filename": "dan-ives",
+      "blog": "src/blog/people/drafts/dan-ives.md",
+      "source": {
+        "page": "https://globaleconomicsummit.ie/speakers/daniel-ives/",
+        "imageUrl": "https://globaleconomicsummit.ie/wp-content/uploads/2023/11/Daniel-Ives-Managing-Director-Equity-Research-at-Wedbush-Securities-768x1024.jpeg",
+        "localOriginal": "output/portrait-sources/2026-10-07-queue/dan-ives-source.jpeg",
+        "sha256": "c0b1b3ef50fae20a06c3b6be96ad27a4925f4d86684784dc8b32f8658b5f9290",
+        "width": 768,
+        "height": 1024,
+        "credit": "Photographer not identified; Global Economic Summit speaker portrait",
+        "license": "No open reuse license or publication permission established. Retained for review; rights clearance remains necessary before publication.",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/dan-ives.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 61774,
+          "alpha": true,
+          "sha256": "db5c44eb15279e74c44ec8b140115d99258daebf3fe640168a546fa528778126"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/7s/s-dan-ives.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 12906,
+          "alpha": true,
+          "sha256": "29833272cef35bb02aec463041c2da6f130737d842701caf9abb23169052adf6"
+        }
+      },
+      "installedPaths": [
+        "static/types/7s/dan-ives.webp",
+        "static/types/7s/s-dan-ives.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/7s/dan-ives.avif",
+      "sha256": {
+        "full": "db5c44eb15279e74c44ec8b140115d99258daebf3fe640168a546fa528778126",
+        "thumbnail": "29833272cef35bb02aec463041c2da6f130737d842701caf9abb23169052adf6"
+      },
+      "preflightPassed": true
+    },
+    {
+      "slug": "olivia-dean",
+      "name": "Olivia Dean",
+      "type": 2,
+      "filename": "olivia-dean",
+      "blog": "src/blog/people/drafts/olivia-dean.md",
+      "source": {
+        "page": "https://www.teenvogue.com/story/freckles-are-the-cutest-beauty-trend-at-the-grammys-2026-see-photos",
+        "imageUrl": "https://assets.teenvogue.com/photos/698012bbb39902f666840a7d/master/w_1600%2Cc_limit/2258913770",
+        "localOriginal": "output/portrait-sources/2026-11-17-rest/olivia-grammy-source",
+        "sha256": "a626d9ff45bc120bc0d731d8cc787f29202467bd80b26c9b1f2ea7c508a0e590",
+        "width": 1600,
+        "height": 1067,
+        "credit": "Gilbert Flores / Getty Images, via Teen Vogue",
+        "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding."
+      },
+      "preparedAssets": {
+        "full": {
+          "path": "output/portrait-preflight/2026-11-28/types/2s/olivia-dean.webp",
+          "width": 1080,
+          "height": 1080,
+          "bytes": 82682,
+          "alpha": true,
+          "sha256": "5f217c17240c10767902ce88aee95a9cc4800e46b704cf9d1fa37f341906aeb1"
+        },
+        "thumbnail": {
+          "path": "output/portrait-preflight/2026-11-28/types/2s/s-olivia-dean.webp",
+          "width": 480,
+          "height": 480,
+          "bytes": 24290,
+          "alpha": true,
+          "sha256": "40ab7c88ec22e3efde23bfdfbe107576585590191ca31b5a63de19866c52a9a8"
+        }
+      },
+      "installedPaths": [
+        "static/types/2s/olivia-dean.webp",
+        "static/types/2s/s-olivia-dean.webp"
+      ],
+      "mobileVariant": "static/variants/types/640/2s/olivia-dean.avif",
+      "sha256": {
+        "full": "5f217c17240c10767902ce88aee95a9cc4800e46b704cf9d1fa37f341906aeb1",
+        "thumbnail": "40ab7c88ec22e3efde23bfdfbe107576585590191ca31b5a63de19866c52a9a8"
+      },
+      "preflightPassed": true
+    }
+  ],
+  "repositoryOnlyAssets": [
+    {
+      "slug": "lebron-james",
+      "reason": "No corresponding profile draft or assigned Enneagram type exists yet; preserved outside production.",
+      "paths": [
+        "docs/content-analysis/portrait-assets/lebron-james/lebron-james.webp",
+        "docs/content-analysis/portrait-assets/lebron-james/s-lebron-james.webp"
+      ],
+      "sourceRecord": "docs/content-analysis/portrait-assets/lebron-james/source-record.json"
+    },
+    {
+      "slug": "mark-fischbach",
+      "reason": "Alternate photo for the existing Markiplier identity. The duplicate draft is type 1 while canonical Markiplier is type 7; preserved outside production without changing the canonical portrait.",
+      "paths": [
+        "docs/content-analysis/portrait-assets/mark-fischbach/mark-fischbach.webp",
+        "docs/content-analysis/portrait-assets/mark-fischbach/s-mark-fischbach.webp"
+      ],
+      "sourceRecord": "docs/content-analysis/portrait-assets/mark-fischbach/source-record.json"
+    }
+  ],
+  "existingPortraitFilesVerifiedUnchanged": 1261,
+  "validation": {
+    "portraitPairsPassed": 13,
+    "approvedAssetHashesMatched": 26,
+    "mobileVariantsCurrent": true,
+    "runtimeImagePathsPassed": 13,
+    "targetedTestFilesPassed": 3,
+    "targetedTestsPassed": 15,
+    "staticBudgetsPassed": true,
+    "existingPortraitFilesUnchanged": 1261
+  }
+}

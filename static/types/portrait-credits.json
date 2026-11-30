@@ -195,6 +195,188 @@
         "/types/9s/steve-wozniak.webp",
         "/types/9s/s-steve-wozniak.webp"
       ]
+    },
+    {
+      "person": "andrew-scott",
+      "author": "Elena Ternovaja",
+      "source": "https://commons.wikimedia.org/wiki/File:Andrew_Scott_at_Berlinale_2025-1.jpg",
+      "license": "CC BY-SA 3.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/3.0/",
+      "publicationRightsPending": false,
+      "modifications": "Background removed with non-generative Apple Vision alpha mask. Original RGB preserved before eye leveling, crop, grayscale, tonal adjustment, resizing, edge refinement, and unchanged purple template overlay.",
+      "adaptationLicense": "CC BY-SA 3.0",
+      "images": [
+        "/types/4s/andrew-scott.webp",
+        "/types/4s/s-andrew-scott.webp"
+      ]
+    },
+    {
+      "person": "caroline-ellison",
+      "author": "Photographer unidentified; republished by Seu Dinheiro, credited there as Reprodução/YouTube",
+      "source": "https://www.seudinheiro.com/2022/criptomoedas/ex-ceo-da-alameda-admite-fraude-e-diz-que-ela-e-sbf-sabiam-sobre-o-uso-de-recursos-de-clientes-da-ftx-em-operacoes-arriscadas-julw/",
+      "license": "Publication permission unverified",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Background removed with non-generative Apple Vision alpha mask. Original RGB preserved before eye leveling, crop, grayscale, tonal adjustment, resizing, edge refinement, and unchanged purple template overlay.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/9s/caroline-ellison.webp",
+        "/types/9s/s-caroline-ellison.webp"
+      ]
+    },
+    {
+      "person": "salome-andrea",
+      "author": "Hulu Get Real House event portrait via OpenThread News; photographer unconfirmed",
+      "source": "https://openthreadnews.com/influencers/salome-andrea/",
+      "license": "Event photo; publication rights not established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/9s/salome-andrea.webp",
+        "/types/9s/s-salome-andrea.webp"
+      ]
+    },
+    {
+      "person": "aspyn-ovard",
+      "author": "Getty Images, via Promiflash; individual photographer not confirmed",
+      "source": "https://www.promiflash.de/thema/aspyn-ovard/",
+      "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/8s/aspyn-ovard.webp",
+        "/types/8s/s-aspyn-ovard.webp"
+      ]
+    },
+    {
+      "person": "larry-ellison",
+      "author": "Oracle official executive portrait; individual photographer not identified",
+      "source": "https://www.oracle.com/corporate/executives/larry-ellison/",
+      "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/8s/larry-ellison.webp",
+        "/types/8s/s-larry-ellison.webp"
+      ]
+    },
+    {
+      "person": "josie-totah",
+      "author": "IMDb promotional headshot; photographer not identified",
+      "source": "https://www.imdb.com/name/nm4796309/mediaviewer/rm644016128/",
+      "license": "Promotional portrait; publication rights not established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/7s/josie-totah.webp",
+        "/types/7s/s-josie-totah.webp"
+      ]
+    },
+    {
+      "person": "qtcinderella",
+      "author": "Claire Farin at Actual Objects / GQ",
+      "source": "https://www.gq.com/story/qtcinderella-streamer-awards-profile",
+      "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/2s/qtcinderella.webp",
+        "/types/2s/s-qtcinderella.webp"
+      ]
+    },
+    {
+      "person": "chris-olah",
+      "author": "Anthropic official leadership portrait; photographer not identified",
+      "source": "https://www.anthropic.com/company/leadership",
+      "license": "Official portrait; publication rights not established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/4s/chris-olah.webp",
+        "/types/4s/s-chris-olah.webp"
+      ]
+    },
+    {
+      "person": "tom-rhys-harries",
+      "author": "24SMI distribution; photographer not identified",
+      "source": "https://24smi.org/celebrity/378260-tom-ris-kharris.html",
+      "license": "No open reuse license or publication permission established. Local editorial review asset; rights clearance remains necessary before publication.",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/6s/tom-rhys-harries.webp",
+        "/types/6s/s-tom-rhys-harries.webp"
+      ]
+    },
+    {
+      "person": "dominic-fike",
+      "author": "Lucas Creighton / Columbia Records press photograph, via Capital FM",
+      "source": "https://capitalfm.africa/dominic-fike-returns-with-new-single-white-keys/",
+      "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/7s/dominic-fike.webp",
+        "/types/7s/s-dominic-fike.webp"
+      ]
+    },
+    {
+      "person": "kareem-rahma",
+      "author": "Jason Mendez — Amazon MGM Studios/Getty Images, via TIME",
+      "source": "https://time.com/collections/time100-creators-2025/7299143/kareem-rahma/",
+      "license": "Editorial photo; publication rights not established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/7s/kareem-rahma.webp",
+        "/types/7s/s-kareem-rahma.webp"
+      ]
+    },
+    {
+      "person": "dan-ives",
+      "author": "Photographer not identified; Global Economic Summit speaker portrait",
+      "source": "https://globaleconomicsummit.ie/speakers/daniel-ives/",
+      "license": "No open reuse license or publication permission established. Retained for review; rights clearance remains necessary before publication.",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/7s/dan-ives.webp",
+        "/types/7s/s-dan-ives.webp"
+      ]
+    },
+    {
+      "person": "olivia-dean",
+      "author": "Gilbert Flores / Getty Images, via Teen Vogue",
+      "source": "https://www.teenvogue.com/story/freckles-are-the-cutest-beauty-trend-at-the-grammys-2026-see-photos",
+      "license": "Copyrighted editorial / promotional photograph; publication permission not established",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Photographic background removed with local Apple Vision masks; original photographed face retained, no generated facial pixels; eye leveling where needed; crop, scale, grayscale, contrast, alpha-edge cleanup; exact unchanged purple template overlaid; WebP encoding.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/2s/olivia-dean.webp",
+        "/types/2s/s-olivia-dean.webp"
+      ]
     }
   ]
 }
