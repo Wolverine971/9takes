@@ -83,6 +83,8 @@ citations:
   - 'https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/'
   - 'https://www.outlookindia.com/international/jensen-huang-biographer-stephen-witt-nvidia-arrogance-family-image-affair-reports'
   - 'https://x.com/nytopinion/status/2121216330149863910'
+  - 'https://stephenwittai.substack.com/p/the-fall-of-the-ai-king'
+  - 'https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-email-board-of-directors-statement.html'
 faqs:
   - question: "What is Jensen Huang's personality type?"
     answer: 'Jensen Huang presents as an Enneagram Type 6, the Loyalist. His famous "our company is always 30 days from going out of business" posture, his flat reporting structure designed to surface bad news fast, and his tribal loyalty to long-tenured Nvidia employees all fit the Type 6 vigilance pattern.'
@@ -91,9 +93,26 @@ faqs:
     answer: 'In his 2024 commencement speech, Huang told graduates he wished them ample doses of pain and suffering because he believes character and resilience are forged through hardship. Coming from a Type 6, it reads as an honest transmission of the Loyalist survival playbook: expect adversity, train for it, belong to a tribe that endures it together.'
     anchor: 'i-wish-upon-you-ample-doses-of-pain-and-suffering'
   - question: 'Why did Jensen Huang resign as Nvidia CEO, and why did he come back?'
-    answer: 'On November 8, 2026, Huang told Nvidia employees in an email that he had been unfaithful to his wife, after news reports that U.S. officials suspected a businesswoman close to him of gathering information for Beijing. Nvidia announced his resignation on November 12. On November 23 the board voted unanimously to reinstate him, saying it was satisfied with his candor and confident his return posed no national security risk, while its independent investigation continued. No criminal charges against him had been reported as of late November 2026.'
+    answer: 'On November 8, 2026, Huang told Nvidia employees in an email that he had been unfaithful to his wife, after news reports that U.S. officials suspected a businesswoman close to him of gathering information for Beijing. Nvidia announced his resignation on November 12 and gave no reason. On November 23 the board voted unanimously to reinstate him, saying it was satisfied with his candor and confident his return posed no national security risk, while its independent investigation continued. The reported suspicion concerns her, not him, and no criminal charges against him had been reported as of late November 2026.'
     anchor: 'the-disgrace-he-feared'
 path: src/blog/people/drafts/Jensen-Huang.md
+content_quality:
+  hook: 7.5
+  enneagram: 7.5
+  evidence: 7
+  writing: 7
+  originality: 7.5
+  discoverability: 7.5
+  overall: 7.3
+  letter: C
+  rubric_version: 2
+  caps_applied: ['contrast_pairs_writing_cap_8_nonbinding']
+  confidence: medium
+  anchor: 'Alex-Warren draft (C, 2026-07-01)'
+  beats_anchor: 'Mira-Murati draft (D, 2026-07-01)'
+  loses_to_anchor: 'Matt-Smith draft (B, 2026-06-28)'
+  needs_review: true
+  graded_at: '2026-11-29'
 ---
 
 > "I have a greater drive from not wanting to fail than the drive of wanting to succeed. The fear of failure drives me more than greed or whatever it is."
@@ -269,11 +288,11 @@ On November 8, 2026, Huang sent an email to every NVIDIA employee, and the compa
 >
 > — Jensen Huang, email to NVIDIA employees, November 8, 2026
 
-The record, stated plainly. In late October 2026, <em>The New York Times</em> reported that U.S. officials suspected a businesswoman close to Huang of gathering information for Beijing, as [Al Jazeera summarized](https://www.aljazeera.com/news/2026/11/9/why-is-nvidias-jensen-huang-at-the-centre-of-a-us-china-spy-scandal). Huang's email did not name her. It said that, "regarding the national security concerns raised in news reports," NVIDIA's board had opened an independent investigation. Within days the <em>Times</em> and Reuters reported, citing unnamed sources, that he had also had relationships with NVIDIA employees. [He has not publicly confirmed those reports](https://fortune.com/2026/11/28/jensen-huang-bill-gates-jeff-bezos-tech-billionaires-private-lives-company-business/).
+The record, stated plainly. In late October 2026, <em>The New York Times</em> reported that U.S. officials suspected a businesswoman close to Huang of gathering information for Beijing, as [Al Jazeera summarized](https://www.aljazeera.com/news/2026/11/9/why-is-nvidias-jensen-huang-at-the-centre-of-a-us-china-spy-scandal). The reported suspicion is about her. The [board's statement](https://www.cnbc.com/2026/11/08/nvidia-jensen-huang-email-board-of-directors-statement.html) cites reporting that he "has been the target of a foreign intelligence effort." His email did not name her or say who the infidelity involved. It said that, "regarding the national security concerns raised in news reports," NVIDIA's board had opened an independent investigation. Within days the <em>Times</em> and Reuters reported, citing unnamed sources, that he had also had relationships with NVIDIA employees. [He has not publicly confirmed those reports](https://fortune.com/2026/11/28/jensen-huang-bill-gates-jeff-bezos-tech-billionaires-private-lives-company-business/).
 
-On November 12, [NVIDIA announced](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition) that he had resigned as president, CEO and director. On November 23, the board [voted unanimously to reinstate him](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director). It said his return "poses no national security risk" and that its investigation "will proceed to conclusion." The next day he told employees he had violated the company's code of conduct.
+On November 12, [NVIDIA announced](https://nvidianews.nvidia.com/news/nvidia-announces-ceo-transition) that he had resigned as president, CEO and director. The release gave no reason. On November 23, the board [voted unanimously to reinstate him](https://nvidianews.nvidia.com/news/nvidia-board-reinstates-jensen-huang-as-president-ceo-and-board-director). It said his return "poses no national security risk" and that its investigation "will proceed to conclusion." The next day he told employees he had violated the company's code of conduct, [TechCrunch reported](https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/). The reports of that meeting do not say which rule.
 
-As of late November 2026, no criminal charges against him had been reported. The espionage suspicion remained an allegation that Beijing denies, and he was scheduled to answer questions from House committees.
+As of late November 2026, no criminal charges against him had been reported, and the suspicion about the businesswoman remained an allegation that Beijing denies. He was expected to testify behind closed doors to three House committees on December 1, according to [TechCrunch's timeline](https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/).
 
 Start with the words he reached for. His family, he wrote, "deserve my honesty and loyalty." His job was to "be worthy of your trust." He promised to "earn back your confidence." He ended the national security paragraph with a pledge: "I am proud and grateful to be an American."
 
@@ -281,13 +300,13 @@ Trust, loyalty and allegiance are the terms a Type 6 measures himself in, and th
 
 It is also the evidence that cuts hardest against the reading on this page. That reading leans on loyalty, and it long counted his marriage as part of it. By his own account he did not give his family the honesty they deserved. The board's statement says directors held "a series of discussions and meetings" with him before they were "satisfied with respect to Mr. Huang's candor," which reads as a board that had to settle the same question.
 
-Fear under pressure can turn from scanning to managing appearances. In late October, with the reporting already public, Huang told Bloomberg his dealings with the woman were "completely normal and not unusual," as Al Jazeera reported. About ten days later he was writing the email.
+The timeline raises a question the record does not settle. In late October, with the reporting already public, Huang told Bloomberg his dealings with the woman were "completely normal and not unusual," as Al Jazeera reported. About ten days later he sent the email. He has not said who the infidelity involved; the link to her comes from press reports. If the two are connected, October was a man protecting the picture, which is what fear does once scanning stops working. If they are not, the statement was simply true.
 
-Witt, whose reporting opens this page, drew the harshest conclusion. In his <em>Times</em> essay he argued that the humility and the family-man image were an act, and [the paper's opinion desk quoted his verdict](https://x.com/nytopinion/status/2121216330149863910): "a man undone by reckless overconfidence."
+Witt, whose reporting opens this page, drew the harshest conclusion. In his <em>Times</em> essay he argued that the humility and the family-man image were an act, and [his own post about the essay](https://stephenwittai.substack.com/p/the-fall-of-the-ai-king) carries his verdict: "a man undone by reckless overconfidence."
 
-The loyalty Huang had built did hold in one direction. NVIDIA employees [campaigned for his reinstatement](https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/), and on November 17 he posted that he "would be honored to answer these calls and return as CEO."
+The loyalty Huang had built did hold in one direction. NVIDIA employees [campaigned for his reinstatement](https://techcrunch.com/2026/11/25/jensen-huang-broke-nvidias-code-of-conduct-and-his-employees-may-not-forget-it/), and on November 17 he [posted](https://techcrunch.com/2026/11/19/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/) that he "would be honored to answer these calls and return as CEO."
 
-The cost was the one thing his system runs on. He came back to a company that now watches him. The board kept the chair it created when he left, the first in NVIDIA's history, and opened a search for a chief compliance officer. Human resources will collect feedback on his conduct and send it to directors every month, he told employees, and he said he is in therapy every day.
+The cost was the one thing his system runs on. He came back to a company that now watches him. The board kept the chair it created when he left, the first in NVIDIA's history, and opened a search for a chief compliance officer. Human resources will collect feedback on his conduct and send it to directors every month, he [told employees](https://gamesbeat.com/jensen-huang-apologizes-in-all-hands-meeting-after-returning-as-nvidia-ceo/), and he said he is in therapy every day.
 
 For a man whose safety has always come from being the one who sees everything, that is a reversal. The room that reported to him now reports on him.
 
@@ -302,7 +321,7 @@ The pattern helps explain how someone this watchful ended up this exposed. It do
 
 ### Why not Type 3 or Type 8?
 
-Type 3 is the strongest alternative, and November 2026 made it stronger. Huang is competitive, image-aware, and relentlessly productive. His biographer now argues that the humble persona was a performance, and the board's own statement shows his candor was in question. Managing the image and hiding what does not fit it are a Three's failure modes. The concession is real: a Six under threat and an average Three can look identical from the outside.
+Type 3 is the strongest alternative, and November 2026 made it stronger. Huang is competitive, image-aware, and relentlessly productive. His biographer now argues that the humble persona was a performance, and the board's statement says it had to be "satisfied with respect to Mr. Huang's candor," which suggests the question came up. Managing the image and hiding what does not fit it are a Three's failure modes. The concession is real: a Six under threat and an average Three can look identical from the outside.
 
 The discriminator is what the fear is about. A Three fears being worthless without the win and reaches for admiration. Huang's own account, repeated for years before the scandal, is about the floor giving way: bankruptcy, vulnerability, letting people down. His management system spreads information across sixty people and keeps no inner circle around him. Once exposed, he accepted oversight and went back to the group.
 
@@ -314,7 +333,7 @@ The evidence leans 6w5. Huang meets uncertainty by collecting technical detail, 
 
 ### Stress and growth lines
 
-Under <a href="/enneagram-corner/enneagram-types-in-stress">stress</a>, Type 6 moves toward the least healthy qualities of Type 3: work becomes identity, performance becomes proof of safety, and stopping feels dangerous. Huang's seven-day schedule, which he calls "a state of anxiety," fits that pressure pattern. So does the "completely normal" statement of October 2026, made while the picture still held.
+Under <a href="/enneagram-corner/enneagram-types-in-stress">stress</a>, Type 6 moves toward the least healthy qualities of Type 3: work becomes identity, performance becomes proof of safety, and stopping feels dangerous. Huang's seven-day schedule, which he calls "a state of anxiety," fits that pressure pattern. The "completely normal" statement of October 2026 would fit the same line if press reports tying it to the infidelity are right. He has not said.
 
 Growth toward Type 9 would look like trusting the structure without personally scanning every edge. His shared-information model distributes knowledge, though sixty direct reports suggest that he has not surrendered much control. The oversight he returned to in November 2026 forces a version of that from outside: other people now hold part of the watch.
 </div>
@@ -332,9 +351,9 @@ There is one revealing limit. [Axios reported in July 2026](https://www.axios.co
 
 Four months later, the threat that reached him had no such surface. It was his own conduct, and nothing he had built was designed to flag its founder.
 
-At Oneida, the surface was a bargain with a seventeen-year-old roommate. At NVIDIA, it became CUDA, sixty direct reports, and a factory in Texas. After November 2026 it is a board chair, monthly conduct reviews, and daily therapy, the first of those systems pointed at himself.
+At Oneida, the surface was a bargain with a seventeen-year-old roommate. At NVIDIA, it became CUDA, sixty direct reports, and a factory in Texas. After November 2026 there is a board chair and a monthly conduct review. He built neither, and both are pointed at him.
 
-Every morning, the emergency returns. Huang gives it another system to build.
+Every morning, the emergency returns. For the first time, he is one of the things being checked.
 
 <!-- TESTIMONY LEDGER
 1. Stephen Witt: "Jensen is totally driven by anxiety" and fears NVIDIA will fail and he will be disgraced. The Motley Fool, April 2025.

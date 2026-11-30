@@ -99,41 +99,41 @@ rank,draft,slug,enneagram,first_published,gsc_clicks_90d,gsc_impressions_90d,quo
 98,src/blog/people/drafts/Khloe-Kardashian.md,khloe-kardashian,2,2026-04-04,6,1432,84,4171,no,B+ 2026-04-04,partial
 99,src/blog/people/drafts/Palmer-Luckey.md,palmer-luckey,7,2024-05-07,6,1266,77,5265,no,A 2026-02-20,partial
 100,src/blog/people/drafts/Steve-Carell.md,steve-carell,9,2026-04-14,6,1214,86,8368,no,A 2026-04-08,partial
-101,src/blog/people/drafts/Hailee-Steinfeld.md,hailee-steinfeld,3,2026-06-15,6,935,57,4475,no,C 2026-07-22,queued
-102,src/blog/people/drafts/Steve-Jobs.md,steve-jobs,1,2026-03-28,6,718,83,4945,no,B+ 2026-03-28,queued
-103,src/blog/people/drafts/Christopher-Nolan.md,christopher-nolan,5,2026-08-12,6,665,166,8863,no,B+ 2026-08-12,queued
-104,src/blog/people/drafts/Jennifer-Garner.md,jennifer-garner,2,2023-12-09,6,552,75,4903,no,B 2026-02-18,queued
-105,src/blog/people/drafts/Sundar-Pichai.md,sundar-pichai,9,2025-06-25,6,528,73,5146,no,B+ 2026-02-23,queued
-106,src/blog/people/drafts/Chamath-Palihapitiya.md,chamath-palihapitiya,3,2026-01-21,6,434,56,4673,no,,queued
-107,src/blog/people/drafts/Tom-Hardy.md,tom-hardy,8,2024-07-12,5,2941,99,5219,no,B+ 2026-07-01,queued
-108,src/blog/people/drafts/Clavicular.md,clavicular,4,2026-03-23,5,2823,96,6943,no,A 2026-05-13,queued
-109,src/blog/people/drafts/Casey-Neistat.md,casey-neistat,4,2023-03-16,5,2124,94,5791,no,,queued
-110,src/blog/people/drafts/Matthew-McConaughey.md,matthew-mcconaughey,9,2025-06-25,5,1808,53,4124,no,B+ 2026-02-19,queued
-111,src/blog/people/drafts/Mikey-Madison.md,mikey-madison,9,2025-03-24,5,1600,76,4151,no,A 2026-02-20,queued
-112,src/blog/people/drafts/Timothee-Chalamet.md,timothee-chalamet,6,2024-07-03,5,1548,128,5938,no,A- 2026-05-19,queued
-113,src/blog/people/drafts/Brittany-Broski.md,brittany-broski,7,2026-01-07,5,1481,69,5067,no,B+ 2026-02-18,queued
-114,src/blog/people/drafts/Robert-Greene.md,robert-greene,5,2025-04-10,5,1220,192,5974,yes,B+ 2026-10-08,queued
-115,src/blog/people/drafts/Henry-Cavill.md,henry-cavill,2,2025-03-26,5,1083,65,4800,no,B 2026-02-18,queued
-116,src/blog/people/drafts/Zara-Larsson.md,zara-larsson,3,2026-05-06,5,1053,59,3683,no,B+ 2026-04-03,queued
-117,src/blog/people/drafts/Alex-Hormozi.md,alex-hormozi,3,2026-01-06,5,903,79,6027,no,A 2026-02-19,queued
-118,src/blog/people/drafts/Nicole-Kidman.md,nicole-kidman,4,2025-06-25,5,857,80,4622,no,B+ 2026-07-01,queued
-119,src/blog/people/drafts/Keanu-Reeves.md,keanu-reeves,9,2023-08-11,5,680,56,3630,no,A 2026-03-24,queued
-120,src/blog/people/drafts/Gwyneth-Paltrow.md,gwyneth-paltrow,1,2025-12-04,5,541,90,4209,no,A 2026-02-18,queued
-121,src/blog/people/drafts/Anne-Hathaway.md,anne-hathaway,1,2025-03-24,5,533,108,4844,no,A 2026-03-27,queued
-122,src/blog/people/drafts/JD-Vance.md,jd-vance,3,2026-02-13,5,168,101,8031,no,A+ 2026-02-18,queued
-123,src/blog/people/drafts/Hugh-Jackman.md,hugh-jackman,2,2026-04-01,4,1891,71,4227,no,B+ 2026-04-01,queued
-124,src/blog/people/drafts/Trevor-Noah.md,trevor-noah,6,2025-03-04,4,1873,108,6187,no,A 2026-04-29,queued
-125,src/blog/people/drafts/Adela.md,adela,3,2026-08-14,4,1303,31,4204,yes,B+ 2026-09-09,queued
-126,src/blog/people/drafts/kanye.md,kanye,7,2023-06-17,4,1299,41,4218,no,B+ 2026-03-27,queued
-127,src/blog/people/drafts/Michael-B-Jordan.md,michael-b-jordan,3,2025-06-25,4,1220,60,4026,no,A 2026-02-20,queued
-128,src/blog/people/drafts/Winston-Churchill.md,winston-churchill,8,2023-03-09,4,1097,73,4622,no,,queued
-129,src/blog/people/drafts/Caleb-Hearon.md,caleb-hearon,7,2026-03-10,4,1081,86,4992,no,B+ 2026-03-01,queued
-130,src/blog/people/drafts/Arnold-Schwarzenegger.md,arnold-schwarzenegger,3,2023-03-09,4,883,67,4325,no,A 2026-04-03,queued
-131,src/blog/people/drafts/Millie-Bobby-Brown.md,millie-bobby-brown,2,2025-03-24,4,798,65,3079,no,A 2026-02-20,queued
-132,src/blog/people/drafts/Liang-Wenfeng.md,liang-wenfeng,5,2026-08-24,4,616,209,8387,yes,B+ 2026-08-24,queued
-133,src/blog/people/drafts/Aaron-Pierre.md,aaron-pierre,1,2026-08-31,4,609,13,3307,yes,B+ 2026-08-26,queued
-134,src/blog/people/drafts/Anna-Wintour.md,anna-wintour,1,2026-05-13,4,579,45,4560,no,A 2026-05-01,queued
-135,src/blog/people/drafts/Kyle-Forgeard.md,kyle-forgeard,7,2026-04-10,4,573,64,6832,no,B+ 2026-04-03,queued
+101,src/blog/people/drafts/Hailee-Steinfeld.md,hailee-steinfeld,3,2026-06-15,6,935,57,4475,no,C 2026-07-22,partial
+102,src/blog/people/drafts/Steve-Jobs.md,steve-jobs,1,2026-03-28,6,718,83,4945,no,B+ 2026-03-28,partial
+103,src/blog/people/drafts/Christopher-Nolan.md,christopher-nolan,5,2026-08-12,6,665,166,8863,no,B+ 2026-08-12,partial
+104,src/blog/people/drafts/Jennifer-Garner.md,jennifer-garner,2,2023-12-09,6,552,75,4903,no,B 2026-02-18,partial
+105,src/blog/people/drafts/Sundar-Pichai.md,sundar-pichai,9,2025-06-25,6,528,73,5146,no,B+ 2026-02-23,partial
+106,src/blog/people/drafts/Chamath-Palihapitiya.md,chamath-palihapitiya,3,2026-01-21,6,434,56,4673,no,,partial
+107,src/blog/people/drafts/Tom-Hardy.md,tom-hardy,8,2024-07-12,5,2941,99,5219,no,B+ 2026-07-01,partial
+108,src/blog/people/drafts/Clavicular.md,clavicular,4,2026-03-23,5,2823,96,6943,no,A 2026-05-13,partial
+109,src/blog/people/drafts/Casey-Neistat.md,casey-neistat,4,2023-03-16,5,2124,94,5791,no,,partial
+110,src/blog/people/drafts/Matthew-McConaughey.md,matthew-mcconaughey,9,2025-06-25,5,1808,53,4124,no,B+ 2026-02-19,partial
+111,src/blog/people/drafts/Mikey-Madison.md,mikey-madison,9,2025-03-24,5,1600,76,4151,no,A 2026-02-20,partial
+112,src/blog/people/drafts/Timothee-Chalamet.md,timothee-chalamet,6,2024-07-03,5,1548,128,5938,no,A- 2026-05-19,partial
+113,src/blog/people/drafts/Brittany-Broski.md,brittany-broski,7,2026-01-07,5,1481,69,5067,no,B+ 2026-02-18,partial
+114,src/blog/people/drafts/Robert-Greene.md,robert-greene,5,2025-04-10,5,1220,192,5974,yes,B+ 2026-10-08,partial
+115,src/blog/people/drafts/Henry-Cavill.md,henry-cavill,2,2025-03-26,5,1083,65,4800,no,B 2026-02-18,partial
+116,src/blog/people/drafts/Zara-Larsson.md,zara-larsson,3,2026-05-06,5,1053,59,3683,no,B+ 2026-04-03,partial
+117,src/blog/people/drafts/Alex-Hormozi.md,alex-hormozi,3,2026-01-06,5,903,79,6027,no,A 2026-02-19,partial
+118,src/blog/people/drafts/Nicole-Kidman.md,nicole-kidman,4,2025-06-25,5,857,80,4622,no,B+ 2026-07-01,partial
+119,src/blog/people/drafts/Keanu-Reeves.md,keanu-reeves,9,2023-08-11,5,680,56,3630,no,A 2026-03-24,partial
+120,src/blog/people/drafts/Gwyneth-Paltrow.md,gwyneth-paltrow,1,2025-12-04,5,541,90,4209,no,A 2026-02-18,partial
+121,src/blog/people/drafts/Anne-Hathaway.md,anne-hathaway,1,2025-03-24,5,533,108,4844,no,A 2026-03-27,partial
+122,src/blog/people/drafts/JD-Vance.md,jd-vance,3,2026-02-13,5,168,101,8031,no,A+ 2026-02-18,partial
+123,src/blog/people/drafts/Hugh-Jackman.md,hugh-jackman,2,2026-04-01,4,1891,71,4227,no,B+ 2026-04-01,partial
+124,src/blog/people/drafts/Trevor-Noah.md,trevor-noah,6,2025-03-04,4,1873,108,6187,no,A 2026-04-29,partial
+125,src/blog/people/drafts/Adela.md,adela,3,2026-08-14,4,1303,31,4204,yes,B+ 2026-09-09,done
+126,src/blog/people/drafts/kanye.md,kanye,7,2023-06-17,4,1299,41,4218,no,B+ 2026-03-27,partial
+127,src/blog/people/drafts/Michael-B-Jordan.md,michael-b-jordan,3,2025-06-25,4,1220,60,4026,no,A 2026-02-20,partial
+128,src/blog/people/drafts/Winston-Churchill.md,winston-churchill,8,2023-03-09,4,1097,73,4622,no,,partial
+129,src/blog/people/drafts/Caleb-Hearon.md,caleb-hearon,7,2026-03-10,4,1081,86,4992,no,B+ 2026-03-01,partial
+130,src/blog/people/drafts/Arnold-Schwarzenegger.md,arnold-schwarzenegger,3,2023-03-09,4,883,67,4325,no,A 2026-04-03,partial
+131,src/blog/people/drafts/Millie-Bobby-Brown.md,millie-bobby-brown,2,2025-03-24,4,798,65,3079,no,A 2026-02-20,partial
+132,src/blog/people/drafts/Liang-Wenfeng.md,liang-wenfeng,5,2026-08-24,4,616,209,8387,yes,B+ 2026-08-24,partial
+133,src/blog/people/drafts/Aaron-Pierre.md,aaron-pierre,1,2026-08-31,4,609,13,3307,yes,B+ 2026-08-26,partial
+134,src/blog/people/drafts/Anna-Wintour.md,anna-wintour,1,2026-05-13,4,579,45,4560,no,A 2026-05-01,partial
+135,src/blog/people/drafts/Kyle-Forgeard.md,kyle-forgeard,7,2026-04-10,4,573,64,6832,no,B+ 2026-04-03,partial
 136,src/blog/people/drafts/Jack-Dorsey.md,jack-dorsey,5,2024-09-29,4,572,71,4343,no,B+ 2026-03-23,queued
 137,src/blog/people/drafts/Harry-Styles.md,harry-styles,2,2024-10-30,4,548,45,3513,no,A 2026-02-18,queued
 138,src/blog/people/drafts/Ben-Horowitz.md,ben-horowitz,6,2026-04-25,4,496,174,9678,no,A 2026-04-24,queued

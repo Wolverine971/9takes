@@ -11,6 +11,9 @@ import {
 import { CONTENT_GUARD_CACHE_CONTROL } from '$lib/server/contentAccessGuard';
 import type { AnswerSummary } from '$lib/types/questions';
 import { getAnsweredTypes, getSealedTakes } from '$lib/server/questionSealedTakes';
+import { getQuestionInviteContext, inviteViewerFromEvent } from '$lib/server/questionInvites';
+import { getNextScenario, isScenarioQuestion } from '$lib/server/scenarioQuestions';
+import type { QuestionInviteContext } from '$lib/types/questionInvites';
 import type { SealedTakes } from '$lib/components/questions/sealedTakes';
 
 import type { Actions, PageServerLoad, RequestEvent } from './$types';
@@ -172,12 +175,15 @@ export const load: PageServerLoad = async (event) => {
 
 		// The locked page shows that takes exist (types + timestamps), never their text,
 		// and no AI sample takes either: those only appear after answering.
-		const [commentCount, sealedTakes, { curation, nextStarter }, lockedGist] = await Promise.all([
-			getCommentCount(question.id, isDemoTime),
-			isDemoTime ? null : getSealedTakes(question.id),
-			getCurationWithNextStarter(question.id, isDemoTime),
-			getLockedAnswerSummary(question.id, isDemoTime, verifiedCrawler)
-		]);
+		const [commentCount, sealedTakes, { curation, nextStarter }, lockedGist, invite] =
+			await Promise.all([
+				getCommentCount(question.id, isDemoTime),
+				isDemoTime ? null : getSealedTakes(question.id),
+				getCurationWithNextStarter(question.id, isDemoTime),
+				getLockedAnswerSummary(question.id, isDemoTime, verifiedCrawler),
+				// Locked: only who sent the link, never their take.
+				loadInviteContext(event, question.id, false, isDemoTime)
+			]);
 		if (lockedGist.verifiedCrawler) {
 			// The crawler variant carries gated content: never let a shared
 			// cache replay it to a human (or a locked page to the crawler).
@@ -207,6 +213,7 @@ export const load: PageServerLoad = async (event) => {
 			starterRank: curation.starterRank,
 			nextStarter,
 			replyFocus: null as ReplyFocusThread | null,
+			invite,
 			sealedTakes,
 			answeredTypes: null as number[] | null,
 			answerSummary: lockedGist.answerSummary,
@@ -223,7 +230,9 @@ export const load: PageServerLoad = async (event) => {
 		{ curation, nextStarter },
 		replyFocus,
 		answerSummaryAvailable,
-		answeredTypes
+		answeredTypes,
+		invite,
+		nextScenario
 	] = await Promise.all([
 		isDemoTime
 			? getComments(question.id, true, false)
@@ -242,7 +251,12 @@ export const load: PageServerLoad = async (event) => {
 		isDemoTime ? Promise.resolve(false) : answerSummaryExists(question.id),
 		// Which types a person has answered as: the AI examples under the thread
 		// fill in only for the types still missing.
-		isDemoTime ? null : getAnsweredTypes(question.id)
+		isDemoTime ? null : getAnsweredTypes(question.id),
+		// Personal links: the take of whoever sent this visitor the question, and
+		// the takes of the people this visitor sent it to.
+		loadInviteContext(event, question.id, true, isDemoTime),
+		// A "What would you do?" scenario leads to the next scenario, not a starter.
+		isDemoTime || !isScenarioQuestion(question) ? null : loadNextScenario(event, question.id)
 	]);
 
 	return {
@@ -268,8 +282,9 @@ export const load: PageServerLoad = async (event) => {
 		replyNotificationReturn,
 		replyNotificationThread,
 		starterRank: curation.starterRank,
-		nextStarter,
+		nextStarter: nextScenario ?? nextStarter,
 		replyFocus,
+		invite,
 		sealedTakes: null as SealedTakes | null,
 		answeredTypes,
 		pinnedCommentIds: curation.pinnedCommentIds,
@@ -282,6 +297,47 @@ export const load: PageServerLoad = async (event) => {
 		answerSummaryAvailable
 	};
 };
+
+// =============================================================================
+// Personal question links (?via=<invite id>) and the scenario chain. Both are
+// extras on top of the question: a failed read (or tables that are not there
+// yet) costs the visitor the extra, never the page.
+// =============================================================================
+async function loadInviteContext(
+	event: Parameters<PageServerLoad>[0],
+	questionId: number,
+	viewerHasAnswered: boolean,
+	isDemoTime: boolean
+): Promise<QuestionInviteContext | null> {
+	if (isDemoTime) return null;
+	const viaId = event.url.searchParams.get('via');
+	// A locked visitor who did not arrive on a link has nothing to look up.
+	if (!viewerHasAnswered && !viaId) return null;
+	try {
+		return await getQuestionInviteContext(getSupabaseAdminClient(), {
+			questionId,
+			viewer: inviteViewerFromEvent(event),
+			viaId,
+			viewerHasAnswered
+		});
+	} catch (inviteError) {
+		console.error('Failed to load question invite context', inviteError);
+		return null;
+	}
+}
+
+async function loadNextScenario(event: Parameters<PageServerLoad>[0], questionId: number) {
+	try {
+		return await getNextScenario(
+			getSupabaseAdminClient(),
+			questionId,
+			inviteViewerFromEvent(event)
+		);
+	} catch (scenarioError) {
+		console.error('Failed to load next scenario', scenarioError);
+		return null;
+	}
+}
 
 // =============================================================================
 // "The gist so far" (T-43): gated AI paraphrase of how people answered. Served

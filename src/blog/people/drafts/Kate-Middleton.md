@@ -8,7 +8,7 @@ description: >-
 author: DJ Wayne
 date: '2026-11-28'
 loc: 'https://9takes.com/personality-analysis/kate-middleton'
-lastmod: '2026-11-28'
+lastmod: '2026-11-29'
 changefreq: monthly
 priority: '0.6'
 published: true

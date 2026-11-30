@@ -17,6 +17,8 @@
 	import Interact, { COMPOSER_COLLAPSE_MS } from '$lib/components/molecules/Interact.svelte';
 	import QuestionContent from '$lib/components/questions/QuestionContent.svelte';
 	import QuestionInviteCard from '$lib/components/questions/QuestionInviteCard.svelte';
+	import InviteTakes from '$lib/components/questions/InviteTakes.svelte';
+	import type { InviteFrom, InviteMine } from '$lib/types/questionInvites';
 	import ReplyOptInTray, {
 		type ReplyOptInOffer
 	} from '$lib/components/questions/ReplyOptInTray.svelte';
@@ -86,6 +88,15 @@
 	let inviteCardVisible = $state(false);
 	let inviteSource = $state<QuestionInviteSource>('question-answer');
 	let recipientInviteId = $state<string | null>(null);
+	// Personal links. `acceptedFrom` and `createdInvite` hold what this page
+	// session just did, until the server's data carries the same thing.
+	let friendName = $state('');
+	let acceptedFrom = $state<InviteFrom | null>(null);
+	let createdInvite = $state<InviteMine | null>(null);
+	let acceptingInvite = $state(false);
+	let acceptInviteError = $state('');
+	let inviteFrom = $derived(acceptedFrom ?? data.invite?.from ?? null);
+	let inviteMine = $derived(data.invite?.mine ?? createdInvite);
 	let categoryEditorOpen = $state(false);
 	let categoryEditorSaving = $state(false);
 
@@ -462,8 +473,37 @@
 			optimisticUserHasAnswered = true;
 			justAnswered = true;
 			showQuestionInvite('question-answer');
+			// Arrived on someone's link: record the take against it (this is what
+			// emails the sender) before the reveal reload reads it back.
+			void acceptInvite();
 			void loadRevealedTakes();
 			void moveToReveal();
+		}
+	}
+
+	// Tell the server this visitor's take was given through the link they
+	// arrived on. Returns the sender's take, so it shows even if the reload lags.
+	async function acceptInvite() {
+		const from = data.invite?.from;
+		if (!from || from.linked || acceptingInvite) return;
+		acceptingInvite = true;
+		acceptInviteError = '';
+		try {
+			const response = await fetch('/api/question-invites/accept', {
+				method: 'POST',
+				headers: { 'content-type': 'application/json' },
+				body: JSON.stringify({ inviteId: from.inviteId, name: friendName.trim() || undefined })
+			});
+			const body = await response.json().catch(() => null);
+			if (response.ok && body?.ok && body.from) {
+				acceptedFrom = body.from as InviteFrom;
+			} else {
+				acceptInviteError = body?.message ?? 'We couldn’t save that. Please try again.';
+			}
+		} catch {
+			acceptInviteError = 'We couldn’t reach 9takes. Check your connection and try again.';
+		} finally {
+			acceptingInvite = false;
 		}
 	}
 
@@ -532,6 +572,10 @@
 	beforeNavigate(() => {
 		inviteCardVisible = false;
 		recipientInviteId = null;
+		friendName = '';
+		acceptedFrom = null;
+		createdInvite = null;
+		acceptInviteError = '';
 		// Post-answer state belongs to this question only.
 		justAnswered = false;
 		replyOptInOffer = null;
@@ -550,6 +594,15 @@
 		justAnswered &&
 			(Boolean(hostPromiseCopy) || (replyOptInOffer !== null && replyOptInState !== 'dismissed'))
 	);
+	// Personal links live in the same spot: the take of whoever sent this
+	// visitor the question, the takes of the people they sent it to, then the
+	// card that makes (or shows) their own link. The card stays up for anyone
+	// who already has a link, and takes the reply tray's place: one email ask.
+	let showInviteTakes = $derived(
+		Boolean(commentsUnlocked && (inviteFrom?.senderTake || (inviteMine?.answers.length ?? 0) > 0))
+	);
+	let showInviteCard = $derived(Boolean(commentsUnlocked && (inviteCardVisible || inviteMine)));
+	let showTakeFollowUp = $derived(showInviteTakes || showInviteCard || showAnswerHandoff);
 
 	// The take thread renders inside a <svelte:boundary>: if it throws, the
 	// question and composer stay usable. Arriving on another question retries it.
@@ -865,7 +918,57 @@
 				</aside>
 			{/if}
 
-			{#if recipientInviteId}
+			{#if inviteFrom && !commentsUnlocked}
+				<aside class="invite-arrival invite-arrival--from" aria-label="Who sent you this">
+					<strong>{inviteFrom.senderName} answered this and sent it to you.</strong>
+					<span>You can’t read {inviteFrom.senderName}’s take until you give yours.</span>
+					<label class="invite-arrival__name" for="invite-friend-name">
+						<span>Your first name, so {inviteFrom.senderName} knows it’s you</span>
+						<input
+							id="invite-friend-name"
+							type="text"
+							autocomplete="given-name"
+							maxlength="30"
+							placeholder="Optional"
+							bind:value={friendName}
+						/>
+					</label>
+				</aside>
+			{:else if inviteFrom && !inviteFrom.linked && !acceptingInvite && (!justAnswered || acceptInviteError)}
+				<!-- Already answered before opening the link: the take is open, the
+				     sender just has not been told yet. -->
+				<aside class="invite-arrival invite-arrival--from" aria-label="Who sent you this">
+					<strong>{inviteFrom.senderName} sent you this.</strong>
+					<span>
+						You’ve already answered, so {inviteFrom.senderName}’s take is open under yours.
+					</span>
+					<form
+						class="invite-arrival__name invite-arrival__name--inline"
+						onsubmit={(event) => {
+							event.preventDefault();
+							void acceptInvite();
+						}}
+					>
+						<label for="invite-friend-name">
+							<span>Your first name</span>
+							<input
+								id="invite-friend-name"
+								type="text"
+								autocomplete="given-name"
+								maxlength="30"
+								placeholder="Optional"
+								bind:value={friendName}
+							/>
+						</label>
+						<Button type="submit" variant="secondary" size="sm" loading={acceptingInvite}>
+							Tell {inviteFrom.senderName} you answered
+						</Button>
+					</form>
+					{#if acceptInviteError}
+						<span class="invite-arrival__error" role="alert">{acceptInviteError}</span>
+					{/if}
+				</aside>
+			{:else if recipientInviteId && !inviteFrom && !commentsUnlocked}
 				<aside class="invite-arrival" aria-label="Invitation context">
 					<strong>Someone thought you might see this differently.</strong>
 					<span>Give your take first. Then compare what each of you noticed.</span>
@@ -912,8 +1015,27 @@
 					questionUrl={data.question.url}
 					questionText={formattedQuestionText}
 					source={inviteSource}
-					onclose={() => (inviteCardVisible = false)}
+					mine={inviteMine}
+					sender={data.invite?.sender ?? null}
+					onclose={inviteMine ? undefined : () => (inviteCardVisible = false)}
+					oncreated={(invite) => (createdInvite = invite)}
 				/>
+			{/snippet}
+
+			{#snippet takeFollowUp()}
+				<div class="take-follow-up">
+					{#if showInviteTakes}
+						<InviteTakes from={inviteFrom} answers={inviteMine?.answers ?? []} />
+					{/if}
+					{#if showInviteCard}
+						{@render inviteCard()}
+						{#if justAnswered && hostPromiseCopy}
+							<p class="host-promise">{hostPromiseCopy}</p>
+						{/if}
+					{:else if showAnswerHandoff}
+						{@render answerHandoff()}
+					{/if}
+				</div>
 			{/snippet}
 
 			{#snippet answerHandoff()}
@@ -931,12 +1053,6 @@
 				</div>
 			{/snippet}
 
-			<!-- Unlocked, the invite waits inside the thread until a few takes have
-			     landed; it only renders up here for a visitor who is still locked. -->
-			{#if inviteCardVisible && !commentsUnlocked}
-				{@render inviteCard()}
-			{/if}
-
 			{#if dataForChild}
 				<div class="q-floor">
 					<svelte:boundary onerror={handleThreadError}>
@@ -946,8 +1062,7 @@
 							nextStarter={data.nextStarter ?? null}
 							replyFocus={data.replyFocus ?? null}
 							oncommentAdded={() => addComment()}
-							afterOwnTakes={showAnswerHandoff ? answerHandoff : undefined}
-							interstitial={inviteCardVisible && commentsUnlocked ? inviteCard : undefined}
+							afterOwnTakes={showTakeFollowUp ? takeFollowUp : undefined}
 							{revealFailed}
 							onretryReveal={() => void loadRevealedTakes()}
 							sealed={commentsUnlocked ? null : (data.sealedTakes ?? null)}
@@ -1284,6 +1399,67 @@
 		strong {
 			color: var(--text);
 		}
+	}
+
+	/* A named sender is the reason this visitor is here: it reads at full size. */
+	.invite-arrival--from {
+		padding: 6px 0 6px 16px;
+		font-size: var(--font-size-base);
+
+		strong {
+			flex-basis: 100%;
+			font-size: var(--font-size-lg);
+		}
+	}
+
+	.invite-arrival__name {
+		display: grid;
+		flex-basis: 100%;
+		gap: 4px;
+		max-width: 22rem;
+		margin-top: 6px;
+		color: var(--text-faint);
+		font-size: var(--font-size-xs);
+
+		label {
+			display: grid;
+			gap: 4px;
+		}
+
+		input {
+			min-height: 2.5rem;
+			padding: 0.45rem 0.7rem;
+			border: 1px solid color-mix(in srgb, var(--highlight) 24%, transparent);
+			border-radius: 0.625rem;
+			background: var(--surface-raised);
+			color: var(--text);
+			font: inherit;
+			font-size: var(--font-size-base);
+		}
+
+		input:focus-visible {
+			outline: 2px solid var(--highlight);
+			outline-offset: 2px;
+		}
+	}
+
+	.invite-arrival__name--inline {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: end;
+		gap: 8px;
+		max-width: none;
+	}
+
+	.invite-arrival__error {
+		flex-basis: 100%;
+		color: var(--warning-text);
+		font-size: var(--font-size-xs);
+	}
+
+	.take-follow-up {
+		display: grid;
+		gap: 16px;
 	}
 
 	/* ---------- meta row (rendered inside Interact's action row) ---------- */

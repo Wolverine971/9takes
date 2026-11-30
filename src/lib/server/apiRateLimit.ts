@@ -43,7 +43,11 @@ export type RateLimitBucket =
 	| 'chorus_mirror_global'
 	| 'auth_login'
 	| 'auth_register'
-	| 'password_change';
+	| 'password_change'
+	| 'question_invite_create'
+	| 'question_invite_accept'
+	| 'question_invite_email_recipient'
+	| 'question_invite_email_global';
 
 export type RateLimitRule = {
 	limit: number;
@@ -83,7 +87,13 @@ export const RATE_LIMIT_RULES: Record<RateLimitBucket, RateLimitRule> = {
 	auth_login: { limit: 20, windowMs: 15 * 60 * 1000 },
 	auth_register: { limit: 10, windowMs: 60 * 60 * 1000 },
 	// Current-password checks when a signed-in user sets a new password.
-	password_change: { limit: 5, windowMs: 15 * 60 * 1000 }
+	password_change: { limit: 5, windowMs: 15 * 60 * 1000 },
+	// Personal question links: making one, and answering through one.
+	question_invite_create: { limit: 20, windowMs: 60 * 60 * 1000 },
+	question_invite_accept: { limit: 30, windowMs: 60 * 60 * 1000 },
+	// "They answered" emails: per recipient address, and across the whole site, per day.
+	question_invite_email_recipient: { limit: 10, windowMs: 24 * 60 * 60 * 1000 },
+	question_invite_email_global: { limit: 200, windowMs: 24 * 60 * 60 * 1000 }
 };
 
 /** Subject for buckets that count every caller together. */

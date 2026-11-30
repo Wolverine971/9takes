@@ -1,5 +1,6 @@
 // src/routes/personality-analysis/[slug]/+page.server.ts
 import { getReviewedPersonTypes } from '$lib/reviewedPersonTypes';
+import { resolveModifiedAt } from '$lib/utils/modifiedDate';
 import type { PageServerLoad } from './$types';
 import { dev } from '$app/environment';
 import { error, redirect } from '@sveltejs/kit';
@@ -240,7 +241,8 @@ export const load: PageServerLoad = async (event) => {
 
 	const wordCount = countRenderableWords(content);
 	const publishedAt = personData.published_at ?? personData.date ?? personData.created_at;
-	const modifiedAt = personData.lastmod ?? publishedAt;
+	// An evening publish is the next day in UTC; never show "updated" before "published".
+	const modifiedAt = resolveModifiedAt(personData.lastmod, publishedAt);
 
 	return {
 		post: {

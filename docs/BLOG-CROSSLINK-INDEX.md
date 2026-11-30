@@ -1,3 +1,4 @@
+<!-- docs/BLOG-CROSSLINK-INDEX.md -->
 # Blog Cross-Link Index
 
 _Generated: 2026-11-29 by `pnpm gen:crosslinks` (scripts/generate-crosslink-report.js)_
@@ -132,7 +133,7 @@ nearly every person, but those are not contextual links).
 ## People pages that need links
 
 A people page "needs links" with 2 or fewer contextual links in (blog posts + other people pages).
-**211 of 474** people pages need links; 68 have none.
+**213 of 474** people pages need links; 69 have none.
 Unlinked mentions on other people pages are queued in `link-opportunities.md` §4.
 
 | Person | Impressions | Position | Blog links in | People links in |
@@ -169,7 +170,7 @@ Unlinked mentions on other people pages are queued in `link-opportunities.md` §
 
 | In | Out | Impressions | Page |
 |---|---|---|---|
-| 214 | 17 | 1,870 | `/enneagram-corner/enneagram-types-in-stress` |
+| 213 | 17 | 1,870 | `/enneagram-corner/enneagram-types-in-stress` |
 | 194 | 41 | 7,552 | `/enneagram-corner/enneagram-wings-complete-guide` |
 | 169 | 16 | 13,556 | `/enneagram-corner/enneagram-instinctual-subtypes` |
 | 163 | 15 | 2,678 | `/enneagram-corner/enneagram-type-3` |
@@ -180,7 +181,7 @@ Unlinked mentions on other people pages are queued in `link-opportunities.md` §
 | 129 | 14 | 1,895 | `/enneagram-corner/enneagram-type-5` |
 | 125 | 15 | 883 | `/enneagram-corner/enneagram-type-8` |
 | 111 | 13 | 365 | `/enneagram-corner/enneagram-type-1` |
-| 107 | 17 | 951 | `/enneagram-corner/enneagram-type-2` |
+| 106 | 17 | 951 | `/enneagram-corner/enneagram-type-2` |
 | 63 | 25 | 2,257 | `/enneagram-corner/relationship-communication-guide` |
 | 56 | 14 | 171 | `/enneagram-corner/enneagram-connecting-lines` |
 | 35 | 10 | 456 | `/enneagram-corner/beginners-guide-to-determining-your-enneagram-type` |
@@ -297,7 +298,7 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | 2,034 | 8.5 | 15 (15/0) | 6 (6/0) | The Enneagram's Place in Personality Science: An Honest Audit | `/enneagram-corner/enneagram-vs-personality-frameworks-comparison` |
 | 1,895 | 11.8 | 129 (55/74) | 14 (14/0) | Enneagram Type 5: Observer - Inside the Fortress Mind | `/enneagram-corner/enneagram-type-5` |
 | 1,892 | 8.1 | 12 (7/5) | 15 (15/0) | Enneagram and Addiction: Why Each Type Self-Medicates Differently | `/enneagram-corner/mental-health/enneagram-addiction-recovery-guide` |
-| 1,870 | 18.2 | 214 (72/142) | 17 (17/0) | Enneagram Types in Stress: Stress Points, Arrows, and the Loop Undern… | `/enneagram-corner/enneagram-types-in-stress` |
+| 1,870 | 18.2 | 213 (72/141) | 17 (17/0) | Enneagram Types in Stress: Stress Points, Arrows, and the Loop Undern… | `/enneagram-corner/enneagram-types-in-stress` |
 | 1,560 | 11.1 | 30 (15/15) | 9 (9/0) | Why Type 6 Isn't the Only Anxious Type (Every Type's Hidden Anxiety P… | `/enneagram-corner/mental-health/enneagram-anxiety-complete-guide` |
 | 1,531 | 51.9 | 150 (52/98) | 28 (17/11) | Enneagram Type 6: Loyalist - Search for Solid Ground | `/enneagram-corner/enneagram-type-6` |
 | 1,472 | 51.6 | 5 (5/0) | 19 (19/0) | The 9 Coworker Types: Each Enneagram as Boss, Peer, Report | `/enneagram-corner/enneagram-types-working-in-teams` |
@@ -309,7 +310,7 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | 1,176 | 7.0 | 4 (4/0) | 15 (15/0) | Best Compliments for Each Enneagram Type | `/enneagram-corner/biggest-compliments-to-give-each-enneagram-type` |
 | 1,039 | 7.0 | 17 (17/0) | 23 (23/0) | Why You Can't Stop Overthinking (Your Enneagram Type Explains It) | `/enneagram-corner/why-you-cant-stop-overthinking-enneagram` |
 | 978 | 8.3 | 26 (25/1) | 25 (25/0) | How Each Enneagram Type Self-Sabotages Success (And How to Stop) | `/enneagram-corner/how-each-enneagram-type-self-sabotages-success` |
-| 951 | 35.5 | 107 (53/54) | 17 (17/0) | Enneagram Type 2: Helper - The One-Way Mirror | `/enneagram-corner/enneagram-type-2` |
+| 951 | 35.5 | 106 (53/53) | 17 (17/0) | Enneagram Type 2: Helper - The One-Way Mirror | `/enneagram-corner/enneagram-type-2` |
 | 929 | 11.1 | 10 (9/1) | 5 (5/0) | 9 Childhood Stereotypes Based on the Enneagram | `/enneagram-corner/enneagram-childhood-stereotypes` |
 | 915 | 18.7 | 3 (2/1) | 17 (17/0) | Enneagram Parenting Styles: Why You Parent the Way You Do | `/enneagram-corner/enneagram-parenting-styles` |
 | 883 | 10.1 | 125 (50/75) | 15 (15/0) | Enneagram Type 8: Challenger - Behind the Armor | `/enneagram-corner/enneagram-type-8` |

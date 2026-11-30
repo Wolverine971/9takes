@@ -129,6 +129,10 @@ const ROUTE_FILES = {
 		'src/routes/enneagram-corner/subtopic/[slug]/+page.server.ts'
 	],
 	enneagramTest: ['src/routes/enneagram-test/+page.svelte'],
+	whatWouldYouDo: [
+		'src/routes/what-would-you-do/+page.svelte',
+		'src/lib/data/scenarioQuestions.json'
+	],
 	enneagramRankings: [
 		'src/routes/enneagram-corner/enneagram-type-rankings/+page.svelte',
 		'src/routes/enneagram-corner/enneagram-type-rankings/+page.server.ts',
@@ -569,6 +573,13 @@ export function buildStaticPages({ posts, peoplePosts, questions }) {
 			loc: `${SITE_URL}/enneagram-test`,
 			lastmod: resolveStaticLastmod({
 				routePaths: ROUTE_FILES.enneagramTest,
+				siteFallbackLastmod
+			})
+		},
+		{
+			loc: `${SITE_URL}/what-would-you-do`,
+			lastmod: resolveStaticLastmod({
+				routePaths: ROUTE_FILES.whatWouldYouDo,
 				siteFallbackLastmod
 			})
 		},

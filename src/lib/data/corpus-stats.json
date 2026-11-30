@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-11-30T02:43:34.775Z",
+  "generated_at": "2026-11-30T04:58:19.520Z",
   "totals": {
     "published": 474,
     "unpublished_drafts": 107
@@ -1031,9 +1031,9 @@
     "avg_new_per_month": 10
   },
   "freshness": {
-    "updated_last_30_days": 11,
-    "updated_last_90_days": 29,
-    "share_updated_last_90_days": 0.0612,
+    "updated_last_30_days": 12,
+    "updated_last_90_days": 30,
+    "share_updated_last_90_days": 0.0633,
     "missing_lastmod": 0
   },
   "min_domain_size": 10,

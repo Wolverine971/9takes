@@ -120,3 +120,33 @@ So the "Lean" option under "Two sizes" above is not a new test. Another share bu
 Host and Table share one build (a room that opens when everyone is in) and are the only two with evidence in 9takes' own history. No approach is chosen yet.
 
 Still open: which approach DJ wants to bet on, what the 2023-10-21 occasion was, whether a sender's take is marked for the people they invite (takes are anonymous today), and which relationships first.
+
+## DJ's direction 2026-11-29 (third pass)
+
+- **2023-10-21** was probably a meetup where DJ showed 9takes and people answered live. He doesn't remember for certain and doesn't get many chances to do that, so in-person rooms run by him are not a repeatable source.
+- **Questions are the lever he wants to pull.** Conflict and conflict-resolution situations in particular: something happened with a girlfriend or boyfriend, how would you respond? A good scenario gets many different answers.
+- **The mechanic he wants is the personal invite link.** A logged-in person gets a unique link for a question, tied to their profile. The friend can tell who sent it. After the friend answers, they see what the sender said. The sender is notified that the friend answered and can see that take. DJ called the notice "a good trigger".
+
+Not decided: whether the friend needs an account to answer (DJ described the friend logging in; only 7 people registered in 89 days and 66 of 82 takes were anonymous, so the recommendation is no account for the friend, just a first name), whether the sender needs a full account or only a first name and email, and lean or ambitious. Nothing is built.
+
+Scenario question rules proposed: one specific moment instead of a topic, stop right before the response ("what do you say?"), no obvious villain, readable in a text preview, answerable in a sentence or two.
+
+## Built 2026-11-29
+
+DJ's calls: ambitious version; no signup wall anywhere; the sender gives a first name and an email (no password); the friend needs nothing; the eight scenario drafts are approved and are released spread out, never all at once.
+
+**What exists** (code landed uncommitted in the main working copy on 2026-11-29; migration `20261129120000_question_invites.sql` applied to production the same day):
+
+- **Send card under your take** (`QuestionInviteCard.svelte`). First name and email the first time, nothing after that on the same browser. It makes a personal link (`/questions/<slug>?via=<invite id>`) and opens the share sheet with "I answered. You can't read mine until you do." It replaces the reply-email tray in that spot, so there is one email ask.
+- **Friend arrives** to "DJ answered this and sent it to you. You can't read DJ's take until you give yours", with an optional first-name field. After they answer, the sender's take opens under their own, and the same send card offers them a link of their own.
+- **Sender is told.** One email per answer ("Sam answered the question you sent"), carrying the name and the question, never the take. On the question page and on `/your-people` the sender sees each person's take next to their own. `/your-people` opens from the browser that made the links, from the link in the email, or signed in.
+- **Privacy.** Both takes stay ordinary anonymous takes in the public room. Only the two people on a link are told whose take is whose. The sender's email never reaches the browser.
+- **Scenarios.** The bank is `src/lib/data/scenarioQuestions.json`, in release order. A daily job releases the next one a week after the last (the first on the first run after deploy). `/what-would-you-do` leads with the current one and lists earlier ones; a scenario's "next" link goes to another scenario.
+
+**Tested:** unit tests for the link logic, release timing and the send card; one real run in a browser against production data on 2026-11-29 (sender answered and made a link, a second visitor opened it, answered and saw the sender's take, the sender saw the answer on the question page and on `/your-people`). Test rows were removed afterward.
+
+**Not yet proven:** the "they answered" email has not been sent for real. Local development cannot send Gmail (the key fails to parse locally), so the first real send will be in production. Check the first one arrives.
+
+**Read it by:** share of answerers who make a link, share of links that get an answer, share of senders who come back. PostHog events: `question_invite_prompt_shown`, `question_invite_link_created`, `question_shared_from_invite_card`. Rows: `question_invites`, `question_invite_answers`.
+
+**Found along the way, not fixed:** two database triggers both adjust a question's take counter when a take is added, and one of them counts hidden takes. A question with hidden takes shows a count that is too high after its next new take (the top question shows 62 with 58 visible).

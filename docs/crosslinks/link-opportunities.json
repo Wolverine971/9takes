@@ -17,7 +17,7 @@
 		"gateDebt": 0,
 		"topBlog": 37,
 		"peopleBridge": 14,
-		"peopleToPeople": 6,
+		"peopleToPeople": 8,
 		"skipped": 388
 	},
 	"gateDebt": [],
@@ -1423,6 +1423,25 @@
 			"typeClaim": null
 		},
 		{
+			"id": "/personality-analysis/meghan-markle -> /personality-analysis/kate-middleton",
+			"source": {
+				"url": "/personality-analysis/meghan-markle",
+				"file": "src/blog/people/drafts/Meghan-Markle.md",
+				"outCount": 5
+			},
+			"target": {
+				"url": "/personality-analysis/kate-middleton",
+				"name": "Kate Middleton",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 223,
+			"anchor": "Kate Middleton",
+			"excerpt": "The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eating avocados. A 2021 [Bot Sentinel analysis of 114,000 tweets](https://botsentinel.com/reports/documents/duke-and-duchess-of-sussex/report-10-26-2021.pdf) identified 83 accounts as responsible for about 70 percent of the hateful content it studied and described their activity as coordinated. Meghan said the Palace did not defend her.",
+			"typeClaim": null
+		},
+		{
 			"id": "/personality-analysis/steve-jobs -> /personality-analysis/steve-wozniak",
 			"source": {
 				"url": "/personality-analysis/steve-jobs",
@@ -1436,9 +1455,9 @@
 				"impressions": 0,
 				"position": null
 			},
-			"line": 150,
+			"line": 250,
 			"anchor": "Steve Wozniak",
-			"excerpt": "Steve Wozniak put it differently: \"His reality distortion is when he has an illogical vision for the future, such as telling me that I could design the Breakout game in only a few days. You realize it can't be true, but he somehow makes it true.\"",
+			"excerpt": "The next eleven years were what journalists called \"the wilderness.\" He founded NeXT Computer — beautiful, expensive, a commercial failure. He bought Pixar — a money pit that nearly bankrupted him. The press mocked him as a slick marketer who had ridden Steve Wozniak's coattails. By 1993, he'd reached his nadir, folding NeXT's hardware operation and laying off most of the staff.",
 			"typeClaim": null
 		},
 		{
@@ -1480,22 +1499,41 @@
 			"typeClaim": null
 		},
 		{
-			"id": "/personality-analysis/meghan-markle -> /personality-analysis/kate-middleton",
+			"id": "/personality-analysis/callum-turner -> /personality-analysis/austin-butler",
 			"source": {
-				"url": "/personality-analysis/meghan-markle",
-				"file": "src/blog/people/drafts/Meghan-Markle.md",
-				"outCount": 8
+				"url": "/personality-analysis/callum-turner",
+				"file": "src/blog/people/drafts/Callum-Turner.md",
+				"outCount": 2
 			},
 			"target": {
-				"url": "/personality-analysis/kate-middleton",
-				"name": "Kate Middleton",
-				"inCount": 0,
-				"impressions": 0,
-				"position": null
+				"url": "/personality-analysis/austin-butler",
+				"name": "Austin Butler",
+				"inCount": 2,
+				"impressions": 50,
+				"position": 7
 			},
-			"line": 223,
-			"anchor": "Kate Middleton",
-			"excerpt": "The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eating avocados. A 2021 [Bot Sentinel analysis of 114,000 tweets](https://botsentinel.com/reports/documents/duke-and-duchess-of-sussex/report-10-26-2021.pdf) identified 83 accounts as responsible for about 70 percent of the hateful content it studied and described their activity as coordinated. Meghan said the Palace did not defend her.",
+			"line": 231,
+			"anchor": "Austin Butler",
+			"excerpt": "Austin Butler told TV Insider in 2024 that the friendship between the two airmen drew him to the project.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/robert-greene -> /personality-analysis/rick-rubin",
+			"source": {
+				"url": "/personality-analysis/robert-greene",
+				"file": "src/blog/people/drafts/Robert-Greene.md",
+				"outCount": 4
+			},
+			"target": {
+				"url": "/personality-analysis/rick-rubin",
+				"name": "Rick Rubin",
+				"inCount": 2,
+				"impressions": 4,
+				"position": 9
+			},
+			"line": 251,
+			"anchor": "Rick Rubin",
+			"excerpt": "In his December 2023 conversation with Rick Rubin, Greene acknowledged the book’s appeal to people who wanted to manipulate others. He also saw it as a way for readers to recognize those tactics when others used them.",
 			"typeClaim": null
 		},
 		{

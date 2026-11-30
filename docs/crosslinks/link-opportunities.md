@@ -1,3 +1,4 @@
+<!-- docs/crosslinks/link-opportunities.md -->
 # Link Opportunities
 
 _Generated: 2026-11-29 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
@@ -77,13 +78,15 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-6 unlinked mentions found; top 6 after caps.
+10 unlinked mentions found; top 8 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
 | `/personality-analysis/hunter-biden` (0, 14) | `src/blog/people/drafts/Andrew-Callaghan.md` (L283) | "Hunter Biden" | In July 2025, Channel 5 posted a three-hour interview with Hunter Biden that made national news. Biden tore into George Clooney and the Dem… |
-| `/personality-analysis/steve-wozniak` (0, 0) | `src/blog/people/drafts/Steve-Jobs.md` (L150) | "Steve Wozniak" | Steve Wozniak put it differently: "His reality distortion is when he has an illogical vision for the future, such as telling me that I coul… |
+| `/personality-analysis/kate-middleton` (0, 0) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |
+| `/personality-analysis/steve-wozniak` (0, 0) | `src/blog/people/drafts/Steve-Jobs.md` (L250) | "Steve Wozniak" | The next eleven years were what journalists called "the wilderness." He founded NeXT Computer — beautiful, expensive, a commercial failure.… |
 | `/personality-analysis/kate-middleton` (0, 0) | `src/blog/people/drafts/Keira-Knightley.md` (L224) | "Kate Middleton" | She opened a second front in 2018 with "The Weaker Sex," an essay about her daughter's 2015 birth, published in the collection <em>Feminist… |
 | `/personality-analysis/amanda-seyfried` (0, 0) | `src/blog/people/drafts/Sydney-Sweeney.md` (L383) | "Amanda Seyfried" | Her public response was characteristically contained. She tagged Amanda Seyfried on Instagram: "So happy everyone has been enjoying it." No… |
-| `/personality-analysis/kate-middleton` (0, 0) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |
+| `/personality-analysis/austin-butler` (2, 50) | `src/blog/people/drafts/Callum-Turner.md` (L231) | "Austin Butler" | Austin Butler told TV Insider in 2024 that the friendship between the two airmen drew him to the project. |
+| `/personality-analysis/rick-rubin` (2, 4) | `src/blog/people/drafts/Robert-Greene.md` (L251) | "Rick Rubin" | In his December 2023 conversation with Rick Rubin, Greene acknowledged the book’s appeal to people who wanted to manipulate others. He also… |
 | `/personality-analysis/geoffrey-hinton` (2, 0) | `src/blog/people/drafts/Sam-Altman.md` (L406) | "Geoffrey Hinton" | Geoffrey Hinton, Stuart Russell, Nobel economists Oliver Hart and Joseph Stiglitz, and dozens of other prominent figures [signed an open le… |

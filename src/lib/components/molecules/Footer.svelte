@@ -10,6 +10,7 @@
 	const mainLinks = [
 		{ href: '/', label: 'Home' },
 		{ href: '/questions', label: 'Questions' },
+		{ href: '/what-would-you-do', label: 'What Would You Do?' },
 		{ href: '/enneagram-test', label: 'Enneagram Test' },
 		{ href: '/manifesto', label: 'Manifesto' },
 		{ href: '/about', label: 'About' },

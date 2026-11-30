@@ -1,0 +1,34 @@
+[
+	{
+		"key": "im-fine-then-quiet",
+		"question": "Your partner says \"I'm fine\" and goes quiet for the rest of the night. What do you do?"
+	},
+	{
+		"key": "walks-out-mid-argument",
+		"question": "Mid-argument, your partner walks out of the room. Do you follow or let them go?"
+	},
+	{
+		"key": "apologized-still-cold",
+		"question": "You apologized. They said \"it's fine\" but are still cold two days later. What now?"
+	},
+	{
+		"key": "private-thing-as-a-joke",
+		"question": "Your partner jokes about something you told them in private, in front of friends. Everyone laughs. What do you do right then?"
+	},
+	{
+		"key": "talk-now-or-time",
+		"question": "You're still angry and they want to talk it out right now. Do you talk or ask for time?"
+	},
+	{
+		"key": "venting-and-you-see-the-fix",
+		"question": "They're venting about their day and you can see exactly what they should do. Do you say it?"
+	},
+	{
+		"key": "told-their-mom-about-the-fight",
+		"question": "You find out your partner told their mom about a fight you two had. Is that a problem? What do you say?"
+	},
+	{
+		"key": "friend-cancels-third-time",
+		"question": "Your friend cancels last minute for the third time, with a good reason again. What do you text back?"
+	}
+]

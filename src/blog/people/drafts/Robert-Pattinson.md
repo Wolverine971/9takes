@@ -6,7 +6,7 @@ description: 'Robert Pattinson spent a decade playing freaks, lies in interviews
 author: 'DJ Wayne'
 date: '2025-03-24'
 loc: 'https://9takes.com/personality-analysis/robert-pattinson'
-lastmod: '2026-02-10'
+lastmod: '2026-11-29'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

@@ -65,6 +65,8 @@ src/
 │   ├── account/               # User profile, unsubscribe
 │   ├── intake/[token]/        # Token-gated consulting intake forms
 │   ├── host-desk/[token]/     # One-tap host reply page (signed link from the daily digest email)
+│   ├── what-would-you-do/     # Scenario questions front door (one released a week)
+│   ├── your-people/           # Private: questions you sent via a personal link + who answered
 │   ├── followme/              # Follow-me landing/redirect
 │   ├── admin/                 # Admin panel (see table below)
 │   ├── api/                   # Server endpoints (see API section)
@@ -120,6 +122,8 @@ src/
 - `apiRateLimit.ts` - Per-subject API rate limiting (backed by `api_rate_limit_events`)
 - `nineTakes.ts` / `nineTakesGenerator.ts` / `nineTakesVoices.ts` - Per-type AI takes generation
 - `giveFirstFunnel.ts` - Give-first funnel event recording
+- `questionInvites.ts` - Personal question links: no-account sender (first name + email), friend answers before seeing the sender's take, "they answered" email, `/your-people`
+- `scenarioQuestions.ts` - "What would you do?" scenarios: bank in `src/lib/data/scenarioQuestions.json`, weekly release, next-scenario pick
 - `emailSequences.ts` / `emailAdminSequences.ts` - Drip sequence logic
 - `welcomeSequenceGuards.ts` / `welcomeSequenceReturns.ts` - Welcome flow guards
 - `reactivationCandidates.ts` / `reactivationRepermission.ts` - Reactivation sequence logic
@@ -203,6 +207,7 @@ Admin access is enforced by `src/lib/server/adminAuth.ts` and layout `+layout.se
 | `api/cron/send-scheduled-emails/`             | Cron: send scheduled campaign emails                                  |
 | `api/cron/classify-questions/`                | Cron: Jev files questions whose topics are missing or stale           |
 | `api/cron/tag-chorus-questions/`              | Cron: async tagging for chorus questions                              |
+| `api/cron/release-scenario/`                  | Cron: release the next "What would you do?" scenario (one a week)     |
 | `api/cta-event/`                              | CTA impression/tap events for copy experiments                        |
 | `api/email/re-permission/`                    | Reactivation re-permission yes/no links                               |
 | `api/enneagram-test/`                         | Enneagram test (T-42): save results, result/friend-link tokens, reads |
@@ -211,6 +216,7 @@ Admin access is enforced by `src/lib/server/adminAuth.ts` and layout `+layout.se
 | `api/notifications/`                          | Notification read/unread state                                        |
 | `api/person-suggestions/`                     | Public POST: famous-person suggestions                                |
 | `api/personality-analysis/[slug]/discussion/` | Per-visitor half of an ISR-cached personality page                    |
+| `api/question-invites/`                       | Personal question links: create, `accept/` (friend answered), `stop/` |
 | `api/questions/typeahead/`                    | Authenticated question typeahead (Supabase RPC)                       |
 | `api/questions/upload-image/`                 | Question image upload                                                 |
 | `api/reply-notifications/`                    | Reply-notification return + unsubscribe links                         |
@@ -233,6 +239,7 @@ Cron endpoints verify `CRON_SECRET`; the Resend webhook verifies `RESEND_WEBHOOK
 - `blogs_famous_people` - Celebrity analyses with full metadata
 - `blogs_famous_people_history` - Audit trail for celebrity blog changes
 - `blog_comments` - Comments on blog posts
+- `question_invites` / `question_invite_answers` - Personal question links (`?via=<invite id>`): who sent a question, and which friend takes came back through it. Service role only (`src/lib/server/questionInvites.ts`)
 - `coaching_waitlist` - Consultation signup leads
 - `admin_settings` - Feature flags and config (e.g., demo mode)
 - `comment_likes` / `subscriptions` - Engagement features
@@ -465,6 +472,7 @@ Run via `pnpm <alias>` where available:
 - **Add page**: Create `+page.svelte` and optionally `+page.server.ts`
 - **Database changes**: Add migration in `supabase/migrations/`, regenerate types, update affected RPCs
 - **Add cron job**: Drop a `+server.ts` under `src/routes/api/cron/`, guard with `CRON_SECRET`, register in `vercel.json`
+- **Add or reorder scenario questions**: edit `src/lib/data/scenarioQuestions.json` (ordered; `key` is permanent once released, `"hold": true` skips one). The daily cron releases the next one a week after the last, so nothing needs scheduling. A scenario is one specific moment that stops right before the response, with no obvious villain, readable in a text preview
 
 ## Testing
 
