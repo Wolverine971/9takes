@@ -1,0 +1,237 @@
+{
+  "date": "2026-11-30",
+  "scope": {
+    "profilePairs": 638,
+    "extraImages": 9,
+    "filesInVisualContactSheets": 647,
+    "overviewSheets": 22,
+    "closeUpCandidates": 41,
+    "darkAndLightReviews": 12,
+    "additionalShoulderReviews": 2
+  },
+  "method": "Visual overview of every installed profile pair’s full image; enlarged review of 41 candidates; dark/light review of 12 candidates plus two shoulder crops. Alpha topology and top-edge occupancy were used only for triage. Compared every thumbnail to its full image at 64px; maximum mean alpha difference 0.104/255, consistent with resizing/compression rather than a mismatched crop.",
+  "sadie": {
+    "status": "approved repair already committed on local main",
+    "commit": "3bfc659a1",
+    "hashesVerified": true
+  },
+  "findings": [
+    {
+      "id": 469,
+      "name": "Julia Roberts",
+      "priority": "priority",
+      "category": "Hair cutout",
+      "observation": "Long straight runs, repeated punched-out holes, and ragged edges on both sides of the hair. Closest match to Sadie’s previous defect.",
+      "recommendation": "Rebuild the mask from a verified original photograph; preserve strands without the perforated fringe.",
+      "files": [
+        {
+          "full": "static/types/7s/Julia-Roberts.webp",
+          "fullSha256": "d051ebf4f35443b3178bd4e85bb6da75ede1ff0a83b2a448ed8b2bc099c22d70",
+          "thumbnail": "static/types/7s/s-Julia-Roberts.webp",
+          "thumbnailSha256": "98dcbc6ad3648ccdefdf836ffca94dabe7648c5490439a7d69537964dc97df76"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/review-469.jpg"
+    },
+    {
+      "id": 500,
+      "name": "Stavros Halkias",
+      "priority": "priority",
+      "category": "Hair cutout",
+      "observation": "Obvious holes and a jagged, eaten-away outline across the crown and side curls.",
+      "recommendation": "Rebuild the mask from a verified original photograph and retain the photographed wisps.",
+      "files": [
+        {
+          "full": "static/types/7s/Stavros-Halkias.webp",
+          "fullSha256": "255275d38dff36efe506f90b106567e0764f14aee5a56bf4ec9162656a3a8384",
+          "thumbnail": "static/types/7s/s-Stavros-Halkias.webp",
+          "thumbnailSha256": "e85b6cec52a2c5eb0b044d9eb00fa72ad6248e18def57b741504238fc22b4063"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/review-500.jpg"
+    },
+    {
+      "id": 341,
+      "name": "Yang Zhilin",
+      "priority": "priority",
+      "category": "Top clipping",
+      "observation": "A flat horizontal section of the hair meets the top canvas edge; there is no headroom.",
+      "recommendation": "Reframe from an original with the entire crown visible, then restore the template alignment.",
+      "files": [
+        {
+          "full": "static/types/5s/Yang-Zhilin.webp",
+          "fullSha256": "8fec3b1c8846a076fa7cd43a258c2c7badfafd2a55b416cfd59f9f7baf1778b5",
+          "thumbnail": "static/types/5s/s-Yang-Zhilin.webp",
+          "thumbnailSha256": "f5df6145e6839c9108a61d3f1167d662e527f1d885dbdd3c26274e91dc84f484"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/review-341.jpg"
+    },
+    {
+      "id": 439,
+      "name": "Brittany Broski",
+      "priority": "priority",
+      "category": "Top clipping",
+      "observation": "The high ponytail is clipped flush with the top of the canvas.",
+      "recommendation": "Reframe with space above the complete ponytail while preserving ear-to-ear template placement.",
+      "files": [
+        {
+          "full": "static/types/7s/Brittany-Broski.webp",
+          "fullSha256": "64de05334151ddc0fc16744b68b24b9efa9893d9b60977d1be1e178deb372d6c",
+          "thumbnail": "static/types/7s/s-Brittany-Broski.webp",
+          "thumbnailSha256": "32d5e7b65f600274a117e56268d3f76a82c6076650e63e8d3c3bbbb8a45d0c74"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/review-439.jpg"
+    },
+    {
+      "id": 203,
+      "name": "Tom Cruise",
+      "priority": "priority",
+      "category": "Hair edge",
+      "observation": "A hard gray outline and pointed, angular shape above the left side of the crown make the cutout look artificial.",
+      "recommendation": "Revisit the original photograph and rebuild the hair mask with a natural edge.",
+      "files": [
+        {
+          "full": "static/types/3s/Tom-Cruise.webp",
+          "fullSha256": "03f5e0b63bd04343d562fe2aed01adf3b7dd97cd3e73814ceb96b274931019e6",
+          "thumbnail": "static/types/3s/s-Tom-Cruise.webp",
+          "thumbnailSha256": "356dd80f0a5f34edb938116b2be6288c23caa7f533f1aa35d5b9becfdf59ea1a"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/review-203.jpg"
+    },
+    {
+      "id": 163,
+      "name": "Margaret Qualley",
+      "priority": "priority",
+      "category": "Shoulder crop",
+      "observation": "The image ends in a narrow, tilted rectangular slab across the upper chest; both shoulders are abruptly truncated inside the transparent canvas.",
+      "recommendation": "Use a real source photo with complete shoulders, then recompose the portrait.",
+      "files": [
+        {
+          "full": "static/types/3s/Margaret-Qualley.webp",
+          "fullSha256": "55ab71e2429f4f725c80d1b1aa177011c1ec1e6c47af51e143c5f2f59e72f486",
+          "thumbnail": "static/types/3s/s-Margaret-Qualley.webp",
+          "thumbnailSha256": "a7716753632700615a5ea036f723ddf80747fd3df8b1f4235428a11e9fa37cc2"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/review-163.jpg"
+    },
+    {
+      "id": 78,
+      "name": "Richard Simmons",
+      "priority": "cleanup",
+      "category": "Background fringe",
+      "observation": "A broad gray/translucent fringe remains around the curls, especially visible on dark backgrounds.",
+      "recommendation": "Refine edge alpha against the original photo without removing curl strands.",
+      "files": [
+        {
+          "full": "static/types/2s/Richard-Simmons.webp",
+          "fullSha256": "ea7b3c712415c4d7dd6d51d7c6c7d2d2fd9781b529fe029087c5823c5db7abaa",
+          "thumbnail": "static/types/2s/s-Richard-Simmons.webp",
+          "thumbnailSha256": "fecbdfb2b98b61e86a6b84e61ab2bee66c7b0c66e96ee56792a469755a40c63b"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/review-78.jpg"
+    },
+    {
+      "id": 490,
+      "name": "Pamela Anderson",
+      "priority": "cleanup",
+      "category": "Background fringe",
+      "observation": "A broad pale rim around the hair, especially on the viewer’s right, produces a sticker-like silhouette on dark backgrounds.",
+      "recommendation": "Check the original hair boundary and remove background spill through the mask.",
+      "files": [
+        {
+          "full": "static/types/7s/Pamela-Anderson.webp",
+          "fullSha256": "2f9140edc3e13a625179b046c938b4677ee5a7c1650dd18ec908dad53acef795",
+          "thumbnail": "static/types/7s/s-Pamela-Anderson.webp",
+          "thumbnailSha256": "31077d50b8819f2ee8a278c9acab429fb660d527e85bb600cad00938acb87dd3"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/review-490.jpg"
+    },
+    {
+      "id": 116,
+      "name": "Dalton Caldwell",
+      "priority": "cleanup",
+      "category": "Hard outline",
+      "observation": "The crown has an angular cut edge and a pale rim. The same image is installed under both Dalton-Cadwell and Dalton-Caldwell in type 3.",
+      "recommendation": "Refine the original mask and update both duplicate filenames together.",
+      "files": [
+        {
+          "full": "static/types/3s/Dalton-Cadwell.webp",
+          "fullSha256": "86f78ee39afbc0eb6944346e64b3d18799fc760082e2bca7a5ef77276b48cc3d",
+          "thumbnail": "static/types/3s/s-Dalton-Cadwell.webp",
+          "thumbnailSha256": "562949f6d3da42d256ff3f1f98e31bdf6c8ce770d5efcb52dff713a5298f27c8"
+        },
+        {
+          "full": "static/types/3s/Dalton-Caldwell.webp",
+          "fullSha256": "86f78ee39afbc0eb6944346e64b3d18799fc760082e2bca7a5ef77276b48cc3d",
+          "thumbnail": "static/types/3s/s-Dalton-Caldwell.webp",
+          "thumbnailSha256": "562949f6d3da42d256ff3f1f98e31bdf6c8ce770d5efcb52dff713a5298f27c8"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/review-116.jpg"
+    },
+    {
+      "id": 375,
+      "name": "John Krasinski",
+      "priority": "cleanup",
+      "category": "Background fringe",
+      "observation": "A thin but conspicuous pale outline follows the crown and outer silhouette on dark backgrounds.",
+      "recommendation": "Compare with the original lighting, then reduce only background fringe rather than genuine highlights.",
+      "files": [
+        {
+          "full": "static/types/6s/John-Krasinski.webp",
+          "fullSha256": "0204843726ed4a6123873d76d95e02857d7d738c33207ade7e2f52862db43b76",
+          "thumbnail": "static/types/6s/s-John-Krasinski.webp",
+          "thumbnailSha256": "285cc7fad0ee013acce29952a93cb02a30a3e08196686d7e361eebabb59092b1"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/review-375.jpg"
+    },
+    {
+      "id": 133,
+      "name": "Halle Berry",
+      "priority": "framing",
+      "category": "Shoulder framing",
+      "observation": "A narrow rectangular crop floats inside the canvas, truncating the right shoulder and bottom of the torso. Hair itself is not a priority defect.",
+      "recommendation": "Consider a wider original with complete shoulders.",
+      "files": [
+        {
+          "full": "static/types/3s/Halle-Berry.webp",
+          "fullSha256": "47a6ec9c2ef90168353fdeb7f15646b7219a57fa02144bdca55e0e449579eabd",
+          "thumbnail": "static/types/3s/s-Halle-Berry.webp",
+          "thumbnailSha256": "fa10f4b3a9a5facff28e9c08dcd44a366dd6bc33a186186f15250e6f569b5637"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/shoulder-review.jpg"
+    },
+    {
+      "id": 237,
+      "name": "Frank Ocean",
+      "priority": "framing",
+      "category": "Shoulder framing",
+      "observation": "Both shoulders are cut off at vertical edges inside the canvas, leaving a narrow head-and-bow-tie portrait. Hair itself is not a priority defect.",
+      "recommendation": "Consider a wider original with complete shoulders.",
+      "files": [
+        {
+          "full": "static/types/4s/Frank-Ocean.webp",
+          "fullSha256": "91e353c9d82ac5e6b95653b4faed196b16e16f110573bac7fba30fb533895b01",
+          "thumbnail": "static/types/4s/s-Frank-Ocean.webp",
+          "thumbnailSha256": "daf413b66cad78c290d5672bd14f56b919879e766cba2125bc92e0061c888bdd"
+        }
+      ],
+      "reviewImage": "output/portrait-audit/2026-11-30/shoulder-review.jpg"
+    }
+  ],
+  "nonFindings": [
+    "Sam Bankman-Fried: transparent curl gaps largely follow natural strands when viewed on light backgrounds; not classified as a damaged cutout.",
+    "Other curly-haired candidates were not flagged on hole counts alone.",
+    "White hair, stage lighting, and natural highlights were not automatically classified as background contamination."
+  ],
+  "limitations": "This is an asset-level visual triage, not a claim that every portrait was reviewed at native resolution, that every source photo is authentic, or that all page-specific CSS crops were exercised. Lower-priority fringe findings should be compared with the originals before editing.",
+  "repairConstraint": "Use actual sourced photographs. Do not use generative face/hair edits or outpainting. Historical Julia Roberts and Stavros Halkias processing notes explicitly record image-generation edits; fetch or recover original real photos rather than treating their saved processed PNGs as photographic originals."
+}
