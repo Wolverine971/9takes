@@ -450,12 +450,12 @@
     },
     {
       "person": "tom-cruise",
-      "author": "Eva Rinaldi",
-      "source": "https://commons.wikimedia.org/wiki/File:Tom_Cruise_(53019318135).jpg",
+      "author": "Lee Jeong Woo (이정우) / Ministry of Culture, Sports and Tourism, Republic of Korea",
+      "source": "https://commons.wikimedia.org/wiki/File:Mission_Impossible_-_The_Final_Reckoning_Press_Conference_(54506483966).jpg",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
       "publicationRightsPending": false,
-      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "modifications": "Original real photograph; non-generative Apple Vision accurate person segmentation supplies alpha only. Original photographed RGB verified unchanged in the cutout before eye leveling, grayscale, tonal adjustment and resizing. No generated face, hair, RGB, alpha or outpainting. Exact unchanged purple template preserved.",
       "adaptationLicense": "CC BY-SA 2.0",
       "images": [
         "/types/3s/Tom-Cruise.webp",
@@ -506,12 +506,12 @@
     },
     {
       "person": "dalton-caldwell",
-      "author": "Photographer unidentified; retained original local photograph",
-      "source": null,
+      "author": "Standard Capital; individual photographer unidentified",
+      "source": "https://www.standardcap.com/partners/dalton",
       "license": "No open reuse license established",
       "licenseUrl": null,
       "publicationRightsPending": true,
-      "modifications": "Photographic background removed with non-generative local Apple Vision segmentation. Original RGB verified unchanged in the cutout before rotation, resizing, grayscale and tonal adjustment. Boundary alpha refined where needed; fixed purple template preserved exactly. No generated face, hair, RGB, outpainting or image-generation mask used.",
+      "modifications": "Original real photograph; non-generative Apple Vision accurate person segmentation supplies alpha only. Original photographed RGB verified unchanged in the cutout before eye leveling, grayscale, tonal adjustment and resizing. No generated face, hair, RGB, alpha or outpainting. Exact unchanged purple template preserved.",
       "adaptationLicense": null,
       "images": [
         "/types/3s/Dalton-Cadwell.webp",

@@ -1,0 +1,287 @@
+{
+  "date": "2026-11-30",
+  "status": "revised_installed_locally",
+  "deployed": false,
+  "revisionOf": "2026-11-30-crop-repairs.json",
+  "reason": "User requested a better Dalton portrait and a more natural Tom Cruise hair silhouette after reviewing the first repair batch.",
+  "scope": {
+    "people": 2,
+    "imagePairs": 3
+  },
+  "template": {
+    "path": "scripts/assets/face-line-template.png",
+    "sha256": "74b6538bbdbf61cb61ce29a7c8e7a97041108f7fdc20851291c1cd388da09344",
+    "eyeCenter": {
+      "x": 540,
+      "y": 490
+    }
+  },
+  "beforeAfterGallery": "output/portrait-repairs/2026-11-30-tom-dalton-v2/index.html",
+  "portraits": [
+    {
+      "name": "Dalton Caldwell",
+      "slug": "dalton-caldwell",
+      "fix": "Replaced the earlier angled portrait with a more frontal official photograph from Standard Capital, with full shoulders and a natural hair silhouette. Both type-3 filename aliases updated.",
+      "source": {
+        "page": "https://www.standardcap.com/partners/dalton",
+        "image": "https://cdn.sanity.io/images/ys06qi2c/production/bb73a298036f4782af0623a22f6805c9ed7d5bcc-6000x4500.jpg",
+        "author": "Standard Capital; individual photographer unidentified",
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "localOriginal": "output/portrait-repairs/2026-11-30-tom-dalton-v2/sources/dalton-official.jpg",
+        "sha256": "8e53ec3e662378d95ebb296bdf4b7b9908697e7318915948bda2fef6f13a717c",
+        "width": 6000,
+        "height": 4500,
+        "modifications": "Original real photograph; non-generative Apple Vision accurate person segmentation supplies alpha only. Original photographed RGB verified unchanged in the cutout before eye leveling, grayscale, tonal adjustment and resizing. No generated face, hair, RGB, alpha or outpainting. Exact unchanged purple template preserved."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30-tom-dalton-v2/sources/dalton-official.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -0.7159712537095358,
+        "height": 1231,
+        "anchorX": 1209.1485048019917,
+        "anchorY": 763.277611016204,
+        "eyeDistance": 165,
+        "topHeadroom": 169.38155958200883,
+        "maskMethod": "Accurate person segmentation",
+        "compositedInput": "person-aligned.png",
+        "compositedHeight": 1232
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30-tom-dalton-v2/dalton-caldwell/person-master.png",
+        "sha256": "0043dc319537eb070a30c09112abe35f5d3f33befc8aee704ebd69373b8b7e74"
+      },
+      "pairs": [
+        {
+          "type": 3,
+          "filename": "Dalton-Cadwell",
+          "assets": {
+            "full": {
+              "path": "static/types/3s/Dalton-Cadwell.webp",
+              "staged": "output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/Dalton-Cadwell.webp",
+              "sha256": "9211cdcef8aacef16ad158c6f3cc5446af1bf7f100d8f25a3d30c63d7ac5059a",
+              "previousSha256": "be58a2084ace28f9963b8bc3b59ea11b1dfaf3b52b0a2387becb6f16968885fa",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 56158
+            },
+            "thumbnail": {
+              "path": "static/types/3s/s-Dalton-Cadwell.webp",
+              "staged": "output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/s-Dalton-Cadwell.webp",
+              "sha256": "39b7257cad1509306e94f54cb3d8c9f01ca8052a784b35ad1a94d00af98b7a67",
+              "previousSha256": "95d9d1290dc299b224866871b972aa15b11b62f750d35357c5257ed79e540f65",
+              "width": 480,
+              "height": 480,
+              "bytes": 12142
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 3,
+            "slug": "Dalton-Cadwell",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/Dalton-Cadwell.webp",
+              "bytes": 56158,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/s-Dalton-Cadwell.webp",
+              "bytes": 12142,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=3&portraitSlug=Dalton-Cadwell#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/3s/Dalton-Cadwell.avif",
+            "sha256": "b2f8d60a35a1f418a6ab9e0246f71d3093749c3ab74e5bab678981d1040442b8",
+            "width": 640,
+            "height": 640,
+            "bytes": 16238
+          }
+        },
+        {
+          "type": 3,
+          "filename": "Dalton-Caldwell",
+          "assets": {
+            "full": {
+              "path": "static/types/3s/Dalton-Caldwell.webp",
+              "staged": "output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/Dalton-Caldwell.webp",
+              "sha256": "9211cdcef8aacef16ad158c6f3cc5446af1bf7f100d8f25a3d30c63d7ac5059a",
+              "previousSha256": "be58a2084ace28f9963b8bc3b59ea11b1dfaf3b52b0a2387becb6f16968885fa",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 56158
+            },
+            "thumbnail": {
+              "path": "static/types/3s/s-Dalton-Caldwell.webp",
+              "staged": "output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/s-Dalton-Caldwell.webp",
+              "sha256": "39b7257cad1509306e94f54cb3d8c9f01ca8052a784b35ad1a94d00af98b7a67",
+              "previousSha256": "95d9d1290dc299b224866871b972aa15b11b62f750d35357c5257ed79e540f65",
+              "width": 480,
+              "height": 480,
+              "bytes": 12142
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 3,
+            "slug": "Dalton-Caldwell",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/Dalton-Caldwell.webp",
+              "bytes": 56158,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/s-Dalton-Caldwell.webp",
+              "bytes": 12142,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=3&portraitSlug=Dalton-Caldwell#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/3s/Dalton-Caldwell.avif",
+            "sha256": "b2f8d60a35a1f418a6ab9e0246f71d3093749c3ab74e5bab678981d1040442b8",
+            "width": 640,
+            "height": 640,
+            "bytes": 16238
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop2"
+    },
+    {
+      "name": "Tom Cruise",
+      "slug": "tom-cruise",
+      "fix": "Replaced the windblown red-carpet photograph whose cutout clipped the left forelock. The 2025 press-conference photograph has separated background and natural wisps around the full crown and side hair.",
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Mission_Impossible_-_The_Final_Reckoning_Press_Conference_(54506483966).jpg",
+        "image": "https://upload.wikimedia.org/wikipedia/commons/1/15/Mission_Impossible_-_The_Final_Reckoning_Press_Conference_%2854506483966%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=original",
+        "author": "Lee Jeong Woo (이정우) / Ministry of Culture, Sports and Tourism, Republic of Korea",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0/",
+        "publicationRightsPending": false,
+        "localOriginal": "output/portrait-repairs/2026-11-30-tom-dalton-v2/sources/tom-2025.jpg",
+        "sha256": "aa3ee5aab7dc5c35c631b438ed45871cbdbbd4da9a1c5dc2ed81f53e4fc6c13a",
+        "width": 4761,
+        "height": 2976,
+        "modifications": "Original real photograph; non-generative Apple Vision accurate person segmentation supplies alpha only. Original photographed RGB verified unchanged in the cutout before eye leveling, grayscale, tonal adjustment and resizing. No generated face, hair, RGB, alpha or outpainting. Exact unchanged purple template preserved."
+      },
+      "processing": {
+        "source": "output/portrait-repairs/2026-11-30-tom-dalton-v2/sources/tom-2025.jpg",
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": -3.6977882310081296,
+        "height": 1472,
+        "anchorX": 906.3041087997161,
+        "anchorY": 907.8576780746066,
+        "eyeDistance": 165,
+        "topHeadroom": 126.00198061054664,
+        "maskMethod": "Accurate person segmentation",
+        "compositedInput": "person-aligned.png",
+        "compositedHeight": 1495
+      },
+      "master": {
+        "path": "output/portrait-repairs/2026-11-30-tom-dalton-v2/tom-cruise/person-master.png",
+        "sha256": "3cb62ea521ae292700d0f0de352337850a580ecefed8668698381e23f25c2e3e"
+      },
+      "pairs": [
+        {
+          "type": 3,
+          "filename": "Tom-Cruise",
+          "assets": {
+            "full": {
+              "path": "static/types/3s/Tom-Cruise.webp",
+              "staged": "output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/Tom-Cruise.webp",
+              "sha256": "d686e771c645f202189ad59cf1626c5e70256f93e50a2279a0061670c6bfdb2a",
+              "previousSha256": "c7505a1323daad751b9305a37f85e0d57d517157b1f19425e123991c3c67fde4",
+              "width": 1080,
+              "height": 1080,
+              "bytes": 97640
+            },
+            "thumbnail": {
+              "path": "static/types/3s/s-Tom-Cruise.webp",
+              "staged": "output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/s-Tom-Cruise.webp",
+              "sha256": "f0353f49368a184eac05c295c925ae98af75bc82fe71528dd11e76092f0e029b",
+              "previousSha256": "60e2051f9b67fe42cb9bc74ef6fcc4b028fe844559005a12fd53958685d308b5",
+              "width": 480,
+              "height": 480,
+              "bytes": 20616
+            }
+          },
+          "preflight": {
+            "ok": true,
+            "type": 3,
+            "slug": "Tom-Cruise",
+            "full": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/Tom-Cruise.webp",
+              "bytes": 97640,
+              "format": "webp",
+              "width": 1080,
+              "height": 1080,
+              "hasAlpha": true
+            },
+            "thumbnail": {
+              "path": "/Users/djwayne/9takes/output/portrait-repairs/2026-11-30-tom-dalton-v2/staged/types/3s/s-Tom-Cruise.webp",
+              "bytes": 20616,
+              "format": "webp",
+              "width": 480,
+              "height": 480,
+              "hasAlpha": true
+            },
+            "errors": [],
+            "warnings": [],
+            "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=3&portraitSlug=Tom-Cruise#portrait-preflight"
+          },
+          "mobile": {
+            "path": "static/variants/types/640/3s/Tom-Cruise.avif",
+            "sha256": "ec016ce627ef499e53cf3cee78d519f4d477f42013022fa7c819d278fddd8c04",
+            "width": 640,
+            "height": 640,
+            "bytes": 25216
+          }
+        }
+      ],
+      "validation": {
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-crop2"
+    }
+  ],
+  "verification": {
+    "imagePairsPassed": 3,
+    "sourceRgbEqualityPassed": 2,
+    "opaqueTemplatePixelsPerMaster": 22457,
+    "lightAndDarkVisualReviewPassed": 2,
+    "targetedTestsPassed": 15,
+    "currentPhoneVariants": 824,
+    "buildBudgetsPassed": true,
+    "formattingPassed": true
+  }
+}

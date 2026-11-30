@@ -76,8 +76,8 @@ const PERSONALITY_IMAGE_CACHE_VERSIONS: Record<string, string> = {
 	'steve-wozniak': '20261128-real',
 	'tom-rhys-harries': '20261130-real',
 	'brittany-broski': '20261130-crop',
-	'dalton-cadwell': '20261130-crop',
-	'dalton-caldwell': '20261130-crop',
+	'dalton-cadwell': '20261130-crop2',
+	'dalton-caldwell': '20261130-crop2',
 	'frank-ocean': '20261130-crop',
 	'halle-berry': '20261130-crop',
 	'john-krasinski': '20261130-crop',
@@ -86,7 +86,7 @@ const PERSONALITY_IMAGE_CACHE_VERSIONS: Record<string, string> = {
 	'pamela-anderson': '20261130-crop',
 	'richard-simmons': '20261130-crop',
 	'stavros-halkias': '20261130-crop',
-	'tom-cruise': '20261130-crop',
+	'tom-cruise': '20261130-crop2',
 	'yang-zhilin': '20261130-crop'
 };
 
