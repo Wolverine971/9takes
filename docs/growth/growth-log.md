@@ -10,6 +10,69 @@ Use this file as the persistent memory for growth work across audits, research p
 
 ## Experiment Log
 
+### 2026-11-30 - Weekly growth audit: human visitors fell to 411 (second-lowest of 25 weeks) while takes rose to 12 (#3 of 25); the test chain never reached step 2, so its email capture never showed; the one reachable contributor (810, opted in with an email) has 0 replies; returning contributors 0 for a tenth week
+
+Headline source **`admin_engagement_trends_weekly_v2(26)`** via `scripts/db-query.sh`, run 11-30 morning ET ([snapshot](audits/2026-11-30-v2-snapshot.csv)). "This week" = **11-23..11-29**. The 11-30 row is partial and reads 0. No restatements: 11-16 matches last week. Thanksgiving (11-26) falls inside this week.
+
+| Week (v2 RPC)         | Human visitors (returning)                                    | Human comments                         | Contributors (returning)                           | Real signups | Registrations       | Bookings    |
+| --------------------- | ------------------------------------------------------------- | -------------------------------------- | -------------------------------------------------- | ------------ | ------------------- | ----------- |
+| 10-05                 | 677 (22)                                                      | 6                                      | 6 (0)                                              | 2            | 1                   | 1           |
+| 10-12                 | 773 (40)                                                      | 1                                      | 1 (0)                                              | 0            | 0                   | 0           |
+| 10-19                 | 891 (47)                                                      | 7                                      | 7 (0)                                              | 1            | 0                   | 0           |
+| 10-26                 | 823 (52)                                                      | 9                                      | 9 (0)                                              | 2            | 0                   | 0           |
+| 11-02                 | 782 (49)                                                      | 4                                      | 4 (0)                                              | 0            | 1                   | 1           |
+| 11-09                 | 695 (37)                                                      | 4                                      | 3 (0)                                              | 0            | 1                   | 0           |
+| 11-16                 | 543 (31)                                                      | 8                                      | 6 (0)                                              | 0            | 1                   | 0           |
+| **11-23**             | **411 (29)**                                                  | **12**                                 | **7 (0)**                                          | **0**        | **0**               | **0**       |
+| 25 wks (06-08..11-23) | median 586; 411 = #24 (only 06-22 lower); returning median 33 | median 5; 12 = #3, highest since 08-10 | median 4; returning **0 for 10 wks** (since 09-14) | 0 for 4 wks  | first 0 since 10-26 | 0 for 3 wks |
+
+| Secondary diagnostic                | Value                                                                                                                                                                                                                                                                                   |
+| ----------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Engaged-human entry by source       | Google **441 -> 329 -> 123 -> 95** (11-02..11-23, -78%); celebrity-from-Google 283 -> 48. Bing 65 -> 31, DuckDuckGo 97 -> 82, direct 221 -> 155, Corner entry 230 -> 158. Returning humans 29, near the median, so the loss is new search visitors                                      |
+| Gate -> take by surface (human)     | Test result **2/13** (CI 2-45%; two weeks 6/27 = 22%). Celebrity q573 **0/45**, fourth week; 3/343 = 0.9% since 11-02. Home q203 3/16. Corner embed q567 1/9. Question pages 2/5 people                                                                                                 |
+| Test answer chain (shipped 11-23)   | 16 completions -> 2 step-1 takes -> **0 step-2 takes -> 0 emails** (0 of 16; 1 of 74 lifetime). Both takers left the result page 1-2 min after take 1: one to a Corner page, one to a question page, where they took again (q203). The capture sits after take 2, so no one has seen it |
+| Where the 12 takes came from        | **5 from one Google visitor** (2e42b34d) who picked questions off the `/questions` index in 5 min (takes of 6-26 chars). 3 home, 2 test result, 1 question page (7c7b0792 after the test), 1 Corner embed. Answer-next card (11-24): 0 follow-on takes on home or celebrity             |
+| Contributor return, +24 h..+7 d     | 11-16 cohort **0 of 6 people** (fully observed). 11-23 cohort 0 of 7 so far (2.3-6.8 days). 787/788: last visit 11-12, still 0 replies after 18 days                                                                                                                                    |
+| Reachability, replies               | **810 (home q203, 48 chars) opted in with an email**, the first opt-in since 10-01. It has 0 replies, 0 notifications. `reply_notification_outbox` 0 rows ever. DJ replied to 809 at 40 h (anonymous). **0 of 12 takes got a reply within 24 h**                                        |
+| Host desk, digest                   | **61 pending / 1 posted**. Digest ALARM 7/7 days (fourth week not downgraded). 11-25 digest: 8 new takes, **0 usable drafts**                                                                                                                                                           |
+| Signups, beta card, bookings, email | `signups` last row 10-29 (32 days, so KeepThisPage = 0). Beta card 2 opened, 0 submitted. Waitlist last add 11-06; `consulting_sessions` 0. 2 sequence sends to profiles, 0 failures, 0 opens                                                                                           |
+| Question invites + scenarios        | Committed 11-30 00:02 (`3d2c9a447`); first `/what-would-you-do` visits 11-30. `question_invites` **0 rows**. Baseline only                                                                                                                                                              |
+| Raw, bot-inclusive                  | Raw visitors **7,916** (4,027). Kyle Forgeard page: 2,494 rows / 2,493 fingerprints, 0.4 s avg, 1 row engaged (1,114 on 11-28, 1,232 on 11-29). The 10 s rule removes it. Beta-card "viewed" 794 is on that page type, so it reads bot-inclusive                                        |
+
+- **Direction changes:**
+  - **Inflow fell for a fourth straight week, and contribution rose for a second.** Human visitors 543 -> 411 (-24%). Google entries went 123 -> 95, and Thanksgiving hit every source. Contributors per human visitor went 0.4% -> 1.1% -> 1.7% (11-09..11-23). Caveat: 5 of 12 takes are one person.
+  - **The test result held, but the chain built on it did not add a step.** Gate -> take fell 4/14 -> 2/13 (inside the noise), and step 2 got 0. People take once, then leave the page.
+  - **The first reachable contributor in six weeks showed up on the homepage, not on the test.**
+  - Registrations 1 -> 0. Real signups 0 for 4 weeks. Bookings 0 for 3.
+
+**Biggest leak this week: still the return leg, for ten straight weeks. 0 of 13 people who took in the last two weeks came back. The one contributor 9takes can email (810, opted in) has had no reply for 6 days, and the reply email path has never sent a single row.** Anti-pattern: building capture while ignoring the captured. 9takes keeps building new ways to collect an address, and it does not use the one it has.
+
+- **Recommended bets (ranked):**
+  1. **Reply to 810 today, and verify the email lands (DJ, 5 min; growth checks the outbox row).**
+     - Hypothesis: we believe a host reply to 810, who opted into reply email on q203, will cause a return visit and a second take, because it is the only contribution with a working return channel since 10-01. It is also the first live test of `reply_notification_outbox` (0 rows ever).
+     - **Success = an outbox row and a delivered email within 1 h of the reply, plus a return visit by 12-07.** It is n=1: read it as a pipe test plus a signal, not a rate.
+     - Standing rule from here: every opted-in or registered take gets a reply within 24 h. Anonymous takes are optional. Retire the 787/788 ask (18 days, gone).
+  2. **Move the test-chain email capture to right after take 1 (change bet #1, do not kill it).**
+     - Hypothesis: we believe showing the default-on "email me when the other types answer" field directly under the first take's reveal, for test-result contributors, will lift contributors who leave an email from 0 of 2 to 1 in 3 or more, because 0 of 2 reached step 2 and both left within 2 minutes of take 1, so a capture after take 2 is never seen.
+     - **Success = 30% or more of test-result contributors leave an email over 2 weeks. Guardrail: test-result gate -> take stays at 15% or more** (two-week 22%).
+     - The 12-07 read of the current chain will be "lost by construction". Do not wait for it.
+     - Ambitious version: a single "follow your answers" email field that shows after the first take on every surface (the test result, the home reveal, question pages, celebrity pages). One owned list then catches the homepage and the `/questions`-index binges too.
+  3. **Rotate q573 back to q118 (third ask), and keep holding on search until the 12-01 GSC re-pull.**
+     - q573 is at 0.9% over 4 weeks against q118's 2.4%. **Success = 2% or more over 2 weeks, read as a rate. Guardrail: gate-viewer median depth 3.5 min or more.**
+     - On 12-01, read Google entries against the 11-02 baseline (441). Name these confounds: Thanksgiving, the 11-18/19 taxonomy v3, and the 11-21 direct-answer and MBTI changes.
+- **Running experiments:**
+  - Test answer chain (11-23): **running, failing by construction** (0 step 2, 0 emails); see bet 2.
+  - Answer-next card (11-24): running; 0 follow-on takes from the DB. PostHog shown/opened not checked.
+  - Q&A motion pass (11-20, read due today): no read, because question pages got 1/4, then 2/5 people.
+  - q573: **lost**, still live.
+  - Homepage q203: 3/16; keep it.
+  - KeepThisPage, beta card: **lost**.
+  - Host digest: running, ALARM unchanged.
+  - Reply opt-in: **first opt-in since 10-01** (810).
+  - Question invites and weekly scenarios: **planned/just live**; baseline 0. Read 12-14.
+- **11-23 bets:** #1 shipped the same day as the ambitious chain; the capture is unseen. #2 (reply to 787/788, rotate q573): **neither done**, third week for q573. #3 (hold on search): held.
+- Repro: [SQL](audits/2026-11-30-weekly-audit.sql), [v2 snapshot](audits/2026-11-30-v2-snapshot.csv). Series breaks in window: none new. Every gate number is after the 10-02 crawler break and the 10-03 path change. Everything is observed unless marked inferred.
+
 ### 2026-11-23 - Weekly growth audit: Google entries fell another 63%, but takes doubled (4 -> 8) because the test-result answer card converts 4 of 14; 0 of 6 contributors are reachable, and returning contributors were 0 for a ninth week
 
 Headline source **`admin_engagement_trends_weekly_v2(26)`** via `scripts/db-query.sh`, run 11-23 morning ET ([snapshot](audits/2026-11-23-v2-snapshot.csv)). "This week" = **11-16..11-22**. The 11-23 row is a partial day and reads 0, so it is ignored. No restatements: 11-02 and 11-09 match the 11-16 snapshot.

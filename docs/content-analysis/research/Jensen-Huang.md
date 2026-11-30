@@ -52,3 +52,47 @@ Type 3 vs Type 6. November 2026 strengthened the Three case (image upkeep, cando
 - House transcribed interview (scheduled Dec 1) and any Senate hearing: update the legal-status paragraph.
 - Board investigation outcome.
 - The page says "As of late November 2026" in the legal-status paragraph and the FAQ.
+
+## Follow-up 2026-11-30: regrade and legacy quote check
+
+An independent regrade on 2026-11-29 scored the refreshed page C (7.3). A separate check then traced every pre-refresh quote to a source. Full source texts are saved outside the repo in `~/.cache/9takes-research/jensen-huang/` (`web/`, `yt/`).
+
+### Verified legacy sources (use these credits)
+
+| Quote or claim (fragment) | Speaker, outlet, date | URL |
+| --- | --- | --- |
+| "greater drive from not wanting to fail"; "the greed or whatever it is" (two separate utterances, about 25 seconds apart); "the feeling doesn't change"; "out of business soon"; "state of anxiety"; "Both of my kids work at Nvidia"; Oneida "a great school"; father "a chemical and instrumentation engineer" | Huang, The Joe Rogan Experience #2422, 2025-12-03 | https://www.youtube.com/watch?v=3hptKYix4X8 |
+| "totally driven by anxiety ... disgraced" | Stephen Witt, Motley Fool podcast, 2025-04-21 | https://www.fool.com/investing/2025/04/21/inside-nvidias-thinking-machine/ |
+| "guilt about letting people down"; "uncomfortable and nervous when things are going well" | Stephen Witt, CNBC Make It, 2025-06-04 | https://www.cnbc.com/2025/06/04/jensen-huang-biographer-stephen-witt-what-i-learned-about-nvidia-ceo.html |
+| "an undersized Asian immigrant ..." (classmate Ben Bays's memory); "a perfect target"; only boy "without a pocketknife"; "a hundred pushups"; Denny's "quieter than home and had cheap coffee" (Witt's wording); "thirty days from going out of business"; "a million RIVAs in four months"; one month of payroll | Witt, The New Yorker, 2023-11-27 | https://www.newyorker.com/magazine/2023/12/04/how-jensen-huangs-nvidia-is-powering-the-ai-revolution |
+| "a reform school instead of a prep school"; toilets "every day"; roommate details; "more vividly than just about any other" | Wired, July 2002 | https://www.wired.com/2002/07/nvidia/ |
+| "hit the wall with a splat"; "laid off 70 of 110 people" (early 1996) | Fortune Small Business, 2001-09-01 | https://money.cnn.com/magazines/fsb/fsb_archive/2001/09/01/309500/index.htm (503 direct; Wayback `id_` path works) |
+| "all of us attack it ... extreme co-design"; "My direct staff is 60 people" | Huang, Lex Fridman Podcast #494, 2026-03-23 | https://lexfridman.com/jensen-huang-transcript |
+| "equal access to information, it empowers people" | Huang, Stripe Sessions, April 2024 | https://stripe.com/sessions/2024/a-conversation-with-nvidias-jensen-huang |
+| "60 direct reports", no one-on-ones | Fortune, 2024-11-12 | https://fortune.com/2024/11/12/jensen-huang-nvidia-ceo-leadership-mpp/ |
+| "high expectations ... low resilience"; "ample doses of pain and suffering"; "people who suffered"; "with great glee" | Huang, SIEPR Economic Summit keynote Q&A, Stanford, 2024-03-01 (not a commencement) | https://www.youtube.com/watch?v=cEg8cOx7UZk |
+| Tattoo: "it was already at tattoo level ... I'll get a tattoo"; "crying like a baby" | Huang, Fortune, 2017-11-16 | https://fortune.com/2017/11/16/nvidia-ceo-jensen-huang/ |
+| Vowed at 20 to be CEO by 30 | Fortune, 2024-11-30 (HKUST talk) | https://fortune.com/2024/11/30/jensen-huang-nvidia-ceo-pick-up-line-freshman-college-wife-lori/ |
+| "complete nonsense" | Huang, Axios, 2026-07-23 | https://www.axios.com/2026/07/23/axios-interview-jensen-huang-is-ais-anti-doom-evangelist (403 direct; r.jina.ai works) |
+| "a man undone by reckless overconfidence" | Witt's own post about his NYT essay, 2026-11-12 | https://stephenwittai.substack.com/p/the-fall-of-the-ai-king |
+
+### Do not reintroduce
+
+- The tattoo as a group pact ("everyone gets a tattoo", "he went first", "left shoulder"). It was his pledge alone, by his own account.
+- "2024 commencement speech" for the pain-and-suffering line.
+- The spliced epigraph (the two Rogan sentences as one quote).
+- "all of them attack it together" and any Fortune 2024 credit for the co-design or equal-access quotes.
+- Father's "dangerous and dirty jobs" and discrimination; "threatened with knives"; "moved to Tainan, then Thailand at five"; the $200 lawyer story as written; "sold over a million units"; "roughly one hundred to fewer than forty"; "when he was seventeen".
+- "Witt's 2025 account" for the 2023 New Yorker material. The book itself (_The Thinking Machine_) was never read.
+- Any sentence that treats the October 2026 "completely normal and not unusual" statement as false. Huang has not said who the infidelity involved.
+
+### Still unverified
+
+- Whether "But the feeling doesn't change" is Huang's (captions do not mark the speaker; Fortune, 2025-12-04, quotes it as his).
+- Sega's Shoichiro Irimajiri by name and title (the page now says "Sega's chief", which is Huang's own description).
+- Lori Mills marriage year (1985), Oregon State honors, the foundation's name: not re-checked in this pass.
+- Witt's NYT essay text (https://www.nytimes.com/2026/11/12/opinion/jensen-huang-nvidia.html): "genuinely afraid of him" and the tirade length are still secondhand via Outlook India.
+
+### News check 2026-11-30
+
+No change to legal status. House closed-door testimony set for Dec 1; Senate Banking hearing reported for Dec 3 (Newsweek); California DOJ probe of Nvidia and Megaspeed's Entity List placement reported (CNBC, 2026-11-24). All Tier 3 for the page unless the testimony or the board's findings change what is confirmed.

@@ -10,6 +10,40 @@ Maintained by the `marketing-pm` agent + DJ. Cross-link to `docs/growth/growth-l
 
 ## Active workstreams
 
+### 2026-11-30 — Unattended weekly brief: the one emailable contributor (810) has 0 replies and the reply outbox has 0 rows ever; the 11-23 test chain's capture sits after take 2, which 0 of 2 reached; 4 people publishes (DB 474 / 157) but a new portrait-rights gate leaves the publisher 0/2 most mornings; T-46 corrected 109 legacy drafts, 0 live (90 are title-neutral)
+
+- **Brief:** [`docs/daily-briefs/2026-11-30_marketing-status.md`](../daily-briefs/2026-11-30_marketing-status.md).
+  - Growth freshness gate PASSED: growth-log `### 2026-11-30`, audit "claude exited 0" at 06:04:24. Headline and biggest leak are quoted verbatim.
+  - Supabase MCP down (13th week). Data came from read-only `scripts/db-query.sh` and `pnpm people:ready`.
+- **Growth headline (verbatim):** _"human visitors fell to 411 (second-lowest of 25 weeks) while takes rose to 12 (#3 of 25); the test chain never reached step 2, so its email capture never showed; the one reachable contributor (810, opted in with an email) has 0 replies; returning contributors 0 for a tenth week"_
+- **Biggest leak (verbatim):** _"still the return leg, for ten straight weeks. 0 of 13 people who took in the last two weeks came back. The one contributor 9takes can email (810, opted in) has had no reply for 6 days, and the reply email path has never sent a single row."_
+  - Growth bets: (1) reply to 810 and verify the outbox row; (2) move the test-chain capture under take 1; (3) q573 -> q118 (3rd ask), and hold on search until the 12-01 re-pull. 787/788 retired.
+- **Content:**
+  - DB 470 -> 474 / 157: Kate Middleton and Amanda Seyfried (11-28, manual), Steve Wozniak and Florence Pugh (11-29, auto).
+  - **New gate:** `portrait_publication_rights_pending` (11-28, `1ff5d302e`). 14 slugs have uncleared photo sources. Afualo and Blackwell have portraits on disk but are blocked, and `people:ready` mislabels them "ready". Since 11-24 the publisher has released 0/2 every morning except 11-29.
+  - Nightly: Wozniak 8.2 (11-24), queue EMPTY 11-25..11-29, Johnny Flynn 8.0 (11-30). Queue refilled with 11 on 11-29; 10 left.
+  - **T-46 legacy quote audit:** 135 profiles reviewed, 109 drafts corrected (11-29/30), 0 synced (Ashby spot-check). PM compared titles: 90 of the 109 match the DB `meta_title` (title-neutral); 19 would push a rewritten title.
+  - 8 Corner concept drafts still `published: false`. T-47 hero tasker opened (78 queued, `PROMPTS_ONLY`).
+- **SEO:** 12-01 GSC re-pull tomorrow (growth owns it). Crosslinks 11-26 OK (12 links, gate debt 0). Kyle Forgeard bot traffic (2,494 headless rows) inflates the raw numbers.
+- **DJ's week (12 commits, all pushed):**
+  - Test answer chain plus a daily test-take digest (11-23).
+  - Answer-next card (11-24).
+  - Gmail direct transport, built but off (11-28).
+  - Real-photo portrait rebuild plus the rights gate (11-28).
+  - 4 publishes.
+  - T-46 corrections.
+  - T-47 tasker.
+  - Question invites and weekly scenarios (11-30).
+- **Still parked / unchanged:**
+  - Instagram RED 0/10 (last session 08-07), Quora (05-19), Twitter, The Nine, One Take.
+  - No new packets since 10-04.
+  - Sam, Shaan, Galloway and Elon still unsynced.
+  - Enneagram Monthly send unrecorded.
+- **Next move (ranked):**
+  1. DJ replies to 810, and growth checks the outbox row.
+  2. Approve moving the capture under take 1 (lean), or a "follow your answers" field on every surface (ambitious).
+  3. Sync the 90 title-neutral T-46 corrections one by one on 12-02, after the GSC baseline.
+
 ### 2026-11-23 — Unattended weekly brief: the test-result answer card works (4/14; takes 4 -> 8) while Google entries fell another 63%, but 0 of 6 contributors and 0 of 16 test-takers are reachable (returning 0 for a 9th week); people lane unstuck (6 publishes, DB 470 / 156) but the queue is down to 1 and the publisher fails its first try every morning; 8 Corner concept drafts written 11-21, unpublished
 
 - **Brief:** [`docs/daily-briefs/2026-11-23_marketing-status.md`](../daily-briefs/2026-11-23_marketing-status.md).
@@ -600,6 +634,24 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Blocked / waiting
 
+### 2026-11-30 — Current blockers needing DJ / eng decision
+
+- **810 reply (DJ, growth bet #1):** the only opted-in contributor since 10-01; 0 replies after 6 days. It is the first live test of `reply_notification_outbox` (0 rows ever).
+- **Test-chain capture move (DJ go):** lean (under take 1 on the test result) or ambitious ("follow your answers" after the first take on every surface).
+- **T-46 corrections (DJ go):** 109 corrected drafts, 0 live. PM pick: sync the 90 title-neutral drafts one by one on 12-02; the 19 title-changing ones wait for the 63-title decision.
+- **Portrait rights (DJ policy):** 14 slugs pending; 6 passed profiles blocked (Olah, Fike, Harries, Ovard, Afualo, Blackwell). PM pick: an agent finds CC replacements, and the scout pre-filters subjects that have no CC photo. `people:ready` doesn't know about the gate.
+- **q573 -> q118 (DJ go, 3rd ask).**
+- **8 Corner drafts (DJ, 3rd brief):** publish timing, plus the personality-disorders vs mental-illness FAQ contradiction.
+- **Shaan Puri single-person sync (5th ask).**
+- **Carried:**
+  - 63 meta titles (hold through 12-01).
+  - Sam, Galloway, Elon and Callaghan syncs.
+  - Pugh inbound links.
+  - Daniela Amodei.
+  - Transcript purge.
+  - Digest alarm.
+  - Enneagram Monthly.
+
 ### 2026-11-23 — Current blockers needing DJ / eng decision
 
 - **Post-answer interview (DJ, asked 11-14, day 9):** it now blocks growth bet #1, the test-result email capture. Choose lean (one field) or ambitious (a three-question chain).
@@ -859,6 +911,15 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Decisions
 
+### 2026-11-30 — Observed from artifacts + memory (not stated to the PM directly)
+
+- **11-23:** DJ answered the post-answer question by shipping the ambitious three-question test chain plus a daily test-take digest (`66bef5135`). The capture sits after take 2.
+- **11-28:** people portraits now come from real photographs only, with no generative masks or edits. The publisher blocks any portrait whose publication rights are pending (`1ff5d302e`).
+- **11-28..30:** T-46 legacy quote audit opened and run. Report-only by design, with DJ deciding fixes. 109 draft corrections were committed, none synced.
+- **11-28:** T-47 hero-image backlog opened in `PROMPTS_ONLY` mode (DJ generates images himself).
+- **11-28/29:** DJ kept releasing people pages (4 publishes, queue refilled with 11) instead of the PM's 11-23 pick to pause during the core update.
+- **Growth, 11-30:** 787/788 retired. Standing rule proposed: every opted-in or registered take gets a reply within 24 h.
+
 ### 2026-11-23 — Observed from artifacts + memory (not stated to the PM directly)
 
 - **11-17:** DJ batched approved portraits (`7d640b7e1`) and restored two daily people releases (`11534925d`).
@@ -990,6 +1051,7 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Status snapshots
 
+- [2026-11-30](../daily-briefs/2026-11-30_marketing-status.md) — Growth gate passed (audit exit 0 at 06:04:24). Headline: human visitors fell to 411 (#24 of 25) while takes rose to 12 (#3); the test chain never reached step 2, so its capture never showed. The one emailable contributor (810) has 0 replies, and the outbox has 0 rows ever. Returning contributors 0 for a 10th week. Desk 61 pending / 1 posted. 4 people publishes (DB 474 / 157). A new portrait-rights gate means 0/2 releasable most mornings (6 passed profiles blocked, 14 slugs pending). T-46 corrected 109 legacy drafts, 0 live (90 title-neutral). Queue empty 11-25..11-29, refilled with 11. Corner drafts still unpublished. GSC re-pull 12-01. Recs: (1) reply to 810 and verify the outbox, (2) move the capture under take 1, (3) sync the 90 title-neutral corrections on 12-02.
 - [2026-11-23](../daily-briefs/2026-11-23_marketing-status.md) — Growth gate passed (audit exit 0 at 08:38:14). Headline: Google entries fell another 63%, but takes doubled (4 -> 8) because the test-result answer card converts 4 of 14. 0 of 6 contributors and 0 of 16 test-takers are reachable; returning contributors 0 for a 9th week. Desk 49 pending / 1 posted. 6 people publishes (DB 470 / 156); 4 nightly passes, all portrait-only (7 waiting); queue down to 1. Publisher's first try fails every morning (fetch failed), and `http://` citations block 3 drafts. 8 Corner concept drafts (11-21) unpublished. 11-21 SEO fixes and the 11-19 taxonomy change are confounds for the 12-01 read. Recs: (1) answer the post-answer interview to unblock the test-result email capture, (2) reply to 787/788 and approve q118, (3) ship the Corner concept drafts instead of more bio pages.
 - [2026-11-16](../daily-briefs/2026-11-16_marketing-status.md) — Growth gate passed (audit exit 0 at 08:34:09). Headline: Google cut search entries by about 70% from 11-13 (core update, inferred; pages indexed, Bing and DDG held). 787/788, the first reachable contributor since 10-19, got no reply. q573 went 0/100 (lost). Returning contributors 0 for an 8th week. Desk 42 pending / 1 posted. 0 people publishes for a 2nd week (DB 464 / 159); 10 portrait-only passes; 1 nightly pass in 7 (Aspyn Ovard 8.2). Runner preflight killed 2 nights, cron fired 4x on 11-13, Telegram failed. 63 draft meta titles rewritten, unsynced (hold until 12-01). Transcripts untracked; GSC pulled 11-10. Recs: (1) reply to 787/788 today, (2) q573 -> q118, (3) release the portrait-ready holds.
 - [2026-11-09](../daily-briefs/2026-11-09_marketing-status.md) — Growth gate passed (audit exit 0 at 10:12). Headline: the coaching loop turned end to end for the first time (Bing -> test -> account -> beta card), but takes fell 9 -> 4, the homepage went 0/38, and returning contributors were 0 for a 7th week. 0 of 22 contributors reachable since 10-19; desk 38 pending / 1 posted. 0 people publishes (DB flat at 464); 9 passes portrait-blocked; Jay-Z held; QTCinderella failed on auth (11-08) and a timeout (11-09). Daniela's 11-09 window missed. DJ shipped Cold Light, the Corner taxonomy, the Type 6 fairness pass and three unsynced adversarial rebuilds. Recs: (1) DJ writes to the beta lead today, (2) batch the portraits, (3) approve the opt-in.
@@ -1020,6 +1082,17 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 ## Experiment + campaign log
 
 Cross-link only. Detail lives in `docs/growth/growth-log.md`.
+
+### 2026-11-23 -> 11-29 — Test answer chain week 1 (failing by construction); 810 first opt-in since 10-01 (unreplied); q573 week 4 (lost, still live); answer-next card 0 follow-ons; invites and scenarios launched 11-30; core update week 3 (Thanksgiving week)
+
+- Growth-log `### 2026-11-30`. The week: 411 human visitors (29 returning) -> 12 takes from 7 contributors (5 from one `/questions` binger); 0 returning (10th week).
+- **Test answer chain (11-23):** 16 completions -> 2 take-1 -> 0 take-2 -> 0 emails. Growth calls it lost by construction; the bet moves the capture under take 1.
+- **Test-result card:** 2/13 (two weeks: 6/27 = 22%).
+- **q573:** 0/45; 3/343 (0.9%) since 11-02. **Homepage q203:** 3/16, which produced 810, the first opt-in since 10-01.
+- **Answer-next card (11-24):** 0 follow-on takes. **Q&A motion pass:** no read (too few visitors).
+- **Reply leg:** 810 has 0 replies after 6 days; the outbox has 0 rows ever; 0 of 12 takes got a reply within 24 h. 787/788 retired.
+- **Question invites + `/what-would-you-do` (11-30):** baseline 0; read 12-14.
+- **External:** Google entries 123 -> 95 (-78% vs 11-02). Bing 65 -> 31, direct 221 -> 155 (Thanksgiving).
 
 ### 2026-11-16 -> 11-22 — Test-result answer card week 1 (early win); q573 week 3 (lost, still live); KeepThisPage and beta card lost; post-answer loop week 11; core update week 2
 

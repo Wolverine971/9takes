@@ -1,24 +1,11 @@
 {
-	"lastUpdated": "2026-11-30T04:54:41Z",
+	"lastUpdated": "2026-11-30T08:04:50Z",
 	"stats": {
 		"totalUnpublished": 132,
 		"totalPublished": 391,
 		"completionRate": "74.8%"
 	},
 	"queue": [
-		{
-			"name": "johnny-flynn",
-			"displayName": "Johnny Flynn",
-			"type": null,
-			"priority": 91,
-			"priorityReason": "Three stacked catalysts: MobLand S2 finale Nov 20, Elsinore wide Dec 4, HBO Harry Potter (Lucius Malfoy) Dec 25. Wikipedia 1.0K Jun -> 33.3K/day L7. Rechecked Nov 29: 30.2K/day over the last 7 days.",
-			"estimatedTraffic": "high",
-			"searchVolume": "high",
-			"personaTitle": null,
-			"addedToQueue": "2026-11-29",
-			"retryCount": 0,
-			"strategicValue": "harry-potter-hbo-cluster"
-		},
 		{
 			"name": "denis-villeneuve",
 			"displayName": "Denis Villeneuve",
@@ -151,6 +138,28 @@
 		}
 	],
 	"completed": [
+		{
+			"name": "johnny-flynn",
+			"displayName": "Johnny Flynn",
+			"type": null,
+			"priority": 91,
+			"priorityReason": "Three stacked catalysts: MobLand S2 finale Nov 20, Elsinore wide Dec 4, HBO Harry Potter (Lucius Malfoy) Dec 25. Wikipedia 1.0K Jun -> 33.3K/day L7. Rechecked Nov 29: 30.2K/day over the last 7 days.",
+			"estimatedTraffic": "high",
+			"searchVolume": "high",
+			"personaTitle": null,
+			"addedToQueue": "2026-11-29",
+			"retryCount": 0,
+			"strategicValue": "harry-potter-hbo-cluster",
+			"startedAt": "2026-11-30T07:00:00Z",
+			"completedAt": "2026-11-30T08:04:50Z",
+			"contentGrade": "8",
+			"letter": "B",
+			"discoverability": "8.3",
+			"duration": "~64 min",
+			"needsReview": true,
+			"publishReady": false,
+			"publishBlockers": ["missing_full_image", "missing_thumbnail_image"]
+		},
 		{
 			"name": "kate-middleton",
 			"displayName": "Kate Middleton",
