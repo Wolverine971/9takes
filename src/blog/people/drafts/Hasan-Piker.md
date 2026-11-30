@@ -231,7 +231,7 @@ Watch enough of the stream and the anger stops looking general. He is not especi
 
 Anger is the gut center's native currency, and for an 8 the safest available feeling, because it points outward. Sadness would require sitting still. Rage moves, and moving is the whole operating principle.
 
-The delivery system runs eight hours a day, seven days a week: three monitors, cold brew, a stack of ZYN pouches. He has described it as "almost like zoomer NPR. They just tune in while they're doing chores or at work." He also sources the outrage deliberately. "I watch every Candace Owens," he told NPR in 2025. The anger does not happen to him during the workday, it is raw material he goes and gets.
+The delivery system runs eight hours a day, seven days a week: three monitors, cold brew, a stack of ZYN pouches. He has described it as "almost like zoomer NPR. They just tune in while they're doing chores or at work." He also sources the outrage deliberately. "I watch every Candace Owens," he told [Variety](https://au.variety.com/2025/digital/features/hasan-piker-interview-charlie-kirk-israel-gal-gadot-29960/) in 2025. The anger does not happen to him during the workday, it is raw material he goes and gets.
 
 Point the same engine at people instead of enemies and it raises money faster than anything on the platform. $1.3 million for Turkey and Syria after the 2023 earthquake, inside four days, $45,000 of it his own. More than $1 million for Gaza relief, which NPR measured as "1% of the entire US government's contribution to humanitarian aid for Gaza on Twitch in just four days."
 

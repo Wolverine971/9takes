@@ -262,7 +262,7 @@ Bernard Arnault does not have employees, in the way most people understand the w
 
 In March 2011, John Galliano — the British designer Arnault had personally hired in 1996 and made head of Dior — was filmed at La Perle, a café in Paris's historic Jewish quarter, telling other patrons *"I love Hitler"* and that *"people like you would be dead, your mothers, your forefathers would all be gassed."* The video was on the front page of *The Sun* within 48 hours.
 
-Within 72 hours, Dior had fired him. Sidney Toledano made the announcement personally: *"I unequivocally condemn the statements made by John Galliano which are in total contradiction to the longstanding core values of Christian Dior."* Arnault, who had once compared Galliano's creativity to Christian Dior's own, did not intervene. The brand outranked the designer on a clock measured in hours.
+Within 72 hours, Dior had fired him. In a statement quoted by [Vanity Fair](https://www.vanityfair.com/style/2013/07/galliano-first-interview-dior-sober), Dior CEO Sidney Toledano condemned Galliano’s remarks on behalf of the house. Arnault, who had once compared Galliano's creativity to Christian Dior's own, did not intervene. The brand outranked the designer on a clock measured in hours.
 
 Two and a half years later, in October 2013, Marc Jacobs left Louis Vuitton after sixteen years as creative director — the same Marc Jacobs who had described himself as the pig in *Babe* finally getting his "that'll do." Jacobs was not fired. He was, in the polite phrasing of the press release, departing to focus on his own brand ahead of a planned IPO. Within weeks he was replaced by Nicolas Ghesquière, formerly of Balenciaga. The Vuitton machine did not lose a season.
 

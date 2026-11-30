@@ -217,7 +217,7 @@ Type 4s romanticize the answer when they are young. They write songs about it. B
 
 ## Chamberlain Coffee Feels Like a Marriage
 
-She launched Chamberlain Coffee in December 2019, at nineteen. The packaging had a cartoon dog. The cold brew bags had names like "Easy Mornings." It looked, on purpose, like the kind of brand a friend would make.
+She launched Chamberlain Coffee in December 2019, at eighteen. The packaging had a cartoon dog. The cold brew bags had names like "Easy Mornings." It looked, on purpose, like the kind of brand a friend would make.
 
 By 2024 it had grown from around a thousand retail doors to more than twelve thousand, including Walmart, Whole Foods, Target, and Circle K Canada. It had raised close to $20 million across multiple rounds. In August 2024 Emma became co-CEO alongside operator Gustav Hossy. In January 2025 the brand opened its first brick-and-mortar café at Westfield Century City in Los Angeles.
 

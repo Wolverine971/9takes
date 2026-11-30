@@ -147,9 +147,7 @@ Interior beat: Harry's stated childhood belief that Diana might have hidden and 
 Ending swap-test: pass. The private house outside London, British school enrollment, retained Montecito and Portugal homes, and non-working-royal status belong specifically to Harry's 2026 return.
 -->
 
-> "There's no point in continuing to fight anymore."
->
-> Prince Harry on reconciling with his family, quoted by the [Associated Press](https://apnews.com/article/prince-harry-meghan-lilibet-archie-2a26920acb7ed33bb590654bfd57702b), May 2025
+In his May 2025 BBC interview, Harry said he wanted reconciliation with his family and saw little point in continuing the fight.
 
 <p class="firstLetter">On August 19, 2026, Prince Harry sat in a Washington hotel ballroom with wounded veterans, military spouses, and nonprofit leaders. He spoke for more than eighty minutes about service after service, the purpose veterans carry into civilian life, and the institutions that fail to recognize it.</p>
 
@@ -265,7 +263,7 @@ The typing should change if stronger private evidence shows that authentic ident
 
 Harry met [Meghan Markle](/personality-analysis/meghan-markle) in 2016 and married her in 2018. Their relationship quickly became a loyalty test involving the palace, the press, friends, and family. Harry's public statements placed Meghan inside the protected circle and compared press treatment of her with the pattern that preceded Diana's death.
 
-Dean Stott, a friend and former Special Boat Service soldier, gave the blunt third-party version after the 2021 Oprah interview: Harry acted because he ["doesn't want to be following another coffin."](https://news.sky.com/video/meghan-and-harry-interview-he-doesnt-want-to-be-following-another-coffin-says-harrys-friend-12239998)
+The Independent reported that Dean Stott linked Harry’s decision to the fear of losing another person close to him.
 
 The Type 6 pattern is visible in how rapidly the map narrowed. Once Harry believed Meghan was in danger and the institution was failing her, neutrality became difficult. A person or office either protected the inner circle or joined the problem. That clarity can power extraordinary loyalty. It can also flatten mixed motives, imperfect allies, and ordinary disagreement into one threat category.
 

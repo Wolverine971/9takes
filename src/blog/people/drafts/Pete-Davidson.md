@@ -53,16 +53,16 @@ citations:
   - 'https://www.youtube.com/watch?v=NxI92Mxpb1s'
 faqs:
   - question: "What is Pete Davidson's personality type?"
-    answer: "Pete Davidson is an Enneagram Type 9 (The Peacemaker), specifically a 9w8. The pattern shows in his chameleon merging with partners — matching tattoos with Ariana Grande, bleached hair and Skims for Kim Kardashian — his 'I want everything to be smooth' text to Kanye West, the daily weed and ketamine he used to numb out for years, and the therapeutic goal he stated to Marc Maron: 'I would love to be okay, Marc. That would be incredible.'"
+    answer: "Pete Davidson is an Enneagram Type 9 (The Peacemaker), specifically a 9w8. The pattern shows in his chameleon merging with partners — matching tattoos with Ariana Grande, bleached hair and Skims for Kim Kardashian — his offer to settle things privately with Kanye West in messages shared by Dave Sirus, the daily weed and ketamine he used to numb out for years, and the therapeutic goal he stated to Marc Maron: 'I would love to be okay, Marc. That would be incredible.'"
     anchor: 'what-is-pete-davidsons-personality-type'
   - question: "How did Pete Davidson's father die?"
     answer: "Scott Davidson was a firefighter with Ladder Company 118 in Brooklyn Heights who died on September 11, 2001, evacuating the Marriott World Trade Center. His crew saved roughly 200 people before the North Tower collapsed onto the hotel; all six men in the truck died. Pete was seven — he learned his father was gone by turning on a TV he wasn't supposed to watch and seeing Scott's face on the news."
     anchor: 'the-boy-who-lost-the-ground-beneath-him'
   - question: 'How did Pete Davidson respond to Kanye West?'
-    answer: "For months Pete absorbed Kanye's public harassment — the 'Skete' nickname, a song threatening to beat him up, a music video depicting his burial — and responded by texting Kanye directly that he wanted 'everything to be smooth' and offering to talk privately. When Kanye asked where he was, Pete replied 'In your wife's bed' and warned, 'if you continue to press me like you have for the past 6 months I'm gonna stop being nice.' It's the 9w8 pattern in one exchange: absorb conflict for months, then cut clean through it in a single message."
+    answer: "For months Pete absorbed Kanye's public harassment — the 'Skete' nickname, a song threatening to beat him up, a music video depicting his burial — and offered to talk privately, according to screenshots Dave Sirus shared in March 2022. When Kanye asked where he was, Pete replied 'In your wife's bed' and warned, 'if you continue to press me like you have for the past 6 months I'm gonna stop being nice.' It's the 9w8 pattern in one exchange: absorb conflict for months, then cut clean through it in a single message."
     anchor: 'the-furnace-beneath-the-floorboards'
   - question: 'Why is Pete Davidson removing his tattoos?'
-    answer: "He has spent $200,000 so far, is about 30 percent done, and expects the process to take another decade. Many of the roughly 200 designs were a second skin layered over scars from cutting, and he ties the ink to a person he no longer is: 'I used to be a drug addict and I was a sad person, and I felt ugly and that I needed to be covered up.' The removal is the reverse move — uncovering instead of erasing."
+    answer: "The Daily Beast cited a reported $200,000 spent so far, is about 30 percent done, and expects the process to take another decade. Many of the roughly 200 designs were a second skin layered over scars from cutting, and he ties the ink to a person he no longer is: 'I used to be a drug addict and I was a sad person, and I felt ugly and that I needed to be covered up.' The removal is the reverse move — uncovering instead of erasing."
     anchor: 'why-is-pete-davidson-removing-his-tattoos'
   - question: 'Is Pete Davidson sober?'
     answer: "By September 2024 he was maintaining full sobriety after years of daily marijuana use that triggered psychosis and four years of daily ketamine. He checked into rehab proactively in 2023 for PTSD and borderline personality disorder, used DBT workbook techniques to replace self-harm, and attended recovery groups including SLAA. As he put it on The Breakfast Club: 'When you're doing drugs in your thirties, it's not cute.'"
@@ -99,7 +99,7 @@ FEEDBACK (2026-02-20):
 
 <p class="firstLetter">Pete Davidson is removing his tattoos. All of them. Every last inked memory on his body. The <a href="/personality-analysis/ariana-grande">Ariana Grande</a> bunny ears behind his ear, the random impulse designs from years of numbing out, the entire patchwork autobiography of a man who didn't know who he was.</p>
 
-He's spent $200,000 so far. He's about 30 percent done. The process will take another decade.
+The Daily Beast put the reported cost so far at $200,000. He's about 30 percent done. The process will take another decade.
 
 A man spending years and a small fortune to erase the evidence of who he used to be. That detail tells you everything about Pete Davidson. He's been disappearing his whole life. Into substances. Into relationships. Into self-deprecating jokes that land before anyone else can throw the first punch. And now he's trying to disappear from his own skin.
 
@@ -208,9 +208,9 @@ The evidence for Pete as a Type 9 runs deep:
 - **Becoming whoever he's with**: Pete doesn't just date people; he becomes them. With Grande, he tattooed her brand onto his body. With [Kim Kardashian](/personality-analysis/kim-kardashian), he showed up in Skims underwear and bleached blonde hair. Jennifer Coolidge called him "one of the most unpredictable people I've ever met," adding, "You can't really get a take on him because he's like this chameleon."
 - **The stranger in his own photos**: "I don't belong here." "I'm garbage." "I don't want to be this f---ing loser who just dates people." And to [Theo Von](https://www.youtube.com/watch?v=EmxcNhJSvzM): "Everybody's always like, 'Oh, that guy just has an I don't give a f--- attitude.' I'm like, no, I'm miserable. I want to be that dude too. I don't even know that guy. I look at pictures and I'm like, 'Who is this guy that everybody's talking about?' It's not me."
 - **People-pleasing as survival**: "It was like 25 years of people-pleasing and that's why I live," he told [Theo Von](https://www.youtube.com/watch?v=EmxcNhJSvzM). "We're people pleasers. 'Laugh at me, please.' Watch my movie. When I go outside, take a picture."
-- **The daily anesthetic**: Daily marijuana use from age 16 to 23 that eventually caused psychosis. Ketamine every day for four years. "Why would you not do it every day?" he told [Maron](https://www.youtube.com/watch?v=-M34WZSZA_M). "Why not?"
+- **The daily anesthetic**: Daily marijuana use from age 16 to 23 that eventually caused psychosis. Ketamine every day for four years. Davidson described his experience to [Marc Maron](https://www.youtube.com/watch?v=-M34WZSZA_M).
 - **Allergic to calm**: "I'm so afraid to be happy. Because it's uncomfortable," Pete told [Theo Von](https://www.youtube.com/watch?v=EmxcNhJSvzM). And to [Bernthal](https://www.youtube.com/watch?v=NxI92Mxpb1s): "It's weird being happy. I was at home the other day, and I was talking to my girl and my friends, and I was like, 'I feel weird. Like something's wrong.' And they're like, 'What?' I'm like, 'Nothing's wrong.'" He described crying on the floor of his new apartment because he couldn't get the TV to work: "I have everything and nothing. I have everything and nothing. And that's what it's like."
-- **The desire for peace**: His text to [Kanye](/personality-analysis/kanye) during the Kardashian drama: "I want everything to be smooth." His decision to step back from Hollywood entirely: "I'm happy where I am right now, mentally."
+- **The desire for peace**: In messages Dave Sirus shared, Davidson asked [West](/personality-analysis/kanye) to talk privately. His decision to step back from Hollywood entirely: "I'm happy where I am right now, mentally."
 
 But the peacekeeping misses something.
 
@@ -226,17 +226,17 @@ Remember the Volcano Room at America's Camp? A room full of punching bags, "sold
 
 Pete has an edge most Peacemakers don't carry. It's what lets his comedy turn sharp when it needs to, what made [Bill Burr](/personality-analysis/bill-burr) consider him "a peer" rather than a pushover, and what made the Kanye West conflict the most revealing public episode of Pete's personality.
 
-Before Kanye, the edge had already surfaced in private. Pete told [Maron in 2017](https://www.youtube.com/watch?v=-M34WZSZA_M) about the blind rages that led to his BPD diagnosis, episodes where he would "freak out. Like, rage. Rage. Like stuff. And then not remember what happened after." His girlfriend at the time told him, "Something, you snapped." He described coming to after these episodes the way someone describes waking from a blackout, piecing things together from broken objects and fog.
+Before Kanye, the edge had already surfaced in private. Pete told [Maron in 2017](https://www.youtube.com/watch?v=-M34WZSZA_M) about the blind rages that led to his BPD diagnosis, episodes he struggled to remember afterward. He reenacted his girlfriend’s alarm in the interview. He described coming to after these episodes the way someone describes waking from a blackout, piecing things together from broken objects and fog.
 
 The Kanye timeline put this dynamic on a public stage. In early 2022, [Kanye](/personality-analysis/kanye) spent months publicly harassing Pete over his relationship with Kim Kardashian. He released a song threatening to "beat Pete Davidson's ass." He dubbed Pete "Skete" on Instagram. He released an animated music video depicting himself kidnapping and burying a Pete-like figure.
 
-Pete's initial response was pure Nine. He tried to make peace. He texted Kanye directly: "Yo it's Skete." He complimented Kim's parenting. He said he'd never get in the way of the children. He offered to hash things out "privately, one on one." He wrote: "I want everything to be smooth."
+According to screenshots Dave Sirus shared in March 2022, Davidson praised Kardashian’s parenting and asked West to settle things privately.
 
 Then Kanye asked where Pete was.
 
 "In your wife's bed," Pete replied.
 
-And: "But if you continue to press me like you have for the past 6 months I'm gonna stop being nice."
+The screenshots also show Davidson warning that his patience was wearing thin.
 
 That's the pattern. Pete absorbs an extraordinary amount of conflict before reacting. He jokes, deflects, accommodates, merges. But there's a line, and once crossed, the response isn't diplomatic. It's blunt, aggressive, and startling compared to his usual easygoing nature. Pete went from peacemaker to provocateur in a single text message.
 
@@ -250,9 +250,9 @@ The same edge surfaces in his comedy when he shifts from self-deprecation to som
 
 ### Pete Davidson's Wing: 9w8
 
-Pete reads as 9w8 — the Peacemaker with a Challenger <a href="/enneagram-corner/enneagram-wings-complete-guide">wing</a>. A 9w1 would be tidier, more principled, more likely to moralize under pressure. Pete is the opposite: physical, earthy, explosive when the line gets crossed. The 9w8 signature is the BPD blind rages — "freak out. Like, rage. Rage. Like stuff. And then not remember." 9w1s don't blackout-rage; they get stiff and disapproving.
+Pete reads as 9w8 — the Peacemaker with a Challenger <a href="/enneagram-corner/enneagram-wings-complete-guide">wing</a>. A 9w1 would be tidier, more principled, more likely to moralize under pressure. Pete is the opposite: physical, earthy, explosive when the line gets crossed.
 
-The 8-wing is what makes Pete a peer to Bill Burr instead of a punching bag, what lets the Joe Rogan parody actually land with teeth, and what surfaced in the single text that ended the Kanye conflict. "I want everything to be smooth" is the 9. "In your wife's bed" is the 8-wing cutting through when accommodation stops working. Most 9s can't access that edge. 9w8s can — but only once the absorbing has run its course.
+The 8-wing is what makes Pete a peer to Bill Burr instead of a punching bag, what lets the Joe Rogan parody actually land with teeth, and what surfaced in the single text that ended the Kanye conflict. The request for a private conversation is the conciliatory side of that exchange. "In your wife's bed" is the 8-wing cutting through when accommodation stops working. Most 9s can't access that edge. 9w8s can — but only once the absorbing has run its course.
 
 ### Pete Davidson's Instinctual Subtype: sx/sp
 
@@ -293,7 +293,7 @@ Pete could name the psychology behind it with clinical precision. He told [Theo 
 
 He described calling bluffs, pushing people away to test whether they'd leave. "Anybody that's ever loved me or cared about me has gotten the worst wrath from me."
 
-On [_WTF_](https://www.youtube.com/watch?v=-M34WZSZA_M), he described the manipulative conversational loops: engineering conversations to get specific reassurances, then disbelieving those reassurances, creating exhausting cycles for partners. "You don't love me." "Of course I do." "No, I know something's up." And when they finally broke down: "Okay, I see. I knew it."
+On [_WTF_](https://www.youtube.com/watch?v=-M34WZSZA_M), he described the manipulative conversational loops: engineering conversations to get specific reassurances, then disbelieving those reassurances, creating exhausting cycles for partners. He reenacted both sides of the exchange for Maron.
 
 The whole spiral is a reversal of his default. The man whose baseline is "OK, cool" becomes the person who can't stop scanning for betrayal. Pete described it himself: engineer a reassurance, disbelieve it, treat the breakdown as proof. Instead of falling asleep to the threat, he couldn't stop seeing threats everywhere.
 
@@ -303,7 +303,7 @@ Pete named the broader pattern himself in a 2024 W Magazine interview: "I don't 
 
 ## The King of Staten Island
 
-Pete has always been tied to Staten Island, as both origin and albatross. He described it to [Maron](https://www.youtube.com/watch?v=-M34WZSZA_M) with the bluntness of someone who'd earned the right: "It's a terrible place, Marc. Everybody thinks I'm joking." He called it the only red borough in New York, full of "people who peaked in high school" carrying "this 17-year-old macho reality" through adulthood. He'd never visited Manhattan until he was fourteen.
+Pete has always been tied to Staten Island, as both origin and albatross. He described it to [Maron](https://www.youtube.com/watch?v=-M34WZSZA_M) as a place where the pressures of high school could follow people into adulthood. He’d never visited Manhattan until he was fourteen.
 
 But the place also shaped him. His dad's firehouse across the bridge in Brooklyn Heights, his mom's hospital shifts, the ferry rides to Manhattan for open mics that became his escape route. Staten Island was the thing he had to leave and the thing he couldn't stop writing about.
 

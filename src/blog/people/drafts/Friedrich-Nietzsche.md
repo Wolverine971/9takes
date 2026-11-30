@@ -68,7 +68,7 @@ faqs:
     answer: 'Friedrich Nietzsche is an Enneagram Type 5 (The Investigator), best read as a self-preservation 5w4. The pattern shows in the prestigious Basel professorship he resigned at 34, the decade he spent wandering cheap boarding houses alone, the eight books written for almost no readers, and a philosophy whose central instruction is to face reality without the gods and moralities other people use to make it bearable.'
     anchor: 'what-is-friedrich-nietzsches-personality-type'
   - question: "Why did Nietzsche say 'God is dead'?"
-    answer: "In The Gay Science (1882) a madman runs into a marketplace crying 'God is dead. God remains dead. And we have killed him.' It is not a boast of atheism but a terrified diagnosis: a civilization had quietly stopped believing its own foundation and had not yet noticed the ground was gone. Nietzsche appointed himself the one who had to look directly at that void and describe it."
+    answer: "In Walter Kaufmann’s translation of The Gay Science (1882), a madman runs into a marketplace crying 'God is dead. God remains dead. And we have killed him.' It is not a boast of atheism but a terrified diagnosis: a civilization had quietly stopped believing its own foundation and had not yet noticed the ground was gone. Nietzsche appointed himself the one who had to look directly at that void and describe it."
     anchor: 'god-is-dead-and-nietzsche-is-the-one-who-has-to-say-it-out-loud'
   - question: 'What happened to Nietzsche and the horse in Turin?'
     answer: 'On 3 January 1889 in Turin, Nietzsche saw a coachman beating a horse in the Piazza Carlo Alberto, flung his arms around the animal, and wept until he collapsed. It was the last thing the sane Nietzsche ever did. The philosopher of hardness came apart not in contempt but in an unstoppable rush of pity, which is why the horse reframes his entire reputation for coldness.'
@@ -76,7 +76,7 @@ faqs:
   - question: 'Was Nietzsche a Nazi or a proto-fascist?'
     answer: "No. Nietzsche despised anti-Semitism and German nationalism and said so repeatedly in print. His sister Elisabeth, a committed anti-Semite, took control of his manuscripts after his collapse and assembled a book he never wrote, The Will to Power, framing a philosophy of individual self-overcoming as a doctrine of racial domination. Hitler visited her archive; the association took decades of scholarship to undo."
     anchor: 'how-elisabeth-nietzsche-turned-her-brother-into-a-prophet-of-the-reich'
-  - question: "What does 'what does not kill me makes me stronger' actually mean?"
+  - question: "What did Nietzsche mean when he wrote about surviving suffering?"
     answer: "Nietzsche wrote it in Twilight of the Idols as 'was mich nicht umbringt, macht mich stärker' — mich, me. It was a personal, hard-won claim about his own strange relationship to a lifetime of suffering, not a universal promise. The pop version swaps the 'me' for an implied 'you' and turns a Five's private, tragic self-observation into a pep talk he never intended."
     anchor: 'why-the-loneliest-man-in-philosophy-became-the-most-misquoted'
 category: people
@@ -177,7 +177,7 @@ By the time Nietzsche produced the work he is remembered for, he had almost no a
 
 This is the part of Nietzsche most people miss. He was not a public intellectual holding court. He was a half-blind former professor living out of a trunk, eating carefully because his stomach could tolerate little, writing letters into a silence that mostly did not answer. The Investigator of the Enneagram, [Type 5](/enneagram-corner/enneagram-type-5), is defined less by intelligence than by a particular strategy for surviving: withdraw from the demands of the world, minimize what you need from other people, and convert the safety of that isolation into deep, private mastery. Nietzsche did not drift into that life. He chose it, defended it, and called it a virtue.
 
-He gave the strategy a name. "Solitude," he wrote in _Beyond Good and Evil_, is "a virtue for us, since it is a sublime inclination and impulse to cleanliness." Contact with people, "society," made things unclean. That is not a mood. That is a man explaining why he arranged his entire existence to keep others at a distance, and calling the arrangement holy.
+He gave the strategy a name. In §284 of *Beyond Good and Evil*, he calls solitude a virtue and connects it to cleanliness. Contact with people, "society," made things unclean. That is not a mood. That is a man explaining why he arranged his entire existence to keep others at a distance, and calling the arrangement holy.
 
 ## What is Friedrich Nietzsche's personality type?
 
@@ -205,7 +205,7 @@ In 1869, at just 24, he had been appointed Professor of Classical Philology at t
 
 This is where the Type 5 pattern turns tragic rather than merely intellectual. A Five's instinct under threat is to withdraw and conserve resources, and Nietzsche had almost no resources except his mind. His body was a liability that could give out at any hour. Money was thin. Company drained him. So he did what a depleted Five does: he pulled everything inward, guarded the one asset that still worked, and turned the deprivation into doctrine. His suffering was not something to escape, he decided. It was the price of seeing clearly, and he would pay it.
 
-<div class="pull-quote">"And if you gaze long into an abyss, the abyss also gazes into you." (Beyond Good and Evil, aphorism 146)</div>
+In §146 of *Beyond Good and Evil*, Nietzsche warns that someone who looks long into an abyss can find it looking back.
 
 ## Why Nietzsche proposed to Lou Salomé and never recovered
 
@@ -215,11 +215,11 @@ Then came Lou Salomé. In 1882 a brilliant 21-year-old Russian arrived in his li
 
 There is a photograph, staged in a Lucerne studio in May 1882 at Nietzsche's own suggestion. Lou kneels in a little cart holding a whip strung with lilac sprigs; Nietzsche and Rée stand harnessed in front like two ponies. It is the closest thing to a playful image of Nietzsche that survives, and he arranged it himself. Within months it was ruin. Rée was a rival for Lou, his sister Elisabeth ran a jealous campaign to poison the trio from inside, and by winter Nietzsche was alone again, betrayed and humiliated, writing letters no one answered while sunk in a depression that frightened even him.
 
-Out of that winter came _Thus Spoke Zarathustra_. He wrote the first part in about ten days, a book about a prophet who walks down from a mountain to teach and is understood by no one. The man who could not keep the one woman he wanted built a hero whose defining condition is that he has no equals and no company. Somewhere in it an old woman warns Zarathustra, "You are going to women? Do not forget the whip." Read that line beside the photograph he posed for, whip and all. The famous Nietzschean contempt for women has a date, a face, and a rejection standing behind it.
+Out of that winter came _Thus Spoke Zarathustra_. He wrote the first part in about ten days, a book about a prophet who walks down from a mountain to teach and is understood by no one. The man who could not keep the one woman he wanted built a hero whose defining condition is that he has no equals and no company. Somewhere in it an old woman warns Zarathustra to take a whip when visiting women. Read that warning beside the photograph he posed for, whip and all. The famous Nietzschean contempt for women has a date, a face, and a rejection standing behind it.
 
 ## God is dead, and Nietzsche is the one who has to say it out loud
 
-In _The Gay Science_ (1882), a madman runs into a marketplace with a lantern in the morning, looking for God, and announces to the crowd: "God is dead. God remains dead. And we have killed him." It is the most famous line Nietzsche ever wrote, and almost everyone misreads it as a boast. It is not. It is a warning, and it is terrified.
+In _The Gay Science_ (1882), a madman runs into a marketplace with a lantern in the morning, looking for God, and announces to the crowd, in Walter Kaufmann’s translation: "God is dead. God remains dead. And we have killed him." It is the most famous line Nietzsche ever wrote, and almost everyone misreads it as a boast. It is not. It is a warning, and it is terrified.
 
 Nietzsche was not celebrating atheism. He was diagnosing a civilization that had quietly stopped believing its own foundation and had not yet noticed the ground was gone. For centuries, God had anchored meaning, morality, and value. Take that away, as science and philosophy had already done, and you are left standing over a void with no floor. The madman's crowd laughs at him because they do not understand what they have done. That is the whole horror of the passage. Someone has to look directly at the emptiness and describe it, and Nietzsche appointed himself that someone.
 
@@ -279,7 +279,7 @@ Concede what the critics get right. Nietzsche did write cruel lines about the we
 
 ## Why the loneliest man in philosophy became the most misquoted
 
-Walk into any gym in 2026 and you will find him on the wall. "What does not kill me makes me stronger." It is on posters, in captions, in motivational speeches, sung by Kelly Clarkson, quoted by people who have never opened a page of him. It may be the most successful philosophical line in the English language.
+Walk into any gym in 2026 and you will find him on the wall. The familiar English paraphrase says that surviving adversity made him stronger. It is on posters, in captions, in motivational speeches, sung by Kelly Clarkson, quoted by people who have never opened a page of him. It may be the most successful philosophical line in the English language.
 
 It is also a small betrayal. Nietzsche wrote it in _Twilight of the Idols_ as "was mich nicht umbringt, macht mich stärker." _Mich._ Me. It was a personal, hard-won claim about his own strange relationship to a lifetime of suffering, not a universal promise stamped on the human race. The pop version swaps the "me" for an implied "you" and turns a Five's private, tragic self-observation into a pep talk. Trauma does not reliably make people stronger. Nietzsche never said it did. He said it about himself, and he was the one it eventually destroyed.
 

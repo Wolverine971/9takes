@@ -139,7 +139,7 @@ Tom went from Eton to Cambridge, where he earned a double first in Classics — 
 
 His approach to acting reveals everything about his psychology.
 
-"When I'm given a role, the first thing I do is read the play over and over again," he's said. "I scour the script and write down everything the character says about himself and everything that everyone else says about him."
+In a 2009 Guardian column reproduced by Hiddlestoners, he wrote about how acting asks him to understand other people.
 
 This isn't just craft. It's the same hypervigilant emotional scanning that shaped his childhood. What does this person need? What are they really feeling beneath what they're showing? Where does it hurt?
 

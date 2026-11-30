@@ -225,7 +225,7 @@ Dax doesn't want a compliant, people-pleasing wife. He wants Bell: messy, opinio
 
 That freedom shows up in how she evaluates relationships on her own terms. On the Mom's Car podcast, when posed a moral dilemma about infidelity, Bell's answer surprised even Dax: _"My issue with an affair would not be that you had sex with somebody. My potential issue would be you'd be distracted, you'd be overcome with guilt, it would impact how you treated me."_
 
-She admitted she didn't always feel this way, that when she was younger, she was _"bending to the subconscious rules society had given me of television shows."_ But she trained herself to evaluate betrayal by behavioral impact rather than abstract rule violation. That's someone who has figured out what actually matters to her, not what she's supposed to care about.
+In the *Mom’s Car* conversation, Bell described the expectations she had absorbed when she was younger. She trained herself to evaluate betrayal by behavioral impact rather than abstract rule violation. That's someone who has figured out what actually matters to her, not what she's supposed to care about.
 
 ## The Village Builder: How a Type 2 Does Friendship
 
@@ -258,7 +258,7 @@ She was diagnosed with anxiety and depression at 18. She takes daily medication 
 What the transcripts reveal is how far beyond basic disclosure she's gone:
 
 - She describes her sensitivity not as a flaw but as **wiring**: _"Some people's bodies just experience more."_ The social hangover concept, needing 24 hours to recover from intense social situations, is one she's normalized in her own life.
-- She acknowledges being _"too much percentage introvert"_ to enjoy the party scenes she's expected to love. She'd rather come home to a quiet house and talk to nobody.
+- On *Mom’s Car*, Bell described feeling too introverted to enjoy the party scenes she's expected to love. She'd rather come home to a quiet house and talk to nobody.
 - Her life philosophy, distilled: _"Happiness versus suffering. That's always the lane I've driven in."_
 
 On balance, she rejects the premise entirely: _"I just don't think balance exists. It's pivot fatigue for the rest of your life. Accept it. Get over it."_

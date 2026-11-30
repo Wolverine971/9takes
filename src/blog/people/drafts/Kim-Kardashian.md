@@ -67,7 +67,7 @@ faqs:
     answer: "Five men dressed as police bound her with zip ties, held a gun to her head, and took over $6 million in jewelry, including her 18.8-carat engagement ring — using her own geotagged, diamond-lit feed to find her. She went dark on social media for months, stopped posting locations in real time, stripped luxury items from her feed, and quit wearing jewelry. The minimalism and 'quiet luxury' aesthetic she's credited with popularizing traces back to that night."
     anchor: 'when-the-showroom-became-a-crime-scene'
   - question: 'Why did Kim Kardashian leave Kanye West?'
-    answer: "She has described 'not feeling safe — not even physically, just like maybe emotionally or even financially,' coming home to five new Lamborghinis that would vanish and reappear, and becoming dissociated and quiet. She framed leaving as necessity: 'I had to save myself in order to be a better mom for everyone.' Even then, her stated fear wasn't safety but perception: 'Am I a failure?'"
+    answer: "She has described 'not feeling safe — not even physically, just like maybe emotionally or even financially,' coming home to five new Lamborghinis that would vanish and reappear, and becoming dissociated and quiet. She told Call Her Daddy in 2025 that leaving would help her be a better mother. Even then, her stated fear wasn't safety but perception: 'Am I a failure?'"
     anchor: 'when-control-met-chaos'
   - question: "Why is everything in Kim Kardashian's office beige?"
     answer: "She gives employees a cream-and-beige color palette to dress from and keeps the walls and furniture monochrome — a deliberate strategy to reduce external variance in a life that generates constant chaos. The same logic governs her mornings: an early workout she calls her 'mental health check' and a 20-minute silent drive home that is the only unmanaged time in her day."
@@ -164,7 +164,7 @@ But what came next wasn't luck. When SKIMS launched under the name "Kimono" and 
 
 That's not panic. That's process. Acknowledge the mistake, calculate the cost, execute the fix, move forward. This is how her mind works across every domain: relationships, scandals, public criticism. Action first, then statement.
 
-> "I wanted to make sure I was so prepared. I'm walking on this set with these amazing actresses that have seen it all, done it all. Last thing I'm going to do is not be prepared when I show up."
+Kardashian told Call Her Daddy in 2025 that she wanted to arrive on set prepared to work alongside experienced actors.
 
 This is someone who has spent her entire life being underestimated and has converted that into fuel. When she started working with Ryan Murphy on _All's Fair_, preparation wasn't optional. It was the price of admission to a world that hadn't invited her.
 
@@ -252,7 +252,7 @@ On the Call Her Daddy podcast, she said the quietest and most devastating thing:
 
 And then:
 
-> "I beg them to go hang out."
+Kardashian told Alex Cooper on Call Her Daddy in 2025 that she had encouraged them to spend time together.
 
 That word, _beg_, from someone who controls every other aspect of her life. She is not withholding the children. She is pushing them toward their father and being publicly accused of the opposite.
 
@@ -266,7 +266,7 @@ What triggers it isn't self-pity. It's empathy for other children. She redirects
 
 The sharpest moment in any of these interviews comes not from Kim but from her daughter.
 
-> "North had to say to me, 'Mom, I think you go upstairs and cry at night. It's okay. It's time to move on. You need to have a boyfriend now.'"
+On Call Her Daddy in 2025, Kardashian recalled North encouraging her to move on and date again.
 
 Kim plays Kanye's music in the car for the kids. She says positive things about their father constantly. She performs stability so hard that her 11-year-old had to tell her to stop:
 

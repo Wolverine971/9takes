@@ -75,7 +75,7 @@ faqs:
     answer: "By one count, he has sprinted 295 times across 44 films. He reportedly outpaced a camera rig built to follow him and keeps an unofficial rule that no co-star runs alongside him on camera. By that same count, he runs more as he gets older: five of his top ten running films came after 2010. The running is the persona in purest visual form: always at maximum effort, always alone, never slowing down."
     anchor: 'why-the-running-never-stops'
   - question: 'Why is Tom Cruise so committed to Scientology?'
-    answer: "The analysis argues the church's structure confirms his core wiring: the 'Bridge to Total Freedom' is a hierarchy of earned advancement — performance reviews for your psyche — that tells a Type 3 exactly what his childhood taught him: you ARE what you achieve. Introduced by first wife Mimi Rogers in 1986, he rose to become one of its most prominent figures; Leah Remini has called him 'essentially second in command.'"
+    answer: "The analysis argues the church's structure confirms his core wiring: the 'Bridge to Total Freedom' is a hierarchy of earned advancement — performance reviews for your psyche — that tells a Type 3 exactly what his childhood taught him: you ARE what you achieve. Introduced by first wife Mimi Rogers in 1986, he rose to become one of its most prominent figures; City News Service reported that Leah Remini alleged in a 2023 court declaration that he held extraordinary standing in Scientology."
     anchor: 'why-scientology-fits-the-need-for-control'
   - question: "What happened between Tom Cruise and his daughter Suri?"
     answer: "They are estranged. When Suri graduated from LaGuardia High School in June 2024, Cruise was photographed at a Taylor Swift concert in London. She used the name Suri Noelle at that graduation, taking her mother's middle name, and in 2026 she legally changed her surname to Noelle — a sharp contrast with the man who has sent Dakota Fanning birthday shoes every year for nearly twenty years."
@@ -133,7 +133,7 @@ That is not a quote about work ethic. It is a statement of identity. Going all t
 
 Thomas Cruise Mapother IV was not born into Hollywood glamour. He was forged by something much harder.
 
-His father was, in Tom's own words, "**a merchant of chaos**," "**a bully**," and "**a coward**" who beat his children. In a 2006 interview with _Parade_:
+His father was, in Tom's own words, "**a merchant of chaos**," "**a bully**," and "**a coward**" who beat his children. [TMZ](https://www.tmz.com/2006/04/05/cruises-revealing-new-interview/) reported his account from a 2006 interview with _Parade_:
 
 > "[My father] was the kind of person where, if something goes wrong, they kick you. It was a great lesson in my life, how he'd lull you in, make you feel safe and then, bang! For me, it was like, 'There's something wrong with this guy. Don't trust him. Be careful around him.'"
 
@@ -185,7 +185,7 @@ Paul Brickman, directing _Risky Business_ (1983), noticed it immediately: "**Wha
 
 ### Proving the Doubters Wrong
 
-For _Interview with the Vampire_ (1994), author Anne Rice publicly savaged his casting: "Tom Cruise is no more my vampire Lestat than Edward G. Robinson is Rhett Butler." Fans organized boycotts. After seeing the finished film, Rice reversed completely: "**I like to believe Tom's Lestat will be remembered the way Olivier's Hamlet is remembered.**"
+For _Interview with the Vampire_ (1994), author Anne Rice publicly savaged his casting: "Tom Cruise is no more my vampire Lestat than Edward G. Robinson is Rhett Butler." Fans organized boycotts. [GamesRadar](https://www.gamesradar.com/entertainment/horror-movies/30-years-on-interview-with-the-vampire-director-says-casting-tom-cruise-as-lestat-was-a-big-risk-but-he-was-won-over-from-their-first-meeting/) recounts that Rice praised his performance in a *Variety* advertisement after seeing the film.
 
 No story is more Type 3 than this. Public doubt, then performance so undeniable that the doubter recants. This is the hit the Type 3 lives for: achievement so loud it silences the critic.
 
@@ -311,7 +311,7 @@ Performance as identity, once again. The problem was never the beliefs. The prob
 
 ### The Ongoing Questions
 
-Former members have made serious allegations about Tom's role in the organization. Leah Remini has called him "essentially second in command" and alleged it is "a High Crime in Scientology to criticize Tom in any way."
+In a 2023 court declaration reported by City News Service, Leah Remini alleged that Cruise held extraordinary standing in Scientology.
 
 Whether these claims are accurate, they point to something psychologically coherent: a man who grew up feeling powerless in an abusive home found an organization where he holds enormous power. And the organization validates the very thing that drives him — the equation of worth with achievement.
 

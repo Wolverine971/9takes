@@ -174,7 +174,7 @@ Robbie's role choices stop looking like "range" and start looking like a pattern
 
 **Barbie**: When the character had no wound to latch onto, Robbie found another way in. She spent the entire shoot leaving daily gifts in [Ryan Gosling](/personality-analysis/ryan-gosling)'s dressing room — pink boxes with puka shells and signs that said "Pray for surf." All from Barbie to Ken. "Because Ken's job is just beach," Gosling said. "I've never quite figured out what that means. But I felt like she was trying to help Ken understand." (<a href="https://www.etonline.com/ryan-gosling-says-margot-robbie-left-him-a-gift-every-day-on-barbie-set-205201">ET Online</a>)
 
-She couldn't play the doll. So she became the doll's caretaker instead — giving until the giving became the performance. Gerwig described the result: "She allows the audience to see her experiencing something pure without performing." (<a href="https://www.hollywoodreporter.com/movies/movie-features/margot-robbie-greta-gerwig-ryan-gosling-making-barbie-movie-1235766454/">The Hollywood Reporter</a>)
+She couldn't play the doll. So she became the doll's caretaker instead — giving until the giving became the performance. In [Rolling Stone](https://au.rollingstone.com/music/music-news/barbie-greta-gerwig-interview-margot-robbie-ryan-gosling-superhero-movie-48431/), Gerwig described how Robbie let the audience see Barbie feeling something without performing the feeling.
 
 ## LuckyChap: The System She Built to Scale the Giving
 
@@ -202,7 +202,7 @@ On the _Suicide Squad_ set, Robbie bought a tattoo gun on eBay and set up "Harle
 
 For _Wuthering Heights_, she gave [Jacob Elordi](/personality-analysis/jacob-elordi) custom matching signet rings engraved with "Whatever our souls are made of, his and mine are the same" — the novel's most famous line — with the inscription "C + H, 1847-2026." (<a href="https://www.yahoo.com/entertainment/movies/article/margot-robbie-and-jacob-elordi-say-they-have-a-mutual-obsession-heres-everything-theyve-said-about-one-another-on-the-wuthering-heights-press-tour-194118666.html">Yahoo Entertainment</a>)
 
-Off set, the pattern holds. She bought a compound in Los Angeles so her close friends could live near her. Sophia Kerr, her childhood friend and LuckyChap co-founder: "She will buy a compound on a whim, so that her close friends could live near her." (<a href="https://www.hollywoodreporter.com/lifestyle/real-estate/margot-robbie-lists-los-angeles-house-1234958913/">The Hollywood Reporter</a>) Robbie herself: "I like living with lots of people. It reminds me of the house I grew up in."
+Off set, the pattern holds. As Sophia Kerr told [Vogue](https://www.vogue.com/article/margot-robbie-cover-july-2019) in 2019, Robbie wanted the people closest to her living nearby. Robbie herself: "I like living with lots of people. It reminds me of the house I grew up in."
 
 This is the architecture of a Two. Build a world where the people you love are always close, always held, always given something before they have to ask. The gifts are the mortar. The relationships are the structure. And the giver is the load-bearing wall.
 

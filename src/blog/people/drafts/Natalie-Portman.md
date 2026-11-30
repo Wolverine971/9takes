@@ -64,7 +64,7 @@ faqs:
     answer: "Yes — Aronofsky confirmed it: 'She even wrote the last line in the movie.' Nina's dying words, 'I felt it. Perfect. It was perfect,' came from the actress who trained five hours a day for a year, lost twenty pounds, and dislocated a rib for the role. The article reads the line as the purest distillation of the Type 1 drive ever put on screen — authored by someone who understood it from the inside."
     anchor: 'black-swan-and-the-perfectionists-mirror'
   - question: 'Why did Natalie Portman refuse the Genesis Prize ceremony?'
-    answer: "In 2018 she was awarded the Genesis Prize — Israel's equivalent of a Nobel for Jewish achievement — and declined to attend because Benjamin Netanyahu was scheduled to speak: 'I did not want to appear as endorsing Benjamin Netanyahu.' Accused of supporting BDS, she explicitly denied it: 'I can be critical of the leadership in Israel without wanting to boycott the entire nation.' She held the middle ground that offered the least applause."
+    answer: "In 2018 she was awarded the Genesis Prize — Israel's equivalent of a Nobel for Jewish achievement — and declined to attend because Benjamin Netanyahu was scheduled to speak. As Ynet reported, she said attendance could imply endorsement. Accused of supporting BDS, she explicitly denied it: 'I can be critical of the leadership in Israel without wanting to boycott the entire nation.' She held the middle ground that offered the least applause."
     anchor: 'the-moral-compass-that-doesnt-switch-off'
   - question: 'Why did Natalie Portman go to Harvard at the height of her fame?'
     answer: "To prove she wasn't 'just a dumb actress.' She enrolled right after Star Wars: Episode I, afraid people would assume she got in for being famous, graduated with a psychology degree, and published a research paper on frontal lobe activity. She later admitted the years included 'some pretty dark moments' and that 'seriousness for seriousness' sake was its own kind of trophy, and a dubious one.'"
@@ -124,7 +124,7 @@ That early instinct — see a wrong, feel the wrongness in your body, reorganize
 
 ## "I Was Really Sexualized"
 
-She was discovered at a pizza parlor at age ten by a Revlon scout. By eleven, Luc Besson cast her as Mathilda in _Léon: The Professional_ — a role that required a child to play opposite Jean Reno in scenes that the European cut made unmistakably romantic. The American version trimmed the most explicit material. The damage was already done.
+She was discovered at a pizza parlor by a Revlon scout. By eleven, Luc Besson cast her as Mathilda in _Léon: The Professional_ — a role that required a child to play opposite Jean Reno in scenes that the European cut made unmistakably romantic. The American version trimmed the most explicit material. The damage was already done.
 
 She returned to school in seventh grade and was shunned: "I cried every single day when I came back from shooting. My friends were not my friends and were saying things like 'She thinks she's so hot now.'" During adolescence, she's admitted to "locking myself in the bathroom, threatening to kill myself — being so mean to my mom and fighting with her."
 
@@ -154,7 +154,7 @@ She could have skipped college. By 1999, she'd already starred in _Léon_, _Beau
 
 But she went to Harvard. Not to network, not for the credential — to prove something.
 
-"I felt like there had been some mistake," she said in her 2015 Harvard commencement address. "That I wasn't smart enough to be in this company, and that every time I opened my mouth I would have to prove that I wasn't just a dumb actress."
+"I felt like there had been some mistake," she said in her 2015 [Harvard Class Day address](https://news.harvard.edu/gazette/story/2015/05/portman-i-too-battled-self-doubt/). "That I wasn't smart enough to be in this company, and that every time I opened my mouth I would have to prove that I wasn't just a dumb actress."
 
 Read that again. This is an actress with critical acclaim, international fame, and a discipline that most Harvard freshmen couldn't touch. And she walked into Cambridge terrified that everyone would discover she was a fraud.
 
@@ -312,7 +312,7 @@ She co-founded Angel City FC because women's sports were underfunded and underva
 
 And then there was Israel — the place where her moral compass met its most complicated test. Born in Jerusalem, Hebrew her first language, Portman spent a decade adapting Amos Oz's memoir _A Tale of Love and Darkness_ as a love letter to the country she called "like family — you love it more than anything else in the world, and you are also more critical of it than anything else in the world." She insisted the film be shot in Hebrew when producers wanted English. The book was written in Hebrew. To change the language would be to betray the work. The film wasn't a commercial success. It didn't need to be. The outcome mattered less than whether the process honored the principle.
 
-Then in 2018, she was awarded the Genesis Prize — Israel's equivalent of a Nobel for Jewish achievement — and declined to attend the ceremony because Benjamin Netanyahu was scheduled to speak. "I chose not to attend because I did not want to appear as endorsing Benjamin Netanyahu," she wrote. She was immediately accused of supporting BDS, which she explicitly denied: "I can be critical of the leadership in Israel without wanting to boycott the entire nation."
+Then in 2018, she was awarded the Genesis Prize — Israel's equivalent of a Nobel for Jewish achievement — and declined to attend the ceremony because Benjamin Netanyahu was scheduled to speak. As [Ynet](https://www.ynetnews.com/article/5236430) reported, Portman explained on Instagram that attendance could imply support for Netanyahu. She was immediately accused of supporting BDS, which she explicitly denied: "I can be critical of the leadership in Israel without wanting to boycott the entire nation."
 
 There was no clean answer. The left said she didn't go far enough. The right said she'd betrayed her people. She held the uncomfortable middle ground — the position that required the most precision and offered the least applause. That's a One's moral compass in action: not the easy stance, not the popular stance, but the _correct_ one, as she understood it, regardless of who it alienated.
 

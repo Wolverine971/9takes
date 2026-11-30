@@ -212,7 +212,7 @@ Both things can be true. Carina supplied television with bold material, and tele
 
 The same simplification is easy to make in her favor, as if the show let her go because she was already ready for the real world. That isn't what happened.
 
-The quarterfinal record is less flattering and more useful. Carina struggled to produce an emotional photograph, then delivered a runway walk that judge Thomas Hayo compared to a soldier's: “She walks like a soldier. I don't find that graceful.” Heidi Klum sent her home. Only afterward did Klum offer reassurance: “You'll be able to find your way without me. I'm not worried.” [BILD's 2017 episode recap records the criticism and the exit](https://www.bild.de/unterhaltung/tv/germanys-next-topmodel/gntm-51700820.bild.html).
+In BILD’s German-language recap, the quarterfinal record is less flattering and more useful. Carina struggled to produce an emotional photograph, then delivered a runway walk that judge Thomas Hayo compared to a soldier's: “She walks like a soldier. I don't find that graceful.” Heidi Klum sent her home. Only afterward did Klum offer reassurance: “You'll be able to find your way without me. I'm not worried.” [BILD's 2017 episode recap records the criticism and the exit](https://www.bild.de/unterhaltung/tv/germanys-next-topmodel/gntm-51700820.bild.html).
 
 That distinction changes the story. Carina did not lose because she had graduated beyond the show. She lost because she had a bad week at a stage where a bad week counted. The interesting part is what her career did with that ordinary, unglamorous failure.
 
@@ -226,9 +226,9 @@ Carina's career reads as three auditions, each with its own scorecard.
 <p><b>Acting, 2023:</b> The scorecard was craft. Her follower count could attract attention, but it could not perform a scene or create a credit.</p>
 </div>
 
-Opel's campaign is the bridge between posture and proof. Carina won the coveted commercial job during GNTM. The official release praised a quality the television caricature obscured. Marketing director Giuseppe Fiordispina said, “She showed poise and improvised with ease when it mattered.” [Opel's 2017 release](https://www.media.stellantis.com/de-de/opel/press/top-job-gntm-kandidatin-carina-wird-zum-star-des-opel-adam-360-musikvideos) describes a difficult shoot that required her to switch moods and react inside a moving visual environment.
+Opel's campaign is the bridge between posture and proof. Carina won the coveted commercial job during GNTM. The official release praised a quality the television caricature obscured. Marketing director Giuseppe Fiordispina praised her poise and improvisation in the German-language announcement. [Opel's 2017 release](https://www.media.stellantis.com/de-de/opel/press/top-job-gntm-kandidatin-carina-wird-zum-star-des-opel-adam-360-musikvideos) describes a difficult shoot that required her to switch moods and react inside a moving visual environment.
 
-Another shoot shows the same operating style. In a firsthand [GALA account published in 2019](https://www.gala.de/lifestyle/gntm---topmodel-stories--carina-zavline-erzaehlt-exklusiv-vom-male-model-shooting-22011212.html), Carina recalled setting a boundary against kissing a male model, then committing fully to the sensual image in other ways. When photographer Rankin demanded a louder, stranger pose, her summary was simple: “I didn't think long. I just did it.”
+Another shoot shows the same operating style. In a firsthand [GALA account published in 2019](https://www.gala.de/lifestyle/gntm---topmodel-stories--carina-zavline-erzaehlt-exklusiv-vom-male-model-shooting-22011212.html), Carina recalled setting a boundary against kissing a male model, then committing fully to the sensual image in other ways. When photographer Rankin demanded a louder, stranger pose, she recalled in German that she acted without overthinking it.
 
 That is the useful version of adaptability. She could protect a personal line and still solve the assignment. A Type 3 often looks effortless because the adjustment happens faster than the audience can see it.
 
@@ -262,7 +262,7 @@ The vulnerable detail is not a tearful confession. It is her refusal to borrow p
 
 That is where the Type 3 reading becomes more empathetic. The younger Carina announced her value before the room could decide it. The older Carina had enough public value to understand its limits. Her growth is visible in a more accurate scorecard.
 
-A 2021 German podcast episode about her career carried the title [“I probably wouldn't be exactly where I am now without GNTM”](https://www.podcast.de/episode/624689401/carina-zavline). The available episode page contains only a description, so it cannot tell us how she unpacked that thought. The title still captures a tension her career never entirely resolves. The show amplified her and caricatured her. She used the attention and outgrew the character.
+The February 2021 PLACE TO B episode was titled [Carina Zavline](https://web.archive.org/web/20230701id_/https://placetob.podigee.io/feed/mp3). Its German subtitle says she probably would not be where she was without *GNTM*. The show amplified her and caricatured her. She used the attention and outgrew the character.
 
 <details class="enneagram-rabbit-hole">
 <summary class="accordion">🐇 Enneagram Rabbit Hole: Wing, subtype, arrows, and the limits of the Type 3 case</summary>

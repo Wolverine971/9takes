@@ -60,8 +60,8 @@ faqs:
     answer: "It originally read WINONA FOREVER — inked for Winona Ryder after they got engaged within five months of meeting in 1989. When the relationship ended in 1993, Depp didn't have it removed; he had it altered to WINO FOREVER. The grief wasn't deleted, it was edited — turned into a joke that still carries the wound."
     anchor: 'winona-forever'
   - question: 'Why did Johnny Depp live in France for fourteen years?'
-    answer: "He and Vanessa Paradis raised their two children on an estate near Saint-Tropez, where nobody recognized him at the market. For a man whose family moved more than twenty times in childhood, it was, in his words, 'the first time I felt I had a home' — the years when he was 'Papa' instead of 'Dad.'"
-    anchor: 'the-first-time-i-felt-i-had-a-home'
+    answer: "He and Vanessa Paradis raised their two children on an estate near Saint-Tropez, where nobody recognized him at the market. For a man whose family moved more than twenty times in childhood, he recalled that this was where he first felt at home, in a Sunday Times interview reported by Access Hollywood — the years when he was 'Papa' instead of 'Dad.'"
+    anchor: 'raising-a-family-in-the-south-of-france'
   - question: 'Why did Tim Burton keep casting Johnny Depp?'
     answer: "Burton said Depp 'didn't become an actor to be glamorous; he wanted to become characters... they kind of want to hide. He's more like Lon Chaney or Boris Karloff than he is Alan Ladd.' They made eight films together across two decades, starting with Edward Scissorhands, which Depp said went 'to the very core of whatever I am.'"
     anchor: 'burton-and-the-permission-to-hide'
@@ -92,7 +92,7 @@ FEEDBACK (2026-02-19):
 - TO REACH A+: (1) Sharpen the ending — the current meditative question is strong but a true cut-to-black at peak insight would be even stronger. (2) Add one more emotionally immersive scene — the blog is analytical-intimate but could use one moment where the reader is fully IN THE ROOM (e.g., the Rolling Stone 2018 interview where Depp wept at the table). (3) Explore instinctual variant (likely sp/sx — self-preservation primary explains the France retreat, sexual secondary explains the instant-merge relationships).
 -->
 
-> "Papa was out the window. I was Dad."
+In a 2025 *Sunday Times* interview reported by [Access Hollywood](https://www.youtube.com/watch?v=DMg2HfQ5_30), Depp recalled how his children went from calling him Papa to calling him Dad.
 
 <p class="firstLetter">Johnny Depp has made a fortune becoming unrecognizable. But the most revealing thing he's ever said about himself isn't about acting. It's about a name that stopped applying.</p>
 
@@ -272,7 +272,7 @@ The 5-wing also explains the research-as-costume method. Ichabod Crane modeled o
 
 ### Johnny Depp's Instinctual Subtype: sp/sx
 
-Depp reads as self-preservation-dominant with sexual secondary. The sp-4 signature is the protective retreat. Fourteen years in the South of France raising his kids bilingual and anonymous. "The first time I felt I had a home." That's <a href="/enneagram-corner/enneagram-instinctual-subtypes">sp-4</a> — the variant that builds a physical sanctuary rather than burning through intensity or activism.
+Depp reads as self-preservation-dominant with sexual secondary. The sp-4 signature is the protective retreat. Fourteen years in the South of France raising his kids bilingual and anonymous. He remembered it as the first place that felt like home. That's <a href="/enneagram-corner/enneagram-instinctual-subtypes">sp-4</a> — the variant that builds a physical sanctuary rather than burning through intensity or activism.
 
 The sexual secondary is what produces the merge-relationships. WINONA FOREVER tattooed on his arm within months. With Heard: "If you look in a person's eye and see some sadness, you feel you can help that person." That's sx — the instinct that collapses identity into the other when attraction fires. Social sits last. The teen-idol chapter felt like "suffocation." So-last 4s treat the public's picture as a cage; the private life is the only real one.
 
@@ -307,13 +307,13 @@ And when he's most beloved, the private man inside the costumes has the most rea
 
 ---
 
-## "The First Time I Felt I Had a Home"
+## Raising a Family in the South of France
 
 In 1998, Depp met French singer Vanessa Paradis. Within a year, they had a daughter. Within three, they were living on an estate near Saint-Tropez, raising two children bilingually, far from any camera.
 
-> "The first time I felt I had a home was the place in the south of France where Vanessa and I raised the kiddies."
+Depp told Jonathan Dean that the place he shared with Paradis and their children was where he first felt at home, according to [Access Hollywood](https://www.youtube.com/watch?v=DMg2HfQ5_30).
 
-Read that sentence from a man who moved twenty times as a child. _The first time._ He was thirty-six years old.
+He had moved more than twenty times as a child.
 
 Paradis chose France deliberately — "in the south of France you can live much more anonymously. And that's bliss, especially when the children are still young." The children spoke French. Nobody recognized their father at the market. The loudest version of Johnny Depp — the one the world couldn't stop watching — went quiet.
 
@@ -325,9 +325,9 @@ The identity he mourns most — "Papa" — was built in those years. Not perform
 
 Then it broke. Depp and Paradis split in 2012. He moved back to Los Angeles. The title changed.
 
-> "I was Papa. I cannot tell you how much I loved being Papa."
+Depp recalled how much he had loved being called Papa.
 
-He added, with the kind of self-awareness that makes the loss sharper: "I'm getting old enough for Papa to possibly come back."
+He also joked that he might be old enough for the name to come back.
 
 What came next repeated the pattern — louder, worse, and on a global stage.
 

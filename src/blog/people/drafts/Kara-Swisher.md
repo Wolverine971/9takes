@@ -206,7 +206,7 @@ Her response: "If I did something assholish, I'd say so and I didn't, so fuck yo
 
 In _Burn Book_, the line that lingers is quieter: "If [Mark Zuckerberg](/personality-analysis/mark-zuckerberg) is the most damaging man in tech to me, Musk was the most disappointing."
 
-Damaging is a policy assessment. Disappointing is personal. That ten percent of juvenile humor "eventually became magnified, subsuming the rest of his personality." She had believed he could fix Twitter. After: "I was obviously and completely wrong."
+Damaging is a policy assessment. Disappointing is personal. [Fortune](https://fortune.com/2024/02/28/why-elon-musk-and-kara-swisher-arent-speaking-burn-book/) wrote that Musk’s impish streak had come to dominate his public personality. She had believed he could fix Twitter. After: "I was obviously and completely wrong."
 
 ---
 
@@ -240,7 +240,7 @@ That's an Eight talking. Rest requires lowering defenses. Stillness means you're
 
 _Burn Book: A Tech Love Story_ was published in February 2024, more than two decades after Swisher first began covering the internet. The subtitle is deliberate. It is, genuinely, a love story about technology, about the people who build it, about the future they promised and the present they delivered.
 
-"I got asked to write books all the time during those ensuing years," she told the PBS NewsHour. "I never really wanted to because I didn't think the story was over, or finished."
+At Town Hall Seattle in 2024, Swisher told Alex Stamos she had waited to write a book because she felt the story was still unfolding, GeekWire reported.
 
 She waited until she was disappointed. The book's real engine isn't anger. It's grief.
 

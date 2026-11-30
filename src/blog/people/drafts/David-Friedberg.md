@@ -177,7 +177,7 @@ In 2013, Monsanto offered $1.1 billion. Friedberg accepted.
 
 "I thought they were just this evil company in St. Louis that did terrible things to the world and to people," Friedberg admitted later. But then he looked at the data. Monsanto's field representatives reached more farmers than any startup could dream of. Their distribution network was the fastest path to impact.
 
-"Calling a company evil is easy," he wrote in Salon. "It took me a lot of research into the history and business practices of Monsanto to understand this."
+"Calling a company evil is easy," he wrote in a 2013 letter to employees published by [The New Yorker](https://www.newyorker.com/tech/annals-of-technology/why-the-climate-corporation-sold-itself-to-monsanto). "It took me a lot of research into the history and business practices of Monsanto to understand this."
 
 His father berated him. Environmentalists protested. And Friedberg — the man who removes the unknown from the equation — had done the math. The math said sell. So he sold.
 

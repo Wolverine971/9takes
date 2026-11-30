@@ -58,7 +58,7 @@ citations:
   - 'https://marcello.live/'
 faqs:
   - question: "What is Marcello Hernández's personality type?"
-    answer: "Marcello Hernández is an Enneagram Type 7 (The Enthusiast). The pattern shows in how every wound gets converted into material — his mother's Cuban immigration trauma became his Netflix special ('It's how I give her her flowers'), his zero-laugh SNL audition became the 'Protective Mom' sketch, and a Weekend Update segment on male depression got deflected into a bit about being 'a proud Latina woman.' When COVID sealed every exit, he fell into a depressive episode — the classic Type 7 collapse when the motion stops."
+    answer: "Marcello Hernández is an Enneagram Type 7 (The Enthusiast). The pattern shows in how every wound gets converted into material — his mother's Cuban immigration trauma became his Netflix special ('It's how I give her her flowers'), his zero-laugh SNL audition became the 'Protective Mom' sketch, and a Weekend Update segment on male depression became a bit about how he was raised, as Esquire recounted. When COVID sealed every exit, he fell into a depressive episode — the classic Type 7 collapse when the motion stops."
     anchor: 'what-is-marcello-hern-ndezs-personality-type'
   - question: 'Why did Marcello Hernández quit soccer?'
     answer: "He was at John Carroll University on a soccer scholarship and training-pedigreed enough to have played with the U15 Dominican Republic National Team, but a single open-mic night changed everything — he performed two sets that same evening. He quit the team three games into the 2016 season, bawling, and described it like a divorce: 'I had spent 14 years with this woman, and I had to break up with her for a woman I had just met — and it wasn't going well!'"
@@ -168,7 +168,7 @@ Marcello's entire biography reads like a Type 7 case study that's too on-the-nos
 
 - His mother's harrowing immigration from Cuba → "In the special I kind of try to make it funny that she went through all this stuff. It's how I give her her flowers."
 - SNL audition where he got zero laughs → Used the failed material to write "Protective Mom," one of his breakout sketches
-- A Weekend Update segment about male depression → Deflected the actual topic into a bit about becoming "a proud Latina woman"
+- In a Weekend Update segment about male depression, Hernández turned to a joke about his upbringing, as [Esquire](https://www.esquire.com/entertainment/a65607458/marcello-hernandez-snl-interview-2025/) recounted.
 
 **The motion addiction:**
 
@@ -212,7 +212,7 @@ The sentence just sits there. No punchline. No reframe. Just the weight of what 
 
 ## The Zero-Laugh Audition
 
-In 2022, SNL casting agents spotted Marcello at the Just for Laughs festival in Montreal. He'd been selected as a New Face of Comedy. What followed was the standard gauntlet: showcase performance, studio test, meeting with the writers, and a sit-down with Lorne Michaels.
+In 2022, Marcello believes SNL casting agents saw him at the Just for Laughs festival in Montreal. He'd been selected as a New Face of Comedy. What followed was the standard gauntlet: showcase performance, studio test, meeting with the writers, and a sit-down with Lorne Michaels.
 
 The audition itself was a disaster. He performed his best stand-up — the material he'd been refining for years. He got zero laughs.
 

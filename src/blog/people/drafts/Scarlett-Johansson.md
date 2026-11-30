@@ -55,7 +55,7 @@ faqs:
     answer: "Scarlett Johansson is an Enneagram Type 9 (The Peacemaker), specifically a 9w8. The pattern shows in the 'dark, cold shell' she says she crawled into at puberty, the three-day Instagram experiment she deleted, the Disney lawsuit she filed only after 'holding out hope' that the conflict would resolve itself, the first date with Colin Jost she fled at 9:36 PM, and the directing dream she carried for nearly thirty years before making Eleanor the Great."
     anchor: 'what-is-scarlett-johanssons-personality-type'
   - question: 'Why did Scarlett Johansson sue Disney?'
-    answer: "In July 2021, Disney released Black Widow simultaneously on Disney+, allegedly breaching her contract's guarantee of an exclusive theatrical run. She held out hope it would resolve until her team told her 'You have to act,' then sued while days away from giving birth. The suit reportedly settled for over $40 million, and four years later she said she holds no grudge — 'just poor judgment and poor leadership at that time.'"
+    answer: "In July 2021, Disney released Black Widow simultaneously on Disney+, allegedly breaching her contract's guarantee of an exclusive theatrical run. She held out hope it would resolve until her team told her 'You have to act,' then sued while days away from giving birth. The suit reportedly settled for over $40 million, and three years after filing she told The New York Times she held no grudge."
     anchor: 'going-to-war-with-disney'
   - question: 'What happened between Scarlett Johansson and OpenAI?'
     answer: "Sam Altman asked Johansson twice to voice ChatGPT and she declined both times. In May 2024 OpenAI released a voice called 'Sky' that her closest friends could not tell apart from her voice in the film Her — and Altman posted the single word 'her.' She hired lawyers, OpenAI paused the voice, and she became an unexpected advocate for legal protections around AI and voice likeness."
@@ -246,9 +246,9 @@ Disney's response was brutal — calling the suit "sad and distressing in its ca
 
 She held firm. The lawsuit reportedly settled for $40 million-plus.
 
-Four years later:
+Three years after filing suit, Johansson discussed it with *The New York Times*.
 
-> "I don't hold a grudge. I think it was just poor judgment and poor leadership at that time. It just felt very unprofessional to me, the entire ordeal."
+She said she held no grudge and thought Disney’s leadership had shown poor judgment.
 
 No grudge. Goes to Disney World ten times a year. Classic Type 9: move past the conflict once it's resolved.
 

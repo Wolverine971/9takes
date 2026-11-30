@@ -65,7 +65,7 @@ faqs:
     answer: "In 1954 Fox was paying her $1,500 a week while Jane Russell made $200,000 for Gentlemen Prefer Blondes, despite Monroe being the bigger draw. She founded Marilyn Monroe Productions with herself as president and 51% owner, survived suspension and personal threats from Darryl F. Zanuck, and held out for over a year. On New Year's Eve 1955, Fox submitted: $100,000 per film plus approval over directors and cinematographers."
     anchor: 'the-shrewd-businesswoman'
   - question: 'What happened to Marilyn Monroe at Payne Whitney?'
-    answer: "In February 1961, weeks after her divorce from Miller, her psychiatrist committed her to Payne Whitney Psychiatric Clinic under the pretense of a 'rest cure' — a locked ward with cement-block walls and barred windows. She smashed a chair through the glass, telling staff, 'If you are going to treat me like a nut I'll act like a nut.' Joe DiMaggio flew to New York, reportedly threatened to take the place apart 'piece of wood by piece of wood,' and secured her release."
+    answer: "In February 1961, weeks after her divorce from Miller, her psychiatrist committed her to Payne Whitney Psychiatric Clinic under the pretense of a 'rest cure' — a locked ward with cement-block walls and barred windows. In a letter to her psychiatrist, later reproduced by Open Culture, Monroe described her distress and her efforts to leave. Joe DiMaggio flew to New York, reportedly threatened to take the place apart 'piece of wood by piece of wood,' and secured her release."
     anchor: 'cell-block-cement-glass'
 twitter: 'https://twitter.com/MarilynMonroe'
 instagram: 'https://www.instagram.com/marilynmonroe'
@@ -232,7 +232,7 @@ His friend Brad Dexter said: _"He was still in love with her, but also out of a 
 
 ### Miller: The Intellectual
 
-Arthur Miller represented a different kind of security — proof that she was more than a body. Monroe wrote of him: _"He is the only person — as another human being — that I trust as much as myself."_
+Arthur Miller represented a different kind of security for Monroe. He took her ambitions as an actor seriously.
 
 When they met, he told her: _"You're the saddest girl I've ever met."_ She replied: _"You're the only one who ever said that to me."_
 
@@ -302,11 +302,11 @@ She was placed in a locked ward for severely disturbed patients. Cement-block wa
 
 She wrote to Dr. Ralph Greenson: _"There was no empathy at Payne-Whitney — it had a very bad effect. They asked me after putting me in a 'cell' (I mean cement blocks and all) for very disturbed depressed patients — I felt I was in some kind of prison for a crime I hadn't committed."_
 
-<div class="pull-quote">"If you are going to treat me like a nut I'll act like a nut."</div>
+In a 1961 letter to her psychiatrist, reproduced by [Open Culture](https://www.openculture.com/2015/08/marilyn-monroe-recounts-her-harrowing-experience-in-a-psychiatric-ward-in-a-1961-letter.html), Monroe described her distress at Payne Whitney and her attempts to leave.
 
-She picked up a chair and slammed it through the glass. When staff rushed in, she told them she would harm herself if they didn't release her — _"the furthest thing from my mind at that moment since you know Dr. Greenson I'm an actress and would never intentionally mark or mar myself. I'm just that vain."_
+She recalled confronting staff and insisting on being heard.
 
-Even trapped in a psychiatric ward, she was strategic. She invoked her craft as a weapon, compared her depression to asking DiMaggio if he could hit when he was sad, and referenced a scene from one of her own films: _"I got the idea from a movie I made once called_ Don't Bother to Knock."
+Writing to Dr. Greenson, she connected her actions in the ward to a scene she had played in *Don’t Bother to Knock*.
 
 She wrote to the Strasbergs: _"Please help me Lee, this is the last place I should be."_
 

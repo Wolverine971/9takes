@@ -293,7 +293,7 @@ The strongest alternate case is Type 7. The manic reinvention, the fake retireme
 
 ## Why the World Couldn't Believe Oliver Tree Was Really Gone
 
-On June 14, 2026, Oliver Tree died in a mid-air helicopter collision over Rio de Janeiro, one of six people killed. He was thirty-two, in the middle of his first world tour.
+On June 14, 2026, Oliver Tree died in a mid-air helicopter collision over Rio de Janeiro, one of six people killed. He was thirty-two, in the middle of his 2026 tour.
 
 The internet's first instinct was to assume it was a bit.
 
@@ -301,7 +301,7 @@ That reaction is the truest measure of what he built. For a decade he had staged
 
 Then the tributes came, and they all said the thing the fans could never hear through the joke. Diplo called him "1000% himself" and "on a mission to add more joy to this music scene." His oldest friend and collaborator Getter wrote, "Oliver is the definition of a best friend. He started music at the same time and helped each other out til the very end." His family's statement reached for the exact word he had spent a career hiding behind and then quietly insisting on: "Oliver was more than a musician; he was a true artist in every sense of the word, seeing the world as a stage for his performance art."
 
-Two months before he died, in an April 2026 appearance on The Zach Sang Show, he sat in full Shrek makeup and talked about his will. His family would inherit nothing. Every dollar would fund a foundation for other artists. "You never know when it's my last album," he said. "I could die any moment."
+Two months before his death, Tree discussed his wishes for his estate on *The Zach Sang Show*. [Stereogum](https://stereogum.com/2502297/oliver-tree-detailed-the-surprising-terms-of-his-will-in-an-interview-a-few-months-ago/news) reported that he wanted his money to support other artists and had reflected on the possibility that any album might be his last.
 
 He had been saying versions of that since he was thirteen. It was the one thing he never once turned into a joke, and the one thing he turned out to be right about.
 

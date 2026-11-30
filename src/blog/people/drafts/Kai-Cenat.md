@@ -48,10 +48,10 @@ citations:
   - 'https://www.imdb.com/name/nm9411427/'
 faqs:
   - question: "What is Kai Cenat's personality type?"
-    answer: "Kai Cenat is an Enneagram Type 7 (The Enthusiast) with an 8 wing. The pattern shows in the month-long Mafiathon marathons, his admission that 'things can slow down' registers as a threat, turning down a $60 million Kick deal because it would 'mess me up,' disappearing into Death Note and Naruto when streaming stopped, and describing love not as fun but as 'peaceful' — the perpetual motion machine reaching for stillness."
+    answer: "Kai Cenat is an Enneagram Type 7 (The Enthusiast) with an 8 wing. The pattern shows in the month-long Mafiathon marathons, his admission that 'things can slow down' registers as a threat, his account of declining a $60 million gambling promotion, disappearing into Death Note and Naruto when streaming stopped, and describing love not as fun but as 'peaceful' — the perpetual motion machine reaching for stillness."
     anchor: 'what-is-kai-cenats-personality-type'
-  - question: 'Why did Kai Cenat turn down the $60 million Kick deal?'
-    answer: "In 2023, Kick offered him $60 million to switch platforms. Kai prayed in a closet and said no because it would 'mess me up' and 'make me lose focus,' later explaining on Club Shay Shay: 'Not all money is good money. Some deals that you could sign would literally jeopardize and slow down everything that you built up for.' The fear wasn't losing status — it was losing himself."
+  - question: 'Why did Kai Cenat turn down a $60 million gambling promotion?'
+    answer: "Cenat told Kirk Franklin that he declined a gambling promotion worth $60 million because he wanted to stay focused. He did not name the company in that account."
     anchor: 'why-kai-cenat-is-type-7-not-type-3'
   - question: "What happened at Kai Cenat's Union Square giveaway?"
     answer: "In August 2023 he announced an unpermitted PS5 and gift-card giveaway in Manhattan's Union Square Park. Thousands overwhelmed the area: seven people were injured, sixty-five were arrested, and Kai was charged with inciting a riot. He apologized directly, paid $55,000 in restitution, and the charges were dropped — every major event he produced afterward ran on permits and formal infrastructure."
@@ -146,9 +146,9 @@ The difference is in the engine.
 
 A Type 3's fuel is shame: _without my achievements, I'm nothing._ Their crisis looks like "I'm a fraud." A Type 7's fuel is anxiety: _if the stimulation stops, something heavier starts._ Their crisis looks like "I can't escape my own thoughts."
 
-Kai's birthday breakdown wasn't "I'm a fraud." It was "self-doubt and fright" and being "in my head." That's head-type anxiety, not heart-type shame.
+In a message to followers after his birthday, Cenat described doubting himself. That emphasis on worry informs our reading of him as a head type.
 
-The clearest evidence: **a Type 3 would have taken the $60 million Kick deal.** In 2023, Kick offered Kai $60 million to switch platforms — the ultimate status play. Kai prayed in a closet and said no because it would "mess me up" and "make me lose focus." On Club Shay Shay, he explained: "Not all money is good money. Some deals that you could sign would literally jeopardize and slow down everything that you built up for." The fear wasn't losing status. It was losing himself.
+Cenat told Kirk Franklin that he had turned down a $60 million gambling promotion because he worried about losing focus. He left the company unnamed. What stands out in his account is what he believed the deal would cost him.
 
 He turned down the Met Gala because the brand didn't align. He rejected Netflix, Amazon, and Tubi for Streamer University because he wanted ownership over prestige. And when he struggled after Mafiathon 3, he didn't double down on productivity like a 3 would — he disappeared into Death Note and Naruto, self-medicating with imagination. That's a 7 reaching for another world, not a 3 rebuilding their image.
 
@@ -368,7 +368,7 @@ The announcement was **Vivet**, a fashion brand. Leather bags. Denim. Boots. Jou
 
 "I quit overthinking," he explained. "I quit staying in my head about the goals I have and if I pursue them, whether they are going to work or not. I want to push limits to see what I can truly create in life."
 
-He also revealed he'd been **reading every day** and launched a secondary YouTube channel called "Kai's Mind" — no edits, no polish, visible difficulty with some words (a clip of him sounding out _spontaneity_ from _Atomic Habits_ drew both mockery and praise). He has been open about the wiring underneath, too. In clips that circulated in early 2026, Kai said he lives with ADHD, anxiety, and dyslexia, and that it hits hardest when he's out in public or trying to create. That reframes the reading videos entirely: the loudest man on the internet, filming himself sound out words he stumbles on, in public, on purpose. A Type 3 would never show incompetence publicly; Kai chose authentic growth over looking competent. Months later, when critics mocked the fashion pivot, he built a physical wall of printed hate tweets in his room. "I want to show you guys the power to embrace hate," he said. "I used to struggle with caring about what people thought."
+He also revealed he'd been **reading every day** and launched a secondary YouTube channel called "Kai's Mind" — no edits, no polish, visible difficulty with some words (a clip of him sounding out _spontaneity_ from _Atomic Habits_ drew both mockery and praise). He has been open about the wiring underneath, too. In clips that circulated in early 2026, Kai said he lives with ADHD, anxiety, and dyslexia, and that it hits hardest when he's out in public or trying to create. That reframes the reading videos entirely: the loudest man on the internet, filming himself sound out words he stumbles on, in public, on purpose. A Type 3 would never show incompetence publicly; Kai chose authentic growth over looking competent. Months later, when critics mocked the fashion pivot, he built a physical wall of printed hate tweets in his room. In a March 2026 *Kai’s Mind* video, he described turning criticism into motivation.
 
 Sitting in an Italian factory learning how thread counts work is the opposite of every instinct that made Kai famous. Fewer distractions, more depth. A quieter mind. That's the exact direction growth points, and it's the hardest direction to walk.
 

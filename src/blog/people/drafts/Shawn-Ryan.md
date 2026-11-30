@@ -75,7 +75,7 @@ faqs:
     answer: "After leaving the CIA, he spiraled into alcohol, cocaine, and prescription pills — close to two fifths of vodka a day — then moved to Medellin, where he approached the drug trade like an intelligence operation: 'I would find dealers and then I would find their dealers and then I would find where their dealers get their stuff.' He overdosed multiple times and Colombian federal police began surveilling him. A Mother's Day call to his mom triggered an escape-and-evasion protocol out of the country."
     anchor: 'the-colombia-spiral'
   - question: 'How did Shawn Ryan get sober?'
-    answer: "@@[[\"His stated reason for seeking treatment was to 'be a better dad.'\",\"On his own show in 2022, he told Katie he wanted to be more present as a husband and father.\"]]"
+    answer: "Ryan attributes his recovery to ibogaine and 5-MeO-DMT treatments facilitated by VETS. He reported that the experience reclassified substances as 'poison' and ended his cravings, but that is his account, not evidence of a universal or permanent cure. Research remains preliminary, relapse is possible, and ibogaine carries serious cardiac risks. On his own show in 2022, he told Katie he wanted to be more present as a husband and father."
     anchor: 'the-surrender-a-type-5-fears-most'
   - question: 'Why did Shawn Ryan criticize Trump?'
     answer: "Ryan hosted Trump in August 2024 and backed his return to office. By November 2025, he was saying, 'Nothing I voted for happened,' citing the continuing war in Ukraine, stalled Epstein transparency, and new U.S. military strikes. The record later changed: DOJ published nearly 3.5 million Epstein-related pages in January 2026, while disputes over redactions and completeness continued."

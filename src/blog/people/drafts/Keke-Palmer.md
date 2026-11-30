@@ -63,10 +63,10 @@ faqs:
     answer: "From age twelve she was the financial engine for a family of six — parents who quit their jobs, three siblings, a cross-country move, and a full Hollywood support staff all running on a child's earnings. When True Jackson, VP ended and the checks slowed, the math collapsed. The lesson still governs her: she caps her rent at $1,500 a month, drives a Toyota, wears Zara, and invested $500,000 of her own money into KeyTV instead of luxury."
     anchor: 'the-millionaire-who-filed-for-bankruptcy'
   - question: "What is the story behind 'Sorry to this man'?"
-    answer: "In a September 2019 Vanity Fair lie detector test, Palmer was shown a photo of Dick Cheney and admitted, 'I don't know who this man is... Sorry to this man.' The clip got 5.4 million views in a week and became the meme of the fall. The piece argues her humor isn't incidental — for a Type 3, comedy is the perfect cover: effortless-looking, love-generating, and it keeps everyone watching the performance instead of the performer."
+    answer: "In a September 2019 Vanity Fair lie detector test, Palmer was shown a photo of Dick Cheney and failed to recognize him. She ended her answer with 'Sorry to this man.' The clip got 5.4 million views in a week and became the meme of the fall. The piece argues her humor isn't incidental — for a Type 3, comedy is the perfect cover: effortless-looking, love-generating, and it keeps everyone watching the performance instead of the performer."
     anchor: 'sorry-to-this-man'
   - question: 'What happened between Keke Palmer and Darius Jackson?'
-    answer: "After Jackson publicly shamed her outfit at Usher's Las Vegas residency in July 2023 ('It's the outfit tho.. you a mom'), Palmer filed a restraining order that November alleging repeated physical attacks — and that he destroyed her personal diaries, the cruelest violation for a woman whose survival mechanism is authoring her own story. Six months later she dropped the order and reached joint custody, saying, 'I didn't want my son to think his father is a monster, because I don't.'"
+    answer: "After Jackson publicly shamed her outfit at Usher's Las Vegas residency in July 2023, as The Cut reported, Palmer filed a restraining order that November alleging repeated physical attacks — and that he destroyed her personal diaries, the cruelest violation for a woman whose survival mechanism is authoring her own story. Six months later she dropped the order and reached joint custody, saying, 'I didn't want my son to think his father is a monster, because I don't.'"
     anchor: 'when-the-suit-cracked-open'
   - question: 'What is the difference between Lauren Palmer and Keke Palmer?'
     answer: "Lauren Palmer, the girl from Robbins, Illinois, built 'Keke Palmer' at nine years old as armor to survive the entertainment industry — 'That's the name the world wanted. So, that's what they got.' Her 2025 visual album Just Keke marks what she calls her 'awareness era': 'I'm not the puppet. I'm the puppet master.' The suit is still there, but she designed it herself now and chooses when to put it on."
@@ -279,7 +279,7 @@ Then came the Usher concert.
 
 In July 2023, Keke Palmer attended Usher's "My Way" residency at Park MGM in Las Vegas in a sheer black dress. Mid-show, Usher serenaded her with "There Goes My Baby." She laughed, mouthed lyrics back, looked unselfconscious in a way she rarely is in public. The clip went viral overnight. Black Twitter canonized it within hours — a 30-year-old who grew up on the other side of the spectacle getting serenaded by R&B royalty, being allowed, for one night, to simply be the woman in the room.
 
-Two days later, Darius Jackson, the father of her son, posted about it publicly: "It's the outfit tho.. you a mom." He doubled down when criticized: "We live in a generation where a man of the family doesn't want the wife & mother to his kids to showcase booty cheeks to please others & he gets told how much of a hater he is."
+In 2023, Jackson publicly criticized Palmer’s outfit on Twitter, The Cut reported.
 
 The most outspoken woman in Hollywood went silent. "I was speechless," she later admitted. "I was just at a concert, doing what I do as an entertainer."
 

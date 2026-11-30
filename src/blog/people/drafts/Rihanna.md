@@ -50,7 +50,7 @@ citations:
   - 'https://www.rihanna.com'
 faqs:
   - question: "What is Rihanna's personality type?"
-    answer: "Rihanna is an Enneagram Type 8 (The Challenger). The pattern shows in detachment that isn't performed but genuine ('who am I trying to please? None of these motherf*ckers know me!'), the nine-year music hiatus taken at her commercial peak, the clapbacks she deploys as armor, the Super Bowl pregnancy reveal made entirely on her own schedule, and an empire built on trusting her own judgment over the room's consensus — 'Let's not listen to that.'"
+    answer: "Rihanna is an Enneagram Type 8 (The Challenger). The pattern shows in detachment that isn't performed but genuine, as when she questioned in ELLE why strangers’ opinions should shape how she lived, the nine-year music hiatus taken at her commercial peak, the clapbacks she deploys as armor, the Super Bowl pregnancy reveal made entirely on her own schedule, and an empire built on trusting her own judgment over the room's consensus — 'Let's not listen to that.'"
     anchor: 'what-is-rihannas-personality-type'
   - question: "Why hasn't Rihanna released an album since Anti?"
     answer: "Because she walked away from music at her peak and only returns on her terms. 'Now it's like a carousel. I do fashion one day, lingerie the next, beauty the next, then music the next,' she told Interview. In 2025 she pulled the plug on six reportedly scheduled London Stadium shows days before the announcement. Her most candid update, to Harper's Bazaar: the new music is 'not going to be commercial or radio digestible. It's going to be where my artistry deserves to be right now. I feel like I've finally cracked it, girl!'"
@@ -163,7 +163,7 @@ The album peaked at number one but represented, in Rolling Stone's words, "a rad
 
 Vocal producer Kuk Harrell said Rihanna was "far more meticulous about what she wanted each individual line to sound like," pushing for "a masterpiece."
 
-She told Vogue it was "the result of her search for music to match my growth."
+In Vogue in 2016, Rihanna said she needed Anti’s music to reflect how she had grown between albums.
 
 _Anti_ has now spent over **500 weeks** on the Billboard 200. It proved she could make exactly what she wanted and still win. Then she walked away from music for nearly a decade.
 
@@ -227,7 +227,7 @@ The same approach defined Savage X Fenty, which disrupted lingerie with inclusiv
 
 The telling detail isn't the scale. It's the obsession with quality control.
 
-"I care because my name is on it," she said in 2025. "I don't want my name to represent anything I don't fully stand behind."
+Rihanna told Harper’s Bazaar in 2025 that she felt responsible for what products bearing her name represented.
 
 Her collaborator Melina Matsoukas captured Rihanna's approach: "Whenever any higher ups push back on us on how far we're taking things or telling us we're getting too risqué, she says 'Let's not listen to that.' She doesn't care what they say."
 
@@ -243,7 +243,7 @@ The 2023 reveal is the most revealing. She walked the carpet in white Valentino,
 
 ## The Inner Circle: Strategic Trust
 
-"I love reading people. I really enjoy watching, observing, and being able to figure out a person," Rihanna has said.
+In Vogue, Rihanna described enjoying the small clues that help her understand another person.
 
 That watchfulness translates into fierce loyalty to those who pass her tests. Many of her closest friends are people she's known since childhood in Barbados. Her longtime assistant Jennifer Rosales has been by her side for years.
 
@@ -273,7 +273,7 @@ Her approach to motherhood mirrors everything else. Fiercely private boundaries.
 
 "I'm very protective of the little one," she said in 2023. The quiet confidence of someone who knows exactly where her lines are drawn.
 
-But when she chooses to share, it's genuine. In March 2025, she posted rare delivery room photos of her sons, calling motherhood "by far the most powerful thing I've ever done as a woman... my little miracles!"
+In March 2025, [CinemaBlend](https://www.cinemablend.com/streaming-news/rihanna-admits-she-gave-birth-in-pearls-sunglasses-on-brand) reported that Rihanna had shared delivery-room photos and described what giving birth meant to her.
 
 "You really don't remember life before, that's the craziest thing ever," she reflected.
 
@@ -305,7 +305,7 @@ She'll return when she's ready. Not when you are.
 
 Rihanna's philosophy on setbacks isn't toxic positivity. It's pragmatism.
 
-"You're carving your journey. Every disappointment, letdown, hurt, good, weird, uncomfortable. It's all for you. All of your experiences, they're actually preparing you for the next step."
+In Harper’s Bazaar in 2025, Rihanna described both setbacks and successes as preparation for what came next.
 
 She's also more honest about limits than her public persona suggests: "It's only the last couple years that I started to realize that you need to make time for yourself, because your mental health depends on it."
 

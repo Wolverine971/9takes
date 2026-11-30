@@ -283,9 +283,9 @@ It also built something. The humiliation drove Kennedy to manage every subsequen
 
 ## How JFK Handled the Cuban Missile Crisis
 
-On October 16, 1962, Kennedy was shown aerial photographs of Soviet nuclear missiles in Cuba, ninety miles from Florida. His initial instinct, captured on the White House tapes: **"I don't think we ought to abandon just knocking out these missile bases."** He was ready to bomb.
+On October 16, 1962, Kennedy was shown aerial photographs of Soviet nuclear missiles in Cuba, ninety miles from Florida. His initial instinct, captured on the White House tapes: **"I don't think we ought to abandon just knocking out these missile bases."** The recordings show him weighing whether that option could be defended politically.
 
-Over the next thirteen days, he didn't.
+Over the next thirteen days, he chose a different course.
 
 What happened inside the White House during those two weeks is the closest documentation we have of a mind transforming under pressure. Kennedy created opposing subgroups within ExComm to argue each option. He gave weight to every voice, including Adlai Stevenson's — a man he personally disliked — because the argument mattered more than the relationship.
 

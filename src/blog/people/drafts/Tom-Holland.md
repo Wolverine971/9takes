@@ -272,7 +272,7 @@ The man who'd spent two decades running — from the Sick Note shame, from still
 
 Through all of it — the sobriety, the Crowded Room breakdown, the social media spiral — there was Zendaya.
 
-"Having her in my life was so instrumental to my sanity," Holland told British GQ. He doesn't talk about the relationship in romantic clichés. He talks about it in terms of survival infrastructure. "I'm lucky that I have someone like Zendaya in my life," he said on the Smartless podcast. "You can share your experiences and all that sort of stuff, and that's worth its weight in gold."
+"Having her in my life was so instrumental to my sanity," Holland told [GQ](https://www.gq.com/story/tom-holland-superhero-of-the-year-2021) in 2021. He doesn't talk about the relationship in romantic clichés. He talks about it in terms of survival infrastructure. "I'm lucky that I have someone like Zendaya in my life," he said on the Smartless podcast. "You can share your experiences and all that sort of stuff, and that's worth its weight in gold."
 
 She saw things he couldn't see about himself. Early in his fame, Holland would react coldly or defensively when fans approached him in public. Zendaya "quickly told me that this sort of reaction was going to be more aggro than just smiling and taking the picture," he said. "She totally changed the way I am able to be more comfortable in public." The people-pleaser who would do anything for approval in a controlled setting couldn't handle the unscripted version. She taught him how.
 

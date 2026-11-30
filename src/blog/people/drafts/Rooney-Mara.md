@@ -103,7 +103,7 @@ Everything that goes unexpended in public life gets redirected somewhere else. A
 <summary class="accordion">TL;DR: Why Rooney Mara is an Enneagram Type 5</summary>
 <div class="panel">
 <ul>
-<li><b>Born into spectacle, wired for solitude:</b> As the great-granddaughter of both the Giants and Steelers founders, she grew up attending mandatory Sunday NFL games for two franchises. Yet she describes herself as someone who "couldn't relate to other people" growing up and has been guarded since age three.</li>
+<li><b>Born into spectacle, wired for solitude:</b> As the great-granddaughter of both the Giants and Steelers founders, she grew up attending mandatory Sunday NFL games for two franchises. Yet she recalled struggling to connect with classmates in a Look interview reported by Business Standard and has been guarded since age three.</li>
 <li><b>The research-first actor:</b> Before every major role, she immerses completely — dialect coaches, martial arts training, psych ward visits, months in foreign cities alone. Type 5s must understand before they can engage.</li>
 <li><b>Minimum exposure, maximum commitment:</b> She is not on social media, gives almost no interviews, and has said "the more people know about you, the less they can project who you are supposed to be." She is managing her resources, not her PR.</li>
 <li><b>The paradox she lives inside:</b> The most guarded person in Hollywood plays the most exposed characters in cinema. The fortress and the total surrender are the same psychology, operating in different contexts.</li>
@@ -136,7 +136,7 @@ For Rooney — the third of four children — this was not a joyful inheritance.
 
 "I feel like I've been guarded since I was about three years old," she has said. "I don't know why. I come from such a huge family, so maybe it's that. Maybe it comes from going to Christmas and having 30 people all in your face at once."
 
-She spent her school years alone. "I was very, very shy," she told LOOK magazine. "I had problems with anxiety and not being able to relate to other people. I would spend all my free time in school by myself. I couldn't relate to other people or get myself to feel comfortable hanging around with other kids in school and it wasn't the happiest time of my life."
+In a Look interview reported by Business Standard, Mara described her difficulty socializing at school.
 
 This is the through line that her Type 5 pattern runs along. She was not neglected. She was not abused. She was overwhelmed by a family built for public life, surrounded by a world that ran on connection and performance, and she found that she could not participate the way the structure required. So she learned to observe from the edges. She learned to understand from a distance.
 

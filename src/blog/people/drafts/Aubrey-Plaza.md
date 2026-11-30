@@ -69,7 +69,7 @@ faqs:
     anchor: 'weaponized-awkwardness-how-discomfort-became-a-tool'
   - question: "How did Jeff Baena's death affect Aubrey Plaza?"
     answer: "For a Six, the anchor person isn't just a partner — they make the unpredictable world predictable. Plaza and Baena were together over a decade, married on a whim with 1HourMarriage.com and a backyard altar of stones and smoke. They had been separated since September 2024, according to the medical examiner, when he died by suicide in January 2025. Months later she described grief through The Gorge: a cliff on each side and 'a giant ocean of just awfulness that's right there, and I can see it… sometimes I just want to dive into it.' The fear that had been running in the background all along — nothing is permanent, not even the structures you build — became the present."
-    anchor: 'its-like-a-daily-struggle-the-anchor-the-loss-and-what-remains'
+    anchor: 'the-anchor-the-loss-and-what-remains'
   - question: 'Is Aubrey Plaza nice?'
     answer: "By the accounts of people who know her, yes. Margaret Qualley called her 'the most unanimously loved person ever.' Amy Poehler, who worked with her for seven seasons, says the secret to Plaza is that 'she cares very deeply. People project on her that she's indifferent, and she's definitely not.' The coldness people think they see is mostly a bit, and Plaza says she is often misread when she's being sincere. In Enneagram terms, the deadpan is armor over loyalty: a Six protecting how much she cares."
     anchor: 'is-aubrey-plaza-nice'
@@ -232,7 +232,7 @@ Then came Rio Vidal in _Agatha All Along_, where Plaza discovered something unex
 
 "It's a lifelong pickle that I've found myself in," Plaza says of being frequently misunderstood. "I've had so many moments where I'll say something very sincerely and people will completely think that I'm taking the piss out of them."
 
-## "It's Like a Daily Struggle": The Anchor, the Loss, and What Remains
+## The Anchor, the Loss, and What Remains
 
 For a Six, the anchor person is everything. Not just a partner, but the person who makes the unpredictable world predictable. The one whose presence turns the background hum of anxiety into something manageable. Losing that person isn't heartbreak in the normal sense. It's structural collapse. The floor disappears.
 
@@ -244,7 +244,7 @@ In January 2025, Jeff Baena died by suicide. He was 47. The two had been separat
 
 Months later, on _Good Hang_, she described her grief through a movie analogy, because of course she did. She'd watched _The Gorge_, with Miles Teller and Anya Taylor-Joy, and saw her own experience in it: "There's a cliff on one side and a cliff on the other side and then there's a gorge in between filled with all these monster people trying to get them. And I swear, that feels like what my grief is. At all times there's a giant ocean of just awfulness that's right there, and I can see it. And sometimes I just want to dive into it and be in it. And sometimes I just look at it. And sometimes I try to get away from it. But it's always there."
 
-"I think I'm okay. But it's like a daily struggle."
+Plaza told Amy Poehler on Good Hang in 2025 that getting through the day was still a struggle.
 
 What keeps her above water, she says, are the people who've known her longest. Her improv group turned into a coven of sorts; they call themselves "Bombardo." Text chains, Zoom calls, trips. "Those girls make me laugh really, really hard," she said. "My oldest friends, that's the best thing that makes me laugh. Just funny. All my funny friends."
 

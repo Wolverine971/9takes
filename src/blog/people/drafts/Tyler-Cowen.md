@@ -109,7 +109,7 @@ Unless you look closer.
 
 Tyler Cowen was born in 1962 in Kearny, New Jersey, a blue-collar town in Hudson County, the kind of place where the local economy runs on shipping and manufacturing, not ideas. His family later moved to Hillsdale, in Bergen County.
 
-His father ran the Northern New Jersey Chamber of Commerce. His mother worked various jobs, sometimes for his father. Neither was religious. His father was an atheist. "Not just not religious," Cowen has said, "but very strongly anti-clerical." His mother had rebelled against a strict Catholic upbringing and landed somewhere in agnosticism. His grandmother, who lived with the family, was an outspoken atheist in an era when that was almost unheard of. She loved Shakespeare and Victor Hugo and John O'Hara.
+His father ran the Northern New Jersey Chamber of Commerce. His mother worked various jobs, sometimes for his father. Neither was religious. His father was an atheist. Cowen also described his father as strongly anti-clerical in a [2024 interview with Brink Lindsey](https://brinklindsey.substack.com/p/interview-with-tyler-cowen). His mother had rebelled against a strict Catholic upbringing and landed somewhere in agnosticism. His grandmother, who lived with the family, was an outspoken atheist in an era when that was almost unheard of. She loved Shakespeare and Victor Hugo and John O'Hara.
 
 The grandmother taught Cowen's sister to read. Tyler was about two. He learned by watching over her shoulder.
 
@@ -125,7 +125,7 @@ He started devouring books and never stopped.
 
 The Economist's John Phipps once clocked Tyler Cowen reading a dense academic text at thirty seconds per page. On a good night, Cowen gets through five whole books. The daily average washes out to about two or three.
 
-"The best way to read quickly is to read lots," Cowen says. "And lots. And to have started a long time ago. There are compounding returns to being obsessed with reading, and starting young, and never stopping."
+On Marginal Revolution in 2006, Cowen wrote that starting young and reading a great deal helped him read faster.
 
 He doesn't read linearly. He reads in cross-sections, pulling multiple books on the same subject simultaneously, doing what he calls "a kind of cross-sectional mental econometrics" to see which pieces start fitting together. He arranges reading around questions, not authors. Every book is a data point in a larger investigation.
 
@@ -141,7 +141,7 @@ Patrick Collison, the CEO of Stripe, has described the experience of talking to 
 
 ### Tyler Cowen is an Enneagram Type 5
 
-Kevin Munger, a political scientist, wrote an essay in 2022 titled "Tyler Cowen Is an Information Monster." The title was not a compliment. It was a philosophical argument.
+Kevin Munger, a political scientist, wrote an essay in July 2023 titled [Tyler Cowen is an Information Monster](https://kevinmunger.substack.com/p/tyler-cowen-is-an-information-monster). The title was not a compliment. It was a philosophical argument.
 
 Munger borrowed the concept from Robert Nozick's "utility monster," a thought experiment about a being whose capacity for pleasure is so much greater than everyone else's that, under utilitarian logic, all resources should be funneled to it. Munger's adaptation: Cowen's capacity to intake and process information is so atypical that "his ideal information environment threatens other humans' flourishing."
 
@@ -204,7 +204,7 @@ Graduate school at Harvard should have been the fortress made real: total immers
 
 This is the specific loneliness of the Five: not shyness, not social anxiety, but the gap between intellectual intimacy and emotional intimacy. You can share a framework with someone without sharing yourself. Cowen has hinted that his reading habits, already intense, accelerated during this period, partly as genuine drive but partly as management. Books don't reject you. They don't require you to navigate the ambiguity of whether someone actually wants you around. They give without taking.
 
-Cowen has described himself as having "ways of processing information that have a lot in common with the autism spectrum." He doesn't consider himself clinically autistic ("I've had a very easy life, which would be incompatible with diagnostic manuals") but he recognizes the cognitive patterns. The systematizing. The pattern-matching. The comfort with information and discomfort with the ambiguity of human connection. It's a [communication style](/enneagram-corner/relationship-communication-guide) that prizes precision over warmth, and one that most people misread as coldness when it's actually just efficiency.
+Cowen has described himself as having "ways of processing information that have a lot in common with the autism spectrum." Discussing his own experience with [Alex Plank](https://wrongplanet.net/tyler-cowen-create-your-own-economy-an-economics-and-autism-book-interview/) in 2010, he qualified how he understood the diagnostic criteria at the time. The systematizing. The pattern-matching. The comfort with information and discomfort with the ambiguity of human connection. It's a [communication style](/enneagram-corner/relationship-communication-guide) that prizes precision over warmth, and one that most people misread as coldness when it's actually just efficiency.
 
 He married Natasha Chernyak, a Russian-born lawyer and translator. He became a stepfather to her daughter Janna, who was twelve at the time. They have a biological daughter, Yana, who speaks Russian, French, German, Spanish, and several other languages. He now has two grandchildren. They relax by playing tennis together. He's played basketball since he was eight.
 
@@ -246,7 +246,7 @@ And this time, he isn't quitting.
 
 ## The Game That Never Ends
 
-He told Eric Topol something that distills his entire inner life into two sentences: "I'm not very interested in the meaning of life, but I'm very interested in collecting information on what other people think is the meaning of life. And it's not entirely a joke."
+In a 2025 interview, Eric Topol read Cowen a remark about collecting other people’s views on the meaning of life.
 
 It's not a joke at all. It's a confession. The Five who built a fortress so vast it became a civilization, who processed more of human experience than almost anyone alive, who ordered the sample-size ice cream because the anticipation was better than the taste — that man has spent sixty-four years collecting everyone else's answers to the question he cannot bring himself to ask directly.
 

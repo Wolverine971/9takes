@@ -54,10 +54,10 @@ citations:
   - 'https://www.kourtneykardashian.com/'
 faqs:
   - question: "What is Kourtney Kardashian's personality type?"
-    answer: "Kourtney Kardashian is an Enneagram Type 1 (The Reformer). The pattern shows in her tracing the family's toxic relationship cycle back three generations and naming it on camera, choosing three years of sobriety out of conviction rather than addiction, the obsessive personal vetting behind Poosh and Lemme, leaving the show because it 'became a toxic environment,' and seventeen years of repeating the same sentence to her family: 'I have boundaries and I'm going to stick to them.'"
+    answer: "Kourtney Kardashian is an Enneagram Type 1 (The Reformer). The pattern shows in her tracing the family's toxic relationship cycle back three generations and naming it on camera, choosing three years of sobriety out of conviction rather than addiction, the obsessive personal vetting behind Poosh and Lemme, describing to Vogue Arabia how filming had left her unfulfilled, and seventeen years of repeating the same sentence to her family: 'I have boundaries and I'm going to stick to them.'"
     anchor: 'what-is-kourtney-kardashians-personality-type'
   - question: 'Why did Kourtney Kardashian want to quit Keeping Up With the Kardashians?'
-    answer: "She was the first sister to threaten to quit, refuse to film during family time, and say on camera 'I need a break, and I don't want to film anymore' — because, in her words, the show 'became a toxic environment for me to continue to have it occupy as much of my life as it was.' The deeper war was with Kim, who called her 'the least exciting to look at,' while the family kept a group chat literally named 'Not Kourtney.'"
+    answer: "She was the first sister to threaten to quit, refuse to film during family time, and say in the 2019 season finale that she wanted a break. Global News reported that she later told Vogue Arabia how much of her life the show had occupied. The deeper war was with Kim, who called her 'the least exciting to look at,' while the family kept a group chat literally named 'Not Kourtney.'"
     anchor: 'sometimes-i-just-wish-nobody-knew-who-i-was'
   - question: "What happened with Kourtney Kardashian's IVF?"
     answer: "She went through five failed IVF cycles and three egg retrievals trying to have a child with Travis Barker; the hormones put her into early menopause, triggered depression, and dismantled the bodily control her whole identity was built on. Rocky Thirteen Barker was conceived naturally and born November 1, 2023 — after she had given up on the clinical route entirely."
@@ -66,7 +66,7 @@ faqs:
     answer: "After her father died when she was twenty-four, she remembered thinking 'I never want to get married because my dad isn't there to walk me down the aisle.' Through nearly a decade and three children with Scott — through the cheating, drinking, and rehab cycles — she couldn't commit to something she knew was wrong. With Travis Barker, sober over seventeen years, she said she finally felt her father's presence: 'Travis reminds me so much of my dad in the weirdest ways.'"
     anchor: 'the-ten-year-trial-of-scott-disick'
   - question: 'What does Kourtney Kardashian mean by breaking generational patterns?'
-    answer: "On camera she traced the family's habit of 'picking people we thought we could change' back to her grandmother Mary Jo Shannon, called her mother 'a massive control freak,' and then admitted the same controlling perfectionism lives in her too. Her conclusion — 'There are patterns to break if you don't want to pass them down to your kids' — was shut down by the family; she kept going to therapy anyway."
+    answer: "In the 2023 season finale, she traced a family habit of choosing partners they hoped to change back to her grandmother Mary Jo Shannon. She also recognized her mother’s controlling streak in herself and said she wanted to break the pattern for her children."
     anchor: 'the-pattern-breaker'
 twitter: 'kourtneykardash'
 instagram: 'kourtneykardash'
@@ -83,7 +83,7 @@ content_quality:
 path: src/blog/people/drafts/kourtney-kardashian.md
 ---
 
-> "I didn't start a self-awareness journey knowing what I was doing. I started therapy through a toxic relationship and then learned so much about myself, about my family, about why I do certain things, about our childhood wounds, about how they show up in intimate relationships, generational trauma."
+In the [2023 season finale](https://www.yahoo.com/news/kourtney-kardashian-blames-generational-trauma-231321482.html), Kourtney recalled starting therapy during a difficult relationship and beginning to recognize patterns she had grown up with.
 
 <p class="firstLetter">Kourtney Kardashian has been called the boring one. The difficult one. The one who doesn't want to work. Her own sisters have said it to her face, on camera, in front of millions of people.</p>
 
@@ -119,7 +119,7 @@ Between those two events, everything that would define Kourtney crystallized.
 
 The divorce came in 1991. Kourtney shuttled between two houses in Beverly Hills — her mother's, which was loud and ambitious and full of Kris's relentless energy, and her father's, which was ordered and warm and structured around weekly rituals.
 
-"He had the best sense of humor and made life so much fun," Kourtney later wrote. "Like every car ride, every meal, watching movies — we had a movie date every Wednesday night and he would show me an old movie each week... he made it all so fun and special."
+In a 2024 Instagram tribute reported by Entertainment Tonight, Kourtney remembered her father making ordinary car rides and meals fun.
 
 Robert Kardashian was the anchor. The parent who held the world still. And then in July 2003, he was diagnosed with esophageal cancer. Eight weeks later, he was gone.
 
@@ -143,13 +143,13 @@ For someone wired to hold herself to impossible standards, reality television is
 
 Her response wasn't to perform better. It was to draw lines.
 
-She was the first sister to openly threaten to quit. The first to refuse to film during family time. The first to say, flatly, on camera: "I need a break, and I don't want to film anymore."
+She was the first sister to openly threaten to quit. The first to refuse to film during family time. In the 2019 season finale she said she wanted a break.
 
 Her family heard: _She's being difficult._
 
 What was actually happening: she was watching the people she loved most operate in a way that violated every standard she held, and the cameras made it impossible to look away.
 
-"I was feeling unfulfilled and it became a toxic environment for me to continue to have it occupy as much of my life as it was."
+Kourtney told Vogue Arabia in 2020 that filming had left her unfulfilled, according to Global News.
 
 The real war wasn't with the cameras. It was with Kim.
 
@@ -181,9 +181,9 @@ The evidence isn't in the wellness brand or the organized pantry. Those are symp
 
 - She traces her family's toxic relationship patterns back three generations — to her grandmother Mary Jo Shannon — and names them as "generational trauma" on television
 - She identifies her mother as a "massive control freak" and then immediately recognizes the same impulse in herself: "I understand that I'm a perfectionist, and I'm not trying to be controlling"
-- She started therapy not because someone told her to, but because a toxic relationship forced her to confront "childhood wounds" and "why I do certain things"
+- She recalled starting therapy during a difficult relationship and learning how her childhood shaped her behavior.
 - She chose sobriety not because of addiction, but because she decided it was the _right_ way to treat her body — and has maintained it for three years alongside her husband Travis, who has been sober for over seventeen years
-- She told her family on camera: "There are patterns to break if you don't want to pass them down to your kids"
+- In the 2023 finale, she told her family she wanted to break patterns her children might otherwise inherit.
 
 Every item on that list follows the same logic: identify the flaw, name it aloud, and hold yourself to the fix even when no one else will. That's the One's operating system — not idealism, but an inability to unsee what's broken.
 
@@ -253,15 +253,15 @@ She says "no" as a gift to herself now. "Saying no is kind of my thing — like 
 
 The most revealing thing Kourtney has ever said on camera wasn't about wellness or boundaries or Travis. It was about her grandmother.
 
-"I think it's generational. I think it's from MJ," she told Khloe and Kris, tracing the family's toxic relationship patterns back to Mary Jo Shannon. "We all have picked people we thought we could change different things about them. And we can't."
+In the [2023 season finale](https://www.yahoo.com/news/kourtney-kardashian-blames-generational-trauma-231321482.html), she told Khloé and Kris that the habit of choosing partners they hoped to change went back to her grandmother Mary Jo Shannon.
 
 Her mother tried to redirect the conversation. Her sisters looked uncomfortable. Kourtney kept going.
 
-"My mom is a massive control freak. I think we all get a bit of controlling nature from her."
+Kourtney saw some of her mother’s need for control in the rest of the family.
 
 And then, the pivot that only a self-aware One would make: she turned the lens on herself. She acknowledged that her own perfectionism and need for control came from the same source. That the thing she was criticizing in her mother lived in her too.
 
-"There are patterns to break if you don't want to pass them down to your kids."
+Her concern was what her children might inherit.
 
 She suggested the whole family would benefit from therapy. She was shut down. She kept going to therapy anyway.
 

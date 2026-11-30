@@ -266,7 +266,7 @@ And now we arrive at the paradox that makes Peter Thiel the most fascinating cas
 
 Remember the Six's trap: _bringing about what they fear._
 
-Peter Thiel is terrified of government surveillance and the erosion of individual freedom. He has lectured extensively on how a one-world surveillance state poses a greater threat than Armageddon itself. **"Perhaps we should fear the Antichrist, perhaps we should fear the one-world totalitarian state more than Armageddon,"** he told the Oxford Union. He described the endgame in visceral terms at the Hoover Institution: **"Artificial intelligence is the big eye of Sauron, watching you at all times, in all places."** He points to China as a cautionary tale, a government that monitors its citizens through ubiquitous surveillance technology, social credit systems, and digital control.
+Peter Thiel is terrified of government surveillance and the erosion of individual freedom. He has lectured extensively on how a one-world surveillance state poses a greater threat than Armageddon itself. **"Perhaps we should fear the Antichrist, perhaps we should fear the one-world totalitarian state more than Armageddon,"** he told the Oxford Union. In a [Hoover Institution interview](https://www.hoover.org/research/peter-thiel-transcript), Peter Robinson read back Thiel’s earlier comparison of artificial intelligence to the eye of Sauron. Thiel points to China as a cautionary tale, a government that monitors its citizens through ubiquitous surveillance technology, social credit systems, and digital control.
 
 And then he co-founded Palantir.
 

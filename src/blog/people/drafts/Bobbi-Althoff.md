@@ -83,7 +83,7 @@ faqs:
     answer: "It is a character, and she says so. She told Rolling Stone in 2024 that 'Podcast Bobbi owns her discomfort,' and told Rainn Wilson the character is 'a way of coping' with feeling that she does not fit in any room. She says she had not watched Between Two Ferns or Chicken Shop Date before starting. Her models were The Office and Modern Family. Off camera she describes social anxiety."
     anchor: 'the-persona-as-transformation'
   - question: 'What happened between Bobbi Althoff and Drake?'
-    answer: "Their July 2023 in-bed interview went viral. In August 2023 she posted a stone-faced clip from his Los Angeles concert captioned 'Really in my element here @ this guys concert,' the two unfollowed each other, and the interview came down. Drake later dated their 'tiff' to that concert. Her marriage was ending at the same time (the divorce filing lists a July 4, 2023 separation), and affair rumors followed, which she denied. On September 2, 2025 they reconciled on her podcast Not This Again. Drake said, 'You made me feel like our interview was the reason your life was bad.' She said she had let the comments convince her the interview 'was the end of my life.'"
+    answer: "Their July 2023 in-bed interview went viral. In August 2023 she posted a stone-faced clip from his Los Angeles concert captioned 'Really in my element here @ this guys concert,' the two unfollowed each other, and the interview came down. Drake later dated their 'tiff' to that concert. Her marriage was ending at the same time (the divorce filing lists a July 4, 2023 separation), and affair rumors followed, which she denied. On September 2, 2025 they reconciled on her podcast Not This Again. Althoff said that the attention had influenced how she understood their first interview."
     anchor: 'the-drake-interview-that-changed-everything'
   - question: 'Did Bobbi Althoff really attempt suicide at 14?'
     answer: "Yes, by her own account. On Rainn Wilson's Soul Boom podcast in December 2024 she said her mother found her 'hours later' in her bedroom and her parents took her to the hospital. She spent a week in intensive care and then lived with her brother for a time. She says her daughters are the reason she stays: 'Well, you can't do that to them.' If you are struggling, call or text 988 in the US."
@@ -224,11 +224,11 @@ Her marriage was ending in the same weeks. When Cory filed for divorce in Februa
 
 On September 2, 2025, Bobbi launched a new show, _Not This Again_, with Drake as the first guest. She asked him why he had hated her.
 
-"I never hated you, Bobbi," he said. "I think that I took a lot of the weight and blame at that time when you needed to get a little active on somebody." He traced their "tiff" to the night she came to his Los Angeles show, then gave the reason the video came down.
+When Drake returned to the show, he traced their disagreement to the night Althoff attended his Los Angeles concert.
 
 > "You made me feel like our interview was the reason your life was bad. So I just said I'm gonna get rid of the interview and you won't ever have to see it again a day in your life."
 
-She conceded the point. "I think I let a lot of those comments influence me when that interview happened, to be like, 'Oh maybe this was the end of my life,'" she said. "But actually it was single-handedly probably the best thing to ever happen to me and my kids."
+Althoff said the comments she had read at the time had distorted her sense of what the interview meant for her and her children.
 
 Here is what the record shows.
 

@@ -191,7 +191,7 @@ That's the One wing — the thread of principled idealism that runs beneath the 
 
 And Bledel didn't stop at the podium. She joined the cast in promoting Change.org campaigns, urged viewers to "call or write congressmen or volunteer or something proactive for the greater good," and supported the Time's Up initiative against sexual harassment. She said she was proud to be "part of a story now more than ever that focuses on female characters and certainly is likely to spur many conversations about women's issues."
 
-This wasn't a celebrity slapping a cause onto their brand. This was someone whose One wing had finally found a vehicle. Becoming a mother in 2015 had sharpened her sense of what mattered: "More than anything, I just think about what roles I take on, and make sure that it's really something that I feel passionate about if I'm going to leave home and go work."
+This wasn't a celebrity slapping a cause onto their brand. This was someone whose One wing had finally found a vehicle. Becoming a mother had sharpened her sense of what mattered: "More than anything, I just think about what roles I take on, and make sure that it's really something that I feel passionate about if I'm going to leave home and go work."
 
 The role expanded into four seasons. Then in May 2022, she left. "After much thought, I felt I had to step away from _The Handmaid's Tale_ at this time," she said. She thanked Bruce Miller "for writing such truthful and resonant scenes for Emily."
 
@@ -209,7 +209,7 @@ Bledel, meanwhile, spent her downtime buying and renovating properties. "It's fu
 
 **Control is what Alexis Bledel has been building toward her whole life.** She couldn't control growing up between cultures. She couldn't control stumbling into fame. She couldn't control the emotional toll of performing. But she could control _this_ — selecting a property, designing its renovation, deciding when it's finished.
 
-Their son was born in fall 2015. Bledel never announced the pregnancy. Never posted a photo. Never revealed his name. The secret held for seven months until co-star Scott Patterson accidentally outed her in a 2016 Glamour interview, calling her "a proud new mother." **The child's name remains unknown to this day.**
+By May 2016, the couple had welcomed a son. Bledel never announced the pregnancy. Never posted a photo. Never revealed his name. The public learned of the birth when co-star Scott Patterson accidentally outed her in a 2016 Glamour interview, calling her "a proud new mother." **The child's name remains unknown to this day.**
 
 The marriage ended on August 10, 2022, when Kartheiser filed for divorce. It was finalized by August 30. Less than three weeks. No public statements. No tabloid narrative. Whatever happened between them, they handled it the way they handled everything else — privately and quickly.
 

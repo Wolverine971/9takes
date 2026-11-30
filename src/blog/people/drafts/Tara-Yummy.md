@@ -256,7 +256,7 @@ A Type 6 interpretation would focus on privacy, fear of cruel reactions, prepara
 
 ## The Too-Nice Problem
 
-Tara supplied the page's sharpest contradiction on Just Trish. She recalled classmates saying she was fake nice in high school. Her response was direct: ["Name a time I'm fake nice. I think I'm just nice because I want to be."](https://podscripts.co/podcasts/just-trish/tarayummy-talks-becoming-the-it-girl-her-single-era-celebrity-dating-rumors)
+On *Just Trish*, [a transcript of the conversation](https://podscripts.co/podcasts/just-trish/tarayummy-talks-becoming-the-it-girl-her-single-era-celebrity-dating-rumors) records Tara recalling how she asked classmates for an example when they accused her of being fake nice.
 
 That remains self-report and cannot serve as a verdict. The external evidence from Jake supports it, while public criticism of any creator's persona remains a reminder that friendliness on camera cannot reveal a core motive by itself.
 

@@ -227,7 +227,7 @@ The evidence doesn't whisper. It screams.
 
 But Travolta isn't a cold, calculating achiever. His Two wing, the "Helper" side, is what makes him beloved rather than merely impressive. "You feel alive to the degree that you feel you can help others." That's not strategy. That's a man whose sense of self depends on being needed.
 
-When Jett died, James Gandolfini flew to the Bahamas and "would not leave the city until he felt I was okay." After the Oscars name-flub with Idina Menzel, Travolta wrote "so many nice, apologetic emails" that Menzel said it was "the greatest thing that ever happened to me." Oprah, who had him on her show eleven times, said simply: "I love John because John loves life."
+When Jett died, James Gandolfini flew to the Bahamas and "would not leave the city until he felt I was okay." On *Carpool Karaoke*, as [TODAY](https://www.today.com/popculture/idina-menzel-reflects-john-travolta-messing-name-2014-oscars-rcna1960) reported, Idina Menzel described the lasting attention the Oscars name mix-up brought her. Oprah, who had him on her show eleven times, said simply: "I love John because John loves life."
 
 The warmth is real. It's also the mechanism. A Three with a Two wing earns love by making you feel loved first.
 

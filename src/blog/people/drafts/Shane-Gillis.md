@@ -82,7 +82,7 @@ content_quality:
 
 > "Saying that I felt fucking corny."
 
-<p class="firstLetter">In September 2019, Shane Gillis released a carefully worded statement after getting fired from Saturday Night Live. "I'm a comedian who pushes boundaries," he wrote. "I sometimes miss."</p>
+<p class="firstLetter">In September 2019, Shane Gillis released a carefully worded statement after getting fired from Saturday Night Live. As ABC News reported, he defended his approach to comedy and acknowledged that some jokes missed.</p>
 
 It was exactly the kind of thing you're supposed to say. Measured. Contrite. PR-approved.
 
@@ -103,7 +103,7 @@ How? By finding the one thing he couldn't quit.
 <div class="panel">
 <ul>
 <li><b>The quiet exit:</b> West Point (two weeks). Elon University (asked to leave). Honda dealership. State Theatre (fired). SNL (fired). Every time someone put Shane in a box, he slipped out without a fight. Then he found comedy and became immovable.</li>
-<li><b>Accommodation that turns to stone:</b> After the SNL firing, his first instinct was to accommodate — "I respect the decision they made." Two months later he retracted his own apology: "Saying that I felt fucking corny." The peace was optional. The stubbornness was permanent.</li>
+<li><b>Accommodation that turns to stone:</b> After the SNL firing, his first instinct was to accommodate. In a post reported by ABC News, he said he respected the decision. Two months later he retracted his own apology: "Saying that I felt fucking corny." The peace was optional. The stubbornness was permanent.</li>
 <li><b>Ambition disguised as accident:</b> "I don't think I had a goal. I just liked doing it." He now holds ticket records at six arenas and runs the most subscribed-to podcast on Patreon. Type 9s build empires while insisting they're just hanging out.</li>
 <li><b>The 8 wing's edge:</b> 6'4", former offensive tackle, pushed back on Andrew Schulz on camera for mocking people with Down syndrome — his niece has Down syndrome. His comedy pushes boundaries. His instinct protects those who can't protect themselves.</li>
 <li><b>The feelings he processes alone:</b> Cried watching Norm Macdonald clips. Cried when Dave Chappelle picked him up in his Jeep. Told a girl in Spain "we could have been in love" — but only after she was crying at the airport on his last day. The emotions are there. He just arrives at them late, and usually alone.</li>

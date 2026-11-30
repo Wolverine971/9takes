@@ -66,7 +66,7 @@ faqs:
     answer: "Despite a platinum single ('Replay'), she walked away: 'I stepped away from music on purpose because of bad contracts, to be honest with you.' She also calculated that pop stardom costs the anonymity acting allows: 'As an actor, there's a level of anonymity that I get to have, which I really like.' She kept singing on her own terms (in The Greatest Showman, then one song with Labrinth at Coachella in 2023), but never chased the pop-star machine again."
     anchor: 'the-music-pivot-what-she-refused-to-pay'
   - question: "What is Zendaya's method dressing?"
-    answer: "A practice she invented with stylist Law Roach: fashion as an extension of her film roles, every outfit researched and intentional. For the Dune: Part Two tour they bought archival pieces outright ('We don't borrow, we buy'), including a 1995 Mugler robot suit. She made over 50 red carpet appearances in 2024, each one researched, curated, and controlled, including changing into a second custom gown mid-Met Gala."
+    answer: "A practice she invented with stylist Law Roach: fashion as an extension of her film roles, every outfit researched and intentional. For the Dune: Part Two tour they used archival pieces, including a 1995 Mugler robot suit. Roach told Vogue he buys vintage pieces from dealers so he can alter them and support their businesses. She made over 50 red carpet appearances in 2024, each one researched, curated, and controlled, including changing into a second custom gown mid-Met Gala."
     anchor: 'method-dressing-turning-the-red-carpet-into-territory'
   - question: 'Why did Zendaya repeat kindergarten?'
     answer: "Not for academics. Her parents, both teachers, held her back because she was so shy and anxious in new situations that they wanted to build her confidence. 'I was described as energetic and outgoing at home but reserved and shy at school,' she has said. Childhood tests made her panic so badly a teacher had to walk her out of the room, and that anxiety still followed her to a 2024 Variety interview."
@@ -271,7 +271,7 @@ They call it "method dressing." Fashion as an extension of her film roles. Every
 
 For the Dune: Part Two press tour, alongside fellow Type 6 [Timothée Chalamet](/personality-analysis/timothee-chalamet), she didn't borrow designer pieces. They bought them. Archival Mugler. Vintage Givenchy. A robot suit from 1995. Each look referenced the film's aesthetic while making its own statement.
 
-"We don't borrow, we buy," Roach told Vogue.
+Law Roach told Vogue in 2024 that he buys vintage pieces from dealers so he can alter them and support their businesses.
 
 The reason this is more than a fashion story: a red carpet is the least bounded space in her professional life. Hundreds of lenses, no script, no retakes, and a photograph that outlives the film. Researching the collection, knowing the archive, owning the garment outright: each step converts an open situation into a closed one before she walks into it.
 

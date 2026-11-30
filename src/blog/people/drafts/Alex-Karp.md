@@ -212,7 +212,7 @@ The evidence is everywhere, once you know what to look for:
 - **The longing beneath the combativeness.** "I have lots of faults, but 'primarily money driven' is not one of them." The purpose of money was to become a poet. He built a weapons company instead. That gap between who he wanted to be and who he became is the most [Type Four](/enneagram-corner/enneagram-type-4) thing about him.
 - **The wound becomes the work.** His dyslexia, his outsider childhood, his inability to sit still — Fours don't just endure their differences. They transform them into contributions the world can't ignore. Every limitation Karp has disclosed became a competitive advantage or a hiring program.
 
-His biographer, Michael Steinberger, who spent six years with Karp, compared him to Pinot Noir: "a very ornery grape." The comparison is more apt than Steinberger may have intended. Pinot Noir thrives only in specific conditions, refuses to blend easily, and produces either something transcendent or something undrinkable. There is no middle ground, and there has never been a middle ground with Alex Karp.
+His biographer, Michael Steinberger, who spent six years with Karp, was asked by [Semafor](https://www.semafor.com/article/12/19/2025/alex-karp-palantir-ceo-opens-up) to describe Palantir as a wine. He compared the company to Pinot Noir: "a very ornery grape." The comparison is more apt than Steinberger may have intended. Pinot Noir thrives only in specific conditions, refuses to blend easily, and produces either something transcendent or something undrinkable. There is no middle ground, and there has never been a middle ground with Alex Karp.
 
 ---
 

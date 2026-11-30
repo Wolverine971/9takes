@@ -216,7 +216,7 @@ The lines a 6 travels fill in the rest. In security, a 6 borrows the steadiness 
 
 ## The 10-day Rubik's Cube
 
-Evans calls each episode "a Rubik's Cube that just solves itself." It's a Type 6 metaphor in a tuxedo. The Rubik's Cube has a fixed number of moves, a knowable algorithm, a determinable solution. There is exactly the right amount of structure to make a vigilant mind feel safe. The puzzle terrifies a 4 and bores a 7. It is the dream object for a 6 who is afraid of formless time.
+Evans told [TheWrap](https://www.thewrap.com/how-hot-ones-gets-made-sean-evans-interview/) that fitting a shoot around a guest’s promotional and travel schedules can feel like a Rubik’s Cube that solves itself. It's a Type 6 metaphor in a tuxedo. The Rubik's Cube has a fixed number of moves, a knowable algorithm, a determinable solution. There is exactly the right amount of structure to make a vigilant mind feel safe. The puzzle terrifies a 4 and bores a 7. It is the dream object for a 6 who is afraid of formless time.
 
 Each episode is the same shape. Ten wings. Ten questions, then follow-ups. Two openings: who the guest is and why they're here. One closing: The Last Dab, the parting question, the credits. Within that shape, anything can happen. Lorde can sing a Caroline Polachek cover. [Margaret Qualley](/personality-analysis/margaret-qualley) can cry. [Pedro Pascal](/personality-analysis/pedro-pascal) can gargle milk. The shape holds them up.
 

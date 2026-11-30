@@ -63,7 +63,7 @@ faqs:
     answer: "Charles Kushner pushed Jared into the $1.8 billion single-asset deal in 2007; the 2008 crash gutted it. Jared flew alone to Tom Barrack, restructured the distressed debt, eventually unloaded retail to Carlyle and the Cherng family for $525 million, and got Vornado to recap the office tower. Every deal since carries the same signature: preferred equity, structured downside, and the disaster repackaged as the credential that built Affinity Partners."
     anchor: 'the-18-billion-dollar-lesson-that-made-jared-kushner-patient'
   - question: 'How did Kushner negotiate the Abraham Accords without diplomatic experience?'
-    answer: "Kushner walked into Mohammed bin Zayed's office and spent two and a half hours asking 'If you were me, what would you do?' MBZ told him he was the first senior US emissary in years who didn't fall asleep, read note cards, or pressure. The lack of credentials became the deliverable: the UAE, Bahrain, Sudan, and Morocco signed, and the Saudi-Qatar GCC reconciliation closed January 5, 2021 after Kushner put MBS on iPhone speaker inside Emir Tamim's room."
+    answer: "In a 2024 Harvard conversation, Kushner recalled asking Mohammed bin Zayed what he would do in his position. MBZ told him he was the first senior US emissary in years who didn't fall asleep, read note cards, or pressure. The lack of credentials became the deliverable: the UAE, Bahrain, Sudan, and Morocco signed, and the Saudi-Qatar GCC reconciliation closed January 5, 2021 after Kushner put MBS on iPhone speaker inside Emir Tamim's room."
     anchor: 'how-jared-kushner-negotiated-the-abraham-accords-by-asking-questions'
   - question: 'Why did Jared Kushner stay silent during his father Charles Kushner’s imprisonment?'
     answer: "Charles Kushner pleaded guilty in 2004 to 16 counts of tax fraud, witness retaliation, and false FEC statements — including hiring a prostitute to seduce his cooperating brother-in-law and sending the tape to his sister. Jared was 23, running the family company within months. In his only extended public account, he compressed the federal conviction into a usable parable: money and ego don't come between us. The horror was edited out; the lesson was kept."
@@ -197,7 +197,7 @@ When Donald Trump pardoned Charles Kushner in December 2020 and later nominated 
 
 The diplomatic establishment expected Kushner to fail. He had no subject-matter expertise. He had never run a foreign-policy negotiation. The Israeli-Palestinian file had eaten the careers of more credentialed people for fifty years.
 
-His move was to walk into Mohammed bin Zayed's office and spend two and a half hours asking, _"If you were me, what would you do?"_ MBZ later told him he was the first senior person from the United States he could remember who actually asked questions instead of falling asleep, reading from note cards, or pressuring.
+In a 2024 Harvard conversation with Tarek Masoud, Kushner recalled asking Mohammed bin Zayed what he would do in his position. MBZ later told him he was the first senior person from the United States he could remember who actually asked questions instead of falling asleep, reading from note cards, or pressuring.
 
 That story is told as humility. It is not humility. It is a Type 3 weaponizing the absence of credentials.
 

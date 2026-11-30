@@ -194,7 +194,7 @@ And then came the backlash.
 
 An anonymous blogger exposed "Lana Del Rey" as "Lizzy Grant" — a failed mainstream artist being rebranded behind label money. The accusation was that she was manufactured.
 
-Then, in January 2012, she performed on Saturday Night Live — hosted by Daniel Radcliffe — and was savaged. NBC anchor Brian Williams called it "one of the worst outings in SNL history." The following episode, Kristen Wiig parodied her. Lana Del Rey did not respond publicly. She made another album.
+Then, in January 2012, she performed on Saturday Night Live — hosted by Daniel Radcliffe — and was savaged. [The Guardian](https://www.theguardian.com/music/2012/jan/21/lana-del-rey-pop) reported that Gawker had panned the performance. The following episode, Kristen Wiig parodied her. Lana Del Rey did not respond publicly. She made another album.
 
 The irony, which took years to fully resolve, is that the "Video Games" video — the DIY thing she made herself, the thing that went viral before she had label support — was more authentically hers than anything the industry could have produced. The girl who felt like a changeling in Lake Placid was inventing a persona that could finally contain all of what she was. The construction and the truth were the same thing.
 

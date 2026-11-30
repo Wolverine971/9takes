@@ -128,7 +128,7 @@ That doesn't make her an industry plant. It makes her someone whose ambition met
 
 The homeschool decision flowed from that runway. Other kids split their lives between school and extracurriculars. Sabrina's entire world centered on getting better: dance lessons at 2, vocal lessons by 6, six days a week of classes. Being "off" wasn't a state she was familiar with.
 
-The sarcasm came from home too. "My parents are both extremely sarcastic," she told Vogue Italia. "Anytime I didn't really want to be nice and please people, I could use sarcasm as a tactic of being transparent, and I didn't come across as rude or bitchy." The humor that would later define her brand wasn't learned in Hollywood. It was inherited at the dinner table.
+The sarcasm came from home too. "My parents are both extremely sarcastic," she told Vogue Italia. In a separate [Rolling Stone](https://au.rollingstone.com/music/music-features/sabrina-carpenter-album-interview-rolling-stone-cover-story-79728/) interview, she described using sarcasm to be candid when she felt pressure to please people. The humor that would later define her brand wasn't learned in Hollywood. It was inherited at the dinner table.
 
 In October 2008, at age nine, Sabrina entered "The Next Miley Cyrus Project," an online singing contest run by Cyrus's official site. She placed third out of 7,000 entrants. (She isn't related to Miley Cyrus, despite the rumor that won't die.) By nine, she was already entering national competitions and finishing in the top tier.
 
@@ -212,7 +212,7 @@ NPR compared her to Barbara Stanwyck in screwball comedies: "a character who is 
 
 For a Type 3, humor is a sophisticated form of control. The joke sets the terms. When she tells critics of her sexual content, "Those are the songs that you've made popular. Clearly, you love sex," she's not defending herself. She's reframing the entire conversation.
 
-"You can be sure that anything I do and say has a little bit of a wink to it," she told Variety. That wink is the tell. It says: I know exactly what I'm doing.
+"You can be sure that anything I do and say has a little bit of a wink to it," she told [Interview](https://www.interviewmagazine.com/music/sabrina-carpenter-is-glad-you-like-her-sexual-content). That wink is the tell. It says: I know exactly what I'm doing.
 
 The feeling underneath is shame, the core emotion of the Enneagram's heart center. Not shame as public humiliation, and not a claim about what she privately feels. It is the Type 3 reflex of converting a potentially embarrassing need into a winning presentation before anybody else gets to name it. Desire becomes innuendo. Rejection becomes a hook. Criticism becomes a line funnier than the criticism.
 
@@ -222,7 +222,7 @@ That is why the joke is load-bearing. If she says the exposing thing first, the 
 
 Strip away the stage, the glam, and the wink. What's left?
 
-She moved to New York in 2021. The thing that sold her on the apartment was the fire escape. "I felt like I was living in my own little movie and I could watch the rats from above," she told Vogue Italia, "which is important to me." A girl from rural Pennsylvania who'd just become a touring pop star wanted, more than anything, somewhere she could watch the city without being in it.
+She moved to New York in 2021. The thing that sold her on the apartment was the fire escape. "I felt like I was living in my own little movie and I could watch the rats from above," she told [Interview](https://www.interviewmagazine.com/music/sabrina-carpenter-is-glad-you-like-her-sexual-content), "which is important to me." A girl from rural Pennsylvania who'd just become a touring pop star wanted, more than anything, somewhere she could watch the city without being in it.
 
 She doesn't own a TV. "It sounds like I'm so disconnected and old school, but when I'm here, I just listen to music." Mostly '70s: Fleetwood Mac, the soft-edged rock she'd later channel on "Man's Best Friend." She draws. Her grandmother, who passed away recently, was an artist who "threw that gene to me." Carpenter sketches people, animals, landscapes "when I'm lucky enough to be a little bit bored." Her best ideas arrive "unfortunately" just as she's about to fall asleep. She knocks on wood compulsively: "I'm very intentional about the words I speak. I really feel that they are the most powerful thing."
 

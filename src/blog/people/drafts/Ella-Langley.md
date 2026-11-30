@@ -59,10 +59,10 @@ faqs:
     answer: "Langley has been insecure about the shape of her calves since childhood and has covered them deliberately on every stage. The mid-calf boot is the adult version of an early pattern — multiple childhood eye surgeries to correct her eye muscles, the same kid who kept what felt 'off' covered. The fearlessness is real. It is built around something that still needs covering."
     anchor: 'why-ella-langley-still-covers-her-calves'
   - question: 'Are Ella Langley and Riley Green dating?'
-    answer: "No. Both Langley and Green have repeatedly said they are friends — Green told Nick Viall 'Ella's probably too smart to date me anyway,' and Langley's standing line is 'we're just friends.' Their 2024 duet 'You Look Like You Love Me' won four CMA trophies across 2024–2025 — the first song ever to win Single, Song, Music Video, and Musical Event of the Year. Most artists with that chemistry would feed the rumor. The 8 lets the song do the work and keeps her own life sealed off."
+    answer: "No. Both Langley and Green have repeatedly said they are friends — Glamour reported that Green joked about the dating rumors on The Viall Files, and Langley's standing line is 'we're just friends.' Their 2024 duet 'You Look Like You Love Me' won four CMA trophies across 2024–2025 — the first song ever to win Single, Song, Music Video, and Musical Event of the Year. Most artists with that chemistry would feed the rumor. The 8 lets the song do the work and keeps her own life sealed off."
     anchor: 'what-ella-langley-actually-sounds-like'
   - question: 'Why did Ella Langley leave Auburn for Nashville?'
-    answer: "Langley lasted about a year studying forestry at Auburn before leaving for Nashville in 2019. Her own framing: 'Nothing's going to happen if I stay here.' Her mother Heather greenlit the exit with 'This is your college. This is your schooling to move there.' Permission was not the bottleneck in this household. She spent four years in Nashville co-write rooms, signed with Sony/Columbia in February 2023, and released Hungover in August 2024."
+    answer: "Langley spent two years studying forestry at Auburn before leaving for Nashville in 2019. Her own framing: 'Nothing's going to happen if I stay here.' People reported that Langley remembered her mother Heather describing the move as another kind of schooling. Permission was not the bottleneck in this household. She spent four years in Nashville co-write rooms, signed with Sony/Columbia in February 2023, and released Hungover in August 2024."
     anchor: 'why-ella-langley-left-auburn-for-nashville'
 content_quality:
   hook: 9
@@ -117,7 +117,7 @@ Type-theory paragraphs outside diagnosis section and Rabbit Hole: 1
 Locations: "What Ella Langley does when she breaks" (one paragraph framing what 8s do under stress). Single bridging type sentences in "Ella Langley's relationship with control" and the closing section do not count as full type-theory paragraphs.
 -->
 
-> "I'm just not afraid to take a chance on something. If I want to do it, then I just know I'm going to do it."
+On This Past Weekend in April 2026, Langley said she could be afraid of a risk and still know she wanted to take it.
 
 <p class="firstLetter">Watch Ella Langley on stage and you'll see boots that climb past her calves. Long skirts. Pants that drag the floor. In a 2025 fashion interview she explained why: she's been insecure about the shape of her calves since she was a kid, so she covers them. Always.</p>
 
@@ -131,7 +131,7 @@ That gap — between the public woman and the one who quietly armors herself —
 <summary class="accordion">TL;DR: Why Ella Langley is an Enneagram Type 8w7</summary>
 <div class="panel">
 <ul>
-<li><b>Core type:</b> <a href="/enneagram-corner/enneagram-type-8">Type 8</a> — autonomy, decisiveness, "I just know I'm going to do it." Confidence calibration: high.</li>
+<li><b>Core type:</b> <a href="/enneagram-corner/enneagram-type-8">Type 8</a> — autonomy and a willingness to act even when she feels afraid. Confidence calibration: high.</li>
 <li><b>Wing:</b> 8w7 — restless, wandering, the rolling-stone aesthetic, country-rocker chaos energy.</li>
 <li><b>Subtype:</b> sp/sx — protects her own space ferociously, channels intensity into the work.</li>
 <li><b>Core tension:</b> public boldness vs. private retreat. She moves first, then disappears to recharge.</li>
@@ -178,11 +178,11 @@ There's a song called "Bottom of Your Boots" at the end of _Hungover_. The title
 
 ## Why Ella Langley left Auburn for Nashville
 
-She lasted about a year studying forestry at Auburn. Then she left.
+She spent two years studying forestry at Auburn. Then she left.
 
-The detail that matters is what her mother said. Most parents in rural Alabama in 2019 do not encourage their 20-year-old to drop out of college and move to Nashville to write country songs. Heather Langley framed it like this:
+The detail that matters is what her mother said. Most parents in rural Alabama in 2019 do not encourage their 20-year-old to drop out of college and move to Nashville to write country songs. Heather Langley encouraged her daughter.
 
-> "This is your college. This is your schooling to move there."
+People reported that Langley remembered her mother describing the move to Nashville as another kind of schooling.
 
 A parent green-lighting a daughter's exit from school is a small sentence with a long shadow. It tells you what kind of household built this kid. Not _are you sure?_ — _go._ Permission, in 8 households, is rarely the bottleneck. The bottleneck is internal: do you actually believe you can do it. Heather removed even that.
 
@@ -192,9 +192,9 @@ Ella's own framing of the Auburn decision is, characteristically, blunt:
 
 That is not a dreamer. That is a tactician deciding which option has a non-zero chance of working and walking toward it.
 
-She moved in 2019. Her stated goal was simple: _"When I moved here, my goal was to write my tail off. That's what I did."_ She spent four years in Nashville co-writing rooms with Aaron Raitiere, Jordan Fletcher, Joybeth Taylor, Lydia Vaughan, Austin Goodloe — picking up an early credit writing five tracks on Elle King's _Come Get Your Wife_ before her own deal landed. She signed with Sony Music Nashville and Columbia in February 2023. She made her Grand Ole Opry debut later that month. By August 2024 _Hungover_ was out — Rolling Stone listed it #20 on its 30 Best Country and Americana Albums of 2024. Her duet partner Riley Green described first hearing her work:
+She moved in 2019. Her stated goal was simple: _"When I moved here, my goal was to write my tail off. That's what I did."_ She spent four years in Nashville co-writing rooms with Aaron Raitiere, Jordan Fletcher, Joybeth Taylor, Lydia Vaughan, Austin Goodloe — picking up an early credit writing five tracks on Elle King's _Come Get Your Wife_ before her own deal landed. She signed with Sony Music Nashville and Columbia in February 2023. She made her Grand Ole Opry debut later that month. By August 2024 _Hungover_ was out — Rolling Stone listed it #20 on its 30 Best Country and Americana Albums of 2024.
 
-> "I was kinda in as soon as I heard her voice and her twang and how country she sounded, and also that she loved what I would call traditional country music."
+Glamour reported that Riley Green recalled being won over by Langley’s voice and Alabama twang.
 
 [Morgan Wallen](/personality-analysis/morgan-wallen), who has watched her grind since she was 17, said it the cleanest way anyone has, on his SiriusXM radio show in 2025:
 
@@ -208,7 +208,7 @@ The reviews keep landing on the same word: raspy. A 2026 Rolling Stone read of h
 
 The breakthrough was "You Look Like You Love Me" with Riley Green — a 2024 duet built on the line a woman uses on a man in a bar: _"Excuse me, you look like you love me / You look like you want me to want you to come on home."_ Released June 21, 2024, it hit #1 on Billboard's Country Airplay chart and then became the first song in CMA history to win Single, Song, Music Video, _and_ Musical Event of the Year (Musical Event in 2024; the other three at the 2025 ceremony). Four trophies for one duet.
 
-A duet that big, with chemistry that loud, generates the obvious question — and reporters have been asking it for two years. Riley, on Nick Viall's podcast: _"Ella's probably too smart to date me anyway."_ Ella, every time it comes up: _"We're just friends."_ Watch the 8 in that. The magnetism is the sx instinct the subtype predicts — intensity loud enough on a single duet to keep reporters asking for two years. Most artists with a co-star this magnetic would feed the rumor; it sells records and tickets. But the sp 8 decides where the heat goes: into the song, not her own front yard. She lets the duet do the work and keeps her life sealed off.
+A duet that big, with chemistry that loud, generates the obvious question — and reporters have been asking it for two years. [Glamour](https://www.glamour.com/story/ella-langley-and-riley-green-relationship-rumor-timeline) reported that Green joked about the rumor on Nick Viall’s podcast. Ella, every time it comes up: _"We're just friends."_ Watch the 8 in that. The magnetism is the sx instinct the subtype predicts — intensity loud enough on a single duet to keep reporters asking for two years. Most artists with a co-star this magnetic would feed the rumor; it sells records and tickets. But the sp 8 decides where the heat goes: into the song, not her own front yard. She lets the duet do the work and keeps her life sealed off.
 
 Her second hit, "Choosin' Texas" (co-written with Miranda Lambert, Luke Dick, and Joybeth Taylor), is a gracious heartbreak song built on the line _"He's choosin' Texas, I can tell"_ — she watches a man get pulled back to another woman and reads the ending before he says it. It held #1 on Hot Country Songs for over twenty consecutive weeks and crossed to the top of the all-genre Hot 100 on February 9, 2026 — one of fewer than three dozen songs since 1958 to top both charts. Two months later, in April 2026, she headlined Stagecoach for the first time. The crowd had a clear expectation: Morgan Wallen would walk out for "I Can't Love You Anymore." Instead Ella announced "story time," walked the audience through the setup of a lonely night meeting a cowboy on the road, and brought out comedian [Theo Von](/personality-analysis/theo-von) in a denim shirt and a straw cowboy hat to sing Riley Green's verse on "You Look Like You Love Me." Afterward she told the crowd: _"Bet you didn't expect that. Keep 'em guessin'."_
 
@@ -228,7 +228,6 @@ Now listen to Ella describe her actual life:
 
 > "I just have to go be in my house and... recharge."
 
-> "Yeah, it's a dream. But it's also grief, disconnection, and emotional whiplash. This is really hard."
 
 The woman who writes the rolling-stone songs is not a rolling stone. She is a homebody who needs the door closed and the room quiet. The wandering in the songs is craft, not autobiography — the same way a horror director doesn't actually keep a basement.
 
@@ -236,13 +235,13 @@ This is the public/private gap, and it's the most useful thing to know about her
 
 ## What Ella Langley does when she breaks
 
-In August 2025 she canceled a stretch of tour dates. Some fans were not gracious about it. She wrote a public message that, in retrospect, is one of the most psychologically honest things she's said:
+In August 2025 she canceled a stretch of tour dates. Some fans were not gracious about it.
 
-> "After a lot of thought, I've made the hard decision to take a couple of weeks to rest and focus on my health, mind, body, and heart. I want to be fully present for all the moments ahead, and I know I can't do that without first taking care of myself."
+In its August 2025 coverage, iHeart reported that Langley was taking time off to rest after a stretch of illness.
 
-> "Tour isn't a vacation."
+Langley also shared a [post by therapist Daniel Rinaldi](https://www.whiskeyriff.com/2025/08/12/tour-isnt-a-vacation-ella-langley-shares-message-about-the-realities-of-life-on-the-road-following-backlash-over-canceled-tour-dates/) about the grief, disconnection and emotional whiplash that can come with touring.
 
-What an 8 does when she breaks is interesting because it's not what most people expect. The cliché is that 8s push through. They power past pain and break themselves on the wheel. <a href="/enneagram-corner/enneagram-types-in-stress">Healthy 8s under stress</a> do something different — they pull the door shut, name what's actually happening, and refuse to perform the rest of it. _"Fighting sickness and feeling more run down than ever."_ No varnish. No mystique. The same stubbornness that gets her on the stage gets her off it when she decides she needs to be off.
+What an 8 does when she breaks is interesting because it's not what most people expect. The cliché is that 8s push through. They power past pain and break themselves on the wheel. <a href="/enneagram-corner/enneagram-types-in-stress">Healthy 8s under stress</a> do something different — they pull the door shut, name what's actually happening, and refuse to perform the rest of it. The same stubbornness that gets her on the stage gets her off it when she decides she needs to be off.
 
 She came back six weeks later and went straight to a #1 single. By spring 2026 she was direct support on Morgan Wallen's Still the Problem stadium tour — the working partnership behind the comeback, not just a character witness — and the two had written a duet, "I Can't Love You Anymore," that Wallen debuted from the stage in Tuscaloosa: _"Ella wrote this song and sent it to me about a month ago and I loved it."_ Her sophomore album _Dandelion_ entered the Billboard 200 at #1, her first chart-topping record. The retreat wasn't a collapse. It was inventory.
 

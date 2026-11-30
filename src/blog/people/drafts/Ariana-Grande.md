@@ -250,7 +250,7 @@ In late 2025, Ariana announced her Eternal Sunshine Tour for 2026 and called it 
 
 Six million people attempted to get pre-sale tickets. Ticketmaster crashed. She added nine dates to meet demand. She still chose 41 shows instead of 100.
 
-"We're doing a small amount compared to what I used to do back in the day," she told NME. "I think it might not happen again for a long, long, long, long, long time."
+Grande told Amy Poehler on Good Hang that it might be a long time before she toured again, according to Rolling Stone’s account.
 
 Unhealthy Type 3s are addicted to achievement. They cannot slow down because rest feels like failure. Healthy Type 3s find value beyond external validation. Quality over quantity. Depth over breadth.
 

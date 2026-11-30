@@ -52,7 +52,7 @@ citations:
   - 'https://www.imdb.com/name/nm0136797/'
 faqs:
   - question: "What is Steve Carell's personality type?"
-    answer: "Steve Carell is an Enneagram Type 9 (The Peacemaker), specifically a 9w1. The pattern shows in his own words — 'I aggressively homogenized myself' as a kid — plus the tour-bus wave that ended with him shrinking 'into a little ball,' the quiet exit from The Office when NBC never made an offer, and director Bennett Miller's observation that when something goes wrong, Carell 'would just kind of push it down and do something which he considered normal, that nobody else does.'"
+    answer: "Steve Carell is an Enneagram Type 9 (The Peacemaker), specifically a 9w1. The pattern shows in his own words — 'I aggressively homogenized myself' as a kid — plus the tour-bus wave that ended with him shrinking 'into a little ball,' the quiet exit from The Office when NBC never made an offer, and the restraint of his performance as John du Pont in Foxcatcher."
     anchor: 'what-is-steve-carells-personality-type'
   - question: 'Why did Steve Carell leave The Office in 2011?'
     answer: "The public story was family and an expiring contract, and that was true. But the inside story, reported in Andy Greene's oral history, is that Carell and his agent were open to signing for two more years and NBC simply never made a definitive offer. Faced with demanding a seat at the table or walking out quietly, he walked out quietly — while the show was still one of the top sitcoms on television."
@@ -226,7 +226,7 @@ Carell stared at the set, looking for anything to latch onto. And then he said:
 
 Because there was a lamp. He was literally looking at it.
 
-The line became, against all reason, one of the most quoted comedic lines of the 2000s. Ferrell played off it immediately — "You're just saying things you're looking at" — and the whole scene turned into a small masterpiece of improvisational idiocy. Twenty-two years later, "I love lamp" is in the American comedy lexicon.
+The line became, against all reason, one of the most quoted comedic lines of the 2000s. As [Vulture](https://www.vulture.com/2018/12/steve-carells-most-most-famous-anchorman-quote-was-improv.html) reported from a 92nd Street Y talk, Carell recalled Ferrell picking up the joke in character, and the whole scene turned into a small masterpiece of improvisational idiocy. Twenty-two years later, "I love lamp" is in the American comedy lexicon.
 
 But consider what actually happened there. A director told a Nine to generate something from nothing. The Nine, who has spent his entire adult life training himself to have no strong preferences of his own, defaulted to the most Nine-accurate possible response: _I will say what is in front of me. I will merge with the nearest object. I will describe the room._
 
@@ -286,13 +286,12 @@ In 2014, Steve Carell did something nobody who had watched _The 40-Year-Old Virg
 
 Carell wore three hours of prosthetics a day. He did almost nothing with his face. He stared at people from a slight distance, as if he could hear their thoughts and resented it. The performance was quiet the way a loaded gun is quiet. He was nominated for an Academy Award.
 
-Here is the thing Bennett Miller noticed about Carell on that set. Asked about the difference between Carell and other actors he had worked with, Miller said:
+In a 2014 *New York Times* feature, Bennett Miller walked viewers through a scene from *Foxcatcher*.
 
-<div class="pull-quote">"When something would go wrong, he would just kind of push it down and do something which he considered normal, that nobody else does."<br><span style="font-size: 0.85em; opacity: 0.75;">— Bennett Miller, director of <em>Foxcatcher</em></span></div>
+Miller described du Pont trying to act as though everything were normal after something went wrong. Carell lets the audience see how much effort that takes.
 
-Read that twice. _Push it down. Do something normal. That nobody else does._
 
-That is not an acting technique. That is Steve Carell's entire nervous system. A Nine, when something goes wrong, pushes the anger and the disappointment down so fast it disappears before anyone else sees it. What's left on the surface is the calm, observant, slightly watchful politeness of a man who has made a lifelong practice of not contributing to the chaos. The Enneagram calls this pattern the great gift and the great cost of the type: Nines are the people who absorb the turbulence of a room and emit stillness back.
+That tension between visible calm and what it conceals gives the performance its power.
 
 For most of Carell's career, that stillness read as the backbone of comedy. It is the same quality that makes fellow Nines like [Keanu Reeves](/personality-analysis/keanu-reeves) so unplaceable on screen — the absence of effort that other actors read as confidence. It is why Carell could sit next to Will Ferrell without being eaten alive by Ferrell's volume. It is why he could play Michael Scott as a man whose loudness is leaking out from under a layer of soft, lonely quiet. It is why he can hold a scene with Timothée Chalamet in _Beautiful Boy_ and make you understand, without a single hysterical note, exactly what it is like to be the father of a child you are losing to addiction. The stillness is what we are actually watching. The stillness is the thing we can't look away from.
 

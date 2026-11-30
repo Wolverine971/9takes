@@ -57,7 +57,7 @@ faqs:
     answer: "He left in 2015, at the peak of the band's commercial power, saying 'I wasn't 100% behind the music. It wasn't me.' The band had assigned him a persona without asking — 'They just said, oh yeah, you can be the mysterious one. That wasn't necessarily my personality, I'm just chill.' He framed the exit as taking control: being 'somebody who isn't afraid to do what he wants to do, no matter what other people might say.'"
     anchor: 'why-zayn-malik-left-one-direction-at-its-peak'
   - question: "What did Zayn Malik say about Liam Payne's death?"
-    answer: "Hours after Liam Payne died in October 2024, Zayn posted: 'I lost a brother when you left us and can't explain to you what I'd give to just give you a hug one last time.' He wrote that he found himself 'talking out loud to you, hoping you can hear me,' postponed the US leg of his Stairway to the Sky tour, and later dedicated a show in Liam's hometown of Wolverhampton: 'This is for you, Liam.'"
+    answer: "Hours after Liam Payne died in October 2024, Zayn posted: 'I lost a brother when you left us and can't explain to you what I'd give to just give you a hug one last time.' Harper’s Bazaar reported that he still spoke aloud to Payne. He postponed the US leg of his Stairway to the Sky tour, and later dedicated a show in Liam's hometown of Wolverhampton: 'This is for you, Liam.'"
     anchor: 'what-fatherhood-rearranged-in-zayn-malik'
   - question: 'Did Zayn Malik experience racism in One Direction?'
     answer: "In July 2025 he released a snippet of 'Fuchsia Sea' that addressed it directly: 'I worked hard in a white band / And they still laughed at the Asian.' The lyric had been sitting in him for a decade. It built on earlier experiences — school exclusion and fights in Bradford, and being called a terrorist on social media in 2012: 'How can you call me that and get away with it?'"
@@ -117,7 +117,7 @@ Total qualifying quotes: 5
 
 > "I lost a brother when you left us and can't explain to you what I'd give to just give you a hug one last time and say goodbye to you properly."
 
-<p class="firstLetter">Zayn posted that in October 2024, hours after Liam Payne died from a fall at a Buenos Aires hotel. For a decade the tabloids had one word for Zayn: cold. The mysterious one. The one who didn't quite smile in the group photos and then stopped showing up to them at all. That same man wrote the most broken sentence of the entire One Direction grief cycle, and admitted he had been "talking out loud to you, hoping you can hear me." Sit with the gap between the reputation and the sentence. It explains almost everything about him.</p>
+<p class="firstLetter">Zayn posted that in October 2024, hours after Liam Payne died from a fall at a Buenos Aires hotel. For a decade the tabloids had one word for Zayn: cold. The mysterious one. The one who didn't quite smile in the group photos and then stopped showing up to them at all. That same man wrote the most broken sentence of the entire One Direction grief cycle, and, as Harper’s Bazaar reported, described still speaking aloud to Payne. Sit with the gap between the reputation and the sentence. It explains almost everything about him.</p>
 
 He is an [Enneagram Type 4, the Individualist](/enneagram-corner/enneagram-type-4). For a Four, sameness registers as a small lie you tell to fit in, and lying about who he is has never been something Zayn could do quietly. He has been refusing since he was a kid in Bradford who fit none of the boxes his school kept handing him.
 
@@ -207,7 +207,7 @@ The honest challenges are Type 9 and Type 6. Zayn literally says "I'm just chill
 </div>
 </details>
 
-Then the shadow. Fours can turn self-protection into a wall that other people get hurt against, and Zayn has. The first to feel it were the ones he left. His four-year relationship with Little Mix's Perrie Edwards, and their two-year engagement, ended in 2015, the same year he walked out of the band. She later wrote that it ended "by a simple text message." He denied that detail flatly: "I have more respect for Perrie than to end anything over text message." However it happened, a man who exits everything he can no longer be himself inside had quietly exited another human being.
+Then the shadow. Fours can turn self-protection into a wall that other people get hurt against, and Zayn has. The first to feel it were the ones he left. His four-year relationship with Little Mix's Perrie Edwards, and their two-year engagement, ended in 2015, the same year he walked out of the band. The Sun reported that Edwards wrote in *Our World* that the relationship ended by text. Malik disputed that account in *The FADER*. However it happened, a man who exits everything he can no longer be himself inside had quietly exited another human being.
 
 In 2021 he pleaded no contest to harassing [Gigi Hadid](/personality-analysis/gigi-hadid)'s mother, Yolanda, and completed probation and anger management. His public explanation was the same line he uses for everything: he'd rather keep family matters private. That framing works as a boundary. It also, uncomfortably, doubled as the response to a harassment plea, and those are not the same thing.
 

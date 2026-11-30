@@ -278,7 +278,7 @@ She told The Independent in January 2022: "I'm very proud of my work in _Euphori
 
 The wound predated the show. Promoting SYRN, the lingerie line she launched in early 2026, she put it directly: "I grew up with boobs. I was wearing a 32DD in sixth grade, and I never felt confident." (Us Weekly, March 2026, via <a href="https://www.foxnews.com/entertainment/sydney-sweeney-admits-never-felt-confident-growing-up-curves-euphoria-changed-everything">Fox News</a>) Playing Cassie gave her body confidence for the first time, then welded the sexualization permanently to her public identity. "Cassie is a sexualized character, and that became a mold that was then forced onto me as a human being." (<a href="https://www.israelhayom.com/2025/12/03/sydney-sweeney-interview-fighter-spirit-hollywood-backlash/">Israel Hayom</a>, December 2025)
 
-Trolls screenshotted her nude scenes and tagged her family members on social media. "My cousins don't need that. It's completely disgusting and unfair." (<a href="https://variety.com/2022/tv/news/sydney-sweeney-fans-sent-euphoria-nudity-family-disgusting-1235430322/">Variety</a>, November 2022) Her response: "I'm an artist, I play characters. It makes me want to play characters that piss people off more."
+In a 2022 British GQ interview, Sweeney described relatives being tagged in images from Euphoria and said the harassment did not change which characters she wanted to play.
 
 Weeks after hosting SNL, she named the trap directly: "These characters are for everybody else, but then me as Sydney is not for me anymore. It's this weird relationship that people have with me that I have no control or say over." (Variety, March 2024)
 

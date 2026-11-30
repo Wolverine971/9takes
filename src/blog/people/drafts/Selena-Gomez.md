@@ -59,10 +59,10 @@ faqs:
     answer: 'Selena Gomez is an Enneagram Type 9, the Peacemaker, most likely a 9w1. The evidence runs through her whole public life: merging with partners until she admitted the Bieber years were "co-dependent," deleting Instagram to protect her peace, answering Eugenio Derbez''s criticism with an apology that still held its ground, and building Rare Beauty around mental health rather than image.'
     anchor: 'what-is-selena-gomezs-personality-type'
   - question: 'How has marriage to Benny Blanco changed Selena Gomez?'
-    answer: 'By her own account, it taught her to receive. She told Interview Magazine in 2025, "I feel valued. I feel seen. I feel respected," and admitted she gets uncomfortable accepting his compliments. Their conflict ritual, where she asks for space and he gives her time to cool down, shows a Type 9 learning to handle friction without disappearing. They married in September 2025.'
+    answer: 'By her own account, it taught her to receive. In 2025 she told Interview she felt valued, seen and respected and admitted she gets uncomfortable accepting his compliments. Their conflict ritual, where she asks for space and he gives her time to cool down, shows a Type 9 learning to handle friction without disappearing. They married in September 2025.'
     anchor: 'the-cost-of-peace-making-in-public-relationships'
   - question: 'How does Selena Gomez handle conflict?'
-    answer: 'She de-escalates first and holds her ground quietly. When Eugenio Derbez trashed her Spanish in Emilia Pérez, she replied, "I''m sorry I did the best I could with the time I was given," and he later apologized to her. When backlash hit her tearful post about immigration raids, she deleted it and withdrew. Speak, absorb the heat, retreat: the Type 9 conflict signature.'
+    answer: 'She de-escalates first and holds her ground quietly. When Eugenio Derbez trashed her Spanish in Emilia Pérez, Marie Claire reported that she emphasized the work she had put into the film, and he later apologized to her. When backlash hit her tearful post about immigration raids, she deleted it and withdrew. Speak, absorb the heat, retreat: the Type 9 conflict signature.'
     anchor: 'conflict-type-9-style-apologize-first-hold-your-ground'
   - question: 'Why can''t Selena Gomez carry her own children?'
     answer: 'She told Vanity Fair in 2024 that medical issues, stemming from her lupus and kidney transplant, would put her life and a baby''s in jeopardy: "That was something I had to grieve for a while." She processed that grief privately, true to her Type 9 pattern, and plans to become a mother through surrogacy or adoption: "It''ll be mine. It''ll be my baby."'
@@ -96,18 +96,13 @@ FEEDBACK (2026-06-11):
 -->
 
 
-
-
-
-
-
 <p class="firstLetter"></p>
 
 > "I think it's important for me to take moments for myself because I've always been taught to be this performer." - Selena Gomez
 
 <p class="firstLetter">In the spotlight since childhood, yet somehow still *authentically herself*.</p>
 
-In December 2024, a respected Mexican actor called her Spanish in "Emilia Pérez" indefensible. The internet braced for a feud. Selena answered with an apology that conceded nothing: "I'm sorry I did the best I could with the time I was given." Weeks later, he was the one apologizing to her.
+In December 2024, a respected Mexican actor called her Spanish in "Emilia Pérez" indefensible. The internet braced for a feud. [Marie Claire](https://www.marieclaire.co.uk/celebrity-news/selena-gomez-movies-and-shows) reported that Gomez responded by talking about the work she had put into the film. Weeks later, he was the one apologizing to her.
 
 That reflex, soothe first and stand firm quietly, is the key to everything else: the beauty empire built on mental health, the eight-year relationship she had to lose herself in before she learned boundaries, the marriage that finally taught her to receive. **Her personality—specifically her Enneagram Type 9 nature—reveals the true Selena** that cameras rarely capture.
 
@@ -203,7 +198,7 @@ He proposed in December 2024 at a Taco Bell picnic, marquise diamond in hand. He
 
 Watch what happens when criticism actually lands.
 
-In December 2024, Mexican actor Eugenio Derbez publicly trashed her Spanish in "Emilia Pérez." The internet waited for a clapback. Instead, Selena [replied on TikTok](https://variety.com/2024/film/news/selena-gomez-eugenio-derbez-criticism-emilia-perez-1236242676/): "I understand where you are coming from. I'm sorry I did the best I could with the time I was given. Doesn't take away from how much work and heart I put into this movie."
+In December 2024, Mexican actor Eugenio Derbez publicly trashed her Spanish in "Emilia Pérez." The internet waited for a clapback. [Marie Claire](https://www.marieclaire.co.uk/celebrity-news/selena-gomez-movies-and-shows) reported that Gomez responded by emphasizing the work and care she had put into the film.
 
 Read that again. She validates him, apologizes, and defends her work, all in three sentences. No counterattack, no PR statement, no silence. Derbez later apologized publicly. This is the Type 9 conflict signature: de-escalate first, hold your ground quietly, let the other person find their own way back.
 
@@ -227,7 +222,7 @@ Type 9s need peace, yet Selena has built an empire spanning music, acting, produ
 
 How? By creating environments that honor her needs. She's canceled tours when anxiety overwhelmed her. She limits social media exposure. She's selective about projects, choosing quality over quantity.
 
-Her approach to family planning reveals the same pattern at a deeper register. "I haven't ever said this, but I unfortunately can't carry my own children," she [told Vanity Fair](https://www.rollingstone.com/music/music-news/selena-gomez-reveals-she-cant-carry-her-own-children-1235097680/) in September 2024. "I have a lot of medical issues that would put my life and the baby's in jeopardy. That was something I had to grieve for a while." Notice the tense: had to grieve. Processed privately, revealed only after the wound closed. Type 9s metabolize pain alone so it won't disturb anyone else's peace. Then she lands somewhere unshakable: "It'll be mine. It'll be my baby." Surrogacy or adoption isn't a consolation prize in her telling. It's a Type 9 carefully building the stability she intends to protect.
+Her approach to family planning reveals the same pattern at a deeper register. In September 2024, she told [Vanity Fair](https://www.vanityfair.com/hollywood/story/selena-gomez-cover-interview) she could not carry her own children. "I have a lot of medical issues that would put my life and the baby's in jeopardy. That was something I had to grieve for a while." Notice the tense: had to grieve. Processed privately, revealed only after the wound closed. Type 9s metabolize pain alone so it won't disturb anyone else's peace. Then she lands somewhere unshakable: "It'll be mine. It'll be my baby." Surrogacy or adoption isn't a consolation prize in her telling. It's a Type 9 carefully building the stability she intends to protect.
 
 "Being honest about my own journey has made me feel less alone," she's reflected. In this statement lies the essence of Selena's evolved Type 9 nature: **finding personal peace by creating it for others**.
 
@@ -263,10 +258,9 @@ Rare Beauty passed $400 million in yearly sales, and when buyers came circling i
 
 The work keeps widening. "Only Murders in the Building" returned for a fifth season in September 2025 and was renewed for a sixth. "Emilia Pérez" earned 13 Oscar nominations, a record for a non-English-language film, and brought her a Golden Globe nomination plus a Best Actress prize at Cannes shared with the film's female ensemble. And in March 2025 she released "I Said I Love You First" with Benny Blanco, then her fiancé, an album that debuted at [No. 2 on the Billboard 200](https://www.billboard.com/music/chart-beat/selena-gomez-benny-blanco-i-said-i-love-you-first-questions-1235937205/) with the biggest unit week of her career.
 
-Most tellingly, she's found her voice. "I feel valued. I feel seen. I feel respected. And I think that's all I've ever really wanted," she told Interview Magazine in 2025. Read those verbs. Valued, seen, respected: all things done _to_ her, finally received instead of deflected. For a Type 9 who spent two decades sensing what everyone else needed, naming what she wanted all along is the real headline.
+Most tellingly, she's found her voice. In 2025, Gomez told [Interview](https://www.interviewmagazine.com/music/benny-blanco-and-selena-gomez-against-the-world) she felt valued, seen and respected in her relationship with Benny Blanco. Read those verbs. Valued, seen, respected: all things done _to_ her, finally received instead of deflected. For a Type 9 who spent two decades sensing what everyone else needed, naming what she wanted all along is the real headline.
 
 She put the regret plainly in the same interview: "I wish I was kinder to myself and I wish that I had been more confident in the fact that I am capable and I am worthy." The peace-seeking hasn't disappeared. It has matured into something sturdier: peace she generates instead of peace she borrows.
-
 
 
 ## The Peaceful Heart Beneath It All
@@ -301,14 +295,13 @@ Type 9s naturally merge with partners, often losing their own identity in relati
 
 **How has marriage to Benny Blanco changed Selena Gomez?**
 
-By her own account, it taught her to receive. She told Interview Magazine in 2025, "I feel valued. I feel seen. I feel respected," and admitted she gets uncomfortable accepting his compliments, a classic Type 9 deflection. Their conflict ritual, where she asks for space and he gives her time to cool down, shows a Type 9 learning to handle friction without disappearing. They married in September 2025 after about two years together.
+By her own account, it taught her to receive. She told [Interview](https://www.interviewmagazine.com/music/benny-blanco-and-selena-gomez-against-the-world) in 2025 that she felt valued, seen and respected and admitted she gets uncomfortable accepting his compliments, a classic Type 9 deflection. Their conflict ritual, where she asks for space and he gives her time to cool down, shows a Type 9 learning to handle friction without disappearing. They married in September 2025 after about two years together.
 
 **Is Selena Gomez an introvert?**
 
 Selena shows introverted tendencies, regularly deleting Instagram and taking extended breaks from public life. For a Type 9, this withdrawal isn't introversion in the traditional sense—it's protecting inner peace from external chaos. She recharges by removing stimulation, not simply by being alone.
 
 > **Disclaimer:** This analysis is based on publicly available information and aims to explore Selena Gomez's personality from an Enneagram perspective. It's not a definitive assessment but rather an invitation to reflect and engage.
-
 
 
 <style lang="scss">

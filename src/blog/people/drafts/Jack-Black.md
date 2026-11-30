@@ -91,11 +91,11 @@ FEEDBACK (2026-02-18):
 - TO REACH B+: (1) Replace all stock Enneagram phrases with Jack-specific language — invent a vocabulary for his pattern (the "cocaine became comedy" line is a start; build on it). (2) Deepen core emotion exploration — fear is mentioned but never immersive. Put the reader in the room during the school counselor breakdown or Howard's death. (3) Cut the ending's final explanatory paragraph — let the Kevin Hart hospital observation be the last image. "He kept on saying that he was going to take this opportunity to breathe and slow down and appreciate his family" IS the ending. (4) Trim the accomplishments section by 40% — keep Peaches and Anaconda for psychological insight, cut or compress voice acting empire and Jumanji to brief mentions.
 -->
 
-<p class="firstLetter">On August 28, 1969, Judith Love Cohen went into labor with her fourth child. She was one of the only female aerospace engineers in the country. She'd helped design the Abort-Guidance System for the Apollo Lunar Module — the backup navigation computer that, eight months later, would guide the crippled Apollo 13 spacecraft through two critical mid-course corrections on its way home. On her way to the hospital that morning, Judith stopped at her office, picked up a computer printout of an engineering problem she'd been working on, solved it during labor, and called her boss to share the solution.</p>
+<p class="firstLetter">On August 28, 1969, Judith Love Cohen went into labor with her fourth child. She was one of the only female aerospace engineers in the country. She'd helped design the Abort-Guidance System for the Apollo Lunar Module — the backup navigation computer that, eight months later, would guide the crippled Apollo 13 spacecraft through two critical mid-course corrections on its way home. Her son Neil Siegel recalled that on her way to the hospital that morning, Judith stopped at her office, picked up a computer printout of an engineering problem she'd been working on, solved it during labor, and called her boss to share the solution.</p>
 
 Oh, and somewhere in there, she had a baby. Thomas Jacob Black. The world would come to know him as Jack.
 
-"It's true... my mom was a bad-ass aerospace engineer... and also a loving mother," Jack shared after her passing in 2016. "I miss you mama!"
+Kveller reported that Black paid tribute to his mother in a later Mother’s Day Instagram post.
 
 This origin story matters because it sets up the central question of Jack Black's psychology: **Where does that extraordinary energy come from?** And what happens when the man who seems incapable of sitting still is forced to?
 
@@ -103,10 +103,10 @@ This origin story matters because it sets up the central question of Jack Black'
 <summary class="accordion">TL;DR: Why Jack Black is an Enneagram Type 7</summary>
 <div class="panel">
 <ul>
-<li><b>Boundless energy as survival:</b> Jack's manic, larger-than-life performances aren't manufactured. They emerged from a childhood where staying positive was the only way to cope — parents' divorce at 10, brother's death from AIDS, cocaine addiction at 15.</li>
+<li><b>Boundless energy as survival:</b> Jack's manic, larger-than-life performances aren't manufactured. They emerged from a childhood where staying positive was the only way to cope — parents' divorce at 10, then cocaine use in his teens.</li>
 <li><b>The non-obvious tell:</b> What makes Jack fascinating isn't the chaos. It's the moments he <i>chooses restraint</i>. Insisting on playing the straight man in Anaconda. Requesting 32 takes for a love scene in Shallow Hal. Delivering a subdued, devastating performance in Bernie. An Enthusiast who can voluntarily rein in his energy has done real inner work.</li>
 <li><b>Under stress, the showman vanishes:</b> When crisis hits, Jack's playfulness is replaced by something rigid and principled — canceling an entire world tour overnight over Kyle Gass's Trump comment. No hedging, no humor. Just moral clarity.</li>
-<li><b>In growth, he goes inward:</b> The self-proclaimed "hermit" who meditates, contemplates moral complexity, and chose acting because he "felt like he connected to something emotional and real." Not the man you'd expect from the TikTok videos.</li>
+<li><b>In growth, he goes inward:</b> The self-proclaimed "hermit" who meditates, contemplates moral complexity, and chose acting for the feeling a good scene gave him. Not the man you'd expect from the TikTok videos.</li>
 <li><b>The edge underneath:</b> Jack doesn't avoid conflict the way softer performers do. The bold stage presence and the backbone to set boundaries are his signature, not a glitch.</li>
 </ul>
 </div>
@@ -124,31 +124,30 @@ Jack Black has done this multiple times in his career — and those moments reve
 
 Jack's childhood wound? His parents divorced when he was 10. His father, Thomas Black, was a satellite engineer. Jack grew up in a household where dinner conversation might literally involve space exploration. That intellectual curiosity was real. But so was the fracture.
 
-"There's something about a divorce that even if your parents still love you, the fact that they can't live with each other makes you feel there's something wrong with you," he once reflected.
+In The Guardian in 2011, Black said that his parents’ divorce made him question whether something was wrong with him.
 
 That feeling of something being wrong, and the desperate need to escape it through fun, through music, through making people laugh — that's the core of the Type 7 experience. But Jack's story gets darker before it gets better.
 
 ## The Dark Years Jack Rarely Discusses
 
-When Jack's parents divorced, something broke. When his older brother Howard died of AIDS, the pain became unbearable. Howard "was a big influence on me," Jack has said. He "shaped my taste in music" and took Jack to his first rock concert at age 11. Losing him was devastating.
+When Jack's parents divorced, something broke. Black was already an adult when his older brother Howard died of AIDS in 1989. Howard "was a big influence on me," Jack has said. He "shaped my taste in music" and took Jack to his first rock concert at age 11. Losing him was devastating.
 
-"Losing a family member is the worst thing I could imagine... We were robbed of something precious. It was hardest for my mom when we lost Howard. She's never really recovered."
+In Parade in 2015, Black remembered Howard taking him to his first concert and described how deeply the loss affected their mother.
 
-Jack turned to cocaine as a teenager.
+Years before Howard died, Jack had started using cocaine.
 
-"I was having a lot of troubles with cocaine," he admitted. "I was hanging out with some pretty rough characters. I was scared to go to school because one of them wanted to kill me."
+Black told Parade in 2015 that a threat from someone he knew made him afraid to go to school.
 
 He described his teenage years with unflinching honesty: "I should have been put in jail. I got into drugs and I stole money from my mum. It was a bad time."
 
-When the pain became too much, Jack didn't just avoid it. He numbed it. He chased any sensation that would keep the darkness at bay. The kid who'd lost his brother to AIDS and watched his family fracture was doing cocaine at fifteen — not to get high, but to get somewhere, anywhere, that wasn't where he was.
 
 What saved Jack? A school counselor. And the moment was more profound than a simple pep talk:
 
-"I spilled my guts, telling him I felt guilty about stealing from my mom to get money for cocaine. I cried like a baby. It was a huge release and a huge relief... It changed me."
+In Parade in 2015, Black described crying in his therapist’s office and leaving with a sense of relief.
 
 That moment — sitting with painful truth rather than fleeing it — was the first time Jack accessed the depth that would later define his best work. It was his first time going inward instead of outward, processing instead of performing.
 
-Early in his career, people told Jack he was "the next John Belushi or Chris Farley." He understood the compliment came with a sting — both died young from substance abuse. Jack described wanting Belushi's "hangability quotient" and acknowledged they shared "a similar raunchy energy." But he consciously diverged from the self-destructive template. He doesn't like getting drunk, hates big parties, and feels self-conscious dancing in public. The explosive comedy doesn't require a destructive lifestyle. That distinction may have saved his life.
+As [Variety](https://www.yahoo.com/entertainment/walk-fame-honoree-jack-black-170006092.html) reported in 2018, people compared Black to John Belushi and Chris Farley early in his career. He understood the compliment came with a sting — both died young from substance abuse. Jack described wanting Belushi's "hangability quotient" and acknowledged they shared "a similar raunchy energy." But he consciously diverged from the self-destructive template. He doesn't like getting drunk, hates big parties, and feels self-conscious dancing in public. The explosive comedy doesn't require a destructive lifestyle. That distinction may have saved his life.
 
 ## Rise to Fame: From Tenacious D to Stealing Every Scene
 
@@ -174,7 +173,7 @@ What happened next reveals something important. After High Fidelity, Jack "rose 
 
 Here's something that might surprise you: Jack Black, the manic comedian known for his wild energy, considers working with children the highlight of his career.
 
-"My best memories are just that group of kids, and how funny and great they were," he told Entertainment Tonight. "It's definitely the highlight of my career, I can say that. Honestly."
+In 2022, Black told Entertainment Tonight how funny the *School of Rock* kids were and how well they could act. Entertainment Weekly reported that he called the film a career highlight.
 
 Parents on set were initially nervous about Jack's influence. Jordan-Claire Green, who played Michelle, remembers: "You see him in things like Orange County and Tenacious D, and he's just so wild and out of control, and I think my mum was just terrified that he was gonna be a terrible influence on me."
 
@@ -228,7 +227,7 @@ He canceled the entire remaining world tour. Overnight.
 
 No nuance, no hedging, no reframing. The man who built a career on improvisation issued language that sounded like it had been reviewed by a lawyer and a priest. Black-and-white moral clarity. He destroyed his own touring income and creative partnership because it was "the right thing to do." The statement was measured, serious, and devoid of his usual voice. The opposite of every public appearance he'd ever made.
 
-Kyle Gass later revealed: "We hashed it out. And it was hard." He compared their dynamic to a marriage: "It is like a marriage. You go through these ups and downs, and try to understand your partner." Gass understood Jack's position: "Jack has this magnificent career; I can't even count the franchises now. I totally understood what he needed to protect. I didn't begrudge him any of that."
+In Rolling Stone in 2026, Gass said he understood what Black felt he needed to protect, even though the breakup was hard on him.
 
 But here's where Jack's underlying 7 nature resurfaced. He maintained the friendship. He expressed optimism. "Yeah, we're friends. That hasn't changed. These things take time sometimes... And we'll be back when it feels right." By 2025, they'd released new music together — an REO Speedwagon cover on a charity record.
 
@@ -246,11 +245,11 @@ A man whose career runs on chaotic improvisation building an intentional mental-
 
 The deepest expression of this growth came in **Bernie** (2011). Richard Linklater cast Jack as Bernie Tiede, a small-town mortician who murders a wealthy widow. Jack spent time with the real Tiede in prison, studying his mannerisms, his "very soft and sweet" personality. He suppressed every instinct that had made him famous — the manic energy, the blustery confidence, the lovable lunacy.
 
-Roger Ebert called it "one of the performances of the year." He noted that Jack "creates this character out of thin air... it's like nothing he's ever done before."
+In his 2012 review of Bernie, Roger Ebert wrote that Black created the character out of thin air.
 
 Jack acknowledged the pressure: "There's a lot of pressure... it's a tricky spot to be in when you want to be funny, but this is a person's life you're playing with."
 
-This is Jack at his healthiest. Not chasing stimulation. Not fleeing pain. Sitting with a complex, morally ambiguous character and giving him depth. Jack once told Parade that acting attracted him most when he "felt like he connected to something emotional and real." That's not the statement of someone who's just performing chaos. That's someone reaching toward meaning.
+This is Jack at his healthiest. Not chasing stimulation. Not fleeing pain. Sitting with a complex, morally ambiguous character and giving him depth. Black told Parade in 2015 that a good scene could leave him too excited to sleep. That's not the statement of someone who's just performing chaos. That's someone reaching toward meaning.
 
 Perhaps the most revealing quote: "Before we snap to judge someone who's done a horrible crime, is it possible that all of us in the worst possible circumstances could be capable of something like that? So it's about not judging people before really considering what the circumstance was."
 
@@ -301,15 +300,15 @@ It shouldn't work. A 50-something actor doing TikTok dances? Recipe for cringe. 
 
 For a generation raised on irony and internet cynicism, Jack's earnest absurdity feels refreshing. He's not trying to be cool. He's not in on some joke at his own expense. He's just _being_. That authenticity resonates.
 
-**Jablinski Games** (YouTube): In December 2018, Jack launched a gaming channel with his son Sam. The stated goal? "Bigger than [Ninja](/personality-analysis/ninja)... bigger than [PewDiePie](/personality-analysis/pewdiepie)!" Within one week, he had one million subscribers before posting a real video. Within two weeks, 2.5 million.
+**Jablinski Games** (YouTube): In December 2018, Jack launched a gaming channel with his son Sam. [TechRadar](https://www.techradar.com/news/jack-black-is-on-youtube-and-hes-here-to-talk-video-games) covered his joke about overtaking [Ninja](/personality-analysis/ninja) and [PewDiePie](/personality-analysis/pewdiepie). Within one week, he had one million subscribers before posting a real video. Within two weeks, 2.5 million.
 
 The catch? He barely played games.
 
-A running joke emerged: Jack would start videos apologizing, "No gaming videos this week," then proceed to do whatever he wanted. Pinball tours. Random vlogs. The channel became a charming anti-gaming-channel, shot with home-movie quality that set it apart from polished celebrity content.
+[Happy Mag](https://happymag.tv/jack-blacks-rendition-of-the-game-of-thrones-theme-song-is-golden/) described Black opening a video with an apology for the lack of gaming and then showing off a foam sword. Pinball tours. Random vlogs. The channel became a charming anti-gaming-channel, shot with home-movie quality that set it apart from polished celebrity content.
 
 That's pure Type 7: starting something, immediately deviating from the expected path, following whatever captures his attention in the moment.
 
-### The 15-Year Crush
+### Reconnecting with Tanya Haden
 
 Jack met his wife **Tanya Haden** at Crossroads School in Santa Monica. He was immediately smitten.
 
@@ -317,9 +316,9 @@ But did he ask her out? No.
 
 "I didn't date Tanya or talk to her or anything in high school," he admitted to Parade. "I was pretty shy. I just watched her from afar."
 
-For fifteen years.
+Black told Parade they reconnected about twenty years after high school.
 
-Then, at a mutual friend's birthday party, Tanya approached him: "Hey, do you ever wanna go get dinner? I should give you my number."
+On Armchair Expert in 2024, Black recalled Tanya approaching him at a mutual friend’s party and offering her number.
 
 Jack's response? "Heaven opened up above my head."
 

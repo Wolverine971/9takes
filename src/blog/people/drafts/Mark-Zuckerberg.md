@@ -147,7 +147,7 @@ Evidence of this pattern in Zuckerberg:
 
 - **His first creation replaced human shouting with a system.** At twelve, he was already solving connection problems by removing the messiness of direct contact.
 - **He turned down $950,000 for Synapse and a $1 billion acquisition offer from Yahoo**, not from recklessness but from an unwillingness to cede control of his system to someone else's authority.
-- **His wardrobe is a drawbridge.** The gray t-shirts weren't fashion laziness. "I really want to clear my life to make it so that I have to make as few decisions as possible about anything except how to best serve this community," he explained. Every eliminated decision is reclaimed energy.
+- **His wardrobe is a drawbridge.** The gray t-shirts weren't fashion laziness. In a 2014 Facebook Q&A covered by [Business Insider](http://www.businessinsider.com/mark-zuckerberg-same-t-shirt-2014-11), he explained that he wanted to limit everyday decisions. Every eliminated decision is reclaimed energy.
 - **He bought adjacent properties to his Palo Alto home** to create a physical buffer zone, the Five's need for protected space made literal in real estate.
 - **His crisis response follows the withdrawal-analyze-return pattern.** After Cambridge Analytica, five days of silence. Then a systems-level response. Not emotional appeals. Not damage control theater. Architecture.
 - **Marc Andreessen's testimony**: "He does not get emotionally upset in stressful situations. He is able to maintain an analytical frame of mind even when other people would be bursting into tears and hiding under the table... I have literally not once seen him raise his voice."

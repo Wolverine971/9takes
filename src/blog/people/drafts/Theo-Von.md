@@ -278,7 +278,7 @@ Tipitina's = half-brother Roland Jr., never the father.
 
 He bombed.
 
-The set was disorganized. He abandoned bits mid-story, left the stage multiple times to consult production staff, couldn't remember punchlines. Fan accounts from the room claimed as much as a third of the audience walked out. Afterward, he was caught on camera telling fans, "I'm having a long month. I'm trying not to take my own life" — a remark that sent followers spiraling with concern.
+The set was disorganized. He abandoned bits mid-story, left the stage multiple times to consult production staff, couldn't remember punchlines. Fan accounts from the room claimed as much as a third of the audience walked out. [Rolling Stone](https://au.rollingstone.com/culture/culture-news/theo-von-filmed-comedy-special-responds-criticism-84547/) reported that Von spoke to fans afterward about having a difficult month, and that his remarks worried them.
 
 "I eat failure for breakfast, brother," he said on his podcast a few days later, addressing the night directly. He admitted the show had been "choppy" and "messier" than previous ones, and that he'd been feeling "mildly manic" beforehand.
 
@@ -394,7 +394,7 @@ The uncomfortable feelings didn't go away. They just had a nicer address.
 
 ## Why Politicians Tell Theo Things They Won't Tell Journalists
 
-In August 2024, Theo sat down with Donald Trump and [Bernie Sanders](/personality-analysis/bernie-sanders) in the same week. Both men have spent decades guarded with media. Both opened up about things they rarely discuss publicly.
+In August 2024, Theo sat down with Donald Trump and [Bernie Sanders](/personality-analysis/bernie-sanders) in episodes released a week apart, Sanders on August 13 and Trump on August 20. Both men have spent decades guarded with media. Both opened up about things they rarely discuss publicly.
 
 Trump talked about his older brother Fred Jr.'s death from alcoholism — the loss that has shaped his lifelong refusal to drink. Sanders, on the same show, gave Trump the rare political compliment that he was "very disarming" — a thing Sanders almost certainly wouldn't have said in any other venue.
 
@@ -456,11 +456,11 @@ The Beacon Theatre disaster didn't happen in a vacuum. September 2025 hit Theo V
 
 On September 10, 2025, Charlie Kirk — the Turning Point USA founder, a fixture of the same podcast ecosystem Theo orbits — was assassinated while speaking at an outdoor campus debate at Utah Valley University. A sniper shot him in the neck from a rooftop roughly 142 yards away. "I didn't know Charlie Kirk but I admired him," Theo posted afterward. The killing shook him and heightened his fear about his own public appearances. "We all watched somebody get murdered casually on our phones," he said on the podcast episode where he addressed the Beacon taping.
 
-On September 23rd, the Department of Homeland Security posted a video using a clip of Theo saying "Heard you got deported dude, bye," a joke originally recorded when a fan handed him their phone to send a message to a friend. DHS repurposed it as the punchline in a deportation propaganda video. The clip came down two days later.
+On September 23rd, the Department of Homeland Security posted a video using a clip Von had recorded for a fan, according to [The Hollywood Reporter](https://www.hollywoodreporter.com/news/general-news/theo-von-homeland-security-clip-1236378680/) — a joke originally recorded when a fan handed him their phone to send a message to a friend. DHS repurposed it as the punchline in a deportation propaganda video. The clip came down two days later.
 
 For the son of a Nicaraguan immigrant whose father's journey from Bluefields to Louisiana is one of his most sacred stories, this landed differently than a PR headache. Theo keeps his father's immigration papers framed on his wall. The same government that used his image to celebrate deportations had mocked the journey that made his existence possible.
 
-"When it comes to immigration my thoughts and heart are a lot more nuanced than this video allows."
+The Hollywood Reporter reported that Von objected publicly and said the video failed to convey his views on immigration.
 
 He demanded DHS take it down. Then a government official called offering him a security detail. Theo grew paranoid. He closed the curtains in his house.
 
@@ -472,9 +472,9 @@ What he got was an unraveling. He described feeling "mildly manic," "like when y
 
 And then he said the thing about not taking his own life.
 
-He clarified repeatedly on the podcast afterward — "I would never take my own life" — and said he was grateful to God for his grace, citing friends' kids he wanted to see grow up and a family of his own he still hoped to build. But the comment exposed the gap between the public Theo — effortlessly charming, master of the pivot — and the private one, drowning in unprocessed feeling without his usual tools to manage it. The cage door was open. The cage turned out to be the only thing he knew how to live inside.
+He addressed fans’ concerns on the podcast afterward and said he was grateful to God for his grace, citing friends' kids he wanted to see grow up and a family of his own he still hoped to build. But the comment exposed the gap between the public Theo — effortlessly charming, master of the pivot — and the private one, drowning in unprocessed feeling without his usual tools to manage it. The cage door was open. The cage turned out to be the only thing he knew how to live inside.
 
-"So much of my life," he added, "the best things that have ever happened in my life have been on the other side of failure."
+On *This Past Weekend*, he also reflected on the good things that had followed failures in his life.
 
 ## What Nashville Was For
 

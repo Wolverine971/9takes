@@ -64,7 +64,7 @@ faqs:
     answer: "Boone has never tried alcohol or drugs because he says he has an 'addictive personality,' and his evidence is 'Dude, candy.' His full quote: 'I would die. I feel like if I started, I would do it so much that my health would just decline.' At 23, he mapped his own all-or-nothing wiring preemptively and drew a hard line before he had a reason to — not because the LDS Church told him to, but because he knows what he'd do."
     anchor: 'the-sobriety-paradox'
   - question: 'Why did Benson Boone quit American Idol?'
-    answer: "In 2021, Boone advanced to American Idol's Top 24 after three yeses, a standing ovation, and Katy Perry telling him 'I see you winning American Idol.' He quit because he didn't want to be 'the American Idol guy' — he wanted to be Benson Boone 'because I write smash hits.' Within months, Dan Reynolds of Imagine Dragons mentored him in Vegas, signed him to Night Street Records, and produced 'Ghost Town,' which has over 350 million Spotify streams. A Type 7 refusing a sure thing because it felt like a cage."
+    answer: "In 2021, Boone advanced to American Idol's Top 24 after three yeses, a standing ovation, and an encouraging prediction from Katy Perry, as Deseret News reported. He quit because he didn't want to be 'the American Idol guy' — he wanted to be Benson Boone 'because I write smash hits.' Within months, Dan Reynolds of Imagine Dragons mentored him in Vegas, signed him to Night Street Records, and produced 'Ghost Town,' which has over 350 million Spotify streams. A Type 7 refusing a sure thing because it felt like a cage."
     anchor: 'the-american-idol-quit'
   - question: 'How does Benson Boone respond to copy-of-Freddie-Mercury criticism?'
     answer: "Pitchfork gave American Heart a 3.7/10, TikTok creators paired his songs with plates of plain white food, and the dominant charge has been 'copy of a copy.' Boone turned the criticism into his 'Mr. Electric Blue' video — wearing a 'One Hit Wonder' t-shirt walking into 'Industry Plant Records.' At Coachella 2025, Brian May walked out and played 'Bohemian Rhapsody' and 'Beautiful Things' with him. The 'copy of a copy' charge gets harder to hold when the original sends its guitarist."
@@ -161,7 +161,7 @@ So he left. Not because he stopped believing in everything, but because the cont
 
 ### The American Idol Quit
 
-In early 2021, Boone auditioned for American Idol Season 19. Katy Perry told him, "I see you winning American Idol." He got three yeses and a standing ovation. Then he did a backflip out of the audition room.
+In early 2021, Boone auditioned for American Idol Season 19. [Deseret News](https://www.deseret.com/entertainment/2024/11/12/who-is-singer-benson-boone/) reported that Katy Perry saw him as a potential winner. He got three yeses and a standing ovation. Then he did a backflip out of the audition room.
 
 He advanced to the Top 24. And then he quit.
 

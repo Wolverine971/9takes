@@ -51,7 +51,7 @@ citations:
   - 'https://en.wikipedia.org/wiki/David_Letterman'
 faqs:
   - question: "What is Cillian Murphy's personality type?"
-    answer: "Cillian Murphy is an Enneagram Type 5 (The Investigator), specifically a 5w4. The pattern shows in his fortress-with-no-WiFi life in Monkstown, the 30,000 Dutch words and six months of research he piled into Oppenheimer before 'abandoning it all' on set, the five-word text 'Remember, I'm an actor' that won him Tommy Shelby, and the tears he hid under a hood on a Dublin train reading Claire Keegan that eventually became his production company and Small Things Like These."
+    answer: "Cillian Murphy is an Enneagram Type 5 (The Investigator), specifically a 5w4. The pattern shows in his fortress-with-no-WiFi life in Monkstown, the 30,000 Dutch words and six months of research he piled into Oppenheimer before 'abandoning it all' on set, the text 'Remember, I'm an actor' that won him Tommy Shelby, and the tears he hid under a hood on a Dublin train reading Claire Keegan that eventually became his production company and Small Things Like These."
     anchor: 'what-is-cillian-murphys-personality-type'
   - question: 'Why is Cillian Murphy so private?'
     answer: "His home in south Dublin has no internet connection, his phone has every notification turned off, and he has never had a social media account. His acting philosophy ('you have to withhold more than you add') is also his living philosophy: the less people know about him, the more space the audience has to read the character. When asked about the 'Disappointed Cillian Murphy' meme, his answer was simply: 'What's a meme?'"
@@ -184,13 +184,13 @@ When Nolan finally wrote a lead role for Murphy, _Oppenheimer_, he left a handwr
 
 Murphy's response: "Finally!"
 
-Twenty years of patience. Twenty years of showing up without complaint. Then five words and a laugh. That restraint, the willingness to wait, the refusal to demand, is how a Five builds a career. Not by pushing. By being so undeniably good that the opportunity arrives on its own terms.
+Twenty years of patience. Twenty years of showing up without complaint. Then a short text and a laugh. That restraint, the willingness to wait, the refusal to demand, is how a Five builds a career. Not by pushing. By being so undeniably good that the opportunity arrives on its own terms.
 
 But that's not the whole story. Because the same man who waited twenty years for Nolan also fought for himself when it mattered.
 
 When Steven Knight created _Peaky Blinders_, he initially preferred Jason Statham for Tommy Shelby. Knight met both actors in Los Angeles and chose Statham: "Jason was Jason and Cillian when you meet him isn't Tommy, obviously, but I was stupid enough not to understand that."
 
-Murphy sent Knight a text. Five words: **"Remember, I'm an actor."**
+Murphy sent Knight a text: **"Remember, I'm an actor."**
 
 Knight never forgot. "What he meant was that when he walks into a room, he's not Tommy Shelby. But he can become him." Knight changed his mind. Murphy transformed completely: gave up vegetarianism to bulk up, spent time in Birmingham pubs recording accents, lived with Romani communities. A "reasonably sized cowardly Irishman," as he calls himself, became the most terrifying character on television.
 
@@ -407,7 +407,6 @@ PRIORITY FIXES (numbered, 3 max):
 3. Cut at least two of the contrast-pair / triplet rhythms — by the closer they read like a tic, not analysis.
 
 ============================================================ -->
-
 
 
 <svelte:head>

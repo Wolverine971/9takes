@@ -392,6 +392,6 @@ The difference (if there is one) is that this time nobody's watching. No documen
 
 There's a version of the Jennifer Lopez story that's about ambition and grit. That story is true. It's also the least interesting thing about her.
 
-The more interesting story is about a girl who looked into a camera at 54 and said, "My whole life has been proving my enoughness." She wasn't performing when she said it. You could hear it in the pause before the word, the way she'd clearly never said it that way before, the way it landed on her own ears like something she'd been carrying for fifty years without ever giving it a name.
+At 55, Lopez told Nikki Glaser in *Interview*, "My whole life has been proving my enoughness." After decades of public achievement, the word she chose was still about what she felt she had to prove.
 
 Emme and Max turned 18 in February 2026. Their mother, born in 1969, is alone for the first time. The woman who spent three decades turning silence into noise has to sit in the silence and find out what's been living there all along. Nobody else can answer the question for her. And she's starting to suspect she might have to answer it herself.

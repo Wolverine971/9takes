@@ -138,7 +138,7 @@ That line reads like philosophy. It was written in blood.
 
 ## The Year Everything Screamed
 
-2010 was, by Mike's own account, "the worst year of my life."
+During a 2020 Impaulsive appearance reported by Dexerto, Majlak described a particularly difficult year during his addiction.
 
 His grandfather was dying of Parkinson's and dementia, stuck in a recliner downstairs, screaming for help. Mike was upstairs, on parole, failing drug tests. The old man screaming below. The young man drowning above. Two people trapped in the same house, neither able to save the other.
 

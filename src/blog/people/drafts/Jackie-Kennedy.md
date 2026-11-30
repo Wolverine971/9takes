@@ -68,7 +68,7 @@ citations:
   - 'https://wwd.com/pop-culture/celebrity-news/feature/jackie-kennedy-pink-suit-1237052750/'
 faqs:
   - question: "What is Jackie Kennedy's personality type?"
-    answer: "Jackie Kennedy is an Enneagram Type 4 (The Individualist), specifically a 4w3 sometimes called 'The Aristocrat.' The pattern shows in her 'I have three lives. Public, private, and secret' self-description (reported by biographer J. Randy Taraborrelli), her refusal to keep a diary ('I want to live my life, not record it'), the White House restoration she insisted was scholarship not decoration, the Camelot myth she dictated to Theodore H. White within a week of Dallas, and the pink Chanel suit she sealed in a vault until 2103."
+    answer: "Jackie Kennedy is an Enneagram Type 4 (The Individualist), specifically a 4w3 sometimes called 'The Aristocrat.' The pattern shows in John Warnecke’s recollection, reported by biographer J. Randy Taraborrelli, that she distinguished between public, private and secret lives, her refusal to keep a diary ('I want to live my life, not record it'), the White House restoration she insisted was scholarship not decoration, the Camelot myth she dictated to Theodore H. White within a week of Dallas, and the pink Chanel suit she sealed in a vault until 2103."
     anchor: 'what-is-jackie-kennedys-personality-type'
   - question: 'Why did Jackie Kennedy refuse to change out of the bloody pink suit?'
     answer: "After JFK was shot in Dallas on November 22, 1963, Jackie wore the bloodstained pink Chanel-style suit through the swearing-in of Lyndon Johnson and back to Washington. According to witnesses she said, 'I want them to see what they have done to Jack.' For the most curated woman in America to deliberately refuse curation that day was aesthetic control in reverse — the surface as accusation. The suit has never been cleaned and is sealed in a National Archives vault until at least 2103."
@@ -103,7 +103,7 @@ content_quality:
 path: src/blog/people/drafts/Jackie-Kennedy.md
 ---
 
-> "I have three lives. Public, private, and secret." — Jacqueline Kennedy Onassis, to a former lover in 1989, as reported in J. Randy Taraborrelli's _Jackie: Public, Private, Secret_ (2023)
+According to biographer J. Randy Taraborrelli, John Warnecke remembered Jackie telling him in 1989 that she had a public, a private and a secret life.
 
 <p class="firstLetter">A week after her husband was shot in her lap, Jacqueline Kennedy summoned a writer to Hyannis Port and handed him a myth.</p>
 

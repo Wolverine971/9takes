@@ -156,7 +156,7 @@ A kid living in a basement in a wealthy neighborhood while actually broke. That 
 
 Being biracial in a white Jewish school created a foundational wound.
 
-_"**I always felt like an outsider,**"_ Drake told Katie Couric in 2010. _"I went to a Jewish school, where nobody understood what it was like to be black and Jewish."_
+Drake described feeling out of place at school in an interview later credited to Heeb by Nicki Swift.
 
 In a 2013 Vibe interview, he went further: _"Jewish kids didn't understand how I could be black and Jewish, 'cause we're all young. It was just stupid, annoying rich kids that were close-minded and mean. **I was always the last kid to get the invite to the party.**"_
 

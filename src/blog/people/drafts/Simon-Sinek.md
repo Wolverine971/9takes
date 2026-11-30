@@ -50,7 +50,7 @@ citations:
   - 'https://ducttapemarketing.com/transcript-why-leaders-eat-last/'
 faqs:
   - question: "What is Simon Sinek's personality type?"
-    answer: "Simon Sinek is an Enneagram Type 2 (The Helper), specifically a 2w1. The pattern shows in the 2005 depression that hit when his work stopped feeling like service rather than when it stopped being profitable, his choice of the Marine Corps — where 'officers eat last' — as his spiritual home, the formal systems he built to receive care like the 'no crying alone' rule and 8-minute friend calls, and a career that began the moment a friend asked 'How are you doing?' and he let himself answer honestly."
+    answer: "Simon Sinek is an Enneagram Type 2 (The Helper), specifically a 2w1. The pattern shows in the 2005 depression that hit when his work stopped feeling like service rather than when it stopped being profitable, his choice of the Marine Corps — where 'officers eat last' — as his spiritual home, the formal systems he built to receive care like the 'no crying alone' rule and 8-minute friend calls, and a career that began the moment he let himself tell a friend how he was doing."
     anchor: 'what-is-simon-sineks-personality-type'
   - question: 'Why has Simon Sinek never been married?'
     answer: "Born in 1973, he frames his singleness as a career choice, but the ADHD he wasn't diagnosed with until age 32 shaped every close relationship before he could name it — accidental stonewalling, a blank face women called 'so hard to read,' bluntness that works professionally but not romantically. On Finding Mastery in 2025 he said he'd carried stress about being unmarried 'for decades' and once believed he was 'a failure' at relationships, a framing he's since rejected: 'I'm a very happy person, with great friends.'"
@@ -125,7 +125,7 @@ Current-tense anchor: Finding Mastery friendship interview and Los Angeles/famil
 Ending swap-test: pass — the friendship systems, mud metaphor, and lifetime of teaching belonging belong specifically to Sinek.
 -->
 
-> "I am lonely and optimistic simultaneously. Optimism doesn't mean I can't sit in a dark tunnel. Optimism means I believe there's a light at the end of the tunnel, even if that light is far away." (Simon Sinek, _The Resilient Mind_, 2025)
+Sinek told Steven Bartlett on The Diary of a CEO in 2023 that loneliness and optimism could coexist. He described still seeing a light at the end of a dark tunnel.
 
 <p class="firstLetter">A man stands on stages around the world and tells audiences of thousands how to build trust, find purpose, and create the kind of deep human connection that makes organizations work. Then he flies home. Alone. To an apartment where no one is waiting.</p>
 
@@ -142,7 +142,7 @@ He has never been married. Born in 1973. Wasn't diagnosed with the ADHD that sil
 <li><b>His personal crisis was a crisis of usefulness.</b> Depression followed the loss of service meaning even while the business remained profitable.</li>
 <li><b>He systematized vulnerability.</b> The "no crying alone" rule he described on Gallup's <em>Leading With Strengths</em> in 2025 and 8-minute friend calls are structured protocols for receiving care.</li>
 <li><b>He chose the Marines over McKinsey.</b> The institution he chose made selfless service a doctrine; more lucrative consulting cultures did not become his spiritual home.</li>
-<li><b>His entire career began when he let someone help him.</b> A friend asking "how are you doing?" unlocked everything. For a Type 2, receiving is the hardest act.</li>
+<li><b>His entire career began when he let someone help him.</b> He recalled the relief of admitting his struggles to a friend. For a Type 2, receiving is the hardest act.</li>
 </ul>
 </div>
 </details>
@@ -193,7 +193,7 @@ This is the detail that cracks open who Simon Sinek actually is. The business wa
 
 The novelty of running an advertising firm had worn off. The clients were paying. The work was competent. The work had become execution stripped of service. For someone whose entire sense of self is organized around being useful to others, that is a kind of death.
 
-Then a friend asked, simply: "How are you doing?"
+Then he opened up to a friend.
 
 And Sinek broke.
 
@@ -228,7 +228,7 @@ Simon Sinek wasn't diagnosed with ADHD until he was 32 years old.
 
 By then, he'd already built and nearly destroyed a business. Already spent years wondering why he could hold a room of 10,000 people but couldn't hold a dinner conversation without his eyes drifting. Already watched relationships stall and couldn't name why.
 
-"Women would tell me, you're so hard to read," he said on The Diary of a CEO. "People with ADHD do something called stonewalling, which is accidental. You see nothing in my face."
+On The Diary of a CEO in 2023, Sinek recalled partners finding him hard to read. He connected that experience to his own ADHD.
 
 Stonewalling. The blank expression. The emotional flatline that reads as coldness but is actually overwhelm: the ADHD brain processing too much to output anything legible on the face.
 
@@ -346,13 +346,13 @@ On The Diary of a CEO, Steven Bartlett asked Sinek what he needed when he was st
 
 Then the distinction that matters:
 
-"When they go into fix-it mode, it actually makes me feel worse. Don't try and fix. It's not a fixing thing."
+Sinek told Steven Bartlett in 2023 that when friends rushed to fix things, he sometimes felt worse. What he wanted first was someone to listen.
 
 A man who has spent his career fixing things for other people, finding their why, aligning their teams, restructuring their cultures, asking the world to please stop trying to fix him back.
 
-"I like to call it mental fitness rather than mental health," he said. "You are mentally fit if you have sadness and joy and doubt and uncertainty and insecurity. That's what it is to be human."
+Sinek told The Diary of a CEO in 2023 that sadness, joy and uncertainty are all part of being human.
 
-People approach him after talks, whispering. Thanking him for talking about his own loneliness. Asking for "some kind of path through the jungle of loneliness, some kind of solution."
+In their 2023 Diary of a CEO conversation, it was Steven Bartlett who described people approaching him after talks for help with loneliness.
 
 He doesn't have one. He has 8-minute calls with Maria and Christina. A general who tells him "I love you" without flinching. A sister who knows what it means to lose the person you thought you'd belong to forever. A podcast where friendship has become his obsession because there are entire economies for finding romance and almost nothing for finding the people who will sit in the mud with you.
 

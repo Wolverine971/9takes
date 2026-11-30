@@ -262,7 +262,7 @@ Motherhood has upended Hailey's relationship with achievement in ways no amount 
 
 She welcomed son Jack Blues Bieber in August 2024 with Justin. They'd renewed their vows in Hawaii while she was pregnant—a private reset before the public chaos of new parenthood.
 
-"Being postpartum is the most sensitive time I've ever gone through in my life," she told GQ, "and learning a new version of myself is very difficult." She described the online speculation about her marriage during this vulnerable period as "such a mindf\*ck." Every day she talks herself through it: "Hailey, you had a baby. You grew a human. You birthed a human. It's okay. Give yourself grace. Give yourself time."
+"Being postpartum is the most sensitive time I've ever gone through in my life," she told [Vogue](https://www.vogue.com/article/hailey-bieber-summer-cover-2025-interview) in 2025, "and learning a new version of myself is very difficult." She described the online speculation about her marriage during this vulnerable period as "such a mindf\*ck." Every day she talks herself through it: "Hailey, you had a baby. You grew a human. You birthed a human. It's okay. Give yourself grace. Give yourself time."
 
 But something shifted. "I like who I am so much more than I ever have," she told Vogue in 2025. "There's an ease that comes with it, a confidence. You really start to give less of a f\*\*\* about so many things." She described watching Justin see her differently after the birth: "Your partner suddenly sees you like, 'My woman is a god. A superhero. I could never.'"
 

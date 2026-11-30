@@ -67,7 +67,7 @@ faqs:
     answer: "When an exposure therapist made her deliberately mess up her own home, she called it 'torture.' After a decade of relationships defined by chaos — motel rooms, alleys, infidelity — the color-coded pantry is the one space where nothing leaves and everything stays where she put it. Kris Jenner calls her 'the most organised, cleanest, most obsessive person I know.'"
     anchor: 'why-khlo-kardashians-obsessive-organizing-isnt-about-tidiness'
   - question: 'Did Khloé Kardashian struggle to bond with her son Tatum?'
-    answer: "Yes — she said publicly that bonding with True took days but with Tatum, born via surrogate in July 2022 after her relationship with Tristan ended, it took months. Her OB-GYN even offered to take the baby home until she was ready. She called the surrogacy experience 'transactional' and went public so other mothers would hear an honest account; she now calls Tatum 'truly the best thing that has ever happened to me.'"
+    answer: "Yes — she said publicly that bonding with True took days but with Tatum, born via surrogate in July 2022 after her relationship with Tristan ended, it took months. Her OB-GYN even offered to take the baby home until she was ready. She called the surrogacy experience 'transactional' and went public so other mothers would hear an honest account; on her own podcast in July 2025 she described how much she valued her bond with Tatum."
     anchor: 'it-took-me-months-to-bond-with-my-own-son'
 twitter: 'khloekardashian'
 instagram: 'khloekardashian'
@@ -132,7 +132,7 @@ DNA tests eventually confirmed her Armenian heritage. It didn't matter. The whis
 
 At photo shoots, Kim and Kourtney received racks of clothes. Khloé was told to stay in the background. During Lamar Odom's NBA games, opposing crowds found a chant they liked: _UGLY SISTER. UGLY SISTER._ They screamed it during his free throws.
 
-And the criticism started at home. Khloé was nine years old when she overheard Kris Jenner tell a friend that her daughter needed a nose job. "I was shocked," Khloé said. "I hadn't even thought about it." Years later: "Who knows if I never heard Mom talk about my nose if I would ever have thought I needed a nose job."
+And the criticism started at home. Khloé was nine years old when she overheard Kris Jenner tell a friend that her daughter needed a nose job. She told *Cosmopolitan UK* in 2014 that the conversation surprised her and made her think differently about her nose.
 
 By the time the show launched, the weight comments had become transactional. During the filming of _Khloe & Lamar_, Kris told her directly: "You're not pulling your end of the weight" — meaning a diet supplement brand deal. Khloé's response: "To tell me I'm ruining a whole brand because of my weight gain makes me feel like shit." Off-camera wasn't better. "When the cameras are off, she'll still comment about my weight," Khloé said in 2011. The message was clear: _your body is a liability to this family._
 
@@ -177,7 +177,7 @@ Here's what the Enneagram illuminates that the tabloid narrative doesn't:
 
 Under [stress](/enneagram-corner/enneagram-types-in-stress), Twos move toward [Type 8](/enneagram-corner/enneagram-type-8) — they get aggressive, confrontational, dominating. This is the Khloé who punched Lamar in the face when she found him smoking crack after his recovery. The Khloé who describes herself as "the one who says what everyone is thinking but is afraid to say." That directness isn't her natural state — it's what happens when a Two has given everything and been burned anyway.
 
-In growth, Twos move toward [Type 4](/enneagram-corner/enneagram-type-4) — they access authentic emotional depth, stop performing strength, and learn to feel their own feelings instead of managing everyone else's. This is the Khloé on her podcast, speaking about her trauma "like it was someone else's story — distant, almost clinical" before gradually peeling back those emotional layers. This is the Khloé who admitted she couldn't bond with her own son for months and didn't hide it.
+In growth, Twos move toward [Type 4](/enneagram-corner/enneagram-type-4) — they access authentic emotional depth, stop performing strength, and learn to feel their own feelings instead of managing everyone else's. The 2025 *On Purpose* episode notes describe how distant she felt when she began to talk about her experiences in therapy. She later admitted she couldn't bond with her own son for months and didn't hide it.
 
 ---
 
@@ -304,25 +304,22 @@ She traded one form of rejection for another. The body changed. The wound didn't
 
 Khloé's son Tatum was born via surrogate in July 2022. The pregnancy was arranged while she and Tristan were still together. By the time the baby arrived, the relationship was over.
 
-"I definitely was in a state of shock from my entire experience in general," she said. "I felt really guilty that this woman just had my baby and I take the baby and go to another room and you are separated."
+In 2023, on *The Kardashians*, Khloé described the shock she felt after the surrogacy and how slowly a bond with her son had grown.
 
-"It felt like such a transactional experience because it is not about him."
 
-With True, Khloé felt an instant connection. With Tatum, nothing.
+She remembered recognizing True as her daughter within days. With Tatum, that sense of connection took longer.
 
-"With True it took me a couple of days to be like, 'OK, this is my daughter.' It was just days. But with him, it has taken me months."
 
 Her OB-GYN offered to take the baby home with her until Khloé was ready.
 
-"I feel guilty sometimes like, 'Why isn't it the same?'" Khloé said. "I don't treat him differently — I just question myself sometimes."
+She said she sometimes felt guilty that the two experiences had been so different.
 
-For a woman whose entire identity was built around giving love, the inability to give it when it mattered most was devastating. "A surrogate process is very hard for me," she said. "It's a mindf---k. It is really the weirdest thing."
 
-"I wish someone was honest about surrogacy and the difference of it. But it doesn't mean it is bad or good. It is just very different."
+She wanted other parents to hear an honest account of how surrogacy had felt to her.
 
 She went public with the struggle. She didn't have to. Most celebrities would have performed instant maternal bliss. But Khloé told the truth.
 
-She talks about Tatum differently now. "He is truly the best thing that has ever happened to me, and I cannot imagine my life without him," she said.
+On her own podcast in July 2025, Kardashian described how deeply she valued her bond with Tatum.
 
 And about her daughter: "True and I are sickly codependent on one another. And I secretly love it."
 
@@ -352,7 +349,7 @@ That detail is pure Type 2: she couldn't accept help from a stranger. She needed
 
 "She really worked hard to earn my trust. That made me feel safer with her. But the trust took a long time."
 
-In therapy, Khloé discovered something about herself she hadn't expected: she was numb. She was speaking about her trauma — the enabling, the cheating, the paternity rumors, the public humiliation — "like it was someone else's story. Distant. Almost clinical." The woman who could detect everyone else's emotional needs couldn't access her own.
+The 2025 *On Purpose* episode notes describe the distance Kardashian felt as she began speaking about her experiences in therapy. A woman accustomed to noticing other people’s needs had trouble recognizing her own.
 
 And somewhere in that process, the oldest wound started to surface. "No one ever believed that I was my siblings' sibling," she told Jay Shetty. "They would always say, like, 'Where'd she come from?'" That doubt — never resolved by DNA tests or family photos or twenty years of loyalty — had calcified into a belief that belonging had to be earned daily. It was the engine underneath everything: the hotel rooms, the forgiveness, the organizing, the body. If she stopped giving, she stopped mattering. Therapy was the first time anyone asked her to matter without performing.
 

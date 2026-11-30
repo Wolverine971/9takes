@@ -77,7 +77,7 @@ faqs:
     answer: "After missing a penalty in the Copa America final shootout against Chile, Argentina's fourth major final defeat in nine years, he announced 'it is evident that this is not for me' and retired at twenty-nine. He returned two months later with a confession that revealed more than any goal: 'It was a decision I made in the heat of the moment. But I was embarrassed to say I wanted to come back.'"
     anchor: 'the-retirement-that-lasted-two-months'
   - question: 'Why did Messi leave Barcelona?'
-    answer: "Not by choice. After twenty-one years at the club he had agreed to a 50% pay cut to stay, but La Liga's financial regulations made the deal impossible. At his August 2021 farewell press conference he cried before he could speak: 'I was not prepared. I was convinced I was staying, at home, that's what we wanted.'"
+    answer: "Not by choice. After twenty-one years at the club he had agreed to a 50% pay cut to stay, but La Liga's financial regulations made the deal impossible. At his August 2021 farewell press conference he cried before he could speak. In FC Barcelona’s English translation, he said: 'I was not prepared. I was convinced I was staying, at home, that's what we wanted.'"
     anchor: 'leaving-the-only-home-he-knew'
   - question: 'Why did Messi vomit before big matches?'
     answer: "For years in his twenties, Messi vomited before Champions League games, World Cup matches, and El Clásicos. Argentina coach Alejandro Sabella attributed it to anxiety, and Maradona was blunter: 'It was useless trying to make a leader out of a man who goes to the toilet twenty times before a game.' The vomiting stopped when Messi leaned into stillness, letting the opening minutes pass at a walk while his nervous system recalibrated."
@@ -249,9 +249,8 @@ On August 8, 2021, one month after lifting the Copa America, Messi sat at a pres
 
 He had been at Barcelona for twenty-one years. He arrived at thirteen. He had agreed to a 50% pay cut to stay. And then La Liga's financial regulations made it impossible.
 
-"I feel so sad to leave the club I love at a moment that I did not expect."
+In [FC Barcelona’s English translation](https://www.fcbarcelona.es/es/news/2210282) of his farewell, Messi described his sadness at leaving a club where he had expected to stay.
 
-"I was not prepared. I was convinced I was staying, at home, that's what we wanted."
 
 "I arrived here at 13 years of age and I cannot be more proud of what I have done. I have always tried to behave with humility and respect."
 
