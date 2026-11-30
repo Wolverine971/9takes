@@ -70,6 +70,7 @@ const PERSONALITY_IMAGE_CACHE_VERSIONS: Record<string, string> = {
 	'olivia-dean': '20261130-real',
 	qtcinderella: '20261130-real',
 	'quenlin-blackwell': '20261128-real',
+	'sadie-sink': '20261130-hair',
 	'salome-andrea': '20261130-real',
 	'stella-lefty': '20261028a',
 	'steve-wozniak': '20261128-real',

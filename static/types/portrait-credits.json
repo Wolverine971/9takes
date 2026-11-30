@@ -377,6 +377,20 @@
         "/types/2s/olivia-dean.webp",
         "/types/2s/s-olivia-dean.webp"
       ]
+    },
+    {
+      "person": "sadie-sink",
+      "author": "Photographer unidentified; historical source recorded as Wallhaven 6lmwpl",
+      "source": "https://wallhaven.cc/w/6lmwpl",
+      "license": "Publication permission unverified",
+      "licenseUrl": null,
+      "publicationRightsPending": true,
+      "modifications": "Rebuilt from the saved original source photograph. Local Apple Vision alpha mask with deterministic boundary refinement removes pale background fringe while retaining natural hair strands. Original RGB verified unchanged before eye leveling, grayscale, tonal correction, resizing and unchanged purple overlay. No generated RGB or generated alpha used.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/6s/Sadie-Sink.webp",
+        "/types/6s/s-Sadie-Sink.webp"
+      ]
     }
   ]
 }

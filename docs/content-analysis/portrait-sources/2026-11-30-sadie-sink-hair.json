@@ -1,0 +1,97 @@
+{
+  "date": "2026-11-30",
+  "status": "repaired_installed_locally",
+  "scope": "Sadie Sink hair silhouette repair",
+  "deployed": false,
+  "installedInStaticTypes": true,
+  "previousWorkflow": "The older processing notes recorded an Imagegen edit followed by chroma-key background removal. Replaced using original source.jpg; no pixels or masks from source.png or cutout-clean.png were used.",
+  "portraits": [
+    {
+      "slug": "sadie-sink",
+      "filename": "Sadie-Sink",
+      "type": 6,
+      "source": {
+        "page": "https://wallhaven.cc/w/6lmwpl",
+        "localOriginal": "output/personality-analysis-experiment/batch-types5-6-next-10/sadie-sink/source.jpg",
+        "sha256": "d05e5ee06b2852af2f222d5309157ee1ade6404fd0cd453f5ae3f32952b57d6f",
+        "width": 2539,
+        "height": 3508,
+        "credit": "Photographer unidentified; historical source recorded as Wallhaven 6lmwpl",
+        "license": "Publication permission unverified",
+        "licenseUrl": null,
+        "publicationRightsPending": true,
+        "sourceNote": "Reused the original local photograph saved with the existing portrait. The source page currently returned HTTP 403 during verification; no new source or license was inferred.",
+        "modifications": "Rebuilt from the saved original source photograph. Local Apple Vision alpha mask with deterministic boundary refinement removes pale background fringe while retaining natural hair strands. Original RGB verified unchanged before eye leveling, grayscale, tonal correction, resizing and unchanged purple overlay. No generated RGB or generated alpha used."
+      },
+      "assets": {
+        "full": {
+          "path": "static/types/6s/Sadie-Sink.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 146260,
+          "sha256": "c45166d210e0f89eca70aaaa2a6760fe60d446c028fbdd0a062e8d8e2cd414bd"
+        },
+        "thumbnail": {
+          "path": "static/types/6s/s-Sadie-Sink.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 25028,
+          "sha256": "2ed3687f0c0049fb0838eb14ed13e0617a667728fe75f3d30348b7976eeecd17"
+        }
+      },
+      "master": {
+        "path": "output/portrait-preflight/2026-11-30-sadie-sink/Sadie-Sink-master.png",
+        "sha256": "af852629f5aeb7897b5a76bc750c246483270aa9e25e2497d1bd3dfb40ff93b3"
+      },
+      "processing": {
+        "sourceRgbPreserved": true,
+        "generatedRgbUsed": false,
+        "generatedAlphaUsed": false,
+        "rotationClockwiseDegrees": 10.879761205692237,
+        "eyeDistance": 150,
+        "alphaRefinement": "55px inner matte protects the subject; pale low-chroma background spill removed from the boundary through alpha only. Original RGB unchanged.",
+        "refinedAlphaPixels": 259078
+      },
+      "composition": {
+        "height": 1555,
+        "anchorX": 1768.3774021376184,
+        "anchorY": 1462.5704533693647,
+        "erode": 0,
+        "contrast": 1.04,
+        "brightness": 1.02
+      },
+      "validation": {
+        "preflight": {
+          "ok": true,
+          "type": 6,
+          "slug": "Sadie-Sink",
+          "full": {
+            "path": "/Users/djwayne/9takes/static/types/6s/Sadie-Sink.webp",
+            "bytes": 146260,
+            "format": "webp",
+            "width": 1080,
+            "height": 1080,
+            "hasAlpha": true
+          },
+          "thumbnail": {
+            "path": "/Users/djwayne/9takes/static/types/6s/s-Sadie-Sink.webp",
+            "bytes": 25028,
+            "format": "webp",
+            "width": 480,
+            "height": 480,
+            "hasAlpha": true
+          },
+          "errors": [],
+          "warnings": [],
+          "previewUrl": "http://127.0.0.1:5173/styleguide?portraitType=6&portraitSlug=Sadie-Sink#portrait-preflight"
+        },
+        "sourceRgbEqualityPassed": true,
+        "opaqueTemplatePixelsPreserved": 22457,
+        "lightAndDarkReviewPassed": true
+      },
+      "cacheVersion": "20261130-hair"
+    }
+  ]
+}
