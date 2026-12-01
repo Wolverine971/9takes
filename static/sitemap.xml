@@ -149,7 +149,7 @@
   </url>
   <url>
     <loc>https://9takes.com/corpus-stats</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/enneagram-corner</loc>
@@ -1522,7 +1522,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/business</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/comedy</loc>
@@ -1570,7 +1570,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/tech-business</loc>
-    <lastmod>2026-11-30</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/technology</loc>
@@ -1672,6 +1672,13 @@
     <lastmod>2026-05-13</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/4s/Clavicular.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://9takes.com/personality-analysis/codie-sanchez</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/3s/Codie-Sanchez.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -4232,7 +4239,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/3</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/4</loc>

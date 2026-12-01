@@ -8,12 +8,12 @@ description: >-
   she wants no master, yet her setback stories often name failure. Type 3 leads,
   Type 8 close.
 author: DJ Wayne
-date: '2026-10-10'
+date: '2026-12-01'
 loc: 'https://9takes.com/personality-analysis/codie-sanchez'
-lastmod: '2026-10-10'
+lastmod: '2026-12-01'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '3'
 type:
   - entrepreneur
@@ -125,10 +125,10 @@ faqs:
       October 2026, no independent record of her holdings was found.
     anchor: what-the-record-cannot-show-yet
 production_pretext:
-  status: draft
-  handoff_from: blog_draft_people_v3
-  reviewed: false
-  ready_for_production: false
+  status: ready
+  handoff_from: blog_pipeline_v3
+  reviewed: true
+  ready_for_production: true
   sync_mode: full
   requires:
     - db_sync
@@ -150,9 +150,9 @@ content_quality:
   overall: 8.3
   letter: B
   rubric_version: 3
-  graded_at: '2026-10-10'
+  graded_at: '2026-12-01'
   caps_applied: []
-  needs_review: true
+  needs_review: false
   content_sha256: d82a07ff999d4f1c2dbde28cb064b84ae4095def7c571f8a0b7425e32200c09e
 path: src/blog/people/drafts/codie-sanchez.md
 ---

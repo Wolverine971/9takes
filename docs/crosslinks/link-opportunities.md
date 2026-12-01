@@ -77,11 +77,12 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-14 unlinked mentions found; top 10 after caps.
+15 unlinked mentions found; top 11 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
 | `/personality-analysis/hunter-biden` (0, 14) | `src/blog/people/drafts/Andrew-Callaghan.md` (L283) | "Hunter Biden" | In July 2025, Channel 5 posted a three-hour interview with Hunter Biden that made national news. Biden tore into George Clooney and the Dem… |
+| `/personality-analysis/codie-sanchez` (0, 0) | `src/blog/people/drafts/dhar-mann.md` (L262) | "Codie Sanchez" | "For me, as a 30-year-old Indian man, I was looking at it as like my family is ashamed of me, my culture I'm letting down," he told Codie S… |
 | `/personality-analysis/andrew-scott` (0, 0) | `src/blog/people/drafts/Paul-Mescal.md` (L228) | "Andrew Scott" | In late 2022, as <em>Aftersun</em> was going to Oscar voters and Mescal was preparing to film _All of Us Strangers_ with Andrew Scott, his … |
 | `/personality-analysis/kate-middleton` (0, 0) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |
 | `/personality-analysis/steve-wozniak` (0, 0) | `src/blog/people/drafts/Steve-Jobs.md` (L250) | "Steve Wozniak" | The next eleven years were what journalists called "the wilderness." He founded NeXT Computer — beautiful, expensive, a commercial failure.… |

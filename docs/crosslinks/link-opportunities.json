@@ -17,7 +17,7 @@
 		"gateDebt": 0,
 		"topBlog": 37,
 		"peopleBridge": 14,
-		"peopleToPeople": 10,
+		"peopleToPeople": 11,
 		"skipped": 388
 	},
 	"gateDebt": [],
@@ -1420,6 +1420,25 @@
 			"line": 283,
 			"anchor": "Hunter Biden",
 			"excerpt": "In July 2025, Channel 5 posted a three-hour interview with Hunter Biden that made national news. Biden tore into George Clooney and the Democrats who pushed his father out, and repeated a claim, which he credited to the writer Michael Wolff, that Jeffrey Epstein introduced Melania to Donald Trump.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/dhar-mann -> /personality-analysis/codie-sanchez",
+			"source": {
+				"url": "/personality-analysis/dhar-mann",
+				"file": "src/blog/people/drafts/dhar-mann.md",
+				"outCount": 5
+			},
+			"target": {
+				"url": "/personality-analysis/codie-sanchez",
+				"name": "Codie Sanchez",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 262,
+			"anchor": "Codie Sanchez",
+			"excerpt": "\"For me, as a 30-year-old Indian man, I was looking at it as like my family is ashamed of me, my culture I'm letting down,\" he told Codie Sanchez in July 2026. ([BigDeal, July 29, 2026](https://www.youtube.com/watch?v=Jx1gRjdgyVs)) And to Shetty:",
 			"typeClaim": null
 		},
 		{
