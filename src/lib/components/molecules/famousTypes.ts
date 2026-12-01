@@ -157,6 +157,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'alex-karp', link: true, hasImage: true, lastmod: '2026-04-03', personaTitle: 'Silicon Valley\'s Ornery Poet', contentGrade: 8.9, types: ['techie', 'entrepreneur', 'frontier-builder'], field: 'tech' },
 		{ name: 'ana-de-armas', link: true, hasImage: true, lastmod: '2026-06-28', personaTitle: 'Hollywood\'s Beautiful Stranger', contentGrade: 8.5, types: ['movieStar', 'screen-icon'], field: 'screen' },
 		{ name: 'andrew-garfield', link: true, hasImage: true, lastmod: '2026-10-05', personaTitle: 'The Seeker Learning to Be Ordinary', contentGrade: 8.5, types: ['movieStar', 'celebrity', 'screen-icon'], field: 'screen' },
+		{ name: 'andrew-scott', link: true, hasImage: true, lastmod: '2026-12-01', personaTitle: 'The Actor Who Refuses to Be One Thing', contentGrade: 8.2, types: ['movieStar', 'celebrity', 'screen-icon'], field: 'screen' },
 		{ name: 'anya-taylor-joy', link: true, hasImage: true, lastmod: '2026-03-21', personaTitle: 'Cinema\'s Beautiful Exile', contentGrade: null, types: ['newMovieStar', 'rising-star'], field: 'screen' },
 		{ name: 'bella-hadid', link: true, hasImage: true, lastmod: '2026-04-30', personaTitle: 'Fashion\'s Erased Daughter', contentGrade: 9, types: ['lifestyleInfluencer', 'lifestyle-builder'], field: 'style' },
 		{ name: 'billie-eilish', link: true, hasImage: true, lastmod: '2026-04-20', personaTitle: 'Pop\'s Unfinished Self-Portrait', contentGrade: 9.1, types: ['musician', 'pop-star'], field: 'music' },

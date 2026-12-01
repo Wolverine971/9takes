@@ -7,12 +7,12 @@ description: >-
   pour his own life into. Why the Fleabag and Ripley star is a Type 4, not a 7
   or 3.
 author: DJ Wayne
-date: '2026-11-28'
+date: '2026-12-01'
 loc: 'https://9takes.com/personality-analysis/andrew-scott'
-lastmod: '2026-11-28'
+lastmod: '2026-12-01'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '4'
 type:
   - movieStar

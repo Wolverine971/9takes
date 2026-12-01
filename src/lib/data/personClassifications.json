@@ -394,6 +394,18 @@
 		"why": "Stand-up comedian and co-host of the Flagrant podcast.",
 		"source": "agent-draft"
 	},
+	"andrew-scott": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1976,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"andrew-tate": {
 		"home": ["self-help", "masculinity"],
 		"also": [{ "path": ["sports", "combat"], "evidence": "kickboxing career and titles" }],
