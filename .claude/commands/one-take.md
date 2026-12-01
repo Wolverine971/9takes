@@ -1,4 +1,7 @@
-<!-- .claude/commands/one-take.md -->
+---
+description: 'Produce a film-ready One Take on-camera Reel episode on one public figure: script, cold-start variant, caption, jury question, outreach email. Use for "One Take on <Person>".'
+argument-hint: '<Person name> [short]'
+---
 
 # One Take — 9takes on-camera Reel factory
 
@@ -31,14 +34,7 @@ Then wait.
 
 This command is **self-sufficient**. Every rule, beat, table, and gate is inlined below. You do not need to read another file to run it. Background specs, for edge cases only, are listed at the bottom.
 
-## Pre-Approved Operations
-
-- **Read / Glob / Grep**: anywhere in the project
-- **WebSearch / WebFetch**: required, this command cannot run without live research
-- **Bash**: `./scripts/db-query.sh` (read-only SQL), `pnpm regen:takes`, `ls`
-- **Write**: `docs/marketing/one-take/` only
-
-Do not publish anything, do not push blogs, do not post to social. This command produces files.
+**Scope:** writes only to `docs/marketing/one-take/` (created on first run); `./scripts/db-query.sh` is read-only. Do not publish anything, push blogs, or post to social. Live research (WebSearch/WebFetch) is required. <!-- context-ok: output folder -->
 
 ---
 

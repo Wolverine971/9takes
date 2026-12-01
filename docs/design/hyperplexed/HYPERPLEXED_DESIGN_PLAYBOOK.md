@@ -223,9 +223,13 @@ From the effect tutorials and his most mature (2026) bad-UI/UX videos.
 
 ## 3. Applying this to 9takes
 
-9takes's design system is **Streetlamp Symposium V5** (`docs/design-system.md`): sodium-amber light
-(`--lamp-*`), warm-stone surfaces (`--night-*`, `--stone-*`), editorial ink (`--ink-*`), data teal
-for dossier/stat moments, and Enneagram type colors as data only. The Hyperplexed rubric is highly
+9takes's visual identity is **Cold Light** (`docs/brand/cold-light.md`, locked 2026-11-05;
+tokens in `docs/design-system.md`): dark only, Night surfaces (`--bg`, `--surface`,
+`--surface-raised`, `--rule`), a text ramp (`--text`, `--text-muted`, `--text-faint`), indigo
+`--accent` for fills and glows (never text or focus), lavender `--highlight` for links, focus and
+italic voice lines, mint `--action` for the one give-your-take control in view, Anton / Playfair
+Display italic / Archivo type, and Enneagram type colors as data only. No amber, no warm light, no
+light mode. The Hyperplexed rubric is highly
 compatible with that posture: restrained palette, borders before shadows, dense-but-readable editorial
 surfaces, and one intentional signature moment when earned.
 
@@ -237,10 +241,11 @@ surfaces, and one intentional signature moment when earned.
 2. **Declutter via consolidation** — look for redundant nav/tabs, duplicate paths to the same view,
    always-visible filter sprawl, and visible nested scroll regions that could become a Filters button
    plus selected chips.
-3. **Hierarchy by type, not addition** — demote secondary metadata to `--ink-mid`/`--ink-dim`, smaller
-   size, mono labels, or subtext instead of adding containers, cards, dividers, or badges.
-4. **V5 token discipline** — use `--lamp-*`, `--stone-*`, `--night-*`, `--ink-*`, semantic tokens,
-   and type colors by role. No raw color-name Tailwind classes in `src/`; no off-scale radii.
+3. **Hierarchy by type, not addition** — demote secondary metadata to `--text-muted`/`--text-faint`, smaller
+   size, letter-spaced Archivo labels, or subtext instead of adding containers, cards, dividers, or badges.
+4. **Cold Light token discipline** — use `--bg`, `--surface*`, `--rule`, `--text*`, `--accent`,
+   `--highlight`, `--action`, semantic tokens, and type colors by role; no new uses of the retired
+   `--lamp-*`/`--stone-*`/`--night-*`/`--ink-*` aliases. No raw color-name Tailwind classes in `src/`; no off-scale radii.
 5. **Radius and shadow discipline** — `rounded-md` (10px) for buttons/inputs/chips, `rounded-xl`
    (16px) for cards/modals/banners, `rounded-full` only for true pills/avatars/dots/spinners.
    Static UI uses borders; shadows are for hover/floating UI.

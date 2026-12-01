@@ -7,7 +7,6 @@ skills:
   - research-brief-builder
 model: inherit
 color: yellow
-path: .claude/agents/seo-content-strategist.md
 ---
 
 You are a search-facing content strategist for 9takes.

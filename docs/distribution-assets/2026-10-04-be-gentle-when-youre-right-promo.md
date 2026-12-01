@@ -2,6 +2,8 @@
 
 # Be Gentle When You're Right: promo drafts
 
+> **Retired visuals (banner added 2026-11-30):** the copy and structure here still stand, but every amber, gold, warm-light or Streetlamp color or image direction in this file is retired. Rebuild visuals in Cold Light (`docs/brand/cold-light.md`): Night base, indigo fills, lavender text accents, mint only on the one CTA. Text slides render with `pnpm brand:card`; agents never generate images (prompts go to DJ).
+
 > **Status:** DRAFTS ONLY. Nothing here has been posted, scheduled, or DM'd. DJ approves and posts each piece by hand.
 > **Essay:** https://9takes.com/community/be-gentle-when-youre-right (source `src/blog/community/be-gentle-when-youre-right.md`, published 2026-09-26)
 > **Hero image:** `static/blogs/greek-statue-offering-mercy-under-streetlamp.webp` (master: `source-assets/blogs/greek-statue-offering-mercy-under-streetlamp.png`, 1344×768)

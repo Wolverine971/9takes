@@ -6,7 +6,7 @@ description: "Jensen Huang's Enneagram Type 6 explains the fear behind NVIDIA, t
 author: 'DJ Wayne'
 date: '2026-07-28'
 loc: 'https://9takes.com/personality-analysis/jensen-huang'
-lastmod: '2026-07-28'
+lastmod: '2026-11-30'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

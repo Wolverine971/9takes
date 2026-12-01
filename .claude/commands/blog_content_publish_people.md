@@ -1,4 +1,7 @@
-<!-- .claude/commands/blog_content_publish_people.md -->
+---
+description: 'Publish one ready people profile (personality-analysis) to the live site. Use for "publish <Person>" or "publish the next people draft"; no arg picks the top eligible draft.'
+argument-hint: '[Person-Slug | draft path]'
+---
 
 # Blog Content Publisher
 
@@ -18,15 +21,7 @@ The user can provide one of:
 
 `$ARGUMENTS`
 
-## Pre-Approved Operations
-
-The following operations are pre-approved and should be executed automatically without requesting user approval:
-
-- **Read operations**: All file reads in project directories
-- **Write operations**: Updating the selected draft's frontmatter publish state
-- **Bash node commands**: `node scripts/personBlogParser.js ... --publish`
-- **Bash pnpm commands**: `pnpm gen:all`, when invoked by the publish script
-- **Bash commands**: `grep`, `rg`, `ls`, `test`, `git diff`
+**Scope:** changes only the selected draft's publish state, through `node scripts/personBlogParser.js ... --publish`.
 
 ## Task Tracking
 

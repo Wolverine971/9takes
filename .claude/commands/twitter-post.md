@@ -1,3 +1,8 @@
+---
+description: 'Write one ready-to-post original tweet in one of the 7 audit-validated formats for @9takesdotcom. Use for "daily tweet" or "write today''s X post".'
+argument-hint: '[format number or topic]'
+---
+
 # Twitter Post — @9takesdotcom (daily original)
 
 Generate one ready-to-post original tweet for @9takesdotcom in one of the 7 audit-validated formats. Optimized for what actually wins in DJ's algorithmic feed (Psychology + Attachment + MBTI K-pop/anime), NOT for the dead `#enneagram` hashtag.
@@ -111,7 +116,7 @@ The format is the container. The hook is the content. Run the appropriate sub-fl
 - **Attack + Hug** in every post: uncomfortable specific truth, then mechanism/reframe.
 - **Specificity that feels like espionage.** "Type 4s romanticize their seasonal depression because at least it's _theirs_."
 - **Cut every filler word.** First line must stand alone.
-- **No corporate voice. No "great point!" No em-dashes everywhere.**
+- **No corporate voice. No "great point!"**
 - **Lowercase OK** when format suggests it (one-liners especially).
 
 ---

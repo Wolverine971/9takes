@@ -1,4 +1,7 @@
-<!-- .claude/commands/instagram-warmup.md -->
+---
+description: 'Daily Instagram warmup for @9takesdotcom: source the best posts to engage, update relationship memory, draft 0-3 reply suggestions. Use for "IG warmup".'
+argument-hint: '[--non-interactive]'
+---
 
 # Instagram Warmup - @9takesdotcom Sourcing + Reply Suggestions
 

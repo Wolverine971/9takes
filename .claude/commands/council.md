@@ -1,4 +1,7 @@
-<!-- .claude/commands/council.md -->
+---
+description: 'Ask DJ''s personal council (the .claude/people roster) for counsel on a situation, each voice answering in isolation. Use for "ask the council" or "what would my council say".'
+argument-hint: '[your question]'
+---
 
 # Council
 

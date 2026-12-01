@@ -1,4 +1,7 @@
-<!-- .claude/commands/weekly-growth-audit.md -->
+---
+description: 'Weekly cron (Mondays): launch growth-analyst for the weekly growth audit and append the growth log.'
+disable-model-invocation: true
+---
 
 # Weekly Growth Audit
 

@@ -1,4 +1,7 @@
-<!-- .claude/commands/blog_verify_people_v3.md -->
+---
+description: 'v3 people pipeline stage prompt (final verification). Read by scripts/run-blog-pipeline.mjs via a stage request file; not typed by hand.'
+disable-model-invocation: true
+---
 
 # Independently verify and evaluate the final candidate
 

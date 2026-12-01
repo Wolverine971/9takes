@@ -2,7 +2,7 @@
 <!--
   /styleguide — 9takes design system test bench
   Source of truth: docs/design-system.md (locked 2026-05-04)
-  Rollout plan:    docs/design/2026-05-04-rollout-plan.md (Phase 3)
+  Visual identity: docs/brand/cold-light.md
 
   Hard guardrails (do not relax):
   - Scoped styles only. Reads global tokens from src/scss/index.scss; never
@@ -474,9 +474,8 @@
 					<p class="sg-deprecated-body">
 						The former teal-primary, rose-secondary, purple-accent, gray-name, and generic component
 						aliases are retired. Their swatches are intentionally absent so this live styleguide
-						cannot be mistaken for an available token menu. Historical values remain in
-						<code>docs/design/2026-05-04-streetlamp-symposium-v5.md</code>; production code uses the
-						role-based tokens in the brand palette and semantic sections.
+						cannot be mistaken for an available token menu. Historical values live in git history;
+						production code uses the role-based tokens in the brand palette and semantic sections.
 					</p>
 				</div>
 			</section>
@@ -1156,7 +1155,7 @@
 			<footer class="sg-footer">
 				<p class="mono">
 					Source of truth: <code>docs/design-system.md</code> · Live spec:
-					<code>docs/design/2026-05-04-rollout-plan.md</code>
+					<code>docs/brand/cold-light.md</code>
 				</p>
 			</footer>
 		</div>

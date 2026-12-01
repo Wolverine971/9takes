@@ -36,7 +36,7 @@
 </script>
 
 <SEOHead
-	title="What Would You Do? One Situation, Answered Before You See Anyone Else’s | 9takes"
+	title="What Would You Do? A New Scenario Each Week | 9takes"
 	description="One real-life situation a week. Give your take before you can read anyone else’s, then send it to someone you know and see what they say."
 	canonical="https://9takes.com/what-would-you-do"
 	twitterCardType="summary_large_image"

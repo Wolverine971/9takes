@@ -1,4 +1,5 @@
 <!-- docs/ai-image-gen/moodboards/robert-greene-moodboard.md -->
+<!-- context-ok-file: historical. Made under the retired Streetlamp/amber identity; current visuals are Cold Light (docs/brand/cold-light.md). -->
 
 # Robert Greene — 9takes Moodboard
 

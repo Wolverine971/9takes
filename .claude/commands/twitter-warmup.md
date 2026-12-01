@@ -1,4 +1,6 @@
-<!-- .claude/commands/twitter-warmup.md -->
+---
+description: 'Daily X scan for @9takesdotcom: find engagement opportunities in psychology, attachment and MBTI-fandom Twitter and draft replies. Use for "twitter warmup".'
+---
 
 # Twitter Warmup - @9takesdotcom (DJocrates)
 
@@ -217,7 +219,6 @@ Without the attack, you're generic. Without the hug, you're cruel. Both or it do
 - "interesting" / "great point"
 - "just my thoughts" / "what do you think?"
 - "we at 9takes…" / "our platform…" / any corporate voice
-- em dashes everywhere (use sparingly — not in every sentence)
 - "great point!" or any generic agreement opener
 - "Doing a series on…" or any throat-clearing brand voice
 
@@ -570,7 +571,7 @@ Example of Attack + Hug (Level 0, about people-pleasing):
 
 ## Language kill list (automatic voice-fail)
 
-Never use: "tend to," "might," "some people," "often," "interesting," "great point," "just my thoughts," "what do you think?", "we at 9takes…," any corporate phrasing, em-dashes scattered everywhere.
+Never use: "tend to," "might," "some people," "often," "interesting," "great point," "just my thoughts," "what do you think?", "we at 9takes…," any corporate phrasing.
 
 Use instead: "dead-ass," "it's not X, it's Y," "you're not X, you're Y," "that's not X — that's Y," "according to psychology…" sparingly, lowercase when the author writes that way.
 

@@ -2,6 +2,8 @@
 
 # 9takes Mobile Audit — post-design-push
 
+> **Historical (banner added 2026-11-30):** written under the retired Streetlamp Symposium identity. Its amber / stone / ink token recipes and light-mode notes are not current guidance. Use `docs/brand/cold-light.md` and `docs/design-system.md`.
+
 > **Date:** 2026-06-11
 > **Scope:** Mobile (360–390px) pass over every user-facing surface, following the 2026-06-09→11 design push (`docs/design/2026-06-09-design-audit.md`). Code-level sweep of global chrome, home/marketing, Q&A, blog surfaces, auth/search/misc + a live browser pass at 390×844 and 360×740 (dark + light) with programmatic overflow checks on every page.
 > **Touch-target stance (ratified by DJ):** density first, Instagram-style. Targets are NOT flagged for being under 44px; only genuinely hard-to-hit cases (sub-32px crowded by neighbors, or tiny destructive actions) are reported.

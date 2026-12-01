@@ -1,4 +1,7 @@
-<!-- .claude/commands/distribute-instagram.md -->
+---
+description: 'Generate a Gen Z Instagram asset pack (carousel copy, caption, Stories, Reel hooks) for one people profile. Use for "Instagram pack for <Person>".'
+argument-hint: '<Person | blog URL | draft path>'
+---
 
 # Distribute Instagram - Gen Z Asset Generator (9takes Cheat Sheet Powered)
 
@@ -56,17 +59,11 @@ A curated tidbits file lives at:
 docs/instagram/post-ideas/2026-04-29_top-tier-people-tidbits.md
 ```
 
-It contains 8-12 pre-extracted, factually-checked, scroll-stopping tidbits per person for the top-tier blogs identified in the corpus assessments (`docs/blog-automation/2026-04-29-*`). If the target person has a section in that file, **use it as your primary source for the Tidbits Lead-In Carousel** (see Step 4) and as a hook reservoir for the analytical carousel — it saves a full blog re-read. Always supplement with blog text for context, but don't re-research what's already extracted.
+It contains 8-12 pre-extracted, factually-checked, scroll-stopping tidbits per person for the top-tier blogs identified in the 2026-04-29 corpus assessments. If the target person has a section in that file, **use it as your primary source for the Tidbits Lead-In Carousel** (see Step 4) and as a hook reservoir for the analytical carousel — it saves a full blog re-read. Always supplement with blog text for context, but don't re-research what's already extracted.
 
 If the person is NOT in the tidbits file, extract tidbits directly from the blog using the criteria in the tidbits file's header (concrete, falsifiable, surprising, self-contained, ~30 words max).
 
-## Pre-Approved Operations
-
-- **Read**: All files in the project
-- **WebSearch**: Research Instagram handles, fan accounts, recent hooks, and context
-- **Glob/Grep**: Resolve blog file and metadata
-- **Write**: Create files in `docs/distribution-assets/`
-- **Bash**: `ls` commands only
+**Writes only** to `docs/distribution-assets/`. Nothing is posted.
 
 ## Task Tracking
 

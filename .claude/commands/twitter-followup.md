@@ -1,4 +1,6 @@
-<!-- .claude/commands/twitter-followup.md -->
+---
+description: 'Walk through the next 5-10 follow/unfollow actions from docs/twitter/follow-tracker.md for the Psychology Twitter repositioning. Use for "twitter followup".'
+---
 
 # Twitter Followup — @9takesdotcom
 

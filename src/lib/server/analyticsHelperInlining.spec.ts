@@ -128,6 +128,17 @@ describe('per-row analytics helpers stay inlinable', () => {
 		expect(state.securityDefiner).toBe(false);
 	});
 
+	// Added after the 2026-09-03 sweep, so it has no "before the fix" state to replay.
+	// Page rankings call it once per visit row (20261130120000_exclude_likely_bot_visits...).
+	it('is_likely_bot_visit has no SET clause after all migrations', () => {
+		const state = resolveHelperState('is_likely_bot_visit');
+
+		expect(state.definedIn).not.toBeNull();
+		expect(state.hasSetClause).toBe(false);
+		expect(state.language).toBe('sql');
+		expect(state.securityDefiner).toBe(false);
+	});
+
 	it.each(INLINED_HELPERS)('%s: the walker sees the 2026-09-03 SET clause', (helper) => {
 		// Leaving the fix out must reproduce the regression, or the guard above is blind.
 		const state = resolveHelperState(helper, FIX_MIGRATION);

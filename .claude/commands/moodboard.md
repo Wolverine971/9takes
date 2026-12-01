@@ -1,4 +1,7 @@
-<!-- .claude/commands/moodboard.md -->
+---
+description: 'Art-direct image prompts before generating: a person''s POV moodboard and shot list, or Scene mode for a described scene. Use for "moodboard <Person>" or "workshop this image idea".'
+argument-hint: '<Person name | scene description>'
+---
 
 # Moodboard — 9takes Per-Person Art-Direction & POV Pipeline
 
@@ -24,6 +27,8 @@ So every moodboard answers, for each shot: _Whose eyes are we behind, and what a
 
 **$ARGUMENTS** — a person's name (`Robert Greene`, `Lady Gaga`), optionally with a focus keyword (`childhood`, `the wound`, `at work`).
 
+**Two modes.** A person's name runs the person pipeline below. A described **scene, feeling or fragment** instead (`a man on a rooftop at 3am who can't sleep`, `empty diner, one cup of coffee`) runs **Scene mode** (the end of this file; formerly the ideate command), which reuses the camera, light, style, prompt and enrichment frameworks here.
+
 If no argument is provided, respond:
 
 ```text
@@ -43,12 +48,7 @@ Then wait.
 
 This command is **self-sufficient** — every framework it needs (the directing process, the camera→emotion cheat sheet, the lighting and style menus, the per-type anchors, the brand rules, the prompt skeletons) is inlined below. The canonical evidence layer is `docs/ai-image-gen/iklipse-*.md`; the deck engine it feeds is `.claude/commands/carousel.md`. You do not need to read those to run this.
 
-## Pre-Approved Operations
-
-- **Read / Glob / Grep**: all project files (to mine source on the person)
-- **WebSearch**: only if the person's biography is thin in-repo and you need real moments
-- **Write**: `docs/ai-image-gen/moodboards/<person-slug>-moodboard.md`
-- **Bash**: `ls` / `mkdir -p` for the moodboards dir only
+**Writes only** `docs/ai-image-gen/moodboards/<person-slug>-moodboard.md` (Scene mode: `docs/ai-image-gen/scenes/<scene-slug>.md`). WebSearch only when in-repo material is thin.
 
 ## Task Tracking
 
@@ -360,6 +360,51 @@ Write `docs/ai-image-gen/moodboards/<person-slug>-moodboard.md` (template below)
 
 ---
 
+# Scene mode (concept-anchored; formerly the ideate command)
+
+Use when the input is a scene or idea, not a person. You workshop what the scene is actually **about** before directing it, and write `docs/ai-image-gen/scenes/<scene-slug>.md`. The spine is the same (Idea → Reference → Art Direction → Camera → Light → Prompt), and §4 camera, §5 light, §6 style, §9 prompt skeleton and tool guardrails, §10 variation/kill and §13 enrichment all apply. What changes:
+
+**Brand layer is adaptive (set it at Step 0).** Ask one line if it isn't obvious: _"Is this a 9takes asset (Cold Light + brand rules on), or a general creative image?"_ Brand ON = §8 in full (indigo/lavender accent in every frame, never amber or warm light, mint only on a CTA, Night base, real scenes with no statue overlay, an anonymous figure with no face if a real public person is implied, fixed chrome on deck panels, 1:1 or 4:5 top-weighted). Brand OFF = drop palette, chrome and anonymity; keep the idea, story test, real-over-rendered and the camera/light/tool discipline, and use the user's palette. The no-agent-image-generation rule applies in both modes.
+
+**The idea interrogation.** A scene is a setting; an idea is what the setting means ("a man on a rooftop at 3am" is a setting; "the specific loneliness of being the only person awake while the city sleeps" is an idea). Ask: what are you trying to say (one sentence)? What is the emotional truth (one word, then a sharper phrase: not "sad" but "the calm after you've already given up")? Whose moment is it (even a landscape implies a witness)? What one detail makes it true (the cold coffee, the phone face-down, the one lit window)? Pitch **2-3 sharper readings** of the scene and let the user pick or bend one.
+
+**The story test: Character + Conflict + Curiosity.** A pretty image with nothing happening fails. Before locking any concept, answer: who is the character, what is at stake, what question does the frame plant, what is left unanswered? If you can't, push the scene until you can. _Curiosity outperforms clarity._ In a series, the conflict can build and curiosity pulls the viewer frame to frame.
+
+**The emotional-truth lock.** Lock one feeling in one phrase before art direction; every downstream choice (light, angle, palette, the one detail) must serve it or be cut. A series locks an arc instead (numbness → a crack → release).
+
+**Single image or series (decide at Gate B).** A series fits when the idea has movement. Shapes:
+
+| Shape                      | What it is                                            | Best for                                           |
+| -------------------------- | ----------------------------------------------------- | -------------------------------------------------- |
+| Narrative sequence         | beats of one event (before → during → after)          | a moment that turns                                |
+| Emotional arc              | same subject, the feeling shifting frame to frame     | a state changing                                   |
+| Variations on a theme      | one concept, different settings or subjects, one mood | a feeling that shows up everywhere                 |
+| Nine reads (9takes-native) | one situation, nine type reactions, identical frame   | the product mechanic as images (feeds `/carousel`) |
+| Wordless gallery           | single-emotion scenes, "which felt most real?"        | resonance plus a pick-one payoff                   |
+
+A series needs a shared signature (the constant) and a per-frame variable. Varied series: every pair differs on at least two of {POV/framing, angle, distance, lens, light, setting}. Identical-frame shapes (nine reads, wordless gallery) change only the subject's feeling.
+
+**POV is optional here.** Use a §2 lens when the scene implies a vantage; otherwise a **straight scene** (a directed third-person frame) is the default.
+
+**Reference feel.** Name the mood target in words (a film look, a photographer's mood, a palette) and run the test: _"Would I save this image?"_ If not, push it.
+
+**Prompt skeleton differences.** Same labeled ChatGPT brief as §9, but the Subject line names whoever is in the scene (no forced anonymity unless brand ON with a real person), Color & finish uses the locked palette, and Format is whatever ratio the user wants, spelled out in words. Midjourney only on request (keyword string ending `--ar W:H`).
+
+**Gates (workshop, not a march; iterate inside a gate until the user says it's right):**
+
+0. Read the scene back in your own words and set the brand mode. Don't invent facts about real events; WebSearch only for concrete detail on a real place or era.
+1. **Gate A, sharpen the idea:** 2-3 readings, plus for the lead reading the emotional truth and story-test answers. Ask which idea we're chasing.
+2. **Gate B, lock concept + single vs series:** restate concept and emotional truth in two lines; for a series name shape, per-frame variable, shared signature and count (default 3-6). Confirm.
+3. **Gate C, lock the vision:** reference feel, mood, world/palette, time, styling/props, light, style/finish (per frame for a series). Confirm.
+4. **Gate D, direct camera/POV per frame:** `Frame N — [name] · POV/framing · angle + distance + lens-mm · accentuates: [feeling]`. Confirm.
+5. Per frame: why this frame (1-3 sentences), optional overlay caption (added after generation, grounded in something real), the prompt in a fenced code block, a variation axis and a kill rule. Mark the peak frame.
+6. Enrichment pass (§13) over every prompt; re-check the two-axis difference.
+7. Write the scene doc and report.
+
+**Scene doc template** (`docs/ai-image-gen/scenes/<scene-slug>.md`): title line `# <Scene title> — 9takes Ideation`; a header block (Brand ON/OFF · single image or series of N (shape) · target tool · `Status: VISION LOCKED <date>`); then sections **The idea**, **Emotional truth**, **Story test** (character / conflict / curiosity), **Reference feel**, **Vision** (single frame, or shared signature + per-frame palette table), **Frame list** (table: # · frame · POV/framing · camera · accentuates · peak?), **Frames** (per frame: why, caption, fenced prompt, vary, kill rule), and **Hand-off** (generate the peak or Frame 1 first, approve it, upload it as the style reference for the rest; a 9takes series can feed `/carousel`). Report: file path, idea, emotion, output shape and brand mode, next step.
+
+---
+
 # Output Template
 
 ````markdown
@@ -465,4 +510,5 @@ Self-sufficient by design. Distilled from:
 - `docs/ai-image-gen/iklipse-better-ai-results.md` — "lock the mood, lighting, camera" / the reference test.
 - `.claude/commands/carousel.md` — the deck engine this feeds (Story mode is the person-deck consumer).
 - `docs/product/the-mirror-moment.md` — the canonical mirror-shot / final-slide mechanic (§15).
+- `docs/ai-image-gen/iklipse-3-step-story-formula.md` and `iklipse-ai-and-emotions.md` — the story test and wordless-gallery shape used in Scene mode.
 - `midjourney-prompt` skill — legacy Greek-statue + other photo templates (fallback only).

@@ -1,18 +1,11 @@
-<!-- .claude/commands/write_amazing_blog.md -->
+---
+description: Write or update a 9takes blog post for Community, Enneagram Corner or How-to Guides (not people profiles). Use for "write a blog about", "new guide", "update this post". Includes the thesis lock.
+argument-hint: '<topic or existing blog path>'
+---
 
 # Write Amazing Blog
 
-You are tasked with creating and managing high-quality blog content for the 9takes platform across its MDsvex blog categories: **Community**, **Enneagram Corner**, and **How-to Guides**. This command covers research, writing, technical implementation, and publishing.
-
-## Pre-Approved Operations
-
-The following operations are pre-approved and should be executed automatically without requesting user approval:
-
-- **WebSearch**: All web searches for research
-- **Read operations**: All file reads in project directories
-- **Write operations**: Creating/editing files in `src/blog/` subdirectories
-- **Bash commands**: `node scripts/index-blogs-to-supabase.js`, grep, env, echo
-- **Glob/Grep**: All codebase searches for existing content and link targets
+You are tasked with creating and managing high-quality blog content for the 9takes platform across its MDsvex blog categories: **Community**, **Enneagram Corner**, and **How-to Guides**. This command covers the thesis lock, research, writing, technical implementation, and publishing.
 
 ## Task Tracking
 
@@ -41,116 +34,26 @@ This command covers three blog categories. Each is an MDsvex markdown file rende
 | **Enneagram Corner** | `/enneagram-corner/[slug]` | `src/blog/enneagram/` | `situational`, `overview`, `communication`, `relationship`, `growth` |
 | **How-to Guides**    | `/how-to-guides/[slug]`    | `src/blog/guides/`    | `communication`, `relationship`, `growth`, `strategy`                |
 
-**NOT covered by this command:** `/personality-analysis` celebrity blogs (use the `blog_content_creator_people` command instead).
+**NOT covered by this command:** `/personality-analysis` people profiles. Those run through `scripts/run-blog-pipeline.sh <Person>` (v3 pipeline).
 
 ---
 
-## Brand Voice Rules (CRITICAL)
+## House style (essentials)
 
-Every blog must embody the 9takes voice. These are the non-negotiable attributes:
+**Load the `9takes-editorial-standards` skill before drafting.** It owns the full AI-tell list, banned words, the three substance tests, formatting and repetition rules. If the skill is unavailable (a headless run), these essentials still apply:
 
-### Voice Attributes
+- **Hard rules:** zero em-dashes in blog prose. Never modify `lastmod` on an existing post (DJ manages it; a brand-new post sets it once). Never fabricate data, studies or quotes.
+- **Voice:** tactically direct, socially savvy, respectfully provocative, pattern-recognition focused, results-driven. Rhythm: **Hook → Insight → Action step** in every section. Key verbs: decode, navigate, map, read, unlock, resolve.
+- **Confidence:** state patterns with authority and show the evidence; hedge ("likely," "suggests") only where a case is genuinely ambiguous. DO: "Type 3s rewrite their identity to match what the room rewards. They aren't lying. It's survival software running in the background." DON'T: "Type 3s may potentially tend to adjust their self-presentation, which could suggest..."
+- **Problem first:** people search for problems, not personality descriptions (mental health content: 177 clicks, 6.7% CTR; toxic traits: 63 clicks, 4.8% CTR; individual type posts: 0-5 clicks each). Lead with the problem; the Enneagram is the lens that solves it.
+- **Prescriptive, not descriptive:** tell readers exactly what to do. Bad: "Communication is important in relationships." Good: "Tonight, after your partner finishes talking, count to five before responding. Type 6s will find this excruciating. Do it anyway."
+- **Citable or cut:** every statistic names a real source ("Research from [institution] found..."). Never claim to have "tested," "tracked" or "analyzed thousands" unless you did.
+- **Prose:** paragraphs of 3 sentences max, short sentences after long ones, bold key phrases, direct "you," parenthetical asides for personality, varied rhythm. Read a paragraph aloud: textbook = rewrite.
+- **Once only:** each quote, concept and anecdote appears once, in its strongest spot. The QuickAnswer is a teaser, not a summary.
 
-| Trait                           | Description                               | Example                                                                        |
-| ------------------------------- | ----------------------------------------- | ------------------------------------------------------------------------------ |
-| **Tactically Direct**           | No fluff; actionable info that works      | "Type 6s signal loyalty through questions — answer them, don't get defensive." |
-| **Socially Savvy**              | Connect insight to real-world social wins | "Read the room: Type 8s respect directness, Type 9s need gentle approach."     |
-| **Respectfully Provocative**    | Challenge comfort zones without shaming   | "If your social circle always agrees with you, you're missing crucial intel."  |
-| **Pattern-Recognition Focused** | Show the emotional logic behind behavior  | "She's not 'being difficult' — Type 1s need things done right the first time." |
-| **Results-Driven**              | Focus on practical outcomes               | "Try this approach tonight and watch the dynamic shift."                       |
+### Enneagram integration: illuminate, don't lecture
 
-### Writing Rhythm
-
-**Hook → Insight → Action step.** Every section follows this pattern.
-
-**Key verbs:** Decode, navigate, map, read, unlock, resolve.
-
-### The Confidence Calibration
-
-Write with authority about the Enneagram system. The body of the blog should state patterns confidently and show the evidence. Reserve hedging language ("likely," "suggests," "appears to be") for genuinely ambiguous cases — not as a default tone.
-
-**DO:** "Type 3s rewrite their identity to match what the room rewards. It's not deception — it's survival software running in the background."
-
-**DON'T:** "Type 3s may potentially tend to adjust their self-presentation, which could suggest a pattern of..."
-
-### Content Strategy Context
-
-**People search for PROBLEMS, not personality descriptions.**
-
-- Mental health content: **177 clicks, 6.7% CTR** (top performer)
-- Toxic traits content: **63 clicks, 4.8% CTR**
-- Individual type posts: **0-5 clicks each** (despite quality)
-
-Lead with the problem. Introduce the Enneagram as the lens that solves it.
-
----
-
-## Enneagram Integration Approach
-
-### The Core Principle: Illuminate, Don't Lecture
-
-The Enneagram should feel like a quiet lens shaping the analysis, not a label stamped on every paragraph. The blog should work as a compelling piece even for readers who don't care about the Enneagram.
-
-### The Distribution Rule
-
-Explicit Enneagram framing (naming types, referencing theory, "Type X typically...") should appear in **at most half** the sections. The remaining sections should deliver value through story, research, and insight — letting readers connect the dots.
-
-### Show, Don't Label
-
-Instead of "This is classic Type 8 behavior," prefer:
-
-- Describing the behavior vividly and letting it resonate
-- Using Enneagram insight implicitly through your analytical lens
-- Saving explicit type references for moments where it genuinely deepens understanding
-
-**Phrases to avoid (or use very sparingly):**
-
-- "This is classic/textbook Type X"
-- "Type Xs characteristically..."
-- "consistent with Type X patterns"
-
-**Instead, let the behavior carry the weight:**
-
-- "She set the terms. She always sets the terms. And if you get too close without permission, you'll know."
-- "The anger didn't paralyze her. It became a song. Every time."
-
----
-
-## Writing Quality Standards
-
-### Be Prescriptive, Not Descriptive
-
-Tell them exactly what to do. Every section should move readers closer to behavior change.
-
-**Bad:** "Communication is important in relationships."
-**Good:** "Tonight, try the 5-Second Rule: after your partner finishes talking, count to five before responding. Type 6s will find this excruciating. Do it anyway."
-
-### Data Integrity Rules
-
-- **Never fabricate data.** Only claim to have "tested" or "tracked" things you actually did
-- **Every statistic must be citable.** "Research from [institution] found..." with real sources
-- **Build credibility through:** cited research, Enneagram framework expertise, and honest observation — not invented studies
-
-### Prose That Hits
-
-- **Short sentences after long ones for impact.** Build momentum, then punch.
-- **Short paragraphs.** Maximum 3 sentences per paragraph.
-- **Bold key phrases.** Make it scannable.
-- **Use "you" and "your."** Direct address throughout.
-- **Parenthetical asides for personality.** (Revolutionary, right?)
-- **Vary the rhythm.** Long narrative passage → short punchy line → medium analytical paragraph → one-liner.
-
-**The test:** Read a paragraph out loud. If it sounds like a textbook, rewrite it. If it sounds like a story being told by someone who finds this genuinely fascinating, keep it.
-
-### Repetition Prevention
-
-Every major quote, concept, or anecdote should appear **ONCE** in its strongest context. Blogs have multiple structural layers (intro, QuickAnswer, main sections, conclusion) and it's easy for the same material to appear in 2-3 of them. This destroys reader engagement.
-
-**Rules:**
-
-1. **Quotes**: Use each direct quote exactly once
-2. **Key concepts**: Each belongs to ONE section — a brief forward-reference is fine, full repetition is not
-3. **QuickAnswer component**: Should be a teaser, not a comprehensive summary. Create curiosity to keep reading
+The piece should work for a reader who doesn't care about the Enneagram. Explicit type framing ("Type X typically...") appears in **at most half** the sections; the rest deliver value through story, research and insight. Avoid "This is classic/textbook Type X," "Type Xs characteristically...," "consistent with Type X patterns." Let the behavior carry it: "She set the terms. She always sets the terms. And if you get too close without permission, you'll know."
 
 ---
 
@@ -474,6 +377,18 @@ Then wait for user input.
 
 ## Workflow: New Blog Creation
 
+### Step 0: Lock the take (formerly the blueprint command)
+
+Before research turns into prose, lock the vision with the user, one gate at a time. For a small post this can be one exchange; for a flagship piece, save it to `docs/blog-blueprints/<slug>-blueprint.md`.
+
+1. **Thesis.** One driving thesis that resolves a public contradiction, in one phrase that would surprise a casual reader. Find it in the gap between the public surface (what everyone believes) and the private contradiction (the fact or quote that cuts against it). For a type: the misread ("Type 9s look like the easiest people to be around and are quietly the hardest to actually know"). For a situation: the reframe where nine reactions reveal nine fears, not nine moods. Pitch 2-3 ranked candidates and kill weak ones with the **swap test** (swap the subject; if it still holds, it's generic) and the **surprise test** (would a casual reader say "huh"?). Remove every Enneagram reference: if the thesis lands identically, the type isn't doing real work.
+2. **Facets.** 4-6 angles the piece traverses (public/private gap, defining wound, origin, signature behavior, contradiction, present-tense anchor), each with a real, citable anchor. Kill any facet with no anchor; it becomes speculation.
+3. **POV.** Pick one lens and say why: the analyst (3rd person, the default), inside-the-type (1st person, most differentiated for type pieces), the diagnostic (2nd person, "you do this, here's the fear under it", strongest hooks for guides), the nine-voice chorus (one situation, nine reactions), or the witness (an observer; one revealing scene as the spine).
+4. **Spine.** Each section gets a sentence-case working heading that previews value, what it must prove (and which facet), its evidence anchor, and a signature-detail candidate (a small specific moment, not the headline fact). Place the extractable answer early, call the thesis back at structural moments, vary intensity, and cut any section that adds coverage instead of sharpening the contradiction.
+5. **Discoverability, locked up front.** 2-3 search-intent title options, `description` of 120-155 characters, where the liftable one-block answer sits (early), and 3-5 real search questions for an FAQ section. Discoverability lives in frontmatter and structure, so lock it before writing.
+
+Mark any anchor you could not verify `⚠ needs sourcing`; confirm or cut it before publishing. If you can't find enough real anchors, say so and stop.
+
 ### Step 1: Research
 
 Use WebSearch to gather comprehensive information.
@@ -499,7 +414,7 @@ Use WebSearch to gather comprehensive information.
 
 Based on research, choose and present the content architecture:
 
-1. Select the best structure (A, B, or C from Part 1) or propose a hybrid
+1. Select the best structure (A, B, or C from Part 1) or propose a hybrid that carries the Step 0 spine
 2. Develop 2-3 hook options for the opening
 3. Plan the section outline with proposed H2/H3 headings
 4. Identify where Enneagram type analysis will appear
@@ -521,12 +436,12 @@ Follow the writing rules, brand voice, and quality standards from Part 1.
 - Cited research or expert sources
 - Conversational yet authoritative tone
 
-**The ending must include:**
+**The ending must include** (no recap of the intro; end on something new):
 
-1. Summary of transformation — what changes when they apply this
+1. What changes when they apply this
 2. The meta-lesson — the bigger insight beyond the tactics
 3. Immediate actions — 3-4 things to do today
-4. Connection to bigger journey — link to related content or next steps
+4. A link to related content or next steps
 
 ### Step 4: Furniture Pass (POLISH)
 
@@ -659,7 +574,7 @@ Choose an option:
    - **Enhance**: Strengthens with additional examples
    - **Leave unchanged**: Already strong
 4. **Update the file** — historical content stays, new material integrates
-5. **NEVER modify `lastmod`** — DJ manages that field manually (editorial-standards hard rule)
+5. Never modify `lastmod`.
 6. **Run Furniture Pass** (Step 4 from New Blog workflow) — check if existing content could benefit from new components (TypeQuotes, InsightBox, etc.) that may not have existed when the blog was first written
 7. **Run Self-Review** (Step 5 from New Blog workflow)
 8. **Update internal links** per Part 1 rules
@@ -695,22 +610,14 @@ Before finalizing any blog (new or updated):
 
 ### Voice & Engagement
 
-- [ ] Paragraphs are 3 sentences max
-- [ ] Key phrases are bolded for scannability
-- [ ] Uses direct "you" address throughout
-- [ ] Includes personality/humor (parenthetical asides, punchy one-liners)
-- [ ] Creates curiosity gaps between sections
-- [ ] Analysis is confident — not undermined by excessive hedging
+- [ ] Passes the house-style essentials above (and the editorial skill's AI-tell list if loaded): zero em-dashes, 3-sentence paragraphs, confident, no repeated concept, quote or anecdote
+- [ ] Includes personality (parenthetical asides, punchy one-liners) and curiosity gaps between sections
 - [ ] Reads like a compelling article, not a textbook
-- [ ] No concept, quote, or anecdote is repeated across sections
 
 ### Enneagram Integration
 
-- [ ] Explicit type framing in at most half the sections
-- [ ] Remaining sections work as compelling content without type labels
+- [ ] Explicit type framing in at most half the sections; the rest work without type labels
 - [ ] Type descriptions are vivid and recognizable, not generic
-- [ ] Reader who doesn't care about the Enneagram would still find this valuable
-- [ ] Enneagram illuminates behavior — it's not the point, it's the lens
 
 ### Furniture & Visual Elements
 
@@ -754,6 +661,7 @@ Before finalizing any blog (new or updated):
 ## File References
 
 - **Blog furniture guide**: `/docs/content-generation/blog-furniture-guide.md` — Full reference for all visual components and structural patterns
+- Editorial rules: `9takes-editorial-standards` skill
 - Brand voice guide: `/docs/brand/brand-style-guide-v2.md`
 - Content creation workflow: `/docs/writing-system/01-content-creation-workflow.md`
 - Blog optimization framework: `/docs/writing-system/02-blog-optimization-framework.md`

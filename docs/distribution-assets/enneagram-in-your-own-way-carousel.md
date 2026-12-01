@@ -2,6 +2,8 @@
 
 # How Each Enneagram Type Gets in Their Own Way — 9takes Carousel
 
+> **Retired visuals (banner added 2026-11-30):** the copy and structure here still stand, but every amber, gold, warm-light or Streetlamp color or image direction in this file is retired. Rebuild visuals in Cold Light (`docs/brand/cold-light.md`): Night base, indigo fills, lavender text accents, mint only on the one CTA. Text slides render with `pnpm brand:card`; agents never generate images (prompts go to DJ).
+
 > Mode: Gallery (diagnostic variant) | Format: Custom self-sabotage gallery, 12 slides | Theme tag: The Nine
 > Source: situation read nine ways ("how each type self-sabotages") | Anchors Enneagram Type: all 9
 > Formula shape: none on the type slides — the peak is the kintsugi reframe

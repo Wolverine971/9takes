@@ -2,7 +2,7 @@
 
 # 9takes Carousel Spec — the canonical engine
 
-**This is the single source of truth** for 9takes Instagram teaching carousels. It is the compiled intersection of 14 analyzed @iklipse\_ decks (the `iklipse-*.md` files + `iklipse-*/source-analysis.md` subfolders in this folder), re-skinned into a reusable 9takes system.
+**This is the reference engine** for 9takes Instagram teaching carousels. `.claude/commands/carousel.md` inlines the live rules and wins if the two disagree. Colors and imagery follow [`docs/brand/cold-light.md`](../brand/cold-light.md); words follow [`docs/brand/messaging-hierarchy.md`](../brand/messaging-hierarchy.md). It is the compiled intersection of 14 analyzed @iklipse\_ decks (the `iklipse-*.md` files + `iklipse-*/source-analysis.md` subfolders in this folder), re-skinned into a reusable 9takes system.
 
 Commands that build carousels (e.g. `/carousel`) should **inline the relevant sections of this file verbatim** — agents don't reliably read out-linked docs. The per-post `source-analysis.md` files remain the evidence layer; this file is the codified engine. Supersedes the former `CAROUSEL-PLAYBOOK.md` and `_TEMPLATE-9takes-carousel-system.md`.
 
@@ -141,11 +141,11 @@ The part that makes 9 images read as one object.
 - **On-theme imagery proves the point:** every photo is itself an instance of the rule (a 9takes "emotion" slide shows a real, unguarded face).
 - **1:1 square, text top-weighted** so it survives the feed crop.
 
-### Brand swap (hard rules)
+### Brand swap (hard rules, Cold Light)
 
-- **Accent is amber (Streetlamp V5), dark text on amber fills.** **Never red / teal / rose for primary** (teal only as a `data-*` accent). iklipse runs cool/blue/black — we go warm on purpose so it never reads as a clone.
-- **The `X = Emotion` overlay becomes an amber pill `Type N = [Emotion]`.**
-- **Example imagery is the 9takes Greek-statue-with-emotion motif** (use the `midjourney-prompt` skill, tuned for exactly this) instead of stock photography. For the "raw read > generated read" decks, use deliberately candid, unpolished, real emotion — the medium proving the message.
+- **Colors are Cold Light** ([`docs/brand/cold-light.md`](../brand/cold-light.md)): Night `#01010D` base, indigo `#6331FB` fills and badges with `#F4F2FF` text, lavender `#CFC2FF` for italic lines, mint `#88F9C0` with dark `#01010D` text only on the one CTA. **Never amber, orange or warm light; never red / teal / rose for primary.** iklipse also runs cool/blue, so the 9takes tells are the tinted statues, the Anton + Playfair Display italic pairing and the nine-mask mark.
+- **The `X = Emotion` overlay becomes an indigo pill `Type N = [Emotion]`.**
+- **Example imagery is the Cold Light statue**: dry, matte, weathered grey Greek marble, blank carved eyes, one light from the upper left, black background, restrained expression, no text. The indigo tint ramp is applied afterward with `sharp`. Agents write the prompt (the `midjourney-prompt` skill); **DJ runs it himself in ChatGPT. Agents never generate images.**
 
 ---
 
@@ -171,13 +171,13 @@ The part that makes 9 images read as one object.
 | --- | ----------------------------- | ------------------------------------------------ | -------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
 | 1   | Photo (conflicted face)       | **This is WHY YOU KEEP MISREADING PEOPLE.**      | _Swipe →_                                                                                                                                                                                                                                          |
 | 2   | Photo (looking away)          | **Everyone can feel when they've been misread.** | _They just can't say why. →_                                                                                                                                                                                                                       |
-| 3   | Diagram (4 amber rings)       | **4 things that make a take shallow.**           | **One lens** — you only see it your way. · **Snap reaction** — you answer before you understand. · **Fix-it mode** — you solve instead of feel. · **Surface words** — you hear what's said, not what's meant. → _Most takes fail in one of these._ |
+| 3   | Diagram (4 indigo rings)      | **4 things that make a take shallow.**           | **One lens** — you only see it your way. · **Snap reaction** — you answer before you understand. · **Fix-it mode** — you solve instead of feel. · **Surface words** — you hear what's said, not what's meant. → _Most takes fail in one of these._ |
 | 4   | Photo (unguarded laugh)       | **Real takes make people feel seen.**            | _Shallow takes feel generic, not personal._                                                                                                                                                                                                        |
-| 5   | Diagram (amber pyramid)       | **The depth formula.**                           | top→base: **Emotion** (the feeling under the take) · **The Nine Lenses** (one situation, nine ways to see it) · **Give-First** (share before you see). _These three separate a reaction from a read._                                              |
+| 5   | Diagram (indigo pyramid)      | **The depth formula.**                           | top→base: **Emotion** (the feeling under the take) · **The Nine Lenses** (one question, nine perspectives) · **Give-First** (share before you see). _These three separate a reaction from a read._                                                 |
 | 6   | Photo (single raw expression) | **Emotion**                                      | _If you miss the feeling, you miss the person._                                                                                                                                                                                                    |
-| 7   | Photo (many faces)            | **The Nine Lenses**                              | _One situation. Nine ways to see it. You're using one._                                                                                                                                                                                            |
+| 7   | Photo (many faces)            | **The Nine Lenses**                              | _One question. Nine perspectives. You're using one._                                                                                                                                                                                               |
 | 8   | Photo (hands, exchange)       | **Give-First**                                   | _You don't get to see their take until you've shared yours._                                                                                                                                                                                       |
-| 9   | CTA (amber gradient)          | **Now you know how to actually read people.**    | **Comment your type** — and tell us which of the four you're guilty of.                                                                                                                                                                            |
+| 9   | CTA (Night + one mint button) | **Now you know how to actually read people.**    | **Comment your type** — and tell us which of the four you're guilty of.                                                                                                                                                                            |
 
 ---
 
@@ -196,9 +196,9 @@ The part that makes 9 images read as one object.
 
 ## 11. Production paths
 
-- **Canva (repeatable suite):** the pure type+shape slides (hook, diagram, formula, CTA) build once as a reusable brand template. Photo slides reuse a consistent candid-emotion image set + headline/subhead overlay. (Canva MCP, or `/admin/asset-generators`.)
-- **Midjourney (photo slides):** use the `midjourney-prompt` skill (tuned to the 9takes Greek-statue look). Brief for _real texture, real feeling_ — the anti-"plastic skin," itself on-message.
-- **Gemini / Nano Banana Pro (text-bearing slides):** the `gemini-imagegen` skill handles text-in-image cleanly — the amber `Type N = Emotion` badges and the formula peak slide.
+- **Text-bearing slides (hook, diagram text, formula, badges, CTA): `pnpm brand:card`.** It renders Cold Light cards from code over the existing statue library (same renderer as the site's link previews, `src/lib/server/brandCards/renderBrandCard.ts`; presets in `src/lib/brand/brandCardPresets.ts`). Example: `pnpm brand:card -- --template slide --format ig-post --index "03 / 07" --headline "..." --body "..." --out s3.png`. Run `pnpm brand:card -- --list` for presets (`ig-slide`, `ig-formula`, `ig-question`, `ig-person`), templates and formats. Shapes the templates can't draw (rings, pyramids) go to Canva as type and shapes over a Night background. **Never route text slides to `gemini-imagegen` or any image model.**
+- **Photo slides:** the `midjourney-prompt` skill writes a Cold Light statue prompt (neutral grey stone, no text in the image). Brief for _real texture, real feeling_. **DJ runs the prompt himself in ChatGPT on his subscription; agents never generate images.** Headlines are overlaid afterward.
+- **Assembly:** Canva (MCP, no AI generate) or `/admin/asset-generators`.
 
 ---
 

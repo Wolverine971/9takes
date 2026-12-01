@@ -308,6 +308,32 @@
 			"mustMention": ["workplace", "investigat"]
 		}
 	],
+	"caroline-ellison": [
+		{
+			"id": "2022-guilty-plea-fraud",
+			"label": "December 2022 guilty plea to seven fraud and conspiracy counts over FTX customer funds; 24-month sentence",
+			"status": "open",
+			"mustMention": ["pleaded guilty", "customer (money|funds)", "24 months"]
+		},
+		{
+			"id": "2021-alleged-chinese-officials-bribe",
+			"label": "Alleged 2021 bribe to Chinese officials to unfreeze Alameda accounts (her testimony; Bankman-Fried pleaded not guilty, count never tried)",
+			"status": "open",
+			"mustMention": ["bribe", "pleaded not guilty", "never tried"]
+		},
+		{
+			"id": "tumblr-harem-hbd-posts",
+			"label": "Archived worldoptimization Tumblr posts: 'imperial Chinese harem' polyamory and HBD (race science)",
+			"status": "open",
+			"mustMention": ["imperial Chinese harem", "HBD"]
+		},
+		{
+			"id": "2026-manifund-hiring-pseudonym",
+			"label": "September 2026 Manifund hiring after a work trial under the pseudonym 'Carol'",
+			"status": "open",
+			"mustMention": ["Manifund", "Carol"]
+		}
+	],
 	"jensen-huang": [
 		{
 			"id": "2026-infidelity-resignation",

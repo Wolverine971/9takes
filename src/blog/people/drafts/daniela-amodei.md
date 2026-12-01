@@ -196,9 +196,9 @@ In a [March 2022 podcast](https://futureoflife.org/podcast/daniela-and-dario-amo
 
 That is some of the strongest Type 2 evidence in her own words. It also ends on impact rather than on him.
 
-She worked for NGOs in Washington, for a public-health organization in East Africa, on a congressional campaign and on Capitol Hill. A friend at an old job, she said, used to call her "the classic do-gooder." Capitol Hill didn't last: "It just was slow and bureaucratic," she said at Stanford in 2024.
+She worked for NGOs in Washington, for a public-health organization in East Africa, on a congressional campaign and on Capitol Hill. A friend at an old job, she said, used to call her "the classic do-gooder." Capitol Hill didn't last: "It just was slow and bureaucratic," she said at Stanford in 2024, and in the same breath, "I missed the campaign days of getting to build something together with a small group of, you know, motivated people."
 
-For a supposed rule-lover, that's worth noticing. She left the institution most devoted to procedure because the procedure got in the way of the work.
+The first reason is worth noticing in a supposed rule-lover: she left the institution most devoted to procedure because the procedure got in the way of the work. The second is about the people she worked beside, and it belongs to the Two case as much as to the One.
 
 She joined Stripe in May 2013, when it had about 40 people. Greg Brockman, one of its earliest employees, "was my boss at Stripe for a while," she said in the co-founder video, and when he was starting OpenAI she pitched him her brother: "The smartest person that I know is Dario." Dario joined by mid-2016, the Wall Street Journal reported. She left Stripe in July 2018 because payments didn't fully meet her aim of "wanting to like, positively impact the world," and Brockman, by then a friend, recruited her to OpenAI.
 
@@ -226,7 +226,7 @@ If the accounts are right, she answered by putting the facts in the room, though
 
 **The peer review.** By March 2020, the Journal reports, [Altman](/personality-analysis/sam-altman) had his executives write peer reviews of one another. Brockman's feedback accused her, in the Journal's paraphrase, of "abusing her power to create bureaucratic processes to get her way." Altman called it "tough but fair." She "delivered a long response, rebutting him point by point," and Brockman "at one point offered to withdraw" his feedback. The Atlantic adds that she clashed with [Mira Murati](/personality-analysis/mira-murati), then a vice president, over who made safety decisions.
 
-In December 2020, Dario told OpenAI's staff that he and six other leaders, Daniela among them, were leaving to start what became Anthropic, The Atlantic reports. She led their side of the exit talks, which ended in a mutual non-disparagement agreement. "We were running towards something versus running away from something," she told Stanford GSB.
+In December 2020, Dario told OpenAI's staff that he and six other leaders, Daniela among them, were leaving to start what became Anthropic, The Atlantic reports. She led their side of the exit talks, which ended in a mutual non-disparagement agreement. "I think we're running towards something, versus running away from something," she told Stanford GSB.
 
 ## The rules apply to her too
 
@@ -260,7 +260,7 @@ Protecting users is a reason a Two reading can claim as care. With Isaacson she 
 
 **The Pentagon.** In February 2026, according to Anthropic, the Pentagon demanded "any lawful use" of its models, which meant dropping Anthropic's two exceptions: mass domestic surveillance and fully autonomous weapons. Anthropic refused. "We cannot in good conscience accede to their request," Dario wrote in a [statement on February 26](https://www.anthropic.com/news/statement-department-of-war).
 
-It cost them. The President directed federal agencies to stop using Anthropic's technology and the Pentagon moved to designate it a supply-chain risk, the S-1 says. Altman announced that the military would use OpenAI's models, [the New Yorker reports](https://www.newyorker.com/magazine/2026/04/13/sam-altman-may-control-our-future-can-he-be-trusted). Anthropic largely won in district court on August 27, 2026, lost before a split appeals panel on September 25, and was seeking rehearing as of the October filing.
+It cost them. The President directed federal agencies to stop using Anthropic's technology and the Pentagon moved to designate it a supply-chain risk, the S-1 says. Altman announced that the military would use OpenAI's models, [the New Yorker reports](https://www.newyorker.com/magazine/2026/04/13/sam-altman-may-control-our-future-can-he-be-trusted). Anthropic largely won in district court on August 27, 2026. In a separate challenge to a second designation, a split D.C. Circuit panel ruled against it on September 25, and it was seeking rehearing as of the October filing.
 
 Asked by Oprah whether they had been scared, [Daniela said](https://www.youtube.com/watch?v=w5dJqHilu5s&t=1838s) it was "a hard time," adding, "I don't think we want to sugarcoat that. It was a stressful time at the company." The end of the company? "I think it crossed our minds." But "the thing that we all had in common was we just felt like this was the right thing to do."
 
@@ -308,7 +308,7 @@ The lean toward One rests on what her checks are for. Hers, in her telling, aim 
 
 She is easy on herself in public. Anthropic ran payroll, "which like we messed up multiple times," she told [Notion's *First Block*](https://www.notion.com/blog/first-block-with-daniela-amodei) in 2023. Her plan to give each weekday its own focus has "probably like 70% hit rate." Among the memoir titles she said resonated with her, one was her own, not Claude's: "I need an adult." Ones can be self-deprecating in public, and an inner critic isn't observable from outside. Still, there's no visible strain.
 
-She is pragmatic about values. Anthropic retired one ("move fast and safe things") because "not everyone loved it," she said on Vanta, and "if not everyone loves it," then "people are not going to use it." She wants candidates who can say "I changed my mind because I actually realized, you know, I wasn't right about this."
+She is pragmatic about values. Anthropic retired one ("move fast and safe things") because "not everyone loved it," she said on Vanta, and "if not everyone loves it," then "people are not going to use it." Her culture interview, she said, looks for either of two answers: "I felt this was the correct thing and maybe it wasn't popular, but like I really stood by this," or "I changed my mind because I actually realized, you know, I wasn't right about this." Holding an unpopular position is One material; prizing the reversal just as highly is the pragmatism.
 
 She is charitable about other people's errors. Describing a serious infection that three sets of doctors misdiagnosed, she said: "this is not because any of those are bad doctors, right? They're really busy." ([Huffington, 2026](https://www.youtube.com/watch?v=IEQJmtTqY2g))
 

@@ -4,7 +4,6 @@ description: Turn messy notes, source files, research logs, or a topic into a co
 argument-hint: '<person, topic, file path, or notes>'
 context: fork
 agent: general-purpose
-path: .claude/skills/research-brief-builder/SKILL.md
 ---
 
 # Research Brief Builder
@@ -36,7 +35,7 @@ Load the minimum relevant context:
 For a people analysis, resolve the editorial contract before loading templates:
 
 - New profiles and drafts with `editorial_workflow.version: 3`: read `docs/writing-system/people-profile-standard.md`. Use its evidence-first structure and durability criteria; do not import v2 furniture quotas, recent-event requirements, or grade/regrade gates.
-- Existing legacy drafts or an explicit legacy request: preserve their contract; read `.claude/commands/blog_content_creator_people_v2.md` and `docs/blogs-famous-people/prompts/research-prompt.md` as needed. Never add or remove a workflow marker just to change the rules.
+- Existing legacy drafts (no v3 marker): preserve their contract; read `docs/blogs-famous-people/prompts/research-prompt.md` as needed. The v2 creator command was removed 2026-11-30; a legacy draft that needs real rework goes through `scripts/run-blog-pipeline.sh <Person> --refresh`. Never add or remove a workflow marker just to change the rules.
 - Other content: read the relevant sections of `docs/writing-system/01-content-creation-workflow.md` and `docs/writing-system/02-blog-optimization-framework.md`.
 
 If an evidence log exists, use that before re-researching.

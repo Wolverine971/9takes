@@ -23,6 +23,14 @@ Separately, the OpenClaw cron jobs used **agentTurn payloads** (an LLM wrapper i
 | BuildOS | `@djwayne3`     | `Default`          | "djwayne35"            | BuildOS Instagram Warmup   | 9:00 daily    | `/Users/djwayne/buildos-platform/scripts/instagram-warmup-cron.sh` | -1003985535162 |
 | Cadre   | `@dj_pew_pew`   | `Profile 5`        | "thecadretraining.com" | The Cadre Instagram Warmup | 10:00 daily   | `/Users/djwayne/thecadre/scripts/instagram-warmup-cron.sh`         | -1003920049308 |
 
+**9takes X and Quora (added 2026-11-30).** `scripts/instagram-warmup-cron.sh` is now a thin wrapper around
+`scripts/social-warmup-cron.sh <instagram|twitter|quora>`, which runs all three 9takes warmups in `Profile 2`
+by default (override with `SOCIAL_CHROME_PROFILE`). OpenClaw jobs: "9takes Instagram Warmup" 08:00 daily,
+"9takes X Warmup" 08:45 daily, "9takes Quora Warmup" 09:30 Mon/Wed/Fri. They share one lock, so they never
+drive the extension at the same time. Every run is research and drafting only, and each sends its own Telegram
+summary. If X or Quora isn't signed in to `Profile 2`, the first run reports "ACTION NEEDED"; sign in there
+once, or set that job's `SOCIAL_CHROME_PROFILE` to the profile that holds the account.
+
 **BuildOS is the sanctioned exception to one-account-per-profile** (DJ's call, 2026-07-26): it runs in `Default` ("djwayne35") — DJ's main profile, shared with his personal Instagram accounts — because the Claude extension is already installed there. The warmup may switch to `@djwayne3` _within that profile_; if @djwayne3's session proves flaky there (same eviction pattern as before), the fallback is moving it to a dedicated profile.
 
 Other profiles on this machine: `Profile 1` ("djwayne3"), `Profile 3` (also "9takes.com"), and `Profile 4` (also "thecadretraining.com") are unused; 9takes and Cadre automation stays OUT of `Default`.

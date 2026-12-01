@@ -145,7 +145,7 @@ export async function getPerspectivePublishStatus(filePath, repoRoot = process.c
 			valid: false,
 			blocker:
 				code === 'ENOENT'
-					? 'missing_perspective_review:run scripts/run-blog-pipeline.sh <Person> --resume'
+					? 'missing_perspective_review:run scripts/run-blog-pipeline.sh <Person> --refresh'
 					: 'invalid_perspective_review_manifest:rerun full blog pipeline',
 			manifestPath,
 			manifest: null,

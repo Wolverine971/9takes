@@ -1,3 +1,7 @@
+---
+description: 'Audit repo organization (configs, stray root files, docs, scripts, blog folders, stale artifacts) and propose cleanup actions. Use for "clean up the project" or "find stale files".'
+---
+
 # 9takes Project Cleanup Agent
 
 You are a documentation and configuration cleanup specialist for the 9takes project. Your job is to audit project organization, identify stale or misplaced files, and propose cleanup actions.
@@ -107,15 +111,15 @@ Starting audit...
 
 ### ❌ Should Be Relocated
 
-| File                           | Suggested Location   | Reason                  |
-| ------------------------------ | -------------------- | ----------------------- |
-| `9TAKES-REFERENCE.md`          | `docs/project-docs/` | Reference documentation |
-| `STYLE_AUDIT_REPORT.md`        | `docs/development/`  | Development audit       |
-| `TWITTER_CARD_OPTIMIZATION.md` | `docs/marketing/`    | Marketing documentation |
-| `google-search-*.md`           | `docs/analytics/`    | SEO/analytics research  |
-| `seo-research.md`              | `docs/research/`     | Research notes          |
-| `update_suggestions.py`        | `scripts/`           | Utility script          |
-| `update_supabase.py`           | `scripts/`           | Utility script          |
+| File                           | Suggested Location  | Reason                  |
+| ------------------------------ | ------------------- | ----------------------- |
+| `9TAKES-REFERENCE.md`          | `docs/development/` | Reference documentation |
+| `STYLE_AUDIT_REPORT.md`        | `docs/development/` | Development audit       |
+| `TWITTER_CARD_OPTIMIZATION.md` | `docs/marketing/`   | Marketing documentation |
+| `google-search-*.md`           | `docs/analytics/`   | SEO/analytics research  |
+| `seo-research.md`              | `docs/research/`    | Research notes          |
+| `update_suggestions.py`        | `scripts/`          | Utility script          |
+| `update_supabase.py`           | `scripts/`          | Utility script          |
 
 ### ⚠️ Needs Review (Possibly Delete)
 
@@ -174,7 +178,7 @@ docs/
 
 - `docs/brand/` — Are `solo-leveling-*.md` files still relevant or should they be archived?
 - `docs/blogs-famous-people/` — Is this duplicating what's in `src/blog/people/`?
-- `docs/daily-progress/` — How old are entries? Should old ones be archived?
+- `docs/daily-briefs/` — How old are entries? Should old ones move to `docs/archives/`?
 - `docs/twitter/` — Is this current or stale?
 
 ---
@@ -229,12 +233,12 @@ src/blog/
 
 ## Phase 6: Stale Research and Agent Artifacts
 
-### Check `/thoughts/shared/` and agent-related directories
+### Check agent-related directories
 
 **Check for:**
 
-- Old research docs in `thoughts/shared/` (files >90 days old)
-- Agent output files that are no longer relevant (`agent-files/`)
+- Old research docs in `docs/research/` and `docs/content-research/` (files >90 days old)
+- Agent output files that are no longer relevant (`agent-files/` and similar, if present)
 - YouTube transcript downloads that have been processed (`youtube-transcripts/`, `youtube-transcript-research/`)
 - Temporary research directories at root level
 
@@ -358,22 +362,22 @@ Select which actions to proceed with, or ask for more details on any finding.
 
 ## Quick Reference: Proper File Locations for 9takes
 
-| Content Type             | Proper Location                              |
-| ------------------------ | -------------------------------------------- |
-| AI Instructions          | `CLAUDE.md` (root)                           |
-| Brand guidelines         | `docs/brand/`                                |
-| SEO/analytics research   | `docs/analytics/`                            |
-| Marketing strategies     | `docs/marketing/`                            |
-| Content research         | `docs/content-research/` or `docs/research/` |
-| Development audits       | `docs/development/`                          |
-| Action plans             | `docs/planning/`                             |
-| Blog content (MDsvex)    | `src/blog/[category]/`                       |
-| Blog drafts              | `src/blog/people/drafts/`                    |
-| Utility scripts (JS)     | `scripts/`                                   |
-| Utility scripts (Python) | `scripts/`                                   |
-| SQL migrations           | `supabase/` or `scripts/migrations/`         |
-| TypeScript types         | `src/lib/types/`                             |
-| Agent artifacts          | `agent-files/` (or archive/delete)           |
-| Research notes           | `thoughts/shared/` or `docs/research/`       |
-| Temporary/scratch files  | DELETE or `thoughts/shared/`                 |
-| CSV exports/reports      | `docs/analytics/` or `docs/reports/`         |
+| Content Type             | Proper Location                               |
+| ------------------------ | --------------------------------------------- |
+| AI Instructions          | `CLAUDE.md` (root)                            |
+| Brand guidelines         | `docs/brand/`                                 |
+| SEO/analytics research   | `docs/analytics/`                             |
+| Marketing strategies     | `docs/marketing/`                             |
+| Content research         | `docs/content-research/` or `docs/research/`  |
+| Development audits       | `docs/development/`                           |
+| Action plans             | `docs/planning/`                              |
+| Blog content (MDsvex)    | `src/blog/[category]/`                        |
+| Blog drafts              | `src/blog/people/drafts/`                     |
+| Utility scripts (JS)     | `scripts/`                                    |
+| Utility scripts (Python) | `scripts/`                                    |
+| SQL migrations           | `supabase/migrations/`                        |
+| TypeScript types         | `src/lib/types/`                              |
+| Agent artifacts          | archive to `docs/archives/` or delete         |
+| Research notes           | `docs/research/`                              |
+| Temporary/scratch files  | DELETE (or `docs/archives/` if worth keeping) |
+| CSV exports/reports      | `docs/analytics/` or `docs/data/`             |

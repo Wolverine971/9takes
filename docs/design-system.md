@@ -7,18 +7,17 @@
 >
 > **Visual identity: Cold Light (locked 2026-11-05).** The brand spec is
 > [`docs/brand/cold-light.md`](brand/cold-light.md): story, palette, type, imagery, logo and rules.
-> This doc holds the implementation contract (tokens, scales, components). Streetlamp Symposium
-> sections below are kept as history and marked retired.
+> This doc holds the implementation contract (tokens, scales, components). The retired Streetlamp
+> Symposium sections were removed on 2026-11-30; git history has them.
 >
 > Sister docs (intentionally not source-of-truth — they're inputs to this doc):
 >
 > - `docs/brand/cold-light.md` — Cold Light brand spec (wins on anything visual-brand)
-> - `docs/design/2026-05-01-design-system-gap-analysis.md` — full audit & contradictions log
 > - `docs/brand/brand-positioning.md` — brand strategy (voice, audience)
 > - `docs/brand/brand-style-guide-v2.md` — voice & copy conventions
-> - `design-walkthrough-template.md` — playbook this doc was built from
+> - `docs/brand/messaging-hierarchy.md` — the locked words (wins on anything verbal)
 >
-> Older brand/visual docs (`BRAND-KIT.md`, `docs/archives/design/solo-leveling-*`, `docs/archives/design/warm-tech-theme-plan.md`) are **historical**. They contradict each other and the code. Treat them as archives, not specs.
+> Older brand/visual docs (Solo Leveling, Warm Tech, Streetlamp Symposium, `BRAND-KIT.md`) were deleted on 2026-11-30. Do not revive them from git history as specs.
 
 ---
 
@@ -38,19 +37,19 @@ Once everything below is `✅ LOCKED`, the next edit to brand should happen here
 
 ## 1. Audit (2026-05-01) — current state
 
-Detailed audit lives in `docs/design/2026-05-01-design-system-gap-analysis.md`. Summary table:
+Summary table (originally audited 2026-05-01, updated for Cold Light):
 
 | Area                | What's in the code today                                                                                                                                                                    | Lock status          |
 | ------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- | -------------------- |
 | Brand mood          | **Cold Light** — hidden until you answer; dark is the unknown, light is the reveal (`docs/brand/cold-light.md`). Streetlamp Symposium retired 2026-11-05.                                   | ✅ LOCKED 2026-11-05 |
 | Brand voice         | Locked in `brand-positioning.md` + `brand-style-guide-v2.md`                                                                                                                                | ✅ Locked            |
 | Color palette       | Cold Light role tokens (`--bg`, `--surface*`, `--accent`, `--highlight`, `--action`, `--text*`, `--rule`). V5 amber/stone set retired 2026-11-05; code migration in progress.               | ✅ LOCKED 2026-11-05 |
-| Surface tokens      | `--bg-*` bridge aliases DELETED (Phase 7, 2026-06-11) — use `--night-*` / `--stone-*` directly                                                                                              | ✅ Resolved          |
+| Surface tokens      | Use `--bg`, `--surface`, `--surface-raised` and `--rule`. Legacy `--night-*` / `--stone-*` names are aliases being migrated away; no new uses.                                              | ✅ Resolved          |
 | Light mode          | **Removed.** Dark only, no theme toggle (DJ, 2026-11-05). `:root.light` overrides and `ThemeToggle.svelte` are being deleted.                                                               | ✅ LOCKED 2026-11-05 |
 | Typography          | Anton (`--font-shout`) + Playfair Display italic (`--font-voice`) + Archivo (`--font-talk`), self-hosted. Inter + JetBrains Mono retired 2026-11-05.                                        | ✅ LOCKED 2026-11-05 |
 | Spacing             | Tailwind `xs/sm/md/lg/xl/2xl/3xl` tokens exist; arbitrary values still common                                                                                                               | 🟡 Partial           |
 | Radius              | `sm 4px / md 10px / xl 16px / full` — Kole's recipe, **lint-enforced** (`pnpm lint:radius`) for Tailwind classes AND raw CSS declarations (backlog burned 527→0 2026-06-11)                 | ✅ LOCKED 2026-04-27 |
-| Shadow              | Soft, neutral, Kole's recipe (`rgba(0,0,0, 0.15–0.25)`, 2× blur) in dark mode; softer in light mode. CSS-var driven.                                                                        | ✅ LOCKED 2026-04-27 |
+| Shadow              | Soft, neutral, Kole's recipe (`rgba(0,0,0, 0.25–0.4)`, 2× blur). Dark only. CSS-var driven.                                                                                                 | ✅ LOCKED 2026-04-27 |
 | Motion              | Global reduced-motion guard shipped. Duration/easing scale and property-specific transition contract remain open.                                                                           | 🟡 Partial           |
 | Glows               | Two tokens remain: `--glow-sm` and `--glow-md`, now indigo (`--accent`) instead of amber. Legacy color-named utilities and unused global effect mixins are retired.                         | ✅ LOCKED 2026-05-04 |
 | Components          | Shared atoms: Button, SectionKicker, Callout (6 blog callouts render through it), CaseCard/CaseGrid/IndexHero (all 5 listing pages). Icon atom still open.                                  | 🟡 Improving         |
@@ -60,8 +59,8 @@ Detailed audit lives in `docs/design/2026-05-01-design-system-gap-analysis.md`. 
 
 **Verdict:** Strong token and brand foundation with a shipped styleguide, but partial component
 canonicalization and too much styling spread across global SCSS, scoped Svelte styles, Tailwind, and
-duplicated specimens. The active maintenance plan lives in
-`docs/design/hyperplexed/STYLE_SYSTEM_MAINTENANCE_BACKLOG_2026-08-03.md`.
+duplicated specimens. The Cold Light screen-by-screen rollout lives in
+`docs/design/cold-light-rollout/README.md`.
 
 ---
 
@@ -78,18 +77,18 @@ duplicated specimens. The active maintenance plan lives in
 
 Same order as the walkthrough template — brand mood **first**, because every later decision is anchored to it.
 
-| #   | Section             | Status               | Notes                                                                                 |
-| --- | ------------------- | -------------------- | ------------------------------------------------------------------------------------- |
-| 4   | Brand foundations   | ✅ LOCKED 2026-11-05 | Cold Light (`docs/brand/cold-light.md`); Streetlamp Symposium retired                 |
-| 5   | Color               | ✅ LOCKED 2026-11-05 | Cold Light role tokens, dark only; V5 amber set retired                               |
-| 6   | Typography          | ✅ LOCKED 2026-11-05 | Anton + Playfair Display italic + Archivo; Inter + JetBrains Mono retired             |
-| 7   | Spacing             | 🟡 De-facto          | Token set exists; subset commitment open                                              |
-| 8   | Radius              | ✅ Locked            | `sm/md/xl/full`, lint-enforced                                                        |
-| 9   | Shadow              | ✅ Locked            | Kole's recipe, theme-aware                                                            |
-| 10  | Motion              | ❌ Open              | No documented scale yet                                                               |
-| 11  | Token wiring        | ✅ Resolved          | V5 CSS vars are the single color source; legacy aliases deleted (Phase 7, 2026-06-11) |
-| 12  | `/styleguide` route | ✅ Shipped           | §00–§12 live; new atoms added 2026-06-11                                              |
-| 13  | Component refactor  | 🟡 Partial           | Modal/Button/Callout/CaseCard/CaseGrid/IndexHero done; Icon atom still missing        |
+| #   | Section             | Status               | Notes                                                                          |
+| --- | ------------------- | -------------------- | ------------------------------------------------------------------------------ |
+| 4   | Brand foundations   | ✅ LOCKED 2026-11-05 | Cold Light (`docs/brand/cold-light.md`); Streetlamp Symposium retired          |
+| 5   | Color               | ✅ LOCKED 2026-11-05 | Cold Light role tokens, dark only; V5 amber set retired                        |
+| 6   | Typography          | ✅ LOCKED 2026-11-05 | Anton + Playfair Display italic + Archivo; Inter + JetBrains Mono retired      |
+| 7   | Spacing             | 🟡 De-facto          | Token set exists; subset commitment open                                       |
+| 8   | Radius              | ✅ Locked            | `sm/md/xl/full`, lint-enforced                                                 |
+| 9   | Shadow              | ✅ Locked            | Kole's recipe, dark only                                                       |
+| 10  | Motion              | ❌ Open              | No documented scale yet                                                        |
+| 11  | Token wiring        | 🟡 Migrating         | Cold Light role tokens are the color source; V5 names remain only as aliases   |
+| 12  | `/styleguide` route | ✅ Shipped           | §00–§12 live; new atoms added 2026-06-11                                       |
+| 13  | Component refactor  | 🟡 Partial           | Modal/Button/Callout/CaseCard/CaseGrid/IndexHero done; Icon atom still missing |
 
 ---
 
@@ -138,38 +137,7 @@ hacker clichés (code rain, glitch text, skulls); cruelty.
 **Single-mode brand.** Cold Light has no dossier variant. `/personality-analysis/*` uses the same
 tokens; any dossier-style layout it keeps is a layout choice, not a second palette.
 
-### 🗄️ RETIRED 2026-11-05 — Streetlamp Symposium (was locked 2026-05-04)
-
-Kept as history. Do not use for new work.
-
-**Two-mode brand:**
-
-- **Primary mode (Streetlamp Symposium)** — warm-tech, dark stone with sodium-amber illumination. Greek-statue + tech-spec contrast as the cultural anchor. Used everywhere except where the dossier variant takes over.
-- **Tech-spec dossier variant** — same tokens, denser layout (mono labels, coordinate annotations, stat panels, case-file framing). Used on `/personality-analysis/*` pages.
-
-**Visual references** (the ones we channel):
-
-- Pirate Wires editorial voice ("we know things others don't")
-- Caravaggio + Hopper warm-pool-against-shadow lighting
-- Persona 5 confidant cards (data-warm, not data-cold)
-- Greek philosopher statues lit from one side (already in `static/`)
-- Late-night intimate-gathering energy — the streetlamp meetup
-
-**Visual vocabulary** (concrete recurring elements):
-
-- Pools of warm light against deep stone (chiaroscuro composition)
-- Greek statue imagery as illuminated subject, not decorative texture
-- Optional mono labels for useful context and dossier annotations. Decorative section codes such as `§01` were retired by DJ on 2026-09-10; remove labels that merely repeat the heading. Meaningful type numbers and process steps remain.
-- 1px stone-edge borders as the elevation workhorse — shadows reserved for floating UI
-- Sodium-amber primary glow — never neon, never gradient-drenched
-- Negative space treated as deep night, not empty white
-
-**Header wordmark accent rule (ratified 2026-07-13, retired with Streetlamp):** the text wordmark rests in warm marble
-(`--ink-bright` mixed lightly with `--lamp-deep`). Full `--lamp-glow` is reserved for hover/focus,
-primary action, and compact illuminated labels. The search edge and Library border carry low-alpha
-amber mixed into stone; the logo does not compete with them. See HyperPlexed pattern P19.
-
-**What we are visually NOT** (still applies under Cold Light):
+**Also visually NOT** (carried over from earlier identities):
 
 - ❌ Generic SaaS template (Notion/Linear/Stripe wholesale aesthetic)
 - ❌ Wellness-app softness (Headspace, Calm)
@@ -178,8 +146,6 @@ amber mixed into stone; the logo does not compete with them. See HyperPlexed pat
 - ❌ MBTI / 16personalities cartoon-coded UI
 - ❌ Red-pill / "The Game" bro aesthetic
 - ❌ Corporate-cold SaaS (Salesforce, Hubspot)
-
-**Canonical visual reference (retired):** `/design-preview/v5`. Cold Light's reference is the approved brand page summarized in `docs/brand/cold-light.md`.
 
 ---
 
@@ -209,59 +175,23 @@ for code. Full rationale and the contrast table live in `docs/brand/cold-light.m
 type color is data only, and the text ramp carries everything else. Text on indigo uses `--text`
 (5.7:1).
 
-**Migration status (2026-11-05):** code is moving from V5 names to these tokens. Until that lands,
-some files still use `--lamp-*`, `--night-*`, `--stone-*` and `--ink-*`. Don't add new uses of
-them. The old-role-to-new-role map is in `docs/brand/cold-light.md`.
+**Migration status:** code is moving from the retired V5 names to these tokens. `src/scss/index.scss`
+still defines `--lamp-*`, `--night-*`, `--stone-*`, `--ink-*` and `--data-teal` as aliases that
+resolve to Cold Light values, so old files render correctly. Don't add new uses of them. The
+old-role-to-new-role map is in `docs/brand/cold-light.md`.
 
-**Open items:** the Enneagram type colors for Types 3 and 7 (`#F59E0B`, `#FBBF24`) and the
-`--warning` semantic (`#F59E0B`) are amber hexes. They are data and status colors, not brand
-accents, but they sit close to the "never amber" rule. The personality portrait well (`#2C1F28`) is
-warm. Each needs a decision during the screen-by-screen work. `--data-teal` has no Cold Light role
-yet.
+**Tailwind:** `primary-*` is the lavender-to-indigo ramp (300 = `--highlight`, 600 = `--accent`,
+900 = `--accent-deep`), `neutral-*` is the Night/text ramp (950 = `--bg`, 900 = `--surface`,
+800 = `--surface-raised`, 300 = `--text-muted`, 50 = `--text`), and `bg-action` / `text-action-ink`
+is the mint button. Raw Tailwind color classes such as `bg-gray-800` are banned by ESLint.
 
-### Archived pre-V5 palette — historical only
+**Open items:** the Enneagram type colors for Types 3 and 7 (`#F59E0B`, `#FBBF24`) are amber
+hexes. They are data colors, not brand accents, but they sit close to the "never amber" rule and
+need a decision during the screen-by-screen work. (`--warning` is now `#EAB308` and the portrait
+well is indigo `#171338`.) `--data-teal` has no Cold Light role
+yet (it currently resolves to violet `#A08CFF`).
 
-The former teal-primary, rose-secondary, purple-accent, `--bg-*`, `--text-*`, gray-name, and generic
-component-alias palettes are retired. They are not alternative themes and must not be copied into new
-work. Historical values remain in `docs/design/2026-05-04-streetlamp-symposium-v5.md` for archaeology;
-the V5 role map below is the only production color contract.
-
-### 🗄️ RETIRED 2026-11-05 — V5 token set (was locked 2026-05-04)
-
-Kept as history. Replaced by the Cold Light token contract above.
-
-The Streetlamp Symposium palette replaced the de-facto teal-primary palette as the brand identity.
-The bridge migration is complete: production code uses the V5 role tokens directly, without the
-former teal/rose/purple, gray-name, or generic component aliases.
-
-Run `pnpm lint:colors` (also included in `pnpm lint`) to prevent retired bridge tokens, dormant
-Tailwind palettes, and old nonsemantic rose/violet interface colors from returning in CSS, inline
-markup, SVG attributes, or email source. Canonical Enneagram type colors and the contained
-portrait-violet media treatment are deliberate exceptions, not interface accents.
-
-#### V5 brand palette (canonical)
-
-| Role            | Token           | Dark      | Light     | Use                                               |
-| --------------- | --------------- | --------- | --------- | ------------------------------------------------- |
-| **Primary**     | `--lamp-glow`   | `#F59E0B` | `#B45309` | Sodium-amber illumination — CTAs, brand moments   |
-|                 | `--lamp-deep`   | `#B45309` | `#92400E` | Hover, pressed                                    |
-|                 | `--lamp-light`  | `#FBBF24` | `#D97706` | Highlights                                        |
-| **Data accent** | `--data-teal`   | `#0D9488` | `#0F766E` | Tech-spec annotations, dossier mode, stat panels  |
-|                 | `--data-cyan`   | `#5EEAD4` | `#14B8A6` | Active data points                                |
-| **Surfaces**    | `--night-deep`  | `#0a0807` | `#FAF8F4` | Page background                                   |
-|                 | `--night-mid`   | `#16110d` | `#F2EBDD` | Secondary surface                                 |
-|                 | `--stone-warm`  | `#241D17` | `#FFFFFF` | Cards, content containers                         |
-|                 | `--stone-mid`   | `#3a302a` | `#F5F0E8` | Elevated, hover                                   |
-|                 | `--stone-edge`  | `#5C4F47` | `#D6CCB8` | 1px hairline borders                              |
-| **Marble**      | `--marble-pure` | `#FAF8F4` | `#FFFFFF` | Statue lit faces, pure-light moments              |
-| **Ink**         | `--ink-bright`  | `#FAF8F4` | `#1C1917` | Primary text + article body (ratified 2026-06-09) |
-|                 | `--ink-mid`     | `#A8A095` | `#44403C` | Captions, metadata, secondary voice               |
-|                 | `--ink-dim`     | `#5C4F47` | `#78716C` | Captions, mono labels                             |
-|                 | `--ink-muted`   | `#3A302A` | `#A8A29E` | Disabled, placeholders                            |
-
-**Why amber instead of teal:** the Streetlamp Symposium mood requires a sodium-vapor warm-light primary. Teal is too cool to read as illumination. Teal survives as **`--data-teal`** — the secondary "system / data" accent for tech-spec dossier moments.
-
-**Enneagram type colors** (data-only, unchanged from production global SCSS):
+### Enneagram type colors — data only
 
 | Type | Hex       | Type | Hex       | Type | Hex       |
 | ---- | --------- | ---- | --------- | ---- | --------- |
@@ -275,47 +205,46 @@ Legacy personality portraits keep their recognizable violet mark, but violet is 
 the image rather than promoted into interface chrome. The source files under `static/types/` remain
 unchanged; owned portrait callers opt into a theme-aware presentation treatment.
 
-| Role            | Token                           | Dark                                             | Light                                            |
-| --------------- | ------------------------------- | ------------------------------------------------ | ------------------------------------------------ |
-| Portrait well   | `--personality-portrait-well`   | `#2C1F28`                                        | `#F6F3FB`                                        |
-| Portrait filter | `--personality-portrait-filter` | `contrast(1.08) brightness(0.92) saturate(0.68)` | `contrast(1.02) brightness(0.99) saturate(0.58)` |
+| Role            | Token                           | Value                                            |
+| --------------- | ------------------------------- | ------------------------------------------------ |
+| Portrait well   | `--personality-portrait-well`   | `#171338`                                        |
+| Portrait filter | `--personality-portrait-filter` | `contrast(1.06) brightness(0.94) saturate(0.82)` |
 
-Color priority on personality-analysis surfaces (item 1 updated for Cold Light 2026-11-05; the
-light-mode column above is moot now that the site is dark only):
+Color priority on personality-analysis surfaces:
 
-1. Mint is action; lavender is links and focus; indigo is fills and glows. (Was: amber.)
+1. Mint is action; lavender is links and focus; indigo is fills and glows.
 2. Enneagram type color is data only.
 3. Legacy portrait violet stays inside treated portrait imagery. Purple remains valid only when it
    is explicitly labeled Type 4 or heart-triad data.
-4. Stone and ink carry frames, dividers, corners, and passive annotations.
-5. Teal remains reserved for statistical/data moments.
+4. `--surface`, `--rule` and the `--text*` ramp carry frames, dividers, corners, and passive annotations.
+5. `--data-teal` (now violet) remains reserved for statistical/data moments.
 
 Use the semantic `.personality-portrait-well` and `.personality-portrait-image` opt-ins. Do not
 target portrait URLs globally, recolor source assets, reset the filter on hover, or reuse violet for
 buttons and decorative UI. The calibration fixture lives in `/styleguide` §13; publishing guidance
 lives in `docs/design/personality-portrait-authoring.md`. Run
 `pnpm portrait:check -- <type> <Person-Name>` to validate a generated pair and open its exact-asset
-dark/light review fixture.
+review fixture.
 
-#### Semantic palette (unchanged)
+#### Semantic palette
 
 | Role    | Token       | Hex       |
 | ------- | ----------- | --------- |
 | Success | `--success` | `#10B981` |
-| Warning | `--warning` | `#F59E0B` |
+| Warning | `--warning` | `#EAB308` |
 | Error   | `--error`   | `#EF4444` |
 
 ### Glow tokens — ✅ LOCKED 2026-05-04 (Phase 2 cleanup)
 
 Cut from six to two:
 
-- **Keep:** `--glow-sm` (10px @ low alpha), `--glow-md` (20px @ low alpha) — for hover/focus on interactive elements only
+- **Keep:** `--glow-sm` (10px @ low alpha), `--glow-md` (20px @ low alpha), indigo under Cold Light — for hover/focus on interactive elements only
 - **Retired:** `--glow-lg`, `--glow-secondary`, `--glow-accent`, `--glow-subtle`, the color-named
   glow mixin aliases, and Tailwind `glow-teal` / `glow-rose` utilities
 
 ### Critical rule (locked)
 
-> **No raw Tailwind grayscale or color-name classes in `src/`.** Always use semantic tokens (`var(--ink-bright)`, `bg-[var(--stone-warm)]`) or brand tokens. Code review enforces; ESLint rule to follow in Phase 3.
+> **No raw Tailwind grayscale or color-name classes in `src/`.** Use the Cold Light tokens (`var(--text)`, `bg-[var(--surface)]`, `border-[var(--rule)]`) or the token-backed Tailwind ramps (`primary-*`, `neutral-*`, `action`). ESLint enforces this in static `class` attributes.
 
 ---
 
@@ -342,58 +271,6 @@ Rules:
   are `--highlight`. Links are `--highlight`, always underlined.
 - Noticia Text in `static/fonts/` still feeds the question social-card renderer. Share cards move to
   Cold Light (and must never show what a take says) during the rollout.
-
-### 🗄️ RETIRED 2026-11-05 — Inter + JetBrains Mono (was locked 2026-05-04)
-
-Kept as history.
-
-**Type system:** Inter (variable, weights 400–800) + JetBrains Mono. **No serif. No third sans-serif.**
-
-| Family             | Use                                                                     | Loaded via                                                        |
-| ------------------ | ----------------------------------------------------------------------- | ----------------------------------------------------------------- |
-| **Inter**          | Display, headlines, body — every size from 12px to 80px                 | `@fontsource-variable/inter` (Phase 2 swap from Google Fonts CDN) |
-| **JetBrains Mono** | Useful unnumbered labels, dossier annotations, stat values, coordinates | Already loaded globally                                           |
-
-**Drop in Phase 2:** Rajdhani, Space Grotesk. Inter at weight 800 with -0.04em letter-spacing handles the gravitas role Rajdhani used to do. (Noticia Text files in `static/fonts/` are **kept intentionally** — the question social-card renderer (`renderQuestionSocialCard.ts`) loads the TTFs at runtime, and question-print/social-card templates use the family. Exempt asset skin, not UI chrome.)
-
-### Type scale (V5 lock, retired 2026-11-05)
-
-```
-display-xl   72px  Inter  800  -0.04em letter-spacing  hero tagline
-display-lg   56px  Inter  800  -0.03em                 large section headers
-display-md   40px  Inter  700  -0.02em                 standard section headers
-display-sm   28px  Inter  700  -0.015em                small section headers
-body-lg      18px  Inter  400  1.55 line-height        reading body
-body         16px  Inter  400  1.55                    default body
-body-sm      14px  Inter  400  1.50                    small body
-mono         12px  JetBrains 500  0.08em UPPERCASE     dossier-style labels
-mono-lg      14px  JetBrains 500  0.06em UPPERCASE     prominent annotations
-```
-
-### Color rules (V5, re-ratified 2026-06-09, retired 2026-11-05)
-
-| Element             | Color                                   |
-| ------------------- | --------------------------------------- |
-| `h1` / display-xl   | `var(--ink-bright)`                     |
-| `h2`–`h4`           | `var(--ink-bright)`                     |
-| Body                | `var(--ink-bright)`                     |
-| Caption / metadata  | `var(--ink-mid)`                        |
-| Mono section kicker | `var(--lamp-glow)`                      |
-| Mono footnote       | `var(--ink-dim)`                        |
-| Links               | `var(--lamp-glow)` with hover underline |
-
-> **2026-06-09 ratification (design audit):** the original "h1 = `--lamp-glow`
-> once per page" rule was never implemented — every shipped surface renders h1
-> in `--ink-bright`, consistently. Ratified the code side: **the amber brand
-> moment lives in the mono section kicker** (which is amber everywhere), not
-> the h1. A full-amber h1 on dark stone reads louder than the Streetlamp mood
-> wants.
->
-> Same audit also ratified **body = `--ink-bright`** (this table was already
-> right, but §5's ink table said body = `--ink-mid` and three blog sections
-> shipped three different body colors — `--ink-mid`, legacy `--neutral-700`,
-> and `--ink-bright`). Body text in a secondary gray reads as low-confidence.
-> `--ink-mid` is for captions, metadata, and secondary voice (e.g. blockquotes).
 
 ---
 
@@ -443,17 +320,17 @@ Philosophy: **stamped-and-soft.** 10px on small components is firm enough to fee
 **Default:** shadows are mostly off. **Borders do the work** for static UI. Shadows reserved for: hover state on interactive cards, floating UI (modals/popovers/dropdowns), focus rings.
 
 ```
---shadow-sm   dark: 0 2px 8px  rgba(0,0,0,0.15)   light: 0 1px 3px  rgba(12,10,9,0.08)
---shadow-md   dark: 0 6px 16px rgba(0,0,0,0.18)   light: 0 4px 6px  rgba(12,10,9,0.10)
---shadow-lg   dark: 0 12px 32px rgba(0,0,0,0.22)  light: 0 10px 15px rgba(12,10,9,0.10)
---shadow-xl   dark: 0 24px 48px rgba(0,0,0,0.25)  light: 0 20px 25px rgba(12,10,9,0.12)
+--shadow-sm   0 2px 8px   rgba(0,0,0,0.25)
+--shadow-md   0 6px 16px  rgba(0,0,0,0.30)
+--shadow-lg   0 12px 32px rgba(0,0,0,0.35)
+--shadow-xl   0 24px 48px rgba(0,0,0,0.40)
 ```
 
-Tailwind utilities `shadow-{sm,md,lg,xl}` reference `var(--shadow-*)` and auto-respond to theme.
+Tailwind utilities `shadow-{sm,md,lg,xl}` reference `var(--shadow-*)`.
 
-In dark mode, **surface lightening** (`bg-surface` → `bg-elevated`) is the primary elevation signal — shadows are barely visible against `#0c0a09` regardless.
+**Surface lightening** (`--bg` → `--surface` → `--surface-raised`) plus the `--rule` hairline is the primary elevation signal; shadows are barely visible against Night `#01010D`.
 
-Source of truth: `src/scss/index.scss:155–159` (dark) and `src/scss/index.scss:304–308` (light); `tailwind.config.ts:107–115` (utility binding).
+Source of truth: `src/scss/index.scss` (`--shadow-*`); `tailwind.config.ts` (utility binding).
 
 ---
 
@@ -494,7 +371,7 @@ Source of truth: `src/scss/index.scss:155–159` (dark) and `src/scss/index.scss
 Today, three sources drift:
 
 1. `tailwind.config.ts` (colors, radii, shadows, spacing, fontFamily, typography plugin)
-2. `src/scss/index.scss` (CSS variables — lamp, stone, ink, data, semantic status, glows, motion)
+2. `src/scss/index.scss` (CSS variables — Cold Light roles, legacy V5 aliases, semantic status, glows, motion)
 3. Inline class attributes (ad-hoc `rounded-[Npx]`, `shadow-[0_0_20px_...]`, `bg-[#1a1a2e]`)
 
 **Direction (proposed):** define brand colors and surface tokens **in `src/scss/index.scss`** as CSS variables, reference them in `tailwind.config.ts` via `var(--token)` or by using literal hex (whichever is cleanest per token). Ban arbitrary classes in lint.
@@ -502,10 +379,9 @@ Today, three sources drift:
 ### Files involved
 
 - `tailwind.config.ts` — Tailwind extension (the public utility surface)
-- `src/scss/index.scss` — CSS variables, base styles, light-mode overrides
+- `src/scss/index.scss` — CSS variables and base styles (dark only)
 - `src/scss/components.scss` — line-budgeted legacy component migration layer; do not add new
   component semantics here
-- `src/app.html` — pre-paint theme script (already correct)
 
 ---
 
@@ -513,7 +389,7 @@ Today, three sources drift:
 
 ### ✅ Live system test bench
 
-`/styleguide` now renders the canonical V5 palette, semantic colors, type colors, typography,
+`/styleguide` renders the palette (migrating from V5 names to Cold Light roles), semantic colors, type colors, typography,
 spacing, radius, shadows, motion, components, brand vocabulary, and the contained-violet portrait
 contract. Its pre-V5 section is an archive notice rather than a second swatch menu. §13 is the
 permanent portrait calibration and exact-asset publishing fixture that supersedes temporary decision
@@ -547,7 +423,6 @@ Things deferred — capture here so they're not lost.
       contract, one MobileNav, one Rubix, shared admin primitives, and migration off the global component
       stylesheet.
 - [ ] **Chart de-decoration.** EnneagramBarChart (rounded tops, gradient fills), LineChart (SVG glow filter, gradient area fills), StatCard (drop-shadow on icons) all violate Kole's "data first, decoration second."
-- [ ] **Solo Leveling skin** — if Option B brand mood is rejected for the main product, can it survive as a _poster generator_ / _social card_ skin? Posters and Instagram assets actually benefit from gaming energy.
 
 ---
 
@@ -564,4 +439,5 @@ Things deferred — capture here so they're not lost.
 | 2026-06-11 | **Phase 8 — `--neutral-*` ramp deleted** from `src/scss/index.scss` (both themes), plus zero-consumer `--neutral-light/-border/-text/-divider`. All 20 `var(--neutral-N)` consumers migrated by role per §6: body prose/headings/primary control text → `--ink-bright`; metadata/secondary voice → `--ink-mid`; panel bg → `--night-deep`; borders → `--stone-edge`. Tailwind `neutral` classes are independent hex literals — unaffected. Same day: stale `.noticia-text-regular` utility renamed `.font-body`.                                                                                                                                                                                                              |
 | 2026-08-02 | **Contained-violet personality portrait contract locked and Phase 9 alias cleanup completed.** Added theme-aware portrait well/filter tokens, semantic opt-in classes, and `/styleguide` §13 with all nine Enneagram type colors. Removed the standalone rose, gray-name, zero-consumer generic component aliases, and unused color-named glow mixins; migrated the remaining callers to V5 roles; converted the live legacy swatches to an archive notice; and retired the superseded Anna decision preview. Source portrait assets remain unchanged.                                                                                                                                                                        |
 | 2026-11-05 | **Cold Light locked; Streetlamp Symposium retired.** DJ approved the new identity: dark only (light mode and theme toggle removed), Night/Indigo/Lavender/Mint role tokens, Anton + Playfair Display italic + Archivo replacing Inter + JetBrains Mono, statues only with one indigo tint ramp, nine-mask logo recolored in the statue tint. Radius scale unchanged. Brand spec: `docs/brand/cold-light.md`. §1, §3, §4, §5, §6 and §13 updated; Streetlamp sections kept as history and marked retired.                                                                                                                                                                                                                      |
+| 2026-11-30 | Removed the retired Streetlamp Symposium sections (§4 brand block, §5 V5 palette, §6 Inter/JetBrains type scale and color rules) and the light-mode shadow column. Updated portrait, warning and shadow values to match `src/scss/index.scss`. Git history keeps the old text.                                                                                                                                                                                                                                                                                                                                                                                                                                                |
 | 2026-08-03 | **Phase 9 independent and clean-room hardening completed.** Repaired 18 residual calls to deleted bridge aliases, removed dormant Tailwind rose/purple/obsolete brand ramps, harmonized three published article skins plus print/email output, removed old violet from SVG presentation attributes and shared fallbacks, and added `lint:colors` as a regression guard. Type 4 purple and contained portrait violet remain intentional data/media roles. The form/status/loading primitive families and executable styleguide coverage also shipped; Wave 3 began retiring the line-budgeted global component migration layer.                                                                                                |

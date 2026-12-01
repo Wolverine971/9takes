@@ -1,6 +1,9 @@
 <!-- docs/ai-image-gen/scenes/enneagram-cheat-sheet-carousel.md -->
+<!-- context-ok-file: historical. Made under the retired Streetlamp/amber identity; current visuals are Cold Light (docs/brand/cold-light.md). -->
 
 # The Enneagram Cheat Sheet — Carousel — 9takes Dial-In
+
+> **Retired visuals (banner added 2026-11-30):** the copy and structure here still stand, but every amber, gold, warm-light or Streetlamp color or image direction in this file is retired. Rebuild visuals in Cold Light (`docs/brand/cold-light.md`): Night base, indigo fills, lavender text accents, mint only on the one CTA. Text slides render with `pnpm brand:card`; agents never generate images (prompts go to DJ).
 
 > Brand: ON (9takes asset) · Engine: Lookup Table (`CAROUSEL-SPEC.md`, Template A) · Source pattern: `iklipse-camera-angle-cheat-sheet.md`
 > Target tool: ChatGPT (GPT Image) for image slides · `/carousel` for chrome + text slides

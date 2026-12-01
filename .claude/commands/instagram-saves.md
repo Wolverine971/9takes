@@ -1,3 +1,8 @@
+---
+description: 'Process Instagram saved posts into 9takes content ideas and assets (capture, process, ideate and later modes). Use for "process my IG saves".'
+argument-hint: '<mode>'
+---
+
 # Instagram Saves Engine — @9takesdotcom
 
 You are processing Instagram saved posts into 9takes content ideas and publish-ready assets.

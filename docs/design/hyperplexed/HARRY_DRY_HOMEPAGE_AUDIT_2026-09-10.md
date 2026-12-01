@@ -1,4 +1,5 @@
 <!-- docs/design/hyperplexed/HARRY_DRY_HOMEPAGE_AUDIT_2026-09-10.md -->
+<!-- context-ok-file: historical. Made under the retired Streetlamp/amber identity; current visuals are Cold Light (docs/brand/cold-light.md). -->
 
 # Harry Dry–inspired homepage
 

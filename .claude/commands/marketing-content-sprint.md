@@ -1,4 +1,7 @@
-<!-- .claude/commands/marketing-content-sprint.md -->
+---
+description: 'Keep the Instagram content runway stocked via the instagram-content-ops agent: replenish the queue or advance the next item. Use for "content sprint" or "fill the IG queue".'
+argument-hint: '[replenish | next]'
+---
 
 # Marketing Content Sprint
 

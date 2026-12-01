@@ -1,0 +1,2572 @@
+{
+	"label": "2026-11-30-entity-gap-check",
+	"captured_at": "2026-12-01T01:38:00.053Z",
+	"site": "sc-domain:9takes.com",
+	"window": {
+		"start_date": "2026-11-02",
+		"end_date": "2026-11-29",
+		"days": 28
+	},
+	"notes": [
+		"Case variants of the same document URL are consolidated by lowercase slug.",
+		"Fragment URLs are listed under page_variants but excluded from page and query-family metrics.",
+		"Query families are rule-based; inspect the retained query rows before drawing conclusions.",
+		"Search Console metrics are observational and can move with demand, rank, snippet, or seasonality."
+	],
+	"profiles": {
+		"jordi-hays": {
+			"page": {
+				"clicks": 34,
+				"impressions": 2730,
+				"ctr_pct": 1.2454212454212454,
+				"position": 5.266300366300366
+			},
+			"families": {
+				"exact_name": {
+					"clicks": 9,
+					"impressions": 940,
+					"ctr_pct": 0.9574468085106382,
+					"position": 6.241489361702127
+				},
+				"biography": {
+					"clicks": 9,
+					"impressions": 471,
+					"ctr_pct": 1.910828025477707,
+					"position": 4.352441613588111
+				},
+				"personality": {
+					"clicks": 0,
+					"impressions": 0,
+					"ctr_pct": 0,
+					"position": null
+				},
+				"other": {
+					"clicks": 3,
+					"impressions": 281,
+					"ctr_pct": 1.0676156583629894,
+					"position": 4.056939501779359
+				}
+			},
+			"queries": [
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays",
+					"family": "exact_name",
+					"clicks": 9,
+					"impressions": 940,
+					"ctr_pct": 0.9574468085106382,
+					"position": 6.241489361702127
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays age",
+					"family": "biography",
+					"clicks": 6,
+					"impressions": 278,
+					"ctr_pct": 2.158273381294964,
+					"position": 4.780575539568345
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays wife",
+					"family": "biography",
+					"clicks": 2,
+					"impressions": 82,
+					"ctr_pct": 2.4390243902439024,
+					"position": 3.073170731707317
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays height",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 28,
+					"ctr_pct": 0,
+					"position": 4
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays net worth",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 25,
+					"ctr_pct": 0,
+					"position": 5.44
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays tbpn",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 24,
+					"ctr_pct": 0,
+					"position": 7.625
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordihays",
+					"family": "other",
+					"clicks": 1,
+					"impressions": 20,
+					"ctr_pct": 5,
+					"position": 5.55
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordy hays",
+					"family": "other",
+					"clicks": 1,
+					"impressions": 19,
+					"ctr_pct": 5.263157894736842,
+					"position": 5.052631578947368
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi tbpn",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 17,
+					"ctr_pct": 0,
+					"position": 6.823529411764706
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "how old is jordi hays",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 16,
+					"ctr_pct": 0,
+					"position": 4.0625
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hayes",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 13,
+					"ctr_pct": 0,
+					"position": 2.8461538461538463
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays wikipedia",
+					"family": "biography",
+					"clicks": 1,
+					"impressions": 12,
+					"ctr_pct": 8.333333333333332,
+					"position": 4.666666666666666
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordy tbpn",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 12,
+					"ctr_pct": 0,
+					"position": 6.75
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "tbpn hosts",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 12,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "who is jordi hays",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 12,
+					"ctr_pct": 0,
+					"position": 2.833333333333333
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "joe rogan net worth",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 11,
+					"ctr_pct": 0,
+					"position": 2.8181818181818183
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "highest paid podcasters 2026",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 9,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays background",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 9,
+					"ctr_pct": 0,
+					"position": 4
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays linkedin",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 8,
+					"ctr_pct": 0,
+					"position": 3.25
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "john coogan",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 7,
+					"ctr_pct": 0,
+					"position": 3.7142857142857144
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays house",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 7,
+					"ctr_pct": 0,
+					"position": 7.571428571428571
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordy hayes",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 7,
+					"ctr_pct": 0,
+					"position": 3.5714285714285716
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "tbpn founders",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 7,
+					"ctr_pct": 0,
+					"position": 1.1428571428571428
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "highest paid podcasters",
+					"family": "other",
+					"clicks": 1,
+					"impressions": 6,
+					"ctr_pct": 16.666666666666664,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hayes age",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 6,
+					"ctr_pct": 0,
+					"position": 5.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "tbpn jordi hays",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 6,
+					"ctr_pct": 0,
+					"position": 6.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "how old is jordi",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 5,
+					"ctr_pct": 0,
+					"position": 5.6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "tbpn",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 5,
+					"ctr_pct": 0,
+					"position": 3.4
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "highest paid podcaster in the world",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 4,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "tbpn podcast hosts",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 4,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "tbpn podcast",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 1.6666666666666665
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "alex cooper net worth",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "forbes highest paid podcasters",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "highest paid podcaster",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "no. 1 podcaster in the world",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "richest podcasters",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "tbpn host",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "tbpn jordi",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 7
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "who are the highest paid podcasters",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "are they married?",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "ashley flowers",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "best podcaster in the world",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "biggest podcaster in world",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "can you predict",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "che età ha ?",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "compare",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "emma chamberlain net worth",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "highest paid podcast hosts",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "highest podcast earners",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "highest-paid podcasters",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "how do podcasts make money?",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "how many podcasts are there in the world",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "how much do podcasters pay their guests",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "how much does joe rogan pay his guests",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "how much does raj shamani charge for a podcast",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "how old is tom segura",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "how to create a podcast on spotify",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "hvor gammel er de",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "i've had it podcast sponsors",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jake sullivan podcast",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jennifer welch podcast sponsors",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 7
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "joe rogan",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "joe rogan cars",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 4
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "joe rogan ufc salary",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "john coogan and jordi hays",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "john coogan jordi hays",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "jordi hays and john coogan",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 4
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "luisa dal din",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "matan even",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "matt barnes career earnings",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "michael cera smartless",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "million dollaz worth of game podcast",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "most podcast subscribers",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "raj shamani",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "richest podcaster in the world",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "richest podcasters in the world",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "tbpn acquisition",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "top 10",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 4
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "top 10 highest-paid podcasters",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "top 20 podcaster in world",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 4
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "top podcasts 2026",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "what is her name",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "who is the biggest podcaster in the world",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "who is the highest paid podcaster",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "who is the most successful podcaster",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 7
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "who is the number 1 podcaster in the world",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "who is the number one podcaster in the world",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "who owns tbpn",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "world best podcaster",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "world no 2 podcaster",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "world number 1 podcaster",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "world's biggest podcaster",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "world's no 1 podcaster",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "world's no.1 podcaster",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "world's number one podcaster",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "worlds number 1 podcaster",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "worlds top podcasters",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "worlds top podcasters list",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "кто его жена?",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 7
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"query": "состояние",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 6
+				}
+			],
+			"page_variants": [
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays",
+					"clicks": 34,
+					"impressions": 2730,
+					"ctr_pct": 1.2454212454212454,
+					"position": 5.266300366300366
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays#why-jordi-hays-reads-as-an-enneagram-type-3",
+					"clicks": 0,
+					"impressions": 1505,
+					"ctr_pct": 0,
+					"position": 7.527574750830564
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays#what-is-jordi-hayss-personality-type",
+					"clicks": 0,
+					"impressions": 1494,
+					"ctr_pct": 0,
+					"position": 7.532797858099063
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays#capital-made-attention-part-of-the-product",
+					"clicks": 0,
+					"impressions": 843,
+					"ctr_pct": 0,
+					"position": 7.577698695136418
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays#why-did-openai-acquire-tbpn",
+					"clicks": 0,
+					"impressions": 842,
+					"ctr_pct": 0,
+					"position": 7.5736342042755345
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays#golden-retriever-mode-is-a-type-3-designing-a-posture",
+					"clicks": 0,
+					"impressions": 841,
+					"ctr_pct": 0,
+					"position": 7.577883472057075
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays#tbpn-makes-spontaneity-on-a-schedule",
+					"clicks": 0,
+					"impressions": 840,
+					"ctr_pct": 0,
+					"position": 7.575
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays#the-newspaper-came-before-the-studio",
+					"clicks": 0,
+					"impressions": 832,
+					"ctr_pct": 0,
+					"position": 7.581730769230769
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/jordi-hays#branded-native-was-the-same-trick-on-a-bigger-target",
+					"clicks": 0,
+					"impressions": 20,
+					"ctr_pct": 0,
+					"position": 7.45
+				}
+			]
+		},
+		"john-coogan": {
+			"page": {
+				"clicks": 3,
+				"impressions": 441,
+				"ctr_pct": 0.6802721088435374,
+				"position": 7.478458049886621
+			},
+			"families": {
+				"exact_name": {
+					"clicks": 0,
+					"impressions": 184,
+					"ctr_pct": 0,
+					"position": 7.309782608695652
+				},
+				"biography": {
+					"clicks": 1,
+					"impressions": 41,
+					"ctr_pct": 2.4390243902439024,
+					"position": 9.073170731707316
+				},
+				"personality": {
+					"clicks": 0,
+					"impressions": 0,
+					"ctr_pct": 0,
+					"position": null
+				},
+				"other": {
+					"clicks": 0,
+					"impressions": 21,
+					"ctr_pct": 0,
+					"position": 12.619047619047619
+				}
+			},
+			"queries": [
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan",
+					"family": "exact_name",
+					"clicks": 0,
+					"impressions": 184,
+					"ctr_pct": 0,
+					"position": 7.309782608695652
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan wife",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 14,
+					"ctr_pct": 0,
+					"position": 10.214285714285714
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan college",
+					"family": "biography",
+					"clicks": 1,
+					"impressions": 12,
+					"ctr_pct": 8.333333333333332,
+					"position": 9.083333333333334
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "if i asked john coogan the following: \"how does your founder-mode heuristic shape your decisions?\" what would they say?",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 8,
+					"ctr_pct": 0,
+					"position": 6.625
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan education",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 7,
+					"ctr_pct": 0,
+					"position": 10.142857142857142
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "if i asked john coogan the following: \"what are you excited about these days?\" what would they say?",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 8.666666666666668
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan height",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 11.333333333333334
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan lucy",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 13.666666666666666
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "where did john coogan go to college",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 4.333333333333334
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan tbpn",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 33
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "if i asked john coogan the following: \"how can i utilize alternative media to get my company story across?\" what would they say?",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan age",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan linkedin",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 20
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan net worth",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "john coogan soylent",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 18
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "jon coogan",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 18
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"query": "主持人背景",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 22
+				}
+			],
+			"page_variants": [
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan",
+					"clicks": 3,
+					"impressions": 441,
+					"ctr_pct": 0.6802721088435374,
+					"position": 7.478458049886621
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan#what-is-john-coogans-personality-type",
+					"clicks": 0,
+					"impressions": 48,
+					"ctr_pct": 0,
+					"position": 8.458333333333332
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan#who-is-john-coogan",
+					"clicks": 0,
+					"impressions": 48,
+					"ctr_pct": 0,
+					"position": 8.458333333333332
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan#lucy-and-the-usefulness-of-a-closed-door",
+					"clicks": 0,
+					"impressions": 43,
+					"ctr_pct": 0,
+					"position": 8.651162790697676
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan#pasadena-gave-him-the-ocean-and-outer-space",
+					"clicks": 0,
+					"impressions": 27,
+					"ctr_pct": 0,
+					"position": 8.333333333333332
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/john-coogan#soylent-taught-him-what-a-strange-idea-can-unlock",
+					"clicks": 0,
+					"impressions": 24,
+					"ctr_pct": 0,
+					"position": 8.791666666666668
+				}
+			]
+		},
+		"leila-hormozi": {
+			"page": {
+				"clicks": 11,
+				"impressions": 406,
+				"ctr_pct": 2.70935960591133,
+				"position": 6.219211822660099
+			},
+			"families": {
+				"exact_name": {
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				"biography": {
+					"clicks": 2,
+					"impressions": 99,
+					"ctr_pct": 2.0202020202020203,
+					"position": 5.313131313131313
+				},
+				"personality": {
+					"clicks": 0,
+					"impressions": 0,
+					"ctr_pct": 0,
+					"position": null
+				},
+				"other": {
+					"clicks": 1,
+					"impressions": 46,
+					"ctr_pct": 2.1739130434782608,
+					"position": 9.826086956521738
+				}
+			},
+			"queries": [
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi maiden name",
+					"family": "biography",
+					"clicks": 2,
+					"impressions": 68,
+					"ctr_pct": 2.941176470588235,
+					"position": 3.3088235294117645
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila naghshineh",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 20,
+					"ctr_pct": 0,
+					"position": 6.2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "did leila hormozi go to college",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 9,
+					"ctr_pct": 0,
+					"position": 5.555555555555555
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "is leila hormozi persian",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 8,
+					"ctr_pct": 0,
+					"position": 10.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi college",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 8,
+					"ctr_pct": 0,
+					"position": 7.125
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi name before marriage",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 5,
+					"ctr_pct": 0,
+					"position": 2.8
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi real name",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 5,
+					"ctr_pct": 0,
+					"position": 5.8
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi parents",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 4,
+					"ctr_pct": 0,
+					"position": 10.75
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "evaluate the marketing and communications company leila hormozi on first-gen entrepreneurship",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi",
+					"family": "exact_name",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "what ethnicity is leila hormozi",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 8.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi mother",
+					"family": "other",
+					"clicks": 1,
+					"impressions": 1,
+					"ctr_pct": 100,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "alex hormozi wife ethnicity",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 57
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "does leila hormozi have a degree",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "evaluate the marketing and communications company leila hormozi on side hustle to business",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 11
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "how old is leila hormozi",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 54
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "is leila hormozi iranian",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 53
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi degree",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 10
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi is she a man",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 10
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi jewish",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 54
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi origin",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi who is she",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi wiki",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 47
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"query": "leila hormozi young",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 11
+				}
+			],
+			"page_variants": [
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi",
+					"clicks": 11,
+					"impressions": 406,
+					"ctr_pct": 2.70935960591133,
+					"position": 6.219211822660099
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi#leila-hormozis-childhood-trauma-and-emotional-shutdown",
+					"clicks": 0,
+					"impressions": 71,
+					"ctr_pct": 0,
+					"position": 4.591549295774648
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi#how-leila-hormozi-performs-composure",
+					"clicks": 0,
+					"impressions": 67,
+					"ctr_pct": 0,
+					"position": 4.537313432835822
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi#what-is-leila-hormozis-personality-type",
+					"clicks": 0,
+					"impressions": 41,
+					"ctr_pct": 0,
+					"position": 4.902439024390244
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi#who-is-leila-hormozi",
+					"clicks": 0,
+					"impressions": 41,
+					"ctr_pct": 0,
+					"position": 4.902439024390244
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi#how-leila-hormozi-met-alex-hormozi",
+					"clicks": 0,
+					"impressions": 39,
+					"ctr_pct": 0,
+					"position": 4.794871794871795
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/leila-hormozi#why-leila-stayed-when-alex-lost-everything",
+					"clicks": 0,
+					"impressions": 38,
+					"ctr_pct": 0,
+					"position": 4.815789473684211
+				}
+			]
+		},
+		"ashby": {
+			"page": {
+				"clicks": 15,
+				"impressions": 3296,
+				"ctr_pct": 0.45509708737864074,
+				"position": 8.049150485436893
+			},
+			"families": {
+				"exact_name": {
+					"clicks": 5,
+					"impressions": 2122,
+					"ctr_pct": 0.23562676720075398,
+					"position": 8.123939679547597
+				},
+				"biography": {
+					"clicks": 1,
+					"impressions": 228,
+					"ctr_pct": 0.43859649122807015,
+					"position": 8.75
+				},
+				"personality": {
+					"clicks": 0,
+					"impressions": 0,
+					"ctr_pct": 0,
+					"position": null
+				},
+				"other": {
+					"clicks": 4,
+					"impressions": 331,
+					"ctr_pct": 1.2084592145015105,
+					"position": 9.11178247734139
+				}
+			},
+			"queries": [
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence",
+					"family": "exact_name",
+					"clicks": 5,
+					"impressions": 2122,
+					"ctr_pct": 0.23562676720075398,
+					"position": 8.123939679547597
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby comedian",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 193,
+					"ctr_pct": 0,
+					"position": 9.49740932642487
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby real name",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 35,
+					"ctr_pct": 0,
+					"position": 8.4
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "where is ashby from",
+					"family": "biography",
+					"clicks": 1,
+					"impressions": 33,
+					"ctr_pct": 3.0303030303030303,
+					"position": 10
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence boyfriend",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 32,
+					"ctr_pct": 0,
+					"position": 9.40625
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence real name",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 19,
+					"ctr_pct": 0,
+					"position": 9.105263157894736
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence parents",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 18,
+					"ctr_pct": 0,
+					"position": 5.944444444444445
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "where does ashby live",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 18,
+					"ctr_pct": 0,
+					"position": 9.666666666666666
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "who is ashby florence",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 18,
+					"ctr_pct": 0,
+					"position": 8.722222222222221
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby comedian age",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 16,
+					"ctr_pct": 0,
+					"position": 9.625
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby snl",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 16,
+					"ctr_pct": 0,
+					"position": 8.1875
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "how did ashby get famous",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 12,
+					"ctr_pct": 0,
+					"position": 6.666666666666667
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence lorax",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 9,
+					"ctr_pct": 0,
+					"position": 7.888888888888889
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "is ashby on snl",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 9,
+					"ctr_pct": 0,
+					"position": 10.666666666666666
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence where is she from",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 8,
+					"ctr_pct": 0,
+					"position": 7.75
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashbyflorence",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 8,
+					"ctr_pct": 0,
+					"position": 11.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby content creator",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 7,
+					"ctr_pct": 0,
+					"position": 10.142857142857142
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "what is ashby's real name",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 7,
+					"ctr_pct": 0,
+					"position": 7.714285714285714
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence movie",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 6,
+					"ctr_pct": 0,
+					"position": 10.166666666666666
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence wikipedia",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 6,
+					"ctr_pct": 0,
+					"position": 8.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashbys real name",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 5,
+					"ctr_pct": 0,
+					"position": 10.2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "why is ashby famous",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 5,
+					"ctr_pct": 0,
+					"position": 6.8
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence merch",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 4,
+					"ctr_pct": 0,
+					"position": 7.75
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence partner",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 4,
+					"ctr_pct": 0,
+					"position": 10
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence smosh",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 4,
+					"ctr_pct": 0,
+					"position": 8.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence trans",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 4,
+					"ctr_pct": 0,
+					"position": 8.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence hamilton",
+					"family": "other",
+					"clicks": 1,
+					"impressions": 3,
+					"ctr_pct": 33.33333333333333,
+					"position": 7
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florance",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 8.333333333333332
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence birthday",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 10.333333333333334
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby tiktok real name",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 8
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "how old is ashby",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 9.666666666666666
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "is ashby her real name",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 7
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "what's ashby's real name",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 8.333333333333332
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "where is ashby florence from",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 8.666666666666668
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence mom",
+					"family": "other",
+					"clicks": 1,
+					"impressions": 2,
+					"ctr_pct": 50,
+					"position": 8
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence virginia",
+					"family": "other",
+					"clicks": 1,
+					"impressions": 2,
+					"ctr_pct": 50,
+					"position": 4
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "_ashbyflorence_",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 11
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence ben hunt",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence college",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 6.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby hamilton",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 11.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "how tall is ashby florence",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 9.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "what is ashbys real name",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 9
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "who is ashby",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 10.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby cameo",
+					"family": "other",
+					"clicks": 1,
+					"impressions": 1,
+					"ctr_pct": 100,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby comedian boyfriend",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby dwts",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence disability",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence graphic design",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence height",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 10
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby florence hot",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 11
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby gru",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 10
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby influencer",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 35
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby person",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 11
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashby.",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "ashbyy",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "begging ashby for more does not help today",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "does ashby florence have a disability",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "how old is ashby tiktok",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 11
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "is ashby's real name ashby",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 9
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "site:9takes.com",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "where did ashby go to college",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 3
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"query": "whos ashby",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 11
+				}
+			],
+			"page_variants": [
+				{
+					"page": "https://9takes.com/personality-analysis/ashby",
+					"clicks": 15,
+					"impressions": 3296,
+					"ctr_pct": 0.45509708737864074,
+					"position": 8.049150485436893
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby#what-is-ashbys-personality-type",
+					"clicks": 0,
+					"impressions": 118,
+					"ctr_pct": 0,
+					"position": 8.050847457627118
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby#who-is-ashby-florence",
+					"clicks": 0,
+					"impressions": 118,
+					"ctr_pct": 0,
+					"position": 8.050847457627118
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby#ten-days-in-a-fevered-daze",
+					"clicks": 0,
+					"impressions": 99,
+					"ctr_pct": 0,
+					"position": 8
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/ashby#the-detour-that-built-the-instrument",
+					"clicks": 0,
+					"impressions": 99,
+					"ctr_pct": 0,
+					"position": 8
+				}
+			]
+		},
+		"david-friedberg": {
+			"page": {
+				"clicks": 2,
+				"impressions": 737,
+				"ctr_pct": 0.27137042062415195,
+				"position": 6.886024423337856
+			},
+			"families": {
+				"exact_name": {
+					"clicks": 0,
+					"impressions": 336,
+					"ctr_pct": 0,
+					"position": 3.488095238095238
+				},
+				"biography": {
+					"clicks": 0,
+					"impressions": 105,
+					"ctr_pct": 0,
+					"position": 12.676190476190476
+				},
+				"personality": {
+					"clicks": 0,
+					"impressions": 0,
+					"ctr_pct": 0,
+					"position": null
+				},
+				"other": {
+					"clicks": 1,
+					"impressions": 97,
+					"ctr_pct": 1.0309278350515463,
+					"position": 11.422680412371134
+				}
+			},
+			"queries": [
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg",
+					"family": "exact_name",
+					"clicks": 0,
+					"impressions": 336,
+					"ctr_pct": 0,
+					"position": 3.488095238095238
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg wife",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 78,
+					"ctr_pct": 0,
+					"position": 11.076923076923077
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "allison broude friedberg",
+					"family": "other",
+					"clicks": 1,
+					"impressions": 26,
+					"ctr_pct": 3.8461538461538463,
+					"position": 9.538461538461538
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "dave friedberg",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 17,
+					"ctr_pct": 0,
+					"position": 5.9411764705882355
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "is david friedberg married",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 16,
+					"ctr_pct": 0,
+					"position": 11.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg gay",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 6,
+					"ctr_pct": 0,
+					"position": 6.666666666666667
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg parents",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 6,
+					"ctr_pct": 0,
+					"position": 7.166666666666667
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "allison broude",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 5,
+					"ctr_pct": 0,
+					"position": 6.6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg wiki",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 5,
+					"ctr_pct": 0,
+					"position": 12.6
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david albert friedberg",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 4,
+					"ctr_pct": 0,
+					"position": 9.75
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg family",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 4,
+					"ctr_pct": 0,
+					"position": 9
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg married",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 4,
+					"ctr_pct": 0,
+					"position": 8.75
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "allison friedberg",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 3,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david freidberg",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 38
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg company",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 30
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg net worth",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 27.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg spouse",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 36.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg wife angela",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg wikipedia",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 23.5
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedburg",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 13
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "friedberg david",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 2,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "albert friedberg",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 43
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david freidburg",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david fridberg",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 24
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david frieburg",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 1
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg age",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 22
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg education",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 61
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg ohalo",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 86
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "david friedberg wife age",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 40
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "friedberg all in",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 35
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "is david friedberg a billionaire",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 36
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "jason friedberg net worth",
+					"family": "biography",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 23
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"query": "monsanto climate corp ceo",
+					"family": "other",
+					"clicks": 0,
+					"impressions": 1,
+					"ctr_pct": 0,
+					"position": 35
+				}
+			],
+			"page_variants": [
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg",
+					"clicks": 2,
+					"impressions": 737,
+					"ctr_pct": 0.27137042062415195,
+					"position": 6.886024423337856
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg#what-is-david-friedbergs-personality-type",
+					"clicks": 0,
+					"impressions": 18,
+					"ctr_pct": 0,
+					"position": 10.777777777777779
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg#cape-town-to-los-angeles-with-nothing",
+					"clicks": 0,
+					"impressions": 14,
+					"ctr_pct": 0,
+					"position": 10.357142857142858
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg#the-11-billion-education-in-humility",
+					"clicks": 0,
+					"impressions": 9,
+					"ctr_pct": 0,
+					"position": 12.222222222222221
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg#the-astrophysicist-in-the-card-room",
+					"clicks": 0,
+					"impressions": 5,
+					"ctr_pct": 0,
+					"position": 12.2
+				},
+				{
+					"page": "https://9takes.com/personality-analysis/david-friedberg#watching-the-bike-hut-disappear",
+					"clicks": 0,
+					"impressions": 5,
+					"ctr_pct": 0,
+					"position": 12.2
+				}
+			]
+		}
+	}
+}

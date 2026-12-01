@@ -459,7 +459,7 @@ The nearly 3.5 million pages of documents are answering that question. The psych
 - Added "each sweetheart plea deal proved empirically that the rules didn't apply" to close the Darwinian section.
 
 **Sources:**
-- Breaking Points coverage: see docs/research/epstein/ for full transcripts
+- Breaking Points coverage (full transcripts kept out of the public repo)
 - Primary citations inline throughout article
 - Virginia Heffernan, The Nerve: https://www.thenerve.news/p/epstein-billionaires-eugenics-project-harvard-academia-john-brockman
 - Harvard Program for Evolutionary Dynamics / Martin Nowak: Harvard Magazine, March 2021

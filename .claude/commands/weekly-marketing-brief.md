@@ -1,4 +1,7 @@
-<!-- .claude/commands/weekly-marketing-brief.md -->
+---
+description: 'Weekly cron (Mondays): launch marketing-pm for the dated marketing status brief and marketing log entry.'
+disable-model-invocation: true
+---
 
 # Weekly Marketing Brief
 

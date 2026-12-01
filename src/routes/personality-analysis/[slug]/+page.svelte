@@ -1,7 +1,7 @@
 <!-- src/routes/personality-analysis/[slug]/+page.svelte -->
 <!--
   /personality-analysis/[slug] — Streetlamp Symposium V5.
-  Phase 5 page #2 of docs/design/2026-05-04-rollout-plan.md.
+  Phase 5 page #2 of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md).
 
   Restyle, don't rewrite: long-form blog page wrapped in a V5 case-file
   header. All imported blog components (ArticleSubTitle,

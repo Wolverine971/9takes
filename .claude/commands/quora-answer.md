@@ -1,3 +1,8 @@
+---
+description: 'Stage 2 of Quora: draft post-ready answers for the questions queued by /quora-warmup and mark them Drafted in the log. Use for "draft Quora answers".'
+argument-hint: '[YYYY-MM-DD | session doc path]'
+---
+
 # Quora Answer — 9takes / DJ Wayne
 
 You are drafting Quora answers for **DJ Wayne (9takes)** based on a queued session doc from `/quora-warmup`.
@@ -25,10 +30,12 @@ Create the answers doc by deriving it from the warmup filename:
 - Replace `_quora-warmup` with `_quora-answers`
 - Preserve any suffixes like `-pm`
 
-Examples:
+Naming pattern:
 
-- `2026-04-13_quora-warmup.md` → `2026-04-13_quora-answers.md`
-- `2026-04-13_quora-warmup-pm.md` → `2026-04-13_quora-answers-pm.md`
+- `YYYY-MM-DD_quora-warmup.md` → `YYYY-MM-DD_quora-answers.md`
+- `YYYY-MM-DD_quora-warmup-pm.md` → `YYYY-MM-DD_quora-answers-pm.md`
+
+Past sessions are not kept in the repo (the archive folder the README names was never committed; old docs live only in git history). If no completed warmup session exists, stop and tell DJ to run `/quora-warmup` first.
 
 Never overwrite a different same-day answers doc.
 
@@ -147,7 +154,6 @@ These phrases and patterns make answers sound AI-generated. Never use them:
 
 **Punctuation:**
 
-- No em dashes. Period.
 - Minimal semicolons. If you reach for one, try a period first.
 - Bullet points only for type breakdowns, not for everything
 

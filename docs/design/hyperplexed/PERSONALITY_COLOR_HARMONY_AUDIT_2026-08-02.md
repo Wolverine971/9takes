@@ -2,6 +2,8 @@
 
 # Personality Color Harmony Audit And Work Log
 
+> **Historical (banner added 2026-11-30):** written under the retired Streetlamp Symposium identity. Its amber / stone / ink token recipes and light-mode notes are not current guidance. Use `docs/brand/cold-light.md` and `docs/design-system.md`.
+
 **Audited:** 2026-08-02  
 **Rechecked:** 2026-08-03  
 **Decision:** Option A — contained legacy violet  

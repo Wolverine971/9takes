@@ -8,8 +8,7 @@ related:
   - ../voice-and-tone.md
   - ./posts-queue.md
   - ../templates/visual-formatting.md
-  - ../../content-generation/midjourney_prompt_templates.md
-  - ../../content-generation/image-prompts/
+  - ../../brand/cold-light.md
 path: docs/twitter/execution/post-crafting-guide.md
 ---
 
@@ -585,185 +584,39 @@ Here's the framework that helped me [solve it]:
 
 ---
 
-## Part 13: Image Generation with Midjourney
+## Part 13: Images (Cold Light)
 
-Images increase Twitter engagement by 40%. For high-impact posts, generate custom visuals using Midjourney with the 9takes Greek statue aesthetic.
+Images help threads and "9 takes" posts. All 9takes visuals follow **Cold Light**
+([`docs/brand/cold-light.md`](../../brand/cold-light.md)): dark only, Night `#01010D` background,
+indigo / lavender accents, mint only on a call to action. **Never amber, gold, orange or warm light,
+and no per-type accent colors in images.**
 
-### When to Use Images
+**Agents never generate images.** No Midjourney runs, OpenRouter, Gemini or other image APIs.
 
-**HIGH VALUE** (always recommend):
+### Text cards (quotes, questions, the movement line)
 
-- Threads (increases read-through rate)
-- "9 Takes" format (9 types, 9 reactions)
-- Shadow content (manipulation, self-sabotage, toxic traits)
-- Mental health content (anxiety, overthinking, depression)
-- Emotional/vulnerable content
+Render them from code with the brand-card renderer, the same one the site's link previews use:
 
-**MEDIUM VALUE** (suggest when time allows):
-
-- Type-specific deep dives
-- Controversial takes
-- Quote tweets with strong roast angle
-
-**SKIP IMAGES FOR:**
-
-- Quick questions seeking replies
-- Time-sensitive trending takes
-- Simple polls
-- MBTI bridge quote-tweets (original tweet is the visual)
-
-### 9takes Visual Brand: Greek Statue Aesthetic
-
-All 9takes images use Greek marble statues expressing modern emotions and situations. This creates a distinctive, recognizable brand that conveys:
-
-- Timeless wisdom meets modern psychology
-- Classical beauty with psychological depth
-- Sophisticated yet accessible
-
-**Core Visual Elements:**
-
-- Marble Greek statues doing contemporary things
-- Black/white/grey base palette
-- Subtle color accents matching content tone
-- Cinematic, moody lighting
-- Emotional depth in expressions
-- Psychological metaphors visualized
-
-### Twitter Image Specifications
-
-| Element      | Specification                      |
-| ------------ | ---------------------------------- |
-| Dimensions   | 1200 x 675 px optimal              |
-| Aspect Ratio | 16:9 (--ar 16:9 in Midjourney)     |
-| Format       | JPG/PNG (download from Midjourney) |
-| Alt text     | Always add for accessibility       |
-
-### Base Prompt Template
-
-Use this template and customize the bracketed sections:
-
-```
-greek statue [ACTION/EMOTION], [SETTING OR CONTEXT], [KEY VISUAL METAPHOR], marble texture, [ACCENT_COLOR] accents, Unreal Engine, Cinematic, portrait Photography, Shot on 50mm lens, Depth of Field, hyper-detailed, beautifully color graded, 32k, [LIGHTING_MOOD], Global Illumination, Ray Tracing Global Illumination, hypermaximalist, elegant, hyper realistic --ar 16:9 --stylize 200
+```bash
+pnpm brand:card -- --list                                   # presets, templates, formats
+pnpm brand:card -- --preset x-movement --out movement.png  # X: the movement belief
+pnpm brand:card -- --template question --format x-post --question "..." --out q.png
+pnpm brand:card -- --template statement --format x-post --headline "..." --voice "..." --out s.png
 ```
 
-### Content Pillar → Prompt Examples
+Copy and presets live in `src/lib/brand/brandCardPresets.ts`. Never show what a take says before
+someone answers.
 
-#### Shadow Content (Manipulation, Toxic Traits)
+### Statue images (threads, shadow content, mental health)
 
-```
-greek statue with puppet strings extending from fingers toward another statue, manipulative expression hidden behind charming facade, the controlled statue beginning to notice and pull away, dramatic chiaroscuro lighting, black white and grey with subtle golden light of awareness breaking through, Unreal Engine, Cinematic, portrait Photography, Shot on 50mm lens, Depth of Field, hyper-detailed, beautifully color graded, 32k, Moody Lighting, Cinematic Lighting, Global Illumination, Ray Tracing Global Illumination, hypermaximalist, elegant, hyper realistic --ar 16:9 --stylize 200
-```
+Write the prompt with the `midjourney-prompt` skill to the Cold Light statue spec: dry, matte,
+weathered grey Greek marble, blank carved eyes, one light from the upper left, black background,
+restrained expression, no text, no warm light. Ask for neutral grey stone; the indigo tint ramp is
+applied afterward with `sharp`. **Hand the finished prompt to DJ, who runs it himself in ChatGPT.**
+Use 16:9 for X (1600 x 900).
 
-#### Mental Health (Anxiety, Overthinking)
-
-```
-greek statue with swirling translucent thought spirals emanating from head, hands on temples, overwhelmed expression, multiple faded ghost versions of same statue representing racing thoughts, marble texture, blue and purple ethereal light representing mental activity, Unreal Engine, Cinematic, portrait Photography, Shot on 50mm lens, Depth of Field, hyper-detailed, beautifully color graded, 32k, Cinematic Lighting, Global Illumination, Ray Tracing Global Illumination, hypermaximalist, elegant, hyper realistic --ar 16:9 --stylize 200
-```
-
-#### Self-Sabotage
-
-```
-greek statue looking down at its own hands holding chains that bind its own feet, internal conflict and self-imprisonment, face showing frustration and realization, dramatic shadows representing inner struggle, golden light breaking through symbolizing awareness, marble texture, Unreal Engine, Cinematic, portrait Photography, Shot on 50mm lens, Depth of Field, hyper-detailed, beautifully color graded, 32k, Dramatic Lighting, Global Illumination, Ray Tracing Global Illumination, hypermaximalist, elegant, hyper realistic --ar 16:9 --stylize 200
-```
-
-#### Relationship Content (Red Flags, Dating)
-
-```
-two greek statues in tension, one pulling away showing healthy boundaries while other reaches with desperate clingy expression, relationship dynamics visualization, dramatic lighting revealing power imbalance, black white and grey with warm golden glow on the boundary-setter, Unreal Engine, Cinematic, portrait Photography, Shot on 50mm lens, Depth of Field, hyper-detailed, beautifully color graded, 32k, Dramatic Lighting, Global Illumination, Ray Tracing Global Illumination, hypermaximalist, elegant, hyper realistic --ar 16:9 --stylize 200
-```
-
-#### 9 Takes Format (Signature)
-
-```
-nine greek statues arranged in circle each displaying distinctly different emotional reaction to same situation, varied expressions and body language representing different personality types, dramatic spotlight illuminating center, subtle color coding differentiating each type, Unreal Engine, Cinematic, Ultra-Wide Angle, hyper-detailed, beautifully color graded, 32k, Cinematic Lighting, Global Illumination, Ray Tracing Global Illumination, hypermaximalist, elegant, hyper realistic --ar 16:9 --stylize 200
-```
-
-### Type-Specific Accent Colors
-
-When creating images focused on specific Enneagram types, use these color associations:
-
-| Type | Accent Color          | Lighting Mood        | Visual Metaphor                           |
-| ---- | --------------------- | -------------------- | ----------------------------------------- |
-| 1    | Gold/amber            | Dramatic, judgmental | Scales, measuring tools, magnifying glass |
-| 2    | Warm rose/pink        | Soft, glowing heart  | Extended arms, giving gesture, empty cup  |
-| 3    | Bright gold spotlight | Achievement, bright  | Podium, trophies, masks                   |
-| 4    | Deep purple/blue      | Moody, ethereal      | Dark water reflection, artistic elements  |
-| 5    | Cool blue             | Dim, candlelit       | Books, tower, observing from distance     |
-| 6    | Amber/warning         | Tension, shadows     | Vigilant stance, protective pose          |
-| 7    | Rainbow/vibrant       | Bright, dynamic      | Reaching for glowing orbs, motion         |
-| 8    | Deep red              | Dramatic, powerful   | Crossed arms, armor, commanding stance    |
-| 9    | Soft neutral          | Diffused, calm       | Mediating pose, slightly transparent      |
-
-### Crafting Custom Prompts
-
-**Step 1: Identify the core emotion/concept**
-
-- What's the psychological truth you're visualizing?
-- What would make someone stop scrolling?
-
-**Step 2: Choose the visual metaphor**
-
-- How can a Greek statue embody this concept?
-- What action, pose, or setting communicates it?
-
-**Step 3: Add emotional depth**
-
-- What facial expression captures this?
-- What's the internal experience?
-
-**Step 4: Set the mood with color/lighting**
-
-- What accent color fits the emotion?
-- Dramatic? Moody? Soft? Ethereal?
-
-**Step 5: Apply the technical template**
-
-- Add the standard Unreal Engine/Cinematic parameters
-- Use --ar 16:9 for Twitter
-- Use --stylize 200 for consistent quality
-
-### Example: From Tweet to Image
-
-**Tweet:** "Type 6s don't ask for reassurance because they don't trust you. They ask because they don't trust themselves."
-
-**Concept:** The internal doubt that drives external seeking
-
-**Visual Metaphor:** Greek statue looking at its own reflection with uncertainty while another statue (representing external validation) waits
-
-**Prompt:**
-
-```
-greek statue staring at its own fractured reflection in marble mirror, expression of deep self-doubt and internal questioning, another statue figure waiting in background representing sought reassurance, the reflected image showing uncertainty, amber warning light accents, dramatic shadows, Unreal Engine, Cinematic, portrait Photography, Shot on 50mm lens, Depth of Field, hyper-detailed, beautifully color graded, 32k, Tension Lighting, Global Illumination, Ray Tracing Global Illumination, hypermaximalist, elegant, hyper realistic --ar 16:9 --stylize 200
-```
-
-### Post-Generation Workflow
-
-1. **Generate in Midjourney** - Paste the prompt
-2. **Select best result** - Pick the image that best captures the concept (U1, U2, U3, or U4)
-3. **Upscale** - Use "Upscale (Subtle)" for cleaner finish
-4. **Download** - Save the high-res version
-5. **Post with tweet** - Attach directly to Twitter
-6. **Add alt text** - Describe the image for accessibility
-
-### Quick Prompt Reference Card
-
-| Content Type  | Key Prompt Elements                                |
-| ------------- | -------------------------------------------------- |
-| Overthinking  | thought spirals, ghost versions, hands on temples  |
-| Manipulation  | puppet strings, charming facade, awareness light   |
-| Self-sabotage | chains, two selves fighting, breaking through wall |
-| Relationship  | two statues, tension, boundaries, pulling away     |
-| Anxiety       | vigilant stance, scanning, shadows watching        |
-| Depression    | weight, sinking, grey tones, heaviness             |
-| Type roast    | type-specific pose/metaphor, accent color          |
-| 9 Takes       | nine statues, circle, different reactions          |
-
-### Reference Documentation
-
-For more examples and the full template library:
-
-- `/docs/content-generation/midjourney_prompt_templates.md` - Complete template system
-- `/docs/content-generation/image-prompts/` - Blog-specific prompt examples (adaptable for Twitter)
+**Skip images for** quick reactions, replies, and MBTI bridge quote-tweets (the original tweet is the
+visual).
 
 ---
 

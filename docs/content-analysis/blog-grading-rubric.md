@@ -259,6 +259,13 @@ is a gate, not just a weighted input. A beautifully written, undiscoverable blog
 
 ## Reference Examples (craft anchors — re-grade under v2 before trusting the overall)
 
+**Score anchors live elsewhere.** The band-by-band anchors `/grade_blog` brackets every draft against
+are frozen copies in `docs/content-analysis/calibration-anchors/2026-07-01/` (A Peter-Thiel, B
+Matt-Smith, C Alex-Warren and Henry-Cavill, D Mira-Murati, F Ghislaine-Maxwell outline). Never use
+the live drafts of those names in `src/blog/people/drafts/` as anchors: they have been revised and
+regraded since calibration. The posts in the table below are live pages that keep changing; use them
+for craft examples only, not to set a score.
+
 | Craft level | Blog           | Why (dimension highlights)                                                                                    |
 | ----------- | -------------- | ------------------------------------------------------------------------------------------------------------- |
 | Top         | Dave Portnoy   | Best hook in collection; Type 8 paradox drives every section; exceptional evidence + rhythm.                  |

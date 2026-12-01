@@ -14,15 +14,15 @@ Source → Template → Copy → Image prompts → Assembled deck → Post + eng
 
 Every stage already has a 9takes tool. None are connected. These workflows connect them.
 
-| Stage                       | Existing tool                                                                                      |
-| --------------------------- | -------------------------------------------------------------------------------------------------- |
-| Source content              | blog corpus, DB people analyses, `docs/instagram/post-ideas/2026-04-29_top-tier-people-tidbits.md` |
-| Idea extraction             | `/content-repurposing-engine`                                                                      |
-| Carousel copy               | `/distribute-instagram` (predates this decoding — does not yet follow the iklipse beats)           |
-| Image prompts               | `midjourney-prompt` skill (73+ proven templates; Greek-statue-with-emotion is canonical)           |
-| Image bytes + text-in-image | `gemini-imagegen` skill (Nano Banana Pro — badges, formula slides)                                 |
-| Assembly                    | `/admin/asset-generators`, Canva MCP                                                               |
-| Distribution + engagement   | `/distribute-instagram`, type-pond strategy, instrumented give-first funnel                        |
+| Stage                     | Existing tool                                                                                      |
+| ------------------------- | -------------------------------------------------------------------------------------------------- |
+| Source content            | blog corpus, DB people analyses, `docs/instagram/post-ideas/2026-04-29_top-tier-people-tidbits.md` |
+| Idea extraction           | `/content-repurposing-engine`                                                                      |
+| Carousel copy             | `/distribute-instagram` (predates this decoding — does not yet follow the iklipse beats)           |
+| Image prompts             | `midjourney-prompt` skill (Cold Light statue spec); DJ runs them in ChatGPT, agents never generate |
+| Text slides + badges      | `pnpm brand:card` (Cold Light renderer, `src/lib/brand/`; no image model)                          |
+| Assembly                  | `/admin/asset-generators`, Canva MCP (no AI generate)                                              |
+| Distribution + engagement | `/distribute-instagram`, type-pond strategy, instrumented give-first funnel                        |
 
 ---
 
@@ -30,7 +30,7 @@ Every stage already has a 9takes tool. None are connected. These workflows conne
 
 **Why:** `README.md`, `CAROUSEL-PLAYBOOK.md`, and `_TEMPLATE-9takes-carousel-system.md` overlapped ~80%. Three sources of truth means a command can't reliably inline "the spec." Collapsed to one.
 
-**Result:** [`CAROUSEL-SPEC.md`](./CAROUSEL-SPEC.md) is now the single canonical spec. `CAROUSEL-PLAYBOOK.md` and `_TEMPLATE-9takes-carousel-system.md` reduced to pointer stubs; `README.md` reduced to a folder index that points at the spec.
+**Result:** [`CAROUSEL-SPEC.md`](./CAROUSEL-SPEC.md) is now the single canonical spec. `CAROUSEL-PLAYBOOK.md` and `_TEMPLATE-9takes-carousel-system.md` were reduced to pointer stubs (deleted 2026-11-30); `README.md` reduced to a folder index that points at the spec.
 
 - **Input:** the three synthesis docs.
 - **Output:** `docs/ai-image-gen/CAROUSEL-SPEC.md` — based on `CAROUSEL-PLAYBOOK.md`, with the format menu + hooks table from `_TEMPLATE` and the named templates from `README` folded in. The per-post `source-analysis.md` files remain the evidence layer.
@@ -39,7 +39,7 @@ Every stage already has a 9takes tool. None are connected. These workflows conne
   2. The four modes — Generative / Diagnostic / Lookup / Gallery — with a "pick one" decision rule.
   3. The canonical beat list (★ = mandatory).
   4. The four formula-slide shapes (Venn / Pipeline / Pyramid / Inequality) + when to pick each.
-  5. The visual system + the non-negotiable brand swap (amber Streetlamp, dark-on-amber, Greek-statue imagery, fixed chrome).
+  5. The visual system + the non-negotiable brand swap (Cold Light colors, tinted grey statues, fixed chrome).
   6. The CTA menu (lead-magnet / participation / keyword), ranked.
   7. The format → length table.
 - **Definition of done:** README and \_TEMPLATE get reduced to short pointers at `CAROUSEL-SPEC.md` (keep the "how to add a new source" instructions in README). One spec, no drift.
@@ -62,7 +62,7 @@ A single self-sufficient slash command that runs the full transform. This is the
 1. **Resolve source.** Person → check the tidbits file first (`2026-04-29_top-tier-people-tidbits.md`); fall back to the DB analysis / blog text. Type → pull the enneagram blog. Blog path → read it.
 2. **Select mode + template** per the spec's decision rule (or honor the explicit arg).
 3. **Generate beat copy.** Produce every slide in the canonical beat order, with the mandatory ★ beats present. Emit the word-bank/taxonomy slide verbatim (the save-able payload) and exactly one bright formula/recap peak slide.
-4. **Generate image prompts.** For each photo slide, call the `midjourney-prompt` skill brief (Greek-statue-with-emotion) with the slide's named emotion. For text-bearing slides (badges, the formula peak), spec a `gemini-imagegen` brief instead.
+4. **Write image prompts and card commands.** For each photo slide, write a `midjourney-prompt` Cold Light statue prompt with the slide's named emotion, for DJ to run in ChatGPT. For text-bearing slides (badges, the formula peak), write the `pnpm brand:card` command instead. Never call an image model.
 5. **Emit assembly spec.** A slide-by-slide table: slide #, role, headline, subhead, image prompt or diagram spec, chrome (`9takes` / theme tag / `9takes.com`). Plus caption, the ranked CTA pick, and the comment-bait keyword.
 6. **Emit engagement plan.** Which Enneagram type this deck anchors, and the type-pond to engage that week (ties to the type-pond strategy memory).
 
@@ -82,7 +82,7 @@ The highest-value evergreen asset. Every synthesis doc names it #1, correctly: t
 - **Interstitial "quick rule" slides:** every ~2 types — "Want the truth fast? → Ask an 8. Want everyone to feel okay? → Ask a 9."
 - **The payload slide:** one light/inverted "SAVE THIS" recap card — all nine `Type = Emotion` lines. This is the screenshot the deck exists to create.
 - **CTA:** participation — "Comment your type" (best give-first funnel fit).
-- **Why build it by hand first:** it's the brand-proof. Validates the template, the amber system, and the Greek-statue image set before any of it gets automated. Then "The Nine at work / in love / in a crisis" are re-skins of the same deck — change the _Recognize by_ / _Driven by_ lines, keep the chassis.
+- **Why build it by hand first:** it's the brand-proof. Validates the template, the Cold Light colors, and the tinted statue image set before any of it gets automated. Then "The Nine at work / in love / in a crisis" are re-skins of the same deck — change the _Recognize by_ / _Driven by_ lines, keep the chassis.
 - **Strategic double-duty:** the type-pond memory flags **no published Type 2 or 9 anchor**. If you'd rather start smaller than a full 9-type deck, a single Type 2 or Type 9 Diagnostic deck fills that gap _and_ shakes out the template.
 - **Output:** a finished deck (Canva file via MCP, or asset-gen export) + the reusable template saved as a brand template.
 - **Dependencies:** Workflow 4 for the nine demo images.
@@ -107,11 +107,11 @@ Plug the decoded engine _into_ the blog pipeline so every post you ship daily su
 The decks live or die on the Greek-statue-emotion imagery. Generic AI faces = the exact "cheap AI" failure iklipse mocks. This loop enforces the bar.
 
 - **Loop:**
-  1. `midjourney-prompt` skill builds the brief for the slide's named emotion (Greek statue, real texture, real feeling — the anti-plastic-skin brief, which is itself on-message).
-  2. Generate.
-  3. **Vision critique pass:** read the image back — does the face actually carry the _named_ emotion? Is it on-brand amber? Any AI tells (plastic skin, broken hands, dead eyes)?
-  4. Regenerate with a tightened brief until it lands (cap at N iterations; log what got dropped).
-- **Text-bearing slides:** route to `gemini-imagegen` (Nano Banana Pro handles text-in-image cleanly) — the amber `Type N = Emotion` badges and the formula peak slide.
+  1. `midjourney-prompt` skill writes the prompt for the slide's named emotion (Cold Light statue: grey weathered marble, blank carved eyes, one light from the upper left, black background, no text).
+  2. **DJ generates it himself in ChatGPT on his subscription.** Agents never generate images (no OpenRouter, Gemini, Canva AI or other image API).
+  3. **Vision critique pass** on the file DJ saves: does the face carry the _named_ emotion? Neutral grey stone, no warm light? Any AI tells (plastic skin, broken hands)? Then apply the indigo tint ramp with `sharp`.
+  4. If it misses, hand DJ a tightened prompt (log what got dropped).
+- **Text-bearing slides:** render with `pnpm brand:card` (indigo `Type N = Emotion` badges, the formula peak slide). Never an image model.
 - **Reusable output:** a curated, on-brand **candid-emotion image set** that slides 3/5/9-type decks all draw from, so you're not regenerating per deck.
 - **Dependencies:** none hard; this is the subroutine Workflows 1 and 2 call.
 - **Definition of done:** a vetted image library keyed by emotion + a repeatable generate→critique→regenerate loop that other workflows invoke.
@@ -120,7 +120,7 @@ The decks live or die on the Greek-statue-emotion imagery. Generic AI faces = th
 
 ## Workflow 5 — "One Moment, Nine Reactions" (the funnel weapon)
 
-The strongest differentiator and the best give-first fit. One situation, nine identical-frame slides where only the number + reaction change. It _demos the product mechanic directly_.
+The strongest differentiator and the best give-first fit. One question, nine identical-frame slides where only the number + reaction change. It _demos the product mechanic directly_.
 
 - **Format:** Gallery (~9–11 slides). Cover (the situation) → 9 reaction slides → participation CTA.
 - **Engine:** freeze one scenario ("You got passed over for the promotion") → nine same-frame slides, `TYPE 1: "This was unfair and I can prove it." … TYPE 9: "It's fine. Probably for the best."`
@@ -143,7 +143,8 @@ The strongest differentiator and the best give-first fit. One situation, nine id
 
 ## Cross-cutting notes
 
-- **Brand swap is non-negotiable** on every workflow: amber Streetlamp, dark text on amber, Greek-statue-with-emotion, fixed chrome (`9takes` / theme tag / `9takes.com`). Never red/teal/rose for primary.
+- **Brand swap is non-negotiable** on every workflow: Cold Light (`docs/brand/cold-light.md`), tinted grey statues, mint only on the one CTA, fixed chrome (`9takes` / theme tag / `9takes.com`). Never amber or warm light; never red/teal/rose for primary.
+- **No agent image generation.** Agents write prompts for DJ and render text cards with `pnpm brand:card`.
 - **CTA default:** participation ("comment your type/number") over keyword lead-magnet — it's the better give-first funnel fit even though lead-magnet farms more raw comments.
 - **Type-pond tie-in:** every deck anchors one Enneagram type; engage that type's pond the same week. Current gap: no published Type 2 or 9 anchor.
 - **Measure the loop:** once a deck ships, log its engagement next to the iklipse source numbers (in [`CAROUSEL-SPEC.md`](./CAROUSEL-SPEC.md) §12) to confirm the pattern transfers. Don't assume — the comment-keyword→DM loop may be engagement theater; test on one deck first.

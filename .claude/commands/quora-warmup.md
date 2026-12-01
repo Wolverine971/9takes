@@ -1,4 +1,7 @@
-<!-- .claude/commands/quora-warmup.md -->
+---
+description: 'Stage 1 of Quora: find and rank the best questions for DJ to answer, update the question log, queue them for /quora-answer. Use for "Quora warmup".'
+argument-hint: '[--non-interactive]'
+---
 
 # Quora Warmup — 9takes / DJ Wayne
 

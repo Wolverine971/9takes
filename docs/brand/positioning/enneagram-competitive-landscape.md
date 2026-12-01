@@ -437,7 +437,7 @@ A **motivational personality framework** with:
 
 ### Where 9takes Has Product-Theory Alignment:
 
-The Enneagram's unique contribution -- "different motivations produce fundamentally different perspectives on the same situation" -- maps perfectly to 9takes' core mechanic. "One situation, 9 ways to see it" is not a tagline that works with DISC (4 ways to see it), MBTI (16 types but not organized around motivational perspectives), or the Big Five (continuous scores, no perspective-based framework).
+The Enneagram's unique contribution -- "different motivations produce fundamentally different perspectives on the same situation" -- maps perfectly to 9takes' core mechanic. "One question, nine perspectives" is not a promise that works with DISC (4 ways to see it), MBTI (16 types but not organized around motivational perspectives), or the Big Five (continuous scores, no perspective-based framework).
 
 The "give-first" mechanic (must contribute before viewing others' responses) leverages the Enneagram's insight that **each type genuinely sees reality differently** -- not just behaves differently, but perceives, filters, and interprets differently based on their core motivation. That's what makes the responses interesting. A Type 2 and a Type 5 don't just answer differently -- they're answering a fundamentally different question, because they're filtering through different fears and desires.
 

@@ -1,4 +1,7 @@
-<!-- .claude/commands/grade_blog.md -->
+---
+description: Grade a 9takes blog post or people profile against the calibrated rubric and anchors, with a score and prioritized fixes. Use for "grade <post>" or "is this ready?".
+argument-hint: <blog file or person>
+---
 
 # Blog Quality Grader
 
@@ -137,25 +140,34 @@ is a known inflation vector. Rules:
 
 ### Calibration Anchors
 
-Calibrated 2026-07-01 against an independent human-standard editorial audit. The named drafts
+Calibrated 2026-07-01 against an independent human-standard editorial audit. The anchor drafts
 scored 8.8–9.0 from this pipeline the same week; the audit re-graded them as shown. **That gap
 (≈1–2 points of inflation) is the failure mode you are being calibrated against.**
 
-| Score       | Reference                                         | Why                                                                                                                                                                                                                                                             |
-| ----------- | ------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
-| 9.5+ (A+)   | (none yet under v2)                               | Reserve. A 9.5 should happen a few times a year, not weekly.                                                                                                                                                                                                    |
-| 9.0-9.4 (A) | Peter Thiel (v1-era, approximate)                 | Novel thesis + signature detail + exceptional sourcing + tonal range. If you're scoring a formula-compliant draft here, re-check against the sameness and citability steps.                                                                                     |
-| 8.0-8.4 (B) | Matt-Smith draft (2026-06-28)                     | Genuinely strong: real tonal range (the joy section), removed an unverifiable claim, sharp fresh-eyes critique actually acted on. Still monocausal thesis, cherry-picked role gallery. **This is what "very good pipeline output" looks like — a B, not an A.** |
-| 7.0-7.9 (C) | Alex-Warren draft (2026-07-01), Henry Cavill (v1) | Competent execution of the house formula with one earned signature beat, but monochrome tone, metronomic section-closers, inconsistent inline sourcing, contested typing presented as settled.                                                                  |
-| 6.0-6.9 (D) | Mira-Murati draft (2026-07-01)                    | Formula executed, but: typing requires explaining away most of the subject's behavior, load-bearing factual claim with no citable source, checklist inserts visible as inserts.                                                                                 |
-| <6.0 (F)    | Ghislaine Maxwell (outline only)                  | Not publishable — incomplete, no structure, no evidence.                                                                                                                                                                                                        |
+**The anchors are frozen copies in `docs/content-analysis/calibration-anchors/2026-07-01/`. Never
+compare against the live draft of the same name in `src/blog/people/drafts/`.** Those drafts have
+been revised and regraded since July (by 2026-11 the live Mira-Murati carried an 8.6 and the live
+Matt-Smith a 9.0), so the live text no longer represents its band. The frozen files are the versions
+as audited, pulled from git, with prior grades and pipeline notes stripped; each one's
+`calibration_anchor` frontmatter block gives its band, source commit and why it sits there. They
+never change; recalibrating means adding a new dated set (see that folder's README.md).
+
+| Score       | Anchor (open this file)                                                                     | Why                                                                                                                                                                                                                                                             |
+| ----------- | ------------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| 9.5+ (A+)   | (none yet under v2)                                                                         | Reserve. A 9.5 should happen a few times a year, not weekly.                                                                                                                                                                                                    |
+| 9.0-9.4 (A) | `docs/content-analysis/calibration-anchors/2026-07-01/Peter-Thiel.md` (v1-era, approximate) | Novel thesis + signature detail + exceptional sourcing + tonal range. If you're scoring a formula-compliant draft here, re-check against the sameness and citability steps.                                                                                     |
+| 8.0-8.4 (B) | `docs/content-analysis/calibration-anchors/2026-07-01/Matt-Smith.md` (2026-06-28 draft)     | Genuinely strong: real tonal range (the joy section), removed an unverifiable claim, sharp fresh-eyes critique actually acted on. Still monocausal thesis, cherry-picked role gallery. **This is what "very good pipeline output" looks like — a B, not an A.** |
+| 7.0-7.9 (C) | `docs/content-analysis/calibration-anchors/2026-07-01/Alex-Warren.md` (2026-07-01 draft)    | Competent execution of the house formula with one earned signature beat, but monochrome tone, metronomic section-closers, inconsistent inline sourcing, contested typing presented as settled.                                                                  |
+| 7.0-7.9 (C) | `docs/content-analysis/calibration-anchors/2026-07-01/Henry-Cavill.md` (v1, pre-formula)    | Generic hook, report-like writing, familiar territory. Predates the house formula: use it as the C reference for hook and prose, Alex-Warren for formula-era drafts.                                                                                            |
+| 6.0-6.9 (D) | `docs/content-analysis/calibration-anchors/2026-07-01/Mira-Murati.md` (2026-07-01 draft)    | Formula executed, but: typing requires explaining away most of the subject's behavior, load-bearing factual claim with no citable source, checklist inserts visible as inserts.                                                                                 |
+| <6.0 (F)    | `docs/content-analysis/calibration-anchors/2026-07-01/Ghislaine-Maxwell.md` (outline only)  | Not publishable — incomplete, no structure, no evidence.                                                                                                                                                                                                        |
 
 **Distribution reality check:** of the 72 drafts graded under v2 before this recalibration, 89%
 scored ≥ 8.5. That is a failed distribution, not a quality streak. Expect the MEDIAN pipeline
 draft to land 7.0–8.0. A batch where everything clears 8.5 means your calibration drifted, not
 that every draft is exceptional.
 
-Before scoring, read the actual text of the closest calibration anchor from the table above. Choose the anchor whose expected score band seems nearest after a skim, then open that draft and compare this blog against it dimension by dimension. Do not grade from memory of the anchor.
+Before scoring, read the actual text of the closest calibration anchor from the table above. Choose the anchor whose expected score band seems nearest after a skim, then open that frozen file under `docs/content-analysis/calibration-anchors/2026-07-01/` and compare this blog against it dimension by dimension. Do not grade from memory of the anchor, and do not open the live draft in `src/blog/people/drafts/` that shares its name.
 
 ### Anchor bracketing (REQUIRED — do this before you write any number)
 
@@ -166,7 +178,8 @@ the modal score is a flat 9.0. Exhortation does not calibrate a grader. Comparis
 So you may not produce a score in isolation. For every draft, you must **bracket it between two
 anchors** and write the bracket down before scoring:
 
-1. Name the anchor draft this blog **beats**. Open that anchor's actual text. Quote one specific
+1. Name the anchor draft this blog **beats**. Open that anchor's frozen file (the path in the table,
+   never `src/blog/people/drafts/`). Quote one specific
    passage from the anchor and one from this draft, and say in one sentence why this draft is
    better on a weighted dimension.
 2. Name the anchor draft this blog **loses to**. Same evidence requirement, in the other direction.
@@ -236,6 +249,12 @@ this section exists to catch.
    - 3+ of these moves reused near-verbatim → **cap Originality at 7** and list the reused moves in
      feedback (they are the revision pass's job to vary).
    - Rabbit-hole disclaimer text and the four required H2/H3 patterns are exempt (they're structural).
+   - The house-voice structure required on every people page since 2026-11-13 is also exempt
+     (`docs/writing-system/people-profile-standard.md`, "House voice: an argued read"): a committed
+     type answer, an opening that names the triad and its core emotion, the type's mechanism stated in
+     plain steps, and a "Why not Type N?" section. Having these parts is not a sameness hit. Reused
+     _wording_ inside them still is: the identical sentence "The Four's pattern runs in plain steps" in
+     two drafts counts as a reused move; a plain-steps paragraph in each does not.
 7. Calculate the **weighted overall**, rounded to 1 decimal:
 
    ```
@@ -298,7 +317,7 @@ content_quality:
   rubric_version: 2
   caps_applied: []
   confidence: high|medium|low
-  anchor: '[closest calibration anchor]'
+  anchor: '[closest calibration anchor, as set/Name, e.g. 2026-07-01/Matt-Smith]'
   beats_anchor: '[anchor this draft is better than]'
   loses_to_anchor: '[anchor this draft is worse than, or "none — corpus-best claim" with justification]'
   needs_review: false
@@ -415,7 +434,7 @@ When processing batches:
 ## Reference Files
 
 - **Full rubric**: `docs/content-analysis/blog-grading-rubric.md`
-- **Blog creator command**: `.claude/commands/blog_content_creator_people_v2.md` (for understanding quality expectations)
+- **People draft stage**: `.claude/commands/blog_draft_people_v3.md` (for understanding quality expectations)
 - **Brand voice guide**: `docs/brand/brand-style-guide-v2.md`
 - **Published celebrities**: `src/lib/components/molecules/famousTypes.ts`
 - **Draft blogs**: `src/blog/people/drafts/`

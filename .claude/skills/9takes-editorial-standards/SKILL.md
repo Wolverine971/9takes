@@ -1,14 +1,13 @@
 ---
 name: 9takes-editorial-standards
 description: The single source of truth for 9takes editorial rules - AI-writing tells to remove, banned words, voice attributes, frontmatter rules, and quality bars. Load when editing, polishing, de-AI-ing, or grading any 9takes blog content. Referenced by the editor agent and the editorial slash commands so the rules never drift between tools.
-path: .claude/skills/9takes-editorial-standards/SKILL.md
 ---
 
 # 9takes Editorial Standards
 
-One rulebook for every editorial tool (the `editor` agent, `/deai`, `/copywriting-pass`, `/blog_content_editor_pass_people`, `/grade_blog`, `/cohesion-check`). If a rule here conflicts with an inline rule in a command, THIS FILE WINS — and the command should be updated to match.
+One rulebook for every editorial tool (the `editor` agent, `/grade_blog`, `/write_amazing_blog`, the publish commands). The old deai and copywriting-pass commands were folded into the `editor` agent and the two sections below (2026-11-30). If a rule here conflicts with an inline rule in a command, THIS FILE WINS — and the command should be updated to match.
 
-**People-profile workflow 3 exception:** Commands ending `_people_v3` and drafts marked `editorial_workflow.version: 3` follow `docs/writing-system/people-profile-standard.md` for research, structure, independent review and grading. It permits two independent reviews on ordinary profiles, requires the expanded jury for explicit risk flags, uses a five-year durability test, and makes presentation furniture optional. It replaces the older profile-specific templates and grade/regrade ritual only for v3. People profiles need no action step or body CTA. Authentic quotations retain their punctuation, including em dashes; the author-prose ban still applies. Existing legacy drafts retain the six-perspective gate.
+**People-profile workflow 3 exception:** Commands ending `_people_v3` and drafts marked `editorial_workflow.version: 3` follow `docs/writing-system/people-profile-standard.md` for research, structure, independent review and grading. It permits two independent reviews on ordinary profiles, requires the expanded jury for explicit risk flags, uses a five-year durability test, and makes presentation furniture optional. It replaces the older profile-specific templates and grade/regrade ritual only for v3. People profiles need no action step or body CTA. Authentic quotations retain their punctuation, including em dashes; the author-prose ban still applies. Existing legacy drafts retain the six-perspective gate: a saved passing review still publishes, but the v2 pipeline that wrote those reviews was removed 2026-11-30, so rework a legacy draft with `scripts/run-blog-pipeline.sh <Person> --refresh`.
 
 ## Canonical messaging (locked 2026-08-13; formula added 2026-11-05)
 
@@ -74,6 +73,32 @@ Run the title, opening, headings, and every major claim through these:
 - Vague contextual opener paragraph that adds no information
 - Title Case In Every Heading (use sentence case)
 - Uniform energy throughout — vary intensity and sentence length (short punchy + longer flowing)
+
+## De-AI pass (scoring and fixes)
+
+Use for "de-AI this", "sounds like AI", "would this get flagged". Also read `docs/writing-system/ai-detection-patterns.md` (the four vocabulary tiers: AI signal words, structural transitions, sentence clichés, chatbot artifacts; plus structural and semantic patterns).
+
+Score five dimensions 1-10 (10 = fully human) before and after: **Vocabulary** (tier words, banned list, em-dashes, negative parallelism), **Sentence rhythm**, **Structure**, **Semantic depth**, **Voice/cognitive texture**. Risk: 1-4 High (GPTZero/Originality would likely flag), 5-6 Medium, 7-8 Low, 9-10 Clean. A piece already at 8+ gets the score and minor flags, then ask before fixing.
+
+- **Rhythm:** flag 5+ consecutive sentences of similar length (15-25 words), or 3+ paragraphs with no short sentence. Fix with at least one sentence under 8 words, one deliberate rule break (fragment, opening And/But, unresolved ending), and mixed paragraph lengths.
+- **Replacements:** never swap a flagged word for an equally generic synonym. The replacement must be more specific, more direct, or more surprising. "Leverage the power of" → "use"; "it is worth noting that X" → state X; "plays a crucial role in" → name what it does; paragraph-opening "Furthermore" → start the next thought.
+- **Openers and closers:** an intro that announces the post gets rewritten to drop into a scene, observation, or claim. A summary conclusion is cut (end on the sharpest insight) or turned into a forward-looking statement that adds something new.
+- **Semantic depth:** ground each generic claim with a named person, a specific moment, a condition where it is NOT true (authentic hedging), or an observable number or detail. Never fabricate data or quotes; if specificity needs information you don't have, hedge honestly ("the pattern holds most clearly when...").
+- **Voice texture:** leave one slightly rough transition, add a parenthetical aside that is personality rather than information, take at least one clear position.
+- **Preserve:** frontmatter, `<script>` imports, `<svelte:head>` JSON-LD, component tags (edit only the prose in or around them), internal link targets, code blocks and table structure. Skip placeholder text and flag it.
+
+## Copy pass (Harry Dry sharpening)
+
+Use for "sharpen the copy", "punch up the headers", "make this ownable". Run the three substance tests on the title, intro, **every H2 and H3**, and each major claim; headers carry disproportionate weight, so list every one with ownable / visual / falsifiable verdicts.
+
+- **Zoom in:** rewrite an abstract phrase until it lands on an object, scene, or person ("regain fitness" → "couch to 5K"; "1000 megabytes" → "1000 songs in your pocket"). Usual failures: transformation, journey, growth, insight, potential, mindset, unlock your potential.
+- **Don't talk, point:** replace adjectives (best, world-class, proven, powerful, life-changing) with a named behavior, quote, number, date, or person.
+- **Ownable headers:** "How to communicate better" fails; "What a Type 5 hears when a Type 8 raises their voice" passes. Competitors to test against: 16Personalities, Truity, Enneagram Institute, Personality Hacker, generic self-help.
+- **Structure:** first line sells the second; every example carries conflict (before/after, Type X vs Type Y, belief vs reality); sibling H2s use parallel framing; narrow scope beats broad ("How Type 4s self-sabotage on third dates").
+- **Compression:** every word works; each headline, header and opener lands in under two seconds; cut meta-commentary ("In this post...", "By the end of this article..."); a stronger verb beats an adverb; of two sentences making one point, keep the sharper.
+- **Memorability:** contrast and true-but-unexpected juxtaposition ("Therapists who can't sleep and CEOs who cry in bathrooms"); show a specific action instead of describing a trait.
+- **Light stat check (not a gate):** flag round marketing numbers ("millions of fans"), real numbers missing attribution, and spots where a sourced number would sharpen a claim. Never invent one; cut an unverifiable claim.
+- **Titles with SEO weight:** suggest the rewrite as a watch item instead of applying it, and never change the frontmatter title or slug without approval.
 
 ## Formatting & readability
 

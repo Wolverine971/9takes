@@ -1,4 +1,7 @@
-<!-- .claude/commands/find-surging-people.md -->
+---
+description: 'Scout people surging in search and culture, compare against published profiles, and rank who to create or update. Use for "who''s trending", "who should we write next".'
+argument-hint: '[--nowcast]'
+---
 
 # Find Surging People — Personality-Analysis Intake Scout
 
@@ -52,15 +55,9 @@ Bias toward strong niches and toward people whose attention is _rising_, not pea
 
 ---
 
-## Pre-Approved Operations
+## Scope
 
-- **WebSearch / WebFetch**: research trending people, news cycles, releases, search interest
-- **Read / Glob / Grep**: inspect existing coverage in `src/blog/people/drafts/` and docs
-- **Bash**: `ls`, `scripts/db-query.sh` (forced read-only) to list existing people / query published status
-- **Write**: the dated intel brief in `docs/content-research/` only
-- **Edit**: `docs/blog-automation/backlog-queue.json` — append-only, and ONLY after DJ confirms (Step 5)
-
-Do NOT write or edit blog drafts. Do NOT touch the database (read-only queries are fine).
+Writes only the dated brief in `docs/content-research/`. `scripts/db-query.sh` is read-only. `docs/blog-automation/backlog-queue.json` is append-only and edited ONLY after DJ confirms (Step 5). Do NOT write or edit blog drafts.
 
 ---
 
@@ -357,7 +354,7 @@ path to the brief. Then offer to:
   `inProgress`; set `priority` relative to the current top of the queue (a genuinely surging person
   should outrank evergreen backlog names); update `lastUpdated`.
 - Bump priority on any QUEUE BUMP picks (edit `priority` + `priorityReason` in place, nothing else).
-- Kick off `/blog_content_creator_people_v2` on a CREATE pick if DJ wants it now instead of queued, or
+- Kick off `scripts/run-blog-pipeline.sh <Person>` (v3 people pipeline) on a CREATE pick if DJ wants it now instead of queued, or
 - Open the existing draft for a chosen UPDATE pick.
 
 For FINISH / PUBLISH picks, route to the smallest valid handoff: repair evidence, obtain DJ review,
@@ -392,5 +389,5 @@ Only edit the queue after DJ confirms which picks to add.
 
 - Traffic-driver analysis: `docs/content-analysis/personality-analysis-performance-deep-dive-2026-05-29.md`
 - Automation queue this feeds: `docs/blog-automation/backlog-queue.json` (consumed by `/daily-blog-creator` via the nightly OpenClaw job)
-- Blog creator: `.claude/commands/blog_content_creator_people_v2.md`
-- Valid niche `type` values + persona vocab: see "Valid Field Values Reference" in the creator command
+- People pipeline: `scripts/run-blog-pipeline.sh <Person>` (stage prompts `.claude/commands/blog_*_people_v3.md`; standard `docs/writing-system/people-profile-standard.md`)
+- Valid niche `type` values (multiple allowed, e.g. `['musician', 'creator']`): `celebrity`, `musician`, `movieStar`, `newMovieStar`, `comedian`, `creator`, `techie`, `politician`, `entrepreneur`, `author`, `activist`, `historical`, `tiktoker`, `influencer`, `lifestyleInfluencer`, `other`. Field labels for the people taxonomy come from `pnpm people:classify`.

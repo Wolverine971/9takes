@@ -1,4 +1,8 @@
-<!-- .claude/commands/crosslink-queue.md -->
+---
+description: 'Weekly cron: work the internal-link queue, add contextual links between live posts and people pages, shrink cross-link gate debt, log changes.'
+argument-hint: '[link budget] [--dry-run]'
+disable-model-invocation: true
+---
 
 # Cross-Link Queue Worker
 
@@ -20,7 +24,9 @@ personality-analysis pages (the biggest share of search impressions) get almost 
 from blog posts. Each link you add should move a reader to the next useful page AND give a page
 that is close to page 1 of Google a push. One good link beats three forced ones.
 
-## Pre-approved operations
+## Scope (what this run may and may not touch)
+
+Allowed:
 
 - Read any file in the repo
 - `pnpm gen:crosslinks` (and `-- --target <url>` / `-- --source <url>`), `pnpm crosslinks:check`,

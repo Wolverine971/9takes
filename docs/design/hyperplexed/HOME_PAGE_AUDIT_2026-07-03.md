@@ -1,4 +1,5 @@
 <!-- docs/design/hyperplexed/HOME_PAGE_AUDIT_2026-07-03.md -->
+<!-- context-ok-file: historical. Made under the retired Streetlamp/amber identity; current visuals are Cold Light (docs/brand/cold-light.md). -->
 
 # Home Page HyperPlexed Audit - 2026-07-03
 

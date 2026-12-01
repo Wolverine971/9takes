@@ -1,7 +1,6 @@
 ---
 name: hyperplexed-audit
 description: Audit and polish 9takes UI surfaces with the HyperPlexed-derived design playbook. Use when asked to audit, review, redesign, refine, or implement fixes for a Svelte/SvelteKit route, page, component, modal, admin surface, or user flow using the HyperPlexed workflow; when the user invokes /hyperplexed-audit; or when findings should cite P-pattern recipes and update the HyperPlexed tracker.
-path: .claude/skills/hyperplexed-audit/SKILL.md
 ---
 
 # HyperPlexed Audit
@@ -20,13 +19,7 @@ For 9takes, read `docs/brand/cold-light.md` and `docs/design-system.md` first. T
 - `docs/design/2026-06-11-mobile-audit.md`
 - Matching prior audits in `docs/design/hyperplexed/`, `docs/design/`, `docs/audits/`, and `docs/development/`
 
-If those repo docs are missing or the task is outside 9takes, read the bundled equivalents:
-
-- `references/playbook.md` for the original rubric and source video index
-- `references/fix-patterns.md` for the original reusable recipe shape
-- `references/audit-tracker.md` for tracker structure and backlog modeling
-- `references/audit-examples/` only when an example audit format is needed
-- `references/transcripts/` only when grounding a new heuristic or effect in the source corpus
+Example audit formats live beside the tracker (`docs/design/hyperplexed/*_AUDIT_*.md`). Read `references/transcripts/` (local, git-ignored source corpus) only when grounding a new heuristic or effect.
 
 ## Workflow
 

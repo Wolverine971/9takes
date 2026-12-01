@@ -2,6 +2,8 @@
 
 # Robert Greene — 9takes Carousel
 
+> **Retired visuals (banner added 2026-11-30):** the copy and structure here still stand, but every amber, gold, warm-light or Streetlamp color or image direction in this file is retired. Rebuild visuals in Cold Light (`docs/brand/cold-light.md`): Night base, indigo fills, lavender text accents, mint only on the one CTA. Text slides render with `pnpm brand:card`; agents never generate images (prompts go to DJ).
+
 > Mode: Diagnostic | Format: Diagnostic teaching deck, 11 slides | Theme tag: Reading People
 > Source: person (Robert Greene, published analysis `/personality-analysis/robert-greene`) | Anchors Enneagram Type: 5 (5w4)
 > Formula shape: Pyramid (Emotion > Motive > Behavior)

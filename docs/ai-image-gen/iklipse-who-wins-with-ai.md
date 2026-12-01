@@ -1,4 +1,5 @@
 <!-- docs/ai-image-gen/iklipse-who-wins-with-ai.md -->
+<!-- context-ok-file: historical. Made under the retired Streetlamp/amber identity; current visuals are Cold Light (docs/brand/cold-light.md). -->
 
 # Source Analysis — @iklipse\_ "Who Wins With AI"
 

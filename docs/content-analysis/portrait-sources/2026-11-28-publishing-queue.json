@@ -225,7 +225,21 @@
         "licenseUrl": null,
         "publicationRightsPending": true,
         "photographicEvidence": null,
-        "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used."
+        "modifications": "Background removed using local non-generative Apple Vision segmentation and manual alpha cleanup; original photographed RGB retained. No image-generation outputs or masks used. Eye leveling, crop/scale, grayscale, brightness/contrast, edge refinement, unchanged purple template, WebP encoding. No generated facial pixels used.",
+        "rightsReview": {
+          "checkedAt": "2026-11-30",
+          "result": "No CC BY, CC BY-SA, public-domain or permitted photo of Daniela Amodei found. Publication rights remain pending.",
+          "checked": [
+            "Wikimedia Commons and Wikipedia (no image)",
+            "Openverse (0 results)",
+            "Flickr all licenses and CC/government filters (Dario only)",
+            "Event Flickr accounts: Fortune, TechCrunch, Web Summit/Collision, Aspen, Stanford GSB, Bloomberg Live",
+            "UK DSIT, UK PM, White House, Japan Cabinet Office (Dario only; DSIT 2024-10-25 Anthropic visit photos do not show her)",
+            "YouTube licenses on 55 videos featuring her (all standard license)"
+          ],
+          "anthropicPressKit": "https://www.anthropic.com/news -> press kit zip. Headshot Anthropic-daniela-amodei.jpg (1200x1600, 2024-08-19) carries embedded '(c) 2024 Evan-Marie Petit Photography, all rights reserved'; joint photo Anthropic-dario-daniela.jpg (6914x4612) has no rights metadata. No usage terms stated on the page or in the zip.",
+          "nextStep": "Request written permission from press@anthropic.com (and the photographer if Anthropic cannot grant edits) for cropped, background-removed, grayscale use with overlay on 9takes.com and its link-preview cards; or ask Anthropic to release one portrait under CC BY-SA 4.0 via Wikimedia Commons."
+        }
       },
       "master": {
         "path": "output/portrait-preflight/2026-11-28/masters/daniela-amodei.png",

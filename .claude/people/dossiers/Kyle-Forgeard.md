@@ -1,5 +1,3 @@
-<!-- .claude/people/dossiers/Kyle-Forgeard.md -->
-
 # Kyle Forgeard - Dossier
 
 ## Purpose

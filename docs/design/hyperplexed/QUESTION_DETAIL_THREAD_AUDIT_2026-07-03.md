@@ -2,6 +2,8 @@
 
 # Question Detail Thread HyperPlexed Audit - 2026-07-03
 
+> **Historical (banner added 2026-11-30):** written under the retired Streetlamp Symposium identity. Its amber / stone / ink token recipes and light-mode notes are not current guidance. Use `docs/brand/cold-light.md` and `docs/design-system.md`.
+
 Target: `/questions/[slug]`, using `whats-your-biggest-fear` as the live dynamic sample. Code surface covers `src/routes/questions/[slug]/+page.svelte`, `QuestionDisplay`, `Interact`, `QuestionContent`, `Comments`, `Comment`, `SortComments`, `AIComments`, `Links`, and `Link`.
 
 Prior art stacked: `docs/design/hyperplexed/QUESTIONS_INDEX_AUDIT_2026-07-03.md`, `docs/development/questions-slug-audit.md`, `docs/design/2026-06-09-design-audit.md`, `docs/design/2026-06-11-mobile-audit.md`, and the HyperPlexed tracker backlog row for "Question detail thread".

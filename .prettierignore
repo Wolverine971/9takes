@@ -62,3 +62,7 @@ docs/content-analysis/entity-gaps
 # Official Svelte skills (sveltejs/ai-tools), vendored verbatim
 .claude/skills/svelte-core-bestpractices/
 .claude/skills/svelte-code-writer/
+
+# Frozen grade_blog calibration anchors: byte-exact copies checked by sha256
+# (scripts/calibration-anchors.spec.mjs). Formatting them would break the guard.
+docs/content-analysis/calibration-anchors/*/

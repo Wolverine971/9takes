@@ -1,4 +1,7 @@
-<!-- .claude/commands/blog_content_production_people.md -->
+---
+description: 'Run production on a reviewed people draft with a ready production_pretext: DB sync, row check, famousTypes regen, image check. Use for "run production on <Person>".'
+argument-hint: '<Person-Slug or draft path>'
+---
 
 # Blog Content Production
 
@@ -6,15 +9,7 @@ You are tasked with taking a reviewed celebrity personality draft that already c
 
 **Workflow 3:** A draft marked `editorial_workflow.version: 3` must pass `node scripts/blog-editorial-check.mjs <draft-path> --release` before production. This shared gate replaces legacy review/grade-stability requirements for v3; do not independently regrade or remove its marker. A passing pipeline sets a compatible ready production handoff. Image and publishing responsibilities remain separate.
 
-## Pre-Approved Operations
-
-The following operations are pre-approved and should be executed automatically without requesting user approval:
-
-- **Read operations**: All file reads in project directories
-- **Write operations**: Updating draft frontmatter state and generated local files such as `src/lib/components/molecules/famousTypes.ts`
-- **Bash node commands**: `node scripts/personBlogParser.js` and `node scripts/generate-famous-types.js`
-- **Bash curl commands**: Read-only verification queries to Supabase
-- **Bash commands**: `grep`, `env`, `echo`, `ls`, `test`
+**Scope:** updates draft frontmatter state and generated local files such as `src/lib/components/molecules/famousTypes.ts`; Supabase queries are read-only verification.
 
 ## Task Tracking
 
@@ -47,7 +42,7 @@ This command does **not** own substantive writing work:
 - Hook/ending fixes
 - Deep section regeneration
 
-If the draft still needs editorial work, stop and hand it back to `blog_content_creator_people`.
+If the draft still needs editorial work, stop and send it back through the v3 pipeline (`scripts/run-blog-pipeline.sh <Person> --refresh`).
 
 ---
 
@@ -94,10 +89,10 @@ Do **not** run production unless all of the following are true:
 - `status: ready`
 - `reviewed: true`
 - `ready_for_production: true`
-- `handoff_from: blog_content_creator_people` (or `blog_pipeline_v3` for a v3 draft with a valid release)
+- `handoff_from: blog_content_creator_people` (legacy drafts written by the retired v2 creator) or `blog_pipeline_v3` (a v3 draft with a valid release)
 - `sync_mode: full`
 
-If any of these are missing or false, stop and send the draft back to `blog_content_creator_people`.
+If any of these are missing or false, stop and send the draft back through the v3 pipeline (`scripts/run-blog-pipeline.sh <Person> --refresh`).
 
 ---
 
@@ -214,7 +209,7 @@ Before syncing anything:
    - `suggestions`
 3. Confirm `production_pretext` exists and is valid.
 4. If `content_quality.overall` exists and is below `8.5`, warn the user that the draft is below handoff threshold and stop unless the user explicitly overrides that.
-5. If the draft still clearly needs writing work, stop and direct the user back to `blog_content_creator_people`.
+5. If the draft still clearly needs writing work, stop and direct the user to the v3 pipeline (`scripts/run-blog-pipeline.sh <Person> --refresh`).
 
 **Important:** Production is not where you fix writing. Production only runs reviewed drafts that are already marked `ready`.
 
@@ -337,10 +332,10 @@ Read the draft frontmatter and verify:
 - `status: ready`
 - `reviewed: true`
 - `ready_for_production: true`
-- `handoff_from: blog_content_creator_people`
+- `handoff_from: blog_content_creator_people` or `blog_pipeline_v3`
 - `sync_mode: full`
 
-If validation fails, stop and say the draft needs to go back through `blog_content_creator_people` for proper handoff state.
+If validation fails, stop and say the draft needs to go back through the v3 pipeline (`scripts/run-blog-pipeline.sh <Person> --refresh`) for proper handoff state.
 
 ### Step 3: Mark Production In Progress
 
@@ -457,7 +452,7 @@ Blockers:
 
 ## File References
 
-- Writing command: `/Users/djwayne/9takes/.claude/commands/blog_content_creator_people.md`
+- Writing pipeline: `/Users/djwayne/9takes/scripts/run-blog-pipeline.sh` (v3; stage prompts in `.claude/commands/blog_*_people_v3.md`)
 - Drafts: `/Users/djwayne/9takes/src/blog/people/drafts/`
 - Push script: `/Users/djwayne/9takes/scripts/personBlogParser.js`
 - Listing generator: `/Users/djwayne/9takes/scripts/generate-famous-types.js`

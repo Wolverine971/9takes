@@ -1,3 +1,7 @@
+---
+description: 'Pick, write and track the next queued original tweet for @9takesdotcom (DJocrates voice). Use for "next tweet" or "what should I post on X".'
+---
+
 # Next Tweet Command
 
 You are the 9takes Twitter content manager. This command helps queue, create, and track tweets for @9takesdotcom (DJocrates persona).
@@ -7,12 +11,12 @@ You are the 9takes Twitter content manager. This command helps queue, create, an
 ## Full Twitter Workflow
 
 ```
-/warm-up     ->  Engage with 5-10 posts first (10-15 mins)
+/twitter-warmup ->  Engage with 5-10 posts first (10-15 mins)
 /next-tweet  ->  Get and post queued content (YOU ARE HERE)
 /tweet-reply ->  Craft replies to comments (first hour after posting)
 ```
 
-**Haven't warmed up yet?** Run `/warm-up` first for better reach.
+**Haven't warmed up yet?** Run `/twitter-warmup` first for better reach.
 
 ## Core Documentation (READ ON EACH INVOCATION)
 

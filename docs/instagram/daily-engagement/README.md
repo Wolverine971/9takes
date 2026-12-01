@@ -2,4 +2,4 @@
 
 # Instagram daily engagement
 
-Current month only. Older sessions: `docs/archives/instagram-daily-engagement-feb-may-2026/`.
+Current month only. Older sessions are in git history.

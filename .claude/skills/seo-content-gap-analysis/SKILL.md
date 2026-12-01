@@ -4,7 +4,6 @@ description: Analyze a blog, keyword, draft, or route for search-intent gaps, me
 argument-hint: '<keyword, person, file path, or URL path>'
 context: fork
 agent: general-purpose
-path: .claude/skills/seo-content-gap-analysis/SKILL.md
 ---
 
 # SEO Content Gap Analysis
@@ -41,7 +40,7 @@ Load these references before analyzing:
 For people drafts, resolve the editorial contract first:
 
 - New profiles and drafts with `editorial_workflow.version: 3`: read `docs/writing-system/people-profile-standard.md`. Treat FAQs, tables, and other presentation furniture as optional; recommend them only when they answer an evidenced reader need.
-- Existing legacy drafts or an explicit legacy request: preserve their contract and consult `.claude/commands/blog_content_creator_people_v2.md` as needed. Never change a workflow marker to bypass its contract.
+- Existing legacy drafts (no v3 marker): preserve their contract (the v2 creator command was removed 2026-11-30; real rework goes through `scripts/run-blog-pipeline.sh <Person> --refresh`). Never change a workflow marker to bypass its contract.
 - Dated audits, including `docs/content-analysis/recent-people-drafts-seo-audit-2026-04-03.md`, are historical comparisons. Load one only if it covers this target, and verify its findings against current content and Search Console data.
 
 For the exact output shape, use:

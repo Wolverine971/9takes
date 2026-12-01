@@ -1,4 +1,7 @@
-<!-- .claude/commands/blog_content_publish_pop_culture.md -->
+---
+description: 'Publish one ready pop-culture draft from src/blog/pop-culture/. Use for "publish the pop-culture post" or "ship <slug>"; no arg picks the oldest eligible draft.'
+argument-hint: '[draft path | slug]'
+---
 
 # Blog Content Publisher (Pop-Culture)
 
@@ -16,21 +19,9 @@ The user can provide one of:
 
 `$ARGUMENTS`
 
-## Pre-Approved Operations
+## Scope
 
-The following operations are pre-approved and should be executed automatically without requesting user approval:
-
-- **Read operations**: All file reads in project directories
-- **Write operations**: Updating the selected draft's frontmatter (`published`, `date`, `lastmod` fields only — never touch other frontmatter fields); adding internal links in Step 4b (link markup only, in the new post and in other live posts)
-- **Bash pnpm commands**: `pnpm gen:sitemap`, `pnpm index:blogs`, `pnpm gen:crosslinks` (incl. `-- --target` / `-- --source`), `pnpm crosslinks:check`, `pnpm gen:all`
-- **Bash commands**: `grep`, `rg`, `ls`, `test`, `wc`, `git diff`, `git status`
-
-NOT pre-approved (must ask DJ first):
-
-- `git commit` / `git push`
-- Editing the draft body beyond Step 4b link markup, removing fields, or rewriting frontmatter beyond the three publish fields
-- `pnpm crosslinks:check -- --accept <url>` (grandfathering the new post instead of linking it)
-- Publishing multiple drafts in one run (one per invocation)
+May change only the selected draft's `published`, `date` and `lastmod` fields, plus link markup added in Step 4b (in the new post and other live posts). Ask DJ first before: `git commit`/`git push`; editing the draft body beyond Step 4b links or any other frontmatter; `pnpm crosslinks:check -- --accept <url>`; publishing more than one draft per run.
 
 ## Task Tracking
 
@@ -65,7 +56,7 @@ This command owns the final release step for one pop-culture draft:
 This command does NOT own:
 
 - New research
-- Editorial rewrites (call `/blog_content_editor_pass_people` is not applicable — use `editor` for pop-culture too)
+- Editorial rewrites (use the `editor` agent)
 - Image generation
 - Manual Supabase patches outside `index-blogs-to-supabase.js`
 - Firing distribution / social posts (DJ runs distribution commands)
@@ -249,7 +240,7 @@ If a distribution packet exists matching the slug, name it explicitly. Do not fi
 
 | Blocker                   | Fix recipe                                                                                                                                  |
 | ------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------- |
-| Body < 1000 words         | Call the `editor` agent or `/blog_content_fresh_eyes_people` (pop-culture adaptation) to expand                                             |
+| Body < 1000 words         | Call the `editor` agent (developmental depth) to expand                                                                                     |
 | < 5 `##` sections         | Add structural headers; this is usually a thin outline, not a real article                                                                  |
 | `picGroup` image missing  | Either generate the asset, swap to an existing portrait under `static/types/`, or remove the entry                                          |
 | `loc` slug mismatch       | Edit `loc` to match the file's basename; never rename the file just to fit the URL                                                          |

@@ -1,4 +1,5 @@
 <!-- docs/ai-image-gen/moodboards/chappell-roan-moodboard.md -->
+<!-- context-ok-file: historical. Made under the retired Streetlamp/amber identity; current visuals are Cold Light (docs/brand/cold-light.md). -->
 
 # Chappell Roan — 9takes Moodboard
 
@@ -240,7 +241,7 @@ Format: square 1:1 (1024×1024).
 
 _Vary: also try a straight-on shot of just the mirror with the viewer's implied empty space reflected, and a version with the stool fully facing camera._ · _Kill rule: keep only the frame that reads as an empty seat waiting for the viewer — discard anything with a person, a face, or a reflection, and anything too cluttered to drop a big question on top._ · _Refine conversationally in ChatGPT (regenerate; don't overload)._
 
-**Text panels:** none in this set — all six captions are real-fact overlays added after generation (bottom-right, small; Canva type or any overlay tool), not in-prompt text. If the eventual deck needs a hook / formula / CTA panel rendered with text-in-image, that's `/carousel`'s job (→ `gemini-imagegen`).
+**Text panels:** none in this set — all six captions are real-fact overlays added after generation (bottom-right, small; Canva type or any overlay tool), not in-prompt text. If the eventual deck needs a hook / formula / CTA panel rendered with text-in-image, that's `/carousel`'s job (text slides render with `pnpm brand:card`).
 
 ## Hand-off
 

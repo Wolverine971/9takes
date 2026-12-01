@@ -1,4 +1,7 @@
-<!-- .claude/commands/find-emerging-entity-gaps.md -->
+---
+description: 'Find rising people whose exact-name search results are weak enough for 9takes to own; decide create, retrofit or hold. Use for "entity gaps" or "weak SERP people".'
+argument-hint: '[Person --single]'
+---
 
 # Find Emerging Entity Gaps
 
@@ -22,18 +25,9 @@ This is not a generic trend scout. `/find-surging-people` answers **who is hot?*
 - `--non-interactive`: never pause for confirmation. Research, save the appropriate artifact, report,
   and exit.
 
-## Pre-approved operations
+## Scope
 
-- WebSearch / WebFetch: live exact-name SERPs, query variants, catalysts, biographies, source depth
-- Read / Glob / Grep: drafts, GSC exports, queue, research files, corpus metadata
-- Bash: read-only commands, `node scripts/emerging-entity-gap-candidates.mjs`,
-  `./scripts/db-query.sh` read-only queries
-- Write:
-  - discovery: `docs/content-research/YYYY-MM-DD_emerging-entity-gap-scout.md`
-  - single: `docs/content-analysis/entity-gaps/[Canonical-Person-Name].md`
-
-Do not edit a blog, queue, database row, sitemap, or generated file. Selection and intent research are
-this command's job; writing and publishing belong to later stages.
+Writes only the discovery report `docs/content-research/YYYY-MM-DD_emerging-entity-gap-scout.md` or the single-subject packet `docs/content-analysis/entity-gaps/[Canonical-Person-Name].md`. `./scripts/db-query.sh` is read-only. Do not edit a blog, queue, database row, sitemap, or generated file. Selection and intent research are this command's job; writing and publishing belong to later stages.
 
 ## The model
 

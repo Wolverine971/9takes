@@ -1,4 +1,5 @@
 <!-- docs/ai-image-gen/moodboards/valeria-kokur-typography-moodboard.md -->
+<!-- context-ok-file: historical. Made under the retired Streetlamp/amber identity; current visuals are Cold Light (docs/brand/cold-light.md). -->
 
 # Valeria Kokur (@valeriakokur / @kokur.studio) — Typography Mood Reference
 

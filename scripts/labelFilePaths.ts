@@ -1,7 +1,7 @@
 // scripts/labelFilePaths.ts
 import fs from 'fs';
 import path from 'path';
-import { fileURLToPath } from 'url';
+import { fileURLToPath, pathToFileURL } from 'url';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -99,7 +99,7 @@ function getRelativePath(fullPath: string, rootDir: string): string {
 	return relativePath.replace(/\\/g, '/');
 }
 
-function shouldProcessFile(filePath: string): boolean {
+export function shouldProcessFile(filePath: string, rootDir: string = process.cwd()): boolean {
 	const fileName = path.basename(filePath);
 	const ext = getFileExtension(filePath);
 
@@ -108,8 +108,13 @@ function shouldProcessFile(filePath: string): boolean {
 		return false;
 	}
 
-	// Explicit file lists bypass the directory walk, so apply the directory excludes here too.
-	if (filePath.split(/[\\/]/).some((segment) => EXCLUDED_DIRS.includes(segment))) {
+	// Explicit file lists bypass the directory walk, so apply the directory rules here too.
+	// Judge the path relative to the root, so a checkout that itself lives under a dot-folder
+	// (.claude/worktrees/<id>, .codex/worktrees/<id>) or /tmp still gets labeled.
+	// Any dot segment is skipped: .claude/ holds agent prompts whose first line is read as
+	// the command description, and the v3 pipeline hashes its stage files mid-run.
+	const segments = getRelativePath(path.resolve(rootDir, filePath), rootDir).split('/');
+	if (segments.some((segment) => segment.startsWith('.') || EXCLUDED_DIRS.includes(segment))) {
 		return false;
 	}
 
@@ -139,7 +144,7 @@ function shouldProcessFile(filePath: string): boolean {
 	return true;
 }
 
-function shouldProcessDirectory(dirPath: string): boolean {
+export function shouldProcessDirectory(dirPath: string): boolean {
 	const dirName = path.basename(dirPath);
 	return !EXCLUDED_DIRS.includes(dirName) && !dirName.startsWith('.');
 }
@@ -281,7 +286,7 @@ function addOrUpdatePathComment(filePath: string, rootDir: string): boolean {
 	}
 }
 
-function processDirectory(
+export function processDirectory(
 	dirPath: string,
 	rootDir: string
 ): { processed: number; updated: number } {
@@ -302,7 +307,7 @@ function processDirectory(
 					updated += result.updated;
 				}
 			} else if (stat.isFile()) {
-				if (shouldProcessFile(fullPath)) {
+				if (shouldProcessFile(fullPath, rootDir)) {
 					processed++;
 					const wasUpdated = addOrUpdatePathComment(fullPath, rootDir);
 					if (wasUpdated) {
@@ -319,7 +324,10 @@ function processDirectory(
 	return { processed, updated };
 }
 
-function processFiles(files: string[], rootDir: string): { processed: number; updated: number } {
+export function processFiles(
+	files: string[],
+	rootDir: string
+): { processed: number; updated: number } {
 	let processed = 0;
 	let updated = 0;
 
@@ -331,7 +339,7 @@ function processFiles(files: string[], rootDir: string): { processed: number; up
 			continue;
 		}
 
-		if (!shouldProcessFile(fullPath)) {
+		if (!shouldProcessFile(fullPath, rootDir)) {
 			continue;
 		}
 
@@ -379,5 +387,7 @@ function main() {
 	}
 }
 
-// Run the script
-main();
+// Run only when executed directly (the spec imports the predicates).
+if (process.argv[1] && import.meta.url === pathToFileURL(path.resolve(process.argv[1])).href) {
+	main();
+}

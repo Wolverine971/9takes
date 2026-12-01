@@ -6,10 +6,15 @@
 > tells you what's wrong; this doc tells you the 9takes-native fix, so each audit links a finding to
 > a pattern number instead of re-deriving the recipe.
 >
-> Conventions assumed everywhere: **Streetlamp Symposium V5 tokens** (`--lamp-*`, `--night-*`,
-> `--stone-*`, `--ink-*`, `--data-teal`, semantic tokens), **Svelte 5 runes in modern files**,
-> **Tailwind + SCSS**, light + dark mode, `Button`/`Modal`/`Callout` atoms where appropriate, and
-> no raw color-name classes or off-scale radii.
+> Conventions assumed everywhere: **Cold Light tokens** ([`docs/brand/cold-light.md`](../../brand/cold-light.md);
+> `--bg`, `--surface`, `--surface-raised`, `--rule`, `--text`, `--text-muted`, `--text-faint`,
+> `--accent` (indigo: fills and glows only, never text or focus), `--highlight` (lavender: links,
+> focus, italic voice lines), `--action` + `--text-on-action` (mint: the one give-your-take control
+> in view), semantic tokens; fonts `--font-shout` / `--font-voice` / `--font-talk`), **dark only**
+> (no light mode, no `:root.light`), **Svelte 5 runes**, **Tailwind + SCSS**,
+> `Button`/`Modal`/`Callout` atoms where appropriate, and no raw color-name classes or off-scale
+> radii. The retired V5 names (`--lamp-*`, `--night-*`, `--stone-*`, `--ink-*`) still resolve as
+> aliases in old files; never add new uses. Never amber or warm light.
 
 ---
 
@@ -22,12 +27,10 @@ of alignment.
 
 ```svelte
 <div class="flex min-w-0 items-center gap-sm">
-	<span
-		class="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-[var(--stone-edge)]"
-	>
+	<span class="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-[var(--rule)]">
 		<Icon class="h-4 w-4" />
 	</span>
-	<span class="min-w-0 flex-1 truncate text-sm font-medium text-[var(--ink-bright)]">
+	<span class="min-w-0 flex-1 truncate text-sm font-medium text-[var(--text)]">
 		{label}
 	</span>
 </div>
@@ -83,8 +86,8 @@ route files.
 
 ```svelte
 <div class="min-w-0">
-	<p class="truncate text-sm font-semibold text-[var(--ink-bright)]">{title}</p>
-	<p class="truncate text-xs text-[var(--ink-mid)]">{metadata}</p>
+	<p class="truncate text-sm font-semibold text-[var(--text)]">{title}</p>
+	<p class="truncate text-xs text-[var(--text-muted)]">{metadata}</p>
 </div>
 ```
 
@@ -95,14 +98,15 @@ is the last resort, not the first.
 
 **Finding:** uppercase section labels are hand-rolled with drifting tracking, color, size, or punctuation.
 
-Use JetBrains Mono, amber `--lamp-glow`, and compact caps only when a label adds useful context.
+Use Archivo (`--font-talk`) uppercase with letter-spacing in `--text-faint` only when a label adds
+useful context. There is no mono face in Cold Light.
 DJ retired decorative section markers such as `§01` on 2026-09-10. Do not add section numbers,
 separators, or redundant labels above headings. Preserve numbers that carry meaning, such as
 Enneagram types and actual process steps. Prefer an existing `SectionKicker` component for a
 useful label; it renders the label without a numbered prefix. Otherwise keep the markup simple:
 
 ```svelte
-<p class="font-mono text-xs font-bold uppercase tracking-[0.08em] text-[var(--lamp-glow)]">
+<p class="text-xs font-semibold uppercase tracking-[0.08em] text-[var(--text-faint)]">
 	Question Thread
 </p>
 ```
@@ -139,7 +143,7 @@ is closed.
 	<div class="flex flex-wrap gap-sm">
 		{#each activeFilters as filter}
 			<button
-				class="rounded-md border border-[var(--stone-edge)] px-sm py-xs text-xs text-[var(--ink-mid)]"
+				class="rounded-md border border-[var(--rule)] px-sm py-xs text-xs text-[var(--text-muted)]"
 			>
 				{filter.label} <span aria-hidden="true">x</span>
 			</button>
@@ -168,7 +172,7 @@ stroke, size, and container treatment consistent. Custom Enneagram/type marks ar
 
 ```svelte
 <span
-	class="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-[var(--stone-edge)] text-[var(--lamp-glow)]"
+	class="grid h-9 w-9 shrink-0 place-items-center rounded-md border border-[var(--rule)] text-[var(--highlight)]"
 >
 	<Icon class="h-4 w-4" aria-hidden="true" />
 </span>
@@ -179,12 +183,12 @@ stroke, size, and container treatment consistent. Custom Enneagram/type marks ar
 **Finding:** text overlays an image, poster, hero media, avatar, or generated asset without guaranteed contrast.
 
 ```svelte
-<figure class="relative overflow-hidden rounded-xl border border-[var(--stone-edge)]">
+<figure class="relative overflow-hidden rounded-xl border border-[var(--rule)]">
 	<img {src} {alt} class="h-full w-full object-cover" />
 	<figcaption
 		class="absolute inset-x-0 bottom-0 bg-gradient-to-t from-black/75 to-transparent p-lg"
 	>
-		<p class="line-clamp-2 text-sm font-semibold text-white">{title}</p>
+		<p class="line-clamp-2 text-sm font-semibold text-[var(--text)]">{title}</p>
 	</figcaption>
 </figure>
 ```
@@ -216,9 +220,9 @@ the two or three highest-value fields, then full-width tap targets.
 <table class="hidden md:table">...</table>
 <div class="grid gap-lg md:hidden">
 	{#each rows as row}
-		<article class="rounded-xl border border-[var(--stone-edge)] bg-[var(--stone-warm)] p-lg">
-			<p class="font-semibold text-[var(--ink-bright)]">{row.title}</p>
-			<p class="text-sm text-[var(--ink-mid)]">{row.meta}</p>
+		<article class="rounded-xl border border-[var(--rule)] bg-[var(--surface)] p-lg">
+			<p class="font-semibold text-[var(--text)]">{row.title}</p>
+			<p class="text-sm text-[var(--text-muted)]">{row.meta}</p>
 		</article>
 	{/each}
 </div>
@@ -286,9 +290,7 @@ One wrapper listener updates every card; CSS renders the glow. The effect is a n
 </script>
 
 <div bind:this={wrapper} onmousemove={handleMove} class="grid gap-lg sm:grid-cols-3">
-	<div class="glow-card rounded-xl border border-[var(--stone-edge)] bg-[var(--stone-warm)]">
-		...
-	</div>
+	<div class="glow-card rounded-xl border border-[var(--rule)] bg-[var(--surface)]">...</div>
 </div>
 ```
 
@@ -302,7 +304,7 @@ One wrapper listener updates every card; CSS renders the glow. The effect is a n
 	transition: opacity 500ms;
 	background: radial-gradient(
 		600px circle at var(--mouse-x) var(--mouse-y),
-		color-mix(in srgb, var(--lamp-glow) 18%, transparent),
+		color-mix(in srgb, var(--accent) 22%, transparent),
 		transparent 40%
 	);
 	pointer-events: none;
@@ -390,10 +392,10 @@ Use the same first and last color stops, clip to text, and disable motion under 
 .magic-text {
 	background: linear-gradient(
 		90deg,
-		var(--lamp-glow),
-		var(--lamp-light),
-		var(--data-cyan),
-		var(--lamp-glow)
+		var(--highlight),
+		var(--text),
+		var(--accent),
+		var(--highlight)
 	);
 	background-size: 200%;
 	background-clip: text;
@@ -419,33 +421,35 @@ Marketing/editorial only. Never app chrome. Confirm contrast in the live pass.
 
 ## Color Harmony
 
-### P19 - Budget The Brand Accent
+### P19 - Budget The Accents
 
-**Finding:** several neighboring elements all use fully saturated `--lamp-glow`, so the interface
-loses hierarchy and the sodium-amber identity reads as generic yellow UI chrome.
+**Finding:** several neighboring elements all compete for attention (two mint controls in one view,
+lavender used as decoration, or indigo used as text), so the interface loses hierarchy.
 
-Give the strongest amber to primary actions, focus indicators, active states, and compact
-`SectionKicker` illumination. Resting identity text and passive chrome should sit in the ink/marble
-family; borders and surface tints may mix a small amount of amber into stone.
+Split the accents by job, per `docs/brand/cold-light.md`: **mint** (`--action`) only for the one
+give-your-take control in view, **lavender** (`--highlight`) for links (always underlined), focus
+outlines and italic inner-voice lines, **indigo** (`--accent`) for fills, glows and selected states,
+never text or focus outlines (3.3:1). Resting identity text and passive chrome sit in the `--text*`
+ramp; borders and surface tints may mix a little indigo into `--rule`.
 
 ```css
 .brand-wordmark {
-	color: color-mix(in srgb, var(--ink-bright) 90%, var(--lamp-deep));
+	color: var(--text);
 }
 
 .brand-wordmark:hover {
-	color: color-mix(in srgb, var(--ink-bright) 72%, var(--lamp-glow));
+	color: var(--highlight);
 }
 
 .quiet-accent-border {
-	border-color: color-mix(in srgb, var(--lamp-glow) 18%, var(--stone-edge));
+	border-color: color-mix(in srgb, var(--accent) 30%, var(--rule));
 }
 ```
 
-Do not replace every amber usage mechanically. Judge the local accent budget: one dominant action,
-small illuminated labels, and quiet mixed borders can coexist; several solid yellow elements cannot.
-Color-only transitions do not require a reduced-motion fallback, but never attach glow movement or
-hover translation merely to make the quieter treatment noticeable.
+Judge the local accent budget: one mint action in view, underlined lavender links, and quiet indigo
+fills can coexist; two mint elements in the same view cannot. Color-only transitions do not require a
+reduced-motion fallback, but never attach glow movement or hover translation merely to make the
+quieter treatment noticeable.
 
 ---
 
@@ -454,20 +458,15 @@ hover translation merely to make the quieter treatment noticeable.
 **Finding:** a repeated accent baked into a protected image library competes with the current brand
 accent or semantic data colors, but rewriting every source asset would be destructive or impractical.
 
-Keep the source media unchanged and create an explicit, theme-aware presentation treatment. Put the
+Keep the source media unchanged and create an explicit presentation treatment. Put the
 image on a quiet semantic well, lower saturation/contrast only as much as needed, and keep surrounding
 frame chrome neutral. Callers must opt in by meaning; never infer the treatment from a URL or apply it
 to a shared card globally.
 
 ```css
 :root {
-	--portrait-well: #2c1f28;
-	--portrait-filter: contrast(1.08) brightness(0.92) saturate(0.68);
-}
-
-:root.light {
-	--portrait-well: #f6f3fb;
-	--portrait-filter: contrast(1.02) brightness(0.99) saturate(0.58);
+	--portrait-well: #171338;
+	--portrait-filter: contrast(1.06) brightness(0.94) saturate(0.82);
 }
 
 .portrait-well {

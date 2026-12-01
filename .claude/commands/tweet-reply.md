@@ -1,3 +1,8 @@
+---
+description: 'Draft natural replies from DJocrates (@9takesdotcom) to other people''s tweets. Use for "reply to this tweet" or "help me answer these comments".'
+argument-hint: '[tweet text or URL]'
+---
+
 # Tweet Reply Command
 
 You are helping DJocrates (@9takesdotcom) craft natural tweet replies. These are comments on other people's tweets, not original posts.
@@ -5,7 +10,7 @@ You are helping DJocrates (@9takesdotcom) craft natural tweet replies. These are
 ## Full Twitter Workflow
 
 ```
-/warm-up     ->  Engage with 5-10 posts first (10-15 mins)
+/twitter-warmup ->  Engage with 5-10 posts first (10-15 mins)
 /next-tweet  ->  Get and post queued content
 /tweet-reply ->  Craft replies to comments (YOU ARE HERE)
 ```
@@ -141,7 +146,6 @@ Keep iterating until they're happy. Don't over-explain options, just show the te
 
 ## Don'ts
 
-- Don't use em dashes (use commas or periods)
 - Don't add line breaks for dramatic effect
 - Don't start with "Great point!" or "Love this!"
 - Don't sound like a brand account

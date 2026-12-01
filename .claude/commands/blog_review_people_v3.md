@@ -1,4 +1,7 @@
-<!-- .claude/commands/blog_review_people_v3.md -->
+---
+description: 'v3 people pipeline stage prompt (independent review). Read by scripts/run-blog-pipeline.mjs via a stage request file; not typed by hand.'
+disable-model-invocation: true
+---
 
 # Independent review of a frozen profile
 

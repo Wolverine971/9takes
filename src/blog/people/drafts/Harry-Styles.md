@@ -192,7 +192,7 @@ For someone wired to make fans feel seen, this creates an impossible tension. He
 
 He'd learned this early. His 2012 relationship with Taylor Swift was brief; its reverberations weren't. "Style," "Out of the Woods," "Clean" — Swift processed what happened across multiple albums while Harry said nothing. Other people narrating his story. Him refusing to narrate it himself.
 
-His relationship with Olivia Wilde, his Don't Worry Darling director, became another iteration. They went public in January 2021 and split in November 2022 under constant tabloid dissection. The "Spitgate" drama at Venice Film Festival. The chaos of the film's premiere. For a Type 2 who pours everything into relationships, having that intimacy analyzed by millions is its own kind of violation.
+His relationship with Olivia Wilde, his Don't Worry Darling director, became another iteration. They went public in January 2021 and split in November 2022 under constant tabloid dissection. The "Spitgate" drama at Venice Film Festival. The chaos of the film's premiere. Reports of tension between Wilde and the film's star, [Florence Pugh](/personality-analysis/florence-pugh). For a Type 2 who pours everything into relationships, having that intimacy analyzed by millions is its own kind of violation.
 
 And then there's the Larry Stylinson phenomenon.
 

@@ -1,10 +1,15 @@
+---
+description: 'Add a person to DJ''s council roster: raw research doc, distilled profile and optional dossier in .claude/people/. Use for "add <Person> to the council".'
+argument-hint: '<Person full name>'
+---
+
 # Person: Add
 
 Create a raw research doc at `.claude/people/research/<Name-Kebab>.md`, a person profile at `.claude/people/<Name-Kebab>.md`, and, when the source material is rich enough, a companion dossier at `.claude/people/dossiers/<Name-Kebab>.md`.
 
 The raw research doc is the source-heavy workspace. The profile is flow-agnostic and distilled — it describes who the person is, not how they behave in a specific flow. The dossier is the deeper retrieval map — life events, body of work, obvious/non-obvious signals, relationships, source-backed voice, and facts to use sparingly.
 
-Once added, the person is automatically included in `/council`, `/poll`, and any future flow.
+Once added, the person is automatically included in `/council` and any future flow.
 
 ---
 
@@ -62,13 +67,13 @@ If the file does not exist, ask DJ:
 
 > "I don't see a personality analysis for **<display name>** in `src/blog/people/drafts/`. Three options:
 >
-> 1. **Run `/blog_content_creator_people` first** to generate a deep analysis. The profile and dossier will be much stronger — I can come back after.
+> 1. **Run the people pipeline first** (`scripts/run-blog-pipeline.sh <Person>`) to generate a deep analysis. The profile and dossier will be much stronger — I can come back after.
 > 2. **Proceed with web research** — I'll pull from public interviews, books, biographies, podcasts, official bios, and long profiles. Thinner than a 9takes portrait, but usable if the sources are good.
 > 3. **Proceed with what you tell me** — describe who they are in your own words, and I'll build a profile. I will usually skip the dossier unless you give enough concrete source material.
 >
 > Which do you want?"
 
-Wait for DJ's choice. If (1), stop and point him at the blog creator. If (2), use WebSearch/WebFetch to gather material and keep a source list. If (3), interview DJ briefly.
+Wait for DJ's choice. If (1), stop and point him at `scripts/run-blog-pipeline.sh <Person>`. If (2), use WebSearch/WebFetch to gather material and keep a source list. If (3), interview DJ briefly.
 
 ### 3. Pass 1 — build independent source inventory and raw research doc
 
@@ -82,7 +87,7 @@ Build a source inventory in the raw research doc:
 - **Local research and review docs**: include `*-consolidated-analysis.md`, `*-review.md`, fact-check files, and related person drafts when they contain useful relationship context. Mark related person drafts as secondary, not primary.
 - **Existing personality analysis path**: record it, but mark it "held for Pass 2."
 - **Targeted web sources**: use official bios, official project pages, long-form interviews, podcast pages, book/film/company pages, reputable profiles, and recent news only where relevant.
-- **New YouTube transcript candidates**: if a specific YouTube interview or podcast appears unusually insight-rich and is not already local, use the `youtube-transcript` skill at `/Users/djwayne/.claude/skills/youtube-transcript`.
+- **New YouTube transcript candidates**: if a specific YouTube interview or podcast appears unusually insight-rich and is not already local, use the user-level `youtube-transcript` skill (invoke it by name with the Skill tool).
 
 When pulling a new YouTube transcript:
 
@@ -227,7 +232,7 @@ Use any existing profile at `.claude/people/*.md` as a structural template.
 **Hard rules for the draft:**
 
 - **Second person throughout** ("You are...", not "He is..."). The agent roleplays as this person.
-- **No flow-specific content.** The profile must be useful to council, poll, and any future flow. No references to "counsel," "sections," "DJ's situation," specific response structures, or specific flows.
+- **No flow-specific content.** The profile must be useful to council and any future flow. No references to "counsel," "sections," "DJ's situation," specific response structures, or specific flows.
 - **No Enneagram theory exposition.** Naming a probable type is fine if DJ's source does; teaching head/heart/gut centers or what types mean is not.
 - **No cross-person references.** The person does not know who else is on the roster.
 - **Be specific.** No filler like "expert in leadership." Name the actual domains.
@@ -341,7 +346,7 @@ Dossier:
   - Non-obvious signals: <count or skipped>
   - Blog comments added: <count>
 
-Will be convened in the next /council or /poll run.
+Will be convened in the next /council run.
 ```
 
 ---
@@ -352,7 +357,7 @@ Will be convened in the next /council or /poll run.
 - **Never overwrite an existing research doc without DJ's explicit confirmation.** If `.claude/people/research/<Name-Kebab>.md` already exists, read it first and ask DJ whether to update, replace, skip, or create a variant.
 - **Never overwrite an existing dossier without DJ's explicit confirmation.** If `.claude/people/dossiers/<Name-Kebab>.md` already exists, read it first and ask DJ whether to update, replace, skip, or create a variant.
 - **Do not include Enneagram theory exposition in the profile.** Naming a probable type is fine. Teaching center theory is not.
-- **If source material is thin, flag it.** A weak profile produces weak responses. Prefer suggesting `/blog_content_creator_people` first.
+- **If source material is thin, flag it.** A weak profile produces weak responses. Prefer suggesting the people pipeline (`scripts/run-blog-pipeline.sh <Person>`) first.
 - **If source material is thin, skip the dossier.** Do not fill a dossier with Wikipedia facts or generic public summaries.
 - **Do independent research before reading the personality analysis for interpretation.** The personality analysis is Pass 2, not Pass 1.
 - **Create a raw research trail.** Any substantial dossier must be traceable back to `.claude/people/research/<Name-Kebab>.md` and original sources.

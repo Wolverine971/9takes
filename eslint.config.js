@@ -215,14 +215,14 @@ export default [
 			'no-useless-escape': 'off',
 			'no-case-declarations': 'off',
 			// Phase 7c (2026-05-05): ban raw Tailwind color/grayscale class roots in
-			// static class="…" attrs. Use V5 tokens or `bg-[var(--token)]` instead.
+			// static class="…" attrs. Use Cold Light tokens or `bg-[var(--token)]` instead.
 			// Dynamic class={...} expressions can't be caught; PR review is the net there.
 			'no-restricted-syntax': [
 				'error',
 				{
 					selector: `SvelteAttribute[key.name='class'] SvelteLiteral[value=/${BANNED_TW_RE.source}/]`,
 					message:
-						'Raw Tailwind color/grayscale classes are banned. Use V5 tokens (--lamp-glow, --ink-*, --stone-*, --night-*, --data-teal) or `bg-[var(--token)]` arbitrary-value classes. See docs/design-system.md §5.'
+						'Raw Tailwind color/grayscale classes are banned. Use Cold Light tokens (--bg, --surface, --surface-raised, --text, --text-muted, --text-faint, --rule, --accent, --highlight, --action) as `bg-[var(--token)]` arbitrary-value classes, or the token-backed primary-*, neutral-* and action Tailwind ramps. See docs/brand/cold-light.md and docs/design-system.md §5.'
 				}
 			]
 		}

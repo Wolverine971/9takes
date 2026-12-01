@@ -72,3 +72,20 @@ Not found anywhere, removed from the page: "90 percent vapor"; "I only want to d
 Unsupported claims removed: "last of 3,000 actors"; decoy assistant with five cars; "still has nightmares"; Dunkin' Donuts in character; rock in his shoe; stalker story "admitted to the New York Times"; "GQ confirmed the whole thing was real"; Cronenberg's "new thing" line as a reply to Pattinson (it was said to press about the character); "Cellophane" and body dysmorphia claims about FKA Twigs.
 
 Still secondary-only (kept): playground and barbecue quotes (GQ, Jan 2025, seen via Hola). Not checked this pass: Barnes Theatre Company details, the Vanity Fair (2004) cut scene, "Bobby Dupea", the Hardwicke bedroom audition.
+
+## Source check + rewrite 2026-11-30
+
+Rewrite spine: disappearing as the Four's method (car trunks, unrecognizable roles, invented interview stories, the cowl); Bond as the one franchise role with no mask. Persona title "The Disappearing Act". Regrade (frozen anchors): 7.1 → 7.6 after sourcing → 8.5 after rewrite.
+
+| Claim | Verdict | Source | URL |
+| --- | --- | --- | --- |
+| Sisters dressed him as "Claudia" | **Retracted by him.** Do not state as fact | The Scotsman, 2009-11-07: "I think I just made it up." | https://www.scotsman.com/news/interview-actor-robert-pattinson-2462658 |
+| FKA Twigs engagement "never confirmed" | **False.** "Yeah, kind of" | Howard Stern Show, 2017-07-25 (via ET) | https://www.etonline.com/news/222352_robert_pattinson_says_he_kind_of_engaged_to_fka_twigs |
+| Playground / barbecue quotes | Verified, primary | GQ, Chris Cohen, 2025-01-27 | https://www.gq.com/story/robert-pattinson-strongly-endorses |
+| Cosmopolis week, "too scared… good enough actor", "trained to bullshit", "Me neither" | Verified | The Playlist, 2012-08-17 | https://theplaylist.net/robert-pattinson-says-he-was-terrified-to-star-in-cosmopolis-david-cronenberg-says-digital-is-better-than-film-20120817/ |
+| "If you let people in, it devalues what love is…" | Secondary, consistent | The Times, Apr 2019 (via ET) | https://www.etonline.com/robert-pattinson-gets-candid-about-being-in-public-relationships-with-kristen-stewart-and-fka-twigs |
+| Esquire UK Stewart quote | Secondary, consistent | Esquire UK, Sept 2014 issue (via Refinery29) | https://www.refinery29.com/2014/07/72052/robert-pattinson-kristen-stewart-cheating-esquire |
+| Dune "brain actually wasn't operating" | Verified | IndieWire, 2025-11-03 | https://www.indiewire.com/features/interviews/jennifer-lawrence-robert-pattinson-die-my-love-interview-1235158489/ |
+| Ultimatum wording | Official GQ caption track has no "you need," | GQ video, 2022-02-08 | https://www.youtube.com/watch?v=pz52gPH3ou4 |
+
+Cut as unsourced: "The hardest part was talking about it afterwards…"; Barnes Theatre details; Vanity Fair (2004) cut scene; "Bobby Dupea"; Hardwicke bedroom audition; Nikki Reed CD. Safdie email is a paraphrase (THR link); exact wording not re-verified. Fetched sources cached in ~/.cache/9takes-research/robert-pattinson/src/.

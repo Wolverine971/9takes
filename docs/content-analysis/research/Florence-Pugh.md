@@ -52,6 +52,13 @@ Second pass the same day, after the first re-verify (eligible, 8.1) left five mi
 
 Left out on purpose: her line about loving to tell people off over her weight (the Guardian softened the wording, so outlets disagree on the text), the pull-up and 110kg figures, the lawsuit over AI images (her claim only; publications and status not independently confirmed), and the Thanksgiving volunteering.
 
+## Post-publish fixes 2026-11-30 (the three minor notes from the 11-28 verify)
+
+- **Don't Worry Darling, the trailer line.** Harper's Bazaar (August 16, 2022): "When the trailer debuted in May, the sex scenes were predictably what was seized upon. 'When it's reduced to your sex scenes, or to watch the most famous man in the world go down on someone, it's not why we do it.'" She never names the marketing. Body and FAQ now say she objected to the film being "reduced to your sex scenes" after the trailer.
+- **Don't Worry Darling, the report Wilde denies.** Variety (June 24, 2026) relays the September 2022 Vulture report of a "blowout argument" between Pugh and Wilde "about three-quarters of the way through production", from unnamed sources, and the 40-crew statement denying it. The page names the Vulture account as one of the anonymous-source reports and states nothing as fact.
+- **Length.** About 125 words of restatement and setup cut to bring the body to about 3,890 words (whitespace count, which is how the verifier counts). The "Distress gets met with movement..." restatement is gone. No quotation, concession or "Why not" answer was dropped; two long quotes were shortened with an ellipsis or a split. The caveat "A reflective cover interview invites admissions..." moved up to sit right after the British Vogue quote it answers.
+- Cornell recheck, 2026-11-30: no reporting newer than early October found (DA reopened, grand jury planned, no charges reported). The page's status line stays attributed to Sara Haines on September 30.
+
 ## Context traps found 2026-10-26 (do not reintroduce)
 
 - **Observer 2014 "I do like a bit of danger. Guns, cars, running, bullets. I'm up for it."** is about being open to action films ("Not that Pugh is opposed to doing slightly less cerebral films"), not a personal taste for risk.

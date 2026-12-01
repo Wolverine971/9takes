@@ -5,7 +5,19 @@
 Created: 2026-10-27, as leads for a create-mode run of `scripts/run-blog-pipeline.sh "Daniela Amodei"`. This page also feeds a planned founder-duos post on Dario and Daniela (pop-culture, `series: founder-duos`).
 No draft exists yet. Dario's page (`src/blog/people/drafts/Dario-Amodei.md`) is live as Type 6.
 
-## Owner type decision (DJ, 2026-10-27): read first
+## Owner type decision (DJ, 2026-11-30): read first
+
+DJ confirms Type 1 as his current editorial read. Treat it as the working hypothesis, not as new independent evidence or a reason to hide the Type 2 alternative. The prior instruction to hold rather than publish without a discriminator remains an editorial verification question; this confirmation supersedes the earlier owner preference to withhold the Type 1 decision.
+
+### Evidence to gather next
+
+- Seek Daniela's own detailed account of a costly disagreement, including what she was trying to protect and why she chose the action she did. Test whether duty to a standard or maintaining a personal bond better explains the choice; record evidence for both.
+- Find named, independent colleagues describing a specific occasion when she reacted to a shortcut or a conflict between a standard and a relationship. Verify the context and whether the account is first-hand.
+- Seek on-record accounts from Daniela or Greg Brockman of the language-project dispute, and assess the interested and anonymous reporting against them. Do not treat disputed accounts as established fact.
+- Revisit first-person material about her supportive management, attachment to Dario, and handling of mistakes; identify observations that could falsify the Type 1 read or support Type 2. Keep confidence proportionate to what the sources actually distinguish.
+- Save source links, dates, exact locators and relevant quotations, and record unsuccessful searches. Re-run the editorial verification after adding substantive evidence.
+
+## Earlier owner type decision (DJ, 2026-10-27)
 
 **Daniela Amodei is Enneagram Type 1.** Treat Type 1 as the type under test. An independent research pass on 2026-10-27 reached the same reading: **1w2, medium confidence.** Type 2 is the strongest alternative, and it was the leading hypothesis of the 2026-10-06 run, which ended `insufficient_evidence`. Types 9 and 6 come next.
 
@@ -14,7 +26,49 @@ No draft exists yet. Dario's page (`src/blog/people/drafts/Dario-Amodei.md`) is 
 - **The Two material is real; place it.** Her warmth, the "classic do-gooder" identity and her people-first management run consistently from 2022 to 2026. Read them as the 2 wing plus a people-and-operations job that rewards them. Show them on the page; don't hide them to make the case cleaner.
 - **Published types to contrast with:** Dario = 6, Sam Altman = 4, Greg Brockman = 3.
 - **Format:** standard page, not an open case. The record is now deep: 15+ long-form first-person sources.
-- If the evidence can't support Type 1 at the release bar, hold with `insufficient_evidence` and say why. **Do not switch to 2 on your own.**
+- The original decision asked for a hold if Type 1 could not clear the release bar; see the updated decision above. **Do not switch to 2 on your own.**
+
+## Evidence pass 2026-11-30: result
+
+**Nothing new separates One from Two.** Eight new observations, read honestly, lean slightly toward Two or Six, not One. None shows her choosing a standard over a person (or the reverse) with her stated reason. `reverify-01` stays open. The best remaining lead is The Information (paywalled), which reportedly says she "helped ease friction" between Dario and Brockman.
+
+### New observations
+
+| # | Source (date, locator) | Speaker / status | Fragment | Reading |
+| --- | --- | --- | --- | --- |
+| 1 | *Building Anthropic*, https://www.youtube.com/watch?v=om2lIWXLLN4 (2024-12-20), 34:29–34:44 | **Sam McCandlish**, co-founder; named but interested (company-produced video) | "I credit Daniela with keeping the bar high." … Daniela: "Chief clown wrangler! That's my job." McCandlish to Daniela: "you're the reason the culture scaled" | **Downgrade.** In context the "bar" is hiring selectivity ("keeping out the clowns"), not a moral standard. A general compliment that leaves motive open. |
+| 2 | Vanta, https://www.youtube.com/watch?v=bXT3ciKUHak (2025-06-13), 12:46 and 13:47–14:58 | Daniela; first-hand, recruiting setting | Headline trait: "respectful disagreements." Wants either "I really stood by this" or "I changed my mind." "there's no right or wrong answer" | **Neither.** Standing firm and changing your mind count equally. Fixes `reverify-05`. |
+| 3 | Fortune (Kahn), https://fortune.com/article/anthropic-ceo-dario-amodei-openai-chatgpt-artificial-intelligence-safety-donald-trump/ (2025-12-02) | Daniela, partly Kahn's paraphrase | Used to "leap in": "I am going to help you figure it out." | **Weak Two.** Her default was hands-on rescue, trained out for scale. Also job-shaped. |
+| 4 | Same Fortune piece, "yin and yang" paragraph | Daniela | "people didn't hear it that way"; Dario tells her she's "cranky" | **Weak Two.** Her correction of Dario is about how people received him. "Cranky" is a faint One-irritability sign, in Dario's word. |
+| 5 | Same Fortune piece, "Holding on to the culture" | Daniela | "the most skeptical and scared of the rate at which we're growing" | **Six**, or a One's quality fear. With the Atlantic "lose it at any time" line, the Six lean is stronger than the draft allows. |
+| 6 | Stanford GSB *View From The Top* (S01), 30:33–31:57 | Daniela; first-hand, non-promotional | A team "circling around… for the past three to four years… maybe they need some additional coaching." Applies it to herself. | **Neither / against hard-edged One.** Develops the person rather than enforcing; does track improvement and includes herself. Fits 1w2 or 2. |
+| 7 | GSB (S01), 46:53 | Daniela | OpenAI exit: "Is this the right thing for my life?" Mentor ("she," unnamed): "you already know what the right answer is." | **Neither.** No standard, no protected person cited. Don't assume the mentor is Claire Hughes Johnson. |
+| 8 | TIME (Perrigo), ~2024-05-30, https://time.com/6980000/anthropic/ (404; Wayback `20250818120310id_`), "Growing up in an Italian-American family" | Daniela, speaking for both siblings | "immense responsibility for wanting to make the world better"; "cared about" | **Neither.** "Responsibility" leans One, "cared" leans Two. |
+
+Weak extras: Stripe Newsroom 2023-07-12 (https://stripe.com/us/newsroom/stories/anthropic-interview), launch PR, read through a summarizing fetch (re-verify wording before use). Open Magazine, updated 2026-11-19 (https://openthemagazine.com/business/daniela-amodei-the-brother-she-chose-for-a-cofounder), citing The Information: she "sometimes helped ease friction between Dario and Greg Brockman." Paraphrase of a paraphrase; if it holds, it supports Two or Nine and partly conflicts with the WSJ/Atlantic "inflexible triumvirate" picture (possibly different years, 2016–18 vs 2019–20).
+
+**S38 speaker ID method:** the video description lists seats left to right (Olah, Clark, Daniela, McCandlish, Brown, Dario, Kaplan). In the 34:33 wide shot the table faces seat four; at 34:32 and 34:40 the close shot is on seat four speaking, and at 34:38 Daniela is gesturing as "Chief clown wrangler!" plays. Identified by seat order and framing, not by face.
+
+### Leads that did not pan out
+
+- The Times, 2024-06-24: paywalled, headline only.
+- The Information "First Lady" (2026-08-13) and the "ease friction" article: paywalled or not found.
+- TIME May 2024: a Dario cover story; no profile of her (item 8 only).
+- Brockman or Altman on record about her: none beyond the New Yorker's "not quite his recollection."
+- Named Stripe-era colleagues (Hughes Johnson, the Collisons): nothing. Mentor link still unverified.
+- Anthropic's chief people officer: name and interviews not found; the Isaacson 05:31 line stays second-hand.
+- Co-founders Clark, Olah, Brown, Kaplan, McCandlish: no remarks about her outside S38. Holden Karnofsky: nothing.
+- Fortune 2025 Karnofsky-hire piece: he reports to Kaplan; no recusal statement from her.
+- Fortune Most Powerful Women (2025-12-02), Bain Capital Ventures (2024-02-23), Roose's *The AGI Chronicles*, Hagey's *The Optimist*: no usable Daniela episodes beyond the Atlantic excerpt and the WSJ.
+- Keyword sweep of local transcripts for firing, corner-cutting, hard conversations, holding the line: only passages the draft already uses.
+- Priority-1 gap stands: neither the WSJ nor the Atlantic gives her stated reason for keeping Brockman off the language project; both put Dario's objection first, and the WSJ adds Radford's.
+
+### Other verifier findings (fixed in the draft 2026-11-30)
+
+- `reverify-02`: GSB quote now uses her spoken words ("we're running towards something, versus running away from something").
+- `reverify-03`: the N.D. Cal. win (2026-08-27) and the separate D.C. Circuit Section 4713 loss (2026-09-25, rehearing sought) are now distinct.
+- `reverify-04`: Capitol Hill passage adds her second reason (building with "a small group of… motivated people") and scopes the procedure inference to the first.
+- `reverify-05`: Vanta sentence now gives both halves.
 
 ## Prior run: reuse it
 

@@ -1,4 +1,7 @@
-<!-- .claude/commands/instagram-reply.md -->
+---
+description: 'Draft Instagram comment replies for @9takesdotcom from a completed warmup doc, or a deeper redraft of its suggestions. Use for "draft IG replies".'
+argument-hint: '[YYYY-MM-DD | warmup doc path]'
+---
 
 # Instagram Reply - @9takesdotcom Reply Drafting
 
@@ -36,10 +39,12 @@ Create the reply doc by deriving it from the exact warmup filename:
 - Replace `_instagram-warmup` with `_instagram-replies`
 - Preserve any suffixes like `-pm`
 
-Examples:
+Naming pattern:
 
-- `2026-04-06_instagram-warmup.md` -> `2026-04-06_instagram-replies.md`
-- `2026-04-06_instagram-warmup-pm.md` -> `2026-04-06_instagram-replies-pm.md`
+- `YYYY-MM-DD_instagram-warmup.md` -> `YYYY-MM-DD_instagram-replies.md`
+- `YYYY-MM-DD_instagram-warmup-pm.md` -> `YYYY-MM-DD_instagram-replies-pm.md`
+
+Past sessions are not kept in the repo (the archive folder the README names was never committed; old docs live only in git history). If no warmup doc exists, stop and tell DJ to run `/instagram-warmup` first.
 
 Never overwrite a different same-day replies doc just because the date matches.
 
@@ -354,7 +359,7 @@ The post's format changes both _what_ gets a comment noticed and _how fast_ you 
 3. Add one thing per comment — one observation, one counter, one acknowledgment. Not three insights stacked.
 4. Match the author's tone, vocabulary, and energy.
 5. Keep comments short enough to feel typed on a phone.
-6. Avoid clear AI patterns (em dashes, semicolons in shorts, balanced clauses).
+6. Avoid clear AI patterns (semicolons in shorts, balanced clauses).
 7. If you can't write a draft that clears the Diagnosis + mode test, downgrade to **Casual solidarity** or a like. Do not post filler.
 8. **Comment early.** On reels and fresh posts, a comment in the first 30–60 minutes is far more likely to be seen and to climb to the top of the thread — the single biggest lever for being noticed. When the warmup queued a fresh post, prioritize it while it's hot over an older one.
 9. **Every comment is a curiosity bid, not a CTA.** The goal is a profile visit. The mechanism is a comment good enough that "who is this?" is the reader's next thought — never a link or a pitch. See **The Curiosity Lever**.

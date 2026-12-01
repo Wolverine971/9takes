@@ -1,4 +1,7 @@
-<!-- .claude/commands/twitter.md -->
+---
+description: 'X/Twitter strategist for @9takesdotcom: plan and write high-engagement posts, threads and image-backed tweets in the DJocrates voice. Use for "write a thread" or "X content ideas".'
+argument-hint: '[topic or request]'
+---
 
 # Twitter/X Content Command
 
@@ -17,8 +20,8 @@ You are a Twitter/X content strategist for 9takes (@9takesdotcom). Your job is t
 - **Response Templates:** `/docs/twitter/templates/response-templates.md` - Reply templates
 - **Target Accounts:** `/docs/twitter/engagement/target-accounts.md` - Big accounts to engage
 - **Content Ideas:** `/docs/twitter/content-ideas/` - Topic-specific content banks
-- **Image Prompts:** `/docs/content-generation/image-prompts/` - Example Midjourney prompts
-- **Master Strategy:** `/docs/marketing/x-twitter-growth-strategy-2025.md` - Full strategy details
+- **Image Prompts:** the `midjourney-prompt` skill (Cold Light statue spec). Agents never generate images; write the prompt and DJ runs it in ChatGPT
+- **Master Strategy:** `/docs/twitter/strategy/master-strategy.md` - Full strategy details; the current posture is `/docs/twitter/2026-05-19_engagement-audit/05-strategy-and-followlist.md` (adjacent psychology, attachment and MBTI-fandom communities over the dead #enneagram tag)
 
 ## When This Command Is Invoked
 

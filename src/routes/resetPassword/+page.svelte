@@ -1,7 +1,7 @@
 <!-- src/routes/resetPassword/+page.svelte -->
 <!--
   src/routes/resetPassword/+page.svelte
-  Phase 5 #8 of docs/design/2026-05-04-rollout-plan.md — auth pages.
+  Phase 5 #8 of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md) — auth pages.
   Streetlamp Symposium V5: warm-stone surface, sodium-amber primary, Inter.
 -->
 <script lang="ts">

@@ -1,4 +1,7 @@
-<!-- .claude/commands/daily-blog-creator.md -->
+---
+description: 'Run the nightly people-profile pipeline by hand, or the v3 pipeline for one named person. Use for "run tonight''s blog" or "run the pipeline on <Person>".'
+argument-hint: '[Person] [--resume | --refresh | --dry-run]'
+---
 
 # Daily Blog Creator
 
@@ -36,4 +39,4 @@ Do not run `/grade_blog` after v3 verification. The runner computes the weighted
 
 For an authorized production handoff, require `node scripts/blog-editorial-check.mjs <draft-path> --release` to pass, then follow `/blog_content_production_people` or `/blog_content_publish_people` as appropriate. Those commands own image, database and Chorus responsibilities. This command does not publish by itself.
 
-Legacy runs remain available through an explicit `--legacy` invocation for legacy drafts. Do not remove a v3 marker to bypass its release contract.
+The v2 `--legacy` pipeline was removed 2026-11-30; rework a legacy draft with `--refresh` (v3 baseline). Already-reviewed legacy drafts still publish from their saved reviews. Do not remove a v3 marker to bypass its release contract.

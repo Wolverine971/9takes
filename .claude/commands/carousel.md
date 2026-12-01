@@ -1,4 +1,7 @@
-<!-- .claude/commands/carousel.md -->
+---
+description: 'Build a full Instagram teaching carousel (slide copy, image prompts, caption, CTA, posting plan) from a person, type, situation or blog. Use for "make a carousel about".'
+argument-hint: '<person | Type N | situation | blog path> [story|generative|diagnostic|lookup|gallery]'
+---
 
 # Carousel — 9takes Instagram Teaching-Carousel Factory
 
@@ -37,13 +40,7 @@ Then wait for user input.
 
 This command is **self-sufficient** — the engine, modes, beats, formula shapes, brand rules, and image-prompt templates are inlined below. You do not need to read any other file to run it. The canonical spec it's distilled from is `docs/ai-image-gen/CAROUSEL-SPEC.md` (consult only for background or edge cases). The evidence layer (decoded source posts) is `docs/ai-image-gen/iklipse-*.md`.
 
-## Pre-Approved Operations
-
-- **Read**: All files in the project
-- **Glob/Grep**: Resolve blog files, types, and metadata
-- **WebSearch**: Only if a person source needs current context/handles
-- **Write**: Create files in `docs/distribution-assets/`
-- **Bash**: `ls` commands only
+**Writes only** to `docs/distribution-assets/`. Nothing is posted.
 
 ## Task Tracking
 

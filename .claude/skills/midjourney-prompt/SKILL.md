@@ -2,7 +2,6 @@
 name: midjourney-prompt
 description: Write image prompts for 9takes blog heroes and illustrations using the Cold Light statue specification. Use for /midjourney-prompt or a request for an image prompt; add Midjourney parameters only when that is the requested generator. Social cards and OG cards use the brand-card renderer.
 argument-hint: '<concept, blog title, or requested generator>'
-path: .claude/skills/midjourney-prompt/SKILL.md
 ---
 
 # 9takes image prompts

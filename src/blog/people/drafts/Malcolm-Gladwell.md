@@ -1,6 +1,6 @@
 ---
 title: 'Malcolm Gladwell: The Observer Who Explained the World'
-meta_title: "Malcolm Gladwell: Understanding Others, Struggling to Ask"
+meta_title: "Why Malcolm Gladwell Finds It Hard to Ask for Help"
 persona_title: "Ideas' Silent Architect"
 description: "Inside the Type 5 mind that explains misperception to millions while keeping the world at maximum distance. Malcolm Gladwell's Enneagram analysis."
 author: 'DJ Wayne'

@@ -1,4 +1,7 @@
-<!-- .claude/commands/distribute.md -->
+---
+description: 'Generate a distribution packet for a published people profile: X threads, Reddit posts, email pitches, fan accounts, outreach DMs, Instagram copy. Use for "distribute <Person>".'
+argument-hint: '<Person name>'
+---
 
 # Distribute - Celebrity Blog Distribution Asset Generator
 
@@ -23,14 +26,7 @@ Example: /distribute Theo Von
 
 Then wait for the person's name.
 
-## Pre-Approved Operations
-
-- **Read**: All files in the project
-- **WebSearch**: Research fan accounts, subreddits, newsletters, podcasts about the person
-- **Glob/Grep**: Searching for files and content
-- **Write**: Creating files in `docs/distribution-assets/`
-- **Edit**: Updating `docs/distribution-assets/LAUNCH-CHECKLIST.md`
-- **Bash**: `ls` commands only
+**Writes only** to `docs/distribution-assets/` (plus updating `docs/distribution-assets/LAUNCH-CHECKLIST.md`). Nothing is posted or sent.
 
 ## Task Tracking
 

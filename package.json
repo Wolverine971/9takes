@@ -19,7 +19,7 @@
 		"budgets:accept-portraits": "node scripts/check-build-budgets.mjs --accept-portrait-baseline",
 		"check:watch": "svelte-kit sync && svelte-check --tsconfig ./tsconfig.json --watch",
 		"test:unit": "vitest",
-		"lint": "prettier --check . && eslint . && node scripts/lint-radius.js && node scripts/lint-retired-color-tokens.mjs && node scripts/lint-global-component-css.mjs && node scripts/style-ratchet.mjs && node scripts/check-token-contrast.mjs && node scripts/check-crosslinks.mjs && node scripts/check-people-controversies.mjs && node scripts/check-corpus-figures.mjs && node scripts/gen-image-variants.mjs --check && node scripts/audit-deps.mjs --check",
+		"lint": "prettier --check . && eslint . && node scripts/lint-radius.js && node scripts/lint-retired-color-tokens.mjs && node scripts/lint-global-component-css.mjs && node scripts/style-ratchet.mjs && node scripts/check-token-contrast.mjs && node scripts/check-crosslinks.mjs && node scripts/check-people-controversies.mjs && node scripts/check-corpus-figures.mjs && node scripts/gen-image-variants.mjs --check && node scripts/audit-deps.mjs --check && node scripts/audit-context.mjs",
 		"lint:corpus": "node scripts/check-corpus-figures.mjs",
 		"lint:radius": "node scripts/lint-radius.js",
 		"lint:colors": "node scripts/lint-retired-color-tokens.mjs",
@@ -92,6 +92,7 @@
 		"test:smoke": "playwright test",
 		"audit:security": "pnpm audit --audit-level=high",
 		"audit:deps": "node scripts/audit-deps.mjs",
+		"audit:context": "node scripts/audit-context.mjs",
 		"test:db-rules": "./scripts/security/db-probes.sh"
 	},
 	"devDependencies": {

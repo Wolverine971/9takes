@@ -1,7 +1,7 @@
 <!-- src/routes/community/+page.svelte -->
 <!--
   /community index — Cold Light (2026-11-06; was Streetlamp Symposium V5).
-  Phase 5 page #5b of docs/design/2026-05-04-rollout-plan.md.
+  Phase 5 page #5b of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md).
 
   Template: src/routes/enneagram-corner/+page.svelte (already migrated).
   Spec: docs/design-system.md §4–§6, /design-preview/v5.

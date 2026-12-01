@@ -1,0 +1,42 @@
+{
+	"set": "2026-07-01",
+	"frozen_at": "2026-11-30",
+	"files": {
+		"2026-07-01/Peter-Thiel.md": {
+			"band": "A",
+			"score_range": "9.0-9.4",
+			"source_commit": "697877cc44f02c2ce07a89baf7e2e1dc6bbe5415",
+			"sha256": "b65f2cfd3c3f3eb6dcd5c7d9a3951dad2e4f3455f761b0510709aa3ab710f21a"
+		},
+		"2026-07-01/Matt-Smith.md": {
+			"band": "B",
+			"score_range": "8.0-8.4",
+			"source_commit": "a7007a91ad80342b7337d2c7c98f197f665b5760",
+			"sha256": "5bad7ee444cd9436ecf71d5463da7d39684853ac7c071e6e2d5863dca885caa6"
+		},
+		"2026-07-01/Alex-Warren.md": {
+			"band": "C",
+			"score_range": "7.0-7.9",
+			"source_commit": "5acddafc665a82361de3b0c10231fce92e8489e6",
+			"sha256": "9318e90dfca190bed7d037bc6b3597bd9a3301a0caf7bcaf805b0c75e180449c"
+		},
+		"2026-07-01/Henry-Cavill.md": {
+			"band": "C",
+			"score_range": "7.0-7.9",
+			"source_commit": "dedfba5ad7abad828bff7c7488baaf2ed9d82926",
+			"sha256": "0feaeb42401802d91dbe7a5fa1b29971f2608159bcbfc91f0310093d662dbe1a"
+		},
+		"2026-07-01/Mira-Murati.md": {
+			"band": "D",
+			"score_range": "6.0-6.9",
+			"source_commit": "a93c9c7263451b2596f8dd3a18e7268c0740d5b2",
+			"sha256": "6f54523b2a211b9df1d90db28766613f3c5f0646d878a71438ab126595307b56"
+		},
+		"2026-07-01/Ghislaine-Maxwell.md": {
+			"band": "F",
+			"score_range": "<6.0",
+			"source_commit": "8bc90593de18914092e96e272334b197d7739401",
+			"sha256": "8c09f9f6d347d2cfa72145698854e07f9d5636d62642b017c13816dde35eff7e"
+		}
+	}
+}

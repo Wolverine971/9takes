@@ -1,4 +1,7 @@
-<!-- .claude/commands/blog_edit_people_v3.md -->
+---
+description: 'v3 people pipeline stage prompt (edit and repair). Read by scripts/run-blog-pipeline.mjs via a stage request file; not typed by hand.'
+disable-model-invocation: true
+---
 
 # Resolve findings and finish the article
 

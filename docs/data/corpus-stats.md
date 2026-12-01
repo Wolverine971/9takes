@@ -2,7 +2,7 @@
 
 # 9takes Corpus Stats
 
-_Generated: 2026-11-30T18:47:43.824Z_
+_Generated: 2026-12-01T02:22:27.174Z_
 
 Verifiable numbers from the `blogs_famous_people` database. Blog writers and LLM-citation-optimized content MUST pull from this file — no hand-waved statistics, no fabricated percentages.
 
@@ -11,7 +11,7 @@ Verifiable numbers from the `blogs_famous_people` database. Blog writers and LLM
 ## Corpus Totals
 
 - **Published profiles:** 474
-- **Drafts in pipeline:** 107
+- **Drafts in pipeline:** 108
 
 > All stats below are computed against **published** profiles only.
 
@@ -299,7 +299,7 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 
 ## Pipeline
 
-- **Unpublished drafts (2000+ characters):** 107
+- **Unpublished drafts (2000+ characters):** 108
 - **Published in the last 30 days:** 11
 - **Published in the last 90 days:** 29
 - **Average new profiles per month (trailing 90d):** 9.7
@@ -329,7 +329,7 @@ Snapshot wording for reference. In posts, write the numbers as live tokens (next
 - Among 27 profiles in the Style, Food & Home category on 9takes, Type 8 (Challenger) is over-represented at 18.5% — +8.39 percentage points above the corpus baseline.
 - Among 15 profiles in the Self-Help & Wellness category on 9takes, Type 8 (Challenger) is over-represented at 26.7% — +16.54 percentage points above the corpus baseline.
 - Among 81 profiles in the Tech, Founders & Business category on 9takes, Type 5 (Investigator) is over-represented at 23.5% — +15.23 percentage points above the corpus baseline.
-- 107 more profiles exist as unpublished drafts on 9takes, and ~9.7 new profiles were published per month over the last 90 days.
+- 108 more profiles exist as unpublished drafts on 9takes, and ~9.7 new profiles were published per month over the last 90 days.
 
 ## Live tokens
 
@@ -338,13 +338,13 @@ Posts never hand-type corpus numbers. Write `{{corpus.<path>}}` and the build sw
 | Token | Now renders |
 | ----- | ----------- |
 | `{{corpus.total}}` | 474 |
-| `{{corpus.drafts}}` | 107 |
+| `{{corpus.drafts}}` | 108 |
 | `{{corpus.per-month}}` | 9.7 |
 | `{{corpus.published-30}}` | 11 |
 | `{{corpus.published-90}}` | 29 |
 | `{{corpus.updated-90}}` | 30 |
 | `{{corpus.updated-90-share}}` | 6.3% |
-| `{{corpus.as-of}}` | November 2026 |
+| `{{corpus.as-of}}` | December 2026 |
 | `{{corpus.type.4.share}}` | 14.1% |
 | `{{corpus.type.4.count}}` | 67 |
 | `{{corpus.type.4.name}}` | Type 4 (Individualist) |

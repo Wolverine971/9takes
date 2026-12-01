@@ -2,6 +2,8 @@
 
 # 9takes Design Audit — Streetlamp Symposium V5
 
+> **Historical (banner added 2026-11-30):** written under the retired Streetlamp Symposium identity. Its amber / stone / ink token recipes and light-mode notes are not current guidance. Use `docs/brand/cold-light.md` and `docs/design-system.md`.
+
 > **Date:** 2026-06-09
 > **Scope:** Full design-principle audit of production styles vs. the locked spec in `docs/design-system.md` (Streetlamp Symposium · sodium-amber · Inter + JetBrains Mono · borders-over-shadows).
 > **Method:** Token-drift sweep across `src/`, designer-grade review of core surfaces (home, header/footer, questions index + detail, enneagram test) and content surfaces (all five blog sections, dossier pages, callouts), verified against `src/scss/index.scss`, `tailwind.config.ts`, and `src/routes/+layout.svelte`.

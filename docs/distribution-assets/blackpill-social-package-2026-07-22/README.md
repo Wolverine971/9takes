@@ -2,6 +2,8 @@
 
 # Blackpill downward spiral — social asset package
 
+> **Retired visuals (banner added 2026-11-30):** the copy and structure here still stand, but every amber, gold, warm-light or Streetlamp color or image direction in this file is retired. Rebuild visuals in Cold Light (`docs/brand/cold-light.md`): Night base, indigo fills, lavender text accents, mint only on the one CTA. Text slides render with `pnpm brand:card`; agents never generate images (prompts go to DJ).
+
 This package translates the rewritten 9takes article into a 10-slide Instagram/LinkedIn carousel,
 two landscape share cards, and platform-ready post copy. It keeps the article's central distinction
 intact: pain and structural pressure can be real without making a hopeless conclusion true.

@@ -59,6 +59,11 @@ const cli = () => process.env.BLOG_PIPELINE_CLAUDE || 'claude';
 // Stages read arbitrary web pages with permissions skipped. They need the web, the
 // shell and files; they do not need mail, calendar, browser or database connectors.
 const NO_CONNECTORS = ['--strict-mcp-config', '--mcp-config', '{"mcpServers":{}}'];
+// Each stage is fully specified by its request file, so it skips the ~8K-token skill
+// listing and the session memory index (~5K) that every interactive session loads.
+// CLAUDE.md still loads: it carries the hard rules (public repo, no image generation).
+const LEAN_CONTEXT = ['--disable-slash-commands'];
+const STAGE_ENV = { ...process.env, CLAUDE_CODE_DISABLE_AUTO_MEMORY: '1' };
 const MODES = ['resume', 'refresh', 'reverify', 'reassess'];
 /** @type {Set<import('node:child_process').ChildProcess>} */
 const children = new Set();
@@ -155,6 +160,7 @@ function runClaude(args, { log, transcript, root, deadline }) {
 	return new Promise((resolve, reject) => {
 		const child = spawn(cli(), [...args, '--output-format', 'stream-json', '--verbose'], {
 			cwd: root,
+			env: STAGE_ENV,
 			detached: true,
 			stdio: ['ignore', 'pipe', 'pipe']
 		});
@@ -283,6 +289,7 @@ export async function executeClaude(requestFile, logFile, options) {
 	const shared = [
 		'--dangerously-skip-permissions',
 		...NO_CONNECTORS,
+		...LEAN_CONTEXT,
 		...(options.model ? ['--model', options.model] : [])
 	];
 	/** @type {{model: string | null, turns: number, cost_usd: number, wrapped_up: string | null, session_id: string}} */

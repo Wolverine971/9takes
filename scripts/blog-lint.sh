@@ -13,7 +13,7 @@
 #
 # Exit codes: 0 = no failures (warnings allowed), 1 = at least one FAIL, 2 = usage/file error.
 #
-# FAIL = violates a hard rule from blog_content_creator_people_v2 / enrich / publish specs.
+# FAIL = violates a hard rule from the people draft/publish specs.
 # WARN = suspicious but policy is unresolved or false positives are possible.
 
 set -uo pipefail

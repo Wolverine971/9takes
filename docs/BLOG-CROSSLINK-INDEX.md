@@ -132,7 +132,7 @@ nearly every person, but those are not contextual links).
 ## People pages that need links
 
 A people page "needs links" with 2 or fewer contextual links in (blog posts + other people pages).
-**213 of 474** people pages need links; 69 have none.
+**212 of 474** people pages need links; 68 have none.
 Unlinked mentions on other people pages are queued in `link-opportunities.md` §4.
 
 | Person | Impressions | Position | Blog links in | People links in |
@@ -195,7 +195,7 @@ Unlinked mentions on other people pages are queued in `link-opportunities.md` §
 | redirected | 8 | Unpublished and the route 301s the slug to a newer post |
 | no-frontmatter | 2 | Routable folder but no frontmatter (notes); 404s |
 | excluded | 1 | Social variants and notes the route globs skip (`.instagram/.twitter/.reddit/.review`, `-twitter`) |
-| not-routable | 10 | Folders no route serves (templates, research notes) |
+| not-routable | 11 | Folders no route serves (templates, research notes) |
 
 ### Drafts
 
@@ -248,6 +248,7 @@ Unpublished posts in routable folders. Word count ≥2,500 with links already in
 
 ### No frontmatter / not routable
 
+- `CLAUDE.md` (not-routable)
 - `enneagram/enneagram-dating-guide-captivate-deeper.md` (no-frontmatter)
 - `enneagram/enneagram-dating-guide-captivate.md` (no-frontmatter)
 - `generational/template.md` (not-routable)
