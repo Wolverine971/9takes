@@ -1,7 +1,7 @@
 ---
 title: 'George R.R. Martin: The Enneagram Type 5 Who Built Westeros From a Toy Turtle Castle'
 persona_title: "Fantasy's Fortress Gardener"
-meta_title: "George R.R. Martin: The Psychology of Unfinished Stories"
+meta_title: "Why George R.R. Martin Is Still Writing The Winds of Winter"
 description: "George R.R. Martin turned pet turtle deaths into epic fantasy. Now he's trapped in a world so detailed even its creator can't escape."
 author: 'DJ Wayne'
 date: '2025-06-25'

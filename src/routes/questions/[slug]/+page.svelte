@@ -354,7 +354,9 @@
 		}
 		return items;
 	});
-	let title = $derived(buildSeoTitle(formattedQuestionText));
+	let title = $derived(
+		buildSeoTitle(formattedQuestionText, data.demo_time ? null : data.question.data?.seo_title)
+	);
 
 	let totalTakes = $derived(Math.max(data.comment_count || 0, mergedComments.length));
 
@@ -414,18 +416,16 @@
 		return `${items.slice(0, -1).join(', ')}, and ${items[items.length - 1]}`;
 	}
 
-	function buildSeoTitle(questionText: string): string {
-		// Long-tail SEO: preserve the full question wording so the exact-match
-		// search query lands in <title>. We only truncate at a hard ceiling to
-		// avoid pathologically long titles. Browser tab / SERP rendering will
-		// still ellipsize visually, but the full phrase is in the markup.
+	function buildSeoTitle(questionText: string, editorialTitle: unknown): string {
+		const headline =
+			(typeof editorialTitle === 'string' && normalizeText(editorialTitle)) || questionText;
 		const suffix = ' | 9takes';
 		const HARD_TITLE_CEILING = 200;
-		if (!questionText) return `Questions${suffix}`;
-		if (questionText.length + suffix.length <= HARD_TITLE_CEILING) {
-			return `${questionText}${suffix}`;
+		if (!headline) return `Questions${suffix}`;
+		if (headline.length + suffix.length <= HARD_TITLE_CEILING) {
+			return `${headline}${suffix}`;
 		}
-		return `${questionText.slice(0, HARD_TITLE_CEILING - suffix.length - 1).trimEnd()}…${suffix}`;
+		return `${headline.slice(0, HARD_TITLE_CEILING - suffix.length - 1).trimEnd()}…${suffix}`;
 	}
 
 	function buildSeoDescription(
