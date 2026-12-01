@@ -17,6 +17,8 @@
 import { CRON_SECRET } from '$env/static/private';
 import { isAuthorizedCronRequest } from '$lib/server/cronAuth';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import { claimScheduledTagging, scheduledAttemptPath } from '$lib/server/scheduledQuestionTagging';
+import type { Json } from '../../../../../database.types';
 import { tagQuestion } from '../../../../utils/server/openai';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
@@ -33,6 +35,7 @@ async function run(request: Request, url: URL) {
 		throw error(401, 'Unauthorized');
 	}
 
+	const startedAt = Date.now();
 	const limit = Math.min(
 		MAX_BATCH,
 		Math.max(1, Number(url.searchParams.get('limit')) || DEFAULT_BATCH)
@@ -43,9 +46,11 @@ async function run(request: Request, url: URL) {
 	// a moderation state and stay untouched.
 	const { data, error: queryError } = await (supabase as any)
 		.from('questions')
-		.select('id, question, question_formatted')
+		.select('id, question, question_formatted, data')
 		.or('data->>source.is.null,data->>source.neq.chorus')
 		.or('flagged.is.null,flagged.eq.false')
+		.is(scheduledAttemptPath, null)
+		.is('data->aiTagging->>jobId', null)
 		.not('tagged', 'is', true)
 		.not('removed', 'is', true)
 		.order('created_at', { ascending: false })
@@ -60,21 +65,22 @@ async function run(request: Request, url: URL) {
 		id: number;
 		question: string | null;
 		question_formatted: string | null;
+		data: Json | null;
 	}>;
 	let processed = 0;
 	const errors: Array<{ id: number; error: string }> = [];
 
 	// Sequential to stay gentle on the LLM and within the function time budget.
 	for (const q of rows) {
+		// A director and writer can each take 120s. Leave room for both and the save.
+		if (Date.now() - startedAt > 45_000) break;
 		// What the asker typed comes first: formatting is checked against it, and
 		// re-formatting an already formatted question lets the wording drift.
 		const text = (q.question || q.question_formatted || '').trim();
-		if (!text) {
-			errors.push({ id: q.id, error: 'Question text is empty' });
-			continue;
-		}
 		try {
-			const result = await tagQuestion(supabase, text, q.id);
+			if (!(await claimScheduledTagging(supabase, q))) continue;
+			if (!text) throw new Error('Question text is empty');
+			const result = await tagQuestion(supabase, text, q.id, { scheduled: true });
 			if (result.success) {
 				processed++;
 			} else {

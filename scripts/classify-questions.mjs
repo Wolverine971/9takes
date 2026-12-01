@@ -31,6 +31,7 @@ import {
 	TOPIC_MODEL,
 	buildTaxonomy,
 	classifyQuestion,
+	directoryRows,
 	isCompleteScoreResponse,
 	questionInputHash,
 	taxonomyHash
@@ -212,13 +213,7 @@ function writeFileAtomic(file, text) {
 
 async function syncTaxonomy(db) {
 	const { data, error } = await db.rpc('sync_question_taxonomy', {
-		p_topics: taxonomy.map(({ key, parent, label, scope, depth }) => ({
-			key,
-			parent,
-			label,
-			scope,
-			depth
-		}))
+		p_topics: directoryRows(taxonomy)
 	});
 	if (error) {
 		throw new Error(

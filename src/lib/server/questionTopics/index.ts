@@ -10,6 +10,7 @@ import {
 	TOPIC_MODEL,
 	buildTaxonomy,
 	classifyQuestion,
+	directoryRows,
 	questionInputHash,
 	taxonomyHash
 } from './classify.js';
@@ -78,6 +79,36 @@ export async function classifyQuestionTopics(
 	return classifyQuestion(text, questionTaxonomy, client);
 }
 
+class ClassificationSaveError extends Error {}
+
+async function ensureQuestionTopicDirectory(db: any) {
+	const { data, error } = await db
+		.from('question_categories')
+		.select('topic_key')
+		.not('topic_key', 'is', null);
+	if (error) throw new Error(`Could not read question topic directory: ${error.message}`);
+	const keys = new Set((data ?? []).map((row: { topic_key: string }) => row.topic_key));
+	if (questionTaxonomy.every((topic) => keys.has(topic.key))) return;
+
+	// Initialize a missing directory. Only the explicit taxonomy rollout may
+	// retire existing keys (an older deployment could still be finishing a job).
+	const expected = new Set(questionTaxonomy.map((topic) => topic.key));
+	for (const key of keys) {
+		if (!expected.has(key as string))
+			throw new Error(
+				'Question topic directory differs from this deployment; sync the current taxonomy before scoring.'
+			);
+	}
+	const sync = await db.rpc('sync_question_taxonomy', {
+		p_topics: directoryRows(questionTaxonomy)
+	});
+	if (sync.error)
+		throw new Error(`Could not initialize question topic directory: ${sync.error.message}`);
+	const synced = new Set((sync.data ?? []).map((row: { topic_key: string }) => row.topic_key));
+	if (!questionTaxonomy.every((topic) => synced.has(topic.key)))
+		throw new Error('Question topic directory sync did not return all required keys');
+}
+
 /**
  * Ask Jev where a question belongs and file it there. Topics an owner or admin
  * picked stay; Jev's answer is stored beside them. Never changes `flagged`,
@@ -85,6 +116,16 @@ export async function classifyQuestionTopics(
  * as "abstained" for a person to look at.
  */
 export async function fileQuestionUnderTopics(
+	supabase: any,
+	questionId: number,
+	text: string,
+	client?: DecisionClient
+): Promise<FileQuestionResult> {
+	await ensureQuestionTopicDirectory(supabase);
+	return scoreAndSaveQuestion(supabase, questionId, text, client);
+}
+
+async function scoreAndSaveQuestion(
 	supabase: any,
 	questionId: number,
 	text: string,
@@ -103,7 +144,7 @@ export async function fileQuestionUnderTopics(
 			scores: result.scores
 		}
 	});
-	if (error) throw new Error(`Failed to save question topics: ${error.message}`);
+	if (error) throw new ClassificationSaveError(`Failed to save question topics: ${error.message}`);
 	return {
 		status: data?.kept_manual ? 'kept_manual' : result.topics.length ? 'applied' : 'abstained',
 		topics: result.topics as QuestionTopicMatch[]
@@ -139,7 +180,7 @@ export async function setQuestionTopics(
 		p_topics: wanted.map((id) => ({ id })),
 		p_source: source
 	});
-	if (error) throw new Error(`Failed to save question topics: ${error.message}`);
+	if (error) throw new ClassificationSaveError(`Failed to save question topics: ${error.message}`);
 	return true;
 }
 
@@ -194,9 +235,10 @@ export async function fileQuestionsNeedingTopics(
 	const pending = await listQuestionsNeedingTopics(supabase, limit);
 	const filed: Array<{ id: number; status: FileQuestionResult['status']; topics: string[] }> = [];
 	const errors: Array<{ id: number; error: string }> = [];
+	if (pending.length) await ensureQuestionTopicDirectory(supabase);
 	for (const question of pending) {
 		try {
-			const result = await fileQuestionUnderTopics(supabase, question.id, question.text, client);
+			const result = await scoreAndSaveQuestion(supabase, question.id, question.text, client);
 			filed.push({
 				id: question.id,
 				status: result.status,
@@ -206,6 +248,7 @@ export async function fileQuestionsNeedingTopics(
 			const message = error instanceof Error ? error.message : String(error);
 			logger.warn('Failed to file question under topics', { questionId: question.id, message });
 			errors.push({ id: question.id, error: message });
+			if (error instanceof ClassificationSaveError) break;
 		}
 	}
 	return { candidates: pending.length, filed, errors };

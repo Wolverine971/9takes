@@ -86,6 +86,23 @@ export function buildTaxonomy(sources) {
 }
 
 /**
+ * Use the same directory payload for rollout and runtime initialization. The
+ * database adopts matching legacy categories and resolves each parent by key.
+ * @param {Topic[]} taxonomy
+ */
+export function directoryRows(taxonomy) {
+	return [...taxonomy]
+		.sort((a, b) => a.depth - b.depth)
+		.map(({ key, parent, label, scope, depth }) => ({
+			key,
+			parent,
+			label,
+			scope,
+			depth
+		}));
+}
+
+/**
  * Changes whenever anything that can change a question's topics changes: the
  * topics, the model, the rubric or the thresholds. A stored classification with
  * another hash is stale.

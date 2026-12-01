@@ -16,22 +16,14 @@ const llmService = new SmartLLMService({
 
 // Adapter for the per-type take generator: 'powerful' profile because the
 // takes are user-facing product copy, not metadata.
-const nineTakesCaller: TakesJsonCaller = ({
-	systemPrompt,
-	userPrompt,
-	temperature,
-	operationType,
-	taskId
-}) =>
-	llmService.getJSONResponse({
-		systemPrompt,
-		userPrompt,
-		profile: 'powerful',
-		temperature,
-		operationType,
-		taskId,
-		validation: { retryOnParseError: true, maxRetries: 2 }
-	});
+const nineTakesCaller =
+	(singlePass: boolean): TakesJsonCaller =>
+	(request) =>
+		llmService.getJSONResponse({
+			...request,
+			profile: 'powerful',
+			validation: { retryOnParseError: !singlePass, maxRetries: 2 }
+		});
 
 type TaggedQuestion = {
 	id?: number | string;
@@ -53,6 +45,7 @@ type QuestionAiTaggingState = {
 	error?: string;
 };
 type TagQuestionOptions = {
+	scheduled?: boolean;
 	jobId?: string;
 	startedAt?: string;
 };
@@ -182,32 +175,23 @@ export const replaceQuestionTags = async (
 	return uniqueTagIds;
 };
 
-const replaceQuestionAiOutputs = async (
+const saveQuestionAiOutputs = async (
 	supabase: SupabaseClient<Database>,
 	questionId: number,
 	answers: Record<string, string>,
 	seoKeywords: string[] | undefined,
-	demoTime: boolean
+	demoTime: boolean,
+	existingAnswers?: Record<string, string>
 ) => {
 	const commentsTable = demoTime === true ? 'comments_ai_demo' : 'comments_ai';
 
-	const { error: deleteCommentsError } = await supabase
-		.from(commentsTable)
-		.delete()
-		.eq('question_id', questionId);
-	if (deleteCommentsError) {
-		throw deleteCommentsError;
+	// An explicit admin regeneration replaces the old takes. A scheduled job
+	// preserves any voices it found and inserts only the ones it just generated.
+	if (!existingAnswers) {
+		const { error } = await supabase.from(commentsTable).delete().eq('question_id', questionId);
+		if (error) throw error;
 	}
-
-	const { error: deleteKeywordsError } = await supabase
-		.from('question_keywords')
-		.delete()
-		.eq('question_id', questionId);
-	if (deleteKeywordsError) {
-		throw deleteKeywordsError;
-	}
-
-	const answerEntries = Object.entries(answers);
+	const answerEntries = Object.entries(answers).filter(([type]) => !existingAnswers?.[type]);
 	if (answerEntries.length) {
 		const { error: insertCommentsError } = await supabase.from(commentsTable).insert(
 			answerEntries.map(([type, answerText]) => ({
@@ -221,6 +205,13 @@ const replaceQuestionAiOutputs = async (
 			throw insertCommentsError;
 		}
 	}
+
+	if (existingAnswers && !seoKeywords) return;
+	const { error: deleteKeywordsError } = await supabase
+		.from('question_keywords')
+		.delete()
+		.eq('question_id', questionId);
+	if (deleteKeywordsError) throw deleteKeywordsError;
 
 	const limitedKeywords = limitUniqueStrings(seoKeywords ?? [], 5);
 	if (limitedKeywords.length) {
@@ -273,7 +264,8 @@ export const tagQuestion = async (
 	questionId: number,
 	options: TagQuestionOptions = {}
 ) => {
-	const demo_time = await checkDemoTime(supabase);
+	// Both scheduled queues select live questions, regardless of the demo UI setting.
+	const demo_time = options.scheduled ? false : await checkDemoTime(supabase);
 	const questionTable: QuestionTable = demo_time === true ? 'questions_demo' : 'questions';
 
 	try {
@@ -281,6 +273,20 @@ export const tagQuestion = async (
 			questionId,
 			questionLength: questionText.length
 		});
+
+		let existingAnswers: Record<string, string> | undefined;
+		if (options.scheduled) {
+			const { data, error } = await supabase
+				.from('comments_ai')
+				.select('enneagram_type, comment')
+				.eq('question_id', questionId);
+			if (error) throw error;
+			existingAnswers = {};
+			for (const row of data ?? []) {
+				if (row.enneagram_type && row.comment?.trim())
+					existingAnswers[row.enneagram_type] = row.comment;
+			}
+		}
 
 		// Three independent jobs: formatting + SEO keywords (one metadata call), the
 		// nine takes (director + nine voice calls), and Jev filing the question under
@@ -292,24 +298,33 @@ export const tagQuestion = async (
 				userPrompt: JSON.stringify({ id: questionId, question: questionText }),
 				profile: 'balanced',
 				temperature: 0.2,
-				validation: { retryOnParseError: true, maxRetries: 2 },
+				validation: { retryOnParseError: !options.scheduled, maxRetries: 2 },
 				operationType: 'single_question_tagging',
 				taskId: String(questionId)
 			}),
-			generateNineTakes(questionText, nineTakesCaller, String(questionId)),
+			generateNineTakes(
+				questionText,
+				nineTakesCaller(Boolean(options.scheduled)),
+				String(questionId),
+				{ singlePass: options.scheduled, existingAnswers }
+			),
 			demo_time === true
 				? Promise.resolve(null)
 				: fileQuestionUnderTopics(supabase, questionId, questionText)
 		]);
 
-		if (metaSettled.status === 'rejected') {
-			throw metaSettled.reason;
+		const [metadata] =
+			metaSettled.status === 'fulfilled' ? normalizeTaggedResponse(metaSettled.value) : [];
+		if (!metadata && !options.scheduled) {
+			throw metaSettled.status === 'rejected'
+				? metaSettled.reason
+				: new Error('LLM tagging returned no payload');
 		}
-
-		const [chatResp] = normalizeTaggedResponse(metaSettled.value);
-		if (!chatResp) {
-			throw new Error('LLM tagging returned no payload');
-		}
+		if (!metadata)
+			logger.warn(
+				'Question metadata unavailable; keeping the original question and saving completed takes',
+				{ questionId }
+			);
 
 		const takesResult = takesSettled.status === 'fulfilled' ? takesSettled.value : null;
 		const answers = takesResult?.answers ?? {};
@@ -329,25 +344,29 @@ export const tagQuestion = async (
 				questionId
 			});
 		}
+		if (options.scheduled && !metadata && !Object.keys(answers).length) {
+			throw new Error('No metadata or takes were generated');
+		}
 		const topicCount =
 			topicsSettled.status === 'fulfilled' ? (topicsSettled.value?.topics.length ?? 0) : 0;
 		// The model only proposes; the asker's words win if it rewrote them.
-		const formatted = resolveFormattedQuestion(questionText, chatResp.question_formatted);
-		if (formatted.source === 'tidied' && chatResp.question_formatted) {
+		const formatted = resolveFormattedQuestion(questionText, metadata?.question_formatted);
+		if (formatted.source === 'tidied' && metadata?.question_formatted) {
 			logger.warn("Rejected a formatted question that changed the asker's words", {
 				questionId,
 				typed: questionText,
-				proposed: chatResp.question_formatted
+				proposed: metadata?.question_formatted
 			});
 		}
 		const formattedQuestion = formatted.text;
 
-		await replaceQuestionAiOutputs(
+		await saveQuestionAiOutputs(
 			supabase,
 			questionId,
 			answers,
-			chatResp.seo_keywords,
-			demo_time === true
+			metadata?.seo_keywords,
+			demo_time === true,
+			existingAnswers
 		);
 
 		const { error: questionUpdateError } = await supabase
@@ -384,6 +403,12 @@ export const tagQuestion = async (
 			});
 		}
 
+		if (options.scheduled && missingTakeTypes.length) {
+			return {
+				success: false as const,
+				error: `Saved available outputs; takes missing for types ${missingTakeTypes.join(', ')}`
+			};
+		}
 		return { success: true as const, missingTakeTypes };
 	} catch (e) {
 		const error = e as Error;

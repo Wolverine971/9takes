@@ -32,10 +32,15 @@ function jev(raw: Record<string, number>) {
 function database(tables: Record<string, unknown[]> = {}, rpcResult: unknown = { data: {} }) {
 	const rpc = vi.fn(async () => ({ error: null, ...(rpcResult as object) }));
 	const from = vi.fn((table: string) => {
-		const rows = tables[table] ?? [];
+		const rows =
+			tables[table] ??
+			(table === 'question_categories'
+				? questionTaxonomy.map(({ key }) => ({ topic_key: key }))
+				: []);
 		const chain: any = {
 			select: () => chain,
 			eq: () => chain,
+			not: () => chain,
 			order: () => chain,
 			range: async (start: number, end: number) => ({
 				data: rows.slice(start, end + 1),
@@ -75,6 +80,36 @@ describe('filing a question with Jev', () => {
 			model: TOPIC_MODEL
 		});
 		expect(Object.keys(args.p_classification.scores)).toHaveLength(questionTaxonomy.length);
+	});
+
+	it('initializes the directory before buying scores and files the selected keys', async () => {
+		const db = database({ question_categories: [] });
+		const client = jev({ friends: 3 });
+		db.rpc.mockImplementationOnce(async () => ({
+			error: null,
+			data: questionTaxonomy.map(({ key }) => ({ topic_key: key }))
+		}));
+		const outcome = await fileQuestionUnderTopics(db, 7, 'Who is your friend?', client);
+		expect(db.rpc.mock.calls.map((call) => (call as unknown as [string])[0])).toEqual([
+			'sync_question_taxonomy',
+			'apply_question_topics'
+		]);
+		expect(db.rpc.mock.invocationCallOrder[0]).toBeLessThan(
+			client.decide.mock.invocationCallOrder[0]
+		);
+		expect(outcome.status).toBe('applied');
+	});
+
+	it('makes zero paid requests when directory initialization fails', async () => {
+		const db = database(
+			{ question_categories: [] },
+			{ error: { message: 'directory unavailable' } }
+		);
+		const client = jev({});
+		await expect(fileQuestionUnderTopics(db, 7, 'Hello?', client)).rejects.toThrow(
+			'directory unavailable'
+		);
+		expect(client.decide).not.toHaveBeenCalled();
 	});
 
 	it('records an abstention instead of guessing when nothing fits', async () => {
@@ -159,6 +194,17 @@ describe('finding questions that need topics', () => {
 			{ id: 5, text: 'Hidden and new' }
 		]);
 		expect(await listQuestionsNeedingTopics(database(tables), 2)).toHaveLength(2);
+	});
+
+	it('stops the paid batch after a database write failure', async () => {
+		const db = database(tables, { error: { message: 'write unavailable' } });
+		const client = jev({ friends: 3 });
+		const result = await fileQuestionsNeedingTopics(db, 3, client);
+		expect(client.decide).toHaveBeenCalledTimes(1);
+		expect(result.filed).toEqual([]);
+		expect(result.errors).toEqual([
+			{ id: 4, error: 'Failed to save question topics: write unavailable' }
+		]);
 	});
 
 	it('keeps going past a question that fails', async () => {

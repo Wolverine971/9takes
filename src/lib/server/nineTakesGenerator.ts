@@ -199,7 +199,8 @@ export async function writeTake(
 	plan: TakePlan,
 	callJson: TakesJsonCaller,
 	taskId?: string,
-	takenAngles: string[] = []
+	takenAngles: string[] = [],
+	attempts = 2
 ): Promise<string> {
 	const pack = TAKE_VOICE_PACKS[plan.type];
 	if (!pack) throw new Error(`no voice pack for type ${plan.type}`);
@@ -220,7 +221,7 @@ export async function writeTake(
 		.join('\n');
 
 	let lastReason = 'unknown';
-	for (let attempt = 0; attempt < 2; attempt++) {
+	for (let attempt = 0; attempt < attempts; attempt++) {
 		let raw: unknown;
 		try {
 			raw = await callJson({
@@ -265,10 +266,16 @@ export async function writeTake(
 export async function generateNineTakes(
 	question: string,
 	callJson: TakesJsonCaller,
-	taskId?: string
+	taskId?: string,
+	options: { singlePass?: boolean; existingAnswers?: Record<string, string> } = {}
 ): Promise<NineTakesResult> {
 	const trimmed = clean(question);
 	if (!trimmed) throw new Error('generateNineTakes: empty question');
+
+	const answers = { ...options.existingAnswers };
+	if (ALL_TYPES.every((type) => answers[String(type)])) {
+		return { answers, plans: [], failedTypes: [], failureReasons: {} };
+	}
 
 	let plans: TakePlan[];
 	try {
@@ -282,28 +289,31 @@ export async function generateNineTakes(
 		}));
 	}
 
-	const answers: Record<string, string> = {};
+	const missingPlans = plans.filter((plan) => !answers[String(plan.type)]);
 	const failedTypes: number[] = [];
 	const failureReasons: Record<number, string> = {};
 
 	const settled = await Promise.allSettled(
-		plans.map((plan) =>
+		missingPlans.map((plan) =>
 			writeTake(
 				trimmed,
 				plan,
 				callJson,
 				taskId,
-				plans.filter((p) => p.type !== plan.type && p.angle).map((p) => p.angle)
+				plans.filter((p) => p.type !== plan.type && p.angle).map((p) => p.angle),
+				options.singlePass ? 1 : 2
 			)
 		)
 	);
 	settled.forEach((result, i) => {
-		if (result.status === 'fulfilled') answers[String(plans[i].type)] = result.value;
+		if (result.status === 'fulfilled') answers[String(missingPlans[i].type)] = result.value;
 		else {
-			failedTypes.push(plans[i].type);
-			failureReasons[plans[i].type] = (result.reason as Error)?.message ?? 'unknown';
+			failedTypes.push(missingPlans[i].type);
+			failureReasons[missingPlans[i].type] = (result.reason as Error)?.message ?? 'unknown';
 		}
 	});
+
+	if (options.singlePass) return { answers, plans, failedTypes, failureReasons };
 
 	// One quieter retry round for anything that failed the parallel pass.
 	for (const type of [...failedTypes]) {

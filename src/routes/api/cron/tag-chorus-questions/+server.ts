@@ -9,6 +9,8 @@
 import { CRON_SECRET } from '$env/static/private';
 import { isAuthorizedCronRequest } from '$lib/server/cronAuth';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import { claimScheduledTagging, scheduledAttemptPath } from '$lib/server/scheduledQuestionTagging';
+import type { Json } from '../../../../../database.types';
 import { tagQuestion } from '../../../../utils/server/openai';
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
@@ -27,6 +29,7 @@ async function run(request: Request, url: URL) {
 		throw error(401, 'Unauthorized');
 	}
 
+	const startedAt = Date.now();
 	const limit = Math.min(
 		MAX_BATCH,
 		Math.max(1, Number(url.searchParams.get('limit')) || DEFAULT_BATCH)
@@ -36,9 +39,11 @@ async function run(request: Request, url: URL) {
 	// Chorus questions that have been answered but are not tagged yet.
 	const { data, error: queryError } = await (supabase as any)
 		.from('questions')
-		.select('id, question, comment_count, tagged')
+		.select('id, question, data')
 		.eq('data->>source', 'chorus')
 		.gt('comment_count', 0)
+		.is(scheduledAttemptPath, null)
+		.is('data->aiTagging->>jobId', null)
 		.not('tagged', 'is', true)
 		.not('removed', 'is', true)
 		.order('last_comment_date', { ascending: false, nullsFirst: false })
@@ -49,14 +54,17 @@ async function run(request: Request, url: URL) {
 		throw error(500, 'Failed to load chorus questions');
 	}
 
-	const rows = (data ?? []) as Array<{ id: number; question: string }>;
+	const rows = (data ?? []) as Array<{ id: number; question: string; data: Json | null }>;
 	let tagged = 0;
 	const errors: Array<{ id: number; error: string }> = [];
 
 	// Sequential to stay gentle on the LLM and within the function time budget.
 	for (const q of rows) {
+		// A director and writer can each take 120s. Leave room for both and the save.
+		if (Date.now() - startedAt > 45_000) break;
 		try {
-			const result = await tagQuestion(supabase, q.question, q.id);
+			if (!(await claimScheduledTagging(supabase, q))) continue;
+			const result = await tagQuestion(supabase, q.question, q.id, { scheduled: true });
 			if (result.success) {
 				tagged++;
 			} else {
