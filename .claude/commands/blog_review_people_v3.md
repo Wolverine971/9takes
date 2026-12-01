@@ -9,7 +9,7 @@ Read the request and canonical standard, reviewSchema, and only the supplied fro
 
 Read the supplied machine checks (`checks`). `quote_check` lists every quotation the runner could not find in the saved source text (`source_cache_dir`): a miss is a lead, so open the snapshot or the source and report real misquotes, joins and trims as findings. `must_fix` and `advisories` are for the editor; raise one only when it points at a real problem you can state with a passage.
 
-House voice: a committed type answer, a case made for the type, and the rival argued in a "Why not Type N?" section are the required style for a standard profile, not overconfidence. Do not ask for the answer to be hedged. Do challenge a "Why not" section that leaves out the rival's best evidence, a claim about motive that outruns its source, and block-after-block paragraphs with no change of rhythm.
+House voice: a committed type answer, a case made for the type, and the rival argued in a "Why not Type N?" subsection inside the Enneagram Rabbit Hole are the required style for a standard profile, not overconfidence. Do not ask for the answer to be hedged. Do challenge a "Why not" section that leaves out the rival's best evidence, a type debate sitting in the main body instead of the Rabbit Hole, a claim about motive that outruns its source, and block-after-block paragraphs with no change of rhythm.
 
 Also read the supplied similarity diagnostic. Treat matches as leads, compare the actual arguments, and report meaningful reuse as a finding with an acceptance test. Identity sentences, dates and ordinary type vocabulary are not sufficient evidence of formulaic writing. If the advisory is unavailable, assess distinctiveness directly and note the limitation.
 

@@ -341,5 +341,19 @@
 			"status": "required",
 			"mustMention": ["unfaithful", "resign", "reinstat"]
 		}
+	],
+	"Tate-McRae": [
+		{
+			"id": "2025-wallen-duet",
+			"label": "2025 Morgan Wallen duet backlash",
+			"status": "required",
+			"mustMention": ["Wallen", "n-word", "pushback|backlash"]
+		},
+		{
+			"id": "2025-lip-sync-clip",
+			"label": "October 2025 upside-down mic lip-sync accusation",
+			"status": "required",
+			"mustMention": ["upside-down|upside down", "lip-sync"]
+		}
 	]
 }

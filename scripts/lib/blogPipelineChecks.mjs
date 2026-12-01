@@ -60,11 +60,26 @@ export function typeAnswer(body) {
 	);
 }
 
+/** Words as checkDraft counts them (links by label, tags dropped). @param {string} text */
+function countWords(text) {
+	return text
+		.replace(/\[([^\]]+)\]\([^)]+\)/g, '$1')
+		.replace(/<[^>]*>/g, ' ')
+		.split(/\s+/)
+		.filter(Boolean).length;
+}
+
 /** House-voice notes (standard profiles only; open cases stay at "leading read").
  * @param {string} markdown @param {'standard' | 'open_case'} format @param {number} words */
 export function voiceAdvisories(markdown, format, words) {
 	const body = matter(markdown, {}).content.replace(/<!--[\s\S]*?-->/g, '');
 	const notes = [];
+	// The collapsed Rabbit Hole holds the type debate for Enneagram readers; the
+	// length target is about the main read, so it counts only the body outside it.
+	const rabbitHole =
+		body.match(/<details class="enneagram-rabbit-hole"[\s\S]*?<\/details>/)?.[0] ?? '';
+	const outside = body.replace(rabbitHole, '');
+	const mainWords = Math.max(0, words - countWords(rabbitHole));
 	if (format === 'standard') {
 		const answer = typeAnswer(body);
 		const hedge = answer.match(HEDGED_ANSWER)?.[0];
@@ -74,12 +89,16 @@ export function voiceAdvisories(markdown, format, words) {
 			);
 		if (!/^#{2,3}\s+Why not\b/im.test(body))
 			notes.push(
-				'voice:missing_why_not_section:put the strongest rival type in its own "Why not Type N?" section, with its best evidence answered'
+				'voice:missing_why_not_section:put the strongest rival type in its own "Why not Type N?" subsection inside the Enneagram Rabbit Hole, with its best evidence answered'
+			);
+		else if (/^#{2,3}\s+Why not\b/im.test(outside))
+			notes.push(
+				'voice:why_not_outside_rabbit_hole:move the "Why not Type N?" contest into the Enneagram Rabbit Hole <details> at the end of the page; the main body explains the type, it does not debate it'
 			);
 	}
-	if (words > TARGET_MAX_WORDS)
+	if (mainWords > TARGET_MAX_WORDS)
 		notes.push(
-			`length:${words}_words:target is 2,000-3,500; cut repetition before adding anything`
+			`length:${mainWords}_words:target is 2,000-3,500 outside the Rabbit Hole; cut repetition before adding anything`
 		);
 	return notes;
 }

@@ -150,11 +150,24 @@ describe('publisher and house-voice checks', () => {
 			voiceAdvisories(hedged, 'standard', 2500).map((n) => n.split(':').slice(0, 2).join(':'))
 		).toEqual(['voice:hedged_type_answer', 'voice:missing_why_not_section']);
 		const committed = page(
-			"## What is Example's personality type?\n\nExample's personality type is Enneagram Type 9, the Peacemaker.\n\n## Why not Type 6?\n\nText."
+			'## What is Example\'s personality type?\n\nExample\'s personality type is Enneagram Type 9, the Peacemaker.\n\n## A choice\n\nText.\n\n<details class="enneagram-rabbit-hole">\n<summary class="accordion">Enneagram Rabbit Hole</summary>\n<div class="panel">\n\n### Why not Type 6?\n\nText.\n\n</div>\n</details>'
 		);
 		expect(voiceAdvisories(committed, 'standard', 2500)).toEqual([]);
+		// The type debate belongs in the Rabbit Hole, not the main body.
+		const inBody = page(
+			"## What is Example's personality type?\n\nExample's personality type is Enneagram Type 9, the Peacemaker.\n\n## Why not Type 6?\n\nText."
+		);
+		expect(
+			voiceAdvisories(inBody, 'standard', 2500).map((n) => n.split(':').slice(0, 2).join(':'))
+		).toEqual(['voice:why_not_outside_rabbit_hole']);
 		// Open cases keep "leading read" by design.
 		expect(voiceAdvisories(hedged, 'open_case', 2500)).toEqual([]);
-		expect(voiceAdvisories(committed, 'standard', 4200)[0]).toContain('length:4200_words');
+		expect(voiceAdvisories(inBody, 'standard', 4200)[1]).toContain('length:4200_words');
+		// Rabbit Hole words don't count toward the main-body length target.
+		const longHole = committed.replace(
+			'### Why not Type 6?\n\nText.',
+			'### Why not Type 6?\n\n' + 'word '.repeat(600)
+		);
+		expect(voiceAdvisories(longHole, 'standard', 4200)).toEqual([]);
 	});
 });

@@ -11,7 +11,7 @@ Reopen every source supporting the final inventory's important claims. The saved
 
 Check every review decision against its acceptance test, including rejections. Check all protected contributions and inherited blockers; correcting a false detail can count as preserving editorial quality when explained. Ensure body and metadata agree, alternative typing is seriously addressed, no major unresolved finding remains, and the profile survives the five-year test. If the editor introduces a new risk, flag it as a blocker so the expanded jury is required before release.
 
-House voice is not a fault: a committed type answer with the rival argued in a "Why not Type N?" section is the required style for a standard profile, and `alternative_type_addressed` is true when that section gives the rival its best evidence and answers it. Score the writing down for block-after-block paragraphs, compressed verifier-style prose and a repeated thesis, not for commitment.
+House voice is not a fault: a committed type answer with the rival argued in a "Why not Type N?" subsection inside the Enneagram Rabbit Hole is the required style for a standard profile, and `alternative_type_addressed` is true when that section gives the rival its best evidence and answers it. Score the writing down for block-after-block paragraphs, compressed verifier-style prose and a repeated thesis, not for commitment.
 
 Then assess each dimension independently using the standard's weights and anchors. Provide a concrete passage and reason for every score, including discoverability. Do not calculate/adjust scores to achieve a target overall. Do not use mandatory recency, quote percentages, furniture counts or agreement with a prior grade as proxies for quality.
 

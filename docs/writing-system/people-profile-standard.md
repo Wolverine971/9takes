@@ -43,11 +43,11 @@ First-person statements establish what someone said about themselves, not that t
 
 ## Story and durability
 
-Lead with an observed contradiction, consequential choice, or revealing moment. Earn the psychological insight through specific evidence. Let the reader encounter a person, including behavior the type does not neatly explain. Give the strongest alternative its own "Why not Type N?" section after the main type argument (see House voice). Each section should advance the portrait instead of restating the thesis with a new metaphor.
+Lead with an observed contradiction, consequential choice, or revealing moment. Earn the psychological insight through specific evidence. Let the reader encounter a person, including behavior the type does not neatly explain. Give the strongest alternative its own "Why not Type N?" subsection inside the Enneagram Rabbit Hole at the end of the page (see House voice). Each section should advance the portrait instead of restating the thesis with a new metaphor.
 
-Clear orientation, memorable evidence, a consequential insight, a supported type argument, counterevidence and readable pacing are required outcomes. Epigraphs, TL;DRs, childhood sections, empathy turns, bespoke sections, first-letter wrappers, and RabbitHole accordions are optional. Advanced typology earns space through evidence; no obligatory subtype guess or fixed word quota. Do not force invented interiority. End at the story's natural point; no compulsory action step or body CTA. Follow the existing page's Markdown/component conventions if using optional components.
+Clear orientation, memorable evidence, a consequential insight, a supported type argument, counterevidence and readable pacing are required outcomes. Epigraphs, TL;DRs, childhood sections, empathy turns, bespoke sections and first-letter wrappers are optional. The Enneagram Rabbit Hole is required on a standard profile because it holds the rival-type contest. Advanced typology earns space through evidence; no obligatory subtype guess or fixed word quota. Do not force invented interiority. End at the story's natural point; no compulsory action step or body CTA. Follow the existing page's Markdown/component conventions if using optional components.
 
-Target roughly 2,000–3,500 words when the evidence warrants it. The first 54 runs grew at every stage (median 3,772 words at draft, 4,053 after edit, 4,192 after repair), so the checks flag anything over 3,900 and the editor cuts before adding. Mechanical release limits are 1,200–4,500 words and at least four H2 sections. Keep one clear `## What is <Name>'s personality type?` heading followed directly by a plain-language answer of at most 60 words. No obligatory duplicate H3 type heading. Vary the rest of the structure across subjects.
+Target roughly 2,000–3,500 words when the evidence warrants it. The first 54 runs grew at every stage (median 3,772 words at draft, 4,053 after edit, 4,192 after repair), so the checks flag a main body over 3,900 and the editor cuts before adding. The collapsed Enneagram Rabbit Hole doesn't count toward that target (it holds the type debate for readers who opt in); it does count toward the 4,500-word release limit, so keep it to the evidence. Mechanical release limits are 1,200–4,500 words and at least four H2 sections. Keep one clear `## What is <Name>'s personality type?` heading followed directly by a plain-language answer of at most 60 words. No obligatory duplicate H3 type heading. Vary the rest of the structure across subjects.
 
 Check current accuracy during research, but include recent events only when they deepen, complicate, or meaningfully test the personality argument. Use absolute dates. Record changing positions, relationships, figures and unresolved matters as `time_sensitive`/`unresolved` claims with an actionable `review_trigger`. If the latest event were removed, the central insight should still stand. The `accuracy_checked_at` field records a check, not a promise that the article never needs maintenance.
 
@@ -59,13 +59,28 @@ A 9takes people page is the author's case for a type, not a verifier's summary o
 - **Open the argument with the triad and its core emotion.** Name the triad (instinctual, heart or head) and the emotion under it (anger, shame or fear), then show this person in it as opposed to the other two: how they move through a room, what they do with the feeling.
 - **State the type's mechanism in plain steps.** For a Nine: they go with the flow, push the anger down and numb out, and when it builds up they lash out. Then show each step in the record.
 - **Make the case.** Argue for the type with the person's own words and costly choices. A reader should finish knowing why this type, not that several are possible.
-- **Rivals go in "Why not Type N?".** The strongest alternative gets its own section with a heading that starts `Why not`. Keep the rival's best evidence there, in the person's own words, concede what is real ("an exhausted Six asks for rest too"), and answer it with the discriminator. The contest never sits in the type answer.
+- **Rivals go in "Why not Type N?", inside the Rabbit Hole.** The main body is for readers who are curious about the person, many of whom don't know the Enneagram; it explains the type in plain words and shows how it explains the person, and it doesn't debate the call. The type debate goes in the collapsible Enneagram Rabbit Hole after the last body section (DJ, 2026-11-17 on Elon Musk and 2026-12-01 on Tate McRae). The strongest alternative gets an `### Why not Type N?` subsection there (the first one), with the rival's best evidence in the person's own words, a concession of what is real ("an exhausted Six asks for rest too"), and the discriminator that answers it. Wing and connecting-line subsections may follow when the evidence supports them. The body may point to it in one or two sentences ("Her private self sounds a lot like a Four. We take that case seriously in the Rabbit Hole at the end of this page."). Don't say "fans" or "many people" type them as the rival unless an opened source shows it. The contest never sits in the type answer. Markup (blank lines keep the Markdown inside rendering):
+
+  ```text
+  <details class="enneagram-rabbit-hole">
+  <summary class="accordion">Enneagram Rabbit Hole: Type 3 vs. Type 4, wing and stress line for Name</summary>
+  <div class="panel">
+  <p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+  ### Why not Type 4?
+
+  ...
+
+  </div>
+  </details>
+  ```
+
 - **Conversational, not compressed.** Full plain sentences, one per example. "The outburst is what most people remember," not "The outburst is the half the internet keeps." Say "this analysis" once where the page states its scope and otherwise say the thing.
 - **Rhythm.** Block after block of long paragraphs reads as machine-written. Mix them: a short line on its own, a quote block for the strongest line in a section (about one per section), a few solid paragraphs. Cut at natural turns and promote sentences that already exist; do not write new one-line punchlines. The checks report page shape against the older hand-edited pages (median paragraph about 41 words).
 - **Show what you describe.** If the opening describes a video, embed it. YouTube, Vimeo, Spotify and TikTok frames are allowed.
 - **The owner's read comes first.** When the research notes open with an "Owner type decision" block, that type is the hypothesis under test. Build on what holds, say plainly where the evidence cuts against one of the owner's reasons, and hold with `insufficient_evidence` instead of switching types.
 
-Reviewers and the verifier treat this voice as the required style. They challenge a "Why not" section that hides the rival's best evidence or a motive claim that outruns its source. They do not ask for the answer to be hedged.
+Reviewers and the verifier treat this voice as the required style. They challenge a "Why not" section that hides the rival's best evidence, a type debate left in the main body instead of the Rabbit Hole, or a motive claim that outruns its source. They do not ask for the answer to be hedged.
 
 ## Fair treatment across types
 

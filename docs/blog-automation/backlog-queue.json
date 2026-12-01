@@ -1,24 +1,11 @@
 {
-	"lastUpdated": "2026-11-30T08:04:50Z",
+	"lastUpdated": "2026-12-01T08:02:48Z",
 	"stats": {
 		"totalUnpublished": 132,
 		"totalPublished": 391,
 		"completionRate": "74.8%"
 	},
 	"queue": [
-		{
-			"name": "denis-villeneuve",
-			"displayName": "Denis Villeneuve",
-			"type": null,
-			"priority": 88,
-			"priorityReason": "Dune: Part Three Dec 18; named Bond 26 director Nov 16 (65K views that day). Wikipedia 2.7K -> 10.2K/day. Pairs with Pattinson, Zendaya, Nolan. Rechecked Nov 29: 8.2K/day over the last 7 days.",
-			"estimatedTraffic": "high",
-			"searchVolume": "medium",
-			"personaTitle": null,
-			"addedToQueue": "2026-11-29",
-			"retryCount": 0,
-			"strategicValue": "director-auteur-cluster"
-		},
 		{
 			"name": "whitney-peak",
 			"displayName": "Whitney Peak",
@@ -138,6 +125,28 @@
 		}
 	],
 	"completed": [
+		{
+			"name": "denis-villeneuve",
+			"displayName": "Denis Villeneuve",
+			"type": null,
+			"priority": 88,
+			"priorityReason": "Dune: Part Three Dec 18; named Bond 26 director Nov 16 (65K views that day). Wikipedia 2.7K -> 10.2K/day. Pairs with Pattinson, Zendaya, Nolan. Rechecked Nov 29: 8.2K/day over the last 7 days.",
+			"estimatedTraffic": "high",
+			"searchVolume": "medium",
+			"personaTitle": null,
+			"addedToQueue": "2026-11-29",
+			"retryCount": 0,
+			"strategicValue": "director-auteur-cluster",
+			"startedAt": "2026-12-01T07:00:01Z",
+			"completedAt": "2026-12-01T08:02:48Z",
+			"contentGrade": "8.3",
+			"letter": "B",
+			"discoverability": "8.5",
+			"duration": "~62 min",
+			"needsReview": true,
+			"publishReady": false,
+			"publishBlockers": ["missing_full_image", "missing_thumbnail_image"]
+		},
 		{
 			"name": "johnny-flynn",
 			"displayName": "Johnny Flynn",
