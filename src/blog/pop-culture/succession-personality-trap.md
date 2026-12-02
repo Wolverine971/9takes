@@ -90,7 +90,7 @@ When private companies sell to Berkshire Hathaway, they're not selling to a bala
 
 That's a Type 5 patience fortress fused with Type 1 principled discipline. Buffett doesn't just have a strategy—he has _standing_. Sixty years of being right about the things he said he'd be right about. Sixty years of refusing to play the games other capital allocators play. The reputation isn't decoration. It's the moat.
 
-In 2026, Greg Abel is now CEO. Buffett remains chairman. Reuters described it as "Berkshire is now Greg Abel's show." Abel is widely respected, technically competent, and has been deliberately groomed for this role for years. By any normal succession metric, the handoff is going well.
+In 2026, Greg Abel is now CEO. Buffett handed the chairman's seat to his son Howard in September and died that December, at 96. Reuters described it as "Berkshire is now Greg Abel's show." Abel is widely respected, technically competent, and has been deliberately groomed for this role for years. By any normal succession metric, the handoff is going well.
 
 But here's the question nobody's asking out loud: **can a Berkshire deal still close at the Buffett premium when Buffett isn't the one closing it?**
 
