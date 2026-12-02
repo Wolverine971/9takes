@@ -142,6 +142,26 @@ The core fear is being without support, left vulnerable, abandoned by the struct
 
 But here's what makes Pokimane's version specific: **she doesn't fear the attack. She fears the moment after — when she realizes the person she trusted was the threat all along.** The Fedmyster betrayal, the Josh Ellum situation, the institutions that failed her. The danger was never the enemy at the gate. It was the ally who turned.
 
+### The Counterphobic Six
+
+Here's what makes her psychology interesting. A Six can answer fear in two directions, and most use both depending on the arena: look for backup, or go straight at the threat. On harassment, Pokimane goes straight at it.
+
+When years of aggressive, vulgar emails from an anonymous harasser took a psychological toll, she didn't keep it private. She processed it on stream, not seeking sympathy, but refusing to be silenced.
+
+When gambling streams became controversial, she didn't stay quiet:
+
+> "I do care about the stupid people; they don't know any better... When you start defending gambling like this, just don't forget that you're setting up for something that ruins lives."
+
+This is what clinicians call a "counterphobic" Six, someone who moves _toward_ the thing that scares them. Where a phobic Six might quietly step back from a hostile industry, a counterphobic Six builds an empire in it.
+
+If you know the Enneagram and are wondering about Type 3, Type 9 or Type 1, we take those cases seriously in the Enneagram Rabbit Hole further down this page.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 6 vs. Type 3, 9 and 1, plus Wing, Subtype &amp; Connecting Lines for Pokimane</summary>
+<div class="panel">
+
+<p><em>For the Enneagram nerds. Skip if you're not deep into the system — the rest of the analysis stands without it.</em></p>
+
 ### Why Not Type 3, 9, or 1?
 
 **Type 3 (The Achiever)** is the obvious alternative given her business success. But Threes are driven by a need to be valued for accomplishments and image. Pokimane has repeatedly walked away from opportunities that would boost her profile but compromise her values.
@@ -157,24 +177,6 @@ A Three takes the bigger bag. A Six asks what the money will cost her soul.
 **Type 9 (The Peacemaker)** avoids conflict and merges with others' agendas. Pokimane confronts gambling streams, calls out Twitch publicly, sets hard boundaries with fans, holds manipulative friends accountable with 11-page receipts documents. She doesn't merge. She protects.
 
 **Type 1 (The Reformer)** is driven by an internal moral compass, doing things "the right way." Pokimane's motivation centers on security and testing trustworthiness rather than moral perfectionism.
-
-### The Counterphobic Six
-
-Here's what makes her psychology interesting. A Six can answer fear in two directions, and most use both depending on the arena: look for backup, or go straight at the threat. On harassment, Pokimane goes straight at it.
-
-When years of aggressive, vulgar emails from an anonymous harasser took a psychological toll, she didn't keep it private. She processed it on stream, not seeking sympathy, but refusing to be silenced.
-
-When gambling streams became controversial, she didn't stay quiet:
-
-> "I do care about the stupid people; they don't know any better... When you start defending gambling like this, just don't forget that you're setting up for something that ruins lives."
-
-This is what clinicians call a "counterphobic" Six, someone who moves _toward_ the thing that scares them. Where a phobic Six might quietly step back from a hostile industry, a counterphobic Six builds an empire in it.
-
-<details class="enneagram-rabbit-hole">
-<summary class="accordion">Enneagram Rabbit Hole: Wing, Subtype &amp; Connecting Lines for Pokimane</summary>
-<div class="panel">
-
-<p><em>For the Enneagram nerds. Skip if you're not deep into the system — the rest of the analysis stands without it.</em></p>
 
 ### Pokimane's Wing: 6w7 (The Buddy)
 

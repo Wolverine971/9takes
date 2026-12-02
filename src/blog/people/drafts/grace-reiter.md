@@ -188,6 +188,8 @@ A [Type 6](/enneagram-corner/enneagram-type-6) is built to anticipate trouble an
 
 Her ambition points to [Type 3](/enneagram-corner/enneagram-type-3), the Achiever, and her guilt keeps Type 1 in view. Both are weighed below. The Six leads less because of how she takes a compliment, which a modest Three would share, than because of how often she asks permission and what she leans on when she is scared.
 
+If you know the Enneagram and are wondering about Type 3, Type 1, Type 9 or Type 2, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## "You hate compliments more than anyone I know"
 
 One podcast bit could be a pose. The person who lives with her describes the same thing.
@@ -258,7 +260,36 @@ Dread before and fine after is her routine with live comedy too. "I stress mysel
 
 That showcase did not lead to a job. Her friend Jane Wickline, a _Stapleview_ castmate, had just joined SNL, which Reiter called "encouraging." She also said "obviously SNL is like the dream," but "I don't know if I could handle that work," and she preferred "a one and done thing." That could be a Six's self-doubt or simply someone softening a disappointment. In the summer of 2026 she went through the showcases again, and on September 16 NBC [announced](https://deadline.com/2026/09/snl-season-52-casts-grace-reiter-saidah-belo-osagie-1237105604/) her hire.
 
-## Why not Type 3?
+## What the type doesn't explain
+
+Some of her boldest choices run against a cautious type. Repetition bores her: looking back on the _Ginger Twinsies_ run, she said, "I just need like novelty." And she has defied her own audience. When a parody of Harry Styles fan fiction brought her about a million followers around 2020, fans wanted more. "I'm not going to be like the Harry Styles girl," she decided. Five years later she put it more bluntly:
+
+> "Because the people wanted me to do it. And I said, 'Fuck the people.'"
+
+She said in 2025 that she was "not a risk taker" and was "protecting myself" on a four-wheeler, yet the host of the podcast _Wild Wild Web_ told her, in an episode released in January 2026, "you have no shame to just like make the joke as hard as you can." A Six can push straight at what scares her, but the simpler reading may be that her risks happen inside a bit, where a character takes the hit.
+
+With the people closest to her she is both firmer and more trusting than the type predicts. She can be bossy, and she knows it. Telling a guest on [_That's Enough_](https://www.youtube.com/watch?v=2T-yIeGPqXs) in January 2026 how she handles riffs she doesn't like, she said, "I would shut that down immediately," and then judged herself: "And that's not fair." As she put it, "I'm very like older sister in that way." After shooting _Twilight (but better)_ with friends in June 2026, she told Afualo, "I like cried afterwards cuz I was like, I'm so sorry I made you guys do that."
+
+And she is trusting in a way the suspicious-Six stereotype doesn't predict. Her producer, Lizzy Stewart, told her in the March 2026 anniversary episode, "if I tell you something you're going to assume that I'm telling you the truth," and "You're so earnestly here." That trust sits oddly beside how often she checks whether people really want her there.
+
+Her oversharing is selective, too. She told Soresi on her show in September 2025 that "the real overshare stuff would be like sad and like not funny." Stewart says Reiter has only ever asked her to cut one story from the show: "You cut it for the other person."
+
+## "You will believe it"
+
+Near the end of her [conversation](https://www.youtube.com/watch?v=crG4upus05Y) with Afualo on _The Comment Section_, recorded before the casting news and released on September 23, 2026, the host called Reiter "unbelievably hilarious." Reiter thanked her, then joined in a bit of mock self-praise about her own appeal, and Afualo noticed the wince:
+
+> "You're you're you're wincing when you say it, but you will believe it."
+
+Keep saying it, Afualo added, and "you'll stop grimacing when you say it." Reiter leaned in: "actually, you know what? Yes. No, we're doing it." She would, she said, "start faking it until I make it."
+
+The two readings make different predictions from here, though not about the wince. That exchange was about her appeal, not her work, and getting used to compliments would not settle the type anyway: people of every type do, and by April 2026 Zavidow already thought Reiter was "getting better." The readings part over a separate question, what she does with praise for her work once it stops stinging. A Three would fold it into the next goal and the next number. A Six would keep pointing it outward, at the preparation, the people and the structure that let her risk the stage.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 6 vs. Type 3, Type 1, Type 9 and Type 2 for Grace Reiter</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 3?
 
 The best case against the Six reading is her ambition, which is old, explicit and measured in numbers.
 
@@ -286,7 +317,7 @@ The case has limits. The follower ladder fits both types, because a Six can keep
 
 The clearest test is still ahead. Her father said in September 2026 that SNL was not letting her give interviews, and none had appeared by mid-October 2026. When she first describes a hard stretch in network television at length, on a loose, long-form podcast rather than a press stop, listen for what she says was at stake. A Three would more likely describe a threat to her standing, fixed by a result: a sketch that landed. A Six would more likely describe the fear of being found out, and credit what she leaned on: preparation, a trusted person, the structure of the week.
 
-## Why not a One, a Nine or a Two?
+### Why not a One, a Nine or a Two?
 
 [Type 1](/enneagram-corner/enneagram-type-1) is the second live alternative, and the record gives it real material. The overshare that opens this article is about guilt. She fears a swollen ego and, she said on _The Downside_ in February 2026, brought her therapist "a list of like all like the mistakes I made today." On the parody set, she told Yvette, she was "the one friend that's like no but like we have to take this serious you guys." Her harsh self-labels, "lazy" among them, are what an inner critic produces.
 
@@ -296,26 +327,5 @@ What separates the readings is the reason she gives for holding back. A One rest
 
 [Type 2](/enneagram-corner/enneagram-type-2) fits the people-pleasing, and her wish not to seem "needy" could belong to a Two. The behavior points elsewhere. Leaving American High, she told friends, "please text me cuz like I won't text you," and the record shows no habit of making herself indispensable.
 
-## What the type doesn't explain
-
-Some of her boldest choices run against a cautious type. Repetition bores her: looking back on the _Ginger Twinsies_ run, she said, "I just need like novelty." And she has defied her own audience. When a parody of Harry Styles fan fiction brought her about a million followers around 2020, fans wanted more. "I'm not going to be like the Harry Styles girl," she decided. Five years later she put it more bluntly:
-
-> "Because the people wanted me to do it. And I said, 'Fuck the people.'"
-
-She said in 2025 that she was "not a risk taker" and was "protecting myself" on a four-wheeler, yet the host of the podcast _Wild Wild Web_ told her, in an episode released in January 2026, "you have no shame to just like make the joke as hard as you can." A Six can push straight at what scares her, but the simpler reading may be that her risks happen inside a bit, where a character takes the hit.
-
-With the people closest to her she is both firmer and more trusting than the type predicts. She can be bossy, and she knows it. Telling a guest on [_That's Enough_](https://www.youtube.com/watch?v=2T-yIeGPqXs) in January 2026 how she handles riffs she doesn't like, she said, "I would shut that down immediately," and then judged herself: "And that's not fair." As she put it, "I'm very like older sister in that way." After shooting _Twilight (but better)_ with friends in June 2026, she told Afualo, "I like cried afterwards cuz I was like, I'm so sorry I made you guys do that."
-
-And she is trusting in a way the suspicious-Six stereotype doesn't predict. Her producer, Lizzy Stewart, told her in the March 2026 anniversary episode, "if I tell you something you're going to assume that I'm telling you the truth," and "You're so earnestly here." That trust sits oddly beside how often she checks whether people really want her there.
-
-Her oversharing is selective, too. She told Soresi on her show in September 2025 that "the real overshare stuff would be like sad and like not funny." Stewart says Reiter has only ever asked her to cut one story from the show: "You cut it for the other person."
-
-## "You will believe it"
-
-Near the end of her [conversation](https://www.youtube.com/watch?v=crG4upus05Y) with Afualo on _The Comment Section_, recorded before the casting news and released on September 23, 2026, the host called Reiter "unbelievably hilarious." Reiter thanked her, then joined in a bit of mock self-praise about her own appeal, and Afualo noticed the wince:
-
-> "You're you're you're wincing when you say it, but you will believe it."
-
-Keep saying it, Afualo added, and "you'll stop grimacing when you say it." Reiter leaned in: "actually, you know what? Yes. No, we're doing it." She would, she said, "start faking it until I make it."
-
-The two readings make different predictions from here, though not about the wince. That exchange was about her appeal, not her work, and getting used to compliments would not settle the type anyway: people of every type do, and by April 2026 Zavidow already thought Reiter was "getting better." The readings part over a separate question, what she does with praise for her work once it stops stinging. A Three would fold it into the next goal and the next number. A Six would keep pointing it outward, at the preparation, the people and the structure that let her risk the stage.
+</div>
+</details>

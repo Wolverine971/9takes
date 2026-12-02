@@ -188,6 +188,8 @@ Her version, in plain steps:
 
 This analysis reads public evidence, and the sources are not neutral. Her testimony was given under a cooperation agreement. Her lawyers' sentencing memo asked for no prison time. The type is a reading of a pattern across those sources, not a diagnosis.
 
+If you know the Enneagram and are wondering about Type 6, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## The by-self baby
 
 Her mother, Sara Fisher Ellison, wrote to the sentencing judge in December 2023. In [that letter](https://storage.courtlistener.com/recap/gov.uscourts.nysd.590940/gov.uscourts.nysd.590940.497.1_2.pdf) she remembered a baby for whom "temper tantrums were non-existent." One of her daughter's first phrases was "by self," and the family nicknamed her the "by-self baby."
@@ -332,7 +334,24 @@ On September 24, 2024, Judge Lewis Kaplan sentenced her to 24 months. [Fortune](
 
 [Courthouse News](https://www.courthousenews.com/caroline-ellison-star-witness-of-ftx-trial-gets-2-years-in-prison-for-role-in-cryptocurrency-fraud/) quoted the judge telling her, "Your remorse is the real thing, and that was evident when you were on the witness stand, but it truly became evident a lot earlier." That is the court's assessment of her remorse, not this page's.
 
-## Why not Type 6?
+## After prison
+
+She reported to the federal prison in Danbury, Connecticut in November 2024, moved to community confinement in October 2025, and was released in January 2026, according to [Cointelegraph](https://cointelegraph.com/news/caroline-ellison-alameda-transferred-prison) and [Marie Claire](https://www.marieclaire.com/culture/tv-shows/where-is-caroline-ellison-now-the-altruists/).
+
+On September 11, 2026, the grant platform [Manifund](https://manifund.substack.com/p/caroline-ellison-has-joined-manifund) announced that she had joined its staff. Cofounder Austin Chen wrote that she had asked him about joining, started a work trial on July 13, and spent two months supporting users under the pseudonym "Carol." He called that a "minor deception" on Manifund's part and apologized for it. She wrote that she had not wanted a public announcement "just to potentially be let go a month later." She also wrote:
+
+> "I'm deeply sorry for what I did, and I completely understand why people may not want to work with me."
+
+Many of the comments under the announcement objected. Nic Carter, a crypto investor who called himself one of FTX's victims, rejected the idea that she had paid for it: "Caroline did not 'serve her time' or 'pay her debt to society'. She's a cynical opportunist who stole billions, and got a sweetheart deal because prosecutors were willing to give everything up to get Sam."
+
+Two things stay unexplained. The baby who insisted on doing everything "by self" grew into a woman who, by her own testimony, always ultimately deferred to one person on the decisions that mattered. And the woman who did not leave, though she told him she wanted to, told her staff the truth two days before the bankruptcy and pleaded guilty within six weeks of it. Her own explanation is the one she gave the jury. By then it had already happened.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 9 vs. Type 6 for Caroline Ellison</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 6?
 
 [Type 6](/enneagram-corner/enneagram-type-6) is the strongest rival, and its evidence is in her own words.
 
@@ -352,7 +371,7 @@ So she raised the concerns a Six would raise. Prosecutors wrote that she did so 
 
 A Six who has committed to an authority can look the same from outside. The call rests on the evidence from before the danger, and there is not much of it: a blog post, a private note, a message to a friend and two stories her lawyers told.
 
-### Why not Type 3?
+#### Why not Type 3?
 
 Fortune's 2023 profile says, "One way to understand Ellison is the way she herself does: via the millennial-favorite Enneagram personality model," then states: "Ellison is an Enneagram Three." It does not quote her naming her type, and whether she ever did in writing is still open.
 
@@ -362,14 +381,5 @@ So she did perform for him. But a Three protects an image in front of everyone, 
 
 In an April 2022 document quoted by the Times, she wrote that running Alameda was not something she was "well suited to do." Around him she shrank.
 
-## After prison
-
-She reported to the federal prison in Danbury, Connecticut in November 2024, moved to community confinement in October 2025, and was released in January 2026, according to [Cointelegraph](https://cointelegraph.com/news/caroline-ellison-alameda-transferred-prison) and [Marie Claire](https://www.marieclaire.com/culture/tv-shows/where-is-caroline-ellison-now-the-altruists/).
-
-On September 11, 2026, the grant platform [Manifund](https://manifund.substack.com/p/caroline-ellison-has-joined-manifund) announced that she had joined its staff. Cofounder Austin Chen wrote that she had asked him about joining, started a work trial on July 13, and spent two months supporting users under the pseudonym "Carol." He called that a "minor deception" on Manifund's part and apologized for it. She wrote that she had not wanted a public announcement "just to potentially be let go a month later." She also wrote:
-
-> "I'm deeply sorry for what I did, and I completely understand why people may not want to work with me."
-
-Many of the comments under the announcement objected. Nic Carter, a crypto investor who called himself one of FTX's victims, rejected the idea that she had paid for it: "Caroline did not 'serve her time' or 'pay her debt to society'. She's a cynical opportunist who stole billions, and got a sweetheart deal because prosecutors were willing to give everything up to get Sam."
-
-Two things stay unexplained. The baby who insisted on doing everything "by self" grew into a woman who, by her own testimony, always ultimately deferred to one person on the decisions that mattered. And the woman who did not leave, though she told him she wanted to, told her staff the truth two days before the bankruptcy and pleaded guilty within six weeks of it. Her own explanation is the one she gave the jury. By then it had already happened.
+</div>
+</details>

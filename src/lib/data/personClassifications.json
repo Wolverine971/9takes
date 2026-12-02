@@ -1518,6 +1518,18 @@
 		"why": "Rapper-singer with record-setting streaming numbers.",
 		"source": "agent-draft"
 	},
+	"drew-afualo": {
+		"home": ["creators", "commentary"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1995,
+		"era": null,
+		"confidence": "medium",
+		"why": "",
+		"source": "jev"
+	},
 	"druski": {
 		"home": ["comedy", "internet-comedy"],
 		"also": [],
@@ -4552,6 +4564,18 @@
 		"confidence": "high",
 		"why": "Reigning monarch of the United Kingdom from 1952 to 2022.",
 		"source": "agent-draft"
+	},
+	"quenlin-blackwell": {
+		"home": ["creators", "commentary"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 2001,
+		"era": null,
+		"confidence": "low",
+		"why": "",
+		"source": "jev"
 	},
 	"rachel-mcadams": {
 		"home": ["screen", "actors"],

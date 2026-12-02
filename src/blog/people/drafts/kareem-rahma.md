@@ -142,6 +142,7 @@ content_quality:
   caps_applied: []
   needs_review: true
   content_sha256: ceb58dfdd54c6c0819d2de0b0726c47f4d60a7d98815773f6379d90f14ecde27
+path: src/blog/people/drafts/kareem-rahma.md
 ---
 
 In 2007, Kareem Rahma's father died of lung cancer, about six months after he got sick. Rahma was 21 and a student at the University of Minnesota.
@@ -171,6 +172,8 @@ So which is he? A striver who learned to sell fun, or a fun-seeker who learned t
 Kareem Rahma most likely fits Enneagram Type 7, the Enthusiast, at medium confidence. Sevens are a fear type wary of confinement and going without. Rahma ranks fun "number one" when deciding what to say yes to, and he used to tell his therapist the best part of traveling was the airplane ride. Type 3 is a close rival.
 
 The Enneagram sorts its nine types by the hard emotion at their center. A [Seven](/enneagram-corner/enneagram-type-7) sits with fear and keeps an exit in sight, the way Rahma prefers the airplane ride to arriving. A [Three](/enneagram-corner/enneagram-type-3), the Achiever, sits with shame, the fear of being worth little unless seen succeeding. So the obvious test is which feeling runs his choices: dread of a trapped life, or the need to be seen as valuable. The Type 3 section runs it.
+
+If you know the Enneagram and are wondering about Type 3, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## "That's great. Keep going."
 
@@ -242,32 +245,6 @@ That matters for the typing. The show's all-or-nothing verdicts can make him loo
 
 When a cabbie named Vinny took him to Buffalo Wild Wings for an early episode, he recalled, "my initial reaction was like, 'Oh, this sucks.' And then it was literally half a second where I was like, 'Actually, this is going to be fucking hilarious and amazing.'" That half second looks like the Seven's reframe in miniature, though turning a dull stop into a bit is also a host's job, and he brings what he calls "years of formal improv and comedy experience."
 
-## Why not Type 3?
-
-The case for Type 3 is strong, and most of it comes from Rahma himself.
-
-At school he was bullied, he told Povich, and "punched in the face for not speaking English." His response: "I need to learn how to be a person that people like." That, he said, is "where my initial sense of humor came from, is to avoid getting punched in the face." Growing up, he told Sale, "I was trying to be a chameleon and to be not the center of attention, but accepted into the centers of attention." That is weak evidence about an adult, but the adult record keeps the theme.
-
-Asked by Povich about his early thirties, he said he was "just depressed," with "massive imposter syndrome," and "I hated the idea of sending emails back and forth for a living for the rest of my life." A moment later: "You want someone to love you, or a lot of people to love you. I was like, 'I'm destined for greater things. I should stand out. I deserve more than being just a cog in the machine.'"
-
-About a year in, he agonized over whether he could put "comedian" in his Instagram bio, "trying to figure out my identity as quickly as possible and become that new identity," he told Brooklyn Magazine. To Rolling Stone he named his nightmare: being "a 33-year-old divorced guy and introducing myself to women as an aspiring comedian. That's the worst."
-
-He keeps score, posting about seven times a week in April 2025 "because I want to hit a million" followers. When the first Keep the Meter Running episode went up, he told Forbes, he turned his phone off: "I can't deal with another failure."
-
-Then the strongest piece. Keep the Meter Running drew press in 2022, including Vanity Fair, and he told Forbes what that did.
-
-> "I think that was the first time in my life that I felt validated and recognized as a comedian."
-
-A lot of people would say you don't need validation from anyone, he said. "Personally, I do." He "felt really whole," and in terms of validation, "the press is still more important" than money. In 2026 he tied it to his father, who "never really gave me a pat on the back when I definitely deserved a pat on the back. So anytime there was external validation, I would feel more motivated to keep going."
-
-That is about as Three as a sentence gets, and it is the main reason this read stays at medium confidence.
-
-Now the center test, and it does not come out clean. The shame side is loudest when he is becoming someone new: the bullied boy, the would-be comedian who needed the press, the resolve he described to Povich, "I'm not going to be embarrassed." It persists in how he keeps score.
-
-The fear side should be his dread of a desk life, but he tells it two ways. To Forbes in March 2025, escaping email meant "a very fun job" and "new things," a Seven's way out of a trap. To Povich in May 2026, the same emails sat beside "a cog in the machine," the Three's fear of being worth little unless he stands out. "Just a businessman," his Mpls.St.Paul phrase, reads either way. Poverty, his earliest fear, says more about an immigrant family's precarity than about either type. The test that should decide this profile splits.
-
-There is a timing problem too. Nearly every fun-first line dates from 2023 or later, after a rebrand meant to "become that new identity," in an industry that rewards a fun-first voice. Before about 28, by his account, he was fitting in and making money: "I certainly wasn't following my dreams and my desires," he told Sale. Even the move from Vice to the Times came down to money: "my salary was literally tripled," he told Brooklyn Magazine. The older Seven-shaped evidence is thin and secondhand: money wanted for skiing, and the Guardian's 2024 report that as a teenager he joked "hobbies are my hobby," dropping interests "after a few weeks," and has since "consistently flitted between career paths."
-
 ## The ride, not the arrival
 
 So why Seven at all? Not on the fear test, and not on his reasons for leaving business, which split by interview: fun and new things for Forbes, a legacy and being good at something for the New Yorker. The goal looks like a Three's, and so does half the reasoning. The fun rule is real but late. What keeps Seven narrowly ahead is where he says the pleasure sits.
@@ -301,3 +278,37 @@ By July he was back in the cabs, deciding in one episode to produce a longtime d
 A year and a half earlier, in March 2025, he told Rolling Stone about regretting his father's last months. Then, swiping through picture after picture of his daughter, he tried to describe something new in himself. The man who kept moving through 2007 was describing, with his own child, not being in a hurry. What came after doesn't settle whether it lasted.
 
 > "I'm not in a hurry to go to the next spot, which may be the first time in my life. I always felt more comfortable being in transit, not literally, but also literally. I love it. It's a magical feeling to be on the way."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 7 vs. Type 3 for Kareem Rahma</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 3?
+
+The case for Type 3 is strong, and most of it comes from Rahma himself.
+
+At school he was bullied, he told Povich, and "punched in the face for not speaking English." His response: "I need to learn how to be a person that people like." That, he said, is "where my initial sense of humor came from, is to avoid getting punched in the face." Growing up, he told Sale, "I was trying to be a chameleon and to be not the center of attention, but accepted into the centers of attention." That is weak evidence about an adult, but the adult record keeps the theme.
+
+Asked by Povich about his early thirties, he said he was "just depressed," with "massive imposter syndrome," and "I hated the idea of sending emails back and forth for a living for the rest of my life." A moment later: "You want someone to love you, or a lot of people to love you. I was like, 'I'm destined for greater things. I should stand out. I deserve more than being just a cog in the machine.'"
+
+About a year in, he agonized over whether he could put "comedian" in his Instagram bio, "trying to figure out my identity as quickly as possible and become that new identity," he told Brooklyn Magazine. To Rolling Stone he named his nightmare: being "a 33-year-old divorced guy and introducing myself to women as an aspiring comedian. That's the worst."
+
+He keeps score, posting about seven times a week in April 2025 "because I want to hit a million" followers. When the first Keep the Meter Running episode went up, he told Forbes, he turned his phone off: "I can't deal with another failure."
+
+Then the strongest piece. Keep the Meter Running drew press in 2022, including Vanity Fair, and he told Forbes what that did.
+
+> "I think that was the first time in my life that I felt validated and recognized as a comedian."
+
+A lot of people would say you don't need validation from anyone, he said. "Personally, I do." He "felt really whole," and in terms of validation, "the press is still more important" than money. In 2026 he tied it to his father, who "never really gave me a pat on the back when I definitely deserved a pat on the back. So anytime there was external validation, I would feel more motivated to keep going."
+
+That is about as Three as a sentence gets, and it is the main reason this read stays at medium confidence.
+
+Now the center test, and it does not come out clean. The shame side is loudest when he is becoming someone new: the bullied boy, the would-be comedian who needed the press, the resolve he described to Povich, "I'm not going to be embarrassed." It persists in how he keeps score.
+
+The fear side should be his dread of a desk life, but he tells it two ways. To Forbes in March 2025, escaping email meant "a very fun job" and "new things," a Seven's way out of a trap. To Povich in May 2026, the same emails sat beside "a cog in the machine," the Three's fear of being worth little unless he stands out. "Just a businessman," his Mpls.St.Paul phrase, reads either way. Poverty, his earliest fear, says more about an immigrant family's precarity than about either type. The test that should decide this profile splits.
+
+There is a timing problem too. Nearly every fun-first line dates from 2023 or later, after a rebrand meant to "become that new identity," in an industry that rewards a fun-first voice. Before about 28, by his account, he was fitting in and making money: "I certainly wasn't following my dreams and my desires," he told Sale. Even the move from Vice to the Times came down to money: "my salary was literally tripled," he told Brooklyn Magazine. The older Seven-shaped evidence is thin and secondhand: money wanted for skiing, and the Guardian's 2024 report that as a teenager he joked "hobbies are my hobby," dropping interests "after a few weeks," and has since "consistently flitted between career paths."
+
+</div>
+</details>

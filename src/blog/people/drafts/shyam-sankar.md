@@ -220,6 +220,8 @@ Some Sixes look nervous. Others walk straight at what worries them and come acro
 
 Two things cut against the read from the start. Sankar says fear did not shape him; his answer is in the next section. And he does not come across as a worrier. Kevin Hartz, who gave him his first startup job, remembered "this perfect boy scout," "very enthusiastic and positive." A fear-type read has to account for that, and this one only partly does.
 
+If you know the Enneagram and are wondering about Type 8, Type 1 or Type 3, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## "Dead in a ditch in Lagos"
 
 Everything in this section is the family's story as Sankar tells it. No police report, news account or outside witness has turned up, and he was about three years old.
@@ -290,33 +292,6 @@ That is a toast, written for a laugh, and the laugh line admits offenses he does
 
 There is testimony the other way. Bob McGrew, an early engineering leader, told Stern that more than once "we would put half or two-thirds of the company on some new problem, which is an extremely risky thing," and that "that was Shyam's leadership."
 
-## Why not Type 8?
-
-Stern reports in [Colossus](https://colossus.com/article/the-patriot-shyam-sankar-palantir/) that "Ten-thousand-word critiques of products or ideas, which came to be known as 'Shyam Bombs,' would get emailed to every person in the company in the middle of the night." New rules went out as "Fatwas," with an invitation to argue. Junior hires were prompted to tell him, to his face, to go fuck himself. Karp told Stern that "Shyam's personality is very much built into the culture of the brutality with which we look at problems."
-
-Sankar agrees. His own word for how he runs the seam between the field engineers and the product team is "dictator." He told [O'Shaughnessy](https://www.youtube.com/watch?v=EB9V8d3ZYbc), "I'm going to piss off literally everyone along the way." A moment later he raised the hardest fact for anyone arguing that he defers: "we had to sue the army to compete at some point."
-
-In 2016 Palantir sued the Army over a software contract and won, according to Colossus. Sankar, now an officer in that Army, tells it as a fight for the right to compete. No source opened here documents his own part in the decision to sue.
-
-An Eight is in the gut triad, with anger as the core emotion. What an Eight guards above everything is their own autonomy: nobody gets to control them.
-
-Looking for a rebel who refuses to be anyone's second proves little, because a loyal Eight, a fierce lieutenant to a leader he respects, would pass that test. The useful question is what differs between a loyal Eight and a bold Six. One thing on record is hard to fit to a loyal Eight: which way the cover runs.
-
-An Eight gives cover and asks for none. Just before the outsider answer that opens this page, Sankar told Lonsdale what heretics require: room for the heresy and "protection from the top." Then he called himself the heretic. At the Hudson dinner he named his cover: Karp was his "rabbi," his "guru" and, in a line that also admits offenses, his "parole officer." His father was right at the forks, and Karp was right on the phone. Away from that dinner he told O'Shaughnessy that after a serious mistake he has never described, "I sheepishly went into Alex and was just completely honest."
-
-A loyal Eight can praise a boss. That reading strains to explain a man who builds a protector into his rule for heretics, puts himself on the protected side, and tells being reined in as something he had coming. A Six does all three.
-
-Two more things lean the same way and settle nothing.
-
-- **What he forecasts (his words).** "We're going to fail here." "I thought it probably wouldn't work." An "undeclared state of emergency." Predicting what will break is the head type's reflex, and it is the behavior this page reads as fear at work.
-- **What the force looks like up close (a colleague's reading).** Ted Mabrey, a Palantir executive, got a Shyam Bomb written while the two of them sat together in an airport: "Oh, I can see he's not angry at all. He just thinks, 'This is what I owe you all in order for us to win together.'"
-
-The limits are real. Mabrey's line is his reading of Sankar's motive, and everyone describing this style thrived under it. An invitation to curse at the boss is still the boss's game.
-
-The cover argument is also Sankar narrating himself, mostly on friendly stages, and a secure Eight can be self-deprecating at a dinner for his boss. A dinner does not explain the rule about heretics, which is not about Karp. On the test that would count most, whether he has ever broken with Karp or the Army himself and paid for it, the record is empty. A record made only of allies cannot say no.
-
-What would move the read toward Eight: accounts of him overriding or walking away from Karp or the Army at a cost to himself, or people outside his circle describing domination for its own sake. So would the 2010 lawsuit covered below, which named him personally, if its allegation were accurate. What would count against fear at the core: people close to him describing someone who rarely anticipates failure and rarely checks his read against anyone else's.
-
 ## Where the heresy stops
 
 Heretic is Sankar's word for the people he admires. His First Breakfast essay series is called Heretics and Heroes, and his definition has a price in it. Being a heretic, he told Lonsdale, comes down to how much you will sacrifice, up to your career, and some of his heroes, like the boatbuilder Andrew Higgins, fought their institutions from outside. His next answer gave the rule quoted above: room for the heresy, and some protection from the top.
@@ -361,16 +336,6 @@ Stern recorded the one time the sunny manner slipped. In the exchange about ICE,
 
 Those are his words, as Colossus printed them in February 2026, about the countries of his birth and first years. He added that America has "always been able to push back against that." His targets, on the page, are an argument and systems that do not work.
 
-## Why not Type 1 or Type 3?
-
-[Type 1](/enneagram-corner/enneagram-type-1) is the rival that the case against Eight does not touch. Duty, honesty, respect for legitimate process and anger at corruption all fit a One. So does an essay called a Reformation, with 18 theses, published on Reformation Day.
-
-What separates the two is where the standard lives. A One carries it inside and trusts it. Sankar tells his certainty as borrowed from his father and Karp, praises the woman who broke process for him, and volunteers that "My code was never the cleanest." That leans Six without ruling One out, and the one flash of anger on record is a One's kind of anger.
-
-[Type 3](/enneagram-corner/enneagram-type-3) fits the run of podcasts, the film studio and the book. It also fits the shame in his childhood stories, which is louder than the fear: the process server was "humiliating" before it was "terrifying," and prep school left him asking, "Why can't I have all this? Why not me?" He told Stern, "Please don't let my tombstone just read 'defense tech.'"
-
-Against Three, he hands the credit for his signature idea to Karp and tells stories in which he was the one who was wrong. Self-deprecation can be image too, so Type 3 stays live.
-
 ## What the record cannot show
 
 Almost all of this is Sankar's own retelling, polished across at least ten long interviews in 2025 and 2026 by an executive whose company benefits from a grateful-patriot story. Every named witness is a colleague, an investor ally or a customer. The venues are allied too: Colossus also runs the podcast that interviewed him, he was a trustee of the Hudson Institute, which gave the dinner, and Lonsdale hired him.
@@ -390,3 +355,48 @@ There is no account of what he does when Karp or the Army is wrong in a way he c
 At the Hudson dinner, Sankar introduced Karp to a ballroom and called him his rabbi. Afterward Stern looked around the reception for the notable guests. He found "nearly everyone else I'd seen that night, except for Shyam, who'd disappeared."
 
 Leaving a party proves nothing. It does match the answer he gave Lonsdale, posted the following May. He is inside every room that matters to him, and by his own description he is still looking in.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 6 vs. Type 8, Type 1 and Type 3 for Shyam Sankar</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 8?
+
+Stern reports in [Colossus](https://colossus.com/article/the-patriot-shyam-sankar-palantir/) that "Ten-thousand-word critiques of products or ideas, which came to be known as 'Shyam Bombs,' would get emailed to every person in the company in the middle of the night." New rules went out as "Fatwas," with an invitation to argue. Junior hires were prompted to tell him, to his face, to go fuck himself. Karp told Stern that "Shyam's personality is very much built into the culture of the brutality with which we look at problems."
+
+Sankar agrees. His own word for how he runs the seam between the field engineers and the product team is "dictator." He told [O'Shaughnessy](https://www.youtube.com/watch?v=EB9V8d3ZYbc), "I'm going to piss off literally everyone along the way." A moment later he raised the hardest fact for anyone arguing that he defers: "we had to sue the army to compete at some point."
+
+In 2016 Palantir sued the Army over a software contract and won, according to Colossus. Sankar, now an officer in that Army, tells it as a fight for the right to compete. No source opened here documents his own part in the decision to sue.
+
+An Eight is in the gut triad, with anger as the core emotion. What an Eight guards above everything is their own autonomy: nobody gets to control them.
+
+Looking for a rebel who refuses to be anyone's second proves little, because a loyal Eight, a fierce lieutenant to a leader he respects, would pass that test. The useful question is what differs between a loyal Eight and a bold Six. One thing on record is hard to fit to a loyal Eight: which way the cover runs.
+
+An Eight gives cover and asks for none. Just before the outsider answer that opens this page, Sankar told Lonsdale what heretics require: room for the heresy and "protection from the top." Then he called himself the heretic. At the Hudson dinner he named his cover: Karp was his "rabbi," his "guru" and, in a line that also admits offenses, his "parole officer." His father was right at the forks, and Karp was right on the phone. Away from that dinner he told O'Shaughnessy that after a serious mistake he has never described, "I sheepishly went into Alex and was just completely honest."
+
+A loyal Eight can praise a boss. That reading strains to explain a man who builds a protector into his rule for heretics, puts himself on the protected side, and tells being reined in as something he had coming. A Six does all three.
+
+Two more things lean the same way and settle nothing.
+
+- **What he forecasts (his words).** "We're going to fail here." "I thought it probably wouldn't work." An "undeclared state of emergency." Predicting what will break is the head type's reflex, and it is the behavior this page reads as fear at work.
+- **What the force looks like up close (a colleague's reading).** Ted Mabrey, a Palantir executive, got a Shyam Bomb written while the two of them sat together in an airport: "Oh, I can see he's not angry at all. He just thinks, 'This is what I owe you all in order for us to win together.'"
+
+The limits are real. Mabrey's line is his reading of Sankar's motive, and everyone describing this style thrived under it. An invitation to curse at the boss is still the boss's game.
+
+The cover argument is also Sankar narrating himself, mostly on friendly stages, and a secure Eight can be self-deprecating at a dinner for his boss. A dinner does not explain the rule about heretics, which is not about Karp. On the test that would count most, whether he has ever broken with Karp or the Army himself and paid for it, the record is empty. A record made only of allies cannot say no.
+
+What would move the read toward Eight: accounts of him overriding or walking away from Karp or the Army at a cost to himself, or people outside his circle describing domination for its own sake. So would the 2010 lawsuit covered below, which named him personally, if its allegation were accurate. What would count against fear at the core: people close to him describing someone who rarely anticipates failure and rarely checks his read against anyone else's.
+
+### Why not Type 1 or Type 3?
+
+[Type 1](/enneagram-corner/enneagram-type-1) is the rival that the case against Eight does not touch. Duty, honesty, respect for legitimate process and anger at corruption all fit a One. So does an essay called a Reformation, with 18 theses, published on Reformation Day.
+
+What separates the two is where the standard lives. A One carries it inside and trusts it. Sankar tells his certainty as borrowed from his father and Karp, praises the woman who broke process for him, and volunteers that "My code was never the cleanest." That leans Six without ruling One out, and the one flash of anger on record is a One's kind of anger.
+
+[Type 3](/enneagram-corner/enneagram-type-3) fits the run of podcasts, the film studio and the book. It also fits the shame in his childhood stories, which is louder than the fear: the process server was "humiliating" before it was "terrifying," and prep school left him asking, "Why can't I have all this? Why not me?" He told Stern, "Please don't let my tombstone just read 'defense tech.'"
+
+Against Three, he hands the credit for his signature idea to Karp and tells stories in which he was the one who was wrong. Self-deprecation can be image too, so Type 3 stays live.
+
+</div>
+</details>

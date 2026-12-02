@@ -151,6 +151,7 @@ content_quality:
   caps_applied: []
   needs_review: true
   content_sha256: 4d59b32ae193ba57f2daf2c125a6c0013eb3d104e7062bd3b75f06e539ee4648
+path: src/blog/people/drafts/Lily-Rose-Depp.md
 ---
 
 Lily-Rose Depp auditioned for Robert Eggers's _Nosferatu_ over Zoom, from her family's place in the French countryside. One of the scenes was "a big freak-out scene," she told [Vanity Fair](https://www.vanityfair.com/hollywood/story/lily-rose-depp-nosferatu-awards-insider) in November 2024, so she came prepared.
@@ -174,6 +175,8 @@ Her first role came at 14, on the set of Kevin Smith's _Tusk_, a film her father
 On her public record, Lily-Rose Depp is most likely [Enneagram Type 6](/enneagram-corner/enneagram-type-6), the Loyalist, at medium confidence. Sixes sit in the head triad, where the core emotion is fear. When she doubts herself, she usually steadies through people and structures she trusts, then takes big creative risks inside that support. [Type 4](/enneagram-corner/enneagram-type-4) is close behind; Type 3 isn't ruled out.
 
 Being scared doesn't make someone a Six; nearly any actor auditioning for Eggers would admit to nerves. What marks a Six is the strategy: find something solid to stand on, such as a person, a plan or an authority, and act boldly from there. Sixes also doubt those supports, and many test an authority before trusting it. Depp shows the first half often. The second barely appears in her public record.
+
+If you know the Enneagram and are wondering about Type 4, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## "If they've chosen me"
 
@@ -251,28 +254,6 @@ In 2023 the doubt was settled by the people who chose her. Here she wants it set
 
 > "You either can sit there and cry about it and be like, 'This isn't fair!' or you can be like, 'Okay, I'm just going to work really, really hard and do the best that I can.'"
 
-## Why not Type 4?
-
-Type 4, the Individualist, sits in the heart triad, where the core emotion is shame, and searches for identity: to be distinct and seen for who she really is. Depp's case for it is strong, in her own words.
-
-She is drawn to the dark and the mistreated. At three, _Edward Scissorhands_ upset her "because everyone was being so mean to him," she told Harper's Bazaar UK, and she admits "a little bit of empathy for Nosferatu." Acting "helps me, I don't know, heal things with myself, perhaps," she told Vanity Fair.
-
-It would be easy to say the Four runs in the family, since 9takes reads her father, [Johnny Depp](/personality-analysis/johnny-depp), as a Type 4. A parent's type proves nothing about a child. Asked whether a taste for the gothic runs in the family, she said, "Sure, I guess you could say so," and "We're very different actors, but of course you're the product of your environment."
-
-Her inward answers about identity go back years. Asked by Knightley in 2021 about being judged for her parents, she said, "I'm not the same kind of actor as my dad or my mom, and I'm very much my own person," then added, "obviously you're an extension of your family." On the podcast: "I just need to know in my heart why I'm doing something and I like the weird stuff, you know?"
-
-In the interviews this profile draws on, her answers about confidence turn inward from 2024. "If people still want to talk shit or see me in a certain way, then that's not my problem," she told Vanity Fair. "I've had to grow into that feeling as well." In March 2026 she told ELLE France, as reported by [Purepeople](https://www.purepeople.com/article/lily-rose-depp-evoque-une-periode-mouvementee-avec-sa-mere-vanessa-paradis_a548691/1), "Désormais, il m'est plus facile de ne pas prendre les choses trop à cœur" (now it's easier for me not to take things too much to heart).
-
-The obvious tests don't settle it. Her fear words, as shown above, mostly concern being judged. And all six interviews where she admits fear came while promoting something, three for _Nosferatu_, two in conversations with actors she had worked with. No costly choice separates the Six from the Four: her reasons for the 2022 silence, which frustrated some of her father's fans, lean Four, and her care after the nepo-baby backlash fits a Six and a Three alike. Strip the craft talk from both sides and what remains is close: being misknown and the secret garden for the Four, old friends who "anchor you" and "hold tight" for the Six.
-
-Two observations tip it, narrowly, toward the Six.
-
-**First, where she goes when she doubts herself.** Her outward answers cover the most ground: a hard scene, a "crazy" industry, a world out of control. Her inward answers cluster around two questions: whether she deserves her place as two stars' daughter, and whether people will like her strange taste. Both would push anyone to insist on her own path.
-
-**Second, what she does with being misjudged.** A Four tends to dwell on being misunderstood and on what sets her apart. Depp names the self-pitying response, "This isn't fair!", and turns it down for work. In 2026 she said of her mother, "En vrai, on est très semblables" (honestly, we're very alike). For a type whose search is to be distinct, that is an unusual note. Neither rules out the Four, and both fit a Three.
-
-The inward drift since 2024 fits a Six building her own authority, or a Four who has outgrown a famous family. That overlap is why this read is medium confidence and not high.
-
 ## What about Type 3 and Type 9?
 
 Proving people wrong through hard work could point to [Type 3](/enneagram-corner/enneagram-type-3), the Achiever, who is driven by being seen as valuable. A decade as a Chanel ambassador fits, and so do calling humility important "especially in this business" and growing "so careful" after the backlash. Volunteered doubt alone can't separate a Six from a Three managing her image.
@@ -302,3 +283,33 @@ When she describes what got her past her doubts about that role, as opposed to h
 Portman once asked her how she switches between the thin skin acting needs and the thick skin fame needs. She started with how she was raised: "I've grown up being taught that your private life and your inner life is so precious, and that it really needs to be protected." A few sentences later she gave the image:
 
 > "You have all your super-private feelings in your backpack, and you go to work and the scene starts and you let it out."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 6 vs. Type 4 for Lily-Rose Depp</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 4?
+
+Type 4, the Individualist, sits in the heart triad, where the core emotion is shame, and searches for identity: to be distinct and seen for who she really is. Depp's case for it is strong, in her own words.
+
+She is drawn to the dark and the mistreated. At three, _Edward Scissorhands_ upset her "because everyone was being so mean to him," she told Harper's Bazaar UK, and she admits "a little bit of empathy for Nosferatu." Acting "helps me, I don't know, heal things with myself, perhaps," she told Vanity Fair.
+
+It would be easy to say the Four runs in the family, since 9takes reads her father, [Johnny Depp](/personality-analysis/johnny-depp), as a Type 4. A parent's type proves nothing about a child. Asked whether a taste for the gothic runs in the family, she said, "Sure, I guess you could say so," and "We're very different actors, but of course you're the product of your environment."
+
+Her inward answers about identity go back years. Asked by Knightley in 2021 about being judged for her parents, she said, "I'm not the same kind of actor as my dad or my mom, and I'm very much my own person," then added, "obviously you're an extension of your family." On the podcast: "I just need to know in my heart why I'm doing something and I like the weird stuff, you know?"
+
+In the interviews this profile draws on, her answers about confidence turn inward from 2024. "If people still want to talk shit or see me in a certain way, then that's not my problem," she told Vanity Fair. "I've had to grow into that feeling as well." In March 2026 she told ELLE France, as reported by [Purepeople](https://www.purepeople.com/article/lily-rose-depp-evoque-une-periode-mouvementee-avec-sa-mere-vanessa-paradis_a548691/1), "Désormais, il m'est plus facile de ne pas prendre les choses trop à cœur" (now it's easier for me not to take things too much to heart).
+
+The obvious tests don't settle it. Her fear words, as shown above, mostly concern being judged. And all six interviews where she admits fear came while promoting something, three for _Nosferatu_, two in conversations with actors she had worked with. No costly choice separates the Six from the Four: her reasons for the 2022 silence, which frustrated some of her father's fans, lean Four, and her care after the nepo-baby backlash fits a Six and a Three alike. Strip the craft talk from both sides and what remains is close: being misknown and the secret garden for the Four, old friends who "anchor you" and "hold tight" for the Six.
+
+Two observations tip it, narrowly, toward the Six.
+
+**First, where she goes when she doubts herself.** Her outward answers cover the most ground: a hard scene, a "crazy" industry, a world out of control. Her inward answers cluster around two questions: whether she deserves her place as two stars' daughter, and whether people will like her strange taste. Both would push anyone to insist on her own path.
+
+**Second, what she does with being misjudged.** A Four tends to dwell on being misunderstood and on what sets her apart. Depp names the self-pitying response, "This isn't fair!", and turns it down for work. In 2026 she said of her mother, "En vrai, on est très semblables" (honestly, we're very alike). For a type whose search is to be distinct, that is an unusual note. Neither rules out the Four, and both fit a Three.
+
+The inward drift since 2024 fits a Six building her own authority, or a Four who has outgrown a famous family. That overlap is why this read is medium confidence and not high.
+
+</div>
+</details>

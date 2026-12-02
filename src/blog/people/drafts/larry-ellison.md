@@ -194,6 +194,7 @@ content_quality:
   caps_applied: []
   needs_review: true
   content_sha256: 1cff64350947eb5cb8e3fac2ae891f8d5bbed5e8fa4b5c6914627af93395a5e1
+path: src/blog/people/drafts/larry-ellison.md
 ---
 
 Larry Ellison has told the same story about his sister at least twice, and the key word changes.
@@ -221,6 +222,8 @@ The Type 8 reading is that fear becomes force and control before it registers as
 Most of the evidence is Ellison's own testimony from 1995 to 2024, which is exactly what a managed image would manage. And reviewers of Mike Wilson's 1997 biography, _The Difference Between God and Larry Ellison_, say it caught him improving his story. [Kirkus](https://www.kirkusreviews.com/book-reviews/mike-wilson/the-difference-between-god-and-larry-ellison/) wrote that he grew up on middle-class South Shore Drive, "but he has told reporters that he lived in the South Side ghetto." [Publishers Weekly](https://www.publishersweekly.com/9780688149253), noting that Ellison gave Wilson interviews, said he has no college degree, "let alone the graduate degrees attributed to him." The 1997 interview this profile quotes most has a version of the first claim: he jokes about moving "to a still worse neighborhood on the south side of Chicago."
 
 Neither that book nor Matthew Symonds's _Softwar_ (2003) was read for this profile, so this is the reviewers' report. It discounts every self-report below and counts for Type 3. That is why the confidence is medium.
+
+If you know the Enneagram and are wondering about Type 3, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## Why Larry Ellison says he started Oracle
 
@@ -259,34 +262,6 @@ He disclaimed the method, called it unsavory but legal, and defended the purpose
 "Not conforming caused terrible problems for me at school, but it was magic in business," he told Playboy. By his own account it is how he wins.
 
 Each episode has a second reading. Milken was a business partner as well as a friend. The Hurd email hit the board of a company Reuters called a major Oracle partner and, since Oracle's purchase of Sun, a competitor. A man with an outlaw's reputation can gain from owning a scandal loudly. Any one of these could be calculation. And no source here shows what any of it cost him. What the three episodes, from 1997 to 2010, establish is narrower: criticized, he restates his purpose and attacks.
-
-## Why not Type 3?
-
-The Type 3 case is strong, and most of it comes from Ellison.
-
-<a href="/enneagram-corner/enneagram-type-3">Threes</a> are organized around worth: the sense that love follows achievement, so you had better achieve. Here is Ellison in Playboy in 2002, asked whether he had been out to prove his father wrong: "If you don't get unconditional love early on, you have a great void in your life." He went on, "Depending on how you adapt, you can get very good at trying to earn the love of others. Bill Clinton is like me in that regard."
-
-Sheff then asked whether the achievements fill the void. "Yes and no," Ellison said, and told the sister story as his answer. So the "respected" telling was a reply about earned love. He applied the description to himself, and it counts for Type 3 at face value.
-
-The CBS profile was made during Oracle's hostile bid for a rival, PeopleSoft, which opened on June 6, 2003 and ended in December 2004 with a purchase of about $10.3 billion, [by The Register's timeline](https://www.theregister.com/2004/12/13/oracle_peoplesoft_history). CBS said the takeover "will potentially put thousands of people out of work," and has Ellison asking who he is winning for: "I admit to it, mea culpa. An awful lot of it is personal vanity."
-
-Fortune wrote in 2000 that he expected to pass Gates as the richest man in the world: "To some who know him well, this goal may matter even more to Ellison than his company's becoming the dominant software player on the Net." Ellison called the wealth ranking "kind of irrelevant" in 2002 and said, "what really means a lot to me is Oracle passing Microsoft." Wanting to be number one fits a Three at least as well as an Eight.
-
-And his friend Andy Grove, Intel's former chief, told Fortune in 2000, "He works very hard at his bad-boy image." If the outlaw is a role, then the trash press conference and the Milken remark are performances too, and the Eight turns out to be a Three with unusual branding.
-
-The objection is stronger than it looks. A Three courts the audience whose admiration he wants, and the audience for the man CBS called "The World's Most Competitive Man" admires a fighter who never apologizes. Every public episode above feeds that image. So does a story whose key word changes between tellings. And asked in 2002 about an accusation covered below, what he said he would never forget was the way a woman looked at him in an elevator.
-
-Then there are the inventions. [A 1997 trade-press review](https://www.techmonitor.ai/?p=186352) of Wilson's book relays a friend from his early Chicago years: "When reality was not interesting enough for him, he simply made up delightful and often plausible details as he went along," in stories that "glorified Larry Ellison." Inventing a more impressive self is what a Three does under strain, and this is the strongest Type 3 evidence that does not come from Ellison.
-
-On public conduct, then, the two readings cannot be separated, and the inventions discount his self-reports on both sides, the confessions of vanity as much as the statements about control. What keeps Type 8 ahead is what other people describe him doing, and there is less of it than a confident typing would want.
-
-**What his own side reports.** Ray Lane was Oracle's second-in-command for eight years until 2000, when he was, in CBS's words, "pushed out by Ellison when they clashed over the direction of the company." Lane told CBS, "Culture is win at any cost," and said everybody outside the top 10 percent "falls by the way – they're weak soldiers. Shoot 'em." The same review quotes Wilson: "It was not enough for [Ellison's] opponents to lose; he had to humiliate them." Neither is a neutral witness. But winning is what earns admiration. Pushing out a deputy of eight years and humiliating the beaten add none. They are what a man does when the point is who is in charge.
-
-**The motive he gives.** Control is his stated reason for founding the company in 1995 and 2016 and his remedy for fear in 1997. Asked in 2002 what three marriages had taught him, he said: "I had an irrational standard of behavior for myself. If she didn't conform to the same standard, I would become annoyed." He concluded, "I shouldn't seek to control her anymore than I would want her to control me." Holding a wife to his own standard fits a One or a Three as well as an Eight, so it counts for less. All four are self-reports and carry the discount. But Fortune cites Wilson's book itself for the trait beneath them: a boy who was "considered smart but bridled under authority."
-
-**One private message.** In April 2022 <a href="/personality-analysis/elon-musk">Elon Musk</a> texted to ask whether Ellison wanted in on the Twitter purchase. He replied "of course" and offered "whatever you recommend," by [Fortune's summary](https://fortune.com/2022/09/30/elon-musk-twitter-trial-text-messages-jack-dorsey-larry-ellison-joe-rogan/) of texts disclosed in court. Musk suggested $2 billion "or more," and Ellison put in $1 billion. No audience was expected, and the quick backing for one of his circle cost him nothing.
-
-None of this is conclusive. Grove knew him, and his remark is the best outside evidence that the persona is managed. Type 8 still leads, at medium confidence, because the conduct others report buys control at the expense of admiration. Type 3 stays live because a man who improves his own story is managing how he looks.
 
 ## The 1998 storm that found his limit
 
@@ -367,5 +342,41 @@ Rosebud is the dying word of the tycoon in _Citizen Kane_. Jobs did not say what
 > "Of course she's right. We've got to find that someplace in our lives. It's why my extended family is very important. And my relationship with my children is especially important to me."
 
 No family member's account is part of this profile, so it cannot say how that has gone. Admired or respected: the word never settled, and the record does not settle which he wanted more. Criticized, he does not retreat. Afraid, he works and takes the controls. And the one reason he has given for building any of it was to control his own surroundings.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 8 vs. Type 3 for Larry Ellison</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 3?
+
+The Type 3 case is strong, and most of it comes from Ellison.
+
+<a href="/enneagram-corner/enneagram-type-3">Threes</a> are organized around worth: the sense that love follows achievement, so you had better achieve. Here is Ellison in Playboy in 2002, asked whether he had been out to prove his father wrong: "If you don't get unconditional love early on, you have a great void in your life." He went on, "Depending on how you adapt, you can get very good at trying to earn the love of others. Bill Clinton is like me in that regard."
+
+Sheff then asked whether the achievements fill the void. "Yes and no," Ellison said, and told the sister story as his answer. So the "respected" telling was a reply about earned love. He applied the description to himself, and it counts for Type 3 at face value.
+
+The CBS profile was made during Oracle's hostile bid for a rival, PeopleSoft, which opened on June 6, 2003 and ended in December 2004 with a purchase of about $10.3 billion, [by The Register's timeline](https://www.theregister.com/2004/12/13/oracle_peoplesoft_history). CBS said the takeover "will potentially put thousands of people out of work," and has Ellison asking who he is winning for: "I admit to it, mea culpa. An awful lot of it is personal vanity."
+
+Fortune wrote in 2000 that he expected to pass Gates as the richest man in the world: "To some who know him well, this goal may matter even more to Ellison than his company's becoming the dominant software player on the Net." Ellison called the wealth ranking "kind of irrelevant" in 2002 and said, "what really means a lot to me is Oracle passing Microsoft." Wanting to be number one fits a Three at least as well as an Eight.
+
+And his friend Andy Grove, Intel's former chief, told Fortune in 2000, "He works very hard at his bad-boy image." If the outlaw is a role, then the trash press conference and the Milken remark are performances too, and the Eight turns out to be a Three with unusual branding.
+
+The objection is stronger than it looks. A Three courts the audience whose admiration he wants, and the audience for the man CBS called "The World's Most Competitive Man" admires a fighter who never apologizes. Every public episode above feeds that image. So does a story whose key word changes between tellings. And asked in 2002 about an accusation covered below, what he said he would never forget was the way a woman looked at him in an elevator.
+
+Then there are the inventions. [A 1997 trade-press review](https://www.techmonitor.ai/?p=186352) of Wilson's book relays a friend from his early Chicago years: "When reality was not interesting enough for him, he simply made up delightful and often plausible details as he went along," in stories that "glorified Larry Ellison." Inventing a more impressive self is what a Three does under strain, and this is the strongest Type 3 evidence that does not come from Ellison.
+
+On public conduct, then, the two readings cannot be separated, and the inventions discount his self-reports on both sides, the confessions of vanity as much as the statements about control. What keeps Type 8 ahead is what other people describe him doing, and there is less of it than a confident typing would want.
+
+**What his own side reports.** Ray Lane was Oracle's second-in-command for eight years until 2000, when he was, in CBS's words, "pushed out by Ellison when they clashed over the direction of the company." Lane told CBS, "Culture is win at any cost," and said everybody outside the top 10 percent "falls by the way – they're weak soldiers. Shoot 'em." The same review quotes Wilson: "It was not enough for [Ellison's] opponents to lose; he had to humiliate them." Neither is a neutral witness. But winning is what earns admiration. Pushing out a deputy of eight years and humiliating the beaten add none. They are what a man does when the point is who is in charge.
+
+**The motive he gives.** Control is his stated reason for founding the company in 1995 and 2016 and his remedy for fear in 1997. Asked in 2002 what three marriages had taught him, he said: "I had an irrational standard of behavior for myself. If she didn't conform to the same standard, I would become annoyed." He concluded, "I shouldn't seek to control her anymore than I would want her to control me." Holding a wife to his own standard fits a One or a Three as well as an Eight, so it counts for less. All four are self-reports and carry the discount. But Fortune cites Wilson's book itself for the trait beneath them: a boy who was "considered smart but bridled under authority."
+
+**One private message.** In April 2022 <a href="/personality-analysis/elon-musk">Elon Musk</a> texted to ask whether Ellison wanted in on the Twitter purchase. He replied "of course" and offered "whatever you recommend," by [Fortune's summary](https://fortune.com/2022/09/30/elon-musk-twitter-trial-text-messages-jack-dorsey-larry-ellison-joe-rogan/) of texts disclosed in court. Musk suggested $2 billion "or more," and Ellison put in $1 billion. No audience was expected, and the quick backing for one of his circle cost him nothing.
+
+None of this is conclusive. Grove knew him, and his remark is the best outside evidence that the persona is managed. Type 8 still leads, at medium confidence, because the conduct others report buys control at the expense of admiration. Type 3 stays live because a man who improves his own story is managing how he looks.
+
+</div>
+</details>
 
 > **Disclaimer** This analysis of Larry Ellison's Enneagram type is speculative, based on publicly available information, and may not reflect Larry's actual personality type.

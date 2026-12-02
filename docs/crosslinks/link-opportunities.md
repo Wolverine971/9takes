@@ -77,7 +77,7 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-15 unlinked mentions found; top 11 after caps.
+17 unlinked mentions found; top 13 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
@@ -87,7 +87,9 @@ These pages live in the database: edit the draft, then sync (see `/crosslink-que
 | `/personality-analysis/kate-middleton` (0, 0) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |
 | `/personality-analysis/steve-wozniak` (0, 0) | `src/blog/people/drafts/Steve-Jobs.md` (L250) | "Steve Wozniak" | The next eleven years were what journalists called "the wilderness." He founded NeXT Computer — beautiful, expensive, a commercial failure.… |
 | `/personality-analysis/kate-middleton` (0, 0) | `src/blog/people/drafts/Keira-Knightley.md` (L224) | "Kate Middleton" | She opened a second front in 2018 with "The Weaker Sex," an essay about her daughter's 2015 birth, published in the collection <em>Feminist… |
+| `/personality-analysis/quenlin-blackwell` (0, 0) | `src/blog/people/drafts/sombr.md` (L283) | "Quenlin Blackwell" | Seven has its own evidence. "Touring is the biggest high you can get as an artist," he told Variety. "For me, it's more about how I can sur… |
 | `/personality-analysis/amanda-seyfried` (0, 0) | `src/blog/people/drafts/Sydney-Sweeney.md` (L383) | "Amanda Seyfried" | Her public response was characteristically contained. She tagged Amanda Seyfried on Instagram: "So happy everyone has been enjoying it." No… |
+| `/personality-analysis/drew-afualo` (0, 0) | `src/blog/people/drafts/Brittany-Broski.md` (L300) | "Drew Afualo" | Her friends Drew Afualo and [Caleb Hearon](/personality-analysis/caleb-hearon) share this orientation. The trio has become a defining featu… |
 | `/personality-analysis/britney-spears` (2, 63) | `src/blog/people/drafts/Eminem.md` (L170) | "Britney Spears" | "My Name Is" wasn't just shocking. It was a darkly comic tour de force. "The Real Slim Shady" skewered Britney Spears, Christina Aguilera, … |
 | `/personality-analysis/austin-butler` (2, 50) | `src/blog/people/drafts/Callum-Turner.md` (L231) | "Austin Butler" | Austin Butler told TV Insider in 2024 that the friendship between the two airmen drew him to the project. |
 | `/personality-analysis/rick-rubin` (2, 4) | `src/blog/people/drafts/Robert-Greene.md` (L251) | "Rick Rubin" | In his December 2023 conversation with Rick Rubin, Greene acknowledged the book’s appeal to people who wanted to manipulate others. He also… |

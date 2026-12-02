@@ -184,6 +184,8 @@ She has told the same story in a Two's language, too. In Anthropic's [December 2
 
 A good deal of what looks like Type 1 is also a president's job description, since building review systems and hiring rubrics is what operators do. In her own interviews she shows almost no anger at anyone; the angry scenes in her story come from other people's accounts. Two rivals stay live: [Type 2](/enneagram-corner/enneagram-type-2), the Helper, and [Type 6](/enneagram-corner/enneagram-type-6), the Loyalist, which is how 9takes reads her brother.
 
+If you know the Enneagram and are wondering about Type 2 or Type 6, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## The classic do-gooder
 
 She was born in 1987, four years after Dario, and the two grew up in San Francisco's Mission District, [Wired reported in March 2025](https://www.wired.com/story/anthropic-benevolent-artificial-intelligence/). Their father, Riccardo, a leather craftsman from near Elba, and their mother, Elena Engel, a Chicago-born project manager for libraries, had moved from Italy to San Francisco in the 1970s; Riccardo died when the children were young adults. She later earned a B.A. in English literature at UC Santa Cruz.
@@ -284,26 +286,6 @@ She was careful about Altman. Dario had just said it is "hard to know what someo
 
 9takes reads Dario as a Type 6. Whether their registers reflect different types or different jobs, one interview can't say.
 
-## Why not Type 2?
-
-Much of the Type 2 case is already on the page: a first career shaped partly by Dario's interests, the "supportive manager," the wish to "help people that have, you know, less than I do." On *Grit* she said, "I think in my heart the thing I most [am] is a people leader," and "I'm actually not an expert in any field I'm an expert in people." In 2022 she said that "for the majority of our lives, I think we've wanted to find something to work together on."
-
-Her career has tracked his across three eras: development work, partly for his interests; OpenAI, two years after he joined and after she had recommended him; and Anthropic, which she runs as his operating counterpart. A Two could read every stage as staying close to the person she most admires. Shared values explain the same path: the two began giving as students, and she left Stripe, by her account, for impact.
-
-The Two case weakens, though it doesn't break, when "people leader" is unpacked. What lights her up, she said on *Grit*, is figuring out "who are going to be the people to work on it, how do we get them organized." When she is "temporarily in charge of a particular function and there's no leader for it," her goal is "getting myself out of that job by finding the right person," because "there's always a person in the world who is a better focus leader than I am." She stays the hub nearly every executive reports to, so this isn't a rejection of being needed. It is a standard, the best person for the job, outranking her hold on a role.
-
-Both cases rest mostly on her own words, so the split is not description versus behavior. The Two material is how she describes her identity, her motives and her bond with Dario. The One material is the form her values take: compulsory, tracked feedback, reviews that include her, flattery as the flaw to train out, a sibling bond described as mutual accountability. Even there, the motive she gives is often care, as in her case for feedback.
-
-So the record does not yet separate One from Two. One leads narrowly because that form recurs across contexts and a co-founder credits her with keeping the bar high. A Two in her job who has learned that candor helps could produce the same record. Named colleagues describing what she does when someone cuts a corner would settle more than another interview.
-
-## Why not Type 6?
-
-[Type 6](/enneagram-corner/enneagram-type-6) is the subtler rival, and the record does not exclude it. "It's scary because we can lose it at any time. That's just on the business side," she told The Atlantic. Then the mission: "Are we accidentally making things worse? Like, we think we have all the safety stuff figured out, but do we?" Fear of loss and doubt about her own conclusions are both Six signatures, and her career has run alongside one trusted figure.
-
-The lean toward One rests on what her checks are for. Hers, in her telling, aim at error more than at threat: feedback on what each colleague "could be doing better," reviews that include her, and a "group accountability" of Dario, the other co-founders and staff who may disagree with them, even anonymously, so that "if we start to stray from the path we're at least going to know." That is a thin distinction, and Six stays live.
-
-**Type 9** fits her give with Dario and her habit of handing disputes back to the people in them ("I probably shouldn't even be the arbiter," she said of technical leads who disagreed). It fails on her insistence that colleagues give each other feedback rather than none, and on flat judgments such as her verdict on AI romantic companions, in an [Arianna Huffington interview posted in October 2026](https://www.youtube.com/watch?v=IEQJmtTqY2g): "I think that's a terrible use of AI and people should not do it." **Type 3** is less likely: she volunteers her limits ("I'm not the expert in anything," she told Stanford students in 2024) and, below, her mistakes.
-
 ## What the One reading leaves out
 
 She is easy on herself in public. Anthropic ran payroll, "which like we messed up multiple times," she told [Notion's *First Block*](https://www.notion.com/blog/first-block-with-daniela-amodei) in 2023. Her plan to give each weekday its own focus has "probably like 70% hit rate." Among the memoir titles she said resonated with her, one was her own, not Claude's: "I need an adult." Ones can be self-deprecating in public, and an inner critic isn't observable from outside. Still, there's no visible strain.
@@ -325,3 +307,31 @@ The leaving was harder than her "running towards something" line suggests. Befor
 > "You already know what the right answer is."
 
 She named it the best advice she has ever received.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 1 vs. Type 2 and Type 6 for Daniela Amodei</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 2?
+
+Much of the Type 2 case is already on the page: a first career shaped partly by Dario's interests, the "supportive manager," the wish to "help people that have, you know, less than I do." On *Grit* she said, "I think in my heart the thing I most [am] is a people leader," and "I'm actually not an expert in any field I'm an expert in people." In 2022 she said that "for the majority of our lives, I think we've wanted to find something to work together on."
+
+Her career has tracked his across three eras: development work, partly for his interests; OpenAI, two years after he joined and after she had recommended him; and Anthropic, which she runs as his operating counterpart. A Two could read every stage as staying close to the person she most admires. Shared values explain the same path: the two began giving as students, and she left Stripe, by her account, for impact.
+
+The Two case weakens, though it doesn't break, when "people leader" is unpacked. What lights her up, she said on *Grit*, is figuring out "who are going to be the people to work on it, how do we get them organized." When she is "temporarily in charge of a particular function and there's no leader for it," her goal is "getting myself out of that job by finding the right person," because "there's always a person in the world who is a better focus leader than I am." She stays the hub nearly every executive reports to, so this isn't a rejection of being needed. It is a standard, the best person for the job, outranking her hold on a role.
+
+Both cases rest mostly on her own words, so the split is not description versus behavior. The Two material is how she describes her identity, her motives and her bond with Dario. The One material is the form her values take: compulsory, tracked feedback, reviews that include her, flattery as the flaw to train out, a sibling bond described as mutual accountability. Even there, the motive she gives is often care, as in her case for feedback.
+
+So the record does not yet separate One from Two. One leads narrowly because that form recurs across contexts and a co-founder credits her with keeping the bar high. A Two in her job who has learned that candor helps could produce the same record. Named colleagues describing what she does when someone cuts a corner would settle more than another interview.
+
+### Why not Type 6?
+
+[Type 6](/enneagram-corner/enneagram-type-6) is the subtler rival, and the record does not exclude it. "It's scary because we can lose it at any time. That's just on the business side," she told The Atlantic. Then the mission: "Are we accidentally making things worse? Like, we think we have all the safety stuff figured out, but do we?" Fear of loss and doubt about her own conclusions are both Six signatures, and her career has run alongside one trusted figure.
+
+The lean toward One rests on what her checks are for. Hers, in her telling, aim at error more than at threat: feedback on what each colleague "could be doing better," reviews that include her, and a "group accountability" of Dario, the other co-founders and staff who may disagree with them, even anonymously, so that "if we start to stray from the path we're at least going to know." That is a thin distinction, and Six stays live.
+
+**Type 9** fits her give with Dario and her habit of handing disputes back to the people in them ("I probably shouldn't even be the arbiter," she said of technical leads who disagreed). It fails on her insistence that colleagues give each other feedback rather than none, and on flat judgments such as her verdict on AI romantic companions, in an [Arianna Huffington interview posted in October 2026](https://www.youtube.com/watch?v=IEQJmtTqY2g): "I think that's a terrible use of AI and people should not do it." **Type 3** is less likely: she volunteers her limits ("I'm not the expert in anything," she told Stanford students in 2024) and, below, her mistakes.
+
+</div>
+</details>

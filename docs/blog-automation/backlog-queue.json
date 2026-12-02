@@ -111,6 +111,19 @@
 			"strategicValue": "grammy-bna-2027-cluster"
 		},
 		{
+			"name": "cat-wu",
+			"displayName": "Cat Wu",
+			"type": null,
+			"priority": 76,
+			"priorityReason": "Entity gap (11-30 scout, 70/100). Left Anthropic's Claude Code to head OpenAI Core Products (Nov 5). No Wikipedia, 15 bio suggestions; five long first-person podcasts. Bare name collides with other Cat Wus: disambiguate in the title. Seed brief: docs/content-analysis/research/cat-wu.md.",
+			"estimatedTraffic": "low",
+			"searchVolume": "low",
+			"personaTitle": null,
+			"addedToQueue": "2026-12-01",
+			"retryCount": 0,
+			"strategicValue": "ai-founders-cluster"
+		},
+		{
 			"name": "ben-wang",
 			"displayName": "Ben Wang",
 			"type": null,
@@ -122,6 +135,19 @@
 			"addedToQueue": "2026-11-29",
 			"retryCount": 0,
 			"strategicValue": "hunger-games-cluster"
+		},
+		{
+			"name": "ben-meer",
+			"displayName": "Ben Meer",
+			"type": null,
+			"priority": 72,
+			"priorityReason": "Entity gap (11-30 scout, 66/100). How to Be Good at Life (Oct 6) on the NYT business list in November; System Sunday newsletter. No Wikipedia; SERP is publisher author pages. Business-creator lane (same as Leila Hormozi). Inventory book-tour interviews first. Seed brief: docs/content-analysis/research/ben-meer.md.",
+			"estimatedTraffic": "low",
+			"searchVolume": "low",
+			"personaTitle": null,
+			"addedToQueue": "2026-12-01",
+			"retryCount": 0,
+			"strategicValue": "business-creator-cluster"
 		}
 	],
 	"completed": [
@@ -2396,6 +2422,21 @@
 	],
 	"inProgress": null,
 	"skipped": [
+		{
+			"name": "ian-buck",
+			"displayName": "Ian Buck",
+			"type": null,
+			"priority": 88,
+			"priorityReason": "Entity gap (11-30 scout, 72/100). CUDA's creator; reported frontrunner for NVIDIA CEO since Huang resigned Nov 12. No personal Wikipedia, 18 bio autocomplete suggestions, one real profile (Business Insider). Time-boxed: the gap closes when NVIDIA names a CEO either way, so he jumps the queue. Seed brief: docs/content-analysis/research/ian-buck.md.",
+			"estimatedTraffic": "medium",
+			"searchVolume": "medium",
+			"personaTitle": null,
+			"addedToQueue": "2026-12-01",
+			"retryCount": 0,
+			"strategicValue": "ai-founders-cluster",
+			"skippedAt": "2026-12-01T17:34:33Z",
+			"skipReason": "catalyst gone: NVIDIA reinstated Jensen Huang as CEO 2026-11-23 (missed by the 11-30 scout); rescored 41/100 PASS"
+		},
 		{
 			"name": "dakota-johnson",
 			"displayName": "Dakota Johnson",

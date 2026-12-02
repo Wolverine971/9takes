@@ -122,7 +122,7 @@ The trade has a condition. The character works when Bobbi holds the edit. Onstag
 <ul>
 <li>Her core emotion is shame. She spent years hiding that she grew up poor, went to community college, and felt like an outcast in every room.</li>
 <li>The deadpan character is that shame turned inside out. She stopped hiding the awkwardness and made it the act.</li>
-<li>The mood runs deep and started early: depression from childhood, a suicide attempt at 14, and postpartum depression after both daughters.</li>
+<li>The mood runs deep and started early: depression as a teenager, a suicide attempt at 14, and postpartum depression after both daughters.</li>
 <li>Her complaint about <em>Mormon Wives: Orange County</em> was a Four's complaint: the footage that explained her got cut.</li>
 <li>The Three wing shows in the hustle: a $300 bounty for guests, a cold DM to Drake, and a reality show she joined, in her words, for "more exposure to make more money."</li>
 <li>What complicates the read: her social anxiety and worst-case thinking could point to Type 6.</li>
@@ -136,7 +136,7 @@ The trade has a condition. The character works when Bobbi holds the edit. Onstag
 
 Bobbi Althoff is an [Enneagram Type 4](/enneagram-corner/enneagram-type-4), with a Three wing (4w3). Fours sit in the heart triad, where the core emotion is shame, and they answer it by building an identity out of whatever makes them feel defective. Her deadpan character is made from the traits she says she used to hide.
 
-The evidence is in her vocabulary. Across interviews she reaches for the same handful of words: ashamed, embarrassed, humiliated, outcast. On the _Soul Boom_ podcast in 2024 she said that for most of her life "I tried to hide everything," from growing up poor to going to community college.
+The evidence is in her vocabulary. Across interviews she reaches for the same handful of words: ashamed, embarrassed, outcast, out of place. On the _Soul Boom_ podcast in 2024 she said that for most of her life "I tried to hide everything," from growing up poor to going to community college.
 
 A Type 3 feels the same shame and keeps hiding. Bobbi stopped hiding and put the flaw on camera. "It's taking the things that I was once so ashamed of and embracing them," she told Rainn Wilson in that 2024 podcast interview.
 
@@ -150,7 +150,7 @@ The Three wing is the part that wants the act to win. She paid a bounty for her 
 
 Bobbi Heck was born on July 31, 1997, in Moreno Valley, California, and grew up in nearby Perris, the second youngest of six. Her father was a handyman. When strangers later decided she must have industry connections, she told Cosmopolitan in 2023, "I could not be further from someone with connections and with money."
 
-Her parents divorced when she was in fifth grade and then kept living together. "They just lived on opposite sides of the same house," she told Wilson, until she was 14. She described daily fights, a father with a temper who "would just say the meanest things you could imagine saying to your kids," and "a lot of mental abuse happening in that house."
+Her parents divorced when she was in fifth grade and then kept living together. "They just lived on opposite sides of the same house," she told Wilson, until she was 14. She described parents who "would fight horribly," a father with a temper who "would just say the meanest things you could imagine saying to your kids," and "a lot of mental abuse happening in that house."
 
 She tells a second story about the same father, and it explains more.
 
@@ -196,7 +196,7 @@ In April 2023 she turned the character into _The Really Good Podcast_. She had n
 
 That speed is why "industry plant" has followed her ever since. A celebrity PR expert told Insider in November 2023 that a well-connected booker was a likelier explanation than hustle. No booker has surfaced in the three years since, and her account hasn't changed. She says she admitted the bounty from the beginning. "I owned that," she told Wilson.
 
-Vox's Alex Abad-Santos described the result as "unfazed, dry, bored in an ironic way." Viewers compared her to Zach Galifianakis and to [Amelia Dimoldenberg](/personality-analysis/amelia-dimoldenberg). Bobbi told Variety in 2024 that she hadn't watched either before starting. Her models were _The Office_ and _Modern Family_.
+Vox's Alex Abad-Santos described the result as "unfazed, dry, bored in an ironic way." Viewers compared her to Zach Galifianakis and to [Amelia Dimoldenberg](/personality-analysis/amelia-dimoldenberg). Bobbi told Variety in 2024 that she hadn't watched _Between Two Ferns_ or _Chicken Shop Date_ before starting. Her models were _The Office_ and _Modern Family_.
 
 ## The Drake interview that changed everything
 
@@ -224,7 +224,7 @@ Her marriage was ending in the same weeks. When Cory filed for divorce in Februa
 
 On September 2, 2025, Bobbi launched a new show, _Not This Again_, with Drake as the first guest. She asked him why he had hated her.
 
-When Drake returned to the show, he traced their disagreement to the night Althoff attended his Los Angeles concert.
+He said he never had, and traced their disagreement to the night Althoff attended his Los Angeles concert.
 
 > "You made me feel like our interview was the reason your life was bad. So I just said I'm gonna get rid of the interview and you won't ever have to see it again a day in your life."
 
@@ -254,7 +254,7 @@ So the character is braver than the woman who plays her, and that is the design.
 
 The first limit is the stage. In 2024 she and Funny Marco took a joint live show on the road, and in July he cancelled the remaining dates. "I feel like Bobbi was stiff a little bit," he said on YouTube, adding that he "wanted more out of Bobbi."
 
-Her account, posted to Instagram the same day, was that she had told him about her social anxiety and heard from her team a couple of weeks later that the tour was off.
+Her account, in an Instagram story, was that she had told him about her social anxiety and heard from her team a couple of weeks later that the tour was off.
 
 Both can be true. A character built on withholding is hard to project to the back row of a theater, and there is no edit to hide behind.
 
@@ -272,9 +272,9 @@ Her own history explains the pattern without excusing it. This is a woman who sa
 
 ### Why not Type 6 or Type 3?
 
-Type 6 is the strongest rival. She has social anxiety, scans faces for reactions, and admits to worst-case spirals about her daughters being at their father's house during a disaster. Poking at powerful celebrities could pass for a counterphobic Six testing authority. What tips it back is the emotion underneath. A Six's stories are about danger and trust. Hers are about being embarrassing.
+Type 6 is the strongest rival. She has social anxiety, scans faces for reactions, and admits to worst-case spirals about leaving her daughters motherless, to the point of avoiding malls for fear of a shooting. Poking at powerful celebrities could pass for a counterphobic Six testing authority. What tips it back is the emotion underneath. A Six's stories are about danger and trust. Hers are about being embarrassing.
 
-Type 3 has a case in the hustle, and it's the reason her wing is Three. But a Three hides the flaw to win. Bobbi built the act out of the flaw. And when _Mormon Wives_ aired, her complaint wasn't screen time. It was that the explanation of who she is got cut.
+Type 3 has a case in the hustle, and it's the reason her wing is Three. But a Three hides the flaw to win. Bobbi built the act out of the flaw. And when _Mormon Wives_ aired, what she grieved was the cut explanation of who she is.
 
 ### Bobbi Althoff's wing: 4w3
 

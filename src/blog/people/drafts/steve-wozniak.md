@@ -83,8 +83,8 @@ faqs:
     answer: >-
       Steve Wozniak's personality type is Enneagram Type 9, the Peacemaker.
       Nines keep their inner peace by refusing the fight: they defer, play their
-      anger down and step around confrontation. Wozniak turned down running
-      Apple, shrank his grievances against Steve Jobs and took leave in 1981
+      anger down and step around confrontation. Wozniak wouldn't start Apple as
+      a manager, shrank his grievances against Steve Jobs and took leave in 1981
       rather than ask for it. His own rule: "Don't ever argue with anybody."
       Inside his own designs, he would not budge.
     anchor: what-is-steve-wozniaks-personality-type
@@ -141,24 +141,25 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/steve-wozniak.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-24_07-00-05-287_steve-wozniak
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_22-08-12-626_steve-wozniak
 content_quality:
-  evidence: 8.2
+  evidence: 8.3
   enneagram: 8
   originality: 8.5
   writing: 8
-  durability: 8.5
-  hook: 8.5
+  durability: 8.6
+  hook: 8.6
   discoverability: 8
-  overall: 8.2
+  overall: 8.3
   letter: B
   rubric_version: 3
-  graded_at: '2026-11-24'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: 1fcaa94de8e6db9b280480d51dc543edd97371e38379ace4ac69f3c47e83fcc6
+  content_sha256: 5e85f2bd8bd6873e64a0012dc61c02b1a62f9cb86432ff9a8dd6e957915b23b8
 ---
 
 Mike Markkula, a 33-year-old early retiree from Intel, was ready to bankroll Apple on one condition. Apple was still a small partnership selling Steve Wozniak's Apple I, and Wozniak had designed the Apple II on his own time. Before the company incorporated in January 1977, Markkula wanted him to quit Hewlett-Packard and work for it full time ([Fast Company](https://fastcompanyme.com/technology/how-apple-became-apple-the-definitive-history-of-the-companys-earliest-days/)).
@@ -179,7 +180,7 @@ Stephan Gary Wozniak was born on August 11, 1950, in San Jose, California. He de
 
 ## What is Steve Wozniak's personality type?
 
-Steve Wozniak's personality type is Enneagram Type 9, the Peacemaker. Nines keep their inner peace by refusing the fight: they defer, play their anger down and step around confrontation. Wozniak turned down running Apple, shrank his grievances against Steve Jobs and took leave in 1981 rather than ask for it. Inside his own designs, he would not budge.
+Steve Wozniak's personality type is Enneagram Type 9, the Peacemaker. Nines keep their inner peace by refusing the fight: they defer, play their anger down and step around confrontation. Wozniak wouldn't start Apple as a manager, shrank his grievances against Steve Jobs and took leave in 1981 rather than ask for it. Inside his own designs, he would not budge.
 
 [Type 9](/enneagram-corner/enneagram-type-9) sits in the instinctual, or gut, triad: the three types organized around anger. An [Eight](/enneagram-corner/enneagram-type-8) lets the anger out. A [One](/enneagram-corner/enneagram-type-1) turns it into rules and correction. A Nine goes to sleep on it. The anger is there, but it gets shrunk, explained away or walked around until there is nothing left to fight about.
 
@@ -195,6 +196,8 @@ The mechanism, in plain steps:
 2. He names a grievance, then shrinks it until there is nothing to fight about.
 3. He guards one territory where nobody can push him: the design itself.
 4. When he disagrees with where things are going, he keeps quiet and steps back instead of contesting it.
+
+If you know the Enneagram and are wondering about Type 7, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## "I wasn't going to tell other people how to do things"
 
@@ -290,7 +293,7 @@ Wozniak says he settled on a philosophy of life around age 20. On Science Friday
 
 He turned it into a "happiness equation," as [Fortune](https://fortune.com/2017/06/01/why-apple-co-founder-steve-wozniak-is-the-original-geek/) reported from a 2017 talk: H = S – F, happiness equals smiles minus frowns. In August 2025 he wrote on Slashdot ([via Simon Willison](https://simonwillison.net/2025/Aug/15/steve-wozniak/)): "Life to me was never about accomplishment, but about Happiness, which is Smiles minus Frowns. I developed these philosophies when I was 18-20 years old and I never sold out."
 
-Half of that equation is subtraction. He told Kawasaki which half he was better at: getting "rid of frowns was where I was even more successful. Don't ever argue with anybody." He traced the rule to becoming "very non-competitive" as a pacifist, and to a lesson from his father: "Somebody dents your car, don't go looking to blame somebody and jumping out and screaming and getting upset." His summary: "Only take the progressive steps, the constructive steps, not the disruptive ones."
+Half of that equation is subtraction. In a 2020 interview, he told Kawasaki which half he was better at: getting "rid of frowns was where I was even more successful. Don't ever argue with anybody." He traced the rule to becoming "very non-competitive" as a pacifist, and to a lesson from his father: "Somebody dents your car, don't go looking to blame somebody and jumping out and screaming and getting upset." His summary: "Only take the progressive steps, the constructive steps, not the disruptive ones."
 
 That is a self-report, not proof of motive. But it says plainly what the frowns term is for.
 
@@ -301,34 +304,6 @@ Some went to colleagues. When Apple went public in 1980, five early staffers, in
 That was a real override of Apple's chairman, with a fortune at stake, and it counts against any reading of him as simply compliant. Its shape is familiar, though. As with the slots, he did not try to win Markkula over. He acted, and nobody stopped him.
 
 After leaving Apple's full-time staff, he went back to a plan he had made as a child. "I had wanted to teach my whole life," he told Wharton. He taught computer classes to fifth through ninth graders, for eight years by his count.
-
-## Why not Type 7?
-
-The strongest alternative is [Type 7](/enneagram-corner/enneagram-type-7). Sevens belong to the head triad, where the core emotion is fear. They handle it by staying in motion: they chase the next good thing, keep their options open and reframe pain so they never get stuck in it. The prankster record is long, and the witnesses are independent.
-
-Bill Fernandez, Apple's first employee, told Fast Company that "Woz has always been a prankster." He told [Y Combinator](https://www.ycombinator.com/blog/employee-1-apple) in 2016 about "Ramar the Mystic," a Berkeley phone prank that ended in a water balloon.
-
-Add Dial-a-Joke, the Bay Area joke line he ran. Add the US Festivals. Jobs told him, "That music concert is not your thing. You're a computer designer." Wozniak disagreed: "I thought fun and entertainment's all part of life." Add _Dancing with the Stars_ in 2009, and, in 2025, "I am the happiest person ever."
-
-After 1985 he founded CL 9 to build a universal remote, then Wheels of Zeus in 2001 (NPR introduced him in 2006 as its "founder and CEO"), Acquicor in 2006, Woz U in 2017, Efforce in 2020 and Privateer Space in 2021. By his memoir's account, as Wikipedia summarizes it, he left Apple in 1985 mainly to recapture the fun of building new technology. That is a Seven's reason.
-
-The play is real, and it belongs to Wozniak, not to a mask. So is the appetite for new ventures, the part the Nine reading explains least. The Nine case rests on what he does when what he wants meets resistance.
-
-A Seven in that spot pushes past the limit and argues for it if cornered. Wozniak steps around the argument.
-
-At the ultimatum, he moved once Baum took away the part he feared, running people. He took leave in 1981 rather than ask for it. He did the concert and the stock gifts over objections from Jobs and Markkula, by his account without trying to win anyone over. Even the slots, "the only time we had a real argument," ended in one sentence, not a campaign. He declined to give Isaacson his version because Jobs might not want it. And his public accusation during _Dancing with the Stars_, that the show had lied about the vote count to keep him on, ended with a retraction and an apology.
-
-The reframing works differently too. A Seven reframes pain to keep moving toward the next good thing. Wozniak shrinks the grievance to keep the relationship exactly as it was.
-
-One thing the Nine reading does not tidy up. Talking to Wharton in 2008 about how humor norms had changed since his youth, he said he had told Polish jokes on Dial-a-Joke. Wozniak is of Polish descent and took Polish citizenship in 2017, but the defense he gave was general:
-
-> "I have always felt the laughter and humor you generate in people almost always outweigh the negative of a person who feels offended — whether rightly so or not."
-
-That is not someone avoiding friction at any cost. For him, a joke seems to sit outside the rule against imposing on people. The type does not excuse that view, and it counts against the Nine case.
-
-A [Six](/enneagram-corner/enneagram-type-6) reading has evidence too. He called HP "my job for life," a company that "treated us like we were a community and family." He needed HP to turn his computer down before he felt free to build it elsewhere, and he stayed on Apple's payroll so he would "never depart."
-
-Baum's call was, in part, reassurance from a trusted friend. But a Six under pressure tends to hold tighter to the job and the people that keep them safe. Wozniak walked away from Apple's security twice and gave most of his fortune away. His cure for worry is not preparation or backing. It is, in his words, "largely not worrying."
 
 ## Woz U and the name on the door
 
@@ -347,3 +322,39 @@ For decades, Wozniak kept one thread connecting him to Apple. "I stay like with 
 That arrangement gave him the belonging with no one to push around, and nobody could push him out of the work he loved. Looking back on how Apple began, he told Fast Company in 2026:
 
 > "I never, ever once tried to start a business or an industry. I just wanted other engineers to look at my designs and say, 'Whoa, he thinks differently. He has a clever mind.'"
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 9 vs. Type 7 for Steve Wozniak</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 7?
+
+The strongest alternative is [Type 7](/enneagram-corner/enneagram-type-7). Sevens belong to the head triad, where the core emotion is fear. They handle it by staying in motion: they chase the next good thing, keep their options open and reframe pain so they never get stuck in it. The prankster record is long, and the witnesses are independent.
+
+Bill Fernandez, Apple's first employee, told Fast Company that "Woz has always been a prankster." He told [Y Combinator](https://www.ycombinator.com/blog/employee-1-apple) in 2016 about "Ramar the Mystic," a Berkeley phone prank that ended in a water balloon.
+
+Add Dial-a-Joke, the Bay Area joke line he ran. Add the US Festivals. Jobs told him, "That music concert is not your thing. You're a computer designer." Wozniak disagreed: "I thought fun and entertainment's all part of life." Add _Dancing with the Stars_ in 2009, and, in 2025, "I am the happiest person ever."
+
+After 1985 he founded CL 9 to build a universal remote, then Wheels of Zeus in 2001 (NPR introduced him in 2006 as its "founder and CEO"), Acquicor in 2006, Woz U in 2017, Efforce in 2020 and Privateer Space in 2021. By his memoir's account, as Wikipedia summarizes it, he left Apple in 1985 mainly to recapture the fun of building new technology. That is a Seven's reason.
+
+The play is real, and it belongs to Wozniak, not to a mask. So is the appetite for new ventures, the part the Nine reading explains least. The Nine case rests on what he does when what he wants meets resistance.
+
+A Seven in that spot pushes past the limit and argues for it if cornered. Wozniak steps around the argument.
+
+At the ultimatum, he moved once Baum took away the part he feared, running people. He took leave in 1981 rather than ask for it. He did the concert and the stock gifts over objections from Jobs and Markkula, by his account without trying to win anyone over. Even the slots, "the only time we had a real argument," ended in one sentence, not a campaign. He declined to give Isaacson his version because Jobs might not want it. And in 2009, when he suggested online that the _Dancing with the Stars_ judges had lied about the vote count to keep him on, he retracted it and apologized once the vote counting was explained to him.
+
+The reframing works differently too. A Seven reframes pain to keep moving toward the next good thing. Wozniak shrinks the grievance to keep the relationship exactly as it was.
+
+One thing the Nine reading does not tidy up. Talking to Wharton in 2008 about how humor norms had changed since his youth, he said he had told Polish jokes on Dial-a-Joke. Wozniak is of Polish descent and took Polish citizenship in 2017, but the defense he gave was general:
+
+> "I have always felt the laughter and humor you generate in people almost always outweigh the negative of a person who feels offended — whether rightly so or not."
+
+That is not someone avoiding friction at any cost. For him, a joke seems to sit outside the rule against imposing on people. The type does not excuse that view, and it counts against the Nine case.
+
+A [Six](/enneagram-corner/enneagram-type-6) reading has evidence too. He called HP "my job for life," a company that "treated us like we were a community and family." He needed HP to turn his computer down before he felt free to build it elsewhere, and he stayed on Apple's payroll so he would "never depart."
+
+Baum's call was, in part, reassurance from a trusted friend. But a Six under pressure tends to hold tighter to the job and the people that keep them safe. Wozniak walked away from Apple's security twice and gave most of his fortune away. His cure for worry is not preparation or backing. It is, in his words, "largely not worrying."
+
+</div>
+</details>

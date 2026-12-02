@@ -1,10 +1,10 @@
 ---
 title: 'Josh Hartnett: Enneagram Type 6 Personality Analysis'
-meta_title: 'Josh Hartnett''s Enneagram Type: Why 6 Edges Out 9'
+meta_title: 'Josh Hartnett''s Enneagram Type: Why He''s a 6, Not a 9'
 persona_title: The Heartthrob Who Braced for the Cut
 description: >-
   Josh Hartnett pitched Superman as a hero afraid of his own power, then turned
-  the part down. Why his record points to Enneagram Type 6, with Type 9 close.
+  the part down. Why his record points to Enneagram Type 6 over Type 9.
 author: DJ Wayne
 date: '2026-10-22'
 loc: 'https://9takes.com/personality-analysis/josh-hartnett'
@@ -91,12 +91,12 @@ citations:
 faqs:
   - question: What is Josh Hartnett's Enneagram type?
     answer: >-
-      Josh Hartnett is most likely an Enneagram Type 6, the Loyalist, read at
-      medium confidence from interviews he gave between 2002 and 2026. Sixes
-      belong to the head triad, the types organized around fear. Hartnett
-      describes fame as exposure he had to protect himself from, framed his
-      choice to take Pearl Harbor as a test of his own fear, and in his forties
-      chooses work by whom he trusts. Type 9 is the closest alternative.
+      Josh Hartnett's personality type is Enneagram Type 6, the Loyalist, read
+      from interviews he gave between 2002 and 2026. Sixes belong to the head
+      triad, the types organized around fear. Hartnett describes fame as
+      exposure he had to protect himself from, framed his choice to take Pearl
+      Harbor as a test of his own fear, and in his forties chooses work by whom
+      he trusts. Type 9 is the closest alternative.
     anchor: what-is-josh-hartnetts-personality-type
   - question: Why did Josh Hartnett leave Hollywood?
     answer: >-
@@ -146,25 +146,25 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/josh-hartnett.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-10-22_06-00-05-196_josh-hartnett
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_20-46-54-123_josh-hartnett
 content_quality:
-  evidence: 8.7
-  enneagram: 8
-  originality: 8.7
-  writing: 8.2
-  durability: 8.8
-  hook: 9
-  discoverability: 8.5
-  overall: 8.5
-  letter: B+
+  evidence: 8.6
+  enneagram: 7.8
+  originality: 8.5
+  writing: 7.6
+  durability: 8.6
+  hook: 8.8
+  discoverability: 8.4
+  overall: 8.2
+  letter: B
   rubric_version: 3
-  graded_at: '2026-10-22'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: 670cb667c327a3d88767742b874b9c415325b3f935afdebae13ae97749cc16a5
-path: src/blog/people/drafts/josh-hartnett.md
+  content_sha256: 9050d13fd1fce96299ba05cb1bf56ae7a7669bb4d17b3c46ee9e915eef6b8480
 ---
 
 In the early 2000s, Josh Hartnett was asked to play Superman, and he had an idea for the part. He described it to [the Guardian's Ryan Gilbey](https://www.theguardian.com/film/2020/oct/23/josh-hartnett-target-number-one-pearl-harbor-the-virgin-suicides) in October 2020:
@@ -183,9 +183,11 @@ What was he protecting each time he said no?
 
 ## What is Josh Hartnett's personality type?
 
-Josh Hartnett is most likely an Enneagram [Type 6](/enneagram-corner/enneagram-type-6), the Loyalist, held at medium confidence. Sixes belong to the head triad, the types built around fear, and they look for people they can rely on. Hartnett braced for attack before fame peaked and later chose work by whom he trusts. Type 9 runs close.
+Josh Hartnett's personality type is Enneagram [Type 6](/enneagram-corner/enneagram-type-6), the Loyalist. Sixes belong to the head triad, the types built around fear, and they look for people they can rely on. Hartnett braced for attack before fame peaked and later chose work by whom he trusts.
 
 The strongest rival is [Type 9](/enneagram-corner/enneagram-type-9), the Peacemaker. A man who leaves fame for an English village looks like a Nine, and 9takes reads other actors with walk-away stories, such as [Keanu Reeves](/personality-analysis/keanu-reeves), as Nines.
+
+If you know the Enneagram and are wondering about Type 9, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## "Then it defined me"
 
@@ -193,7 +195,7 @@ Hartnett's parents split when he was small, and he grew up mainly with his fathe
 
 His first films, _Halloween H20_ and _The Faculty_ (both 1998), were made for Dimension, the Weinstein brothers' horror label. The contract bound him to "like, five more or something," he told Gilbey, and once he was popular Dimension used it to become co-producer of films he was already making, such as _O_.
 
-Then came the offer of a lead in Michael Bay's _Pearl Harbor_ (2001), playing the best friend of [Ben Affleck](/personality-analysis/ben-affleck)'s character. Its producers, [the Observer's Rachel Cooke reported](https://www.theguardian.com/film/2002/apr/21/features.magazine) in April 2002, kept telling him the film would "change his life." He told her: "Yeah, I nearly turned it down." Then: "It was a role a lot of people wanted but... I didn't want to be famous." Cooke added, "Still, someone obviously persuaded him to think again." His only explanation then: "Well, we're all on a journey."
+Then came the offer of a lead in Michael Bay's _Pearl Harbor_ (2001), playing the best friend of [Ben Affleck](/personality-analysis/ben-affleck)'s character. Its producers, [the Observer's Rachel Cooke reported](https://www.theguardian.com/film/2002/apr/21/features.magazine) in April 2002, kept telling him the film would "change his life." He told her: "Yeah, I nearly turned it down." Then: "It was a role a lot of people wanted but... I didn't want to be famous." Cooke added, "Still, someone obviously persuaded him to think again." His only explanation then was "Well, we're all on a journey."
 
 Later secondhand accounts name the persuader as his father. [AnOther magazine wrote in 2019](https://www.anothermag.com/design-living/12562/what-happened-to-josh-hartnett-actor-pearl-harbour) that he consulted him, and [El País said in 2021](https://english.elpais.com/usa/2021-05-26/why-josh-hartnett-left-hollywood-and-why-hes-back-i-decided-to-have-a-life.html) that his father convinced him, though neither cites a primary source.
 
@@ -217,7 +219,7 @@ Cooke's profile, published in April 2002, has him walking in "so gauche and anxi
 
 "After Pearl Harbor came out and Black Hawk Down was coming out, it felt oddly stifling," he told [Tom Power on CBC's Q](https://www.cbc.ca/arts/q/josh-hartnett-on-escaping-the-heartthrob-label-to-explore-more-interesting-roles-1.7282192) in 2024. He was on magazine covers and chased by paparazzi, he told [NPR's Juana Summers](https://www.npr.org/2026/10/02/nx-s1-5788798/josh-hartnett-reflects-on-verity-and-living-a-much-less-hollywood-existence) in October 2026, "and I didn't want to feel like I wasn't in any control of my own life."
 
-"I never really lived in L.A.," he told [Julia Stiles](https://www.interviewmagazine.com/film/josh-hartnett-tells-julia-stiles-how-he-escaped-the-hollywood-trap) in 2024, so he went home to Minnesota. In 2004 he told [Newcastle's Evening Chronicle](https://www.chroniclelive.co.uk/whats-on/film-tv/hell-stay-out-of-limelight-1630334) he had taken "15 months out of the business" (later accounts say 18). "I was like a lot of people in their 20s, wondering, 'Who am I? What do I want to be when I grow up?'"
+"I never really lived in L.A.," he told [Julia Stiles](https://www.interviewmagazine.com/film/josh-hartnett-tells-julia-stiles-how-he-escaped-the-hollywood-trap) in 2024, so he went home to Minnesota. In 2004 [Newcastle's Evening Chronicle](https://www.chroniclelive.co.uk/whats-on/film-tv/hell-stay-out-of-limelight-1630334) quoted him saying he had taken "15 months out of the business" (later accounts say 18). "I was like a lot of people in their 20s, wondering, 'Who am I? What do I want to be when I grow up?'"
 
 Twenty years on, his explanations gather around one idea: others were defining him before he could define himself. He told NPR:
 
@@ -227,7 +229,7 @@ To [Hollywood Authentic](https://hollywoodauthentic.com/josh-hartnett) in 2024 h
 
 A 2014 interview with Details, [as later quoted by PopCulture.com](https://popculture.com/celebrity/news/josh-hartnett-says-he-walked-away-from-hollywood-for-mental-health-reasons-in-rare-interview/), put the peak years more bleakly: "I was alone. I didn't trust anyone." The Details original could not be checked for this analysis, so treat the wording as reported.
 
-Wanting to define yourself is not peculiar to Sixes; Fours, Sevens and Nines guard it too. What is more Six-like is how he pictures fame: as exposure to attack. In 2021 he told [MR PORTER](https://www.mrporter.com/en-gb/journal/fashion/actor-josh-hartnett-interview-1597802) that the stars at the top "are terrified that someone's coming up behind them," so "you're going to spend your whole life looking over your shoulder. I never wanted that." His remedy was particular people, not solitude. "I wanted to be myself amongst people that I knew," he told Stiles. To MR PORTER: "Those people make me who I am."
+Wanting to define yourself is not peculiar to Sixes; Fours, Sevens and Nines guard it too. What is more Six-like is how he pictures fame: as exposure to attack. In 2021 he told [MR PORTER](https://www.mrporter.com/en-gb/journal/fashion/actor-josh-hartnett-interview-1597802) that "the guys who are on top are terrified that someone's coming up behind them. If that's your real ambition, to be on top all the time, you're going to spend your whole life looking over your shoulder. I never wanted that." His remedy was particular people, not solitude. "I wanted to be myself amongst people that I knew," he told Stiles. "Those people make me who I am," he told MR PORTER.
 
 ## Saying no to the capes
 
@@ -251,7 +253,7 @@ Of his Superman and Batman explanations, only the secondhand 2015 one names fear
 
 At 23, he told Cooke that his choices were "completely down to me." His advisers gave suggestions, he said, "but I'm one of those people who when someone says 'turn right,' go left. I don't know whether they've figured that out yet..." Resistance the advisers may not even have noticed is as much a Nine's quiet stubbornness as a Six's open challenge. He told her he had "a pretty good bullshit meter."
 
-Before playing the journalist Victor Malarek in _Target Number One_ (2020), he did what Gilbey called his homework and met the real man. Why? "I wanted to see if he was full of shit." Malarek's critics had accused him of putting himself at the center of his own stories. Hartnett's verdict: "Ultimately, Victor is a humble man."
+Before playing the journalist Victor Malarek in _Target Number One_ (2020), he did what Gilbey called his homework and met the real man. Why? "I wanted to see if he was full of shit." Malarek's critics had accused him of putting himself at the center of his own stories. "Ultimately, Victor is a humble man," Hartnett concluded.
 
 Gilbey also asked about Harvey Weinstein, whose label had made those first films. A few days after their Zoom interview, Hartnett phoned him back because he didn't feel he had made his feelings about Harvey Weinstein clear. "I wasn't surprised he was a creep," he said. "But I guess I was surprised at the extent of his creepiness." Having been part of the Weinstein brothers' "stable of talent," as Gilbey put it, Hartnett also had a reputational reason to be clear.
 
@@ -269,17 +271,34 @@ He lives in the Hampshire countryside with his wife, the English actor Tamsin Eg
 
 Asked on [CBC's Q](https://www.cbc.ca/listen/cbc-podcasts/q-with-tom-power) in 2026 for the best note a director ever gave him, he described Oliver Stone's _White Lies_, unreleased as of October 2026. When Stone asked him, he told The Film Stage, "I had to do it"; he plays a character based on Stone ("it's not officially Oliver"). In one scene Stone complimented everyone except him. "I knew that he was messing with me," Hartnett said, but he wanted badly to please him and pushed further and further. Stone got what he needed, he said, "by playing off my own insecurity and not giving me anything."
 
-## Why not Type 9?
+## What the type doesn't explain
+
+Some of Hartnett's caution has plain causes. Asked in 2024 whether his step back traced to one moment, he told McGurk it wasn't so simple, then said that "People's attention to me at the time was borderline unhealthy." Then: "Well, look, I don't want to give this a lot of weight." He described people stalking him and, when he was 27, "a guy showed up at one of my premieres with a gun, claiming to be my father." That was around 2005, after the first break, but it shows what the attention could become. Back then, he told Stiles, "it was then the press's mission to tear you apart."
+
+Frightening years can teach anyone to be vigilant. The type reading cannot rule out that the vigilance was learned rather than built in.
+
+The fear words have also softened into idiom. In 2026 he told The Film Stage that the week _Verity_ and _Below_ came out felt "simultaneously terrifying" and joked, "this might be the last time we speak." The anxiety he names directly is narrow. At the 2018 British Independent Film Awards he said, [on the red carpet](https://www.youtube.com/watch?v=ZQoGIUaFeug), "I get a lot of anxiety about these sort of events because I have to go up on stage and read."
+
+Other things fit no tidy pattern. A Six is often attached to familiar ground, yet moving to England, he said in 2024, "didn't feel unnatural." And his deepest value may simply be inherited: "Work is never going to fulfill you in the way the family does," he told Q in 2026.
+
+What does hold across his accounts is the habit behind the _Pearl Harbor_ question. He looks for the danger, says so out loud and then decides what to do about it. In his early twenties the answer was distance. In his forties it is a short list of people he trusts.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 6 vs. Type 9 for Josh Hartnett</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 9?
 
 The case for Nine starts in his own words. In the same 2002 interview as the "turn right" line, he told Cooke:
 
 > "I just kind go along for the ride. You need some people in the world who are determined to do one thing in life, to make that thing their goal. But luckily, because you have all those other people being pillars, holding up the world, someone like me can just wander through."
 
-As he left for lunch, he added, "You know, I'm not interested in fighting the publicity machine." Then: "That's not my fight. There are other things I want to fight for. I want interesting roles. I want to do some good in the world."
+As he left for lunch, he added, "You know, I'm not interested in fighting the publicity machine." He went on, "That's not my fight. There are other things I want to fight for. I want interesting roles. I want to do some good in the world."
 
 His life in the 2020s sounds like a Nine's too. Of the countryside, he told Hollywood Authentic in 2024: "Honestly, I've become really fond of being here: the quiet, the still; all of it." Of life with four children, he told McGurk: "In a way, less is happening. But more of the important stuff is happening."
 
-He credits his father with a different measure of success: "My dad was not someone who valued achievement in that way – high-level work achievement as a means of proving himself." His advice about bad press is a Nine's: "you've just got to let it slide off your back because it's not the important thing anymore," he told Stiles in 2024. Losing control of a finished film is "terrifying," he told [SHARP](https://sharpmagazine.com/2026/08/25/josh-hartnett-interview-2026-below/) in 2026, then gave the same answer: "Eventually you develop a thick skin about it and learn to let it go."
+He credits his father with a different measure of success: "My dad was not someone who valued achievement in that way – high-level work achievement as a means of proving himself." His advice about bad press is a Nine's: "you've just got to let it slide off your back because it's not the important thing anymore," he told Stiles in 2024. Losing control of a finished film is "terrifying," he told [SHARP](https://sharpmagazine.com/2026/08/25/josh-hartnett-interview-2026-below/) in 2026, then gave the same answer: "Eventually you develop a thick skin about it and learn to let it go." When he gets the chance, though, he stays on after the shoot; being "involved in post-production" on _Below_ was, he said, "fantastic."
 
 Even the _Pearl Harbor_ answer opens with a Nine's wish that things stay as they are.
 
@@ -293,18 +312,11 @@ And he keeps naming a fear and then walking into it, which Enneagram writers cal
 
 The 2002 drift line remains unexplained. At 23, months before stepping back, he described himself much as a Nine would. A Six reading has to treat that as a young man's modesty or a pose for a journalist, and it might be neither. That is why the confidence stays at medium.
 
+### Why not Type 4 or Type 7?
+
 Two other types have a claim. [Type 4](/enneagram-corner/enneagram-type-4) is driven by the search for an authentic, distinct identity. It fits Huck Finn, his 2024 wish to be "more myself than that" and his joke to Stiles, "But I like being the outlier." Yet the painting came from his stepmother, and he grounds identity in old friends, not difference. He calls talking about his own career "self-indulgent."
 
-[Type 7](/enneagram-corner/enneagram-type-7) is driven to keep options open and escape confinement. Its best evidence is the worry at the center of the Six case: in his 2015 words, "being one thing in my career and one thing only." The thrill-seeking fits too: "I used to track-race Porsche cars all the time," he told Hollywood Authentic in 2024, and that year Shyamalan recalled Hartnett telling him that "danger is what really drives him," [as TheWrap reported](https://thewrap.com/m-night-shyamalan-why-he-cast-josh-hartnett-trap). The difference shows when achievement went flat. "I had to find something else to fill that gap," he told Stiles. A Seven would reach for new options; he reached for people: "I felt, and still feel, that community is what fills it." The Seven question narrows but does not close.
+[Type 7](/enneagram-corner/enneagram-type-7) is driven to keep options open and escape confinement. Its best evidence is the worry at the center of the Six case: in his 2015 words, "being one thing in my career and one thing only." The thrill-seeking fits too: "I used to track-race Porsche cars all the time," he told Hollywood Authentic in 2024, and that year Shyamalan, who needed an actor willing to make _Trap_ before any studio had backed it, recalled Hartnett telling him that "danger is what really drives him," [as TheWrap reported](https://thewrap.com/m-night-shyamalan-why-he-cast-josh-hartnett-trap). The difference shows when achievement went flat. "I had to find something else to fill that gap," he told Stiles. A Seven would reach for new options; he reached for people: "I felt, and still feel, that community is what fills it." The Seven question narrows but does not close.
 
-## What the type doesn't explain
-
-Some of Hartnett's caution has plain causes. Asked in 2024 whether his step back traced to one moment, he told McGurk it wasn't so simple, then said: "People's attention to me at the time was borderline unhealthy." Then: "Well, look, I don't want to give this a lot of weight." He described people stalking him and, when he was 27, "a guy showed up at one of my premieres with a gun, claiming to be my father." That was around 2005, after the first break, but it shows what the attention could become. Back then, he told Stiles, "it was then the press's mission to tear you apart."
-
-Frightening years can teach anyone to be vigilant. The type reading cannot rule out that the vigilance was learned rather than built in.
-
-The fear words have also softened into idiom. In 2026 he told The Film Stage that the week _Verity_ and _Below_ came out felt "simultaneously terrifying" and joked, "this might be the last time we speak." The anxiety he names directly is narrow. At the 2018 British Independent Film Awards he said, [on the red carpet](https://www.youtube.com/watch?v=ZQoGIUaFeug), "I get a lot of anxiety about these sort of events because I have to go up on stage and read."
-
-Other things fit no tidy pattern. A Six is often attached to familiar ground, yet moving to England, he said in 2024, "didn't feel unnatural." And his deepest value may simply be inherited: "Work is never going to fulfill you in the way the family does," he told Q in 2026.
-
-What does hold across his accounts is the habit behind the _Pearl Harbor_ question. He looks for the danger, says so out loud and then decides what to do about it. In his early twenties the answer was distance. In his forties it is a short list of people he trusts.
+</div>
+</details>

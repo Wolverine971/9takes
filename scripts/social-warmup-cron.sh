@@ -4,7 +4,7 @@
 # Deterministic cron wrapper for the daily social warmups. Scheduled by OpenClaw
 # command-payload jobs (sh -lc, no agent turn), one job per platform:
 #   "9takes Instagram Warmup"  08:00 daily
-#   "9takes X Warmup"          08:45 daily
+#   ("9takes X Warmup" was removed 2026-12-01; `twitter` still works for manual runs)
 #   "9takes Quora Warmup"      09:30 Mon/Wed/Fri
 # Manage with `openclaw cron list` / `openclaw cron runs <id>`.
 #
@@ -124,7 +124,12 @@ tail_text="$(tail -c "+$(( start_size + 1 ))" "$LOG" 2>/dev/null | tail -c "$SUM
 # shellcheck disable=SC2086
 artifact="$(ls -t $ARTIFACT_GLOB 2>/dev/null | head -1)"
 
-if [[ -n "$artifact" ]]; then
+# A run that hits a login wall still writes today's doc (it records the block), so the
+# doc existing isn't enough: a BLOCKED status or ACTION NEEDED line means nothing was drafted.
+if [[ -n "$artifact" ]] && grep -qiE "^\*\*Status:\*\* *BLOCKED|ACTION NEEDED" "$artifact" <(printf '%s' "$tail_text"); then
+  finish 1 "ACTION NEEDED: the run was blocked, so no drafts today. Details in ${artifact#"$REPO"/}. Fix the Chrome profile '$CHROME_PROFILE' sign-in, then rerun: scripts/social-warmup-cron.sh $PLATFORM
+$tail_text"
+elif [[ -n "$artifact" ]]; then
   finish 0 "OK: wrote ${artifact#"$REPO"/} (claude exit $rc). Drafts are waiting for you; nothing was posted.
 $tail_text"
 elif grep -qiE "log ?in|logged out|login wall|not connected|extension" <<< "$tail_text"; then

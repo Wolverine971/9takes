@@ -103,11 +103,7 @@ As his longtime aide Michael Deaver observed:
 
 That capacity to make people feel heard without actually revealing yourself is the Nine's most disorienting gift.
 
-### Why Not Type 3?
-
-The counter-argument: Reagan was an actor, image-conscious, achievement-driven, always on. That's a Type 3 profile. He knew how to perform relatability. He used Hollywood instincts professionally.
-
-But Three energy tends toward anxious image management — constant scanning of how you're landing, shapeshifting to match expectations. Staff describe the opposite in Reagan: an almost unnerving ease. He wasn't performing calm; he inhabited it. When Threes are under pressure, they intensify the performance. Reagan got quieter. That's Nine, not Three.
+If you know the Enneagram and are wondering about Type 3, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## The Making of a Peacemaker
 
@@ -264,6 +260,20 @@ The letter worried about the nation. It thanked Nancy. It reassured everyone els
 Facing the dissolution of his own mind — the thing that made the warmth and the humor and the storytelling possible — Reagan's first instinct was to make other people feel better about it.
 
 He lived with Alzheimer's for ten years. He died in June 2004. Nancy said he knew her until near the end.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 9 vs. Type 3 for Ronald Reagan</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why Not Type 3?
+
+The counter-argument: Reagan was an actor, image-conscious, achievement-driven, always on. That's a Type 3 profile. He knew how to perform relatability. He used Hollywood instincts professionally.
+
+But Three energy tends toward anxious image management — constant scanning of how you're landing, shapeshifting to match expectations. Staff describe the opposite in Reagan: an almost unnerving ease. He wasn't performing calm; he inhabited it. When Threes are under pressure, they intensify the performance. Reagan got quieter. That's Nine, not Three.
+
+</div>
+</details>
 
 > **Disclaimer:** This analysis of Ronald Reagan's Enneagram type is speculative, based on publicly available information, and may not reflect the actual personality type of President Reagan.
 

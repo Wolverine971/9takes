@@ -211,17 +211,7 @@ Notice the tense in that 1991 Vanity Fair sentence, too: "I still have to prove.
 
 In 2026, telling Interview Magazine how she got Danceteria DJ Mark Kamins to hear her demo, she reached for the same word: "From the get-go, I was like, 'I'm making it. I'm going to be somebody.' Nothing could stop me."
 
-### Why not Type 8 or Type 1?
-
-The obvious rival is Type 8, the Challenger. She fights everyone: the Vatican, Pepsi, the press. "I'm compulsive about being in control," she told Rolling Stone in 1991.
-
-She said what the control is for in Vanity Fair that same year, a few sentences before the "mediocre" line: "all of my will has always been to conquer some horrible feeling of inadequacy." The control serves the proving.
-
-An Eight would rather be respected than liked. When close-ups of her presenting at the 2023 Grammys set off days of commentary about her face, her Instagram statement refused to apologize for "the way that I look or dress," then explained that the photos were taken "with a long lens camera... that would distort anyone's face."
-
-Someone who doesn't care what you think doesn't explain camera optics to you. By our reading of the record below, outrage alone rarely moves her. Her two big changes of product, after 1992 and after 2003, each followed an album that undersold.
-
-People also guess Type 1, the Reformer, because of the discipline. But a One's discipline answers to an inner sense of right and wrong, and hers answers to the audience: she breaks any rule that gets attention and keeps every rule that gets the show finished.
+If you know the Enneagram and are wondering about Type 8 or Type 1, we take those cases seriously in the Enneagram Rabbit Hole further down this page.
 
 ## Madonna's Childhood: The House That Never Cried
 
@@ -325,9 +315,21 @@ Behind that cycle sit the chapters the highlight reel skips. One was a custody d
 She compressed it into one line of that 2016 speech: "People say that I'm so controversial, but I think the most controversial thing I have ever done is to stick around."
 
 <details class="enneagram-rabbit-hole">
-<summary class="accordion">🐇 Enneagram Rabbit Hole: Wings, Subtypes &amp; Connecting Lines for Madonna</summary>
+<summary class="accordion">🐇 Enneagram Rabbit Hole: Type 3 vs. Type 8 and Type 1, plus Wings, Subtypes &amp; Connecting Lines for Madonna</summary>
 <div class="panel">
 <p><em>For the Enneagram nerds. Skip if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 8 or Type 1?
+
+The obvious rival is Type 8, the Challenger. She fights everyone: the Vatican, Pepsi, the press. "I'm compulsive about being in control," she told Rolling Stone in 1991.
+
+She said what the control is for in Vanity Fair that same year, a few sentences before the "mediocre" line: "all of my will has always been to conquer some horrible feeling of inadequacy." The control serves the proving.
+
+An Eight would rather be respected than liked. When close-ups of her presenting at the 2023 Grammys set off days of commentary about her face, her Instagram statement refused to apologize for "the way that I look or dress," then explained that the photos were taken "with a long lens camera... that would distort anyone's face."
+
+Someone who doesn't care what you think doesn't explain camera optics to you. By our reading of the record below, outrage alone rarely moves her. Her two big changes of product, after 1992 and after 2003, each followed an album that undersold.
+
+People also guess Type 1, the Reformer, because of the discipline. But a One's discipline answers to an inner sense of right and wrong, and hers answers to the audience: she breaks any rule that gets attention and keeps every rule that gets the show finished.
 
 ### Madonna's Wing: 3w4
 

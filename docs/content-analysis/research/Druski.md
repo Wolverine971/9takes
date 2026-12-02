@@ -2,6 +2,34 @@
 
 # Druski: refresh research notes
 
+## Owner type call (2026-12-01)
+
+DJ's read: Type 3. Live row 761 was still Type 8 on 2026-12-01. The draft was moved to the House-voice
+shape that day: committed type answer (heart triad, shame; read the room, become what it rewards, keep score), the 8 and 7 contests
+inside the Enneagram Rabbit Hole. Discriminator against 8: his scoreboard is other people's attention
+across years (GQ 2020 funniest-kid wish; Rolling Stone 2024 "amazing that I can create my fan base";
+Billboard 2025 "I always knew that skit would have that kind of reach"; DOAC 2026 follower counts and
+"I'm thinking about my image"), plus a shame response at his low point ("wasn't deserving enough").
+Against 7: he closes exits ("No plan B"), no vacations, "fulfilled? No, not yet." Strongest open
+Eight evidence: the whiteface escalation (NASCAR 2025, Kirk-read sketch 2026, Holmes on SNL 2026).
+
+New since the 2026-10-04 run (opened 2026-12-01):
+
+- Netflix multiyear deal, announced 2026-11-02: 4LIFERS develops originals exclusively for Netflix,
+  first Collect & Praise (with Mike Epps, scheduled 2026-12-01); Coulda Been Love, Coulda Been Daddy,
+  Coulda Been Records Auditions licensed. Druski quotes: "give me the resources to build on that comedy
+  foundation"; "a tremendous opportunity for our team at 4LIFERS Entertainment to expand our reach."
+  https://thegrio.com/2026/11/02/druski-netflix-collect-and-praise/ (no financial terms disclosed)
+- Hosted SNL 2026-11-07, first internet creator to host. TheWrap (Tess Patton, 2026-11-07) paraphrases
+  him saying he wouldn't do a "watered down" SNL; pre-taped "Dru Can See Everything" had him in
+  whiteface as Elizabeth Holmes.
+  https://thewrap.com/creative-content/tv-shows/druski-white-face-snl-elizabeth-holmes-dru-can-see-everything
+  Ratings two-year high (TVLine); AV Club C+. Not used on the page.
+- Reported (one local outlet, The TRiiBE, not used): hosting the Chicago segment of New Year's Rockin' Eve.
+- Fixed from verify-repair findings: "great" was Druski's own word (DOAC 51:55, "I never want to just be
+  good. I always wanted to be great."); GQ 2020 has the private wish only, not the classroom poll; the
+  mother's video platform is unnamed in sources ("wasn't sincere" per Dexerto).
+
 Durable evidence record for the 2026-09-23 refresh of `src/blog/people/drafts/Druski.md`
 (live at /personality-analysis/druski). Human-verified in session; each item lists event date,
 publication date, URL, source tier, and what it can and cannot support.

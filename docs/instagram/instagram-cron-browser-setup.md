@@ -25,8 +25,8 @@ Separately, the OpenClaw cron jobs used **agentTurn payloads** (an LLM wrapper i
 
 **9takes X and Quora (added 2026-11-30).** `scripts/instagram-warmup-cron.sh` is now a thin wrapper around
 `scripts/social-warmup-cron.sh <instagram|twitter|quora>`, which runs all three 9takes warmups in `Profile 2`
-by default (override with `SOCIAL_CHROME_PROFILE`). OpenClaw jobs: "9takes Instagram Warmup" 08:00 daily,
-"9takes X Warmup" 08:45 daily, "9takes Quora Warmup" 09:30 Mon/Wed/Fri. They share one lock, so they never
+by default (override with `SOCIAL_CHROME_PROFILE`). OpenClaw jobs: "9takes Instagram Warmup" 08:00 daily and
+"9takes Quora Warmup" 09:30 Mon/Wed/Fri. (The X job was removed on 2026-12-01; `twitter` still works for manual runs.) They share one lock, so they never
 drive the extension at the same time. Every run is research and drafting only, and each sends its own Telegram
 summary. If X or Quora isn't signed in to `Profile 2`, the first run reports "ACTION NEEDED"; sign in there
 once, or set that job's `SOCIAL_CHROME_PROFILE` to the profile that holds the account.

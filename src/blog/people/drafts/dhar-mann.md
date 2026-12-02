@@ -144,25 +144,25 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/dhar-mann.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-10-26_06-00-03-010_dhar-mann
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_19-50-51-087_dhar-mann
 content_quality:
-  evidence: 8.6
-  enneagram: 8.4
-  originality: 8.8
-  writing: 8.2
-  durability: 8.7
-  hook: 9
-  discoverability: 8.5
-  overall: 8.6
-  letter: B+
+  evidence: 8.5
+  enneagram: 8.2
+  originality: 8.6
+  writing: 8
+  durability: 8.3
+  hook: 8.7
+  discoverability: 8
+  overall: 8.3
+  letter: B
   rubric_version: 3
-  graded_at: '2026-10-26'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: 83a95ae22d152cc1fa4c06600491069b17a4abb052c8656107b925cae739fa97
-path: src/blog/people/drafts/dhar-mann.md
+  content_sha256: 742462a2758268ba4f7471948e012bbd5209d42eb5899cf9d700a41a3234c48c
 ---
 
 The worst advice Dhar Mann says he ever got was to change his name.
@@ -183,7 +183,7 @@ Raz summed it up: "Dhar Mann Studios doesn't actually need Dhar Mann." ([How I B
 
 So he kept the name and cut the face. Read together, both choices protect what an audience thinks of when it hears "Dhar Mann": the "positivity" he says he wanted the name to carry.
 
-Mann was born in 1984 ([birthday post, May 29, 2021](https://web.archive.org/web/20210529192005/https://twitter.com/dharmann/status/1398720779538345993)) and grew up in and around Oakland, California, the son of Sikh immigrants from India whose taxi company, Friendly Cab, became one of the city's biggest. ([SF Chronicle, May 18, 2012](https://www.sfgate.com/crime/article/Oakland-pot-entrepreneur-charged-with-fraud-3567342.php)) He traces his urge to scale to "seeing my dad go from one taxi cab to my parents building their big taxi business." Plenty of immigrants' children share that drive, which is one reason ambition alone can't settle his type.
+Mann was born in 1984 ([birthday post, May 29, 2021](https://web.archive.org/web/20210529192005/https://twitter.com/dharmann/status/1398720779538345993)) and grew up in and around Oakland, California, the son of Sikh immigrants from India whose taxi company, Friendly Cab, became one of the city's biggest. ([SF Chronicle, May 18, 2012](https://www.sfgate.com/crime/article/Oakland-pot-entrepreneur-charged-with-fraud-3567342.php)) He traces his urge to scale to "seeing my dad go from one taxicab to my parents building their big taxi business." Plenty of immigrants' children share that drive, which is one reason ambition alone can't settle his type.
 
 ## What is Dhar Mann's personality type?
 
@@ -197,7 +197,7 @@ In 2026 he told Shetty that professional belonging had come only recently:
 
 That was the professional side, he added; the belonging that matters more comes from being a father to his two daughters.
 
-The read is held at medium confidence, because the main narrator of the Dhar Mann story is Dhar Mann, and redemption is what his studio sells. The closest rival is [Type 2](/enneagram-corner/enneagram-type-2), the Helper, which gets its own section below.
+The read is held at medium confidence, because the main narrator of the Dhar Mann story is Dhar Mann, and redemption is what his studio sells. The closest rival is [Type 2](/enneagram-corner/enneagram-type-2), the Helper, which we take seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## The Lamborghini he wouldn't give up
 
@@ -227,7 +227,7 @@ Hydroponics shops then pretended their customers grew tomatoes. Mother Jones des
 
 In his 2024 telling, the tomato version "just felt a little hypocritical to me." Both can be true: the release was candid, and it was also the louder headline.
 
-The louder headline cost him. Within hours of opening, Mother Jones reported, his wholesale supplier cut him off, and in his 2024 telling "my business was pretty much doomed from the start." By March 2011 the original store had closed and the partnership with Peterson had ended in lawsuits on both sides. ([Mother Jones, March 1, 2011](https://www.motherjones.com/crime-justice/2011/03/wegrow-joint-venture-goes-smoke/))
+The louder headline cost him. Within hours of opening, Mother Jones reported, his wholesale supplier cut him off, and in his 2024 telling "my business was pretty much doomed from the start." By March 2011 the original store had closed, the partnership with Peterson was winding down, and Peterson and his wife had sued him. ([Mother Jones, March 1, 2011](https://www.motherjones.com/crime-justice/2011/03/wegrow-joint-venture-goes-smoke/)) Mann later countersued. ([The New York Times, August 19, 2021](https://www.nytimes.com/2021/08/19/style/dhar-mann-youtube.html))
 
 He showed off his connections too. He helped host a 2010 fundraiser for Jerry Brown and posted a photo of them drinking champagne. Michael Hunt, a former council aide who worked for weGrow in 2010, said Mann didn't necessarily get special treatment because of his parents' ties to city leaders. "But the manner in which (Mann) has attempted to highlight and capitalize on those relationships," Hunt said, "probably attracted as many people to him as were scared away because of any lingering gray area or questions of ethics." Mann did not respond to the outlet. ([Bay Citizen via NBC Bay Area, September 6, 2012](https://www.nbcbayarea.com/news/local/indicted-oakland-pot-entrepreneur-leaned-on-political-relationships/1927584/))
 
@@ -285,30 +285,6 @@ Every creator at his scale tests thumbnails, so none of this alone says much abo
 
 The same caveat covers cutting his face, a call any operator reading retention data might make. What it does rule out is the simpler story, that he just wants to be looked at. A Three gives up the spotlight when the spotlight stops winning.
 
-## Why not Type 2?
-
-[Type 2](/enneagram-corner/enneagram-type-2) shares the heart triad and its core emotion of shame. Both types want love and worth; the difference is the currency. Twos earn it by being needed, noticing what people want before they ask. The Two case for Mann is real, and most of it comes from him.
-
-The boy who bought classmates lunch was giving to be liked. The man anticipates his wife's needs: since a concert where her phone died, he charges it as soon as they reach a hotel, and he carries snacks, Advil and safety pins in case she needs them. He says he started making videos "hoping to make even one person feel seen and inspired." ([Variety, May 11, 2026](https://variety.com/2026/digital/news/dhar-mann-podcast-what-happens-jameela-jamil-anderson-paak-1236735622/))
-
-The one intimate witness on record backs the warmth. Lilly Ghalichi of Bravo's _Shahs of Sunset_ ended their 2014 engagement that December without giving a reason and wrote that "it was so nice to be with someone as honest and loving as he was." ([E! News, December 19, 2014](https://www.eonline.com/news/607973/shahs-of-sunset-s-lilly-ghalichi-calls-off-engagement-i-know-that-every-ending-is-a-new-beginning)) A gracious breakup statement is limited testimony, but it is independent. On a Two reading, the cars and the Instagram were a lonely young man buying affection, and the studio is the same giving at scale.
-
-Here is where Three pulls ahead.
-
-He never separated love from success; he chased money to be "as loved as possible." What changed was how he tried to earn it. The boy's money went to other people; the man's went into the image. In 2007 he kept a Lamborghini he couldn't afford, to keep "the appearance." In 2014 he leased a Ferrari and a Rolls-Royce for an Instagram following he tied to "social acceptance." The car brought friends, by his account, but it did so by making him look successful, not by meeting anyone's needs.
-
-The same currency runs through his story of an early influencer trip. Walking past Laura's upgraded friends to the economy seats a brand had paid for, he said, "I felt like I was nothing and I was just humiliated." Laura said she didn't care. His coda is about rank: many of those first-class passengers "are now the ones riding in economy."
-
-His story about his wife's phone ends the same way:
-
-> "So love taught me that it's in noticing the small details, and you win when you serve others. Taking that same application can also apply to business. And when I did that, that's when I started winning big."
-
-The examples that follow come from business, "when it came to my team members, for instance, or it came to certain brand partners." He surprises people with concert tickets after overhearing them, and remembers their children by name and grade, because that "makes somebody feel seen." He says it shows "that you truly care about them," not a "business purpose." He also files it under what made him win.
-
-None of that makes the care fake. It is specific and it costs him time, and the Three read does not fully explain it.
-
-[Type 7](/enneagram-corner/enneagram-type-7) fits his twenties too: the Ferrari, the Las Vegas trips, what the Bay Citizen called his "work hard, party hard ethic," and ventures from car rentals to hydroponics to makeup schools. But he names attention and "social acceptance" as the reason, not pleasure. The collapse brought shame, not a hunt for the next thrill, and the moral-fable formula held from 2018 through 2026.
-
 ## What the big house was for
 
 He told Sanchez in 2026 what the business had cost his family:
@@ -341,8 +317,40 @@ Public sources can't settle whether the restraint since 2015 is a changed motive
 
 ## Back in the frame
 
-By October 2025 the studio had a chief executive, Sean Atkins. ([TheWrap, October 2, 2025](https://www.thewrap.com/dhar-mann-studios-viewership-outpaces-linear-television/)) And Mann was back on camera in roles where he is the draw. In January 2026 the NFL named him its "Chief Kindness Officer." ([The Hollywood Reporter, January 29, 2026](https://www.hollywoodreporter.com/business/digital/shar-mann-robert-irwin-2026-super-bowl-creators-nfl-1236487748/)) In May he became host of a weekly interview podcast, _What Happens Next_. ([Variety, May 11, 2026](https://variety.com/2026/digital/news/dhar-mann-podcast-what-happens-jameela-jamil-anderson-paak-1236735622/)) In October he was Advertising Week New York's first "Chief Creator Officer," and he and the event's organizers set a goal of $100 million in creator-brand deals within 12 months, though he said no contracts would be signed that week. ([Digiday, October 6, 2026](https://digiday.com/marketing/dhar-manns-100m-awny-deal-target-for-creators-is-already-pledged-so-he-says/))
+By October 2025 the studio had a chief executive, Sean Atkins. ([TheWrap, October 2, 2025](https://www.thewrap.com/dhar-mann-studios-viewership-outpaces-linear-television/)) And Mann was back on camera in roles where he is the draw. In January 2026 the NFL named him its "Chief Kindness Officer." ([The Hollywood Reporter, January 29, 2026](https://www.hollywoodreporter.com/business/digital/shar-mann-robert-irwin-2026-super-bowl-creators-nfl-1236487748/)) In May he became host of a weekly interview podcast, _What Happens Next_. ([Variety, May 11, 2026](https://variety.com/2026/digital/news/dhar-mann-podcast-what-happens-jameela-jamil-anderson-paak-1236735622/)) In October he was Advertising Week New York's first "Chief Creator Officer," and he and the event's organizers set a goal of $100 million in creator-brand deals within 12 months, though he said he didn't expect contracts to be signed that week. ([Digiday, October 6, 2026](https://digiday.com/marketing/dhar-manns-100m-awny-deal-target-for-creators-is-already-pledged-so-he-says/))
 
 The fables still run without him. The return is the other half of the spotlight rule: a Three steps back in once the spotlight starts winning again. By 2026 a founder with his reach also had plain business reasons to front the brand.
 
 The worst advice he ever got was to change his name. He kept it and put it on stories where the good person always wins, "unlike in the real world." When the retention numbers said his face cost viewers, he cut the face. When the name could carry a show of its own, he came back as its host.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 3 vs. Type 2 for Dhar Mann</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 2?
+
+[Type 2](/enneagram-corner/enneagram-type-2) shares the heart triad and its core emotion of shame. Both types want love and worth; the difference is the currency. Twos earn it by being needed, noticing what people want before they ask. The Two case for Mann is real, and most of it comes from him.
+
+The boy who bought classmates lunch was giving to be liked. The man anticipates his wife's needs: since a concert where her phone died, he charges it as soon as they reach a hotel, and he carries snacks, Advil and safety pins in case she needs them. He says he started making videos "hoping to make even one person feel seen and inspired." ([Variety, May 11, 2026](https://variety.com/2026/digital/news/dhar-mann-podcast-what-happens-jameela-jamil-anderson-paak-1236735622/))
+
+The one intimate witness on record backs the warmth. Lilly Ghalichi of Bravo's _Shahs of Sunset_ ended their 2014 engagement that December without giving a reason and wrote that "it was so nice to be with someone as honest and loving as he was." ([E! News, December 19, 2014](https://www.eonline.com/news/607973/shahs-of-sunset-s-lilly-ghalichi-calls-off-engagement-i-know-that-every-ending-is-a-new-beginning)) A gracious breakup statement is limited testimony, but it is independent. On a Two reading, the cars and the Instagram were a lonely young man buying affection, and the studio is the same giving at scale.
+
+Here is where Three pulls ahead.
+
+He never separated love from success; he chased money to be "as loved as possible." What changed was how he tried to earn it. The boy's money went to other people; the man's went into the image. In 2007 he kept a Lamborghini he couldn't afford, to keep "the appearance." In 2014 he leased a Ferrari and a Rolls-Royce for an Instagram following he tied to "social acceptance." The car brought friends, by his account, but it did so by making him look successful, not by meeting anyone's needs.
+
+The same currency runs through his story of an early influencer trip. Walking past Laura's upgraded friends to the economy seats a brand had paid for, he said, "I felt like I was nothing and I was just humiliated." Laura said she didn't care. His coda is about rank: many of those first-class passengers "are now the ones riding in economy."
+
+His story about his wife's phone ends the same way:
+
+> "So love taught me that it's in noticing the small details, and you win when you serve others. Taking that same application can also apply to business. And when I did that, that's when I started winning big."
+
+The examples that follow come from business, "when it came to my team members, for instance, or it came to certain brand partners." He surprises people with concert tickets after overhearing them, and remembers their children by name and grade, because that "makes somebody feel seen." He says it shows "that you truly care about them," not a "business purpose." He also files it under what made him win.
+
+None of that makes the care fake. It is specific and it costs him time, and the Three read does not fully explain it.
+
+[Type 7](/enneagram-corner/enneagram-type-7) fits his twenties too: the Ferrari, the Las Vegas trips, what the Bay Citizen called his "work hard, party hard ethic," and ventures from car rentals to hydroponics to makeup schools. But he names attention and "social acceptance" as the reason, not pleasure. The collapse brought shame, not a hunt for the next thrill, and the moral-fable formula held from 2018 through 2026.
+
+</div>
+</details>

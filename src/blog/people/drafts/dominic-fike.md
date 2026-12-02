@@ -204,6 +204,8 @@ Dominic Fike is most likely an Enneagram Type 7, the Enthusiast, held at medium 
 
 The margin over [Type 6](/enneagram-corner/enneagram-type-6) is narrow. Most of the record is Fike talking in promotional interviews, where a funny, unbothered guest plays well, and escape is what addiction and a chaotic childhood teach people of every type. Type 6 gets a full hearing below.
 
+If you know the Enneagram and are wondering about Type 6, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## The kid who wanted the woods to be dangerous
 
 The facts of his childhood come from him, and he gives them flatly. "My mom is a drug addict. My dad is a drug addict. Like really bad, on heroin and stuff," he told the [Evening Standard](https://www.standard.co.uk/lifestyle/dominic-fike-interview-relationship-drugs-sam-levinson-euphoria-jail-b1092457.html) in July 2023. His mother was in and out of jail. His father was mostly absent. The men who came after, he told [Pigeons & Planes](https://www.complex.com/pigeons-and-planes/a/tasbeeh-herwees/dominic-fike-interview) in late 2018, for a profile published in January 2019, were "real shitty to her, to us."
@@ -300,7 +302,40 @@ On Armchair Expert, Shepard, himself in recovery, asked him the hard question: h
 
 The band-aid is the money and the success, and "I'm doing great" is what it let him say. Any successful addict could reach that insight, and a Three would recognize the money covering the wound. What fits the Seven reading is the cheerful cover. The Enneagram word for this is reframing. His word is a Transformers band-aid. For how Sevens get out of that loop, see [Why the Next Thing Won't Fix It](/enneagram-corner/why-the-next-thing-wont-fix-it-type-7).
 
-## Why not Type 6?
+## What the Seven reading leaves out
+
+His mother remembers a different child. Filmed at her Naples home for the 2023 film, she was answering Lowe's question about when his interest in music showed. He "used to pick up anything and make music with it," she said, and: "Dom was the most passive, quiet child growing up." His younger brother was the loud one. "Dom was always like the observer... not outgoing, but very just like taking everything."
+
+That is the only family testimony on the record, and it does not describe a busy, bouncing kid. It fits a watchful Six or Nine better. One way to square it with his own story is quiet in a house full of problems, loud in the woods. That is a reconciliation, not proof.
+
+He does not chase people. The fear of rejection he named in 2020 was still there in August 2026, when he told [Interview](https://www.interviewmagazine.com/music/dominic-fike-tells-curry-barker-why-he-cant-sit-still), in a conversation published that October, why he dislikes random cameos: "I've never been the type of guy to intrude on anybody's shit. That's why I do all this shit myself. That's why I'm bad at asking girls out."
+
+The usual picture of a Seven is the one who makes the first call. He waits for it.
+
+He can also shut the door. Of his first tour, he said in 2023: "towards the end, it started to wear on me. I would be in my room and just shut out everybody and go to bed." A Seven reading calls that burnout. It also looks like a Nine's withdrawal, and not like a man who cannot stand being alone.
+
+The grief is real, and it mostly stays out of interviews. In 2025, talking about his family, he said, "sometimes I feel so fucking bad and sometimes I feel like crying. I'll be sitting alone and thinking about my family and want to literally just scream or cry."
+
+And his stories shift with the room. The apple tattoo under his eye was a tribute to a family member in the 2019 profile, a MacBook logo he got "weed-high" in the Standard in July 2023, and, weeks later in Blackbird Spyplane, part of a sign aimed at older white men in Florida who treated him badly. A Seven reading can call that a storyteller fitting the tale to the listener. It cannot prove it.
+
+## A song from the room he couldn't leave
+
+By 2026 the record looks different, though the turn began with that 2023 tour. "I just don't party like that right now," he said in April 2026. In August he told Interview, "I always believe you don't want to be in people's faces too much," four years after telling GQ he wanted to be "annoying famous."
+
+He made _How To Quit Smoking_ on the road, during a Comedy Tragedy Parody Tour that began in Australia in December 2025 after a break and ran through North America from August 15 to September 30, 2026 ([Pollstar](https://news.pollstar.com/2026/04/17/dominic-fike-announces-intimate-comedy-tragedy-parody-north-america-tour-dates-alongside-tame-impala-support/)). He called the album "written, performed, & produced in real time on the road" ([Stereogum](https://stereogum.com/2509729/dominic-fike-announces-new-album-how-to-quit-smoking-hear-wallpaper/music/)).
+
+So which is it: a Seven learning to stay with one thing, or a Six whose need for safety was the real driver all along? Asked what steadies him, he has mostly named people, which leans Six. As of October 2026, the test that would settle it had not been run. The next time something goes badly in public, whether a relapse, a flop or a breakup, listen to how he tells it a year later. If it comes back as an adventure with the bad part already behind him, the way jail did, the Seven reading holds. If it comes back as a threat he got through by leaning on the people around him, Six takes the lead.
+
+"Babydoll," the song that made him a top-10 artist in October 2026, comes from the tape he made on house arrest. He recorded it, he said in April 2026, at Fernandez's mother's house, "in the little sister room," trying to keep it down. "I think that's why the verse is kind of whispery."
+
+It took eight years to find its audience. He made it in the one stretch of his life when he could not leave the house.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 7 vs. Type 6 for Dominic Fike</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 6?
 
 The Type 6 case is strong, and most of it comes from his own mouth.
 
@@ -342,30 +377,5 @@ Type 4 fits the confessional songs and the impostor talk, and he called _Sunburn
 
 Type 3 fits the hunger for fame, and he watches the numbers: "I have the metrics," he told Interview in a conversation recorded in August 2026, and of his 2019 deal, "I was only thinking about what other people wanted." But a Three builds the redemption story, and Godwin watched him refuse one.
 
-## What the Seven reading leaves out
-
-His mother remembers a different child. Filmed at her Naples home for the 2023 film, she was answering Lowe's question about when his interest in music showed. He "used to pick up anything and make music with it," she said, and: "Dom was the most passive, quiet child growing up." His younger brother was the loud one. "Dom was always like the observer... not outgoing, but very just like taking everything."
-
-That is the only family testimony on the record, and it does not describe a busy, bouncing kid. It fits a watchful Six or Nine better. One way to square it with his own story is quiet in a house full of problems, loud in the woods. That is a reconciliation, not proof.
-
-He does not chase people. The fear of rejection he named in 2020 was still there in August 2026, when he told [Interview](https://www.interviewmagazine.com/music/dominic-fike-tells-curry-barker-why-he-cant-sit-still), in a conversation published that October, why he dislikes random cameos: "I've never been the type of guy to intrude on anybody's shit. That's why I do all this shit myself. That's why I'm bad at asking girls out."
-
-The usual picture of a Seven is the one who makes the first call. He waits for it.
-
-He can also shut the door. Of his first tour, he said in 2023: "towards the end, it started to wear on me. I would be in my room and just shut out everybody and go to bed." A Seven reading calls that burnout. It also looks like a Nine's withdrawal, and not like a man who cannot stand being alone.
-
-The grief is real, and it mostly stays out of interviews. In 2025, talking about his family, he said, "sometimes I feel so fucking bad and sometimes I feel like crying. I'll be sitting alone and thinking about my family and want to literally just scream or cry."
-
-And his stories shift with the room. The apple tattoo under his eye was a tribute to a family member in the 2019 profile, a MacBook logo he got "weed-high" in the Standard in July 2023, and, weeks later in Blackbird Spyplane, part of a sign aimed at older white men in Florida who treated him badly. A Seven reading can call that a storyteller fitting the tale to the listener. It cannot prove it.
-
-## A song from the room he couldn't leave
-
-By 2026 the record looks different, though the turn began with that 2023 tour. "I just don't party like that right now," he said in April 2026. In August he told Interview, "I always believe you don't want to be in people's faces too much," four years after telling GQ he wanted to be "annoying famous."
-
-He made _How To Quit Smoking_ on the road, during a Comedy Tragedy Parody Tour that began in Australia in December 2025 after a break and ran through North America from August 15 to September 30, 2026 ([Pollstar](https://news.pollstar.com/2026/04/17/dominic-fike-announces-intimate-comedy-tragedy-parody-north-america-tour-dates-alongside-tame-impala-support/)). He called the album "written, performed, & produced in real time on the road" ([Stereogum](https://stereogum.com/2509729/dominic-fike-announces-new-album-how-to-quit-smoking-hear-wallpaper/music/)).
-
-So which is it: a Seven learning to stay with one thing, or a Six whose need for safety was the real driver all along? Asked what steadies him, he has mostly named people, which leans Six. As of October 2026, the test that would settle it had not been run. The next time something goes badly in public, whether a relapse, a flop or a breakup, listen to how he tells it a year later. If it comes back as an adventure with the bad part already behind him, the way jail did, the Seven reading holds. If it comes back as a threat he got through by leaning on the people around him, Six takes the lead.
-
-"Babydoll," the song that made him a top-10 artist in October 2026, comes from the tape he made on house arrest. He recorded it, he said in April 2026, at Fernandez's mother's house, "in the little sister room," trying to keep it down. "I think that's why the verse is kind of whispery."
-
-It took eight years to find its audience. He made it in the one stretch of his life when he could not leave the house.
+</div>
+</details>

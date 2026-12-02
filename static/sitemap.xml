@@ -1530,7 +1530,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/creator-media</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/faith-spirituality</loc>
@@ -1871,11 +1871,15 @@
     </image:image>
   </url>
   <url>
+    <loc>https://9takes.com/personality-analysis/drew-afualo</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/8s/drew-afualo.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://9takes.com/personality-analysis/druski</loc>
     <lastmod>2026-04-29</lastmod>
-    <image:image>
-      <image:loc>https://9takes.com/types/8s/Druski.webp</image:loc>
-    </image:image>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/dua-lipa</loc>
@@ -3579,6 +3583,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://9takes.com/personality-analysis/quenlin-blackwell</loc>
+    <lastmod>2026-12-01</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/3s/quenlin-blackwell.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://9takes.com/personality-analysis/rachel-mcadams</loc>
     <lastmod>2026-04-12</lastmod>
     <image:image>
@@ -4259,7 +4270,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/8</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/9</loc>
@@ -4859,6 +4870,10 @@
   <url>
     <loc>https://9takes.com/questions/when-you-have-to-choose-between-going-along-with-the</loc>
     <lastmod>2026-08-28</lastmod>
+  </url>
+  <url>
+    <loc>https://9takes.com/questions/when-you-need-help-with-something-you-usually-handle-yourself</loc>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/questions/where-do-you-get-off</loc>

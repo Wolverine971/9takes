@@ -6,12 +6,12 @@ description: >-
   Drew Afualo says insults from men don't hurt her, but criticism from the women
   she fights for made her want to quit. Why that split points to Type 8, not 2.
 author: DJ Wayne
-date: '2026-11-18'
-lastmod: '2026-11-18'
+date: '2026-12-01'
+lastmod: '2026-12-01'
 loc: 'https://9takes.com/personality-analysis/drew-afualo'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: 8
 type:
   - creator
@@ -140,25 +140,25 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/drew-afualo.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-18_07-00-06-377_drew-afualo
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_20-04-42-548_drew-afualo
 content_quality:
   evidence: 8.5
-  enneagram: 8
+  enneagram: 8.2
   originality: 8.5
-  writing: 7.8
+  writing: 8
   durability: 8.5
   hook: 8.5
-  discoverability: 8
-  overall: 8.3
+  discoverability: 8.2
+  overall: 8.4
   letter: B
   rubric_version: 3
-  graded_at: '2026-11-18'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: 0d6b771daeaadfa442d51b816a1fa1156a3a3a0c52cc77da330f95cb7374a3aa
-path: src/blog/people/drafts/drew-afualo.md
+  content_sha256: fb67f6e1f02f9a16fa7bca3811bb2d48ca3af3fa62c51a43c665c7f1874f4098
 ---
 
 "It's a running joke in my family that I was born in a bad mood," Drew Afualo told Rolling Stone's CT Jones in 2024 ([Rolling Stone, July 22, 2024](https://www.rollingstone.com/culture/culture-features/drew-afualo-comment-section-loud-comedy-1235064190/)).
@@ -182,6 +182,8 @@ She joined TikTok that March. A video listing "very specific red flags" in men w
 Drew Afualo is an Enneagram Type 8, the Challenger. Her anger goes straight into action, she has stood up for people who won't swing back since grade school, and she says misogynists listen only when forced. Insults from enemies rarely get through her armor. Criticism from the women she fights for does.
 
 This is a reading of her public words and choices, not a diagnosis. Most of the evidence is her own account, and it is labeled that way below.
+
+If you know the Enneagram and are wondering about Type 2, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## Anger first, and in the body
 
@@ -223,7 +225,7 @@ Her signature move is to take the sting out of an insult by owning it. "If I tak
 
 The method draws a real charge. At its strongest: a body-positive creator who mocks men's height, hairlines and chests repeats the body-based ridicule she opposes, and points millions of viewers at individual men. The chest roast above set off one such campaign, she told Winters: another creator argued that mocking a concave chest hurts men who have that disability or deformity. She answered that her target did not have it.
 
-Her general reply, to Insider in 2022: "You made a joke and I made a joke, but somehow mine's mean, and yours isn't? OK." ([Insider, January 6, 2022](https://www.businessinsider.com/misogynists-delete-their-tiktoks-after-drew-afualo-comes-for-them-2021-12)) Whether roasting a stranger's body is fair play is a real argument. In the interviews this profile opened, from 2022 to 2026, she has not conceded it, though she calls some of her own lines mean. That fits the pattern and does not settle the argument.
+Her general reply, to Insider in 2022: "You made a joke and I made a joke, but somehow mine's mean, and yours isn't? OK." ([Insider, January 6, 2022](https://www.businessinsider.com/misogynists-delete-their-tiktoks-after-drew-afualo-comes-for-them-2021-12)) Whether roasting a stranger's body is fair play is a real argument. In the 2022 to 2026 interviews quoted here, she has not conceded it, though she calls some of her own lines mean. That fits the pattern and does not settle the argument.
 
 ## Skin like armor
 
@@ -257,7 +259,7 @@ A woman outside her camp got the troll treatment: when anti-feminist YouTuber Pe
 
 Afualo replied in her comments that shopping sustainably is "not a privilege afforded to all" and that plus-size women "deserve to dress cute too." On Twitter she wrote: "Watching thin women try to call my feminism performative after seeing one brand deal they don't like, truly is so rotten."
 
-The Daily Dot reported that a tweet telling her to "keep [her] foot on their necks" appeared in her likes. Climate activist Karishma Porwal said she got messages telling her to kill herself for criticizing Afualo, and that Afualo blocked her; nothing in the coverage ties those messages to Afualo. Porwal later apologized for "speaking for" plus-size women like Afualo and assuming her "financial situation," while keeping her objection to fast fashion. No apology from Afualo was reported in the coverage this profile opened.
+The Daily Dot reported that a tweet telling her to "keep [her] foot on their necks" appeared in her likes. Climate activist Karishma Porwal said she got messages telling her to kill herself for criticizing Afualo, and that Afualo blocked her; nothing in the coverage ties those messages to Afualo. Porwal later apologized for "speaking for" plus-size women like Afualo and assuming her "financial situation," while keeping her objection to fast fashion. No apology from Afualo was reported in the 2022 coverage.
 
 There is a real point in her defense: plus-size women have fewer cheap options, and she was speaking for them. But look at the shape of the response. Her own camp pushed, and she answered with force instead of repair. "Truly is so rotten" is a hurt line, delivered as a counterpunch: the childhood order again.
 
@@ -267,7 +269,7 @@ Right-wing MAGA accounts recirculated it in bad faith, them reported, and many c
 
 On August 9 (PinkNews says August 10) she hit back at the critics she called TERFs: "You guys saw one alt-right MAGA-loving creator make a video espousing TERF rhetoric and now you want to get clicks and likes, too." She restated the point herself: "The conversation being had is about how trans women most oftentimes identity with femininity and womanhood sometimes even better than cis women do." The rebuttals about periods and childbirth, she said, were "bigoted and transphobic."
 
-Then trans women creators said the conversation had been about them without one of them in the room. Selyna Brillare added that such talk can "throw a jab at cisgender women as if we're in competition with them." Zaya Perysian opened hers with: "She has stood ten toes down for my community."
+Then trans women creators said the conversation had been about them without one of them in the room. Selyna Brillare added that such talk can "throw a jab at cisgender women as if we're in competition with them." Zaya Perysian began by defending her: "She has stood ten toes down for my community."
 
 On August 12 Afualo posted again:
 
@@ -285,31 +287,13 @@ On December 9, 2024, Afualo posted a tearful video saying she was stepping away 
 
 > "My validation now is no longer coming from me. It feels like I am consistently pursuing it from people who love me or care about me or are in the groups that I feel so driven to protect. And that again is an unhealthy and unsustainable way to view myself. Because now I feel as if I am constantly trying to fit into everybody's idea of perfection."
 
-She had been "violently ill," but she couldn't stop "because I never want anyone to feel like I abandoned them." Now, "I need to protect myself too because I matter, too."
+She said she was "violently ill," and that the year before, when she nearly needed a hospital, she couldn't step away "because I never want anyone to feel like I abandoned them." Now, "I need to protect myself too because I matter, too."
 
 "I found the exit. I've opened the door and I'll hold it open," she said. "But at the same time, I'm also getting burned from both sides." ([PEOPLE via AOL, December 10, 2024](https://www.aol.com/drew-afualo-tearfully-announces-shes-174701231.html))
 
 The break lasted about seven weeks. "I feel like myself again," she told BuzzFeed in May 2025 ([BuzzFeed, May 9, 2025](https://www.buzzfeed.com/morgansloss1/drew-afualo-update-mental-health)).
 
-Read as an Eight, the door-holder is a guard, holding the exit for others while the fire burns her. But "validation" and "perfection" are her words too, and they point toward another type.
-
-## Why not Type 2?
-
-The [Type 2](/enneagram-corner/enneagram-type-2), the Helper, is the strongest rival, and the break video is its best evidence. A Two earns love by giving, and the Two's injury is giving everything and hearing it wasn't enough. "I consistently do not feel like enough for the groups that I feel so driven to protect," Afualo said.
-
-The theme runs further back. Explaining to WIRED why men's insults can't hurt her, she said: "Learning to laugh at it means that you no longer draw validation from the opinions of men who are far beneath you anymore. And so if you don't draw validation from them, their words can't hurt you." She told MacLachlan that in her angriest arguments with men in her early twenties, what she wanted underneath was for them to see her, hear her and validate her.
-
-Her daily affirmations, as she listed them for the New York Times: "I say that I'm worthy," she said. "That I'm valid. That I'm a good person. That I'm going to be successful because I'm a good person. And that I'm worthy of all the success that I'm having."
-
-All of that is real. An exhausted Eight and an exhausted Two can both say "I'm not enough." The difference is what each does with anger.
-
-The serious rival is not a soft Two but an aggressive one, who fights hard for her own. Her anger defends the relationship and her place in it, and when her own side criticizes her, she moves toward them to repair it. A Two under stress can also look like an Eight for a while.
-
-Afualo's record breaks that pattern in three places. Her anger came first, before anyone was watching or rewarding it: "Baby Drew," "bossy," "a know-it-all," the hallway, "no fear of danger or consequences." That is a baseline, not a stress state.
-
-When her own followers turned on her over Shein, she did not repair. She told them they were wrong.
-
-And when the validation-chasing broke her in 2024, she did not give more. She left, saying she mattered too. Even her validation lines describe needing it as the problem: something she learned to stop wanting from men, and then caught herself wanting from her own side. "No longer coming from me" assumes it once did.
+Read as an Eight, the door-holder is a guard, holding the exit for others while the fire burns her. But "validation" and "perfection" are her words too, and they point toward another type, the Two, whose case is in the Enneagram Rabbit Hole at the end.
 
 ## What the Eight doesn't explain
 
@@ -334,3 +318,31 @@ She also reminds people that the intensity is partly a job. "I'm a lot more laid
 An Eight that grows doesn't give up the force. It takes charge of it. Her parents, she told MacLachlan, saw early that her energy could be used for evil too, and set out to aim it. The girl in the hallway had no off switch. The woman in that interview keeps the switch.
 
 The armor is real, but it was built. What she has, in her own account, is a decision she keeps making: to stand in front of someone, and to choose when to swing.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 8 vs. Type 2 for Drew Afualo</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 2?
+
+The [Type 2](/enneagram-corner/enneagram-type-2), the Helper, is the strongest rival, and the break video is its best evidence. A Two earns love by giving, and the Two's injury is giving everything and hearing it wasn't enough. "I consistently do not feel like enough for the groups that I feel so driven to protect," Afualo said.
+
+The theme runs further back. Explaining to WIRED why men's insults can't hurt her, she said: "Learning to laugh at it means that you no longer draw validation from the opinions of men who are far beneath you anymore. And so if you don't draw validation from them, their words can't hurt you." She told MacLachlan that in her angriest arguments with men in her early twenties, what she wanted underneath was for them to see her, hear her and validate her.
+
+Her daily affirmations, as she listed them for the New York Times: "I say that I'm worthy," she said. "That I'm valid. That I'm a good person. That I'm going to be successful because I'm a good person. And that I'm worthy of all the success that I'm having."
+
+Even her culture, as she described it to MacLachlan in January 2026, prizes service: giving without expecting anything back.
+
+All of that is real. An exhausted Eight and an exhausted Two can both say "I'm not enough." The difference is what each does with anger.
+
+The serious rival is not a soft Two but an aggressive one, who fights hard for her own. Her anger defends the relationship and her place in it, and when her own side criticizes her, she moves toward them to repair it. A Two under stress can also look like an Eight for a while.
+
+Afualo's record breaks that pattern in three places. Her anger came first, before anyone was watching or rewarding it: "Baby Drew," "bossy," "a know-it-all," the hallway, "no fear of danger or consequences." That is a baseline, not a stress state.
+
+When her own followers turned on her over Shein, she did not repair. She told them they were wrong.
+
+And when the validation-chasing broke her in 2024, she did not give more. She left, saying she mattered too. Even her validation lines describe needing it as the problem: something she learned to stop wanting from men, and then caught herself wanting from her own side. "No longer coming from me" assumes it once did.
+
+</div>
+</details>

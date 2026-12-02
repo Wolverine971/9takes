@@ -190,6 +190,8 @@ The boy who couldn't say his own name became the senator who talked longer than 
 
 _Some sense of purpose._ Not satisfaction. Not pride. Purpose. The word a man uses when the alternative is the black hole he described in 1972, the one that opens in your chest and threatens to swallow you whole.
 
+If you know the Enneagram and are wondering about Type 3, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
+
 Biden's shadow showed up most clearly behind closed doors.
 
 ## The Rosary and the Rule Book
@@ -354,22 +356,6 @@ _You got the disease from mommy and me._
 
 A father absorbing his son's addiction as his own failure. That's the Type 2 core laid bare: _I will take your pain. I will make it mine. I will carry it for you even when carrying it costs me everything I've built._
 
-## Why Not a Type 3?
-
-The obvious objection: Biden ran for president three times. He spent fifty years in politics. He clearly wanted to win. Isn't that a Type 3?
-
-The gaffes prove otherwise.
-
-A Type 3, the Achiever, would have fixed the gaffes decades ago. The stammering, the oversharing, the wandering off-script: a Three cannot tolerate a failed performance. They sand down every rough edge until the surface gleams.
-
-Biden never could. Because the gaffes and the empathy come from the same source: an unfiltered emotional responsiveness that prioritizes connection over performance. He lingers with voters because he genuinely cannot leave a person in pain. He tells the Amtrak conductor story for the eighth time, even after fact-checkers debunk the details, because the relationship matters more to him than the accuracy.
-
-A Type 3's adaptation is strategic: _become what the room needs to succeed._
-
-A Type 2's adaptation is relational: _become what the person in front of me needs to feel loved._
-
-Biden has always been the second. The career was the vehicle. Connection was the fuel.
-
 ## The Rosary in His Pocket
 
 Joe Biden's story is the story of a man who built a career on turning wounds into connections.
@@ -385,6 +371,30 @@ He chose Dad.
 Every night, the phone rings. Hunter picks up. The call happens. It has always happened: through the crack pipes and the courtrooms and the pardons and the political wreckage. He touches the rosary in his pocket and does the only thing he has ever known how to do.
 
 He shows up.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 2 vs. Type 3 for Joe Biden</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why Not a Type 3?
+
+The obvious objection: Biden ran for president three times. He spent fifty years in politics. He clearly wanted to win. Isn't that a Type 3?
+
+The gaffes prove otherwise.
+
+A Type 3, the Achiever, would have fixed the gaffes decades ago. The stammering, the oversharing, the wandering off-script: a Three cannot tolerate a failed performance. They sand down every rough edge until the surface gleams.
+
+Biden never could. Because the gaffes and the empathy come from the same source: an unfiltered emotional responsiveness that prioritizes connection over performance. He lingers with voters because he genuinely cannot leave a person in pain. He tells the Amtrak conductor story for the eighth time, even after fact-checkers debunk the details, because the relationship matters more to him than the accuracy.
+
+A Type 3's adaptation is strategic: _become what the room needs to succeed._
+
+A Type 2's adaptation is relational: _become what the person in front of me needs to feel loved._
+
+Biden has always been the second. The career was the vehicle. Connection was the fuel.
+
+</div>
+</details>
 
 > **Disclaimer** This analysis of Joe Biden's Enneagram type is speculative, based on publicly available information, and may not reflect the actual personality type of President Biden.
 

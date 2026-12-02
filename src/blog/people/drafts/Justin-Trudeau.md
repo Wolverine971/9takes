@@ -136,47 +136,7 @@ Translate that into Enneagram terms and you get a textbook Three: image-consciou
 - Strategic vulnerability that strengthens trust: admitting imperfection without losing control of the narrative
 - A defensive posture when image and accountability collide, protecting the story, even when it costs credibility
 
-### Why 3w2: the achiever who needs to be loved, not just admired
-
-The Two wing is what separates Trudeau from his own father.
-
-Pierre Trudeau was intellectual, emotionally guarded, a statesman who governed from a distance. Justin has always been the opposite: physically warm, emotionally available, energized by one-on-one connection. When asked about the difference on the Adam Grant podcast _ReThinking_ in 2024, Trudeau named it himself: **"I'm actually good at the things my dad wasn't great at — the campaigning, the handshaking, everything."** He traced the instinct to his maternal grandfather: **"Jimmy Sinclair was a great retail politician. He loved it."**
-
-And then the self-definition that clinches it:
-
-> "I am a teacher. It's how I define myself. A good teacher isn't someone who gives the answers out to their kids but is understanding of needs and challenges and gives tools to help other people succeed."
-
-A 3w4 defines themselves through unique accomplishment or creative legacy. A 3w2 defines themselves through a helping role: understanding needs, giving tools, empowering people. That quote is the Two wing talking.
-
-The evidence was everywhere. At his 2015 cabinet swearing-in at Rideau Hall, Trudeau shared 22 hugs and 32 kisses with his ministers. Maclean's created a literal "hug-o-meter." The longest hug, 9 seconds, was with Science Minister Kirsty Duncan. During the ceremony, he told Chrystia Freeland: **"I'm a good hugger."**
-
-The morning after his election victory, instead of holding a press conference, Trudeau went to the Jarry metro station in his Papineau riding and stood by the escalators shaking hands with surprised commuters. He did the exact same thing after his 2019 re-election. Same station, same routine. The selfie wasn't vanity. It was need.
-
-The Khoury and Immelman personality study confirmed this pattern clinically. Beyond his primary "outgoing/gregarious" and "ambitious/confident" traits, they found a subsidiary **"accommodating/cooperative"** pattern: the helper instinct, validated by peer-reviewed assessment. They predicted a "collegial problem-solving approach with a focus on reconciling differences diplomatically."
-
-A 3w4 crafts an image from a distance. A 3w2 walks into the crowd and makes sure every person in it feels personally seen. Trudeau identified with his mother's warmth, not his father's reserve: **"My mom has always been so generous and so sensitive and so vulnerable and yet exudes so much strength,"** he told Rolling Stone. Of Pierre: **"An incredibly tough, brilliant, strong figure... but also with the weaknesses that come with being a sometimes emotionally distant person."**
-
-The Two wing was the engine of his rise. It was also the source of his deepest vulnerability: a Three who doesn't just need to succeed, but needs to be _loved_ while succeeding, has twice as far to fall.
-
-### Why not Enneagram Type 2 or Type 7?
-
-At a glance, Trudeau can look like a [Type 2](/enneagram-corner/enneagram-type-2): warm, affectionate, openly emotional.
-
-But Type 2s earn worth through being personally needed. Trudeau's obsession has been broader and more reputational: being seen as the _right kind_ of leader, the face of the right values, the person who represents what a modern Canada should feel like.
-
-He can also resemble a [Type 7](/enneagram-corner/enneagram-type-7): upbeat, future-focused, relentlessly positive.
-
-But Type 7 optimism is usually about staying ahead of pain, escaping it with stimulation and novelty. Trudeau's optimism has been more like responsibility: the insistence that he can carry the country emotionally, that he can keep the story bright even when the plot turns dark.
-
-### Stress, growth, and the Trudeau arc (3 → 9, 3 → 6)
-
-Under sustained pressure, Type 3s can slide toward [Type 9](/enneagram-corner/enneagram-type-9): more scripted, more rigid, more numbed-out. The energy that once felt magnetic starts to feel rehearsed, like the person is still moving, but not fully present.
-
-In security, Type 3s move toward [Type 6](/enneagram-corner/enneagram-type-6): more grounded, more team-oriented, more willing to share power and take hard truth without collapsing.
-
-The later Trudeau years exposed the risk side. John Ivison, who wrote an entire book on Trudeau's political education, diagnosed the trap with surgical precision: **"The prime minister's greatest strengths are also his greatest weaknesses; the famous name, high-handedness, and impulsiveness are as liable to hurl him from office as they were to get him there in the first place."**
-
----
+If you know the Enneagram and are wondering about Type 2 or Type 7, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## Born Into the Spotlight
 
@@ -385,6 +345,56 @@ Twenty-five years earlier, a 28-year-old Justin Trudeau had stood at a casket in
 He was talking about his father.
 
 He could have been talking about himself.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 3 vs. Type 2 and Type 7, plus wing and stress lines, for Justin Trudeau</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Enneagram Type 2 or Type 7?
+
+At a glance, Trudeau can look like a [Type 2](/enneagram-corner/enneagram-type-2): warm, affectionate, openly emotional.
+
+But Type 2s earn worth through being personally needed. Trudeau's obsession has been broader and more reputational: being seen as the _right kind_ of leader, the face of the right values, the person who represents what a modern Canada should feel like.
+
+He can also resemble a [Type 7](/enneagram-corner/enneagram-type-7): upbeat, future-focused, relentlessly positive.
+
+But Type 7 optimism is usually about staying ahead of pain, escaping it with stimulation and novelty. Trudeau's optimism has been more like responsibility: the insistence that he can carry the country emotionally, that he can keep the story bright even when the plot turns dark.
+
+### Why 3w2: the achiever who needs to be loved, not just admired
+
+The Two wing is what separates Trudeau from his own father.
+
+Pierre Trudeau was intellectual, emotionally guarded, a statesman who governed from a distance. Justin has always been the opposite: physically warm, emotionally available, energized by one-on-one connection. When asked about the difference on the Adam Grant podcast _ReThinking_ in 2024, Trudeau named it himself: **"I'm actually good at the things my dad wasn't great at — the campaigning, the handshaking, everything."** He traced the instinct to his maternal grandfather: **"Jimmy Sinclair was a great retail politician. He loved it."**
+
+And then the self-definition that clinches it:
+
+> "I am a teacher. It's how I define myself. A good teacher isn't someone who gives the answers out to their kids but is understanding of needs and challenges and gives tools to help other people succeed."
+
+A 3w4 defines themselves through unique accomplishment or creative legacy. A 3w2 defines themselves through a helping role: understanding needs, giving tools, empowering people. That quote is the Two wing talking.
+
+The evidence was everywhere. At his 2015 cabinet swearing-in at Rideau Hall, Trudeau shared 22 hugs and 32 kisses with his ministers. Maclean's created a literal "hug-o-meter." The longest hug, 9 seconds, was with Science Minister Kirsty Duncan. During the ceremony, he told Chrystia Freeland: **"I'm a good hugger."**
+
+The morning after his election victory, instead of holding a press conference, Trudeau went to the Jarry metro station in his Papineau riding and stood by the escalators shaking hands with surprised commuters. He did the exact same thing after his 2019 re-election. Same station, same routine. The selfie wasn't vanity. It was need.
+
+The Khoury and Immelman personality study confirmed this pattern clinically. Beyond his primary "outgoing/gregarious" and "ambitious/confident" traits, they found a subsidiary **"accommodating/cooperative"** pattern: the helper instinct, validated by peer-reviewed assessment. They predicted a "collegial problem-solving approach with a focus on reconciling differences diplomatically."
+
+A 3w4 crafts an image from a distance. A 3w2 walks into the crowd and makes sure every person in it feels personally seen. Trudeau identified with his mother's warmth, not his father's reserve: **"My mom has always been so generous and so sensitive and so vulnerable and yet exudes so much strength,"** he told Rolling Stone. Of Pierre: **"An incredibly tough, brilliant, strong figure... but also with the weaknesses that come with being a sometimes emotionally distant person."**
+
+The Two wing was the engine of his rise. It was also the source of his deepest vulnerability: a Three who doesn't just need to succeed, but needs to be _loved_ while succeeding, has twice as far to fall.
+
+### Stress, growth, and the Trudeau arc (3 → 9, 3 → 6)
+
+Under sustained pressure, Type 3s can slide toward [Type 9](/enneagram-corner/enneagram-type-9): more scripted, more rigid, more numbed-out. The energy that once felt magnetic starts to feel rehearsed, like the person is still moving, but not fully present.
+
+In security, Type 3s move toward [Type 6](/enneagram-corner/enneagram-type-6): more grounded, more team-oriented, more willing to share power and take hard truth without collapsing.
+
+The later Trudeau years exposed the risk side. John Ivison, who wrote an entire book on Trudeau's political education, diagnosed the trap with surgical precision: **"The prime minister's greatest strengths are also his greatest weaknesses; the famous name, high-handedness, and impulsiveness are as liable to hurl him from office as they were to get him there in the first place."**
+
+---
+
+</div>
+</details>
 
 > **Disclaimer:** This analysis of Justin Trudeau's Enneagram type is speculative, based on publicly available information, and may not reflect his actual personality type.
 

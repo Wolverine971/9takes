@@ -128,9 +128,9 @@ faqs:
     answer: >-
       Elsinore is Simon Stone's film about the Scottish actor Ian Charleson, who
       played Hamlet at the National Theatre in 1989 while dying of AIDS. Scott,
-      a celebrated Hamlet himself, plays Charleson and produced the film, his
-      first producing credit. It opened the BFI London Film Festival in October
-      2026, and Focus Features scheduled its US release for November 20, 2026.
+      a celebrated Hamlet himself, plays Charleson. It is the first film he has
+      produced. It opened the BFI London Film Festival in October 2026, and
+      Focus Features scheduled its US release for November 20, 2026.
     anchor: elsinore
 production_pretext:
   status: ready
@@ -145,27 +145,27 @@ production_pretext:
     - image_check
   blockers: []
 path: src/blog/people/drafts/Andrew-Scott.md
+  src/blog/people/drafts/Andrew-Scott.md
   docs/content-analysis/pipeline-logs/2026-11-28_22-19-42-541_Andrew-Scott/draft.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-28_22-19-42-541_Andrew-Scott
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_17-57-07-633_Andrew-Scott
 content_quality:
   evidence: 8.4
   enneagram: 7.9
   originality: 8.3
-  writing: 7.8
-  durability: 8.3
-  hook: 8.3
+  writing: 8
+  durability: 8.2
+  hook: 8.2
   discoverability: 8.3
   overall: 8.2
   letter: B
   rubric_version: 3
-  graded_at: '2026-11-28'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: 25a95a91ed48352b2b3e9a7777b396cf76654437ff239977d83fc645f1c91d10
+  content_sha256: 977ec8cd248d058d1daa8a14238446b92f5e41f6758bcd1efa6deba770c44991
 ---
-
 
 Andrew Scott was in Italy, in the middle of playing Tom Ripley in what became Netflix's _Ripley_, a shoot that ran from summer 2021 to spring 2022 ([Variety, May 23, 2024](https://au.variety.com/2024/tv/features/andrew-scott-ripley-taylor-swift-rejecting-openly-gay-title-14167)). "I was doing an enormous amount of acting, it was a genuinely enormous part. And so actually, I was looking forward to not acting for a little while." ([IndieWire via Yahoo, December 15, 2023](https://uk.news.yahoo.com/us-strangers-star-andrew-scott-150000742.html))
 
@@ -196,7 +196,7 @@ What makes Scott a [Four](/enneagram-corner/enneagram-type-4) is what he did wit
 3. They decide the answer is to be more fully themselves, not less.
 4. They refuse any label or role that would make them ordinary or reduce them to one trait, and they turn the feeling into something they make.
 
-The strongest challenge comes from the [Seven](/enneagram-corner/enneagram-type-7), the Enthusiast, who also hates being boxed in. The [Three](/enneagram-corner/enneagram-type-3), the Achiever, shares the heart triad and the work ethic. Both get their own section below.
+The strongest challenge comes from the [Seven](/enneagram-corner/enneagram-type-7), the Enthusiast, who also hates being boxed in. The [Three](/enneagram-corner/enneagram-type-3), the Achiever, shares the heart triad and the work ethic. We take both cases seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## "Something about me, I need to conceal"
 
@@ -268,46 +268,6 @@ None of this makes him gloomy. "Scott doesn't think he's any more sad than most 
 
 The feeling isn't a mood he sinks into. It's material he trusts.
 
-## Why not Type 7?
-
-The Seven case is the strongest, and it comes straight from Scott's own mouth.
-
-His stated fear is a Seven's fear. "The thing that would scare me the most would be being forced to stay stuck, to just to be one thing," he said in 2014 (Hot Press). In 2026 he said the purpose of acting for him is "to play lots of different things. For me, the most valuable thing has always been to have a lot of experiences." ([Wonderland, March 20, 2026](https://db.wonderlandmagazine.com/2026/03/20/interview-andrew-scott/))
-
-Read whole, his refusals sound like a Seven's too. The American series was "more of the same." His reason for passing on big Hollywood parts was "you just go, 'I played that already.'" (IndieWire) Refusing a repeat to keep life varied is a textbook Seven move.
-
-He also reframes toward light, and has since at least 2018. Of _Hamlet_ and _Sea Wall_, the half-hour monologue Simon Stephens wrote for him, he said "the sadness plays itself for me, your job is to play the light" ([Time Out, June 2018](https://timeout.com/london/theatre/this-might-be-the-last-time-sherlock-star-andrew-scott-on-bringing-back-sea-wall)). Of his lonely roles in 2023: "I don't mind that, if you're always looking towards the light." (Screen International) In September 2026, about _Elsinore_, he described the reframe a Seven reaches for:
-
-> "You get a diagnosis and everybody says, well, 'You caught it early,' or you're in an accident, you break your foot, and you go, 'Well, you didn't break your back.' Like, that's what we do. We don't wallow in the darkness." ([TheWrap, September 2026](https://www.thewrap.com/creative-content/movies/andrew-scott-ian-charleson-elsinore-tiff/))
-
-Mescal calls him "a big advocate for play." He named his production company Both/And because "You're at a funeral, and you have a laugh." (Variety)
-
-Then there is the workload, the Seven's best current evidence: he says he worked "very, very hard" in 2024 (more on that below).
-
-That's real, and on its own it would point to a Seven. The question is which motive explains his costly choices. The workload can't settle it, since a Three's drive or the demands of solo theatre explain it as well as a Seven's appetite for more. Two other observations do separate them.
-
-First, look at what the refusals protect. Turning down repeats doesn't separate the types, but his framing does. His rule starts with "If you don't want to be perceived constantly with something." That is about how he is seen, not about boredom, and it is why he wouldn't become only the gay actor or a role model, refusals that bought him no variety at all.
-
-A smaller point: asked about mindfulness in 2018, he told The Guardian it was "troubling" to see everyone on a train on their phones. "We can be addicted to not being here, to always being somewhere else," he said. The goal is "Just to be there and not to be looking for a little high all the time." (Attitude, June 2018) That was about phones, not his career, so it counts for little.
-
-Second, look at what he does with pain. A Seven reframes to get away from the dark. Scott reframes, and he also stays in it on the record. He took a film about a son and his dead parents because he could "pour in" his own experience. In the Variety interview after his mother's death, he kept going through the tears. His light usually sits inside the sadness rather than replacing it.
-
-## Why not Type 3?
-
-The Three is the other serious rival, because Threes are also in the heart triad.
-
-Scott's own words about gay teenagers sound like a Three's origin story. "And I think that's where we become very hardworking," he told Attitude, "that we pour our energies into something completely different in order to correct what we imagine is a flaw in our character."
-
-Two cautions. He was describing a common response among gay teenagers, not only himself, and added that "Some people go the opposite [way]." In his telling ambition is one of two exits: "you can be super hardworking and incredibly ambitious, or you can just completely go off the rails." And any actor worries how a risky role will land.
-
-The rest of the Three case is solid. He takes big, visible work. "Of course you want to get a nice paycheque – who wouldn't want to get that? – and it does help if your profile is a little bit higher," he said in 2014 (Hot Press). He regards his TV fame as "absolutely a blessing," the Evening Standard reported in 2023. He worried how _Ripley_ would land: "I'm just concerned about how it would be perceived, how it would change things for me." (Variety) He feared the one-man _Vanya_ would be "so cringe. Everyone will say, 'Oh, fuck off, Andrew.'" ([Cultured, June 24, 2025](https://culturedmag.com/article/2025/06/24/andrew-scott-josh-oconnor-knives-out-interview-actors-theater/))
-
-The best version of the Three isn't about money. For a stage-trained actor, the winning image is artistic seriousness, and talking down fame is how that image gets built. "I think all that stuff is nonsense," he said of fame in 2014. A prestige-minded Three could say the same.
-
-So the test is choices that would cost a prestige Three, and three stand out. He came out in 2013 when, USA Today reports, he had been advised to stay quiet "for fear that it might cost him roles." It turned out to help him, but he couldn't know that in advance. Weeks after his mother's death he kept talking on the record and said he didn't want to perpetuate "the myth that we're all perfect." And with _Vanya_ he went ahead while afraid it would look cringe:
-
-A one-man show risked looking like "a gimmick or an exercise in vanity," the Evening Standard put it to him. "Yes, exactly," he said. "There had to be a reason for it beyond the opportunity for the actor." ([Evening Standard via Yahoo, November 2023](https://sg.finance.yahoo.com/news/andrew-scott-evening-standard-theatre-155105634.html))
-
 ## The part that doesn't fit
 
 Four doesn't neatly predict how hard Scott works.
@@ -324,7 +284,7 @@ One more limit. The NPR and Variety interviews, both from spring 2024, came with
 
 ## Where the shame lies
 
-_Elsinore_ brings the portrait full circle. Ian Charleson, the Scottish star of _Chariots of Fire_, played Hamlet at the National Theatre in 1989 while dying of AIDS. Scott played Hamlet himself in more than 150 performances from 2017 (BFI), and he counts Charleson "among his great inspirations," [The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-features/andrew-scott-pressure-the-comeback-feature-1236605939/) wrote in May 2026. He plays Charleson in Simon Stone's film, his first as a producer.
+_Elsinore_ brings the portrait full circle. Ian Charleson, the Scottish star of _Chariots of Fire_, played Hamlet at the National Theatre in 1989 while dying of AIDS. Scott played Hamlet himself in more than 150 performances from 2017 (BFI), and he counts Charleson "among his great inspirations," [The Hollywood Reporter](https://www.hollywoodreporter.com/movies/movie-features/andrew-scott-pressure-the-comeback-feature-1236605939/) wrote in May 2026. He plays Charleson in Simon Stone's film, his first film as a producer.
 
 Interviewing him at the Toronto festival in September 2026, TheWrap reported that Focus Features would release it in the US on November 20. It opened the BFI London Film Festival in October and, as of November 2026, was due in UK cinemas in January 2027 ([PinkNews, October 9, 2026](https://www.thepinknews.com/2026/10/09/andrew-scott-says-tragic-gay-history-must-not-be-ignored-the-shame-doesnt-lie-with-us/)).
 
@@ -337,3 +297,51 @@ At the festival in October, asked whether films about queer joy should take prio
 > "The shame does not lie with the gay people. Shame lies with the governments who ignored the AIDS crisis and the stigma that was around people and the innate prejudice that was in society. That's someone else's shame."
 
 The boy who felt "Something about me, I need to conceal" became the man who says the concealment was never his to carry. That is the Four's work done well: the feeling that once made him hide is now the thing he makes, in public, under his own name.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 4 vs. Type 7 and Type 3 for Andrew Scott</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 7?
+
+The Seven case is the strongest, and it comes straight from Scott's own mouth.
+
+His stated fear is a Seven's fear. "The thing that would scare me the most would be being forced to stay stuck, to just to be one thing," he said in 2014 (Hot Press). In 2026 he said the purpose of acting for him is "to play lots of different things. For me, the most valuable thing has always been to have a lot of experiences." ([Wonderland, March 20, 2026](https://db.wonderlandmagazine.com/2026/03/20/interview-andrew-scott/))
+
+Read whole, his refusals sound like a Seven's too. The American series was "more of the same." His reason for passing on big Hollywood parts was "you just go, 'I played that already.'" (IndieWire) Refusing a repeat to keep life varied is a textbook Seven move.
+
+He also reframes toward light, and has since at least 2018. Of _Hamlet_ and _Sea Wall_, the half-hour monologue Simon Stephens wrote for him, he said "the sadness plays itself for me, your job is to play the light" ([Time Out, June 2018](https://timeout.com/london/theatre/this-might-be-the-last-time-sherlock-star-andrew-scott-on-bringing-back-sea-wall)). Of his lonely roles in 2023: "I don't mind that, if you're always looking towards the light." (Screen International) In September 2026, about _Elsinore_, he described the reframe a Seven reaches for:
+
+> "You get a diagnosis and everybody says, well, 'You caught it early,' or you're in an accident, you break your foot, and you go, 'Well, you didn't break your back.' Like, that's what we do. We don't wallow in the darkness." ([TheWrap, September 2026](https://www.thewrap.com/creative-content/movies/andrew-scott-ian-charleson-elsinore-tiff/))
+
+Mescal calls him "a big advocate for play." He named his production company Both/And because "You're at a funeral, and you have a laugh." (Variety)
+
+Then there is the workload, the Seven's best current evidence: he says he worked "very, very hard" in 2024 (more on that earlier on this page).
+
+That's real, and on its own it would point to a Seven. The question is which motive explains his costly choices. The workload can't settle it, since a Three's drive or the demands of solo theatre explain it as well as a Seven's appetite for more. Two other observations do separate them.
+
+First, look at what the refusals protect. Turning down repeats doesn't separate the types, but his framing does. His rule starts with "If you don't want to be perceived constantly with something." That is about how he is seen, not about boredom, and it is why he wouldn't become only the gay actor or a role model, refusals that bought him no variety at all.
+
+A smaller point: talking about mindfulness in 2018, he told The Guardian it was "troubling" to see everyone on a train on their phones. "We can be addicted to not being here, to always being somewhere else," he said. The goal is "Just to be there and not to be looking for a little high all the time." (Attitude, June 2018) That was about phones, not his career, so it counts for little.
+
+Second, look at what he does with pain. A Seven reframes to get away from the dark. Scott reframes, and he also stays in it on the record. He took a film about a son and his dead parents because he could "pour in" his own experience. In the Variety interview after his mother's death, he kept going through the tears. His light usually sits inside the sadness rather than replacing it.
+
+### Why not Type 3?
+
+The Three is the other serious rival, because Threes are also in the heart triad.
+
+Scott's own words about gay teenagers sound like a Three's origin story. "And I think that's where we become very hardworking," he told Attitude, "that we pour our energies into something completely different in order to correct what we imagine is a flaw in our character."
+
+Two cautions. He was describing a common response among gay teenagers, not only himself, and added that "Some people go the opposite [way]." In his telling ambition is one of two exits: "you can be super hardworking and incredibly ambitious, or you can just completely go off the rails." And any actor worries how a risky role will land.
+
+The rest of the Three case is solid. He takes big, visible work. "Of course you want to get a nice paycheque – who wouldn't want to get that? – and it does help if your profile is a little bit higher," he said in 2014 (Hot Press). He regards his TV fame as "absolutely a blessing," the Evening Standard reported in 2023. He worried how _Ripley_ would land: "I'm just concerned about how it would be perceived, how it would change things for me." (Variety) He feared the one-man _Vanya_ would be "so cringe. Everyone will say, 'Oh, fuck off, Andrew.'" ([Cultured, June 24, 2025](https://culturedmag.com/article/2025/06/24/andrew-scott-josh-oconnor-knives-out-interview-actors-theater/))
+
+The best version of the Three isn't about money. For a stage-trained actor, the winning image is artistic seriousness, and talking down fame is how that image gets built. "I think all that stuff is nonsense," he said of fame in 2014. A prestige-minded Three could say the same.
+
+So the test is choices that would cost a prestige Three, and three stand out. He came out in 2013 when, USA Today reports, he had been advised to stay quiet "for fear that it might cost him roles." It turned out to help him, but he couldn't know that in advance. Weeks after his mother's death he kept talking on the record and said he didn't want to perpetuate "the myth that we're all perfect." And with _Vanya_ he went ahead while afraid it would look cringe:
+
+A one-man show risked looking like "a gimmick or an exercise in vanity," the Evening Standard put it to him. "Yes, exactly," he said. "There had to be a reason for it beyond the opportunity for the actor." ([Evening Standard via Yahoo, November 2023](https://sg.finance.yahoo.com/news/andrew-scott-evening-standard-theatre-155105634.html))
+
+</div>
+</details>

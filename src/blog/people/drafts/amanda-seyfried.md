@@ -91,6 +91,8 @@ citations:
     https://www.thewrap.com/amanda-seyfried-the-testament-of-ann-lee-interview-tiff/
   - >-
     https://www.hellomagazine.com/us/923644/amanda-seyfried-and-husband-thomas-sadoski-split-after-9-years-of-marriage/
+  - >-
+    https://www.tmz.com/2026/12/01/amanda-seyfried-files-for-divorce-from-thomas-sadoski/
   - 'https://en.wikipedia.org/wiki/Amanda_Seyfried'
 faqs:
   - question: What is Amanda Seyfried's Enneagram type?
@@ -104,10 +106,12 @@ faqs:
     answer: >-
       The Seven case is real: she says she had "too much energy" as a child,
       calls herself "impulsive, chaotic, fiercely loving," and says hobbies have
-      "saved my life." But when fear arrives she rehearses the worst case
-      instead of reframing it, names her default as "retreating into my nest,"
-      and borrows her nerve from directors she trusts. In 2015 she stayed
-      through about seven panic attacks rather than flee her first play.
+      "saved my life." But when fear arrives she rehearses the worst case, and
+      when she talks herself into a positive frame ("mind over matter"), she
+      uses it to stay put, not to find a lighter exit. She names her default as
+      "retreating into my nest" and borrows her nerve from directors she trusts.
+      In 2015 she stayed through about seven panic attacks rather than flee her
+      first play.
     anchor: why-not-type-7
   - question: What did Amanda Seyfried say about Charlie Kirk?
     answer: >-
@@ -126,8 +130,8 @@ faqs:
       obsessive-compulsive disorder at 19 while filming Big Love, after health
       anxiety convinced her she had a brain tumor, and in January 2026 she told
       Vogue she still takes medication every night. She ties some of her
-      controlling habits to the disorder herself. She has also described
-      lifelong stage fright and panic attacks.
+      controlling habits to the disorder herself. She has also described stage
+      fright she says never goes away, and panic attacks.
     anchor: amanda-seyfried-ocd
   - question: Who is Amanda Seyfried?
     answer: >-
@@ -150,28 +154,28 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/amanda-seyfried.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-20_07-00-05-870_amanda-seyfried
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_19-37-04-818_amanda-seyfried
 content_quality:
-  evidence: 8.3
-  enneagram: 8.2
-  originality: 8.3
-  writing: 7.9
+  evidence: 8.6
+  enneagram: 8.1
+  originality: 8.5
+  writing: 8
   durability: 8.4
-  hook: 8.7
-  discoverability: 8.3
-  overall: 8.3
+  hook: 8.8
+  discoverability: 8.4
+  overall: 8.4
   letter: B
   rubric_version: 3
-  graded_at: '2026-11-20'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: aa271a4cfea6fa29eff308300d97fbae1d372033242b1eaa7e30ccc72f4fa7e6
-path: src/blog/people/drafts/amanda-seyfried.md
+  content_sha256: 1d7cccc052dc77b290bc3ee5789ba932d6ec6812212a551fff1d400fd1d64a76
 ---
 
-Late in the fall of 2025, a [Vogue](https://www.vogue.com/article/amanda-seyfried-digital-cover-january-2026-interview) writer met Amanda Seyfried for lunch at a restaurant near her farm in upstate New York. Within the first few minutes, the writer reported, Seyfried acknowledged that she's "very controlling." While she said it, she was fixing their uneven table, slipping little pink Sweet'N Low packets under the offending leg without looking away.
+Late in the fall of 2025, a [Vogue](https://www.vogue.com/article/amanda-seyfried-digital-cover-january-2026-interview) writer met Amanda Seyfried for lunch at an upstate New York restaurant she chose. Within the first few minutes, the writer reported, Seyfried acknowledged that she's "very controlling." While she said it, she was fixing their uneven table, slipping little pink Sweet'N Low packets under the offending leg without looking away.
 
 Around the same time, she told [Who What Wear](https://www.whowhatwear.com/fashion/cover-features/amanda-seyfried) something that sounds like it came from a different person:
 
@@ -198,6 +202,8 @@ Her version, in plain steps:
 3. From that base she walks into the fear on purpose, inside limits she sets.
 4. When the fear peaks, she second-guesses herself, then holds her position.
 
+If you know the Enneagram and are wondering about Type 7, Type 9 or Type 3, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## Preparing for the worst
 
 In April 2021, Seyfried talked to Willie Geist from a barn on her farm for NBC's [Sunday Sitdown](https://podcastfeeds.nbcnews.com/hPbHkaRH) podcast. Stage fright, she said, means a beta blocker before live TV appearances like the _Today_ show. Then she described the shape of the fear:
@@ -220,7 +226,7 @@ In 2013, with her career near a high, Seyfried bought a small 1930s stone farmho
 
 On _Sunday Sitdown_ she explained what the farm does for her, and she put the diagnosis in the middle of the answer:
 
-> "It made me feel like I have some control. I have some control issues. I definitely suffer from obsessive compulsive disorder and everything that comes along with that is just, I just need to feel grounded somewhere that I can trust will always be there, that it's not contingent on somebody else."
+> "It made me feel like I had some control. I have some control issues. I definitely suffer from obsessive compulsive disorder and everything that comes along with that is just, I just need to feel grounded somewhere that I can trust will always be there, that it's not contingent on somebody else."
 
 So the need for control is, in her telling, partly the OCD. What she built to meet it is still a choice, and it shows whom she trusts.
 
@@ -230,7 +236,7 @@ The farm isn't solitary. Her agent, Abby Bluestone, who had represented her sinc
 
 As of Vogue's story, the farm ran as an animal rescue registered as a 501(c)(3), with one trusted caretaker who lives nearby.
 
-She met the actor Thomas Sadoski when they starred together Off-Broadway in 2015. They married in March 2017 and have two children. According to [HELLO!](https://www.hellomagazine.com/us/923644/amanda-seyfried-and-husband-thomas-sadoski-split-after-9-years-of-marriage/), in September 2026 they announced they had separated; their joint statement said, "We have been separated for a while, and it's proven to be the right move for us and our family unit."
+She met the actor Thomas Sadoski when they starred together Off-Broadway in 2015. They married in March 2017 and have two children. According to [HELLO!](https://www.hellomagazine.com/us/923644/amanda-seyfried-and-husband-thomas-sadoski-split-after-9-years-of-marriage/), in September 2026 they announced they had separated; their joint statement said, "We have been separated for a while, and it's proven to be the right move for us and our family unit." On November 30, 2026, she filed for divorce in New York, [TMZ](https://www.tmz.com/2026/12/01/amanda-seyfried-files-for-divorce-from-thomas-sadoski/) reported, citing court records.
 
 The base reaches into her contracts. Who What Wear reported in December 2025 that she has negotiated a term into all of them: three days between every ten-day stretch of work, to fly home and be with her family.
 
@@ -262,7 +268,7 @@ The weightier line is about her singing voice. On the film's hymns, written by D
 
 Fastvold described the same thing from the other side. "She just trust-falls into my arms when we're working together," she told Vogue.
 
-Her trust isn't automatic, though. In _You Can See Everything_, a 2026 documentary by Nathan Fielder and Lance Oppenheim, Seyfried reads a script in which [Elizabeth Holmes](/personality-analysis/elizabeth-holmes), the convicted Theranos founder she played in _The Dropout_, blames the show's team. [Variety](https://variety.com/2026/film/news/you-can-see-everything-amanda-seyfried-elizabeth-holmes-1236914390/) describes her guard going up. She said she "didn't do that to [Holmes]. She did that to herself," while conceding she doesn't know exactly what happened in Holmes's life. She also questioned whether [Fielder](/personality-analysis/Nathan-Fielder) was protecting Holmes.
+Her trust isn't automatic, though. In _You Can See Everything_, a 2026 documentary by Nathan Fielder and Lance Oppenheim, Seyfried reads a script in which [Elizabeth Holmes](/personality-analysis/elizabeth-holmes), the convicted Theranos founder she played in _The Dropout_, blames the show's team. [Variety](https://variety.com/2026/film/news/you-can-see-everything-amanda-seyfried-elizabeth-holmes-1236914390/) describes her guard going up. She said she "didn't do that to [Holmes]. She did that to herself," while conceding she doesn't know exactly what happened in Holmes's life. She also questioned whether [Fielder](/personality-analysis/nathan-fielder) was protecting Holmes.
 
 Defending her own show is what most actors would do. The telling detail is the director: she trust-falls with Fastvold and suspects Fielder. On this reading, her trust goes to guides she has tested, not to whoever holds the camera.
 
@@ -276,7 +282,7 @@ In 2015 she made her stage debut Off-Broadway in Neil LaBute's _The Way We Get B
 
 > "And I would have panic attacks. I had about seven."
 
-Each attack, she said, was a choice. "And it was the moment where am I gonna flee?" She thought about the 250 people who had paid to see the show. "Or am I gonna just get over myself as hard as it is?" She stayed. "And when you do and you get to the side of it in front of an audience full of people, it is so empowering."
+Each attack, she said, was a choice. "And it was the moment where am I gonna flee?" She thought about the 250 people who had paid to see the show. "Or am I gonna just get over myself?" She stayed. "And when you do and you get to the side of it in front of an audience full of people, it is so empowering."
 
 _The Testament of Ann Lee_ ran the same experiment at a larger scale. Singing itself was never the problem: she got "really obsessed" with it as a preteen, she told Interview in 2011, and sang on screen in _Mamma Mia!_ and _Les Misérables_. The fear is the live audience.
 
@@ -314,40 +320,6 @@ The quotes are hers; the doubt and the lost sleep are the magazine's account. Fe
 
 The type explains how she handled it. It doesn't excuse the comment or decide whether it was fair.
 
-## Why not Type 7?
-
-Seven is the strongest rival. It shares the head triad and its fear, and it matches much of Seyfried's public energy.
-
-The best evidence is in her own words. In a 2011 conversation with Justin Timberlake for [Interview](https://www.interviewmagazine.com/film/amanda-seyfried), she described herself as a kid: "I was sort of into everything because I had too much energy and I didn't know where to put it." In the same talk, after taking a risk on the film _Chloe_, she described letting go of how the work would land: "It's thrilling to just not care—unless, of course, you'd hurt somebody."
-
-In a 2026 [W](https://www.wmagazine.com/culture/amanda-seyfried-interview-testament-of-ann-lee-the-housemaid) interview, describing herself as a Sagittarius: "We are impulsive, chaotic, fiercely loving, love to socialize, get exhausted quite easily, and run on fumes." Her crafts, she told [The Irish Times](https://www.irishtimes.com/culture/film/2026/03/01/were-all-weird-actor-amanda-seyfried-on-her-new-york-farm-dublin-and-life-saving-hobbies/) in March 2026, fill her "with so much excitement." Her advice to young actors facing rejection sounds like a Seven's: "it's really hard not to take things personally," she said, and "the more hobbies you have, the better. I think hobbies have saved my life." Vogue's writer noted that she "accentuates the positive."
-
-That is real, and it belongs to her. Filling a life with exciting things so that rejection lands softly is close to the Seven's own defense.
-
-The difference shows when fear arrives. A Seven reframes toward the upside and moves outward, toward more options. Seyfried rehearses the downside, "preparing for the worst," and her stated default under fear points inward: "retreating into my nest." In the 2015 play she didn't reframe the panic or look for a lighter exit. She stayed through about seven attacks. When _Mank_ terrified her, she borrowed her nerve from Fincher's certainty, not from the next possibility.
-
-One more piece comes with a caveat. In her twenties, Vogue reported, she "couldn't countenance" risks like "drinking too much alcohol, or doing any drugs at all, or staying out too late." "I would make plans and then just not go," she said. "I didn't enter that realm of nightclubs. I gotta give credit to my OCD." She credits the disorder, so this can't carry the case. It is still a young star turning down the exciting option, again and again.
-
-## Why not Type 9?
-
-[Nine](/enneagram-corner/enneagram-type-9) is the quieter alternative, and it has real evidence. The nest line could describe a Nine's inertia as easily as a Six's retreat. So could not wanting "to upset anybody" at 19. "I stay out of drama. I try to stay out of the fray," she told Who What Wear in 2025.
-
-She has described drifting more than once. In 2015 she took the two-hander she feared to escape "feeling lazy as an actor."
-
-In 2021 she told Geist that before Fincher called, she had been learning lines in the makeup trailer, "playing myself in certain roles" and "sometimes even wanting to go home." The pull home, she said, "only started after I started having kids"; her first child was born in 2017. An outside call ended that stretch, and she followed it with "a promise I made to myself" not to be lazy again.
-
-The discriminator is what happens to the fear. A Nine numbs it and drifts away from what it wants. Seyfried keeps naming hers, rehearses the worst case, and treats the pull home as something to fight. "There is that possibility of reverting," she told Stylist, "that's why I have to keep working on it." The pull home she describes also has a specific object, her children, not a general fading out.
-
-## Why not Type 3?
-
-[Three](/enneagram-corner/enneagram-type-3) gets a hearing because she has pushed hard for her career. "There's certain things I work really hard for, like getting certain roles," she told Geist, naming _Mamma Mia_, _Les Mis_ and _Mean Girls_. After _Mean Girls_, she told CBC's [Q](https://www.cbc.ca/arts/q/amanda-seyfried-had-something-to-prove-after-mean-girls-1.7475651) in March 2025, "I needed to prove something as soon as humanly possible." That meant roles that "felt risky," including sexual ones. "And I was fully into it."
-
-For _Ann Lee_ she said, "I will campaign myself because there's a seat at the table for me, and I want to stay there." She told The Hollywood Reporter in 2025, "Recognition does help. It validates you. Can't deny that."
-
-The push was real. What it was for is the question. She framed the early risks as escaping a typecast: her next parts were "still blonde ingénues." And she distrusts hunger for recognition itself, saying of her Oscar nomination, "I was never desperate for it because that can really alter how you behave."
-
-Work rejection doesn't seem to be where the fear lives. Vogue reported that professional rejection didn't unnerve her ("It's the nature of the beast"). "Nothing can crush me completely, when it comes to work," she told PORTER. The fear sits elsewhere: live audiences, her body, her family. "Not one thing can crush my life, unless it has to do with my family."
-
 ## What the type doesn't explain
 
 Some of the record resists a tidy Six.
@@ -371,3 +343,45 @@ Ann Lee had the power and the will Seyfried says she lacks. She got there the wa
 Unafraid is not how Seyfried describes herself. From the outside, it can be what a prepared Six looks like.
 
 Then she goes home. "When I'm at home and the kids go to school, I sit on my heating pad in the window box," she told The Irish Times. "I watch the deer come in, around back by the bird house, and I hear the chickens and the peacocks. And it's like heaven on Earth."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 6 vs. Type 7, Type 9 and Type 3 for Amanda Seyfried</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 7?
+
+Seven is the strongest rival. It shares the head triad and its fear, and it matches much of Seyfried's public energy.
+
+The best evidence is in her own words. In a 2011 conversation with Justin Timberlake for [Interview](https://www.interviewmagazine.com/film/amanda-seyfried), she described herself as a kid: "I was sort of into everything because I had too much energy and I didn't know where to put it." In the same talk, after taking a risk on the film _Chloe_, she described letting go of how the work would land: "It's thrilling to just not care—unless, of course, you'd hurt somebody."
+
+In a 2026 [W](https://www.wmagazine.com/culture/amanda-seyfried-interview-testament-of-ann-lee-the-housemaid) interview, describing herself as a Sagittarius: "We are impulsive, chaotic, fiercely loving, love to socialize, get exhausted quite easily, and run on fumes." Her crafts, she told [The Irish Times](https://www.irishtimes.com/culture/film/2026/03/01/were-all-weird-actor-amanda-seyfried-on-her-new-york-farm-dublin-and-life-saving-hobbies/) in March 2026, fill her "with so much excitement." Her advice to young actors facing rejection sounds like a Seven's: "it's really hard not to take things personally," she said, and "the more hobbies you have, the better. I think hobbies have saved my life." Vogue's writer noted that she "accentuates the positive."
+
+That is real, and it belongs to her. Filling a life with exciting things so that rejection lands softly is close to the Seven's own defense.
+
+The difference shows when fear arrives. A Seven reframes toward the upside and moves outward, toward more options. Seyfried rehearses the downside, "preparing for the worst," and her stated default under fear points inward: "retreating into my nest." In the 2015 play she did talk herself into a positive frame ("mind over matter," she called it), but she used it to stay, not to look for a lighter exit. She stayed through about seven attacks. When _Mank_ terrified her, she borrowed her nerve from Fincher's certainty, not from the next possibility.
+
+One more piece comes with a caveat. In her twenties, Vogue reported, she "couldn't countenance" risks like "drinking too much alcohol, or doing any drugs at all, or staying out too late." "I would make plans and then just not go," she said. "I didn't enter that realm of nightclubs. I gotta give credit to my OCD." She credits the disorder, so this can't carry the case. It is still a young star turning down the exciting option, again and again.
+
+### Why not Type 9?
+
+[Nine](/enneagram-corner/enneagram-type-9) is the quieter alternative, and it has real evidence. The nest line could describe a Nine's inertia as easily as a Six's retreat. So could not wanting "to upset anybody" at 19. "I stay out of drama. I try to stay out of the fray," she told Who What Wear in 2025.
+
+She has described drifting more than once. In 2015 she took the two-hander she feared to escape "feeling lazy as an actor."
+
+In 2021 she told Geist that before Fincher called, she had been learning lines in the makeup trailer, "playing myself in certain roles" and "sometimes even wanting to go home." The pull home, she said, "only started after I started having kids"; her first child was born in 2017. An outside call ended that stretch, and she followed it with "a promise I made to myself" not to be lazy again.
+
+The discriminator is what happens to the fear. A Nine numbs it and drifts away from what it wants. Seyfried keeps naming hers, rehearses the worst case, and treats the pull home as something to fight. "There is that possibility of reverting," she told Stylist, "that's why I have to keep working on it." The pull home she describes also has a specific object, her children, not a general fading out.
+
+### Why not Type 3?
+
+[Three](/enneagram-corner/enneagram-type-3) gets a hearing because she has pushed hard for her career. "There's certain things I work really hard for, like getting certain roles," she told Geist, naming _Mamma Mia_, _Les Mis_ and _Mean Girls_. After _Mean Girls_, she told CBC's [Q](https://www.cbc.ca/arts/q/amanda-seyfried-had-something-to-prove-after-mean-girls-1.7475651) in March 2025, "I needed to prove something as soon as humanly possible." That meant roles that "felt risky," including sexual ones. "And I was fully into it."
+
+For _Ann Lee_ she said, "I will campaign myself because there's a seat at the table for me, and I want to stay there." She told The Hollywood Reporter in 2025, "Recognition does help. It validates you. Can't deny that."
+
+The push was real. What it was for is the question. She framed the early risks as escaping a typecast: her next parts were "still blonde ingénues." And she distrusts hunger for recognition itself, saying of her Oscar nomination, "I was never desperate for it because that can really alter how you behave."
+
+Work rejection doesn't seem to be where the fear lives. Vogue reported that professional rejection didn't unnerve her ("It's the nature of the beast"). "Nothing can crush me completely, when it comes to work," she told PORTER. The fear sits elsewhere: live audiences, her body, her family. "Not one thing can crush my life, unless it has to do with my family."
+
+</div>
+</details>

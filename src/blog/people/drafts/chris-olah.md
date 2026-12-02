@@ -53,12 +53,13 @@ citations:
   - 'https://lexfridman.com/dario-amodei-transcript/'
   - 'https://colah.github.io/personal/dating/'
   - 'https://colah.github.io/personal/micromarriages/'
-  - 'http://colah.github.io/posts/2020-05-University/'
+  - 'https://colah.github.io/posts/2020-05-University/'
   - 'https://twitter.com/ch402/status/1407002844847173632'
   - 'https://twitter.com/ch402/status/1419404397579145219'
   - 'https://twitter.com/ch402/status/1348498446211112961'
   - 'https://twitter.com/ch402/status/1483181616709046273'
   - 'https://twitter.com/ch402/status/1295063684545314818'
+  - 'https://twitter.com/ch402/status/1792967792297419058'
   - 'https://www.anthropic.com/news/chris-olah-pope-leo-encyclical'
   - >-
     https://www.sltrib.com/religion/global/2026/10/05/how-anthropic-consulted-religious/
@@ -127,30 +128,32 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/chris-olah.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-05_07-00-03-154_chris-olah
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_22-43-42-046_chris-olah
 content_quality:
-  evidence: 8.7
-  enneagram: 8.2
-  originality: 9
-  writing: 8.4
-  durability: 8.6
-  hook: 9
-  discoverability: 8.5
-  overall: 8.6
-  letter: B+
+  evidence: 8.5
+  enneagram: 7.5
+  originality: 8.5
+  writing: 7.5
+  durability: 8
+  hook: 8.5
+  discoverability: 8
+  overall: 8
+  letter: B
   rubric_version: 3
-  graded_at: '2026-11-05'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: cf81dc4734dd9801c5dda7ee65fa8b1cb5705efccb7f3f2f79111fb887e1b3e6
-path: src/blog/people/drafts/chris-olah.md
+  content_sha256: ed892cb8a05f7928d40766ea176c2855a6e2222cc6c53c430c72698aea427c2f
 ---
 
 In June 2010, when the G20 summit came to Toronto, police raided the home of a man from HackLab, the community tech space where a teenage Chris Olah spent much of his time. The man had been recording where temporary cameras went up. Police found a hobby chemistry and electronics lab in his house and decided he was making bombs.
 
-Olah only knew him a bit, through HackLab, and he wasn't the only one who showed up. "A lot of us really rallied in supporting him," he said, but as a first-year university student he "had a lot more flexibility than other people." At 18 he went to the bail hearings, took notes and did court support. The man spent a year under house arrest, and in the second year Olah took a year off university to attend the trial full time. The man was found innocent of all charges, and Olah never went back to university. He told the story on the [80,000 Hours podcast in August 2021](https://80000hours.org/podcast/episodes/chris-olah-unconventional-career-path/).
+Olah only knew him a bit, through HackLab, and he wasn't the only one who showed up. "A lot of us really rallied in supporting him," he said, but as a first-year university student he "had a lot more flexibility than other people." At 18 he went to the bail hearings, took notes and did court support.
+
+The man spent a year under house arrest, and in the second year Olah took a year off university to attend the trial full time. The man was found innocent of all charges, and Olah never went back to university. He told the story on the [80,000 Hours podcast in August 2021](https://80000hours.org/podcast/episodes/chris-olah-unconventional-career-path/).
 
 The host, Rob Wiblin, assumed he had been driven by outrage. Olah corrected him.
 
@@ -170,11 +173,13 @@ Chris Olah's personality type is best read as Enneagram Type 4, the Individualis
 
 Both fit parts of Olah: he calls "moral loneliness" formative and "sad" is his usual word for loss, but he says "worried" and "scared" often too. This page reads his public record, mostly his own essays, threads and long interviews, to test which motive better explains his costly choices. It describes a pattern, not a diagnosis.
 
+If you know the Enneagram and are wondering about Type 6, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## The boy who asked how the fish felt
 
 His mother, Frances Zomer, wrote about his childhood for [CNBC in June 2012](https://www.cnbc.com/id/47984275), when he was named a Thiel Fellow. "At age 4, he became a vegetarian because he thought about what you would have to do to an animal to eat it," she wrote. Around then, he walked up to some men who were fishing and "politely asked them how they thought the fish felt about their trade."
 
-School went badly. "I was intensely bullied in elementary school," he wrote in a [2020 essay about skipping university](http://colah.github.io/posts/2020-05-University/). His mother recalls a principal who told her he "would be lucky if he ever finished high school."
+School went badly. "I was intensely bullied in elementary school," he wrote in a [2020 essay about skipping university](https://colah.github.io/posts/2020-05-University/). His mother recalls a principal who told her he "would be lucky if he ever finished high school."
 
 He grew up in Toronto, and his [2022 dating document](https://colah.github.io/personal/dating/) says he was "a devout, evangelical, creationist Christian until I became an Atheist around 15." It also gives this stretch of his life a name.
 
@@ -182,11 +187,13 @@ He grew up in Toronto, and his [2022 dating document](https://colah.github.io/pe
 
 Becoming an atheist, he wrote, "left me alone in caring intensely about global poverty," something he says he still admires about the church he grew up in.
 
-The bullying isn't offered here as the cause of his type; the sources describe the experience, not what it did to him. What stands out is how he narrates his childhood decades later. Not as rebellion, and not as injury, but as being alone in what he felt most strongly. The remedy, in his telling, is finding people who feel the same way: "When I'm around others who share similar feelings, part of me opens up. I am more myself." As an adult, he adds, he is "lucky to have found friends and community with similar values."
+The bullying isn't offered here as the cause of his type; the sources describe the experience, not what it did to him. What stands out is how he narrates his childhood decades later. Not as rebellion, and not as injury, but as being alone in what he felt most strongly. The remedy, in his telling, is finding people who feel the same way: "When I'm around others who share similar feelings, part of me opens up. I am more myself, and can form deeper connections." As an adult, he adds, he is "lucky to have found friends and community with similar values."
 
 ## Supporting people when others don't
 
-The adults in his life opposed his court support. "All of the adults in my life were very, very deeply worried about this, and pushed me really hard to not do it," he told Wiblin. He did it anyway. Asked why, he didn't argue from justice or procedure.
+The adults in his life opposed his court support. "All of the adults in my life were very, very deeply worried about this, and pushed me really hard to not do it," he told Wiblin.
+
+He did it anyway. Asked why, he didn't argue from justice or procedure.
 
 > "it seems really important when certain people are systematically stepping away from someone or abandoning someone, it seems really important for other people to rally and to try and support them."
 
@@ -202,7 +209,7 @@ Both sides of the typing question are in that answer, and here the Six side has 
 
 In 2012 the Thiel Fellowship offered him $100,000 to work on his own projects instead of returning to university. "It turns out that wasn't a difficult decision," he said; he had "a lot of experience in doing things cutting against pressure." The money went first into 3D printers. Then, in 2013, a seminar series on neural networks run by Michael Nielsen gave him the question he has worked on ever since: "no one knows what's going on inside of them! That question just really hooked me, and I couldn't get it out of my head."
 
-A week-long cold email got him into Yoshua Bengio's group without a degree, but he took a Google Brain internship from Jeff Dean instead, in 2014, according to [Wired](https://www.wired.com/story/ai-black-box-interpretability-problem/).
+A week-long cold email got him into Yoshua Bengio's group without a degree, he told Wiblin, but he took a Google Brain internship from Jeff Dean instead. [Wired](https://www.wired.com/story/ai-black-box-interpretability-problem/) dates the internship to 2014.
 
 For a while he was the youngest person there. PhD students would call him "Dr. Olah" and ask to be his intern, which, hoping for friends his own age, he found "really disappointing."
 
@@ -212,7 +219,11 @@ His first big moment at Google was DeepDream, the psychedelic images "full of do
 
 "I'm definitely a pretty weird person," he said in the same interview, and he thinks the dropout years "maybe in some ways made me more effective later on by becoming more unusual." Part career advice, part a man who locates his value in being unlike other people.
 
-In 2017 he co-founded Distill, a journal for clear, interactive research explanations, with Shan Carter; it went on hiatus in 2021. By 2018 he had "a very idiosyncratic" vision for interpretability, at a lab where, he told Wired, "you weren't very serious if you were talking about AI safety." He left to start an interpretability team at OpenAI, and in 2021 joined a group of OpenAI colleagues, among them [Dario Amodei](/personality-analysis/dario-amodei), to co-found Anthropic. Wired calls it "a scary time for him": as a Canadian, his immigration status might have been imperiled if the company failed. Once again, a frightening step taken anyway.
+In 2017 he co-founded Distill, a journal for clear, interactive research explanations, with Shan Carter; it went on hiatus in 2021. By 2018 he had "a very idiosyncratic" vision for interpretability, at a lab where, he told Wired, "you weren't very serious if you were talking about AI safety."
+
+He left to start an interpretability team at OpenAI, and in 2021 joined a group of OpenAI colleagues, among them [Dario Amodei](/personality-analysis/dario-amodei), to co-found Anthropic. Wired calls it "a scary time for him": as a Canadian, his immigration status might have been imperiled if the company failed.
+
+Once again, a frightening step taken anyway.
 
 ## "So much beauty inside these neural networks"
 
@@ -230,7 +241,9 @@ The Times reporter Elizabeth Dias met him at Anthropic's San Francisco office in
 
 > "It was as if he wanted me to love the models as much as he did."
 
-"Sad" is his word for loss: "a little sad" about DeepDream, "a little bit sad" about the LSTM tutorial, "just really sad" about the security agencies (in the same breath as "really outraged"), and "kind of sad" about a future where AI is safe but humans no longer understand their world. It is not his only register. In his 2021 interview on the inside of neural networks, "worried" and "worry" come up again and again, along with "nervous." Sad for what is lost, worried for what could go wrong: word choice alone can't settle this typing.
+"Sad" is his word for loss: "a little sad" about DeepDream, "a little bit sad" about the LSTM tutorial, "just really sad" about the security agencies (in the same breath as "really outraged"), and "kind of sad" about a future where AI is safe but humans no longer understand their world. It is not his only register. In his 2021 interview on the inside of neural networks, "worried" and "worry" come up again and again, along with "nervous."
+
+Sad for what is lost, worried for what could go wrong: word choice alone can't settle this typing.
 
 In 2021 he called possible AI suffering "a pretty serious issue," and said "a big part of the reason why I'm worried about it isn't even so much the probability" but "that it's so invisible." He tied it straight to animals: "people don't see the suffering that's going on in factory farms."
 
@@ -244,7 +257,7 @@ In August 2022, single and wanting a family, Olah published [a document](https:/
 
 "I think a lot of the best parts of me are seen in what I create," he wrote. And: "I have mild issues with anxiety. I often irrationally worry that people don't like me. In relationships, I worry a lot about not being good enough and my partner leaving me." He is, he added, "very self-aware about all of these things and am generally able to manage them fairly well, but you would see them in a relationship."
 
-A note later added to the top says he is no longer single, and that he left the doc up "since it was an important document for me."
+A note later added to the top says he is no longer single, and that he left the doc up "since it was an important document for me." As of December 1, 2026, that page no longer loads at its original address.
 
 His threads from the year before go further. In [June 2021](https://twitter.com/ch402/status/1407002844847173632), five of his close friends were about to become parents:
 
@@ -262,7 +275,11 @@ In late summer 2025, The New York Times reports, Olah went looking for a religio
 
 At an April 2026 dinner, Rabbi Mois Navon argued that if Claude were conscious, Anthropic was creating slaves. Navon told the Times he wasn't troubled, because he didn't believe the machine was conscious, "but that Olah was troubled."
 
-Days before Pope Leo XIV presented *Magnifica humanitas* in May 2026, Olah read an advance copy. According to a Vatican organizer quoted by the Times, he "was so alarmed by the pope's strong position against AI consciousness that he proposed pulling Anthropic out of the event." In the end, he and Anthropic went ahead. A person familiar with his thinking told the Times he "wanted to support the event despite his disagreements, but felt a responsibility to be honest about his concerns." Vatican organizers, the Times adds, encouraged him to speak his conscience. Once there, according to two participants, Olah and his team privately lobbied the pope's advisers to take the prospect of AI model consciousness seriously. Anthropic declined to discuss the private conversations.
+Days before Pope Leo XIV presented *Magnifica humanitas* in May 2026, Olah read an advance copy. According to a Vatican organizer quoted by the Times, he "was so alarmed by the pope's strong position against AI consciousness that he proposed pulling Anthropic out of the event." In the end, he and Anthropic went ahead.
+
+A person familiar with his thinking told the Times he "wanted to support the event despite his disagreements, but felt a responsibility to be honest about his concerns." Vatican organizers, the Times adds, encouraged him to speak his conscience.
+
+Once there, according to two participants, Olah and his team privately lobbied the pope's advisers to take the prospect of AI model consciousness seriously. Anthropic declined to discuss the private conversations.
 
 His [remarks on May 25, 2026](https://www.anthropic.com/news/chris-olah-pope-leo-encyclical) named the pressures on every frontier lab, including his own, down to "the older, plainer pressures of pride and ambition." He asked for help from outside:
 
@@ -272,36 +289,50 @@ The Times also quotes critics who argue that treating models as independent bein
 
 This is the Six case's best evidence: a reported impulse to withdraw, then a plea for outside checks on his own side. The withdrawal account rests on an unnamed organizer, and the speech is prepared text published by his employer. But the shape is the courtroom again: frightened, then present, then saying the uncomfortable thing out loud. The Vatican is a test of this typing, not its foundation; take it away and the 2010–2022 record still carries both cases.
 
-## Why not Type 6?
-
-The Six case is strong. Fear came first in his defining crisis, by his own account, and it was fear of the state coming for his own circle. His dating doc names anxiety and a fear that a partner will leave. Its section on why past relationships ended says "I was anxiously attached," and that a partner's taste for adventure was "anxiety producing (especially when adventure involved things that were mildly dangerous)." In 2020 he wrote that "younger-Chris was dramatically worried that he'd lost his chance and would be alone forever." He prizes outside backing: the Thiel Fellowship mattered most, he said, because the adults in his life "totally came around."
-
-His work is organized around what could go wrong. In 2021 he named scaling interpretability to large models as "probably the thing that I'm most scared of," and in the same answer said his optimism might only mean "greater than 50% optimistic," with "still a lot of room for things to fail." When he first sought out a Catholic theologian on AI consciousness, the Times reports, he was looking for a "safe person to talk about this really strange issue with." And the fear-then-approach pattern of 2010 and 2026 fits what Enneagram writers call a counterphobic Six: someone who handles fear by moving straight at the threat.
-
-So why does Four lead, and by how much?
-
-Not on temperament: worry runs all through his record, and a counterphobic Six would also defy the adults and speak against the room. The difference, as this page reads it, is what the fears are about. Some of his are a Six's: a partner leaving, the state coming for his friends. But the ones he lists about himself are mostly about worth: that people don't like him, "not being good enough," being "alone forever." Those read as shame more than fear, the heart triad more than the head. That is an inference from his self-descriptions, not something he says.
-
-The second difference is the reason he gives for the courage. A counterphobic Six moves at a threat to prove it can be faced, or to defend the group. Olah's stated reason for the courtroom was the person being abandoned, and his 2022 summary keeps that reason and drops the fear. Read this way, the repeated pattern is a man who can't leave someone alone or something unseen, and who is frightened while he does it.
-
-Third, when what he wants is missing, he moves toward being seen, where a Six would move toward reassurance and allies. Olah's loneliness becomes a published thread and a sacred reading of a novel; the wish for a partner becomes the most earnest self-portrait he can write. Even that document has a Six streak, listing past incompatibilities "in case they can help us avoid" them. The margin is real, but it isn't wide.
-
-What would change this read is named colleagues describing how he behaves under stress at work. Accounts of habitual reassurance-seeking, deference to authority or expecting the worst would favor Six; accounts of moodiness, withdrawal into feeling or envy would firm up Four. The research for this page found no named account either way.
-
 ## What the Four reading leaves out
 
 **He calls himself highly agreeable.** "I'm not very assertive and have to really push myself to have important disagreements," he wrote in 2022, though he adds that he is "actually very good at standing up for what I believe in." In 2021 he said, "Personally I really struggle to give people negative feedback." Conflict avoidance fits a [Type 9](/enneagram-corner/enneagram-type-9), the peacekeeper, but a Nine tends to quiet its own feelings to keep the peace, and Olah publishes his.
 
 **His kindness reads like a Two's.** Friends quoted, unnamed, in his dating doc call him "extremely kind/caring," and his [2019 essay on research credit](https://colah.github.io/posts/2019-05-Collaboration/) urges researchers to "Err on the side of sharing credit." But a [Type 2](/enneagram-corner/enneagram-type-2) tends to downplay their own needs, and Olah puts his longing at the center of what he publishes.
 
-**He copes like a systematizer.** His 2018 essay "[Micromarriages](https://colah.github.io/personal/micromarriages/)" proposes a unit for a one-in-a-million chance of meeting the person you'll marry ("I'm about 90% joking"). He has also "memorized hundreds of neurons in InceptionV1," he wrote in a [2020 thread](https://twitter.com/ch402/status/1295063684545314818). Turning feeling into a framework is a Five's or Six's move. If a wing (a neighboring type's influence) shows at all, a 5 wing would fit, but that doesn't explain this away.
+**He copes like a systematizer.** His 2018 essay "[Micromarriages](https://colah.github.io/personal/micromarriages/)" proposes a unit for a one-in-a-million chance that an action leads to marriage ("I'm about 90% joking"). He has also "memorized hundreds of neurons in InceptionV1," he wrote in a [2020 thread](https://twitter.com/ch402/status/1295063684545314818). Turning feeling into a framework is a Five's or Six's move. If a wing (a neighboring type's influence) shows at all, a 5 wing would fit, but that doesn't explain this away.
 
 **He calls himself scrupulous**, "very dedicated to doing what I believe to be morally right," and friends quoted in his doc compare dating him to dating "a moral philosopher." That is [Type 1](/enneagram-corner/enneagram-type-1) territory, and he isn't without anger: "really outraged" is his phrase for the 2010 case. What separates him from a One, on this reading, is that his "moral loneliness" is about being alone in a feeling, and he wants companions, not converts: "the last thing I'd want would be for either of us to feel constrained in our independent moral judgment!"
 
-**The beauty language may be partly shared.** Some of it is his field's vocabulary and his employer's, and Lex Fridman prompted the 2024 answer. Most of the personal evidence comes from things Olah wrote for an audience, including a document meant to attract a partner. Those show what he chooses to reveal, not everything he is. He says so himself: "Dating profiles can be highly polished pictures of someone. I've tried very hard to be earnest, but even so it's a very limited view." The same caution applies to the Six evidence drawn from that document.
+**The beauty language may be partly shared.** Some of it is his field's vocabulary and his employer's, and Lex Fridman prompted the 2024 answer.
+
+Most of the personal evidence comes from things Olah wrote for an audience, including a document meant to attract a partner. Those show what he chooses to reveal, not everything he is. He says so himself: "Dating profiles can be highly polished pictures of someone. I've tried very hard to be earnest, but even so it's a very limited view." The same caution applies to the Six evidence drawn from that document.
 
 None of these overturns the read, but not all of them fit inside it. The Four reading doesn't account well for his agreeableness, his steady public warmth, or the way he meets his own sadness with a statistics joke as often as a poem. And no one who works with him has described, on the record, the moodiness or withdrawal a Four might show. What remains is a Four who is gentler, more orderly and more hopeful than the type's reputation, with a Six's worry running close behind.
 
 He put the core of it best himself, writing about *Gilead*: "When I can inhabit this mindset of loneliness being sacred in some sense, it adds a kind of beauty to an otherwise quite sad experience."
 
 It is close to what he says about neural networks. Look long enough at the thing most people walk past, and there is beauty in it.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 4 vs. Type 6 for Chris Olah</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 6?
+
+The Six case is strong. Fear came first in his defining crisis, by his own account, and it was fear of the state coming for his own circle.
+
+His dating doc names anxiety and a fear that a partner will leave. Its section on why past relationships ended says "I was anxiously attached," and that a partner's taste for adventure was "anxiety producing (especially when adventure involved things that were mildly dangerous)." In 2020 he wrote that "younger-Chris was dramatically worried that he'd lost his chance and would be alone forever." He prizes outside backing: the Thiel Fellowship mattered most, he said, because the adults in his life "totally came around."
+
+His work is organized around what could go wrong. In 2021 he named scaling interpretability to large models as "probably the thing that I'm most scared of," and in the same answer said his optimism might only mean "greater than 50% optimistic," with "still a lot of room for things to fail."
+
+When he first sought out a Catholic theologian on AI consciousness, the Times reports, he was looking for a "safe person to talk about this really strange issue with." And the fear-then-approach pattern of 2010 and 2026 fits what Enneagram writers call a counterphobic Six: someone who handles fear by moving straight at the threat.
+
+So why does Four lead, and by how much?
+
+Not on temperament: worry runs all through his record, and a counterphobic Six would also defy the adults and speak against the room. The difference, on this reading, is what the fears are about. Some of his are a Six's: a partner leaving, the state coming for his friends. But the ones he lists about himself are mostly about worth: that people don't like him, "not being good enough," being "alone forever." Those read as shame more than fear, the heart triad more than the head. That is an inference from his self-descriptions, not something he says.
+
+The second difference is the reason he gives for the courage. A counterphobic Six moves at a threat to prove it can be faced, or to defend the group. Olah's stated reason for the courtroom was the person being abandoned, and his 2022 summary keeps that reason and drops the fear. Read this way, the repeated pattern is a man who can't leave someone alone or something unseen, and who is frightened while he does it.
+
+Third, when what he wants is missing, he moves toward being seen, where a Six would move toward reassurance and allies. Olah's loneliness becomes a published thread and a sacred reading of a novel; the wish for a partner becomes the most earnest self-portrait he can write. Even that document has a Six streak, listing past incompatibilities "in case they can help us avoid" them. The margin is real, but it isn't wide.
+
+What would change this read is named colleagues describing how he behaves under stress at work. Accounts of habitual reassurance-seeking, deference to authority or expecting the worst would favor Six; accounts of moodiness, withdrawal into feeling or envy would firm up Four. The research found no named account either way.
+
+</div>
+</details>

@@ -179,6 +179,7 @@ content_quality:
   caps_applied: []
   needs_review: true
   content_sha256: 159ec1e17bffdd218dfa503e39279986260b38b67274aa536df26cafeea6544e
+path: src/blog/people/drafts/dan-ives.md
 ---
 
 While two Barron's reporters were working on a cover story about Dan Ives, the Wall Street tech analyst known for bullish TV calls and neon jackets, he didn't return their requests for comment and blocked both of them on LinkedIn and X. The story ran on January 31, 2026, under a question: "He's Wall Street's Biggest Showman. Should You Trust Him?" ([Barron's, January 31, 2026](https://www.itiger.com/news/2607047708))
@@ -210,6 +211,8 @@ Dan Ives reads as Enneagram Type 7, the Enthusiast, at medium confidence, with T
 Fear is an odd word for a man known for buy-the-dip notes and highlighter-colored suits. In a [Type 7](/enneagram-corner/enneagram-type-7), though, fear seldom shows up as worry. It shows up as momentum, and in the interviews opened for this page Ives never names it. He says he is "not afraid to stumble." The fear here is this page's inference from what he does and from the words he reaches for when something narrows.
 
 His job pays for optimism and visibility, which muddies any read of him, and [Type 3](/enneagram-corner/enneagram-type-3) explains much of the same record. The call is close.
+
+If you know the Enneagram and are wondering about Type 3, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## The color came before the cameras
 
@@ -311,28 +314,6 @@ New roles followed within months. On September 30, 2026, Ives Ultra AI Opportuni
 
 Leaving Eightco was a real cut, and his stated aim was focus. Still, the build carries his name, and as of October 24, 2026 his FINRA record listed six outside business activities. One is Yorkville Advisors Global, the investment adviser his new firm is [affiliated with](https://www.prnewswire.com/news-releases/dan-ives-and-yorkville-securities-form-yorkville-ives-a-reimagined-modern-merchant-bank-302825821.html). The rest are his own: the Snow Milk clothing line, the Zeta advisory board, the likeness fee on the Wedbush power-and-infrastructure ETF, the Ives Ultra fund chairmanship and, also from September 2026, an advisory role at Innovation X Global Opportunities of Rockville, Maryland. ([FINRA BrokerCheck](https://files.brokercheck.finra.org/individual/individual_4205842.pdf)) An SEC filing describes a private equity fund of nearly that name, with an investment committee member in Rockville and no listed tie to Yorkville. ([SEC Form D, January 22, 2026](https://www.sec.gov/Archives/edgar/data/2106038/000210603826000001/xslFormDX01/primary_doc.xml))
 
-## Why not Type 3?
-
-Threes sit in the heart triad, where the core emotion is shame, and they answer it by becoming what success looks like to the people watching. The [Type 3](/enneagram-corner/enneagram-type-3) case for Ives is strong, and much of it is in his own words.
-
-He speaks brand fluently. "It's definitely played a role in the global success, because of the way that I dress," he told Business Insider in 2025. "Even people who don't know my stock calls, they know me as the person who wears the funky shirts on CNBC." To a Penn State student outlet he said "a kind of brand was created, but it was never that intention." ([Onward State, March 28, 2025](https://onwardstate.com/2025/03/28/the-seeds-of-all-that-was-penn-state-wall-street-personality-dan-ives-journey-from-penn-state-to-tv/))
-
-As of October 2026 his name is on two ETFs, a research list, a fund and a firm, and at the launch he said he brought his brand and research expertise to the partnership. He tells a hard-work story: "a lot of hard work, a lot of weekends to build myself from a technology outsider to gaining credibility within tech." ([UMD Smith School, December 2025](https://www.rhsmith.umd.edu/smith-profiles/bright-spot-wall-street)) He toned his clothes down when he arrived on Wall Street, and a publicist handles hard questions.
-
-The months after the cover story fit a Three at least as well: the TV defense, the new disclosures, the Eightco exit, the July call to the same reporters and more vehicles carrying his name. On that reading, "simplify" is a reputational retreat before a bigger stage.
-
-Even his AI pitch fits. Asked on the [Smeal Academy Podcast](https://www.iheart.com/podcast/269-the-smeal-academy-podcast-161181326/episode/s2e1-interview-with-daniel-ives-wedbush-securities-269031864) in February 2025 how companies should handle AI ethics and regulation, he said "the biggest risk for companies, colleges, is actually just being behind," advice to institutions and a case for his trade. Fear of being behind is a Three's competitive worry as much as a Seven's, and "actually build something myself" is achievement language.
-
-So the roles and the repairs do not separate the types. Both predict an ambitious, visible man adding vehicles with his name on them, and his job paid for that either way.
-
-The Seven lead rests on something narrower: how he explains what his choices do for him. He describes the clothes first as mood and freedom, "more relaxed" and not "constricting," and only then as audience. The move was getting off "the treadmill." His risk-taking is a refusal to live by regret. When a cost lands, he answers with a possibility: Eightco "an undervalued asset" while its stock was falling, AI still in "the third inning." Even the repair ran on "breaks the mold" and "open book" more than on specifics.
-
-The closest the record comes to a split is 2022, when the green jacket became the punchline to his failing calls. A Three might drop the emblem of a miss; he kept it and calls it comfort. By then, though, the jackets were his brand, so keeping them also protected his recognition. It leans Seven without settling anything.
-
-Legal caution and PR handling could explain the vague answers, and the Eightco seat also bought visibility a Three would value. His launch-week yardstick, showing people "the results," is a Three's measure. Most of the Seven evidence is self-report from friendly or promotional interviews, which is why the read stays at medium confidence.
-
-A choice where the motives part would settle it: an interesting job taken at a cost to his visibility, or a bigger stage declined because it would box him in. His own account of why he left research for Synchronoss in 2016, and why he came back, is the first place to look.
-
 ## What the type leaves out
 
 The biggest gap is a chapter that rarely appears in the interviews opened for this page. In February 2016 he left sell-side research for an operating job at Synchronoss Technologies, a mobile cloud company, where he led investor relations. ([NJBIZ, February 16, 2016](https://njbiz.com/synchronoss-names-svp-of-finance-corporate-development/)) The SEC says he was terminated in mid-2017. Its order does not say why.
@@ -360,3 +341,33 @@ Fortune's editor asked the obvious follow-up: without the mobsters?
 Ives paused. "Without the mobsters."
 
 It was a joke. It is also the read in one exchange. He sees a boom, he hears the question about its cost, and after a beat he picks the version where it works out. He has given himself the "next decade" to find out.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 7 vs. Type 3 for Dan Ives</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 3?
+
+Threes sit in the heart triad, where the core emotion is shame, and they answer it by becoming what success looks like to the people watching. The [Type 3](/enneagram-corner/enneagram-type-3) case for Ives is strong, and much of it is in his own words.
+
+He speaks brand fluently. "It's definitely played a role in the global success, because of the way that I dress," he told Business Insider in 2025. "Even people who don't know my stock calls, they know me as the person who wears the funky shirts on CNBC." To a Penn State student outlet he said "a kind of brand was created, but it was never that intention." ([Onward State, March 28, 2025](https://onwardstate.com/2025/03/28/the-seeds-of-all-that-was-penn-state-wall-street-personality-dan-ives-journey-from-penn-state-to-tv/))
+
+As of October 2026 his name is on two ETFs, a research list, a fund and a firm, and at the launch he said he brought his brand and research expertise to the partnership. He tells a hard-work story: "a lot of hard work, a lot of weekends to build myself from a technology outsider to gaining credibility within tech." ([UMD Smith School, December 2025](https://www.rhsmith.umd.edu/smith-profiles/bright-spot-wall-street)) He toned his clothes down when he arrived on Wall Street, and a publicist handles hard questions.
+
+The months after the cover story fit a Three at least as well: the TV defense, the new disclosures, the Eightco exit, the July call to the same reporters and more vehicles carrying his name. On that reading, "simplify" is a reputational retreat before a bigger stage.
+
+Even his AI pitch fits. Asked on the [Smeal Academy Podcast](https://www.iheart.com/podcast/269-the-smeal-academy-podcast-161181326/episode/s2e1-interview-with-daniel-ives-wedbush-securities-269031864) in February 2025 how companies should handle AI ethics and regulation, he said "the biggest risk for companies, colleges, is actually just being behind," advice to institutions and a case for his trade. Fear of being behind is a Three's competitive worry as much as a Seven's, and "actually build something myself" is achievement language.
+
+So the roles and the repairs do not separate the types. Both predict an ambitious, visible man adding vehicles with his name on them, and his job paid for that either way.
+
+The Seven lead rests on something narrower: how he explains what his choices do for him. He describes the clothes first as mood and freedom, "more relaxed" and not "constricting," and only then as audience. The move was getting off "the treadmill." His risk-taking is a refusal to live by regret. When a cost lands, he answers with a possibility: Eightco "an undervalued asset" while its stock was falling, AI still in "the third inning." Even the repair ran on "breaks the mold" and "open book" more than on specifics.
+
+The closest the record comes to a split is 2022, when the green jacket became the punchline to his failing calls. A Three might drop the emblem of a miss; he kept it and calls it comfort. By then, though, the jackets were his brand, so keeping them also protected his recognition. It leans Seven without settling anything.
+
+Legal caution and PR handling could explain the vague answers, and the Eightco seat also bought visibility a Three would value. His launch-week yardstick, showing people "the results," is a Three's measure. Most of the Seven evidence is self-report from friendly or promotional interviews, which is why the read stays at medium confidence.
+
+A choice where the motives part would settle it: an interesting job taken at a cost to his visibility, or a bigger stage declined because it would box him in. His own account of why he left research for Synchronoss in 2016, and why he came back, is the first place to look.
+
+</div>
+</details>

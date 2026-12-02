@@ -7,12 +7,12 @@ description: >-
   looking mediocre, not a need for control, makes her an Enneagram Type 3, not a
   Type 8.
 author: DJ Wayne
-date: '2026-11-19'
-lastmod: '2026-11-19'
+date: '2026-12-01'
+lastmod: '2026-12-01'
 loc: 'https://9takes.com/personality-analysis/quenlin-blackwell'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: 3
 type:
   - creator
@@ -116,9 +116,9 @@ faqs:
     answer: >-
       Quenlin Blackwell, born January 17, 2001, is an American comedian, model
       and content creator raised in the Dallas suburbs. She broke through on
-      Vine as a teenager, launched the YouTube series Feeding Starving
-      Celebrities in 2025, walked the Victoria's Secret Fashion Show in October
-      2025 and played a version of herself in HBO's I Love LA.
+      Vine as a teenager, hosts the YouTube series Feeding Starving Celebrities,
+      walked the Victoria's Secret Fashion Show in October 2025 and played a
+      version of herself in HBO's I Love LA.
     anchor: what-is-quenlin-blackwells-personality-type
 production_pretext:
   status: ready
@@ -132,25 +132,26 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/quenlin-blackwell.md
 editorial_workflow:
   version: 3
   run_dir: >-
-    docs/content-analysis/pipeline-logs/2026-11-19_07-00-06-124_quenlin-blackwell
+    docs/content-analysis/pipeline-logs/2026-12-01_22-19-26-378_quenlin-blackwell
 content_quality:
   evidence: 8
   enneagram: 7.8
   originality: 8.4
-  writing: 8
-  durability: 8.2
-  hook: 8.5
-  discoverability: 7.8
+  writing: 7.8
+  durability: 8.3
+  hook: 8.6
+  discoverability: 8
   overall: 8.1
   letter: B
   rubric_version: 3
-  graded_at: '2026-11-19'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: 6bf1cc60dd1dc7be78d5e25e9e2714d9c44c737fc8987a744ff1b41c61fd8f0e
+  content_sha256: 845205ba02b16f87345cc96551c38a0a4a3714cc03fab4201764b802dbabd49e
 ---
 
 At 22, by her own count, Quenlin Blackwell shaved her head, slept on the floor and stopped looking in mirrors.
@@ -165,15 +166,17 @@ Outside input had been there almost from the start. She grew up in a suburb nort
 
 The internet was her relief from that. What came after is this analysis's reading, and the evidence is in her habits, not in that line: Blackwell does not argue for her worth. She works until nobody can miss it.
 
-Quenlin Riquera Blackwell was born on January 17, 2001 ([Dazed, September 13, 2023](https://www.dazeddigital.com/life-culture/article/60771/1/quenlin-blackwell-is-in-her-bad-bitch-era-autumn-2023-issue)). Her family moved from Cincinnati to the Dallas suburbs when she was about three, after her father went to jail ([PAPER](https://www.papermag.com/quen-blackwell-cover)). She remembers love there too: "I have a family that gets through life through jokes, so it was a great upbringing," she told Dazed. Her comedy, she says, comes from "trying to make my aunts and uncles laugh at the table" ([THR, June 15, 2026](https://www.hollywoodreporter.com/lifestyle/lifestyle-news/quenlin-blackwell-feeding-starving-celebrities-youtube-acting-1236620020)).
+Quenlin Riquera Blackwell was born on January 17, 2001 ([Dazed, September 13, 2023](https://www.dazeddigital.com/life-culture/article/60771/1/quenlin-blackwell-is-in-her-bad-bitch-era-autumn-2023-issue)). Her family moved from Cincinnati to the Dallas suburbs when she was about three ([PAPER](https://www.papermag.com/quen-blackwell-cover)), after her father went to jail ([Dazed](https://www.dazeddigital.com/life-culture/article/60771/1/quenlin-blackwell-is-in-her-bad-bitch-era-autumn-2023-issue)). She remembers love there too: "I have a family that gets through life through jokes, so it was a great upbringing," she told Dazed. Her comedy, she says, comes from "trying to make my aunts and uncles laugh at the table" ([THR, June 15, 2026](https://www.hollywoodreporter.com/lifestyle/lifestyle-news/quenlin-blackwell-feeding-starving-celebrities-youtube-acting-1236620020)).
 
-She went viral on Vine in her early teens, moved to Los Angeles at 17 and signed with UTA in February 2021 and CAA in October 2024. She made her runway debut for Off-White in March 2024 and walked the Victoria's Secret Fashion Show in October 2025 ([Wikipedia](https://en.wikipedia.org/wiki/Quenlin_Blackwell)). She launched the YouTube series _Feeding Starving Celebrities_ in 2025 and played a heightened version of herself in Sennott's HBO series _I Love LA_, which premiered that November ([THR](https://www.hollywoodreporter.com/lifestyle/lifestyle-news/quenlin-blackwell-feeding-starving-celebrities-youtube-acting-1236620020)).
+She went viral on Vine in her early teens, moved to Los Angeles at 17 and signed with UTA in February 2021 and CAA in October 2024. She made her runway debut for Off-White in March 2024 and walked the Victoria's Secret Fashion Show in October 2025 ([Wikipedia](https://en.wikipedia.org/wiki/Quenlin_Blackwell)). She hosts the YouTube cooking series _Feeding Starving Celebrities_ and played a heightened version of herself in Sennott's HBO series _I Love LA_, which premiered in November 2025 ([THR](https://www.hollywoodreporter.com/lifestyle/lifestyle-news/quenlin-blackwell-feeding-starving-celebrities-youtube-acting-1236620020)).
 
 ## What is Quenlin Blackwell's personality type?
 
 Quenlin Blackwell is an Enneagram Type 3, the Achiever. She has measured herself against what an audience can see since her first viral video, took acting classes for three years so she would never look like a fool on set, and says her only impostor feeling comes from how she looks.
 
 This is a reading of her public words and choices, not a diagnosis, and nearly all of it rests on her own interviews.
+
+If you know the Enneagram and are wondering about Type 8, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## Shame, and an audience
 
@@ -277,32 +280,6 @@ Followers read it as a prank, and some had doubted it from the start. Insider, c
 
 The bit fits the comedy she has always made, committed to the end. It is also a puzzle for the Three reading, since a Three guarding her image doesn't usually stage a money plea some viewers would take at face value. One reading is that for her the bit is the product. That explains the bit. It doesn't answer the critics, whose point is that asking an audience for money, even as a joke, is still asking.
 
-## Why not Type 8?
-
-The [Type 8](/enneagram-corner/enneagram-type-8), the Challenger, is the strongest rival, and the case for it is serious.
-
-She is blunt and knows it. "I'm always told, 'It's the delivery, Quenlin,'" she told Sennott, and "I'm so good at a rebuttal." She describes building her career alone: "I picked myself up from the fucking dirt to be in these positions." She told Office she is "independent. Like, I don't fucking need anybody." With a broken arm, she said, she would grab the phone from whoever called the ambulance.
-
-She refuses to shrink. Told by a boyfriend that she was always so loud, she said to Office, "I will proudly wear 'Angry Black Woman' on my chest if that means that I get to express all my emotions to 100% of what needs to be expressed." ([Office](https://officemagazine.net/node/5974)) Of streaming: "it gives a sort of digital slavery vibe to me, and I don't want to be a slave." ([Complex, August 2025](https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/quenlin-blackwell-praises-kai-cenat-ishowspeed-would-never-stream))
-
-She goes after money too. She named the pay gap on the record and said, "I'll get my due soon and it will be great." Then she built a team and signed with CAA. On doubters she told Dazed, "I'm not going to convince you how hard I am. If you can't see it, then I'm glad you don't know because you don't get it."
-
-An Eight could say every one of those lines.
-
-The difference is in the reasons she gives. The money pivot didn't start with a fight over control. It started with peers buying houses. The doubters line comes in a passage about not being pigeonholed, and her method there is display, not defiance: "If you think of yourself as a multidimensional, multi-talented person and show that consistently, there is no way to pigeonhole that." She manages how her range is seen, the same habit behind the acting classes, the likes benchmark and the grade for every photo.
-
-The platforms question cuts both ways. Hughes asked it right after Blackwell said she didn't respect the Vine stars who demanded money from Vine.
-
-> "I think they owe me everything."
-
-"But am I gonna get it? Probably not. So I'm not gonna be like, 'Give it to me.'" She added, "Now, I should want more. I should fight for more," and "I think creators do deserve more money." She named the fight and passed on it. Her reason was a life outside the grind: "I want a life," and "I like to have secrets." An Eight guarding her territory could say that too.
-
-Her volume is where the reasons separate. The rebuttal story ends with people being afraid to tell her the truth about men she dates, and her conclusion: "Oh, no. I need to be a little bit softer." That one is about losing honest advice, and an Eight could reach it. The sharper line came on _Please Explain_: asked whether she is insecure about being loud, she said yes, after thanking Hughes for "liking the things that I'm insecure about."
-
-Eights can know their force is a lot. Feeling insecure about how it comes across is the heart triad's worry.
-
-The last test is where her fraud feeling lives. She never feels like an impostor about the career she built. She feels it when her outfit doesn't match the vibe. An Eight's soft spot is being controlled or caught weak. Hers is how she looks.
-
 ## What the Three doesn't explain
 
 Some of her doesn't fit the type neatly. The bluntness and hyper-independence run hotter than a Three usually shows. She offers her own explanation: "I feel like Texas taught me how to deal with the entertainment industry because people have different feelings than they say to your face." In the same answer she tied that to "growing up Black in the south." That may be a learned defense more than a core motive.
@@ -326,3 +303,37 @@ The same shift shows up in acting. "I feel like the internet gives you this skew
 In April 2026 she spent Coachella without her phone. "I have had a phone addiction since I was 10 years old. I finally feel free," she told W. Her advice for the weekend: "But do you actually want to be there, or does your ego want to be there? Where does your heart want to be?" ([W, April 13, 2026](https://www.wmagazine.com/fashion/quen-blackwell-coachella-style-interview-photos))
 
 The girl in Texas had to convince people she deserved their attention. The internet let her stop, then became the place where she kept score. Her 2025 and 2026 interviews read like someone trying to get back to what the internet first gave her: a place where she just got to be.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 3 vs. Type 8 for Quenlin Blackwell</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 8?
+
+The [Type 8](/enneagram-corner/enneagram-type-8), the Challenger, is the strongest rival, and the case for it is serious.
+
+She is blunt and knows it. "I'm always told, 'It's the delivery, Quenlin,'" she told Sennott, and "I'm so good at a rebuttal." She describes building her career alone: "I picked myself up from the fucking dirt to be in these positions." She told Office she is "independent. Like, I don't fucking need anybody." With a broken arm, she said, she would grab the phone from whoever called the ambulance.
+
+She refuses to shrink. Told by a boyfriend that she was always so loud, she said to Office, "I will proudly wear 'Angry Black Woman' on my chest if that means that I get to express all my emotions to 100% of what needs to be expressed." ([Office](https://officemagazine.net/node/5974)) Of streaming: "it gives a sort of digital slavery vibe to me, and I don't want to be a slave." ([Complex, August 2025](https://www.complex.com/pop-culture/a/jaelaniturnerwilliams/quenlin-blackwell-praises-kai-cenat-ishowspeed-would-never-stream))
+
+She goes after money too. She named the pay gap on the record and said, "I'll get my due soon and it will be great." Then she built a team and signed with CAA. On doubters she told Dazed, "I'm not going to convince you how hard I am. If you can't see it, then I'm glad you don't know because you don't get it."
+
+An Eight could say every one of those lines.
+
+The difference is in the reasons she gives. The money pivot didn't start with a fight over control. It started with peers buying houses. The doubters line comes in a passage about not being pigeonholed, and her method there is display, not defiance: "If you think of yourself as a multidimensional, multi-talented person and show that consistently, there is no way to pigeonhole that." She manages how her range is seen, the same habit behind the acting classes, the likes benchmark and the grade for every photo.
+
+The platforms question cuts both ways. Hughes asked it right after Blackwell retold a story she said "could be fable": that Vine's biggest stars asked Vine for money, then moved to Instagram and made formulaic comedy. "I don't respect them creators," she said, then softened it at once: "I mean, I respect everybody."
+
+> "I think they owe me everything."
+
+"But am I gonna get it? Probably not. So I'm not gonna be like, 'Give it to me.'" She added, "Now, I should want more. I should fight for more," and "I think creators do deserve more money." She named the fight and passed on it. Her reason was a life outside the grind: "I want a life," and "I like to have secrets." An Eight guarding her territory could say that too.
+
+Her volume is where the reasons separate. The rebuttal story ends with people being afraid to tell her the truth about men she dates, and her conclusion: "Oh, no. I need to be a little bit softer." That one is about losing honest advice, and an Eight could reach it. The sharper line came on _Please Explain_: asked whether she is insecure about being loud, she said yes, after thanking Hughes for "liking the things that I'm insecure about."
+
+Eights can know their force is a lot. Feeling insecure about how it comes across is the heart triad's worry.
+
+The last test is where her fraud feeling lives. She never feels like an impostor about the career she built. She feels it when her outfit doesn't match the vibe. An Eight's soft spot is being controlled or caught weak. Hers is how she looks.
+
+</div>
+</details>

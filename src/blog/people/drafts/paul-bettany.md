@@ -1,10 +1,10 @@
 ---
 title: 'Paul Bettany: Enneagram Type 6 Personality Analysis'
-meta_title: 'Paul Bettany''s Enneagram Type: Why 6 Edges Out 4'
+meta_title: 'Paul Bettany''s Enneagram Type: Why He''s a 6, Not a 4'
 persona_title: The Actor Who Boards Up the Windows
 description: >-
   Paul Bettany calls life "precarious" and spent years earning against it. Why
-  his choices read as Enneagram Type 6, with Type 4 a close rival.
+  his choices make him an Enneagram Type 6, the Loyalist, and not a Type 4.
 author: DJ Wayne
 date: '2026-11-19'
 loc: 'https://9takes.com/personality-analysis/paul-bettany'
@@ -95,8 +95,7 @@ citations:
 faqs:
   - question: What is Paul Bettany's Enneagram type?
     answer: >-
-      Paul Bettany is most likely an Enneagram Type 6, the Loyalist, held at
-      medium confidence with Type 4 the closest rival. Sixes are driven by a
+      Paul Bettany is an Enneagram Type 6, the Loyalist. Sixes are driven by a
       need for security and support. When the ground gives way, Bettany commits
       to people, earns money against disaster and makes himself the most
       prepared person in the room.
@@ -155,22 +154,23 @@ production_pretext:
   blockers: []
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-10-30_06-00-05-859_paul-bettany
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_17-43-02-928_paul-bettany
 content_quality:
   evidence: 8.5
-  enneagram: 8.4
-  originality: 8.6
-  writing: 8.2
-  durability: 8.7
-  hook: 8.3
-  discoverability: 8.6
-  overall: 8.5
-  letter: B+
+  enneagram: 8
+  originality: 8.5
+  writing: 8
+  durability: 8.5
+  hook: 8
+  discoverability: 8.5
+  overall: 8.3
+  letter: B
   rubric_version: 3
-  graded_at: '2026-10-30'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: c0354f224d30ac4e390502fbd45eb0418e2b632899c1efcf7744b85f8d8f12ac
+  content_sha256: a4a0bb9e992585f4f68537fc0c7ffc2c3a62f122eaad9b867a0898fcc8dd6ea1
+path: src/blog/people/drafts/paul-bettany.md
 ---
 
 On September 11, 2001, Paul Bettany was buying groceries in Italy when he noticed a crowd outside a tavern. It looked like the crowd for a football match, except that it was silent. He walked in and saw the second plane hit the tower.
@@ -187,17 +187,21 @@ Bettany, born in London in 1971, voiced J.A.R.V.I.S. in Marvel's films from _Iro
 
 ## What is Paul Bettany's personality type?
 
-Paul Bettany is most likely an Enneagram Type 6, the Loyalist, held at medium confidence with Type 4 the closest rival. Sixes are driven by a need for security and support. When the ground gives way, Bettany commits to people, earns money against disaster and makes himself the most prepared person in the room.
+Paul Bettany is an Enneagram Type 6, the Loyalist. Sixes are driven by a need for security and support. When the ground gives way, Bettany commits to people, earns money against disaster and makes himself the most prepared person in the room.
 
 [Type 6](/enneagram-corner/enneagram-type-6) sits in the head triad, the three types organized around fear. Sixes build footing out of whatever holds: a person, a plan, a routine, a paycheck. Some charge straight at the threat, the [counterphobic](/enneagram-corner/enneagram-type-6#two-flavors-of-fear-phobic-vs-counterphobic) side of the type.
 
 Plenty of actors admit to nerves. The case for Bettany rests on something more specific: what he does each time the floor drops.
 
+If you know the Enneagram and are wondering about Type 4, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## The fear came first
 
 It is tempting to trace everything to the accident that killed his brother. Bettany's own accounts put the fear earlier.
 
-His mother, Anne, had been an actor and a singer, and he had an older sister, Sarah. His father, Thane, a former Royal Ballet dancer and actor, took a job teaching drama at a girls' school outside London, and the family moved into the teachers' houses there. "I was a city boy and I was terrified of everyone," Bettany told the Telegraph. The bullying at his Hertfordshire school was "constant," and it covered "everything, from the way I looked to the fact that my father had been a dancer." A new boy at a hostile school has reason to be afraid, so this is circumstance as much as temperament.
+His mother, Anne, had been an actor and a singer, and he had an older sister, Sarah. His father, Thane, a former Royal Ballet dancer and actor, took a job teaching drama at a girls' school outside London, and the family moved into the teachers' houses there. "I was a city boy and I was terrified of everyone," Bettany told the Telegraph. The bullying at his Hertfordshire school was "constant," and it covered "everything, from the way I looked to the fact that my father had been a dancer."
+
+A new boy at a hostile school has reason to be afraid, so this is circumstance as much as temperament.
 
 He also took beatings he could have avoided. His godfather was gay, and he challenged the homophobic talk around him. "Consequently I had the shit kicked out of me because they thought I was gay," he told [The Times](https://www.timteeman.com/?p=1064) in January 2012. A decade later he summed it up for [the Daily Beast](https://www.timteeman.com/?p=8501): "I sort of refused to bend on that." The stand could be the counterphobic streak or plain conviction; the record cannot tell them apart. The bullying also set off what he called "the childish motor in me": revenge fantasies of "One day you'll be sorry" that, The Times reported, "absolutely" fueled his wish to act.
 
@@ -211,13 +215,15 @@ The same answer ends in plain grief: "I was very close to my brother." Alienatio
 
 In October 2026 he gave the Hudsons a harder detail. Matthew "fell off a building that I had taught him how to climb. So there was an enormous amount of guilt to work through on that." He went straight on: everybody is "dropped into a maze by their childhood," and his way out took time and "a lot of therapy."
 
-He left school, moved to London and busked with a guitar. His accounts of how he got to acting vary: a vocation he had "always loved," though he wanted the fame "in a childish, revenge fantasy kind of way" (2012 and 2013), something he "fell into" (2022), and in 2026 a fallback after he "really quickly realized I hated singing my own songs in front of people." His father had always told him to keep a second string to his bow. "Mine was acting," he told the Hudsons, his "safety net" (13:44 in the episode). That last version fits this profile best, which is a reason not to lean on it alone.
+He left school, moved to London and busked with a guitar. His accounts of how he got to acting vary: a vocation he had "always loved," though he wanted the fame "in a childish, revenge fantasy kind of way" (2012 and 2013), something he "fell into" (2022), and in 2026 a fallback after he "really quickly realized I hated singing my own songs in front of people."
+
+His father had always told him to keep a second string to his bow. "Mine was acting," he told the Hudsons, his "safety net" (about 14 minutes into the episode). That last version fits this profile best, which is a reason not to lean on it alone.
 
 In his early twenties he became addicted to cocaine. In 2013 he told the Telegraph what sat underneath it: "My experience of addiction was very much linked to a lack of foundation, feeling rootless and not knowing who I was." He quit, he told The Times, "because it was threatening my ability to act: the one thing that gave me self-worth."
 
 ## "Hammering bits of wood against the window"
 
-His son Stellan was born in 2003, the year _Master and Commander_ became a global hit. Bettany could finally afford to be choosy, and The Times reported that he took a year and a half off. Then, he told the Telegraph, he decided, "The world is precarious and I'm going to make my children as safe as possible – with dough."
+His son Stellan was born in 2003, the year _Master and Commander_ became a global hit. Bettany could finally afford to be choosy, and The Times reported that he took a year and a half off. He also told the Telegraph that the birth brought a decision: "The world is precarious and I'm going to make my children as safe as possible – with dough."
 
 > "And I went about doing that. It was ludicrous, of course, because they were safe. My wife and I make enough money to ensure their safety, but there I was hammering bits of wood against the window as though there were a zombie apocalypse coming. It sounds neurotic, but it's not, because the tap can turn off."
 
@@ -249,7 +255,7 @@ If money was his defense against the world, preparation is his defense in the ro
 
 The habit began as camouflage. Dyslexic and "terrified of reading aloud," he learned every audition by heart. "Right up until the read-through for A Beautiful Mind, I was still learning my lines by heart and pretending to read my part," he told the Telegraph in 2013. "It was the anxiety that made my dyslexia worse."
 
-He arrived for that Telegraph interview two minutes late, having phoned ahead to warn he might be. "I have a pathological fear of being late," he said. Thirteen years later he called himself "an absolute fascist about being on time" and credited drama school, where actors learn to arrive well before curtain. Training explains the habit; a "pathological fear" goes beyond it.
+He arrived for that Telegraph interview two minutes late, having phoned ahead to warn he might be. "I have a pathological fear of being late," he said. Thirteen years later he called himself "an absolute fascist" about punctuality and credited drama school, where actors learn to arrive well before curtain. Training explains the habit; a "pathological fear" goes beyond it.
 
 The anxiety has one exception he describes. In a 2010 interview with [CinemaBlend](https://cinemablend.com/new/Interview-Paul-Bettany-Creation-16647.html) about _Creation_, in which he played Charles Darwin opposite Connelly, he described what a camera does to him:
 
@@ -261,39 +267,15 @@ A co-star describes the result. "He's very precise, like me," Elizabeth Olsen to
 
 Applause is one thing he will not lean on. In 2012 he told The Times that "you shouldn't be sustained by other people's adulation. What if it goes away?" A decade later fame was "an untrustworthy thing" ([Gentleman's Journal](https://www.thegentlemansjournal.com/article/paul-bettany-interview-actor-british-vision-warhol-solo-artist), 2022).
 
-## Why not Type 4?
-
-The strongest rival is [Type 4](/enneagram-corner/enneagram-type-4), and its case is real.
-
-Fours are organized around identity: a sense of being different, a pull toward loss, and a need to make inner experience visible. Bettany's record has plenty of that. After Matthew died he felt "totally alienated." He tied his addiction partly to "not knowing who I was." Other actors, he told Gentleman's Journal in 2022, "have amazing access to their emotions," adding, "And I'm just not good enough to do that," a very Four comparison. Instead, he said, "I find myself picking at scabs that I'd rather not pick at," and the magazine reported he kept Matthew's sweatshirt with him on set for a graveyard scene in _Uncle Frank_.
-
-Most of all, the 2026 podcast answer that mentions a mask also says, "I can do something with this brokenness that I am feeling." Turning pain into art is close to a Four's signature.
-
-The test from the type answer still favors Six: what he does when the floor drops. A Four in pain tends to turn toward the loss and ask what it says about who he is. Bettany shores up the base against the next blow. Acting, he told the Guardian in 2013 (relayed by [Daily Actor](https://www.dailyactor.com/film/paul-bettany-on-how-he-rekindled-his-love-for-acting)), was where he put "terrible feelings" until "everything got eclipsed" by "making as much money as I could, so my children would be safe." He calls that plan ludicrous and defends it. The same worst-case question recurs from 2012 to 2026: "What if it goes away?" about fame, "the tap can turn off" about money, "what if this thing comes tumbling down?" after the crash, and, once Marvel had freed him to turn down work, whether anybody remembers him.
-
-A Four reading can claim one turn: after _Margin Call_ he chose happiness over pay, the artist taking the work back. It was a real change, but the worry outlived both the money years and the security Marvel bought.
-
-The mask leans toward Six but does not separate the types on its own. Bettany gave up performing his own songs because it left him exposed: "I felt so revealed, hated it." John Lennon's "Mother" makes him feel "less alone and alienated in the world," he said in 2022. [Lennon](/personality-analysis/john-lennon) put his rawest wound in a lyric. In 2026 Bettany set that song beside his own choice (28:10 in the episode):
-
-> "But I'm not sure I want anybody to really know that much about me definitively."
-
-Drama school saved him, he went on, in two ways: it gave him a place to turn very negative things into something creative, and "there was always a mask that I could hide behind." A Four who feels flawed can hide behind a role too, and the brokenness line comes in the same answer, so this is shared ground. What tilts it slightly is an older habit of guarding the wound. In 2015 he did not want his busking years "to become part of a narrative" around _Shelter_ ([The Independent](https://www.independent.co.uk/arts-entertainment/films/features/paul-bettany-on-shelter-and-why-his-directorial-debut-is-about-homelessness-not-hollywood-a6754976.html)), and in 2026 he did not want to "trade on the trauma and drama of it all."
-
-Circumstance is the other serious explanation, and the loss plainly feeds his fear as a parent. But the fear came first, and he keeps it as material. Of playing Warhol, he said in 2022, "it's his fear. I was very bullied as a schoolkid, and I remember the world feeling like a frightening place."
-
-[Type 3](/enneagram-corner/enneagram-type-3) deserves a hearing too. Acting was "the one thing that gave me self-worth." Before his children, his career made him feel "safe and relevant" (2022). But a Three tends to manage the image, and Bettany keeps puncturing his. He counts "judging yourself" by others' praise among the "terrible, terrible things" that come with acting (Daily Beast, 2022), took less money after _Margin Call_ and tells his low points against himself. The revenge fantasy behind his early wish to act is what the Six reading handles worst; calling it counterphobic defiance is possible but thin.
-
-His privacy could suggest [Type 5](/enneagram-corner/enneagram-type-5), and he says he does "better than I think in isolation." It surprises him: "I feel like I should fall apart more than I do. But I don't." A Five trusts its own resources; Bettany expects his to fail. His jokiness could suggest Type 7, but a Seven moves away from pain, and he keeps turning toward it: "I worry about death in general a lot" (Telegraph, 2013). The sociability hints at a 6w7; the record does not settle a wing.
-
-The Six reading has limits. It explains his reopening of grief only as craft, though he does it by choice and keeps returning to men who hide who they are: a closeted professor in _Uncle Frank_, Warhol's "carefully curated public persona," a Vision who has his memories but "can't quite attach feelings to them." It also struggles with his candor. He opened that 2013 Telegraph interview with "I can tell you right now that I'm not feeling particularly guarded." He took US citizenship, he said in 2022, because he "was tired of getting shouted down on Twitter for having an opinion," an odd habit for a man who does not want to be known. And some of the worry is British comic register, some is junket habit, and some is what early grief leaves in anyone.
-
 ## The Depp texts
 
-Bettany co-starred with [Johnny Depp](/personality-analysis/johnny-depp) in _The Tourist_ (2010) and _Mortdecai_ (2015). In 2013, while they were working together and Depp was dating the actor Amber Heard, the two men exchanged texts later read aloud in Depp's 2020 UK libel case against the publisher of The Sun, which had called him a "wife beater." The court dismissed his claim that the label was libelous ([The Independent](https://news.yahoo.com/paul-bettany-johnny-depp-amber-heard-texts-strange-unpleasant-172446766.html), via Yahoo). Depp wrote, "Let's burn Amber!!!" Bettany replied, as [Insider](https://news.yahoo.com/paul-bettany-says-embarrassing-texts-111303945.html) printed it, "Having thought it through I don't think we should burn Amber — she's delightful company and easy on the eye, plus I'm not sure she's a witch. We could of course try the English course of action in these predicaments — we do a drowning test. Thoughts?"
+Bettany co-starred with [Johnny Depp](/personality-analysis/johnny-depp) in _The Tourist_ (2010), _Transcendence_ (2014) and _Mortdecai_ (2015). In 2013, while they were working together and Depp was dating the actor Amber Heard, the two men exchanged texts later read aloud in Depp's 2020 UK libel case against the publisher of The Sun, which had called him a "wife beater." The court dismissed his claim that the label was libelous ([The Independent](https://news.yahoo.com/paul-bettany-johnny-depp-amber-heard-texts-strange-unpleasant-172446766.html), via Yahoo).
+
+Depp wrote, "Let's burn Amber!!!" Bettany replied, as [Insider](https://news.yahoo.com/paul-bettany-says-embarrassing-texts-111303945.html) printed it, "Having thought it through I don't think we should burn Amber — she's delightful company and easy on the eye, plus I'm not sure she's a witch. We could of course try the English course of action in these predicaments — we do a drowning test. Thoughts?"
 
 Heard accused Depp of abuse in 2016, which he has denied. Depp told the court the exchange was a riff on Monty Python, never meant literally. In his 2022 US defamation trial against Heard, a Virginia jury largely sided with Depp and found for Heard on one of her counterclaims, and the two settled in December 2022.
 
-In a 2016 tweet, undated in the reports, Bettany wrote: "Known Johnny Depp for years and through several relationships. He's the sweetest, kindest, gentlest man that I've ever known. Just saying." In December 2021 he called the disclosure "a strange moment" and said discussing it would "just pour fuel on the fire" (The Independent). In February 2022 he told The Times it was "embarrassing": "We live in a world without context. I didn't know Johnny when he was married to Amber. I knew him before. But we hadn't spoken for years." By December 2022 he declined to discuss it further.
+In a 2016 tweet, undated in the reports, Bettany wrote: "Known Johnny Depp for years and through several relationships. He's the sweetest, kindest, gentlest man that I've ever known. Just saying." In December 2021 he called the disclosure "a strange moment" and said discussing it would "just pour fuel on the fire" (The Independent). In February 2022 he told The Times it was "embarrassing" and that "we live in a world without context." He added, "I didn't know Johnny when he was married to Amber. I knew him before. But we hadn't spoken for years." By December 2022 he declined to discuss it further.
 
 In October 2026 he told The Times, as reported by [Gulf News](https://gulfnews.com/entertainment/paul-bettany-addresses-burn-amber-texts-with-johnny-depp-havent-spoken-to-him-since-1.500716720), "I hadn't spoken to Johnny in years when that happened and I haven't spoken to him since." What struck him as "the most odd" was being "painted as this close friend of a guy I hadn't spoken to in years." "So I decided to say nothing because, I think, people know me."
 
@@ -311,7 +293,7 @@ The lesson he drew runs the other way. "My father had some beautifully curated s
 
 > "I really want my children, and I want everybody, to just live authentically as the person they are, and however hard that is, it's absolutely better than pretending to be something other than you are."
 
-When Alan Ball offered him _Uncle Frank_, about a closeted gay professor, Bettany's first questions were "Why me?" and "Should I even do this?" He also asked himself whether taking the part was "morally correct" and whether he had "the energy" to revisit dark moments from his own life. Ball later said that "for Paul, the movie became a chance for him to have his own 'what if' story about his father" (NewNowNext, relayed by Out).
+When Alan Ball offered him _Uncle Frank_, about a closeted gay professor, Bettany's first questions, he told Windy City Times in November 2020, were "Why me?" and "Should I even do this?" He also asked himself whether taking the part was "morally correct" and whether he had "the energy" to revisit dark moments from his own life. Ball later said that "for Paul, the movie became a chance for him to have his own 'what if' story about his father" (NewNowNext, relayed by Out).
 
 A Four reading finds its best material here: a son who prizes authenticity because his father traded it away. Neither reading needs Thane's motives. What remains, on our reading rather than his, is a tension in Paul. Paul tells his children authenticity is worth what it costs, and keeps a mask for himself. The mask is the one he described, a performer's cover and a wish not to be known "definitively." It is not a closet; he has discussed his father, his brother, his addiction and his therapy in interview after interview.
 
@@ -324,3 +306,45 @@ The safety net became the living, and the Vision makeup bought the time at home 
 Square Mile also asked whether he knows who he is and what his purpose is. "Some days!" he said.
 
 Four years earlier, on his way out of the Gentleman's Journal interview, he put it more seriously. "I'm not any less neurotic now, by the way," he said. "I'm just better at hiding it."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 6 vs. Type 4 for Paul Bettany</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 4?
+
+The strongest rival is [Type 4](/enneagram-corner/enneagram-type-4), and its case is real.
+
+Fours are organized around identity: a sense of being different, a pull toward loss, and a need to make inner experience visible. Bettany's record has plenty of that. After Matthew died he felt "totally alienated." He tied his addiction partly to "not knowing who I was." Other actors, he told Gentleman's Journal in 2022, "have amazing access to their emotions," adding, "And I'm just not good enough to do that," a very Four comparison. Instead, he said, "I find myself picking at scabs that I'd rather not pick at," and the magazine reported he kept Matthew's sweatshirt with him on set for a graveyard scene in _Uncle Frank_.
+
+Most of all, the 2026 podcast answer that mentions a mask also says, "I can do something with this brokenness that I am feeling." Turning pain into art is close to a Four's signature.
+
+The test from the type answer still favors Six: what he does when the floor drops. A Four in pain tends to turn toward the loss and ask what it says about who he is. Bettany shores up the base against the next blow. Acting, he told the Guardian in 2013 (relayed by [Daily Actor](https://www.dailyactor.com/film/paul-bettany-on-how-he-rekindled-his-love-for-acting)), was where he put "terrible feelings" until "I married and had children and everything got eclipsed." Knowing "how precarious life can be," he then spent a period "making as much money as I could, so my children would be safe." He calls that plan ludicrous and defends it.
+
+The same worst-case question recurs from 2012 to 2026: "What if it goes away?" about fame, "the tap can turn off" about money, "what if this thing comes tumbling down?" after the crash, and, once Marvel had freed him to turn down work, whether anybody remembers him.
+
+A Four reading can claim one turn: after _Margin Call_ he chose happiness over pay, the artist taking the work back. It was a real change, but the worry outlived both the money years and the security Marvel bought.
+
+The mask leans toward Six but does not separate the types on its own. Bettany gave up performing his own songs because it left him exposed: "I felt so revealed, hated it." John Lennon's "Mother" makes him feel "less alone and alienated in the world," he said in 2022. [Lennon](/personality-analysis/john-lennon) put his rawest wound in a lyric. In 2026 Bettany set that song beside his own choice (about 28 minutes in):
+
+> "But I'm not sure I want anybody to really know that much about me definitively."
+
+Drama school saved him, he went on, in two ways: it gave him a place to turn very negative things into something creative, and "there was always a mask that I could hide behind." A Four who feels flawed can hide behind a role too, and the brokenness line comes in the same answer, so this is shared ground. What tilts it slightly is an older habit of guarding the wound. In 2015 he did not want his busking years "to become part of a narrative" around _Shelter_ ([The Independent](https://www.independent.co.uk/arts-entertainment/films/features/paul-bettany-on-shelter-and-why-his-directorial-debut-is-about-homelessness-not-hollywood-a6754976.html)), and in 2026 he did not want to "trade on the trauma and drama of it all."
+
+Circumstance is the other serious explanation, and the loss plainly feeds his fear as a parent. But the fear came first, and he keeps it as material. Of playing Warhol, he said in 2022, "it's his fear. I was very bullied as a schoolkid, and I remember the world feeling like a frightening place."
+
+### Why not Type 3, 5 or 7?
+
+[Type 3](/enneagram-corner/enneagram-type-3) deserves a hearing too. Acting was "the one thing that gave me self-worth." Before his children, his career made him feel "safe and relevant" (2022). But a Three tends to manage the image, and Bettany keeps puncturing his. He counts "judging yourself" by others' praise among the "terrible, terrible things" that come with acting (Daily Beast, 2022), took less money after _Margin Call_ and tells his low points against himself. The revenge fantasy behind his early wish to act is what the Six reading handles worst; calling it counterphobic defiance is possible but thin.
+
+His privacy could suggest [Type 5](/enneagram-corner/enneagram-type-5), and he says he does "better than I think in isolation." It surprises him: "I feel like I should fall apart more than I do. But I don't." A Five trusts its own resources; Bettany expects his to fail. His jokiness could suggest Type 7, but a Seven moves away from pain, and he keeps turning toward it: "I worry about death in general a lot" (Telegraph, 2013). The sociability hints at a 6w7; the record does not settle a wing.
+
+### What the Six reading leaves unexplained
+
+The Six reading has limits. It explains his reopening of grief only as craft, though he does it by choice and keeps returning to men who hide who they are: a closeted professor in _Uncle Frank_, Warhol's "carefully curated public persona," a Vision who has his memories but "can't quite attach feelings to them."
+
+It also struggles with his candor. He opened that 2013 Telegraph interview with "I can tell you right now that I'm not feeling particularly guarded." He took US citizenship, he said in 2022, because he "was tired of getting shouted down on Twitter for having an opinion," an odd habit for a man who does not want to be known. And some of the worry is British comic register, some is junket habit, and some is what early grief leaves in anyone.
+
+</div>
+</details>

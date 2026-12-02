@@ -9,7 +9,7 @@
 **Counters** _(update after each session)_:
 
 - **Following:** 191 _(was 182 last session → +9 this session)_
-- **Followers:** 30 _(last checked 2026-05-19)_
+- **Followers:** 28 _(last checked 2026-12-01 via public profile: 189 following / 28 followers, down from 191 / 30)_
 - **Goal:** Following < 130, Followers > 100
 
 > ⚠️ **Project status — graduation candidate.** All P0/P1/P2 follow targets and all unfollow targets are now resolved (session #2, 2026-05-19). Following count is going _up_ because adds happened faster than the unfollow audit could catch new dilution. Next move: another unfollow pass to push toward <130. After that, switch to `/twitter-warmup` for daily engagement and `/twitter-post` for originals.

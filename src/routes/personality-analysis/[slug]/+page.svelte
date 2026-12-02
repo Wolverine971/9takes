@@ -28,6 +28,7 @@
 	import { ENNEAGRAM_TYPE_COLORS } from '$lib/constants/enneagramColors';
 	import { PORTRAIT_PHONE, portraitPhoneSrc } from '$lib/imageVariants.js';
 	import { getAuthShell } from '$lib/authShell.svelte';
+	import { portraitReveal } from '$lib/attachments/portraitReveal';
 	import type { PublicBlogCommentRow } from '../../api/personality-analysis/[slug]/discussion/+server';
 	import { buildArticleFlow } from '$lib/utils/articleChorusSlot';
 	import { SectionKicker, Spinner } from '$lib/components/atoms';
@@ -473,49 +474,74 @@
 			</div>
 
 			<aside class="case-file-portrait">
-				<div class="portrait-frame personality-portrait-well">
-					{#if postImagePath}
-						<!-- Phones get a 640px AVIF of the portrait; without AVIF support, or on the
-						     two-column layout, the <source> is skipped and the full WebP loads. -->
-						<picture class="portrait-picture">
-							{#if postPhoneImagePath}
-								<source
-									media={PORTRAIT_PHONE.media}
-									type="image/avif"
-									srcset={postPhoneImagePath}
-								/>
-							{/if}
-							<img
-								src={postImagePath}
-								alt={`Portrait of ${postDisplayName}`}
-								class="portrait-image personality-portrait-image"
-								loading="eager"
-								fetchpriority="high"
-								decoding="async"
+				<!-- Keyed so moving between people mounts a fresh frame and the trace replays.
+				     Reveal choreography: line traces the frame → photo fades in once decoded
+				     (src/lib/attachments/portraitReveal.ts + the inline script in app.html). -->
+				{#key postImagePath}
+					<div
+						class="portrait-frame personality-portrait-well"
+						data-portrait-frame
+						{@attach portraitReveal()}
+					>
+						<svg class="portrait-trace" aria-hidden="true" focusable="false">
+							<rect
+								class="portrait-trace-line"
+								width="100%"
+								height="100%"
+								rx="8.5"
+								pathLength="100"
 							/>
-						</picture>
-					{:else}
-						<div class="portrait-stub">
-							<span class="mono">[PORTRAIT]</span>
-						</div>
-					{/if}
-					<div class="portrait-vignette"></div>
-					<div class="portrait-corner portrait-corner--tl" aria-hidden="true"></div>
-					<div class="portrait-corner portrait-corner--tr" aria-hidden="true"></div>
-					<div class="portrait-corner portrait-corner--bl" aria-hidden="true"></div>
-					<div class="portrait-corner portrait-corner--br" aria-hidden="true"></div>
-					<div class="portrait-mono">
-						{#if personaTitle || typeName}
-							<span class="mono">
-								{#if personaTitle}
-									{personaTitle.toUpperCase()}
-								{:else if typeName}
-									{typeName.toUpperCase()}
+							<rect
+								class="portrait-trace-head"
+								width="100%"
+								height="100%"
+								rx="8.5"
+								pathLength="100"
+							/>
+						</svg>
+						{#if postImagePath}
+							<!-- Phones get a 640px AVIF of the portrait; without AVIF support, or on the
+						     two-column layout, the <source> is skipped and the full WebP loads. -->
+							<picture class="portrait-picture">
+								{#if postPhoneImagePath}
+									<source
+										media={PORTRAIT_PHONE.media}
+										type="image/avif"
+										srcset={postPhoneImagePath}
+									/>
 								{/if}
-							</span>
+								<img
+									src={postImagePath}
+									alt={`Portrait of ${postDisplayName}`}
+									class="portrait-image personality-portrait-image"
+									loading="eager"
+									fetchpriority="high"
+									decoding="async"
+								/>
+							</picture>
+						{:else}
+							<div class="portrait-stub">
+								<span class="mono">[PORTRAIT]</span>
+							</div>
 						{/if}
+						<div class="portrait-vignette"></div>
+						<div class="portrait-corner portrait-corner--tl" aria-hidden="true"></div>
+						<div class="portrait-corner portrait-corner--tr" aria-hidden="true"></div>
+						<div class="portrait-corner portrait-corner--bl" aria-hidden="true"></div>
+						<div class="portrait-corner portrait-corner--br" aria-hidden="true"></div>
+						<div class="portrait-mono">
+							{#if personaTitle || typeName}
+								<span class="mono">
+									{#if personaTitle}
+										{personaTitle.toUpperCase()}
+									{:else if typeName}
+										{typeName.toUpperCase()}
+									{/if}
+								</span>
+							{/if}
+						</div>
 					</div>
-				</div>
+				{/key}
 			</aside>
 		</div>
 	</section>
@@ -1140,6 +1166,179 @@
 			line-height: 1.35;
 			overflow-wrap: anywhere;
 			text-shadow: 0 1px 2px color-mix(in srgb, var(--bg) 72%, transparent);
+		}
+	}
+
+	/* ---------- portrait reveal ----------
+	   A lavender line traces the empty frame clockwise from the top-left, with
+	   a bright head running ahead of it. When the trace ends the frame gets
+	   [data-traced]; when the photo has decoded it gets [data-loaded]. The photo
+	   fades in only once both are set, so it never paints half-loaded. If the
+	   photo is slower than the trace, the line breathes until it arrives.
+	   The hidden states sit under html.portrait-reveal (set by app.html), so
+	   with no JS at all the photo shows as a plain image. */
+	$trace-ease: cubic-bezier(0.65, 0, 0.35, 1);
+	$trace-time: 1s;
+	$trace-delay: 0.12s;
+	$reveal-ease: cubic-bezier(0.22, 1, 0.36, 1);
+
+	.portrait-trace {
+		position: absolute;
+		/* Half the stroke width, so the whole line sits inside the frame. */
+		inset: 1px;
+		width: calc(100% - 2px);
+		height: calc(100% - 2px);
+		overflow: visible;
+		pointer-events: none;
+		z-index: 3;
+
+		rect {
+			fill: none;
+			stroke-linecap: round;
+		}
+	}
+
+	.portrait-trace-line {
+		stroke: var(--highlight);
+		stroke-width: 2;
+		stroke-dasharray: 100 100;
+		stroke-dashoffset: 100;
+		filter: drop-shadow(0 0 2px var(--highlight)) drop-shadow(0 0 8px var(--accent));
+	}
+
+	.portrait-trace-head {
+		stroke: var(--text);
+		stroke-width: 3;
+		stroke-dasharray: 3 97;
+		stroke-dashoffset: 3;
+		opacity: 0;
+		filter: drop-shadow(0 0 4px var(--highlight)) drop-shadow(0 0 12px var(--accent));
+	}
+
+	:global(html.portrait-reveal) {
+		.portrait-trace-line {
+			animation: portrait-trace $trace-time $trace-ease $trace-delay both;
+		}
+
+		.portrait-trace-head {
+			animation: portrait-comet $trace-time $trace-ease $trace-delay both;
+		}
+
+		/* Trace done: pin the finished line (swapping the animation back in
+		   later would restart the trace). While the photo is still on its way,
+		   the line breathes. */
+		.portrait-frame:global([data-traced]) .portrait-trace-line {
+			stroke-dashoffset: 0;
+			animation: none;
+		}
+
+		.portrait-frame:global([data-traced]:not([data-loaded])) .portrait-trace-line {
+			animation: portrait-wait 1.4s ease-in-out infinite;
+		}
+
+		/* Revealed: the line hands off to the frame's resting border. */
+		.portrait-frame:global([data-traced][data-loaded]) .portrait-trace {
+			opacity: 0;
+			transition: opacity 0.9s ease 0.15s;
+		}
+
+		.portrait-image {
+			opacity: 0;
+			transform: scale(1.045);
+			filter: var(--personality-portrait-filter) blur(10px);
+			transition:
+				opacity 0.7s ease,
+				transform 1.1s $reveal-ease,
+				filter 0.9s $reveal-ease;
+		}
+
+		.portrait-vignette,
+		.portrait-corner,
+		.portrait-mono {
+			opacity: 0;
+			transition: opacity 0.6s ease;
+		}
+
+		.portrait-mono {
+			transform: translateY(6px);
+			transition:
+				opacity 0.6s ease 0.3s,
+				transform 0.7s $reveal-ease 0.3s;
+		}
+
+		.portrait-frame:global([data-traced][data-loaded]) {
+			.portrait-image {
+				opacity: 1;
+				transform: none;
+				filter: var(--personality-portrait-filter) blur(0);
+			}
+
+			.portrait-vignette,
+			.portrait-corner,
+			.portrait-mono {
+				opacity: 1;
+				transform: none;
+			}
+		}
+
+		/* Reduced motion: no trace, just a short fade once the photo is ready. */
+		@media (prefers-reduced-motion: reduce) {
+			.portrait-trace {
+				display: none;
+			}
+
+			.portrait-image,
+			.portrait-mono {
+				transform: none;
+				filter: var(--personality-portrait-filter);
+				transition: opacity 0.3s ease;
+			}
+
+			.portrait-frame:global([data-loaded]) {
+				.portrait-image,
+				.portrait-vignette,
+				.portrait-corner,
+				.portrait-mono {
+					opacity: 1;
+				}
+			}
+		}
+	}
+
+	@keyframes portrait-trace {
+		from {
+			stroke-dashoffset: 100;
+		}
+		to {
+			stroke-dashoffset: 0;
+		}
+	}
+
+	/* Leading edge of the 3-unit dash rides the end of the drawn line. */
+	@keyframes portrait-comet {
+		0% {
+			stroke-dashoffset: 3;
+			opacity: 0;
+		}
+		6% {
+			opacity: 1;
+		}
+		88% {
+			opacity: 1;
+		}
+		100% {
+			stroke-dashoffset: -97;
+			opacity: 0;
+		}
+	}
+
+	@keyframes portrait-wait {
+		0%,
+		100% {
+			opacity: 1;
+		}
+		50% {
+			opacity: 0.35;
 		}
 	}
 

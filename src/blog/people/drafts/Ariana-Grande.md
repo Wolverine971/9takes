@@ -144,21 +144,7 @@ Pain into productivity. Crisis into output. Keep moving forward. That's the oper
 
 In Enneagram theory, 3s grow toward Type 6 (more grounded, loyal, less image-dependent) and regress toward Type 9 under stress (numbing out, checking out of their own life). That matters for Ariana because her story is as much about when she slows down as when she speeds up.
 
-## Why Not Type 2 or Type 4?
-
-Ariana gets typed as a Type 2 (Helper) or Type 4 (Individualist) often. Both readings miss the pattern.
-
-**The Type 2 case:** Her warmth, fan devotion, and crisis-response empathy read Two-ish. After Manchester, she flew back to the UK within days to organize a benefit concert. That looks like Helper energy.
-
-Look closer. One Love Manchester was compassion executed like a campaign, a logistical achievement that raised 17 million pounds. The recurring pattern is achievement-as-identity: vocal mastery, chart dominance, rebuilding her image in one arena after another, the drive to be respected everywhere she goes. Type 2s want to be needed. Type 3s want to be undeniable.
-
-Compare her to [Dolly Parton](/personality-analysis/dolly-parton), a Type 2 who built her career around nurturing others and downplaying ambition. Ariana has never once downplayed her ambition.
-
-**The Type 4 case:** Ariana can be emotionally raw. Songs like "pov" and "ghostin" expose genuine vulnerability. Her aesthetics are specific and personal.
-
-But Type 4s resist optimization. They'd rather be misunderstood than compromise their vision for mass appeal. Ariana is comfortable with polish: tight branding, strategic eras, precision performance, feeling translated into commercial output.
-
-Compare her to [Billie Eilish](/personality-analysis/billie-eilish), a likely Type 4, who actively resists commercial pressure and leans into darkness and alienation. Ariana's darkness becomes a hit single and a fragrance line. The emotion is real. The process is Achiever.
+If you know the Enneagram and are wondering about Type 2 or Type 4, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## From Florida to Broadway to the Oscars
 
@@ -299,6 +285,30 @@ The question isn't "how do I stop achieving?" It's "what am I willing to trade f
 > **Disclaimer:** This analysis is based on publicly available information and aims to explore Ariana Grande's personality from an Enneagram perspective. It's not a definitive assessment but rather an invitation to reflect and engage.
 
 Wondering how Ariana's Type 3 drive compares to other artists? Explore how [Taylor Swift](/personality-analysis/taylor-swift) channels similar Achiever energy, or discover the contrasting approach of [Billie Eilish](/personality-analysis/billie-eilish), whose Type 4 personality prioritizes authenticity over achievement.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 3 vs. Type 2 and Type 4 for Ariana Grande</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why Not Type 2 or Type 4?
+
+Ariana gets typed as a Type 2 (Helper) or Type 4 (Individualist) often. Both readings miss the pattern.
+
+**The Type 2 case:** Her warmth, fan devotion, and crisis-response empathy read Two-ish. After Manchester, she flew back to the UK within days to organize a benefit concert. That looks like Helper energy.
+
+Look closer. One Love Manchester was compassion executed like a campaign, a logistical achievement that raised 17 million pounds. The recurring pattern is achievement-as-identity: vocal mastery, chart dominance, rebuilding her image in one arena after another, the drive to be respected everywhere she goes. Type 2s want to be needed. Type 3s want to be undeniable.
+
+Compare her to [Dolly Parton](/personality-analysis/dolly-parton), a Type 2 who built her career around nurturing others and downplaying ambition. Ariana has never once downplayed her ambition.
+
+**The Type 4 case:** Ariana can be emotionally raw. Songs like "pov" and "ghostin" expose genuine vulnerability. Her aesthetics are specific and personal.
+
+But Type 4s resist optimization. They'd rather be misunderstood than compromise their vision for mass appeal. Ariana is comfortable with polish: tight branding, strategic eras, precision performance, feeling translated into commercial output.
+
+Compare her to [Billie Eilish](/personality-analysis/billie-eilish), a likely Type 4, who actively resists commercial pressure and leans into darkness and alienation. Ariana's darkness becomes a hit single and a fragrance line. The emotion is real. The process is Achiever.
+
+</div>
+</details>
 
 <!-- ============================================================
 FRESH-EYES READER REVIEW (2026-07-08)

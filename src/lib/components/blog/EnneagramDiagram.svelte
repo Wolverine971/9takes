@@ -8,7 +8,7 @@
 		size?: 'sm' | 'md' | 'lg';
 		showLabels?: boolean;
 		/** Who the article is about. With `personType`, the symbol rests on their
-		 *  type ("Druski is a Type 8") instead of the legend. */
+		 *  type ("Druski is a Type 3") instead of the legend. */
 		personName?: string;
 		personType?: number;
 	}

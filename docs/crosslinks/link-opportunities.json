@@ -17,7 +17,7 @@
 		"gateDebt": 0,
 		"topBlog": 37,
 		"peopleBridge": 14,
-		"peopleToPeople": 11,
+		"peopleToPeople": 13,
 		"skipped": 388
 	},
 	"gateDebt": [],
@@ -1518,6 +1518,25 @@
 			"typeClaim": null
 		},
 		{
+			"id": "/personality-analysis/sombr -> /personality-analysis/quenlin-blackwell",
+			"source": {
+				"url": "/personality-analysis/sombr",
+				"file": "src/blog/people/drafts/sombr.md",
+				"outCount": 7
+			},
+			"target": {
+				"url": "/personality-analysis/quenlin-blackwell",
+				"name": "Quenlin Blackwell",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 283,
+			"anchor": "Quenlin Blackwell",
+			"excerpt": "Seven has its own evidence. \"Touring is the biggest high you can get as an artist,\" he told Variety. \"For me, it's more about how I can survive not being on tour.\" He slept through his VMA and Grammy nominations because, he told Thiele, \"I just can't deal with the pressure of like waiting for the moment.\" Quenlin Blackwell, who co-starred in his \"Homewrecker\" video, told ELLE he is \"so happy, ready, and willing to explore and create.\" Against it, the fears he names concern judgment, failure and letting people down, and in the songs he stays with pain instead of reframing it.",
+			"typeClaim": null
+		},
+		{
 			"id": "/personality-analysis/sydney-sweeney -> /personality-analysis/amanda-seyfried",
 			"source": {
 				"url": "/personality-analysis/sydney-sweeney",
@@ -1534,6 +1553,25 @@
 			"line": 383,
 			"anchor": "Amanda Seyfried",
 			"excerpt": "Her public response was characteristically contained. She tagged Amanda Seyfried on Instagram: \"So happy everyone has been enjoying it.\" No victory lap. No exhale. The biggest commercial validation of her career got the same measured composure as everything else.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/brittany-broski -> /personality-analysis/drew-afualo",
+			"source": {
+				"url": "/personality-analysis/brittany-broski",
+				"file": "src/blog/people/drafts/Brittany-Broski.md",
+				"outCount": 9
+			},
+			"target": {
+				"url": "/personality-analysis/drew-afualo",
+				"name": "Drew Afualo",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 300,
+			"anchor": "Drew Afualo",
+			"excerpt": "Her friends Drew Afualo and [Caleb Hearon](/personality-analysis/caleb-hearon) share this orientation. The trio has become a defining feature of her social world. Drew appeared on Royal Court and was knighted as a \"Knight of the Realm of Broski Nation.\" They've collaborated across multiple podcasts.",
 			"typeClaim": null
 		},
 		{

@@ -165,25 +165,25 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/Kate-Middleton.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-25_18-47-36-540_Kate-Middleton
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_19-12-01-041_Kate-Middleton
 content_quality:
   evidence: 8.5
   enneagram: 8
   originality: 8.5
-  writing: 8
-  durability: 8.5
+  writing: 7.8
+  durability: 8.3
   hook: 8.5
-  discoverability: 8
-  overall: 8.3
+  discoverability: 8.3
+  overall: 8.2
   letter: B
   rubric_version: 3
-  graded_at: '2026-11-25'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: 9cf54067588c665b3e9bc1379ee382dffdf6eb07c56773f80dcaf206085a9a8f
-path: src/blog/people/drafts/Kate-Middleton.md
+  content_sha256: e2bd1fe2012ac857653e0c5a81680a7ed62fd388a8445d7665389e377b4a488e
 ---
 
 In February 2013 the novelist Hilary Mantel gave a [lecture on royal bodies](https://www.lrb.co.uk/the-paper/v35/n04/hilary-mantel/royal-bodies) in which she said "Kate Middleton, as she was," "appeared to have been designed by a committee and built by craftsmen, with a perfect plastic smile." Kate, she went on, "seems to have been selected for her role of princess because she was irreproachable," chosen "without the risk of the emergence of character."
@@ -213,6 +213,8 @@ A Nine works it in four plain steps:
 3. Look for quiet, simplicity and agreement, and recover there.
 4. When you finally refuse, refuse quietly and don't budge.
 
+If you know the Enneagram and are wondering about Type 1, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## Five years of going along
 
 After St Andrews, Kate spent most of five years in a relationship with no public commitment and photographers outside her door, while working part-time as an accessories buyer at Jigsaw and for her parents' firm ([Wikipedia](https://en.wikipedia.org/wiki/Catherine,_Princess_of_Wales)). The press called her "waity Katie," the [BBC](https://www.bbc.com/news/uk-11767308) noted in 2010, for appearing to spend her time "shopping and socialising while waiting for a proposal."
@@ -227,7 +229,7 @@ She said she "really valued that time for me as well," though she hadn't thought
 
 Said three weeks after the proposal with William beside her, that has limits. But it is the Nine's central habit in her own words: merging with the person you're close to, and finding yourself again only when the merger breaks.
 
-The summer of 2007 cuts both ways. In April 2007 she joined the Sisterhood, an all-female dragon-boat crew training to cross the Channel for charity. The couple were seen together again by June, and she kept training. In late July [HELLO!](https://www.hellomagazine.com/royalty/344334/middleton-rowing/) reported she was to be given the tiller, the seat where, a crewmate said, "you have to do all the shouting." In August she reportedly gave up her place at the Queen's urging ([IBTimes](https://www.ibtimes.com/why-kate-middleton-wanted-pose-underwear-during-prince-william-split-2784878), citing The Guardian). Taking the loud seat is drive. Giving it up when the Queen asked fits going along, though almost any royal girlfriend would have done the same.
+The summer of 2007 cuts both ways. In April 2007 she joined the Sisterhood, an all-female dragon-boat crew training to cross the Channel for charity. The couple were seen together again by June, and she kept training. In late July [HELLO!](https://www.hellomagazine.com/royalty/344334/middleton-rowing/) reported she was to be given the tiller, the seat where, a crewmate said, "you have to do all the shouting." In August she reportedly gave up her place at the Queen's urging ([IBTimes](https://www.ibtimes.com/why-kate-middleton-wanted-pose-underwear-during-prince-william-split-2784878), citing The Guardian). Training for the loud seat is drive. Giving it up when the Queen asked fits going along, though almost any royal girlfriend would have done the same.
 
 Bradby asked whether she had ever wanted William to hurry up. The two of them turned it aside: "we've had our conversations." William said he wanted "to give her a chance to see and to back out if she needed to." Waiting can be love, strategy or discretion. What stands out is that she never forced the question in public, through years of mockery for not forcing it.
 
@@ -263,7 +265,7 @@ On 2 July 2025, visiting Colchester Hospital, she told patients what recovery ha
 
 That is the Nine's second step in her own words: set your own state aside and carry on as if nothing happened. She also said it didn't work. "You have to find your new normal and that takes time."
 
-Kensington Palace released the trailer on 21 November 2026 for _Heal_, a film about her recovery that the BBC broadcasts on 29 November. In it her brother James asks whether you ring the bell when you leave the Royal Marsden. "Yeah, but I didn't ring the bell," she says, according to [GB News](https://www.gbnews.com/royal/kate-middleton-cancer-film-heal-james-middleton). "Maybe this is your ringing of the bell," he replies. She skipped the hospital's end-of-treatment ritual, though not the end itself, and the trailer gives no reason.
+Kensington Palace released the trailer on 21 November 2026 for _Heal_, a film about her recovery that the BBC was to broadcast on 29 November. In it her brother James asks whether you ring the bell when you leave the Royal Marsden. "Yeah, but I didn't ring the bell," she says, according to [GB News](https://www.gbnews.com/royal/kate-middleton-cancer-film-heal-james-middleton). "Maybe this is your ringing of the bell," he replies. She skipped the hospital's end-of-treatment ritual, though not the end itself, and the trailer gives no reason.
 
 ## Silent in public, firm in private
 
@@ -283,7 +285,7 @@ Calm isn't the same as compliant. Before her 2016 Vogue cover shoot, according t
 
 She pushes back through lawyers the same way, from a 2010 privacy claim over tennis photographs, brought before the engagement, that won £5,000 and an apology, to a 2025 privacy win against Paris Match ([Wikipedia](https://en.wikipedia.org/wiki/Catherine,_Princess_of_Wales)). None came with a public argument.
 
-And in private she argues. An unnamed royal aide told the biographer Robert Jobson in 2022 that "the Duke and the Duchess give as good as they get if their disagreement results in raised voices" ([IBTimes UK](https://www.ibtimes.co.uk/kate-middleton-no-pushover-during-heated-rows-prince-william-1699591)). Anonymous and third-hand, it still cuts against reading her as someone without anger.
+And in private she argues. An unnamed royal aide, quoted in a Daily Mail piece by the biographer Robert Jobson and relayed by [IBTimes UK](https://www.ibtimes.co.uk/kate-middleton-no-pushover-during-heated-rows-prince-william-1699591) on 25 April 2022, said that "the Duke and the Duchess give as good as they get if their disagreement results in raised voices". Anonymous and third-hand, it still cuts against reading her as someone without anger.
 
 ## Where the anger goes
 
@@ -329,7 +331,22 @@ CNN's Lauren Said-Moorhouse and Max Foster made the case against it in an [analy
 
 The type explains the shape of the response, not the act. Why she edited the picture is not on record beyond her line about experimenting. The response is: a hobby, an apology for the confusion, and no further word. That fits the Nine habit of closing a subject quickly. It doesn't excuse handing news agencies an altered image.
 
-## Why not Type 1?
+## What the type doesn't explain
+
+It doesn't explain the appetite for hard physical tests. In June 2026, a little over two years after starting chemotherapy, she climbed the highest mountains in Scotland, England and Wales within 24 hours to raise money for the Royal Marsden's cancer charity, according to the [Associated Press](https://www.cp24.com/news/world/2026/11/21/catherine-princess-of-wales-reflects-on-life-after-cancer-diagnosis-in-a-new-documentary/). That is drive, not inertia. Nor does it explain why someone who wants quiet stayed in the most watched job in Britain, or fully separate her calm from the institution's. Most testimony comes from loyal friends and former staff, and the one hostile first-hand witness, Prince Harry, describes a more exacting woman.
+
+It also leaves the Sussex rupture open. In an excerpt of his book published by The Mirror in February 2026, the royal writer Russell Myers reported that "Catherine had less interest than her husband in trying to persuade Harry to stay in his current role" ([Marie Claire](https://www.marieclaire.co.uk/royal-news/prince-william-princess-kate-reaction-to-sussex-resignation)). That is one unsourced account. If it's right, she let a family split stand, which is withdrawal, not the peacemaking the type's name promises.
+
+What holds from 2010 to 2026 is the order she does things in: everyone else steadied first, her own cost admitted much later, as in the 2025 "brave face" line. In the _Heal_ trailer she adds that "it's clear we're not meant to carry life's challenges alone," as the AP reported.
+
+Mantel thought she saw a woman without the risk of character. The record shows someone who has acted, since 2010, as if keeping things calm were her job, and who since her 2024 illness has started counting the cost. Fletcher ends each episode by asking her guest to finish three sentences. Kate's last answer was that she's happy "when I'm with my family outside in the countryside and we're all filthy dirty."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 9 vs. Type 1 for Kate Middleton</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 1?
 
 Type 1, the Reformer, is the strongest rival reading of Kate, and the case for it is real.
 
@@ -349,12 +366,5 @@ Her self-defence stops short the same way. "Pulling my weight" and the amateur-p
 
 [Type 3](/enneagram-corner/enneagram-type-3) is the image reading: the polish, the controlled Vogue cover, the edited photograph, the unfinished tennis matches, a Three Peaks climb filmed for a documentary. But a Three takes the credit the moment offers. Kate turned down credit for her suffering ("Lots of people have it far worse") and didn't ring the bell. [Type 6](/enneagram-corner/enneagram-type-6) would explain "reassure," which recurs in her speech, and her reliance on family. But when she describes where she gets steady, it isn't trusted authority or preparation. It's quiet and open ground: "All we need is quiet," and nature as "my sanctuary."
 
-## What the type doesn't explain
-
-It doesn't explain the appetite for hard physical tests. In June 2026, a little over two years after starting chemotherapy, she climbed the highest mountains in Scotland, England and Wales within 24 hours to raise money for the Royal Marsden's cancer charity, according to the [Associated Press](https://www.cp24.com/news/world/2026/11/21/catherine-princess-of-wales-reflects-on-life-after-cancer-diagnosis-in-a-new-documentary/). That is drive, not inertia. Nor does it explain why someone who wants quiet stayed in the most watched job in Britain, or fully separate her calm from the institution's. Most testimony comes from loyal friends and former staff, and the one hostile first-hand witness, Prince Harry, describes a more exacting woman.
-
-It also leaves the Sussex rupture open. Russell Myers, a biographer sympathetic to the Waleses, reported in February 2026 that "Catherine had less interest than her husband in trying to persuade Harry to stay in his current role" ([Marie Claire](https://www.marieclaire.co.uk/royal-news/prince-william-princess-kate-reaction-to-sussex-resignation)). That is one unsourced account. If it's right, she let a family split stand, which is withdrawal, not the peacemaking the type's name promises.
-
-What holds from 2010 to 2026 is the order she does things in: everyone else steadied first, her own cost admitted much later, as in the 2025 "brave face" line. In the _Heal_ trailer she adds that "it's clear we're not meant to carry life's challenges alone," as the AP reported.
-
-Mantel thought she saw a woman without the risk of character. The record shows someone who has acted, since 2010, as if keeping things calm were her job, and who since her 2024 illness has started counting the cost. Fletcher ends each episode by asking her guest to finish three sentences. Kate's last answer was that she's happy "when I'm with my family outside in the countryside and we're all filthy dirty."
+</div>
+</details>

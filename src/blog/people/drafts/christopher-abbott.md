@@ -177,7 +177,7 @@ Christopher Abbott's personality type is Enneagram Type 6, the Loyalist. Sixes s
 
 A [Type 6](/enneagram-corner/enneagram-type-6) organizes life around security: whom to trust, what could go wrong, what the backup is. Abbott's version is easy to miss, because so much of what he does looks tough. The doubt shows when he explains himself, and in small habits, like learning every audition scene on offer "just in case."
 
-That is a medium-confidence read, built mostly from three long podcast conversations. The strongest case against it is [Type 8](/enneagram-corner/enneagram-type-8), and it gets its own section below. So does [Type 7](/enneagram-corner/enneagram-type-7), because boredom is the reason he gives most often for leaving things.
+That is a medium-confidence read, built mostly from three long podcast conversations. The strongest case against it is [Type 8](/enneagram-corner/enneagram-type-8), and the Enneagram Rabbit Hole at the end of this page takes it seriously. It also weighs [Type 7](/enneagram-corner/enneagram-type-7), because boredom is the reason he gives most often for leaving things.
 
 ## "I'd rather find out than not"
 
@@ -279,7 +279,34 @@ This is thinner than it looks. Most of it comes from one 2019 conversation, the 
 
 What repeats across the years is less fear than commentary on it. When something good is coming, he admits the nerves, declines to count on it and argues with himself out loud. None of it is clinical, and nothing here treats it that way. It is the vocabulary he reaches for when he explains himself.
 
-## Why not Type 8?
+## What the Six reading leaves out
+
+Some of Abbott fits none of these readings, starting with a thread of image and shame, the territory of [Type 4](/enneagram-corner/enneagram-type-4). "I never wanted to look cheap. I think that's a childhood thing," he told Carmichael, remembering sweating through split dinner bills in his broke years. His white Air Force 1s, he said, "smelled like Wite-Out." After an elementary-school humiliation in worn-out sweatpants, he decided, "I need to start looking better." In the mirror, he said, he sometimes thinks, "You are the most handsome devil I have ever seen," and in a photo, "You are the ugliest piece of shit."
+
+Asked on Talk Easy whether he feels any of Biff's "I am nothing," he said, "I relate to that so much." Then he widened it to everyone, as "dark humor" about people "just trying to be seen left, right, and center."
+
+He is guarded, too. "Even now, in some ways, I'm not a crier," he told Interview in 2026, and he puts that down to "the classic thing, whether it's nature or nurture," of men "learning to bury that kind of stuff." He names the cause himself, which makes it weak evidence for any one type. The shame thread may owe as much to growing up near money without it as to type.
+
+A Four reading explains the mirror and the shame better than a Six reading does, and it fits the "am I just an actor" crisis. It does less with the nerves and his running argument over whether he deserves to be there.
+
+## Professor X at 40
+
+In August 2026, at Disney's D23 event, Marvel Studios announced Abbott as Charles Xavier in its _X-Men_ reboot, a film Marvel dated for May 5, 2028, as [Slashfilm](https://www.slashfilm.com/2237598/kraven-star-christopher-abbott-professor-x-marvel-x-men-reboot/) and [SYFY Wire](https://www.syfy.com/syfy-wire/christopher-abbott-excited-to-play-professor-charles-xavier-in-x-men-reboot) reported. A month earlier, in July 2026, he and Plaza had a daughter.
+
+On Happy Sad Confused that October, the host, Josh Horowitz, joked about him signing on for ten _X-Men_ movies. It's "not that many," Abbott said, and then that, getting older, he was "kind of looking forward to" something the podcast audio leaves unclear. [TheWrap](https://thewrap.com/creative-content/tv-shows/christopher-abbott-wanted-to-quit-girls-filming-season-2), reporting the episode, heard the word as "stability."
+
+Thirteen years after a multi-season offer "just sort of scared me," he signed on to a Marvel franchise. A Six reading has a logic for that: at 40, with a new child, steadiness can become the thing worth protecting. Age and fatherhood explain it at least as well. How he talks about the job once filming starts, and whether the anxiety language survives fatherhood, will test this reading.
+
+He has told the story of that first acting class more than once. Standing at the back of the theater, he could have left.
+
+"And I just kept walking towards the class," he told Carmichael. "That was the choice."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 6 vs. Type 8 and Type 7 for Christopher Abbott</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 8?
 
 The best case against the Six reading is what he does. He turned down years more of _Girls_, declined to extend _John_ and refused to hand _Danny_ to someone else. He likes the stage because "once you're up there on stage, you're on your own, so there's a sense of control there that I don't get from film or TV," he told Interview in 2026. His mantra before going on, he told [Playbill](https://playbill.com/article/christopher-abbott-had-never-seen-death-of-a-salesman-now-hes-tony-nominated-for-playing-biff), is "don't lie," which he translated as "to not bullshit." Actors who aren't generous make him "very angry and annoyed."
 
@@ -307,7 +334,7 @@ What leans Six is the narrated doubt. Eights feel fear too, but they rarely volu
 
 The record still lacks the scene that would settle it: a conflict he started rather than met, or an account from his closest collaborators of how he behaves when a project he loves is threatened. Both types rally their people. The question is whether he checks his call with them and second-guesses it, or makes the call and shields them. Until that account exists, the Six reading holds at medium confidence.
 
-## Why not Type 7?
+### Why not Type 7?
 
 The [Type 7](/enneagram-corner/enneagram-type-7) case starts with his own word. He gets bored easily, by his own description, and he gave that as a reason for leaving _Girls_, adding, "that goes for anything." Even the knee injury, he said on Talk Easy, in the same answer as "the show must go on," "became a new thing," and he found it "kind of interesting."
 
@@ -321,24 +348,5 @@ What leans Six comes later, mostly inside jokes: his "cynical nature" in 2026, a
 
 So Six leads over Seven narrowly, on how he describes himself more than on what he chooses. His exits fit a Seven at least as well, and learned realism after hype that fizzled could produce the same words. If later interviews show the cynicism is only a comic register, Seven moves up.
 
-## What the Six reading leaves out
-
-Some of Abbott fits none of these readings, starting with a thread of image and shame, the territory of [Type 4](/enneagram-corner/enneagram-type-4). "I never wanted to look cheap. I think that's a childhood thing," he told Carmichael, remembering sweating through split dinner bills in his broke years. His white Air Force 1s, he said, "smelled like Wite-Out." After an elementary-school humiliation in worn-out sweatpants, he decided, "I need to start looking better." In the mirror, he said, he sometimes thinks, "You are the most handsome devil I have ever seen," and in a photo, "You are the ugliest piece of shit."
-
-Asked on Talk Easy whether he feels any of Biff's "I am nothing," he said, "I relate to that so much." Then he widened it to everyone, as "dark humor" about people "just trying to be seen left, right, and center."
-
-He is guarded, too. "Even now, in some ways, I'm not a crier," he told Interview in 2026, and he puts that down to "the classic thing, whether it's nature or nurture," of men "learning to bury that kind of stuff." He names the cause himself, which makes it weak evidence for any one type. The shame thread may owe as much to growing up near money without it as to type.
-
-A Four reading explains the mirror and the shame better than a Six reading does, and it fits the "am I just an actor" crisis. It does less with the nerves and his running argument over whether he deserves to be there.
-
-## Professor X at 40
-
-In August 2026, at Disney's D23 event, Marvel Studios announced Abbott as Charles Xavier in its _X-Men_ reboot, a film Marvel dated for May 5, 2028, as [Slashfilm](https://www.slashfilm.com/2237598/kraven-star-christopher-abbott-professor-x-marvel-x-men-reboot/) and [SYFY Wire](https://www.syfy.com/syfy-wire/christopher-abbott-excited-to-play-professor-charles-xavier-in-x-men-reboot) reported. A month earlier, in July 2026, he and Plaza had a daughter.
-
-On Happy Sad Confused that October, the host, Josh Horowitz, joked about him signing on for ten _X-Men_ movies. It's "not that many," Abbott said, and then that, getting older, he was "kind of looking forward to" something the podcast audio leaves unclear. [TheWrap](https://thewrap.com/creative-content/tv-shows/christopher-abbott-wanted-to-quit-girls-filming-season-2), reporting the episode, heard the word as "stability."
-
-Thirteen years after a multi-season offer "just sort of scared me," he signed on to a Marvel franchise. A Six reading has a logic for that: at 40, with a new child, steadiness can become the thing worth protecting. Age and fatherhood explain it at least as well. How he talks about the job once filming starts, and whether the anxiety language survives fatherhood, will test this reading.
-
-He has told the story of that first acting class more than once. Standing at the back of the theater, he could have left.
-
-"And I just kept walking towards the class," he told Carmichael. "That was the choice."
+</div>
+</details>

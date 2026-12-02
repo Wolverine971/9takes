@@ -291,21 +291,7 @@ Trust, then suspicion of the trust, then a check against what he already knew. M
 
 _The record here is performed and edited, and Fielder has not confirmed a type. Motives named in this article are inferences from public behavior._
 
-## Why not Type 5?
-
-The strongest argument against this read is [Type 5](/enneagram-corner/enneagram-type-5), the Investigator. The flat affect. The research. The watchfulness. His own account of struggling with conversation that has no purpose. Emma Stone called him "an observer of human behavior" in a [2023 Time tribute](https://time.com/collections/100-most-influential-people-2023/6269978/nathan-fielder/), which is about as Five as a sentence gets.
-
-He even has a Five's origin story. He told WIRED that in grade six or seven a tutor guessed he knew fewer than 200 words, and he started naming words to prove otherwise, "because I was insecure that I didn't know as much as others or something." Fives fear not knowing enough. In the same answer he said not knowing is "probably why I hate you asking me questions," which is a Five guarding his own read.
-
-The difference is where he takes the doubt once he has it. A Five's answer to not knowing is to withdraw and study until competent, alone. On the Holmes shoot, Fielder did the opposite. He moved into the subject's guest house. He put himself on camera after planning not to. And at the end of each day, he told WIRED, he checked his read against the crew's, in what he called "processing sessions," where he would arrive with what he thought was "a very clear idea of what was happening" and find that everyone else had seen something different. Those sessions, he said, were one reason they thought there was a film at all.
-
-Asked by [W Magazine](https://www.wmagazine.com/culture/nathan-fielder-cover-interview-you-can-see-everything) in October 2026 what age he feels ("Twenty-two"), he added:
-
-> "I always feel that everyone knows more than I do. So it's very easy for me to ask people questions."
-
-A Five guards their energy from other people. A Six goes looking for other people's read when their own feels shaky, which is what those end-of-day sessions were.
-
----
+If you know the Enneagram and are wondering about Type 5, we take that case seriously in the Enneagram Rabbit Hole further down this page.
 
 ## Nathan Fielder's Vancouver childhood, a magic shop and a business degree
 
@@ -443,7 +429,7 @@ This complicates the read, and it should stay complicated. Most projects, he tol
 What would change our minds: sustained evidence that he prepares as hard for things nobody will ever see or grade, with no audience to be credible to, would push this toward Type 5 or 1. So far the preparation keeps pointing outward, at a room.
 
 <details class="enneagram-rabbit-hole">
-<summary class="accordion">Enneagram Rabbit Hole: 6w5, the social instinct, the arrows, and the case against</summary>
+<summary class="accordion">Enneagram Rabbit Hole: Type 6 vs. Type 5, plus 6w5, the social instinct and the arrows</summary>
 <div class="panel">
 
 _For the Enneagram nerds. The rest of the analysis stands on its own._
@@ -457,6 +443,22 @@ The [arrows](/enneagram-corner/enneagram-connecting-lines): under strain a Six t
 Beyond Type 5, the rival worth naming is Type 9. A viewer might raise it, given the charitable, unworried Fielder of the film's second half. But a Nine smooths conflict over, and Fielder walks into it, films it and keeps it in the edit.
 
 </div>
+### Why not Type 5?
+
+The strongest argument against this read is [Type 5](/enneagram-corner/enneagram-type-5), the Investigator. The flat affect. The research. The watchfulness. His own account of struggling with conversation that has no purpose. Emma Stone called him "an observer of human behavior" in a [2023 Time tribute](https://time.com/collections/100-most-influential-people-2023/6269978/nathan-fielder/), which is about as Five as a sentence gets.
+
+He even has a Five's origin story. He told WIRED that in grade six or seven a tutor guessed he knew fewer than 200 words, and he started naming words to prove otherwise, "because I was insecure that I didn't know as much as others or something." Fives fear not knowing enough. In the same answer he said not knowing is "probably why I hate you asking me questions," which is a Five guarding his own read.
+
+The difference is where he takes the doubt once he has it. A Five's answer to not knowing is to withdraw and study until competent, alone. On the Holmes shoot, Fielder did the opposite. He moved into the subject's guest house. He put himself on camera after planning not to. And at the end of each day, he told WIRED, he checked his read against the crew's, in what he called "processing sessions," where he would arrive with what he thought was "a very clear idea of what was happening" and find that everyone else had seen something different. Those sessions, he said, were one reason they thought there was a film at all.
+
+Asked by [W Magazine](https://www.wmagazine.com/culture/nathan-fielder-cover-interview-you-can-see-everything) in October 2026 what age he feels ("Twenty-two"), he added:
+
+> "I always feel that everyone knows more than I do. So it's very easy for me to ask people questions."
+
+A Five guards their energy from other people. A Six goes looking for other people's read when their own feels shaky, which is what those end-of-day sessions were.
+
+---
+
 </details>
 
 ---

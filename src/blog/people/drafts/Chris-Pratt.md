@@ -145,22 +145,22 @@ production_pretext:
 path: src/blog/people/drafts/Chris-Pratt.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-01_16-40-11-146_Chris-Pratt
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_18-05-48-500_Chris-Pratt
 content_quality:
-  evidence: 8.7
-  enneagram: 8.2
-  originality: 8.7
-  writing: 8.2
-  durability: 8.7
-  hook: 8.8
-  discoverability: 8.6
-  overall: 8.5
-  letter: B+
+  evidence: 8.5
+  enneagram: 7.8
+  originality: 8.5
+  writing: 7.8
+  durability: 8.3
+  hook: 8.5
+  discoverability: 8.2
+  overall: 8.2
+  letter: B
   rubric_version: 3
-  graded_at: '2026-11-01'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: bcf3a01c210556202da4ea3308d2ce2c964ff71f7071a6e2e6d978adfba3c5e4
+  content_sha256: cb8821e9f68856a5143ccaf7a69867a480898c0f9dc8b1757f06412ea2161e90
 ---
 
 In 2014, promoting _Guardians of the Galaxy_, Chris Pratt looked back on the stretch when he slept in a van or a tent on a Maui beach. "It's a pretty awesome place to be homeless," he [told The Independent](https://nzherald.co.nz/entertainment/chris-pratt-gets-in-shape-and-takes-over-the-galaxy/OCBW2TTH64HG4ZNUJLXWWGSHMY). Then he described the routine:
@@ -180,6 +180,8 @@ Chris Pratt's personality type is Enneagram Type 7, known as the Enthusiast. Ent
 The head triad's types live a step ahead of the present, and a [Type 7](/enneagram-corner/enneagram-type-7) lives in the next possibility. A Seven fears being trapped in pain, boredom or limitation. When a bad feeling comes, he turns it into a good story or the next adventure, then reaches for pleasure so he doesn't have to sit in it.
 
 The strongest rival is [Type 3](/enneagram-corner/enneagram-type-3), the Achiever, and Pratt supplies much of its case himself.
+
+If you know the Enneagram and are wondering about Type 3, Type 8, Type 6 or Type 9, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## "What you're selling is yourself"
 
@@ -257,43 +259,9 @@ Within one answer, the blame had moved to his own wandering mind. Taking it back
 
 James Gunn, his _Guardians_ director, talking about Pratt's ever-changing acting tricks, told GQ that Pratt has "a new idea every day about everything." Retiring to a ranch to hunt birds, Pratt said, is "kind of what I secretly want to do anyways." Pressed on it, he predicted that "three months later I would be tired of bird hunting and I would be like '...Guardians Ten?'" In 2022 he told Men's Health he has no "ten-year plan."
 
-On _Not Dead Yet_, arguing for compassion toward famous people who fall apart, he described "a certain brand of hopelessness that exists in people who have it all, but still lack joy." Someone with nothing at least has hope in one big break, which he voiced as "just get that ticket, baby." Then he turned it on himself. He "used to fill those catalog cards out and just sit them by my bedside," he said, never ordering anything. Now he could order it all, and it doesn't "fill the hole inside of my heart that is in a very specific shape," a shape he says only God can fill.
+On _Not Dead Yet_, arguing for compassion toward famous people who fall apart, he described "a certain brand of hopelessness that exists in people who have it all, but still... lack joy." Someone with nothing at least has hope in one big break, which he voiced as "just get that ticket, baby." Then he turned it on himself. He "used to fill those catalog cards out and just sit them by my bedside," he said, never ordering anything. Now he could order it all, and it doesn't "fill the hole inside of my heart that is in a very specific shape," a shape he says only God can fill.
 
 The God-shaped hole is common Christian testimony and doesn't sort types. What fits the Seven reading is that his hope sits ahead of him, not in wins behind him. Hope lives in the next ticket, and once the tickets are easy to get, the hole is still there. The catalog cards are his own version, hope kept on the nightstand in orders he never sent. The site's piece on [why the next thing won't fix it](/enneagram-corner/why-the-next-thing-wont-fix-it-type-7) traces that pattern in other Sevens.
-
-## Why not Type 3?
-
-Three is the case to beat. Describing the years before his 2018 MTV awards speech about God (more below), he said on _Not Dead Yet_:
-
-> "You're always kind of selling yourself. I always sort of understood how I was seen in the marketplace."
-
-He had no haters back then, he said, because "I don't stand for anything," and he called himself "completely deferential to whatever the world wants. I'll give you literally anything. Just keep me employed as an actor."
-
-In high school, Vanity Fair reported, relaying Entertainment Weekly, he told his wrestling coach, "I don't know, but I know I'll be famous and I know I'll make a shit ton of money." In 2015 he told GQ about moments as the less famous spouse, when he felt like "the guy holding the purse at events and people just looked right through me." Gunn told GQ that on the first _Guardians_ shoot, after years as "the funny sidekick," Pratt "didn't trust himself to just be Chris Pratt." And in 2022 Pratt told Men's Health that his whole dumb-guy act "was absolutely a tactic to lower people's expectations of me." Since 2014 he has chosen leading roles, including _The Terminal List_, which his own company produces.
-
-Selling settles nothing: door-to-door sales and auditions reward reading a room in every type. The rest is harder. The deferential years, the people-pleasing, the managed expectations, the fear of embarrassment before _Guardians_ and the stories tuned to each room are the Three reading's strongest ground, and the Seven reading explains them least.
-
-The forecasts lean Seven. Pressed by Vanity Fair on the plan behind the coach story, he talked about his father, who, as the magazine put it, had been "a high-school star and lived off that for the rest of his life." Then Pratt said, "I guess that's what I planned to do." Fame as proof of worth needs a route. Fame as the next big adventure needs only the dream, and the rest of his record keeps that shape.
-
-Maui leans Seven too, modestly, and the relief came back in the Parks years: eating was "pure euphoria" for a man employed and rising.
-
-The limits are real. Most of the Seven evidence is his own retelling in interviews, the Maui test came when he was 19 or 20, and the "pure euphoria" line comes from a podcast's auto-captions, matched by machine transcriptions of the audio. A reader can still argue Three. The argument here is that Three explains the selling and the people-pleasing, and Seven explains more of the choices. The leading roles cut both ways: he chose them, and he had to be pushed into _Guardians_. On this record the call is Seven at medium confidence, not a verdict.
-
-## Why not Type 8, 6 or 9?
-
-The Eight case is real. The road rage was real anger, stoked on purpose, and Heath took it as a sign of more under the charm. About his faith: "I'm not going to apologize for that." Men's Health wrote that what he and his friends care about, "in his telling of it," is "the f words: faith, fishing, fighting." The hunting, fishing and wrestling come from where he grew up, though, and are not type evidence.
-
-Core [Eights](/enneagram-corner/enneagram-type-8) lead with anger, and his own words point elsewhere: "I am a sensitive person," and "too much of a people pleaser to be a good manager." On [_Happy Sad Confused_](https://www.youtube.com/watch?v=SSjd73MXaqg) in January 2026, he said Bennett Miller, his _Moneyball_ director, provoked him ("He made me so mad") to get the character to do "something that I don't do authentically very well, which is anger." He feels anger but rarely leads with it. The Eight reads as a wing.
-
-A [Six](/enneagram-corner/enneagram-type-6) reading has material too. He leans on trusted people: an older brother who talked him out of joining the army, an agent who pushed him into the _Guardians_ audition, and a manager who, he said in March 2026, has had him turn down "huge checks" and is "calculated and critical in a way that I'm not." Handing the doubting to people he trusts is itself a Six habit.
-
-The Six reading strains where no adviser is around: a van, "I didn't have much overhead," a stranger who "should've made me nervous but didn't." A counterphobic Six, who charges at what scares him, could explain the hard stands, but not a stretch spent giving security away.
-
-A [Nine](/enneagram-corner/enneagram-type-9) reading has its best case in the material that argues against Eight: anger he doesn't do "authentically very well," the deference, the blame he took back. Comfort eating is a classic Nine numbing too. As a boy with a "very, very strict" father, "if I got yelled at, I would stay silent for a long period of time," he told GQ in 2015.
-
-What separates him from a Nine is where his attention points. A Nine's numbing dulls a feeling and settles in. Pratt describes eating as a high, and the boy who went silent was also, in his words, "obnoxious, really hyperactive, disruptive," a teenager who "liked making people feel uncomfortable." The adult has "a new idea every day," and when something exciting is on offer he usually moves first ("Put me in a movie"), though not always.
-
-The wing is open. Pratt has the trusted circle of a 7w6 and the appetite for a fight of a 7w8. On motive, the sensitivity and people-pleasing lean slightly toward the 6; the 8 shows in the stands he won't take back.
 
 ## "I stood for something"
 
@@ -330,3 +298,45 @@ He described the "main character dilemma," an idea he said Schur introduced him 
 His stated reasons are practical: home, an audience that liked it, a gift he says he has. A market reading fits as well, since the comedy talk came about two months after _Mercy_ opened. What follows is this page's reading, not his. He has described a Seven's dream job: four measures, different every time. In 2015 he called the fun of his heavy years an image he cast to convince people he was okay. The comedy he wants back is a role, not that image, and he has said what made it easy. Andy never had to be hurt.
 
 _Portrait: [Gage Skidmore](https://commons.wikimedia.org/wiki/File:Chris_Pratt_(28630392396).jpg). Original photo and adapted portrait licensed under [CC BY-SA 2.0](https://creativecommons.org/licenses/by-sa/2.0/). Cropped, background removed, rotated, converted to grayscale, and purple eye mark added._
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 7 vs. Type 3, Type 8, Type 6 and Type 9 for Chris Pratt</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 3?
+
+Three is the case to beat. Describing the years before his 2018 MTV awards speech about God (more below), he said on _Not Dead Yet_:
+
+> "You're always kind of selling yourself. I always sort of understood how I was seen in the marketplace."
+
+He had no haters back then, he said, because "I don't stand for anything," and he called himself "completely deferential" to whatever the world wanted: "I'll give you literally anything. Just keep me employed as an actor."
+
+In high school, Vanity Fair reported, relaying Entertainment Weekly, he told his wrestling coach, "I don't know, but I know I'll be famous and I know I'll make a shit ton of money." In 2015 he told GQ about moments as the less famous spouse, when he felt like "the guy holding the purse at events and people just looked right through me." Gunn told GQ that on the first _Guardians_ shoot, after years as "the funny sidekick," Pratt "didn't trust himself to just be Chris Pratt." And in 2022 Pratt told Men's Health that his whole dumb-guy act "was absolutely a tactic to lower people's expectations of me." Since 2014 he has chosen leading roles, including _The Terminal List_, which his own company produces.
+
+Selling settles nothing: door-to-door sales and auditions reward reading a room in every type. The rest is harder. The deferential years, the people-pleasing, the managed expectations, the fear of embarrassment before _Guardians_ and the stories tuned to each room are the Three reading's strongest ground, and the Seven reading explains them least.
+
+The forecasts lean Seven. Pressed by Vanity Fair on the plan behind the coach story, he talked about his father, who, as the magazine put it, had been "a high-school star and lived off that for the rest of his life." Then Pratt said, "I guess that's what I planned to do." Fame as proof of worth needs a route. Fame as the next big adventure needs only the dream, and the rest of his record keeps that shape.
+
+Maui leans Seven too, modestly, and the relief came back in the Parks years: eating was "pure euphoria" for a man employed and rising.
+
+The limits are real. Most of the Seven evidence is his own retelling in interviews, the Maui test came when he was 19 or 20, and the "pure euphoria" line comes from a podcast's auto-captions, matched by machine transcriptions of the audio. A reader can still argue Three. The argument here is that Three explains the selling and the people-pleasing, and Seven explains more of the choices. The leading roles cut both ways: he chose them, and he had to be pushed into _Guardians_. On this record the call is Seven at medium confidence, not a verdict.
+
+### Why not Type 8, 6 or 9?
+
+The Eight case is real. The road rage was real anger, stoked on purpose, and Heath took it as a sign of more under the charm. About his faith: "I'm not going to apologize for that." Men's Health wrote that what he and his friends care about, "in his telling of it," is "the f words: faith, fishing, fighting." The hunting, fishing and wrestling come from where he grew up, though, and are not type evidence.
+
+Core [Eights](/enneagram-corner/enneagram-type-8) lead with anger, and his own words point elsewhere: "I am a sensitive person," and "too much of a people pleaser to be a good manager." On [_Happy Sad Confused_](https://www.youtube.com/watch?v=SSjd73MXaqg) in January 2026, he said Bennett Miller, his _Moneyball_ director, provoked him ("He made me so mad") to get the character to do "something that I don't do authentically very well, which is anger." He feels anger but rarely leads with it. The Eight reads as a wing.
+
+A [Six](/enneagram-corner/enneagram-type-6) reading has material too. He leans on trusted people: an older brother who talked him out of joining the army, an agent who pushed him into the _Guardians_ audition, and a manager who, he said in March 2026, has had him turn down "huge checks" and is "calculated and critical in a way that I'm not." Handing the doubting to people he trusts is itself a Six habit.
+
+The Six reading strains where no adviser is around: a van, "I didn't have much overhead," a stranger who "should've made me nervous but didn't." A counterphobic Six, who charges at what scares him, could explain the hard stands, but not a stretch spent giving security away.
+
+A [Nine](/enneagram-corner/enneagram-type-9) reading has its best case in the material that argues against Eight: anger he doesn't do "authentically very well," the deference, the blame he took back. Comfort eating is a classic Nine numbing too. As a boy with a "very, very strict" father, "if I got yelled at, I would stay silent for a long period of time," he told GQ in 2015.
+
+What separates him from a Nine is where his attention points. A Nine's numbing dulls a feeling and settles in. Pratt describes eating as a high, and the boy who went silent was also, in his words, "obnoxious, really hyperactive, disruptive," a teenager who "liked making people feel uncomfortable." The adult has "a new idea every day," and when something exciting is on offer he usually moves first ("Put me in a movie"), though not always.
+
+The wing is open. Pratt has the trusted circle of a 7w6 and the appetite for a fight of a 7w8. On motive, the sensitivity and people-pleasing lean slightly toward the 6; the 8 shows in the stands he won't take back.
+
+</div>
+</details>

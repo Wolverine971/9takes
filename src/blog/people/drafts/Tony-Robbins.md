@@ -138,6 +138,8 @@ More specifically, Robbins reads as a **3w2** — the Achiever with a wing towar
 
 For Tony Robbins, this isn't psychology. It was the first thing he learned.
 
+If you know the Enneagram and are wondering about Type 8, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## The Wound That Created a Giant
 
 Anthony J. Mahavorick was born on February 29, 1960, in North Hollywood, California. A leap-year birthday. A boy who technically existed one year in four.
@@ -221,28 +223,6 @@ The most public artifact of the method is Joe Berlinger's 2016 Netflix documenta
 The film opens with Robbins standing across from a young man from Berlin named Matyas, suicidal, in front of 2,500 people. Tony swears at him. Confronts him. Anchors a new state. Then the room rises and lifts Matyas overhead, crowd-surfing him as Snow Patrol's "Run" swells. Later in the film, a woman named Dawn — raised in the cult Children of God and sexually abused from age six — works through her own breakthrough.
 
 Critics call it edited theater. Robbins doesn't disagree about the editing. He'd tell you the experience was real because the participant experienced it. That's the Three's epistemology in a single frame: _if the result holds, the method is justified._
-
-## Why Not Type 8?
-
-The obvious objection: isn't Tony Robbins a [Type 8](/enneagram-corner/enneagram-type-8)?
-
-The 6'7" frame. The commanding voice. The way he takes control of a room, of thousands of rooms. He looks like a Challenger.
-
-But watch what happens when the image cracks.
-
-In 2018, a woman stood up to him at a seminar about his #MeToo comments. He leaned into her space and pushed back verbally. Then he apologized. Then he reframed the entire incident as a learning opportunity.
-
-**A Type 8 doubles down. A Type 3 protects the image.**
-
-The distinction lives in the core emotion. [Eights](/enneagram-corner/enneagram-type-8) sit in the body triad; their fuel is anger. [Threes](/enneagram-corner/enneagram-type-3) sit in the heart triad; their fuel is shame. The question isn't "does he take control of a room?" It's _what drives the control?_
-
-Robbins' anger is performative and strategic, deployed on stage for effect, then retired. True Eights sustain confrontation because the anger is genuine and constant. Robbins' constant isn't anger. It's the need to be seen as someone worth following.
-
-"As Threes, it can be very hard to admit when actions are self-oriented," wrote the Enneagram analysts at [Clear Impact](https://clear-impact.com/news-post/tony-robbins-and-the-shadow-of-enneagram-three/). "They try to _perfume the pig_, scramble to cover up mistakes, reframe them as learning opportunities — anything to avoid directly touching the shame."
-
-And the [Type 7](/enneagram-corner/enneagram-type-7) objection? Sevens avoid pain by staying in motion and chasing novelty. Robbins runs _toward_ pain, his own and others', in every live intervention. Sevens scatter energy across a hundred interests. Robbins has been laser-focused on a single mission for forty years.
-
-The energy that looks like Eight dominance and Seven enthusiasm is actually **Three performance at industrial scale**.
 
 ## The Shadow: What Stress Reveals
 
@@ -363,5 +343,35 @@ Every morning, the ritual. The trampoline. The ice water. The war dance no one s
 He is still performing.
 
 The question, at sixty-six, is whether the audience has changed.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 3 vs. Type 8 for Tony Robbins</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why Not Type 8?
+
+The obvious objection: isn't Tony Robbins a [Type 8](/enneagram-corner/enneagram-type-8)?
+
+The 6'7" frame. The commanding voice. The way he takes control of a room, of thousands of rooms. He looks like a Challenger.
+
+But watch what happens when the image cracks.
+
+In 2018, a woman stood up to him at a seminar about his #MeToo comments. He leaned into her space and pushed back verbally. Then he apologized. Then he reframed the entire incident as a learning opportunity.
+
+**A Type 8 doubles down. A Type 3 protects the image.**
+
+The distinction lives in the core emotion. [Eights](/enneagram-corner/enneagram-type-8) sit in the body triad; their fuel is anger. [Threes](/enneagram-corner/enneagram-type-3) sit in the heart triad; their fuel is shame. The question isn't "does he take control of a room?" It's _what drives the control?_
+
+Robbins' anger is performative and strategic, deployed on stage for effect, then retired. True Eights sustain confrontation because the anger is genuine and constant. Robbins' constant isn't anger. It's the need to be seen as someone worth following.
+
+"As Threes, it can be very hard to admit when actions are self-oriented," wrote the Enneagram analysts at [Clear Impact](https://clear-impact.com/news-post/tony-robbins-and-the-shadow-of-enneagram-three/). "They try to _perfume the pig_, scramble to cover up mistakes, reframe them as learning opportunities — anything to avoid directly touching the shame."
+
+And the [Type 7](/enneagram-corner/enneagram-type-7) objection? Sevens avoid pain by staying in motion and chasing novelty. Robbins runs _toward_ pain, his own and others', in every live intervention. Sevens scatter energy across a hundred interests. Robbins has been laser-focused on a single mission for forty years.
+
+The energy that looks like Eight dominance and Seven enthusiasm is actually **Three performance at industrial scale**.
+
+</div>
+</details>
 
 > **Disclaimer:** This analysis of Tony Robbins' Enneagram type is speculative, based on publicly available information, and may not reflect the actual personality type of Tony Robbins.

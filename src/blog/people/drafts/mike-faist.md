@@ -175,6 +175,7 @@ content_quality:
   caps_applied: []
   needs_review: true
   content_sha256: 5fe01757f3129c3ba0c2380b90ffbb649ddda0f24114425964d512405f85db8e
+path: src/blog/people/drafts/mike-faist.md
 ---
 
 In May 2021, seven months before Steven Spielberg's _West Side Story_ reached theaters, Mike Faist sat down in Park Slope with [The New York Times](https://www.nytimes.com/2021/05/27/arts/television/mike-faist-panic-west-side-story.html) and tried to describe what making it had felt like. He called it "transcendental: either I didn't feel like I was myself, or I was the most authentic version of myself. I can't really tell which one."
@@ -198,6 +199,8 @@ Mike Faist's personality type is Enneagram Type 4, the Individualist, read at me
 A [Type 4](/enneagram-corner/enneagram-type-4) wants to be himself and be seen that way, and fears that something essential in him is missing or will be found wanting. That fear of being found deficient is the shame. Faist shows both halves: embarrassment at being himself in front of people, and a rule for choosing work, repeated since 2021, that it has to come from "a place of passion and love."
 
 The feeling he reports most often is anxiety, which points to [Type 6](/enneagram-corner/enneagram-type-6), so the case turns on what the anxiety is about: being found wanting and exposed, or safety and trust. His best experiences at work are a kind of self-forgetting, which points to [Type 9](/enneagram-corner/enneagram-type-9).
+
+If you know the Enneagram and are wondering about Type 6, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## "I keep fooling everyone"
 
@@ -265,32 +268,6 @@ In the same interview, a year after leaving _Anna Christie_, he said, "I would l
 
 Of these episodes, only the refusals are a clear trade: the offers he was turning down in May 2021, months before the release, and the parts Kushner says he declined after it. The rest is mixed. The Brooklyn sale was a move home to a sick father. The quiet years followed two deaths and an overwhelming summer, and included a collapsed film; his reasons run from stamina to fame to financing. Circumstance explains part of every episode: the pandemic, his father's illness, a studio film collapsing. And he has never said why he left _Anna Christie_.
 
-## Why not Type 6?
-
-The best argument against the Four reading is the feeling Faist reports more than any other. He told BAFTA in March 2022:
-
-> "I tend to get anxious or have a bit of anxiety before every project, no matter what it is."
-
-<div class="iframe-container">
-<iframe width="560" height="315" loading="lazy" src="https://www.youtube.com/embed/jFWWg33Ohc0?start=267&amp;end=307" title="Mike Faist on Tea with BAFTA: anxiety before every project (4:27)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
-</div>
-
-Each time, he went on, he asks himself "what did I sign myself up for? I can't do this. Why did they hire me?"
-
-Anxiety is the Six's signature emotion, and that run of questions is a Six's worst-case worry about a commitment already made. He manages it the way a Six does: research, which he told Another Man is his way "to feel more secure"; a showrunner "steering the ship"; and, he told [BBC Radio 1](https://www.youtube.com/watch?v=gMOhYHCmN9w) in October 2026, people "a lot smarter than you." He builds groups and stays loyal to them: the Jets, the family he moved home to help, a high-school friend he lived with in 2024, and the [Ohio Artists Gathering](https://www.columbusunderground.com/gahanna-native-and-tony-nominee-mike-faist-brings-inaugural-ohio-artists-gathering-to-short-north-stage-rs1/), a festival he organized in Columbus in August 2018.
-
-Belonging runs through his odder choices too. He is adopted, and at 17 he met his birth mother's family, "a family of pilots," he told Interview in 2017. After a flight with one of them he thought, "That's how we can bond!" and got his pilot's license.
-
-In 2026 he described fear as something he chases. "The other tiny voice inside of you goes, Oh, don't do that. Don't jump into the volcano. Stay up here where it's safe," he told Cultured. "But, that's the thrill of what we get to do." A counterphobic Six moves toward what frightens him, though he gave versions of that answer all through one press cycle.
-
-So why does the Four reading still lead? Not because of the self-doubt: "Why did they hire me?" and "I'm not good enough" are doubts about his craft, and a Six voices them as readily as a Four. Not because of his vocabulary either. Actors on press tours talk about authenticity and hiding inside characters all the time; in the same Interview conversation, Anderson said of himself, "I do feel there is me on and there's me off."
-
-It leads on what he guards. From 2017 to 2026 the fear that recurs is of his plain self being seen: fans kept from meeting "who I actually am," a delivery job hidden from Ben Platt out of shame, "I'm embarrassed to do this interview." Asked about the grind of promotion, he named not safety but the public gaze and the anonymity he had lost. A Six's anxiety more often fixes on safety, backing, or whether people can be trusted. Apart from the Spielberg worry, which dissolved on contact, Faist almost never voices suspicion of particular people.
-
-It also leads on what he gave up. A security-first reading predicts that an actor who once had no money takes the safe offers as his break arrives. In May 2021, months before the film's release, Faist named that goal, "wanting to just be a working actor," and set it aside while turning down offers. Kushner's account of parts he declined after the release, for reasons that had "nothing to do with size of the role," shows the same pattern from outside. This suggests the Four's trade: security given up to keep the work his own.
-
-The Six case still explains some things better: the anxiety before every job, the reliance on trusted leaders, the instinct to build a community, the yes to _East of Eden_. The record also lacks the scene that would separate them most clearly, Faist in open conflict or let down by a collaborator. A Six would look for allies or a trusted authority to settle it, and grow wary of the person who failed him. A Four would hold to his own sense of what is true, even at a cost to his standing. Until that account exists, the Four reading holds at medium confidence.
-
 ## The quiet, and the case for Type 9
 
 A Nine reading starts from the vessel, a self-forgetting he calls the best feeling of his working life. He talks about "noise" and lacking "stamina," wanted to "allow things to be quiet," and after the _Challengers_ shoot planned a road trip to "allow myself to be bored," Esquire reported, until Jeff Nichols called. People describe easy company. His co-star on the 2021 Amazon series _Panic_, Jessica Sula, told the Times he is "so fabulously ridiculous and wonderful." Anderson told him, "You're just a modest person, Mike." The record holds almost no conflict.
@@ -324,3 +301,37 @@ Kazan, who told GQ she is "very careful not to push on" his privacy, reached for
 Asked by PBS what keeps him going, he said:
 
 > "I love this thing very, very much, but I don't want to hold it so tightly because I think if you hold it too tightly, maybe it'll die."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 4 vs. Type 6 for Mike Faist</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 6?
+
+The best argument against the Four reading is the feeling Faist reports more than any other. He told BAFTA in March 2022:
+
+> "I tend to get anxious or have a bit of anxiety before every project, no matter what it is."
+
+<div class="iframe-container">
+<iframe width="560" height="315" loading="lazy" src="https://www.youtube.com/embed/jFWWg33Ohc0?start=267&amp;end=307" title="Mike Faist on Tea with BAFTA: anxiety before every project (4:27)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+</div>
+
+Each time, he went on, he asks himself "what did I sign myself up for? I can't do this. Why did they hire me?"
+
+Anxiety is the Six's signature emotion, and that run of questions is a Six's worst-case worry about a commitment already made. He manages it the way a Six does: research, which he told Another Man is his way "to feel more secure"; a showrunner "steering the ship"; and, he told [BBC Radio 1](https://www.youtube.com/watch?v=gMOhYHCmN9w) in October 2026, people "a lot smarter than you." He builds groups and stays loyal to them: the Jets, the family he moved home to help, a high-school friend he lived with in 2024, and the [Ohio Artists Gathering](https://www.columbusunderground.com/gahanna-native-and-tony-nominee-mike-faist-brings-inaugural-ohio-artists-gathering-to-short-north-stage-rs1/), a festival he organized in Columbus in August 2018.
+
+Belonging runs through his odder choices too. He is adopted, and at 17 he met his birth mother's family, "a family of pilots," he told Interview in 2017. After a flight with one of them he thought, "That's how we can bond!" and got his pilot's license.
+
+In 2026 he described fear as something he chases. "The other tiny voice inside of you goes, Oh, don't do that. Don't jump into the volcano. Stay up here where it's safe," he told Cultured. "But, that's the thrill of what we get to do." A counterphobic Six moves toward what frightens him, though he gave versions of that answer all through one press cycle.
+
+So why does the Four reading still lead? Not because of the self-doubt: "Why did they hire me?" and "I'm not good enough" are doubts about his craft, and a Six voices them as readily as a Four. Not because of his vocabulary either. Actors on press tours talk about authenticity and hiding inside characters all the time; in the same Interview conversation, Anderson said of himself, "I do feel there is me on and there's me off."
+
+It leads on what he guards. From 2017 to 2026 the fear that recurs is of his plain self being seen: fans kept from meeting "who I actually am," a delivery job hidden from Ben Platt out of shame, "I'm embarrassed to do this interview." Asked about the grind of promotion, he named not safety but the public gaze and the anonymity he had lost. A Six's anxiety more often fixes on safety, backing, or whether people can be trusted. Apart from the Spielberg worry, which dissolved on contact, Faist almost never voices suspicion of particular people.
+
+It also leads on what he gave up. A security-first reading predicts that an actor who once had no money takes the safe offers as his break arrives. In May 2021, months before the film's release, Faist named that goal, "wanting to just be a working actor," and set it aside while turning down offers. Kushner's account of parts he declined after the release, for reasons that had "nothing to do with size of the role," shows the same pattern from outside. This suggests the Four's trade: security given up to keep the work his own.
+
+The Six case still explains some things better: the anxiety before every job, the reliance on trusted leaders, the instinct to build a community, the yes to _East of Eden_. The record also lacks the scene that would separate them most clearly, Faist in open conflict or let down by a collaborator. A Six would look for allies or a trusted authority to settle it, and grow wary of the person who failed him. A Four would hold to his own sense of what is true, even at a cost to his standing. Until that account exists, the Four reading holds at medium confidence.
+
+</div>
+</details>

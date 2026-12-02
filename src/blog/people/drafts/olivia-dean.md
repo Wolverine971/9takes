@@ -172,6 +172,7 @@ content_quality:
   caps_applied: []
   needs_review: true
   content_sha256: 1ab3c113eee2935207544b1139252f5b2f992044a6ac06990887b93cc073e84e
+path: src/blog/people/drafts/olivia-dean.md
 ---
 
 Five days after she won the Grammy for Best New Artist, Olivia Dean was in a hotel suite in San Francisco, lighting candles before an interview. "I like to set a vibe," she told the writer who walked in, [ELLE](https://www.elle.com/culture/music/a70773382/olivia-dean-best-new-artist-grammys-win-album-tour-interview-2026/)'s Sylvia Obell. It was Friday, February 6, 2026, a few hours before Dean headlined a Super Bowl party.
@@ -212,6 +213,8 @@ Circumstance explains some of this as well as type does. "In primary school, I w
 
 This is a read of public evidence, not of her mind. Three and Four, the other heart types, are tested below.
 
+If you know the Enneagram and are wondering about Type 3, Type 4, Type 7, Type 9 or Type 6, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## "How many people you can touch"
 
 Asked about playing live, Dean told [Rolling Stone UK](https://www.rollingstone.co.uk/music/olivia-dean-the-art-of-loving-interview-photos-sam-fender-53455/), in an interview published in September 2025: "It's the thing that makes me feel most useful in my life." Later in the same answer: "It's all about being with people."
@@ -246,38 +249,6 @@ In 2023, before the breakthrough, Time Out's Chiara Wilkinson found her "so self
 
 Dean's own words, after her 2026 Grammy, ran the other way: "You can't please everybody. And I have such peace in that," she told ELLE.
 
-## Why not Type 3?
-
-Three is the serious rival, and its case starts early.
-
-At 17, at her first coffee with Emily Braham, who was still managing her in 2026, Dean listed three goals: play _Later... with Jools Holland_, make an album, and play Glastonbury. "That was all I wanted to do," she said on Apple Music in October 2025. By 2024 she had done all three and had to "think of some new goals." The first she named to [Music Week](https://www.musicweek.com/interviews/read/olivia-dean-the-music-week-interview/092606) in 2025: "I'd love to headline Glastonbury one day."
-
-Even her apprenticeship reads both ways. She liked singing backing vocals for Rudimental, she told Rolling Stone UK, because "it's not about you," and then she wondered, "OK, could I do this myself?"
-
-The drive came from home, and from a particular home. ELLE sets the next quote beside her mother, Christine, a lawyer who became the first Black woman to be deputy leader of the UK's Women's Equality Party:
-
-> "My mum would tell me, 'You're going to need to be five times better.' So that's always been in me. I'm not lazy when it comes to what I do. Everything is very intentional. I work hard. And I'm a feminist down to my toes."
-
-A Three reading hears an appetite for standing. It can also be heard as a parent preparing a daughter for a higher bar than others face; that is an interpretation, and she did not say which she meant. Either way it is a learned standard, not proof of a type. Jo Charrington, then president of Capitol Records UK, told the Guardian in February 2026 that "she works bloody hard."
-
-She can sound like a Three, too. "I want people to come and be like, that was the best show I've ever seen," she told Time Out in 2023. "That's the power I'm moving with." What she was too much for at her old school, by her account, was wanting to shine, and her answer was: "I'm actually not doing enough yet. I haven't even gotten started."
-
-She works on the image, too. She was a Chanel ambassador by 2023; when Time Out's writer said that made "my ambition is not to be famous" hard to buy, Dean answered, "You kind of don't have a choice." Dresses and heels, she told [WSJ. Magazine](https://www.youtube.com/watch?v=TTAeIFECUDM) in 2026, let her "step into this character almost kind of on stage and this elevated version of myself."
-
-And one answer from 2023 justifies kindness the way a Three would. She told Time Out:
-
-"I pride myself on being a good person, because nobody wants to work with a horrible person. It's not a productive way to move through the industry."
-
-The first sentence sounds like a Two. The second explains goodness by what it gets you. Twos and Threes also share the heart triad, so the "cringe" and "too much" lines fit both.
-
-The usual test between them is what someone protects when image and relationship pull apart. Her public record never stages that collision. What it has instead is candor about failure, which is weaker evidence than it looks.
-
-She named her debut _Messy_. "It's a beautiful thing to be messy," she told a dating-app podcast, [Bumble's My Love Is](https://www.youtube.com/watch?v=-beBcGUlrEc), weeks before its 2023 release. When it made the Mercury shortlist, she told Time Out, "I've just wangled my way in," then added that at the ceremony, "I was like, no, I'm supposed to be here." In September 2025, days before her second album came out, she told the BBC's [Sidetracked](https://www.youtube.com/watch?v=v2sFoqR-QcI) that her first writing sessions for it, in America, "went quite terribly" and felt "kind of like making products." The charts, she told Music Week, are "a bit of a dangerous game for me personally," and then: "But it feels great."
-
-Each of these was told from success: the shortlist made, the hit album days away, the chart run under way. That is also the shape of a Three's comeback story. None of this is decisive. Candor is a norm for her generation, _Messy_ is a brand as well as a confession, and British artists are expected to play down charts.
-
-What is left is narrower. When she talks about what the work is for, or what success means, she talks about other people: "most useful," "to help people, myself included," "how many people you can touch." Asked what she wants next, she names the goals any rising musician names. A Three can talk about service, and a Two can want a headline slot. The record leans Two because those answers recur, to Rolling Stone UK in 2025 and to ELLE in 2026, while the goals sound like the job. That lean rests mostly on her own account of why, so the read stays at medium confidence.
-
 ## "Intensely romantic, but also no worries if not"
 
 If the Two reading were simple, Dean would sound like someone who disappears into her partners. Her most repeated statements about love go the other way.
@@ -310,7 +281,58 @@ Asked by [Numéro](https://numero.com/en/culture-en/music/interview-with-olivia-
 
 One reading is that this is a Two who has spotted the Two's habit, giving in order to be wanted, and has spent years arguing herself out of it. She says she has been in therapy "for a long time." The other reading is plain feminism, learned from a mother who helped lead the Women's Equality Party and from three women she told [W](https://www.wmagazine.com/culture/olivia-dean-album-the-art-of-loving-interview) are "too powerful," her mother, her aunt and her grandmother, and it would sound the same from any type. Calling her boundary talk "Two growth" would make the theory impossible to lose. So it stays here as a tension the type does not resolve.
 
-## Why not a Four, a Seven, a Nine or a Six?
+## What the record can't show yet
+
+Most of the material above comes from the promotion of an album about love, and the record before 2023 is thin. Every witness quoted here is a friend, a colleague or a writer working on a cover story, and no family member, former partner or critic has described her on the record. She has done years of therapy and talks about herself in its language, so her self-analysis may be therapy's framing as much as a direct report. The longest interview found for this profile as of October 2026, an 87-minute episode of the songwriting podcast _And The Writer Is..._ from October 2025, was not reviewed.
+
+The Two's usual costs, over-giving and resentment at going unthanked, do not show up in public. That could be health, privacy, or a sign the read is wrong. What the record holds instead is her songs and her own corrections.
+
+Quotes from YouTube interviews follow the captions. Auto-captions were checked against a machine transcription of the audio, and where the two differ, only the shared words are quoted.
+
+No third album had been announced as of October 23, 2026. "I will make another album. I might as well," she told [Hits Radio](https://www.hellorayo.co.uk/hits-radio/entertainment/celebrity/olivia-dean-hits-radio-interview) that April. When she describes what she wants from it, and from life off the road, listen for which she names: people and giving, goals and standing, freedom, or peace. That answer would move this read more than any award. It would also be her second answer. In 2025 her new goals were to headline Glastonbury and to play places such as Brazil, which pointed toward standing and new experiences, not giving.
+
+For now she has put both halves of the pattern in three sentences. She was talking to ELLE about the friends she goes home to, five days after her Best New Artist win:
+
+> "My friends care, but not more than I care about what they're doing. My life isn't more important than anyone else's life. It's just mine."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 2 vs. Type 3, Type 4, Type 7, Type 9 and Type 6 for Olivia Dean</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 3?
+
+Three is the serious rival, and its case starts early.
+
+At 17, at her first coffee with Emily Braham, who was still managing her in 2026, Dean listed three goals: play _Later... with Jools Holland_, make an album, and play Glastonbury. "That was all I wanted to do," she said on Apple Music in October 2025. By 2024 she had done all three and had to "think of some new goals." The first she named to [Music Week](https://www.musicweek.com/interviews/read/olivia-dean-the-music-week-interview/092606) in 2025: "I'd love to headline Glastonbury one day."
+
+Even her apprenticeship reads both ways. She liked singing backing vocals for Rudimental, she told Rolling Stone UK, because "it's not about you," and then she wondered, "OK, could I do this myself?"
+
+The drive came from home, and from a particular home. ELLE sets the next quote beside her mother, Christine, a lawyer who became the first Black woman to be deputy leader of the UK's Women's Equality Party:
+
+> "My mum would tell me, 'You're going to need to be five times better.' So that's always been in me. I'm not lazy when it comes to what I do. Everything is very intentional. I work hard. And I'm a feminist down to my toes."
+
+A Three reading hears an appetite for standing. It can also be heard as a parent preparing a daughter for a higher bar than others face; that is an interpretation, and she did not say which she meant. Either way it is a learned standard, not proof of a type. Jo Charrington, then president of Capitol Records UK, told the Guardian in February 2026 that "she works bloody hard."
+
+She can sound like a Three, too. "I want people to come and be like, that was the best show I've ever seen," she told Time Out in 2023. "That's the power I'm moving with." What she was too much for at her old school, by her account, was wanting to shine, and her answer was: "I'm actually not doing enough yet. I haven't even gotten started."
+
+She works on the image, too. She was a Chanel ambassador by 2023; when Time Out's writer said that made "my ambition is not to be famous" hard to buy, Dean answered, "You kind of don't have a choice." Dresses and heels, she told [WSJ. Magazine](https://www.youtube.com/watch?v=TTAeIFECUDM) in 2026, let her "step into this character almost kind of on stage and this elevated version of myself."
+
+And one answer from 2023 justifies kindness the way a Three would. She told Time Out:
+
+"I pride myself on being a good person, because nobody wants to work with a horrible person. It's not a productive way to move through the industry."
+
+The first sentence sounds like a Two. The second explains goodness by what it gets you. Twos and Threes also share the heart triad, so the "cringe" and "too much" lines fit both.
+
+The usual test between them is what someone protects when image and relationship pull apart. Her public record never stages that collision. What it has instead is candor about failure, which is weaker evidence than it looks.
+
+She named her debut _Messy_. "It's a beautiful thing to be messy," she told a dating-app podcast, [Bumble's My Love Is](https://www.youtube.com/watch?v=-beBcGUlrEc), weeks before its 2023 release. When it made the Mercury shortlist, she told Time Out, "I've just wangled my way in," then added that at the ceremony, "I was like, no, I'm supposed to be here." In September 2025, days before her second album came out, she told the BBC's [Sidetracked](https://www.youtube.com/watch?v=v2sFoqR-QcI) that her first writing sessions for it, in America, "went quite terribly" and felt "kind of like making products." The charts, she told Music Week, are "a bit of a dangerous game for me personally," and then: "But it feels great."
+
+Each of these was told from success: the shortlist made, the hit album days away, the chart run under way. That is also the shape of a Three's comeback story. None of this is decisive. Candor is a norm for her generation, _Messy_ is a brand as well as a confession, and British artists are expected to play down charts.
+
+What is left is narrower. When she talks about what the work is for, or what success means, she talks about other people: "most useful," "to help people, myself included," "how many people you can touch." Asked what she wants next, she names the goals any rising musician names. A Three can talk about service, and a Two can want a headline slot. The record leans Two because those answers recur, to Rolling Stone UK in 2025 and to ELLE in 2026, while the goals sound like the job. That lean rests mostly on her own account of why, so the read stays at medium confidence.
+
+### Why not a Four, a Seven, a Nine or a Six?
 
 Four, the third heart type, has real evidence. She grew up feeling "a little bit like the odd one out," she told Rolling Stone UK, though the circumstances above explain that too. She told Music Week she is best at "expressing true, raw emotion and storytelling" and found uptempo songs "scarier to do, than more sad and melancholic music."
 
@@ -334,16 +356,5 @@ Against Six, what she says she was getting away from was not danger. "I was alwa
 
 Each rival explains a piece: Three the drive and the polish, Seven the joy and the freedom, Four the authorship and the sad songs, Nine the peace. Only Two also explains the purpose answers.
 
-## What the record can't show yet
-
-Most of the material above comes from the promotion of an album about love, and the record before 2023 is thin. Every witness quoted here is a friend, a colleague or a writer working on a cover story, and no family member, former partner or critic has described her on the record. She has done years of therapy and talks about herself in its language, so her self-analysis may be therapy's framing as much as a direct report. The longest interview found for this profile as of October 2026, an 87-minute episode of the songwriting podcast _And The Writer Is..._ from October 2025, was not reviewed.
-
-The Two's usual costs, over-giving and resentment at going unthanked, do not show up in public. That could be health, privacy, or a sign the read is wrong. What the record holds instead is her songs and her own corrections.
-
-Quotes from YouTube interviews follow the captions. Auto-captions were checked against a machine transcription of the audio, and where the two differ, only the shared words are quoted.
-
-No third album had been announced as of October 23, 2026. "I will make another album. I might as well," she told [Hits Radio](https://www.hellorayo.co.uk/hits-radio/entertainment/celebrity/olivia-dean-hits-radio-interview) that April. When she describes what she wants from it, and from life off the road, listen for which she names: people and giving, goals and standing, freedom, or peace. That answer would move this read more than any award. It would also be her second answer. In 2025 her new goals were to headline Glastonbury and to play places such as Brazil, which pointed toward standing and new experiences, not giving.
-
-For now she has put both halves of the pattern in three sentences. She was talking to ELLE about the friends she goes home to, five days after her Best New Artist win:
-
-> "My friends care, but not more than I care about what they're doing. My life isn't more important than anyone else's life. It's just mine."
+</div>
+</details>

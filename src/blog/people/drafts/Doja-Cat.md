@@ -261,6 +261,8 @@ The going along has a name too. The tradition calls the Nine's cost sloth, and i
 
 An earlier version of this page typed her as a [Type 7](/enneagram-corner/enneagram-type-7). Why that was wrong is further down.
 
+If you know the Enneagram and are wondering about Type 7 or Type 6, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## The name she tried to change
 
 She was born Amala Ratna Zandile Dlamini in Los Angeles on October 21, 1995, and the people close to her call her Amala. She raps, sings and produces, and four albums carry the argument here:
@@ -359,16 +361,6 @@ And the quiet is not contentment. In the Vogue video, describing how hard friend
 
 [SZA](/personality-analysis/sza), a friend and collaborator, told Vogue: "She's actually a very solitary star." A life arranged for quiet, and a person who is lonely inside it: the type argument does not tidy that up.
 
-## Why not Type 7?
-
-The Seven case is real, and this profile used to make it. "I get bored very easily," she told Variety in 2023, about switching voices inside a song. Its strongest version is freedom: nearly every blowup answers a claim on her ("I'm not your fucking costume monkey"), and her word for the payoff is "I feel free."
-
-It loses on what she does with the claim. As this site reads the type, a Seven reframes an obligation or leaves it. By her own account she keeps meeting it and objects afterward: "[I] just keep agreeing to shit I dont wanna do."
-
-And her escape runs home, to a heating blanket, not forward into the next plan. Even her 2025 album she described to Elle UK as partly a return: "Vie is a reminder that I can go back, or I can do what I want without having to remain in the state of Scarlet."
-
-The second half of that sentence is the Seven's.
-
 ## The troll problem
 
 The best witness against a conflict-averse reading is Doja Cat.
@@ -399,7 +391,51 @@ To [Elle UK](https://www.elle.com/uk/life-and-culture/a71279884/doja-cat/) in 20
 
 None of this is a problem for the Nine reading. A Peacemaker is not a person without anger. Anger is the core emotion of the type. What makes a Nine is what she does with it: she holds it in face to face, and it comes out later, at a distance, or all at once.
 
-## Why not Type 6?
+## Her own account
+
+She has described the swing herself. In the Angie Martinez interview, asked what follows a badly handled moment, she quoted her own next move: "I'm fine. Everything's fine." Then: "Like that's my condition," she said, and "There's a word for it," which she did not give.
+
+That is one of two statements she has made about it, and she has not publicly joined them. The other came in a TikTok on March 13, 2026, reported by [Complex](https://www.complex.com/music/a/markelibert/doja-cat-bpd-reveal-tiktok-chappell-roan): she said she was "struggling with BPD," borderline personality disorder, and had learned "from a very young age to pretend that I like stuff" in order "to appear like everything is okay."
+
+This profile cannot evaluate it and does not try: nothing here is a diagnosis, and a personality type is no substitute for her account. A type describes a pattern. It does not say where the pattern comes from, and her account is about where.
+
+Her account reaches the going along too, since pretending to like things is part of what she described. So read the type here as a description of the pattern and nothing more. Why the pattern is there is hers to say.
+
+## What the type leaves open
+
+A Nine reading explains the anger. It does not explain how much fun she has in a fight, or how the woman who mutes Pharrell has, in her words, "such an issue with setting boundaries." It cannot say how much of the early stillness was temperament and how much was weed.
+
+Her 2025 and 2026 interviews share a therapy vocabulary, and most of the calm was described mid-album or mid-tour, by her or by people who work for her. And asked whether she wants to correct misconceptions about her, she said, "I think about it almost every day," which is not what self-forgetting sounds like.
+
+From outside she looks like an Eight, the anger type that fights in the open. Her own answer to that is "It is a mask."
+
+What would move the read to Six is specific:
+
+- Asked for something she does not want, she names a danger instead of asking for rest.
+- With no pressure on her, she prepares and seeks reassurance instead of doing nothing.
+
+A second test, Nine against Seven, has a date on it. In an Elle UK interview published in May 2026 she said, "I think I want to take three years off." As of October 2026 her last announced tour date was Madison Square Garden on December 1, 2026. Whether a break follows, and whether it is quiet, is the next thing to watch.
+
+From 2021 to 2026 the person inside the costume, who says the stage is where she feels most powerful, keeps asking for room: a week to chill, to be home, three years off. In the Vogue video, explaining why she dresses plainly offstage, she made the same point without heat. "I'm boring and I need to be boring," she said, because "my job can't be my life."
+
+That is what closing the door, instead of kicking it, sounds like.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 9 vs. Type 7 and Type 6 for Doja Cat</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 7?
+
+The Seven case is real, and this profile used to make it. "I get bored very easily," she told Variety in 2023, about switching voices inside a song. Its strongest version is freedom: nearly every blowup answers a claim on her ("I'm not your fucking costume monkey"), and her word for the payoff is "I feel free."
+
+It loses on what she does with the claim. As this site reads the type, a Seven reframes an obligation or leaves it. By her own account she keeps meeting it and objects afterward: "[I] just keep agreeing to shit I dont wanna do."
+
+And her escape runs home, to a heating blanket, not forward into the next plan. Even her 2025 album she described to Elle UK as partly a return: "Vie is a reminder that I can go back, or I can do what I want without having to remain in the state of Scarlet."
+
+The second half of that sentence is the Seven's.
+
+### Why not Type 6?
 
 The strongest objection is in her own words. Read her interviews from 2025 and 2026 and fear is everywhere. In an Apple Music interview published in August 2025 she told the host [Zane Lowe](https://www.youtube.com/watch?v=FdfYsllQSdo) that therapy taught her to "recognize those things before they happen," and that this "just has made me feel a lot safer, and I'm big on feeling safe."
 
@@ -434,31 +470,5 @@ As this site reads the type, a Six pushed past her limit asks for reassurance or
 
 An exhausted Six asks for rest too, and no outsider can see which emotion is underneath. This is a read of the pattern, which is all a profile can be. But the pattern is a Nine's: quiet first, anger second, fear last.
 
-## Her own account
-
-She has described the swing herself. In the Angie Martinez interview, asked what follows a badly handled moment, she quoted her own next move: "I'm fine. Everything's fine." Then: "Like that's my condition," she said, and "There's a word for it," which she did not give.
-
-That is one of two statements she has made about it, and she has not publicly joined them. The other came in a TikTok on March 13, 2026, reported by [Complex](https://www.complex.com/music/a/markelibert/doja-cat-bpd-reveal-tiktok-chappell-roan): she said she was "struggling with BPD," borderline personality disorder, and had learned "from a very young age to pretend that I like stuff" in order "to appear like everything is okay."
-
-This profile cannot evaluate it and does not try: nothing here is a diagnosis, and a personality type is no substitute for her account. A type describes a pattern. It does not say where the pattern comes from, and her account is about where.
-
-Her account reaches the going along too, since pretending to like things is part of what she described. So read the type here as a description of the pattern and nothing more. Why the pattern is there is hers to say.
-
-## What the type leaves open
-
-A Nine reading explains the anger. It does not explain how much fun she has in a fight, or how the woman who mutes Pharrell has, in her words, "such an issue with setting boundaries." It cannot say how much of the early stillness was temperament and how much was weed.
-
-Her 2025 and 2026 interviews share a therapy vocabulary, and most of the calm was described mid-album or mid-tour, by her or by people who work for her. And asked whether she wants to correct misconceptions about her, she said, "I think about it almost every day," which is not what self-forgetting sounds like.
-
-From outside she looks like an Eight, the anger type that fights in the open. Her own answer to that is "It is a mask."
-
-What would move the read to Six is specific:
-
-- Asked for something she does not want, she names a danger instead of asking for rest.
-- With no pressure on her, she prepares and seeks reassurance instead of doing nothing.
-
-A second test, Nine against Seven, has a date on it. In an Elle UK interview published in May 2026 she said, "I think I want to take three years off." As of October 2026 her last announced tour date was Madison Square Garden on December 1, 2026. Whether a break follows, and whether it is quiet, is the next thing to watch.
-
-From 2021 to 2026 the person inside the costume, who says the stage is where she feels most powerful, keeps asking for room: a week to chill, to be home, three years off. In the Vogue video, explaining why she dresses plainly offstage, she made the same point without heat. "I'm boring and I need to be boring," she said, because "my job can't be my life."
-
-That is what closing the door, instead of kicking it, sounds like.
+</div>
+</details>

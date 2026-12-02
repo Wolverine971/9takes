@@ -72,7 +72,7 @@ faqs:
     answer: "He has made up stories on talk shows since 2009: watching a clown die at the circus, taking a stalker to dinner, a career as a hand model his own mother denied from the audience. He blames a 'little gremlin' that tells him to 'say something shocking,' and the 'fugue state' of interviews that were only ever about fame. Through his type, the stories work like the disguises he wore during Twilight: they give the cameras something to point at while the real person stays out of frame. As he told Zendaya in 2026, 'I'm never fully joking.'"
     anchor: 'the-stories-he-tells-instead'
   - question: 'Why did Robert Pattinson agree to play Batman after avoiding blockbusters?'
-    answer: "When his agents asked, 'I thought you only wanted to play total freaks?', he answered, 'He is a freak!' Matt Reeves pitched a reclusive Bruce Wayne, and Pattinson called the character's crusade 'a really, really, really bad self-therapy.' Batman let him make the biggest film of his career with his face covered."
+    answer: "When his agents asked, 'I thought you only wanted to play total freaks?', he answered, 'He is a freak!' Matt Reeves pitched a reclusive Bruce Wayne, and Pattinson called the character's crusade 'a really, really, really bad self-therapy.' Batman let him lead a superhero blockbuster with his face covered."
     anchor: 'headphones-over-the-bat-ears'
   - question: 'How did Twilight fame affect Robert Pattinson?'
     answer: "He describes 'terror memories' of the paparazzi: riding in car trunks, and swapping outfits with friends in restaurant bathrooms. He has described a long stretch of frustration between 23 and 25, when he was in the tabloids every day and locked out of the roles he wanted."
@@ -178,7 +178,7 @@ For most of two decades, the question about Robert Pattinson was what he was hid
 <li><b>Type 4, the Individualist.</b> Heart triad, core emotion shame. In Pattinson it shows up as a lasting sense of being less real than the version of him everyone else is looking at.</li>
 <li><b>Disappearing is the method.</b> Car trunks, unrecognizable roles, invented interview stories and unreleased music all keep the real person out of frame.</li>
 <li><b>The lies belong to the same pattern.</b> He makes up stories on talk shows, admits it, and would sooner look lazy or strange than be caught trying.</li>
-<li><b>Batman was the perfect hiding place:</b> the biggest film he had made, with his face covered.</li>
+<li><b>Batman was the perfect hiding place:</b> a superhero blockbuster with his name on top and his face covered.</li>
 <li><b>Bond is the test.</b> At 26 he said a Bond would need "baggage." At 40 he took the one franchise role with no mask.</li>
 </ul>
 </div>
@@ -210,7 +210,7 @@ That last stage explains the rest of his story. If nobody is going to understand
 
 Pattinson was born in 1986 in Barnes, southwest London, and was a working actor by his late teens. Cedric Diggory in _Harry Potter and the Goblet of Fire_ made him recognizable. _Twilight_ made him something else.
 
-He went into the audition on a Valium. He was panicking on his agent's couch, and she told him to take one from her bathroom. "I just remember just feeling so glorious in the back of the taxi with the window open and just being like, 'Wow, this is what I've been missing,'" he said in a [2022 GQ video](https://www.youtube.com/watch?v=pz52gPH3ou4). He thinks the "quite spacey, detached kind of thing" he brought into the room is what won him the part.
+He went into the audition on a Valium. He was panicking on his agent's couch, and she told him to take one from her bathroom. "I just remember just feeling so glorious in the back of the taxi with the window open and just being like, 'Wow, this is what I've been missing,'" he said in a [2022 GQ video](https://www.youtube.com/watch?v=pz52gPH3ou4). He thinks the "quite spacey, detached kind of thing" he brought into the room "must have kind of worked for the character."
 
 He walked into the role that would define him only half present.
 
@@ -232,7 +232,7 @@ Five years later he told The Times the rule he took from it: "If you let people 
 
 That wall shaped his next decade. The man whose most intimate betrayal had become a global spectator sport decided the public would not get access to his heart again.
 
-The next relationship showed what that silence could cost someone else. He dated FKA Twigs from 2014 to 2017 and confirmed their engagement publicly only once, with a "Yeah, kind of" when Howard Stern asked in 2017. Some of his fans turned on her. On Louis Theroux's podcast in 2021, Twigs described the racist harassment as "really, really deeply horrific": strangers posted pictures of monkeys matched to whatever she was wearing. "He was the white Prince Charming, and I think they considered that he should definitely be with somebody white and blonde and not me."
+The next relationship showed what that silence could cost someone else. He dated FKA Twigs from 2014 to 2017. When Howard Stern asked in 2017 whether they were engaged, all he offered was "Yeah, kind of." Some of his fans turned on her. On Louis Theroux's podcast in 2021, Twigs described the racist harassment as "really, really deeply horrific": strangers posted pictures of monkeys matched to whatever she was wearing. "He was the white Prince Charming, and I think they considered that he should definitely be with somebody white and blonde and not me."
 
 Pattinson never publicly addressed or condemned it. Whether that was a misguided reach for privacy, a failure of courage, or something more complicated, it is the clearest case of his retreat costing someone other than him.
 
@@ -278,13 +278,13 @@ He would sooner be seen as lazy than be caught trying. He expects not to be unde
 
 ## Headphones Over the Bat Ears
 
-Batman looked like the least likely move of his career. After years of avoiding studio franchises, he went after the biggest one there is.
+Batman looked like the least likely move of his career. After years of avoiding studio franchises, he went after one of the biggest there is.
 
 When his agents asked, "I thought you only wanted to play total freaks?", his answer was simple, he told [Total Film](https://www.gamesradar.com/robert-pattinson-talks-the-batman-hes-a-freak/) in 2022: "He is a freak!" Matt Reeves pitched him a Bruce Wayne who had become a recluse after tragedy, and Pattinson read the character the way he reads himself. "He's got this enormous trauma inside him, and he's built this intricate, psychological mechanism to handle it," he said. "It's like a really, really, really bad self-therapy, which has ended up with him being Batman at the end, as self-help."
 
 Three years earlier he had told Jennifer Lopez, "I have no interest whatsoever in playing someone who's heroic."
 
-The suit solved the problem fame had created. It was the biggest film he had ever made, and for much of it his face was covered. The music stayed in the suit. His only official releases are still the two songs that ended up on the _Twilight_ soundtrack, "Never Think" and "Let Me Sign."
+The suit solved the problem fame had created. It was the first studio franchise he had carried on his own, and for much of it his face was covered. The music stayed in the suit. His only official releases are still the two songs that ended up on the _Twilight_ soundtrack, "Never Think" and "Let Me Sign."
 
 Then he waited for the door to open. "I thought there was like a secret door which opened and like suddenly all these different projects are there," he told GQ in 2026. "They're not."
 

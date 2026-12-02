@@ -2,20 +2,31 @@
 
 # Emerging Entity Gap Scout — 2026-11-30
 
+> **Follow-up 2026-12-01 (DJ):**
+>
+> - **Codie Sanchez published** (live 2026-12-01).
+> - **Queued in `backlog-queue.json`:** cat-wu (76), ben-meer (72). Each has a seed brief in
+>   `docs/content-analysis/research/<slug>.md`, which the v3 research stage reads as notes.
+> - **Correction: Ian Buck is a PASS (41).** NVIDIA's board reinstated Jensen Huang as CEO on
+>   2026-11-23, a week before this scout ran. The scout's searches returned succession coverage from
+>   11-12 and 11-13 and never surfaced the reversal. Buck was queued at 88 on 12-01, then moved to
+>   `skipped` the same day before any run started. See his rescored card below.
+> - Still held and unpublished: shyam-sankar, dylan-patel, dan-ives (see `pnpm people:ready`).
+
 Discovery mode. Nothing was edited except this file and the GSC checkpoint
 `docs/data/gsc/experiments/2026-11-30-entity-gap-check.json`.
 
 ## Top actions
 
-| Rank | Person        | Action                                 | Score | Catalyst                                                                          | Why the SERP is winnable                                                                                       |
-| ---: | ------------- | -------------------------------------- | ----: | --------------------------------------------------------------------------------- | -------------------------------------------------------------------------------------------------------------- |
-|    1 | Codie Sanchez | FINISH (held create, 1 open item)      |   85¹ | _Own or Be Owned_ (09-18); first child due December                               | Still no article, **but a `Draft:` page appeared (548 B, edited 2026-11-29)**. The window is now closing       |
-|    2 | Ian Buck      | CREATE, fast-track or skip (see below) |    72 | Reported frontrunner for NVIDIA CEO since Huang resigned on 11-12                 | No personal Wikipedia (CUDA's creator). The bare name returns other Ian Bucks and patents; one real BI profile |
-|    3 | Cat Wu        | CREATE                                 |    70 | Left Anthropic's Claude Code to head OpenAI Core Products (started 11-05)         | No article. Bare name returns other Cat Wus; `cat wu anthropic` returns only podcast pages and news briefs     |
-|    4 | Ben Meer      | CREATE if capacity                     |    66 | _How to Be Good at Life_ (10-06), a #3 entry on the NYT business list in November | No article. Page one is publisher author pages and name collisions. No dedicated profile                       |
-|    5 | Shyam Sankar  | FINISH (held create, 5 open items)     |   81¹ | _Mobilize_; Palantir CTO                                                          | Still Wikipedia 404, no draft                                                                                  |
-|    6 | Dylan Patel   | FINISH or drop (held, 6 open items)    |   80¹ | SemiAnalysis                                                                      | Still 404; the AfC draft was declined 06-21 as LLM output and has not been touched since                       |
-|    7 | Dan Ives      | FINISH (held, `insufficient_evidence`) |   70¹ | Left Wedbush; AI fund                                                             | Still 404                                                                                                      |
+| Rank | Person        | Action                                 | Score | Catalyst                                                                          | Why the SERP is winnable                                                                                   |
+| ---: | ------------- | -------------------------------------- | ----: | --------------------------------------------------------------------------------- | ---------------------------------------------------------------------------------------------------------- |
+|    1 | Codie Sanchez | FINISH (held create, 1 open item)      |   85¹ | _Own or Be Owned_ (09-18); first child due December                               | Still no article, **but a `Draft:` page appeared (548 B, edited 2026-11-29)**. The window is now closing   |
+|    — | ~~Ian Buck~~  | PASS (corrected 12-01)                 |    41 | ~~NVIDIA CEO frontrunner~~: Huang was reinstated 11-23, so there is no succession | Still no personal Wikipedia, but the demand behind it is gone                                              |
+|    3 | Cat Wu        | CREATE                                 |    70 | Left Anthropic's Claude Code to head OpenAI Core Products (started 11-05)         | No article. Bare name returns other Cat Wus; `cat wu anthropic` returns only podcast pages and news briefs |
+|    4 | Ben Meer      | CREATE if capacity                     |    66 | _How to Be Good at Life_ (10-06), a #3 entry on the NYT business list in November | No article. Page one is publisher author pages and name collisions. No dedicated profile                   |
+|    5 | Shyam Sankar  | FINISH (held create, 5 open items)     |   81¹ | _Mobilize_; Palantir CTO                                                          | Still Wikipedia 404, no draft                                                                              |
+|    6 | Dylan Patel   | FINISH or drop (held, 6 open items)    |   80¹ | SemiAnalysis                                                                      | Still 404; the AfC draft was declined 06-21 as LLM output and has not been touched since                   |
+|    7 | Dan Ives      | FINISH (held, `insufficient_evidence`) |   70¹ | Left Wedbush; AI fund                                                             | Still 404                                                                                                  |
 
 ¹ Score from the 2026-10-04 scout. The Wikipedia gate was rerun today; nothing else was rescored.
 
@@ -35,8 +46,8 @@ follow-up lapse). These four are worth more than any new name below.
 
 **Single highest-ROI action:** `--reverify` codie-sanchez, then publish.
 
-**Single highest-ROI new subject:** Ian Buck, but only if he can ship within about a week. Read his
-scorecard before queuing him.
+**Single highest-ROI new subject:** Cat Wu. (This line originally named Ian Buck; corrected 12-01
+after the Huang reinstatement.)
 
 ## What the core update changes
 
@@ -94,43 +105,31 @@ Google, so treat result composition as a proxy. Demand is directional: no Trends
 available. The evidence for demand is the dated catalyst, the volume of news coverage, and the
 count of Google autocomplete biography suggestions from `pnpm gate:entities`.
 
-### Ian Buck — 72/100 — PROMISING — CREATE only on a fast track
+### Ian Buck — 41/100 — PASS (corrected 2026-12-01; originally 72, CREATE on a fast track)
 
-- Demand trajectory: 14/20. Huang resigned on 11-12 (8-K). Axios, CBS, Newsweek, and The National
-  each list Buck as a leading internal candidate, and one prediction market had him near 36%.
-  Autocomplete returns 18 biography suggestions, including `who is ian buck nvidia`, `ian buck
-age`, `ian buck wife`, and `ian buck net worth`. Demand depends on a board decision that has not
-  been made.
-- SERP weakness: 21/25. The bare name returns a different Ian Buck (a WEF consultant), patent
-  listings, and other Bucks. A biography query returns Fortune's rising-executives blurb, the NVIDIA
-  author page, HPCwire's "HPC legends" entry, speaker bios, and **one** substantial dedicated
-  profile (Business Insider, "built Nvidia's secret weapon"). No personal Wikipedia article.
-- Biography intent: 11/15. Identity (CUDA, role at NVIDIA), career (Stanford Brook → NVIDIA in
-  2004), and fact queries (age is in BI as 48 at the time of writing; wife has no source).
-- Source depth: 9/15. Strong record of his own words in talks: the GTC sessions, Congressional
-  testimony, and the CUDA-origin interviews. Long-form first-person interviews about his life are
-  thin. Third-party testimony exists (BI, Fortune) but is limited. Verify before drafting.
-- 9takes fit: 8/10. The engineer who built NVIDIA's moat, spent 22 years behind the founder, and is
-  now asked whether he can be the face. A strong 9takes question: what does a builder who never
-  needed the spotlight do when it lands on him?
-- Timing / index advantage: 6/10. Early now. Both outcomes close the gap: if he is named CEO, a
-  Wikipedia article and NYT/WSJ profiles arrive within days; if he is not, demand fades.
-- Entity clarity: 3/5. Common-ish name with several real collisions; `ian buck nvidia`
-  disambiguates.
-- Penalties: 0. No peak penalty yet, but the risk is high.
+**What changed:** NVIDIA's board reinstated Jensen Huang as president, CEO and director on
+2026-11-23, eleven days after he resigned (TechCrunch 11-23, NBC, CNBC 11-24). The candidacy that
+drove all of Buck's demand ended a week before this scout ran. The scout's succession searches
+returned coverage from 11-12 and 11-13, flagged by the search tool as about 18 days old, and no
+newer search was run. **Lesson:** before scoring any catalyst, search for its latest status
+(`<event> latest` / `<person> <date>`), not only its origin.
 
-**Decision for DJ:** the payoff window is roughly the time between now and NVIDIA's announcement.
-The pipeline's median time from queue to publish is weeks (see the four held drafts). Two options:
+- Demand trajectory: 4/20 (was 14). A spike from the succession, now ended. No catalyst of his own.
+- SERP weakness: 21/25 (unchanged). Still no personal Wikipedia; one real profile (Business
+  Insider).
+- Biography intent: 11/15 (unchanged). The 18 autocomplete suggestions are a trace of the spike and
+  will fade.
+- Source depth: 9/15 (unchanged).
+- 9takes fit: 6/10 (was 8). "The builder who could be the face" loses its tension once the face
+  returns.
+- Timing / index advantage: 2/10 (was 6). The page would land after the demand.
+- Entity clarity: 3/5.
+- Penalties: −15, attention already peaked and the catalyst will not create durable name searches.
+- **Total: 56 − 15 = 41. PASS.**
 
-- **Lean:** WATCH. Do not queue him. If he is named CEO, the subject turns into an ordinary
-  famous-person page with a Wikipedia article. Judge him then by `/find-surging-people` rules.
-- **Ambitious:** fast-track him this week with an owner-override publish, the way the Dario
-  retype went live during IPO week. A page indexed before the announcement is what carries over
-  into the much larger post-announcement demand, as `dario-amodei` (59% kept after the update)
-  showed.
-
-Claims to avoid: anything about the Huang scandal beyond the 8-K and named reporting; any family
-detail (no primary source); salary or net-worth figures.
+Removed from `backlog-queue.json` (now in `skipped`) on 12-01 before any run started. The seed brief
+`docs/content-analysis/research/ian-buck.md` stays as a record with a PASS banner. Reopen only if he
+gets a catalyst of his own: a named succession plan, a CEO role elsewhere, or a major profile.
 
 ### Cat Wu — 70/100 — PROMISING — CREATE
 
@@ -193,7 +192,7 @@ mixes 11 days from before the update with 15 from after. Its totals hide the dro
 
 ## Creates and watchlist
 
-**Creates:** Ian Buck (fast track only), Cat Wu, Ben Meer, in that order, and only after the four
+**Creates:** Cat Wu, then Ben Meer (Ian Buck corrected to PASS on 12-01), and only after the four
 held drafts move.
 
 **Watch:**
@@ -222,7 +221,8 @@ held drafts move.
   Insider Japan. But a strong publisher already owns the explainer intent. Her top suggestions are
   `husband`, `married`, and `children`, and the catalyst is her father's scandal. She has no
   long-form first-person record. Penalties: −15 source trail, −10 gossip. Raw 57.
-- **Colette Kress** (interim NVIDIA CEO), **Vanessa Van Edwards**, **Jill Hazelbaker**, **Brianna
+  (12-01: the succession speculation ended when Huang was reinstated on 11-23. Still PASS.)
+- **Colette Kress** (interim NVIDIA CEO 11-12 to 11-23), **Vanessa Van Edwards**, **Jill Hazelbaker**, **Brianna
   LaPaglia**, **Sholto Douglas** (the name belongs to a Scottish figure), and **Mark Chen** (the
   name belongs to a Taiwanese politician): fail the Wikipedia gate, or a collision owns the name.
 - **Clay Bavor** (Sierra, $30B round), **Natalie Ellis** (bossbabe), **Lin Junyang**, **Danijar

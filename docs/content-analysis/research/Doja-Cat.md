@@ -449,6 +449,46 @@ No first-hand, dated, non-employee description of her adult unscheduled state wa
 
 A dated, first-hand account from someone unpaid who has spent ordinary unscheduled time with her as an adult (a partner, her mother, SZA), saying whether worry and requests for reassurance appear when nothing is wrong. The reachable proxy is full re-uploads of her off-cycle Lives from 2020, mid-2022 and early 2024, which YouTube blocked on 2026-10-11. Still unopened: the NYT interview of 2025-09-05, Variety's Schnapp interview, the Audible "Origins" audio, and her TikToks first-hand.
 
+## Third pass (2026-12-01, after two `--reverify` holds): what she felt first
+
+Both Dec 1 reverify runs (`2026-12-01_18-18-16-481`, `2026-12-01_18-41-38-212`) held `insufficient_evidence`: no discriminator Type 6 fails, fear-before-anger in two of her own accounts, and a Nine-over-Six section no independent jury has seen. This pass went after the verifier's tasks. Raw text and caption tracks are saved under the IDs below in `~/.cache/9takes-research/doja-cat/sources/`. Live and TikTok lines are YouTube auto-captions (re-uploads), not checked by ear; listen before quoting. Verdict: still tied, now a hair toward Nine. It is not a clean separator, so Six stays a live rival on the page.
+
+### The order of feelings, real time versus looking back
+
+- **Filmed in the moment (2021-2022 Lives and TikToks), she names annoyance or intrusion, not fear.**
+  - S-TT22AUG, TikTok rant re-uploaded 2022-09-01 (https://www.youtube.com/watch?v=ooXI0zSl6CY, 04:39-05:42), to an "are you on meds?" commenter: "the best thing to do in life is chill i'm literally chilling so hard right now the fact that you came in here and tried to disturb the chill ... was so not chill," and "you imposed on me." Anger at a disturbed rest, with no threat named: the closest thing on the record to the Nine marker. The same clip, 07:27-07:39, also has "i'll fight to the end like i enjoy it it's fun."
+  - S-IGL211210, IG Live 2021-12-10: "I've been mad for two days," and a jab that others "bury that ... anger."
+- **Fear as the cause of a blowup appears only in later accounts** in therapy language: AM25 (2025), VOG26, RT26. The June 2025 "irrational fear" and the Auckland "When I feel that I'm threatened" lines are her explanations afterward, not what she said at the time.
+- **But fear in the moment does exist in 2026.** S-TT26AUG, TikTok 2026-08-31 (https://www.youtube.com/watch?v=UNJugNYS8Ws): "I really don't want to make this Tik Tok. Because I have fear in my heart. I was taught that I should do something that scares me every day" (00:01-00:37); "I'm shaking" (02:15); "Be wary, cuz there's not that many great people out there who will support you" (12:16). She says she was "taught" the rule (a therapy practice), and in the same video turns down reassurance: "I'm not here to ask my fans if they think I'm evil ... you don't have to tell me" (14:24-14:42). S-PRIM26, IG Live 2026-06-04 (https://www.youtube.com/watch?v=maBrLuoR8IQ, 07:16-07:34), on her all-caps posts: "it's cuz I'm freaking the [expletive] out and I really care."
+
+### A Nine marker beside the workload
+
+- S-IGL211211, IG Live 2021-12-11 (https://www.youtube.com/watch?v=ksNSJDpCxOE, 05:46-06:10), explaining her October 2021 "keep agreeing" tweet: "i don't remember that i approved that i don't remember that i said yes to that five months ago and i end up doing it because ... me from the past was like yeah i'll do it." Then (07:16-07:35): "let's just kind of smooth things out" and "i'm sorry if i made you guys worried that's my fault." Saying yes without registering it is self-forgetting, but it is still about workload, so it does not answer the verifier's last task on its own.
+- S-CAPX26, Capital XTRA 2026-05-22 (https://www.youtube.com/watch?v=6h5hSdbEI94, 00:18-01:20): "I really truly believe that I could lose myself if I don't like get back to making music ... I don't know why I'm not doing it as much," then "Maybe all of it's going to suck. Who cares?"
+- AM25 39:19 (existing caption file): "I believe in a higher power ... I don't know what. And I don't want to question it." This counts against Six doubt.
+- S-NYT25, NYT 2025-09-05 (opened through a Wayback snapshot), Jack Antonoff, paid, on her decisions: "There's never a conversation of like, 'Ooh, would this be a good thing to do now?'"
+
+### Six texture that remains
+
+- RT26 33:45-34:12, just before the known "knee-jerk ... I want to be safe" line: "I have a really big um trust issue with guys ... it honestly goes for for everyone." It may sit near the father history; handle with care and do not tie it to the BPD frame.
+- AM25 36:28-36:52, on the devil-worship rumours: "I think about it almost every day," and in the same breath "I'd like to stay there. And I feel comfortable there."
+- The criticism-scanning in VOG26 predates therapy: "i stalk ... i've seen it all" (S-IGL211211, 00:39).
+- S-ORIG22 (Audible "Origins", 2022-11-17, ABC Audio write-up; audio not opened) is mixed: a first panic attack at a fitting ("was terrified"; "I have full on anxiety"), and she "wouldn't ask to see the screen" during video shoots, then: "Oh my God, I approved that?" She ties that avoidance to how she felt about her looks, so it is not a clean Nine marker.
+
+### Corrections to earlier leads
+
+- APPLE23 "Harmony" (whisper of the 35:00 clip saved as S-APPLE23-3500.whisper.txt): the full line is "Friendship in harmony is like my number one thing that I seek in life is harmony when a whole room ... it's just ringing ... everyone's in the same spot," inside "astrology is stupid ... But I am a Libra." The "ringing room" may be musical harmony. Weak as a statement of what she wants.
+- APPLE23 06:09: "you're afraid people [are] going to use them against you" is the host's line; hers is "yeah absolutely and they will and they have."
+- Binding from the 2026-12-01 verifier: do not use the Elle UK errands/mask line as Six evidence. It sits inside the article's BPD and abandonment paragraph, and her next sentence is "And this is because my dad left me when I was little." Print "something would happen to me. All irrational fear." with the source punctuation.
+
+### What a Nine-over-Six argument can now rest on
+
+1. In real time her anger follows intrusion on her rest or space; fear as the cause shows up only in later, therapy-framed accounts (the 2026 TikTok is the exception, and she frames its fear as a taught practice).
+2. The Six signs of doubt and outside authority are thin: no loyalty-testing found, she "doesn't want to question" belief, Antonoff says she never asks whether a move is wise, and she turns down reassurance on camera in 2026.
+3. Concede: she names fear before acting in 2026, tells fans to "be wary," admits a "big trust issue," and ruminates daily on rumours. A counterphobic Six can also look free of doubt. If the jury rules these do not separate the types, the hold stands under the owner note.
+
+Not found: any Sept-Dec 2026 cover story or long podcast; coverage of the Madison Square Garden show; new testimony from SZA, her mother or a partner. Age-gated or uncaptioned: Lives of 2025-03-28 (B802KI3xbLQ), 2026-04-26 and 2022-06-23. Nothing discriminating in the Jennifer Hudson Show (S-JHS26, Nov 2026), Interview "Smoke Break" (2025-09-30) or the 2026-02-23 IG Live.
+
 ## Looked for and not found (2026-10-10)
 
 - Sources that could not be opened: NYT profile of 2025-09-05 (blocked); Elle June/July 2022 cover (teaser only); Present Space and Cosmopolitan Middle East originals; Vogue Singapore.

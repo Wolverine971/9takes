@@ -12,7 +12,7 @@ published: true
 type: ['situational']
 subtopics: ['ambition', 'leadership']
 blog: true
-previewHtml: 'Every famous Type 8 grinded. None broke through by grinding alone. After studying Bezos, MLK, Rihanna, Chappell Roan, and 10 other Challengers, here are the 6 patterns that actually produced their breakthroughs.'
+previewHtml: 'Every famous Type 8 grinded. None broke through by grinding alone. After studying Bezos, MLK, Rihanna, Chappell Roan, and 9 other Challengers, here are the 6 patterns that actually produced their breakthroughs.'
 pic: '8s-playing-chess'
 path: src/blog/enneagram/how-type-8-challengers-actually-succeed.md
 quality_grade: 'B+'
@@ -51,7 +51,7 @@ You watch other people, people who seem less driven, less disciplined, less will
 
 So what's missing?
 
-After studying 14 famous Type 8s and how they actually rose to power, one pattern became undeniable: **every single one of them grinded, and none of them broke through by grinding alone.** The grind was the setup. Something else was the catalyst.
+After studying 13 famous Type 8s and how they actually rose to power, one pattern became undeniable: **every single one of them grinded, and none of them broke through by grinding alone.** The grind was the setup. Something else was the catalyst.
 
 Here's what actually produced their breakthroughs.
 
@@ -61,7 +61,7 @@ Here's what actually produced their breakthroughs.
 
 ## The Type 8s Studied
 
-This analysis draws from deep profiles of 14 Challengers across different eras, domains, and walks of life:
+This analysis draws from deep profiles of 13 Challengers across different eras, domains, and walks of life:
 
 - **[Jeff Bezos](/personality-analysis/jeff-bezos)** — built Amazon from a garage into a $2 trillion empire
 - **[Martin Luther King Jr.](/personality-analysis/martin-luther-king-jr)** — led the civil rights movement that changed American law
@@ -76,7 +76,6 @@ This analysis draws from deep profiles of 14 Challengers across different eras, 
 - **[MrBeast](/personality-analysis/mr-beast)** — uploaded failed videos for 5 years before becoming YouTube's most subscribed creator
 - **[Jocko Willink](/personality-analysis/jocko-willink)** — rebellious kid who hated authority, became the most decorated SEAL commander, then bestselling leadership author
 - **[Tom Hardy](/personality-analysis/tom-hardy)** — nearly destroyed by addiction at 25, rebuilt into one of the most committed actors alive
-- **[Druski](/personality-analysis/druski)** — broke college dropout rejected by Netflix, Amazon, and Hulu who built a $14M self-funded empire
 
 Every one of them grinded. Every one of them endured. But the grinding phase was always chapter two, not the final chapter.
 
@@ -208,7 +207,7 @@ If you find yourself in retreat mode — withdrawing, researching, going quiet �
 
 ## Pattern 6: They Were Willing to Be Vulnerable in One Specific Way
 
-Jack Harlow observed something about [Druski](/personality-analysis/druski) that captures the Type 8 vulnerability paradox perfectly: by making himself the joke first, Druski prevents anyone else from having power over him. **"Controlled vulnerability."**
+The Challengers who broke through share a paradox: each one opened the armor somewhere, on terms they chose. Call it **controlled vulnerability.**
 
 That phrase deserves its own spotlight. Because every Type 8 who broke through found their version of it — a way to lower the armor that still felt within their control.
 
@@ -258,7 +257,7 @@ Three days later, a bomb explodes on his porch. His wife and daughter are inside
 
 That moment wasn't weakness. It was the moment he stopped relying solely on his own strength and connected to something beyond himself. What came through that opening was bigger than anything his willpower alone had ever produced.
 
-Every Type 8 in this study had their version of this moment. Hardy's rock bottom with addiction. Churchill's Gallipoli humiliation. Rogan's forced retirement from fighting. Hastings' failure at Pure Software. Druski's depression in that college apartment. MrBeast's five years of failed videos while his mother kicked him out. Rihanna's public nightmare with Chris Brown. Chappell Roan's donut shop years after getting dropped by her label. Amy Poehler sitting alone with a blank page, trying to write about herself instead of hiding behind characters.
+Every Type 8 in this study had their version of this moment. Hardy's rock bottom with addiction. Churchill's Gallipoli humiliation. Rogan's forced retirement from fighting. Hastings' failure at Pure Software. MrBeast's five years of failed videos while his mother kicked him out. Rihanna's public nightmare with Chris Brown. Chappell Roan's donut shop years after getting dropped by her label. Amy Poehler sitting alone with a blank page, trying to write about herself instead of hiding behind characters.
 
 **The moment you admit the current approach isn't enough isn't defeat. It's the beginning of the breakthrough.** It's the moment the grind transforms from endurance into direction.
 
@@ -331,7 +330,7 @@ The path starts with one crack in the armor. Not the whole suit coming off. Just
           "name": "Can Type 8s succeed without being vulnerable?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Based on the evidence from 14 successful Type 8s studied, no. Every breakthrough required some form of vulnerability. However, successful Type 8s practice 'controlled vulnerability' — they don't abandon their armor entirely. They create strategic openings: MLK shared his faith publicly, Rogan puts his contradictions on camera, Jocko cried in front of a live audience, Amy Poehler wrote a memoir about her real self, Druski uses self-deprecating humor. The key is finding a way to be vulnerable that still feels within your control."
+            "text": "Based on the evidence from 13 successful Type 8s studied, no. Every breakthrough required some form of vulnerability. However, successful Type 8s practice 'controlled vulnerability' — they don't abandon their armor entirely. They create strategic openings: MLK shared his faith publicly, Rogan puts his contradictions on camera, Jocko cried in front of a live audience, and Amy Poehler wrote a memoir about her real self. The key is finding a way to be vulnerable that still feels within your control."
           }
         }
       ]

@@ -117,24 +117,25 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/aspyn-ovard.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-15_07-00-05-946_aspyn-ovard
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_22-31-27-729_aspyn-ovard
 content_quality:
   evidence: 8.5
   enneagram: 8
   originality: 8.5
   writing: 8
-  durability: 8
+  durability: 8.5
   hook: 8.5
   discoverability: 8.5
-  overall: 8.2
+  overall: 8.3
   letter: B
   rubric_version: 3
-  graded_at: '2026-11-15'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: 8119d0b21df5824dae0f2edb00df593c46f88a3933da1fb2731355bfbce419d8
+  content_sha256: f46f924c79e56547b8ec6bdfe373570d4aa8c9cb74b4d42bf3a9b7ea3f2d14e6
 ---
 
 On April 1, 2024, Aspyn Ovard posted a birth announcement for her third daughter. That same day she filed for divorce from her husband of eight years, Parker Ferris, in Salt Lake City. By the next day the filing was national entertainment news. ([E! News via NBC 7, April 2, 2024](https://www.nbcsandiego.com/entertainment/entertainment-news/youtuber-aspyn-ovard-files-for-divorce-from-parker-ferris-same-day-she-announces-birth-of-baby-no-3/3478687/))
@@ -161,7 +162,7 @@ Ovard has spent more than half her life sharing it with strangers, and the line 
 
 ## Who Aspyn Ovard is
 
-Ovard was born in 1996 and grew up in St. George, Utah, the oldest of four kids. She started posting on YouTube at 14, as a beauty creator. ([Girlscamp, March 19, 2025](https://www.youtube.com/watch?v=Ny1jhdAR_P0)) By December 2014 her channel had passed a million subscribers. ([Tubefilter, December 18, 2014](https://www.tubefilter.com/2014/12/18/aspyn-ovard-youtube-millionaires/))
+Ovard was born in 1996 and grew up in St. George, Utah, the oldest of four kids. She started posting on YouTube at 14, as a beauty creator. ([Girlscamp, March 18, 2025](https://www.youtube.com/watch?v=Ny1jhdAR_P0)) By December 2014 her channel had passed a million subscribers. ([Tubefilter, December 18, 2014](https://www.tubefilter.com/2014/12/18/aspyn-ovard-youtube-millionaires/))
 
 St. George is heavily Mormon, and she isn't. She was baptized at nine and attended briefly, but of high school she says, "I obviously was not Mormon." Her father, she says, "had drug addiction for most of my life, alcoholism," and they had "a very complicated very distant relationship." He died in June 2024. ([Girlscamp](https://www.youtube.com/watch?v=Ny1jhdAR_P0))
 
@@ -177,11 +178,13 @@ The pattern started long before the show.
 
 Aspyn Ovard's personality type is Enneagram Type 8, the Challenger. Eights sit in the body triad, where the core emotion is anger, and they organize their lives around not being controlled. Her record shows the pattern: she refuses to be talked out of decisions, armors up when hurt, keeps her grudges and takes charge of her own story.
 
+If you know the Enneagram and are wondering about Type 7 or Type 3, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## Anger, and what she does with it
 
 [Type 8](/enneagram-corner/enneagram-type-8) belongs to the body triad, whose core emotion is anger. The head types run on fear and the heart types on shame. Within the body triad, a Nine numbs the anger and a One turns it into rules. An Eight lets it out and uses it to hold ground.
 
-A heart type watches how she comes across, and a head type scans for the threat. Ovard does neither with criticism. She told Josie Van Dyke about a stranger who once commented that she didn't look good with curly hair. Her reply: "Yeah, I do." Then: "Unless you know me personally, I probably just don't really care about your opinion of me." ([Weekly Trash, September 17, 2024](https://www.youtube.com/watch?v=bkDx_CMy5tM))
+A heart type watches how she comes across, and a head type scans for the threat. Ovard does neither with criticism. She told Josie Van Dyke about a stranger who once commented that she didn't look good with curly hair. Her reply: "Yeah, I do." Asked when criticism had hurt her most, she said she didn't know that it ever had. "Unless you know me personally, I probably just don't really care about your opinion of me." ([Weekly Trash, September 16, 2024](https://www.youtube.com/watch?v=bkDx_CMy5tM))
 
 She doesn't hide the anger either. Six months after filing, she told Woods, "I just look back and I'm like so angry at this point." Asked if she was in her angry phase, she said, "I definitely am for sure." She called it "where I'm at like in the healing process," with "so many things to grieve." ([Cheers! with Avery](https://www.youtube.com/watch?v=SDawFriTZhc))
 
@@ -207,7 +210,7 @@ This is not new. In a December 2014 interview, at 18, she said, "I'm never afrai
 
 > "I had a kind of a hard exterior in that way where I was like you can't get to me and then it just like pushed me even farther and made me even harder in that way."
 
-"There's definitely like a softer side of me that I don't show quite as much," she said in her divorce Q&A, "because I do kind of always have a little bit of an attitude."
+"There's definitely like a softer side of me that I don't show quite as much for whatever reason," she said in her divorce Q&A, "because I do kind of always have a little bit of an attitude."
 
 Her biggest act of armor was a silence. For more than three years she kept her daughter's diagnosis off her channels and posted "as normally as I could," she told People. ([Grazia, November 12, 2026](https://graziadaily.co.uk/life/tv-and-film/mormon-wives-aspyn-ovard/))
 
@@ -233,35 +236,9 @@ On the Hulu show she told Ferris in an argument, "You know that I will always ta
 
 That is care delivered as provision and protection, with force behind it, not care offered in the hope of being loved back. In her divorce Q&A she said she had never "experienced anything other than being the one who makes the money." Told by Rochell that she sounded selfless, she said, "I feel like I'm a little bit selfish actually," because "you can't pour from an empty cup." That pushes against a [Type 2](/enneagram-corner/enneagram-type-2) reading of her caretaking.
 
-## Why not Type 7?
-
-The strongest rival is [Type 7](/enneagram-corner/enneagram-type-7), and the case for it is good. Assertive Sevens and Eights are easy to confuse, and Ovard says a lot that sounds like a Seven.
-
-She copes the Seven way. Asked by Rochell about a provocative divorce TikTok of her straddling Ferris, she said, "I think I cope with humor through all things hard," that "nothing is a big deal to me," and that "I'm just here to have a good time until I die." On _Wild 'Til 9_ she said she could have posted a simple statement after the filing, "but like this was so much more fun."
-
-Asked for her biggest takeaway from the divorce, she said "having the ability to like start over and have a fresh start was like really what got me through." Her everyday method, on _Girlscamp_: "I have like one chance on this Earth I just want to have a good time."
-
-Her fear of being trapped is also specific. It is about the exit. Explaining in December 2024 why she won't legally marry again, she said, "I would be terrified to be so trapped again," meaning stuck in "the legal process of divorce." On _For the Girls_ she said, "I have to be able to run away which is like toxic," and that a traditional partner "feels like suffocating to me." That is the Seven's core fear, of being trapped in pain or limitation. It fits a Seven at least as well as an Eight.
-
-What separates them is what she does when someone wrongs her. A Seven tends to move away from the pain and toward the next good thing. Ovard moves toward the person. She talked to Ferris, by her count, a thousand million times before she filed. She told friends who stayed silent what they owed her.
-
-Her humor works the same way. The jokes came straight at the attention, including the posts answering his mother. A Seven often uses a joke to get out of a hard conversation. She uses one to stay in it.
-
-The grudge points the same direction, with a limit. Her "so angry" stretch was grief by her own account, and by November 2025 she was talking about "seeing myself heal and grow." ([juicy questions, November 29, 2025](https://www.youtube.com/watch?v=UhyofzF8lPg)) What she hasn't walked back is the trait she named in December 2024, that she is "not a person who forgives."
-
-So the Seven material is real, and the humor is clearly hers. But when she is wronged, she turns and faces it.
-
-## Why not Type 3?
-
-A [Type 3](/enneagram-corner/enneagram-type-3) reading starts from the obvious: a career built on an audience since she was 14, a public filing she turned into followers and money, and a reality show. She calls herself "always such a planner and like looking forward to the next big thing."
-
-Her own words keep pointing away from image as the engine. Right after that list of followers and money, she told Rochell, "I don't care about, you know, the attention or the clout or the actual number of the followers." The point, again, was her children. About critics of her relationship, in May 2026: "I don't ever feel like I have to like prove anything to anyone."
-
-These are self-reports, and a Three can disclaim striving while living it. But her record keeps landing on control and provision, not on being seen to win.
-
 ## The controversies
 
-**The same-day filing.** Ovard filed for divorce on April 1, 2024, the day she posted the birth announcement for her third daughter. ([E! News via NBC 7](https://www.nbcsandiego.com/entertainment/entertainment-news/youtuber-aspyn-ovard-files-for-divorce-from-parker-ferris-same-day-she-announces-birth-of-baby-no-3/3478687/)) The timing set off months of fan theories. ([Grazia, November 12, 2026](https://graziadaily.co.uk/life/tv-and-film/mormon-wives-aspyn-ovard/))
+**The same-day filing.** Ovard filed for divorce on April 1, 2024, the day she posted the birth announcement for her third daughter. ([E! News via NBC 7](https://www.nbcsandiego.com/entertainment/entertainment-news/youtuber-aspyn-ovard-files-for-divorce-from-parker-ferris-same-day-she-announces-birth-of-baby-no-3/3478687/)) The timing drew comment, and fans began spinning theories about what had gone wrong in the marriage. ([Grazia, November 12, 2026](https://graziadaily.co.uk/life/tv-and-film/mormon-wives-aspyn-ovard/))
 
 Her account, given on _Cheers!_ in October 2024, is that the baby was a few weeks old by then, that she had held off posting while the baby was in the NICU, and that "I didn't think anybody would see it." Her first public word on the divorce, an August 22, 2024, TikTok, said she would "continue to stay unbothered and not share anything to protect my peace." ([People via AOL](https://www.aol.com/lifestyle/youtuber-aspyn-ovard-speaks-divorce-202347776.html))
 
@@ -305,7 +282,7 @@ Her force shows up at home, over her own decisions and when she is attacked, not
 
 There is also an anxious streak. After the divorce she worried about vlogging alone: "how am I going to be interesting enough like by myself." In October 2026 she said, "I always want everything to like be so perfect." She told Van Dyke she cleans and reorganizes when "I feel out of control of my life." She frames even that as control, not correctness.
 
-Much of the anger on this page also comes from 2024 to 2026: the public filing, the divorce and her father's death in June 2024, all while she was privately carrying a child's diagnosis.
+Much of the anger quoted here also comes from 2024 to 2026: the public filing, the divorce and her father's death in June 2024, all while she was privately carrying a child's diagnosis.
 
 Circumstance explains some of it. The 2014 interview shows her independence from outside opinion a decade earlier. It doesn't show the grudges. Every grudge and anger quote here dates from 2024 or later; the nearest earlier evidence is her 2024 memory of early YouTube: "I've always just had very thick skin."
 
@@ -320,3 +297,37 @@ For more than half her life Ovard has decided what goes in front of her camera. 
 What she defends is the right to decide. She opened her December 2024 divorce Q&A by calling her own reversal funny. On TikTok she had said, "I'm not going to talk about it online," and "now it's my whole personality." Then she set the terms herself:
 
 > "So, we're just going to give the people what they want and we're going to talk about it because I do not care."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 8 vs. Type 7 and Type 3 for Aspyn Ovard</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 7?
+
+The strongest rival is [Type 7](/enneagram-corner/enneagram-type-7), and the case for it is good. Assertive Sevens and Eights are easy to confuse, and Ovard says a lot that sounds like a Seven.
+
+She copes the Seven way. Asked by Rochell about a provocative divorce TikTok of her straddling Ferris, she said, "I think I cope with humor through all things hard," that "nothing is a big deal to me," and that "I'm just here to have a good time until I die." On _Wild 'Til 9_ she said she could have posted a simple statement after the filing, "but like this was so much more fun."
+
+Asked for her biggest takeaway from the divorce, she said "having the ability to like start over and have a fresh start was like really what got me through." Her everyday method, on _Girlscamp_: "I have like one chance on this Earth I just want to have a good time."
+
+Her fear of being trapped is also specific. It is about the exit. Explaining in December 2024 why she won't legally marry again, she said, "I would be terrified to be so trapped again," meaning stuck in "the legal process of divorce." On _For the Girls_ she said, "I have to be able to run away which is like toxic," and that a traditional partner "feels like suffocating to me." That is the Seven's core fear, of being trapped in pain or limitation. It fits a Seven at least as well as an Eight.
+
+What separates them is what she does when someone wrongs her. A Seven tends to move away from the pain and toward the next good thing. Ovard moves toward the person. She talked to Ferris, by her count, a thousand million times before she filed. She told friends who stayed silent what they owed her.
+
+Her humor works the same way. The jokes came straight at the attention, including the posts answering his mother. A Seven often uses a joke to get out of a hard conversation. She uses one to stay in it.
+
+The grudge points the same direction, with a limit. Her "so angry" stretch was grief by her own account, and by November 2025 she was talking about "seeing myself heal and grow." ([juicy questions, November 28, 2025](https://www.youtube.com/watch?v=UhyofzF8lPg)) What she hasn't walked back is the trait she named in December 2024, that she is "not a person who forgives."
+
+So the Seven material is real, and the humor is clearly hers. But when she is wronged, she turns and faces it.
+
+### Why not Type 3?
+
+A [Type 3](/enneagram-corner/enneagram-type-3) reading starts from the obvious: a career built on an audience since she was 14, a public filing she turned into followers and money, and a reality show. She calls herself "always such a planner and like looking forward to the next big thing."
+
+Her own words keep pointing away from image as the engine. Right after that list of followers and money, she told Rochell, "I don't care about, you know, the attention or the clout or the actual number of the followers." The point, again, was her children. About critics of her relationship, in May 2026: "I don't ever feel like I have to like prove anything to anyone."
+
+These are self-reports, and a Three can disclaim striving while living it. But her record keeps landing on control and provision, not on being seen to win.
+
+</div>
+</details>

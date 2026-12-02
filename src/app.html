@@ -26,6 +26,39 @@
 		/>
 		<link rel="icon" type="image/x-icon" href="%sveltekit.assets%/favicon-nine-mask.ico" />
 		<link rel="alternate" type="application/rss+xml" href="https://9takes.com/rss.xml" />
+		<!-- Portrait reveal (/personality-analysis/[slug]): marks the frame when its trace
+		     animation ends and its photo has decoded, before the app hydrates. The class turns
+		     the hidden-until-ready styles on, so without this script the photo shows as normal.
+		     svelte.config.js hashes this script into the CSP; see src/lib/attachments/portraitReveal.ts. -->
+		<script>
+			(function () {
+				var d = document;
+				d.documentElement.classList.add('portrait-reveal');
+				function frameOf(el) {
+					return el && el.closest ? el.closest('[data-portrait-frame]') : null;
+				}
+				function onImage(e) {
+					var img = e.target;
+					var frame = img && img.tagName === 'IMG' ? frameOf(img) : null;
+					if (!frame) return;
+					var done = function () {
+						frame.setAttribute('data-loaded', '');
+					};
+					if (e.type === 'load' && img.decode) img.decode().then(done, done);
+					else done();
+				}
+				d.addEventListener('load', onImage, true);
+				d.addEventListener('error', onImage, true);
+				d.addEventListener(
+					'animationend',
+					function (e) {
+						var frame = /portrait-trace/.test(e.animationName) ? frameOf(e.target) : null;
+						if (frame) frame.setAttribute('data-traced', '');
+					},
+					true
+				);
+			})();
+		</script>
 		%sveltekit.head%
 	</head>
 

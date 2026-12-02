@@ -185,22 +185,22 @@ production_pretext:
 path: src/blog/people/drafts/Florence-Pugh.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-30_21-12-32-703_Florence-Pugh
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_18-58-16-517_Florence-Pugh
 content_quality:
   evidence: 8.6
-  enneagram: 8
-  originality: 8.4
-  writing: 8
-  durability: 8.3
+  enneagram: 8.1
+  originality: 8.5
+  writing: 8.2
+  durability: 8.1
   hook: 8.8
-  discoverability: 8.3
+  discoverability: 8.5
   overall: 8.3
   letter: B
   rubric_version: 3
-  graded_at: '2026-11-30'
+  graded_at: '2026-12-01'
   caps_applied: []
   needs_review: false
-  content_sha256: 99b5a2e2004c894e30e73bdfc75b5a17c2e9046b1716d610c7048a1591731ec6
+  content_sha256: 72e6eb6016747e73ee2cae8f9dbadc42904a3d00516c13f806774cfe3f7d1823
 ---
 
 To play Dani in Ari Aster's horror film _Midsommar_ (2019), a grief-stricken student whose family has just been killed ([AP via Gulf News, July 13, 2019](https://gulfnews.com/entertainment/hollywood/florence-pugh-brings-the-chills-in-horror-film-midsommar-1.64917847)), the British actor Florence Pugh imagined her own family dying ([Variety, November 11, 2025](https://variety.com/2025/film/news/florence-pugh-midsommar-abuse-depression-six-months-1236574037/)). By the middle of the shoot, "I actually needed to imagine the coffins." By the end, "I actually was going to my whole family's funeral."
@@ -236,6 +236,8 @@ Running at fear is also what a counterphobic Six does, the security-seeking type
 [Sevens](/enneagram-corner/enneagram-type-7) handle fear by turning toward excitement. The frightening thing becomes an adventure, the next good thing is already lined up, and there's never a quiet hour for the pain to land. So it lands later, once the fun stops.
 
 The serious challenge comes from the [Eight](/enneagram-corner/enneagram-type-8), the Challenger. The [Two](/enneagram-corner/enneagram-type-2) and the counterphobic Six get a hearing too. The image-focused [Three](/enneagram-corner/enneagram-type-3) barely needs one. "Anytime an opportunity of me being perfect onscreen comes up, I panic," she told [Vogue in 2020](https://www.vogue.com/article/florence-pugh-cover-february-2020).
+
+If you know the Enneagram and are wondering about Type 8, Type 2 or Type 6, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
 
 ## "That annoying kid on every stage"
 
@@ -301,64 +303,6 @@ She described her teenage years the same way. "So many of the things that I did 
 
 Alone, none of these would carry much weight: lockdown cooking was everywhere, and teenage quick fixes are ordinary. Together, with the _Midsommar_ sequence as the anchor, they make a pattern: the Seven's habit of reaching for [the next thing](/enneagram-corner/why-the-next-thing-wont-fix-it-type-7) to outrun the hard one.
 
-## Why not Type 8?
-
-The Eight case is serious, and the people who have worked beside her make it. Cate Shortland, who directed her in _Black Widow_, told Vogue in 2020:
-
-> "She is bloody scary. Steely. Absolutely will not back down. She has a healthy amount of anger in her as a person, at the injustices she sees around her."
-
-[Scarlett Johansson](/personality-analysis/scarlett-johansson) in 2022: "She's unapologetically herself." (Harper's Bazaar) Denis Villeneuve in 2026: "There is something unapologetic about the way she inspires respect." ([Vanity Fair, September 25, 2026](https://www.vanityfair.com/story/cover-story-florence-pugh)) Pugh agrees: "I'm already a bit of a big mouth. I already love telling people what's what." (TheWrap, 2019)
-
-Other people's caution doesn't stop her. When Marvel balked at the Merdeka 118 jump over "a crazy insurance ordeal," she kept emailing studio president Kevin Feige: "I had to keep on pushing." ([Variety, April 14, 2025](https://variety.com/2025/film/news/florence-pugh-marvel-jumped-off-second-tallest-building-thunderbolts-1236369280/)) She tells it as a lark.
-
-She fights in public for people she loves. In April 2020, a birthday post for her then-partner, the writer-director Zach Braff, 21 years older than her, drew so much abuse that she turned off comments. Her video reply told the abusers to "please unfollow me because the abuse that you throw at him is abuse that you throw at me, and I don't want those followers." ([Nylon, April 8, 2020](https://www.nylon.com/florence-pugh-zach-braff-birthday)) Five years later she told Theroux, "I'll always defend people that I love, I will always stand up for them."
-
-For causes, she accepts real costs. At the Together for Palestine benefit in London in September 2025 she said, "Silence in the face of such suffering is not neutrality, it is complicity" ([The Hollywood Reporter, September 25, 2026](https://www.hollywoodreporter.com/news/general-news/florence-pugh-palestine-support-hollywood-sympathy-1236710258/)). She told Vanity Fair in 2026, "I was never scared of it," and estimated she had lost hundreds of thousands of followers.
-
-In late September 2026 she posted about a civil lawsuit in which a former Cornell University student alleges a 2024 sexual assault, and posted again when Instagram put a warning on it. On _The View_, co-host Sara Haines noted that the case is pending and some of the accused deny wrongdoing, then asked why she spoke up:
-
-> "Rape is something that lives. The fear of it lives in our bodies, and when stories like this come out and it's really not picked up in the way that you hope it's picked up, it makes me feel scared, it makes me feel anxious, it made me feel so much rage." ([Variety, September 30, 2026](https://variety.com/2026/tv/news/florence-pugh-cornell-7-instagram-posts-censored-sexual-assault-1236893808/))
-
-### Where the Eight case falls short
-
-Eights are in the gut triad, and their core emotion is anger. Pugh has plenty of anger, and it's the best evidence the Eight case has. The difference is what she does with her own pain. An Eight guards vulnerability so no one can use it. Pugh describes shelving pain in fun and motion, and hiding it so the room stays "upbeat." Neither is about looking strong.
-
-She does get ahead of critics. She shows her cellulite, she said in 2023, because "I'd much rather do it than they do it, and then I feel ashamed." (Vanity Fair) An Eight would know the move. The feeling she names heading off is shame, not weakness.
-
-Her clearest story from a set is about a time she didn't push back. Early in her career, she told Theroux, "I found myself arguing a lot" with directors, "something that I still do in a softer way now." For women, she said, "it's a bit stickier. You can't really be a problem because people will say that you're a nightmare."
-
-After about six takes of a crying scene, the director wanted another. "When I'm in that state, I'm a bit mushy, so I'm like, okay, we'll do it again." Her male co-star stepped in: "Don't do that, man. Don't put her through that." The director agreed straight away. The same words from her, she said, "wouldn't have been received well." She didn't name the film or the co-star ([Pearl & Dean, November 11, 2025](https://www.pearlanddean.com/florence-pugh-reveals-male-co-star-spoke-up-when-director-demanded-more-takes-of-difficult-scene/)).
-
-Going along when she's depleted isn't what the Eight reading predicts, even allowing for the double standard she describes. Still, what her pushback defends, her autonomy and the people and causes she loves, is Eight ground at least as much as Seven ground. If this read is wrong, the likeliest right answer is an Eight who learned to soften on sets.
-
-Readers often bring up _Don't Worry Darling_ (2022). Reports of tension with the director, Olivia Wilde, rested largely on anonymous sources, among them a September 2022 Vulture account of a "blowout argument" between the two women during the shoot. In 2026 Wilde said, "I've never had a screaming match on my set." ([Variety, June 24, 2026](https://variety.com/2026/film/news/olivia-wilde-florence-pugh-screaming-match-dont-worry-darling-1236789286/)) After the trailer came out, Pugh objected to the film being "reduced to your sex scenes" (Harper's Bazaar, 2022) but has declined to discuss the production, and in 2024 gave a professional reason: "I always think it's unfair to take the space away from the movie that I'm talking about." (British Vogue) The silence counts for no type.
-
-## Why not Type 2?
-
-The [Type 2](/enneagram-corner/enneagram-type-2) reading starts with her own words. Being "the last person that I look after" is a Helper's phrase. So is this, from 2024: "I am someone that loves falling in love. I love looking after people. I love caring for people. I love the feeling of someone being there." (British Vogue)
-
-Romance can't settle this one. Loving to fall in love is a Seven's thrill and a romantic Two's devotion alike, and in 2024 she described it as a pattern she was trying to break. "Falling is the most amazing feeling," she said, "but unfortunately if that's the only thing that you know in a relationship, then that's the thing that you chase. That's not gonna last." (British Vogue)
-
-What she chases outside romance does more work. "Part of the reason we all do this is because we run away with the circus," she told Harper's Bazaar in 2022, when lockdown had her itching to work again.
-
-> "I think that one of the pulls for me is that I get to see places, see people, befriend people, fall in love with people, and then move on and do it again."
-
-A Two's pattern runs toward being needed and staying close. Hers, by her own account, runs toward beginnings: places and people she gets to leave and "do it again."
-
-The Two reading is not ruled out. The observation that would separate the two best, how she reacts when her care goes unreturned, is missing from the public record.
-
-## Why not Type 6?
-
-The [Six](/enneagram-corner/enneagram-type-6) is the Seven's neighbor in the head triad, and its core emotion is fear too. The difference is direction. A Six looks for safety, support and certainty. The counterphobic kind is also the classic lookalike for an Eight.
-
-Pugh's record has real Six material. She kept calling her break a fluke and nearly didn't send the tape that started her career. She takes social media off her phone "from the moment I can feel that anxiety" (Vanity Fair, 2023). After the Merdeka 118 jump she said, "I can basically pretend to myself not to listen to my instincts" ([Who What Wear, May 1, 2025](https://www.whowhatwear.com/fashion/cover-features/florence-pugh)).
-
-The strongest point for the Six is her own vocabulary. In 2024 she said what she wanted was "safety, family, a home and security." (British Vogue) Of her relationship with the actor Finn Cole, she told Vanity Fair in 2026, "I feel solid and safe and sturdy."
-
-Look at where the first line comes from, though. In the same British Vogue interview she said that "for the first time, I'm not allowing myself to go on a roller-coaster," and that falling in love had been the thing she chased. She was choosing security on purpose, against her own pattern.
-
-The Seven keeps the lead on how she tells a frightening job: the rush, not the relief. And the pull she names in her work is novelty, the circus and the next place, not a safe base.
-
 ## The part that doesn't fit
 
 The hook is the hardest fact for the Seven reading. Three months of imagining her family's funerals is not pain avoidance, and she says she likes acting in pain. "I've never found it a challenge to be acting in pain," she said in 2024, of playing a woman with cancer in _We Live in Time_. "I sometimes prefer it." (British Vogue)
@@ -378,3 +322,69 @@ She has changed the acting, too. Asked by Theroux how real the emotions get, she
 In 2026 she planned a long break at home, Vanity Fair reported. "I love packing," she said. "I hate unpacking." (Vanity Fair)
 
 It was a throwaway, and it's the Seven pattern in miniature: the pleasure is in the leaving. The work she described in 2026 is the other half, staying put long enough to unpack.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 7 vs. Type 8, Type 2 and Type 6 for Florence Pugh</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 8?
+
+The Eight case is serious, and the people who have worked beside her make it. Cate Shortland, who directed her in _Black Widow_, told Vogue in 2020:
+
+> "She is bloody scary. Steely. Absolutely will not back down. She has a healthy amount of anger in her as a person, at the injustices she sees around her."
+
+[Scarlett Johansson](/personality-analysis/scarlett-johansson) in 2022: "She's unapologetically herself." (Harper's Bazaar) Denis Villeneuve in 2026: "There is something unapologetic about the way she inspires respect." ([Vanity Fair, September 25, 2026](https://www.vanityfair.com/story/cover-story-florence-pugh)) Pugh agrees: "I'm already a bit of a big mouth. I already love telling people what's what." (TheWrap, 2019)
+
+Other people's caution doesn't stop her. When Marvel balked at the Merdeka 118 jump over "a crazy insurance ordeal," she kept emailing studio president Kevin Feige: "I had to keep on pushing." ([Variety, April 14, 2025](https://variety.com/2025/film/news/florence-pugh-marvel-jumped-off-second-tallest-building-thunderbolts-1236369280/)) She tells it as a lark.
+
+She fights in public for people she loves. In April 2020, a birthday post for her then-partner, the writer-director Zach Braff, 21 years older than her, drew so much abuse that she turned off comments. Her video reply told the abusers to "please unfollow me because the abuse that you throw at him is abuse that you throw at me, and I don't want those followers." ([Nylon, April 8, 2020](https://www.nylon.com/florence-pugh-zach-braff-birthday)) Five years later she told Theroux, "I'll always defend people that I love, I will always stand up for them."
+
+For causes, she accepts real costs. At the Together for Palestine benefit in London in September 2025 she said, "Silence in the face of such suffering is not neutrality, it is complicity" ([The Hollywood Reporter, September 25, 2026](https://www.hollywoodreporter.com/news/general-news/florence-pugh-palestine-support-hollywood-sympathy-1236710258/)). She told Vanity Fair in 2026, "I was never scared of it," and estimated she had lost hundreds of thousands of followers.
+
+In late September 2026 she posted about a civil lawsuit in which a former Cornell University student alleges a 2024 sexual assault, and posted again when Instagram put a warning on it. On _The View_, co-host Sara Haines noted that the case is pending and some of the accused deny wrongdoing, then asked why she spoke up:
+
+> "Rape is something that lives. The fear of it lives in our bodies, and when stories like this come out and it's really not picked up in the way that you hope it's picked up, it makes me feel scared, it makes me feel anxious, it made me feel so much rage." ([Variety, September 30, 2026](https://variety.com/2026/tv/news/florence-pugh-cornell-7-instagram-posts-censored-sexual-assault-1236893808/))
+
+#### Where the Eight case falls short
+
+Eights are in the gut triad, and their core emotion is anger. Pugh has plenty of anger, and it's the best evidence the Eight case has. The difference is what she does with her own pain. An Eight guards vulnerability so no one can use it. Pugh describes shelving pain in fun and motion, and hiding it so the room stays "upbeat." Neither is about looking strong.
+
+She does get ahead of critics. She shows her cellulite, she said in 2023, because "I'd much rather do it than they do it, and then I feel ashamed." (Vanity Fair) An Eight would know the move. The feeling she names heading off is shame, not weakness.
+
+Her clearest story from a set is about a time she didn't push back. Early in her career, she told Theroux, "I found myself arguing a lot" with directors, "something that I still do in a softer way now." For women, she said, "it's a bit stickier. You can't really be a problem because people will say that you're a nightmare."
+
+After about six takes of a crying scene, the director wanted another. "When I'm in that state, I'm a bit mushy, so I'm like, okay, we'll do it again." Her male co-star stepped in: "Don't do that, man. Don't put her through that." The director agreed straight away. The same words from her, she said, "wouldn't have been received well." She didn't name the film or the co-star ([Pearl & Dean, November 11, 2025](https://www.pearlanddean.com/florence-pugh-reveals-male-co-star-spoke-up-when-director-demanded-more-takes-of-difficult-scene/)).
+
+Going along when she's depleted isn't what the Eight reading predicts, even allowing for the double standard she describes. Still, what her pushback defends, her autonomy and the people and causes she loves, is Eight ground at least as much as Seven ground. If this read is wrong, the likeliest right answer is an Eight who learned to soften on sets.
+
+Readers often bring up _Don't Worry Darling_ (2022). Reports of tension with the director, Olivia Wilde, rested largely on anonymous sources, among them a September 2022 Vulture account of a "blowout argument" between the two women during the shoot. In 2026 Wilde said, "I've never had a screaming match on my set." ([Variety, June 24, 2026](https://variety.com/2026/film/news/olivia-wilde-florence-pugh-screaming-match-dont-worry-darling-1236789286/)) After the trailer came out, Pugh objected to the film being "reduced to your sex scenes" (Harper's Bazaar, 2022) but has declined to discuss the production, and in 2024 gave a professional reason: "I always think it's unfair to take the space away from the movie that I'm talking about." (British Vogue) The silence counts for no type.
+
+### Why not Type 2?
+
+The [Type 2](/enneagram-corner/enneagram-type-2) reading starts with her own words. Being "the last person that I look after" is a Helper's phrase. So is this, from 2024: "I am someone that loves falling in love. I love looking after people. I love caring for people. I love the feeling of someone being there." (British Vogue)
+
+Romance can't settle this one. Loving to fall in love is a Seven's thrill and a romantic Two's devotion alike, and in 2024 she described it as a pattern she was trying to break. "Falling is the most amazing feeling," she said, "but unfortunately if that's the only thing that you know in a relationship, then that's the thing that you chase. That's not gonna last." (British Vogue)
+
+What she chases outside romance does more work. "Part of the reason we all do this is because we run away with the circus," she told Harper's Bazaar in 2022, when lockdown had her itching to work again.
+
+> "I think that one of the pulls for me is that I get to see places, see people, befriend people, fall in love with people, and then move on and do it again."
+
+A Two's pattern runs toward being needed and staying close. Hers, by her own account, runs toward beginnings: places and people she gets to leave and "do it again."
+
+The Two reading is not ruled out. The observation that would separate the two best, how she reacts when her care goes unreturned, is missing from the public record.
+
+### Why not Type 6?
+
+The [Six](/enneagram-corner/enneagram-type-6) is the Seven's neighbor in the head triad, and its core emotion is fear too. The difference is direction. A Six looks for safety, support and certainty. The counterphobic kind is also the classic lookalike for an Eight.
+
+Pugh's record has real Six material. She kept calling her break a fluke and nearly didn't send the tape that started her career. She takes social media off her phone "from the moment I can feel that anxiety" (Vanity Fair, 2023). After the Merdeka 118 jump she said, "I can basically pretend to myself not to listen to my instincts" ([Who What Wear, May 1, 2025](https://www.whowhatwear.com/fashion/cover-features/florence-pugh)).
+
+The strongest point for the Six is her own vocabulary. In 2024 she said what she wanted was "safety, family, a home and security." (British Vogue) Of her relationship with the actor Finn Cole, she told Vanity Fair in 2026, "I feel solid and safe and sturdy."
+
+Look at where the first line comes from, though. In the same British Vogue interview she said that "for the first time, I'm not allowing myself to go on a roller-coaster," and that falling in love had been the thing she chased. She was choosing security on purpose, against her own pattern.
+
+The Seven keeps the lead on how she tells a frightening job: the rush, not the relief. And the pull she names in her work is novelty, the circus and the next place, not a safe base.
+
+</div>
+</details>

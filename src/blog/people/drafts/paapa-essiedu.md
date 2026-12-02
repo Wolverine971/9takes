@@ -4,7 +4,8 @@ meta_title: 'Paapa Essiedu Enneagram Type 6: The Fear of Being Found Out'
 persona_title: The Actor Who Kept Expecting to Be Found Out
 description: >-
   For years, Paapa Essiedu has described dreading being found out before each
-  new job. Why that reads as Type 6, and where Type 1 and Type 3 push back.
+  new job. Why that fear, and how he walks into the work anyway, make him a Type
+  6.
 author: DJ Wayne
 date: '2026-10-27'
 loc: 'https://9takes.com/personality-analysis/paapa-essiedu'
@@ -25,7 +26,6 @@ suggestions:
   - keira-knightley
   - emma-watson
 wikipedia: 'https://en.wikipedia.org/wiki/Paapa_Essiedu'
-birth_date: '1990-06-11'
 birth_place: 'London, England'
 occupation:
   - Actor
@@ -81,20 +81,20 @@ citations:
 faqs:
   - question: What is Paapa Essiedu's Enneagram type?
     answer: >-
-      Paapa Essiedu's personality type is Enneagram Type 6, the Loyalist, read
-      at medium confidence from his public record. Sixes sit in the head triad,
-      whose core emotion is fear. For years he has described dreading being
-      found out before each new job and leaning on people close to him to get
-      there. Then he goes on anyway. Type 1 is the strongest alternative.
+      Paapa Essiedu's personality type is Enneagram Type 6, the Loyalist. Sixes
+      sit in the head triad, whose core emotion is fear. For years he has
+      described dreading being found out before each new job, and in 2022 he
+      said he needs people close to him to get there. Then he goes on anyway.
+      Type 1 is the strongest alternative.
     anchor: what-is-paapa-essiedus-personality-type
   - question: Could Paapa Essiedu be an Enneagram Type 1?
     answer: >-
       Yes, and Type 1 is the strongest alternative. He is diligent, hard on
       himself and openly principled, and in 2025 his friend Paloma Faith told
-      him he is preoccupied with being good. Six leads narrowly because of his
-      answer in that one podcast exchange. Speaking in general terms, he called
-      people-pleasing an attempt to control how you are perceived and to create
-      "safety for yourself."
+      him he is preoccupied with being good. Six fits better because of what he
+      said the goodness is for in that one podcast exchange. Speaking in general
+      terms, he called people-pleasing an attempt to control how you are
+      perceived and to create "safety for yourself."
     anchor: why-not-type-1
   - question: Who does Paapa Essiedu play in Harry Potter?
     answer: >-
@@ -120,9 +120,7 @@ faqs:
       for All My Sons, and in April 2025 HBO cast him as Severus Snape in its
       Harry Potter series.
   - question: How old is Paapa Essiedu?
-    answer: >-
-      He was born on June 11, 1990, at Guy's Hospital in London, which makes him
-      36 as of October 2026.
+    answer: 'He was born in 1990 at Guy''s Hospital in London, so he turned 36 in 2026.'
 production_pretext:
   status: ready
   handoff_from: blog_pipeline_v3
@@ -135,25 +133,10 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/paapa-essiedu.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-10-20_06-00-05-001_paapa-essiedu
-content_quality:
-  evidence: 8.7
-  enneagram: 8.2
-  originality: 8.8
-  writing: 8.4
-  durability: 8.8
-  hook: 9
-  discoverability: 8.5
-  overall: 8.6
-  letter: B+
-  rubric_version: 3
-  graded_at: '2026-10-20'
-  caps_applied: []
-  needs_review: false
-  content_sha256: 32966ba9ca57e123da8b4fcf49270bc2929e2225af4dd80288419fc24d3d52ee
-path: src/blog/people/drafts/paapa-essiedu.md
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-02_00-57-01-873_paapa-essiedu
 ---
 
 In June 2022, the Guardian's Simon Hattenstone sat down with Paapa Essiedu in a café and opened with a compliment: you're a very good actor.
@@ -172,27 +155,25 @@ In January 2014, fresh out of drama school, Essiedu was understudying Edmund in 
 
 Born in London in 1990, Essiedu became the Royal Shakespeare Company's first Black Hamlet in 2016, broke through on screen as Kwame in Michaela Coel's _I May Destroy You_ in 2020, and won an [Olivier Award](https://www.nyt.org.uk/news/new-news-article-375) in April 2026 for _All My Sons_. In April 2025, HBO cast him as Severus Snape in its _Harry Potter_ series, and the casting brought him death threats.
 
-Put the café and the King Lear night side by side and a pattern shows. His fear arrives early, before anything has gone wrong. When something really does go wrong, he is the steady one. And when his friend Paloma Faith asked him in 2025 whether he was preoccupied with being good, his answer ended on safety.
+Put the café and the King Lear night side by side and a pattern shows. His fear arrives early, before anything has gone wrong. When something really does go wrong, he is the steady one. And when his friend Paloma Faith asked him in 2025 whether he was preoccupied with being good, his answer turned to safety.
 
 ## What is Paapa Essiedu's personality type?
 
-Paapa Essiedu's personality type is Enneagram Type 6, the Loyalist, read at medium confidence. Sixes sit in the head triad, whose core emotion is fear. His fear runs ahead of events: for years he has described dreading being found out before each new job and leaning on people close to him to get there. Then he goes on anyway.
+Paapa Essiedu's personality type is Enneagram Type 6, the Loyalist. Sixes sit in the head triad, whose core emotion is fear. His fear runs ahead of events: for years he has described dreading being found out before each new job, and in 2022 he said he needs people close to him to get there. Then he goes on anyway.
 
-In a [Type 6](/enneagram-corner/enneagram-type-6), the alarm goes off before the danger arrives, and the answer is backup. Some Sixes back away from what scares them. Others go straight at it, the style called counterphobic. Essiedu does both, in sequence. What would count against the read is a record of him getting through the run-up alone, or tracing his self-criticism to his own standard rather than to exposure.
+In a [Type 6](/enneagram-corner/enneagram-type-6), the alarm goes off before the danger arrives, and the answer is backup. Some Sixes back away from what scares them. Others go straight at it, the style called counterphobic. Essiedu does both, in sequence.
 
-The strongest rival is [Type 1](/enneagram-corner/enneagram-type-1), a gut-triad type whose anger is held down by a strict inner critic, because Essiedu is diligent, hard on himself and openly principled. [Type 3](/enneagram-corner/enneagram-type-3) needs testing too, since so much of his fear is about how he is seen. This is a read of his public record from 2014 to 2026, at medium confidence.
+If you know the Enneagram and are wondering about Type 1, we take that case seriously in the Enneagram Rabbit Hole at the end of this page. Types 3, 4, 9 and 7 get a hearing there too.
 
 ## "This is the one where people will find me out"
 
-He described the same doubt, in nearly the same shape, in 2020, 2022 and 2024.
+He described the same doubt, in nearly the same shape, in 2020 and 2022.
 
 On a 2020 [livestream](https://www.youtube.com/watch?v=jAcEe_qOVAE) hosted by his friend Calum Finlay, a viewer asked whether he had ever struggled with stage fright.
 
-> "I'm always certain I'm gonna be terrible. It's gonna be the end of my career. I'm always like, why did I take this job? It was going so well. I've tricked so many people."
+> "I'm always certain I'm gonna be terrible and it's gonna be the end of my career. I'm always like, why did I take this job? It was going so well, I've tricked so many people."
 
-He added that a little humility "pushes you into a position where you want to get better," a thought a One could have had.
-
-In 2024 he told [the Observer](https://www.theguardian.com/culture/article/2024/jul/28/paapa-essiedu-is-this-part-harder-than-hamlet-yeah-its-different-gravy-mate-death-of-england-delroy-soho-theatre): "Every time I get any job, I go: 'Jesus, what? Really? Me?'"
+He added that a little humility "pushes you into a position where you want to get better."
 
 In the café, he went further.
 
@@ -204,7 +185,11 @@ The verdict he fears belongs to other people, and he supplies it himself. He als
 
 There are fair objections. First-night nerves are close to universal among actors, and British interviews reward self-deprecation. But Hattenstone pressed and he held to it, and the one glimpse from off stage fits. On the livestream, Finlay recalled being begged not to come and see _Pass Over_, Essiedu's 2020 play at London's Kiln Theatre, before press night.
 
-Is it easing? In August 2023 he told [The Times](https://www.thetimes.co.uk/article/paapa-essiedu-interview-the-effect-lyttelton-national-theatre-london-92vdn0nxb) that "right now I'm thinking less about what people might think about me." Dominic Maxwell of The Times remembered "a kind of Tiggerish energy, a physical restlessness" when they met in 2016. By 2023, Maxwell wrote, "he is all containment." He was in weekly therapy in 2022, and in 2026 he told [The Sunday Times](https://www.thetimes.com/culture/tv-radio/article/paapa-essiedu-harry-potter-snape-interview-3hqkzzmlk): "If I didn't, I'd be incredibly anxious and unhappy." The alarm may be quieter, with support kept in place, which still fits a Six. The dread gone without that support would not.
+Is it easing? In August 2023 he told [The Times](https://www.thetimes.co.uk/article/paapa-essiedu-interview-the-effect-lyttelton-national-theatre-london-92vdn0nxb) that "right now I'm thinking less about what people might think about me." Dominic Maxwell of The Times remembered "a kind of Tiggerish energy, a physical restlessness" when they met in 2016. By 2023, Maxwell wrote, "he is all containment."
+
+By 2024 the doubt sounded more like disbelief. He told [the Observer](https://www.theguardian.com/culture/article/2024/jul/28/paapa-essiedu-is-this-part-harder-than-hamlet-yeah-its-different-gravy-mate-death-of-england-delroy-soho-theatre): "Every time I get any job, I go: 'Jesus, what? Really? Me?'"
+
+He was in weekly therapy in 2022, and in 2026 he told [The Sunday Times](https://www.thetimes.com/culture/tv-radio/article/paapa-essiedu-harry-potter-snape-interview-3hqkzzmlk): "If I didn't, I'd be incredibly anxious and unhappy." By 2026 the alarm may be quieter, but the support stays in place.
 
 ## "If it all gets taken away"
 
@@ -220,7 +205,7 @@ He has reasons to expect loss. His father, Tony, a lawyer, went back to Ghana wh
 
 She had cancer for seven years and died in his first year at the Guildhall School of Music and Drama, when he was 20.
 
-He went back to drama school the next day, "an emergency act of self-preservation in order to stop myself thinking or feeling or engaging." He locked their belongings in the loft of the family home and walked away "for about 10 years."
+He went back to drama school the next day, "an emergency act of self-preservation in order to stop myself thinking or feeling or engaging." He locked their belongings in the loft of the family home and walked away "for about 10 years." Later, in therapy, he turned back toward the grief. By 2025 he called it a companion.
 
 This is where the type argument has to be careful. Losing both parents by 20, on little money, would teach anyone to brace for loss, and public evidence can't separate temperament from that history. Class is on his own list, and in 2024 he traced the impostor feeling back to how he was brought up. What the record does show is how he handles the bracing. He calls it "mad," and he keeps walking into the jobs he dreads.
 
@@ -232,17 +217,17 @@ He still wanted his mother's blessing. "She knew how important her consent was t
 
 > "Look, if you're going to do this thing, you've got to do it properly. You've got to treat it in the same way you would if you were a doctor, the same level of professionalism."
 
-"It was just what I needed to hear," he said. That condition is a standard, and a One would hear it the same way. On [The Going Rogue Club podcast](https://www.youtube.com/watch?v=gskkRklT-9Y&t=745s) in 2024, he said his half-sister had only just told him that his mother used to ring her after each drama-school rejection, still hoping he would end up at medical school.
+"It was just what I needed to hear," he said. On [The Going Rogue Club podcast](https://www.youtube.com/watch?v=gskkRklT-9Y&t=745s) in 2024, he said his half-sister had only just told him that his mother used to ring her after each drama-school rejection, still hoping he would end up at medical school.
 
 At Guildhall he co-founded a theatre company, Invertigo. Fear was part of it, he told Finlay in 2020:
 
 > "I was really terrified about the feeling of having been in drama school and having a certain amount of stability within that structure"
 
-Asked by [the Observer](https://www.theguardian.com/stage/2016/mar/13/paapa-essiedu-hamlet-royal-shakespeare-theatre-stratford-interview) in 2016 what an actor needs to survive, he said "genuine openness and vulnerability, a willingness to share yourself," then added: "for anyone to survive, you cannot live with your heart on your sleeve all the time because people will take advantage." He had reasons. During a Guildhall improvisation, a teacher playing a prison warden shouted a racial slur, and "I didn't know if she was talking to me or Michaela," he said in 2022. The school [apologised "unreservedly"](https://www.theguardian.com/world/2022/jun/10/top-drama-school-apologises-paapa-essiedu-michaela-coel-appalling-racism-guildhall). That history would make anyone guarded, so the wariness is weak type evidence.
+Asked by [the Observer](https://www.theguardian.com/stage/2016/mar/13/paapa-essiedu-hamlet-royal-shakespeare-theatre-stratford-interview) in 2016 what an actor needs to survive, he said "genuine openness and vulnerability, a willingness to share yourself," then added: "for anyone to survive, you cannot live with your heart on your sleeve all the time because people will take advantage." He had reasons. During a Guildhall improvisation, a teacher playing a prison warden shouted a racial slur, and "I didn't know if she was talking to me or Michaela," he said in 2022. The school [apologised "unreservedly"](https://www.theguardian.com/world/2022/jun/10/top-drama-school-apologises-paapa-essiedu-michaela-coel-appalling-racism-guildhall). That history would make anyone guarded.
 
 Michaela Coel, his friend since Guildhall, told Hattenstone he approaches characters "with great sensitivity and thoughtfulness," "trying to discover things almost with fear and trembling." She called him "funny and very dependable," and said "he's always there in times of crisis."
 
-The man who needs people close to him to get into the car on day one is the friend Coel counts on in a crisis. In Six terms, that is one system: loyalty needed and loyalty given. Dependability alone would fit a One, Two or Nine.
+The man who needs people close to him to get into the car on day one is the friend Coel counts on in a crisis. In Six terms, that is one system: loyalty needed and loyalty given.
 
 ## Going on anyway
 
@@ -250,7 +235,7 @@ On the [Dish podcast](https://www.youtube.com/watch?v=hqph-vko_lY&t=2145s) in Ma
 
 Inside, he told the Observer in 2016, it was "an out-of-body experience" with "internal banshees." Outside, Lawson saw no tremble. He had been "desperately trying to recall Edmund's lines." Edmund, he said, is "in too deep to say anything other than fuck it. That is where I was, too."
 
-A [Guardian feature](https://www.theguardian.com/stage/2021/mar/29/teacher-kenneth-rea-the-outstanding-actor) in 2021 credited "grit and enthusiasm": he had "devotedly over-prepared." Nothing in his accounts ties that to dread. The preparation covered the lines and the rest was a leap, which a keen young actor or a One holding himself to a standard could also have made. The night is texture for the Six reading, not proof.
+A [Guardian feature](https://www.theguardian.com/stage/2021/mar/29/teacher-kenneth-rea-the-outstanding-actor) in 2021 credited "grit and enthusiasm": he had "devotedly over-prepared." Nothing in his accounts ties that to dread. The preparation covered the lines, and the rest was a leap.
 
 Hamlet is clearer. "It was the first time I was confronted by something where I thought, 'I don't know if I can do this. I don't know if I'm ready,'" he told The Times in 2023. He did it anyway. That is fear named first and then faced, the counterphobic move. The press made it harder. He was the RSC's first Black Hamlet, and he told [The Big Issue](https://www.bigissue.com/culture/papa-essiedu-its-hard-for-me-not-to-be-political-in-the-work-that-i-do/) in 2023: "There was almost more focus on that than the actual production and I found that so difficult."
 
@@ -270,13 +255,42 @@ As of March 2026, he had not reported the threats. "I don't think some 17-year-o
 
 Weeks after his casting, he was among more than 1,500 people in film and TV who signed an open letter condemning the UK Supreme Court's ruling that "woman" and "sex" in the Equality Act refer only to biological sex, [The Guardian reported](https://www.theguardian.com/tv-and-radio/2025/may/06/i-dont-have-the-power-jk-rowling-wont-sack-paapa-essiedu-from-harry-potter-tv-show-over-trans-rights). Many saw his signature as a rebuke to [J.K. Rowling](/personality-analysis/jk-rowling), The Sunday Times noted, and some of her fans called for him to be sacked. Rowling posted that she did not have the power to sack him "and I wouldn't exercise it if I did."
 
-He signed without seeking advice, he told The Sunday Times, because trans artists "should be able to work without being intimidated." On the calls to sack him: "I got this job on the merit of my talent." If he lost it over the letter, "then it wouldn't be a project I'd want to work on anyway." And when the interviewer suggested a job for stability and cash would have been easier to get elsewhere, he said: "Yes, but the themes that run through Harry Potter are of love triumphing over hate — of acceptance. And that's why I'm doing it."
+He signed without seeking advice, he told The Sunday Times, because trans artists "should be able to work without being intimidated." On the calls to sack him: "I got this job on the merit of my talent." If he lost it over the letter, "then it wouldn't be a project I'd want to work on anyway."
 
-These answers complicate the portrait. A man who says fear of loss keeps him from resting shrugged, on the record, at losing a ten-year role. A Six reading can absorb that, since his dread is about whether he is good enough, but a One reading fits more simply: principle, acted on without asking anyone. Only the threats answer, hurt named and then turned toward the work, reads as a Six facing fear. The letter and the police decision read as principle and proportion, which a One fits at least as well.
+The interviewer suggested that if he wanted stability and cash, a role in something like _Star Wars_ would have been easier to get. "Yes, but the themes that run through Harry Potter are of love triumphing over hate — of acceptance," he said. "And that's why I'm doing it."
 
-## Why not Type 1?
+These answers complicate the portrait. A man who says fear of loss keeps him from resting shrugged, on the record, at losing a ten-year role. Only the threats answer has the shape of the earlier jobs: the hurt named first, then turned toward the work. The letter and the police decision read as principle and proportion.
 
-The case for Type 1 is strong, and his friend Paloma Faith made it to his face. On her podcast [_Mad, Sad and Bad_](https://www.youtube.com/watch?v=adqzaOktoQU) in March 2025, she asked whether he was concerned with being a good person, then told him: "I think you're very preoccupied about being good and doing the right thing all the time."
+## What the type doesn't explain
+
+Some of his record sits awkwardly with the braced, fearful man described so far.
+
+He turns down big work. In 2024 he told Mr Porter he had been "getting offered a lot of slave roles, a lot of period dramas as a butler or servant, which I think speaks to how I was perceived in the industry," though he wouldn't entirely rule such a role out if it had a point.
+
+He told The Big Issue he has tried "to be savvy about the propensity of the industry to try and clip my wings. But that involves saying no to a lot of things," including projects that became "very, very, very big successes." Saying no to future hits is an unexpected habit for a man who says he fears things being taken away.
+
+His competitive streak overrides caution. He told Faith, as a comic story, about a half marathon he tried to run "way too fast." About 16 kilometers in he was "cooked," yet "I continued running for another three kilometres, even though my body was basically shut down." He woke in the medical tent unable to find words.
+
+He is restless. "I find it difficult to sit still," he wrote in a 2023 [Guardian questionnaire](https://www.theguardian.com/culture/2023/nov/18/paapa-essiedu-interview), naming the trait he most deplores in himself.
+
+And the fear in this portrait is not what colleagues meet first. Jessie Buckley, his co-star in the 2022 film _Men_, called him "funny and naughty," but "with an ocean underneath."
+
+## Ten years as Snape
+
+Of the ten-year Snape role, he told The Sunday Times: "I'll be 45 by the time I finish and I know my life is going to change in a big way, but I have to just surrender to that." In March 2026, [TechRadar](https://www.techradar.com/streaming/hbo-max/hbo-max-dropped-the-harry-potter-tv-show-trailer-after-its-uk-launch-and-the-shows-magical-release-date-will-delight-potterheads) reported that HBO had scheduled the first season to premiere on December 25, 2026.
+
+For now, the best guide is something he told The Times in 2023, about living with rejection "as a constant companion."
+
+> "The luck won't always go your way, so when it does you've got to celebrate it."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 6 vs. Type 1, plus Types 3, 4, 9 and 7, for Paapa Essiedu</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 1?
+
+The case for [Type 1](/enneagram-corner/enneagram-type-1) is strong, and his friend Paloma Faith made it to his face. On her podcast [_Mad, Sad and Bad_](https://www.youtube.com/watch?v=adqzaOktoQU) in March 2025, she asked whether he was concerned with being a good person, then told him: "I think you're very preoccupied about being good and doing the right thing all the time."
 
 "Yeah, totally," he said.
 
@@ -284,48 +298,49 @@ The record backs her up. Rehearsal, he told The Big Issue in 2023, is "the pain 
 
 His anger has a One's shape too. He told Faith that "all the fights that I've been in as an adult have been trying to break up fights," and that "it probably is Christian guilt." Then: "I don't know if the anger is suppressed. I don't know if it's repressed." He tries, he said, to turn anger into action. Of Boris Johnson's lockdown parties, he said in 2022: "Johnson can get away with breaking the rules he made." Held-down anger, and anger at people who break their own rules, are One territory.
 
+Several of his biggest decisions fit a One at least as well. Acting came with his mother's condition, a doctor's professionalism, and he called it just what he needed to hear. That condition is a standard, and a One would hear it the same way. He signed the 2025 open letter without seeking advice and answered the calls to sack him with merit and principle. A Six reading can absorb that, since his dread is about whether he is good enough, but a One reading fits more simply: principle, acted on without asking anyone.
+
+Other choices cut the same way. Not reporting the threats reads as proportion, which a One fits at least as well. His refusals of big work suit a Six wary of being boxed in, and they suit a One holding to a standard just as well. Dependability alone, which Coel counts on, would fit a One, Two or Nine.
+
 What keeps Six narrowly ahead is what he says the goodness is for. Right after "Yeah, totally," he turned to people-pleasing, and said what he thinks it really is.
 
 > "it's really like an attempt to exert control, right? It's trying to control like what other people think of you, trying to control like how you are perceived in the world, trying to create safeness for yourself, safety for yourself"
 
 <div class="iframe-container">
-<iframe width="560" height="315" loading="lazy" src="https://www.youtube.com/embed/adqzaOktoQU?start=1383&amp;end=1481" title="Paapa Essiedu on Mad, Sad and Bad with Paloma Faith: being good and people-pleasing (23:03)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
+<iframe width="560" height="315" loading="lazy" src="https://www.youtube.com/embed/adqzaOktoQU?start=1383&amp;end=1488" title="Paapa Essiedu on Mad, Sad and Bad with Paloma Faith: being good and people-pleasing (23:03)" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
 </div>
 
-A One's goodness answers to an inner standard: is this right? His answer points outward, to how he is perceived, and to safety.
-
-Outward is also where a Three looks, and two of his three glosses are about image. But a Three manages the image, and he keeps handing interviewers the flaws. He told a stranger he'd been in "just a few little things." When Coel asked him who should play Kwame in her own show, Hattenstone reports, "He never put himself forward." "My aim isn't to be that famous," he told [The Times](https://www.thetimes.com/culture/theatre-dance/article/paapa-essiedu-on-growing-up-in-london-interviews-and-his-new-play-pass-over-m08bw3089) in 2020. The fear he names is of being uninvited, not outshone. In the Faith answer, perception is the means and safety the stated end.
+A One's goodness answers to an inner standard: is this right? His answer points outward, to how he is perceived, and to safety. He went on to ask whether you can live that way and stay authentic, and decided you probably can't. Safety is what he says the habit is for, not a habit he defends.
 
 His fear in rehearsal "that you might be bad" is a One's line, and it stays on the One side of the ledger.
 
-None of this is decisive. The Faith answer is one podcast exchange, spoken in therapy vocabulary and in the second person. People-pleasing is also a [Type 2](/enneagram-corner/enneagram-type-2) theme, though Twos find it hard to ask for help and he asks openly. A One can fear exposure too. The scene that would settle it is not on record: a director's account of how he behaves when a production is in trouble. Does he gather allies and over-prepare, or quietly hold the line on standards? The King Lear night is the nearest thing, and it cuts both ways.
+None of this is decisive. The Faith answer is one podcast exchange, spoken in therapy vocabulary and in the second person. People-pleasing is also a [Type 2](/enneagram-corner/enneagram-type-2) theme, though Twos find it hard to ask for help and he asks openly. A One can fear exposure too. This is a read of his public record from 2014 to 2026, at medium confidence.
 
-## Grief, peace and the other readings
+Press-tour answers won't settle this read; every actor thanks the team and admits nerves. The scene that would settle it is not on record: a director's account of how he behaves when a production is in trouble. Does he gather allies and over-prepare, or quietly hold the line on standards? The King Lear night is the nearest thing, and it cuts both ways. His over-preparation for it could belong to any keen young actor, or to a One holding himself to a standard.
 
-The [Type 4](/enneagram-corner/enneagram-type-4) case starts with grief, which by 2025 he called a companion. Sadness, he told Faith, "creates the edges, the corners, the imperfections, the roughnesses of our character, of our personalities that allow us to be real, authentic, unique individuals."
+His own answer, asked directly, about where his self-criticism comes from would help too. Leaning on people in a troubled production, or tracing the criticism to exposure and loss, points to Six. Holding the line alone, or tracing it to a standard he sets himself, moves the read toward One. The dread fading without the therapy and the people he keeps around him would count against Six too.
 
-That is Four language, and it counts. What keeps Four second is how he handles grief. "I really, passionately do not believe in acting as therapy," he told the actor Lennie James for [The Guardian](https://www.theguardian.com/lifeandstyle/2020/dec/19/lennie-james-paapa-essiedu-walking-dead-i-may-destroy-you-tv) in 2020, though a loss that big shapes you unconsciously, he added, and he wants to "allow that to flow through the work that you do." By 2023, Maxwell reported, he would rather use his imagination than draw on grief. A Four tends to make the feeling the identity. He keeps it at arm's length from the job.
+### Why not Type 3?
+
+So much of his fear is about how he is seen that [Type 3](/enneagram-corner/enneagram-type-3) needs testing. Outward is also where a Three looks, and two of his three glosses are about image. But a Three manages the image, and he keeps handing interviewers the flaws.
+
+He told a stranger he'd been in "just a few little things." When Coel asked him who should play Kwame in her own show, Hattenstone reports, "He never put himself forward." "My aim isn't to be that famous," he told [The Times](https://www.thetimes.com/culture/theatre-dance/article/paapa-essiedu-on-growing-up-in-london-interviews-and-his-new-play-pass-over-m08bw3089) in 2020. The fear he names is of being uninvited, not outshone. In the Faith answer, perception is the means and safety the stated end.
+
+### Why not Type 4?
+
+The [Type 4](/enneagram-corner/enneagram-type-4) case starts with grief. Sadness, he told Faith in 2025, "creates the edges, the corners, the imperfections, the roughnesses of our character, of our personalities that allow us to be real, authentic, unique individuals."
+
+That is Four language, and it counts. What keeps Four second is how he handles grief in the work. "I really, passionately do not believe in acting as therapy," he told the actor Lennie James for [The Guardian](https://www.theguardian.com/lifeandstyle/2020/dec/19/lennie-james-paapa-essiedu-walking-dead-i-may-destroy-you-tv) in 2020, though a loss that big shapes you unconsciously, he added, and he wants to "allow that to flow through the work that you do."
+
+Maxwell's 2023 profile in The Times shows both halves. Through therapy, Maxwell wrote, "he has found that the mission is not to get beyond grief, but to harness it." In the same profile, Maxwell reported that he would rather use his imagination than draw on grief. He keeps the grief close and no longer mines it on purpose for a role. A Four tends to make the feeling the identity.
+
+### Why not Type 9?
 
 [Type 9](/enneagram-corner/enneagram-type-9) fits the man who breaks up fights, and Coel calls him "a peaceful, lovely, strong, sensitive man." The grief shutdown fits a Nine too, but it was limited to grief. A Nine tends to tune out threat, and he narrates anticipated threat in vivid detail.
 
-## What the type doesn't explain
+### Why not Type 7?
 
-Some of the record sits awkwardly with a Six reading.
+His restlessness, "difficult to sit still" by his own account and "Tiggerish" in Maxwell's memory of 2016, is closer to [Type 7](/enneagram-corner/enneagram-type-7) than to a cautious Six. So is the half marathon he kept running after his body had shut down. But a Seven reframes pain and moves on to the next good thing, and he narrates his dread at length. The restlessness stays unexplained by the Six read.
 
-He turns down big work. In 2024 he told Mr Porter he had been "getting offered a lot of slave roles, a lot of period dramas as a butler or servant, which I think speaks to how I was perceived in the industry," though he wouldn't entirely rule such a role out if it had a point. He told The Big Issue he has tried "to be savvy about the propensity of the industry to try and clip my wings. But that involves saying no to a lot of things," including projects that became "very, very, very big successes." Wariness of being boxed in suits a Six, and holding to a standard suits a One. Neither predicts a man who fears loss turning down jobs that became hits.
-
-His competitive streak overrides caution. He told Faith, as a comic story, about a half marathon he tried to run "way too fast." About 16 kilometers in he was "cooked," yet "I continued running for another three kilometres, even though my body was basically shut down." He woke in the medical tent unable to find words.
-
-He is restless. "I find it difficult to sit still," he wrote in the 2023 questionnaire, naming the trait he most deplores in himself. That is closer to [Type 7](/enneagram-corner/enneagram-type-7) than to a cautious Six.
-
-And the fear in this portrait is not what colleagues meet first. Jessie Buckley, his co-star in the 2022 film _Men_, called him "funny and naughty," but "with an ocean underneath."
-
-## What the next decade can test
-
-Of the ten-year Snape role, he told The Sunday Times: "I'll be 45 by the time I finish and I know my life is going to change in a big way, but I have to just surrender to that." In March 2026, [TechRadar](https://www.techradar.com/streaming/hbo-max/hbo-max-dropped-the-harry-potter-tv-show-trailer-after-its-uk-launch-and-the-shows-magical-release-date-will-delight-potterheads) reported that HBO had scheduled the first season to premiere on December 25, 2026.
-
-Press-tour answers won't settle this read; every actor thanks the team and admits nerves. Two things could: the director's account named above, and his own answer, asked directly, about where his self-criticism comes from. Leaning on people in a troubled production, or tracing the criticism to exposure and loss, points to Six. Holding the line alone, or tracing it to a standard he sets himself, moves the read toward One.
-
-For now, the best guide is something he told The Times in 2023, about living with rejection "as a constant companion."
-
-> "The luck won't always go your way, so when it does you've got to celebrate it."
+</div>
+</details>

@@ -195,6 +195,8 @@ Medium confidence is the honest ceiling. Nearly everything below is her own acco
 
 One limit matters more than the rest. Totah is a transgender woman, and being trans is not evidence of any personality type. She came out publicly in 2018, at 17, and much of what she has said since about hiding, fear and freedom describes what was done to a closeted child. None of that is counted here. What counts is what she chose when a choice cost something, and how she tells her own bad news.
 
+If you know the Enneagram and are wondering about Type 3, we take that case seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## "Literally making a shocking scene"
 
 Before there was a career there was a kitchen. "Whether it was in my kitchen pretending to fake fall or spit take or force my brother to stand at the top of the stairs and hold a flashlight pointed at me, I've never not acted," she told Wonderland in 2023. ([Wonderland, March 31, 2023](https://www.wonderlandmagazine.com/2023/03/31/josie-totah/))
@@ -287,26 +289,6 @@ The cost side came out in the podcast's last episode, on April 27, 2023, when sh
 
 In October 2026 she told Interview that a short film she wrote and directed is "the most personal thing that I've ever done, which is really nice and cool because I don't usually open up in that way." ([Interview, October 26, 2026](https://www.interviewmagazine.com/culture/josie-totah-carrie-mike-flanagan-face-card)) Threes, Sevens and Eights all claim a fear of vulnerability, so it settles nothing about type. It does suggest what the jokes may be standing in front of.
 
-## Why not Type 3?
-
-The case for [Type 3](/enneagram-corner/enneagram-type-3), the Achiever, is strong enough that this typing is contested. A Three's worth runs through being seen to succeed, and the feeling underneath is shame at being seen as less.
-
-In 2016, she told Wonderland, "my dad nearly forced me to attend the Sundance Film Festival for a film where I was literally in two scenes," and that weekend led, with the film's producer Naomi Scott, to an NBC sale. That October, at 15, she was attached as star and producer to an NBC comedy ([Deadline, October 31, 2016](https://deadline.com/2016/10/jj-totah-star-nbc-comedy-adam-naomi-scott-1201844962/)). At 18 she made a producer credit the price of a lead.
-
-In the same written answers, in 2023, on being a trans woman in the industry, she sounds like a hustler: "I'm constantly texting and emailing people I look up to asking for coffee, lunch, or ways we can work together." "These are my cards and I'm still going to win," she wrote. She attached the win to other people in the next sentence ("Not for myself"), but the sentence stands.
-
-From the age of ten, she says, her parents coached her for the ethnicity question in casting rooms ("never tell them you're Palestinian"), and until 16 or 17 her answer was "I'm Italian." A child actor from an Arab-American family had practical reasons to follow that script. The reason she gives is her own: "I think because I was afraid of my own identity being controversial." ([Dare We Say, March 23, 2023](https://crooked.com/podcast/kids-from-immigrant-families/))
-
-Embarrassment is one of her most frequent words. "I think actors are the most embarrassing thing on planet Earth," she said in 2022. Called a frequent poster in 2026, she told Interview, "I'm embarrassed and ashamed." Of high school she said, "People were mean to me when I was a teenager, and I was definitely mean back," and that being on television "gave me a cachet that allowed me to survive." Shame about how one is seen is a Three's home ground, and a comic's self-mockery can manage an image as well as polish does.
-
-A choice would settle it: a moment when advancement and enjoyment pulled apart and she gave one up. None is on record. At Chapman she kept both. So the difference has to be read from what she says she weighs, which is weaker evidence than what she does.
-
-Her stated test for a job, in January 2024: "I examine the three main factors: the material, the people, and the fun." ([Content Mode, January 7, 2024](https://contentmode.com/josie-totah/)) By June 2025 the answer had career logic in it. "I weigh the director and material, but also where it might take me and who I might get to work with," she told Numéro Netherlands, adding, "I'm also such a believer in work begets work." ([Numéro Netherlands, June 25, 2025](https://www.numeronetherlands.com/in-conversation-with/in-conversation-with-josie-totah))
-
-The later answer moves toward Three. What still leans Seven is small and specific. Fun is a test in 2024, and "the experience" is one of two factors in 2025. Her advice to her college self that year was to steer by "what you like and what you don't like," which is appetite, not a goal. And off the clock she spends on experience, not things. "I will pay a lot of money for a nice dinner," she said in 2026. "But the idea of owning another thing gives me insane anxiety."
-
-In that 2024 answer she also said she had little choice ("I am lucky anytime a great audition or Zoom comes through my email"), so stated criteria may flatter necessity. The read would weaken if a director or showrunner described her tracking billing, reviews or status, or if her choices after Carrie visibly favored prestige over enjoyment.
-
 ## "For me, love is safety"
 
 Type 6 is the other head type in play. A Six's motive is security: people, rules and plans solid enough to lean on.
@@ -328,3 +310,31 @@ Two weeks later, at the end of another episode, the hosts held a mock trial, wit
 > "And I said myself. And then it was very awkward."
 
 "And so music always has to be playing," she said. The transcript records a gavel. Then she announced she was taking the bailiff out to dinner.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 7 vs. Type 3 for Josie Totah</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 3?
+
+The case for [Type 3](/enneagram-corner/enneagram-type-3), the Achiever, is strong enough that this typing is contested. A Three's worth runs through being seen to succeed, and the feeling underneath is shame at being seen as less.
+
+In 2016, she told Wonderland, "my dad nearly forced me to attend the Sundance Film Festival for a film where I was literally in two scenes," and that weekend led, with the film's producer Naomi Scott, to an NBC sale. That October, at 15, she was attached as star and producer to an NBC comedy ([Deadline, October 31, 2016](https://deadline.com/2016/10/jj-totah-star-nbc-comedy-adam-naomi-scott-1201844962/)). At 18 she made a producer credit the price of a lead.
+
+In the same written answers, in 2023, on being a trans woman in the industry, she sounds like a hustler: "I'm constantly texting and emailing people I look up to asking for coffee, lunch, or ways we can work together." "These are my cards and I'm still going to win," she wrote. She attached the win to other people in the next sentence ("Not for myself"), but the sentence stands.
+
+From the age of ten, she says, her parents coached her for the ethnicity question in casting rooms ("never tell them you're Palestinian"), and until 16 or 17 her answer was "I'm Italian." A child actor from an Arab-American family had practical reasons to follow that script. The reason she gives is her own: "I think because I was afraid of my own identity being controversial." ([Dare We Say, March 23, 2023](https://crooked.com/podcast/kids-from-immigrant-families/))
+
+Embarrassment is one of her most frequent words. "I think actors are the most embarrassing thing on planet Earth," she said in 2022. Called a frequent poster in 2026, she told Interview, "I'm embarrassed and ashamed." Of high school she said, "People were mean to me when I was a teenager, and I was definitely mean back," and that being on television "gave me a cachet that allowed me to survive." Shame about how one is seen is a Three's home ground, and a comic's self-mockery can manage an image as well as polish does.
+
+A choice would settle it: a moment when advancement and enjoyment pulled apart and she gave one up. None is on record. At Chapman she kept both. So the difference has to be read from what she says she weighs, which is weaker evidence than what she does.
+
+Her stated test for a job, in January 2024: "I examine the three main factors: the material, the people, and the fun." ([Content Mode, January 7, 2024](https://contentmode.com/josie-totah/)) By June 2025 the answer had career logic in it. "I weigh the director and material, but also where it might take me and who I might get to work with," she told Numéro Netherlands, adding, "I'm also such a believer in work begets work." ([Numéro Netherlands, June 25, 2025](https://www.numeronetherlands.com/in-conversation-with/in-conversation-with-josie-totah))
+
+The later answer moves toward Three. What still leans Seven is small and specific. Fun is a test in 2024, and "the experience" is one of two factors in 2025. Her advice to her college self that year was to steer by "what you like and what you don't like," which is appetite, not a goal. And off the clock she spends on experience, not things. "I will pay a lot of money for a nice dinner," she said in 2026. "But the idea of owning another thing gives me insane anxiety."
+
+In that 2024 answer she also said she had little choice ("I am lucky anytime a great audition or Zoom comes through my email"), so stated criteria may flatter necessity. The read would weaken if a director or showrunner described her tracking billing, reviews or status, or if her choices after Carrie visibly favored prestige over enjoyment.
+
+</div>
+</details>

@@ -200,6 +200,8 @@ The [Nine's](/enneagram-corner/enneagram-type-9) pattern runs in plain steps:
 
 For Flynn, step three looks different from the textbook. What breaks through is mostly panic, not rage. That is the part of his record the Nine explains least neatly, and it is where the Six case is strongest.
 
+If you know the Enneagram and are wondering about Type 6 or Type 4, we take those cases seriously in the Enneagram Rabbit Hole at the end of this page.
+
 ## "I didn't have the strength to protest"
 
 The agent letter isn't a one-off.
@@ -310,7 +312,28 @@ The shape is the same each time. He grants that the hard subject matters and lan
 
 The type explains that shape. It doesn't excuse it. The critics' argument is that calling a conversation important is not the same as taking part in it. Contract caution may also shape what any cast member says, so this answer is weaker evidence than his unforced statements.
 
-## Why not Type 6?
+## What doesn't fit
+
+Step four covers some of his refusals: _The Score_, the star-making roles, the limits he sets for his family. It covers others less well. "You tell the people around you who you are by how you say no" makes refusal a source of identity, which is more open will than many Nines show. So is the "sense of ownership" that made _Ripley_ hard, which cuts against step one.
+
+His refusals also have their own reasons. He had been cast as Roger Taylor in the Queen band film, he told The Times, but "the script kept changing to something more homogenised and less interesting until eventually I pulled out." Asked to play Bowie, he said, "No. Absolutely not." In February 2018 an installation of Bowie's childhood home at the _David Bowie Is_ exhibition in Brooklyn reminded him of his own in Hampshire, and he changed his mind. "So I thought, might as well be me."
+
+Other things the type doesn't settle. He told The Guardian in 2020 that he "definitely" has attention deficit disorder, without a formal diagnosis. That may explain his many-projects life as well as any type does. His moral seriousness might point to a One wing: a [Wonderland](https://www.wonderlandmagazine.com/2020/10/30/johnny-flynn-stardust-david-bowie-man-about-town/) interviewer in 2020 noted him worrying whether he had answered questions about diversity in _Emma_ responsibly. The record can't decide that.
+
+And the people who have worked with him see more edge than the soft-spoken surface suggests. Martin McDonagh told The Guardian that Flynn's _Hangmen_ audition "blew us all away," citing "Danger, sex, kindness. A beautiful attention to detail." De Wilde said in the same production notes that he reminded her of Steve McQueen, of whom she said, "you couldn't tell if he was going to cry or punch someone."
+
+Most of the evidence on this page is still his own account, given on press tours. Close testimony about how he handles a real disagreement in private is missing.
+
+In May 2023, at 40, he described a change. "It's fun just to feel a little bit less anxious about things as I get older — I feel more relaxed and more able to commit to the things I believe in without hesitating or feeling self-conscious," he told the Evening Standard. The 2025 and 2026 interviews still describe panic, so this reads as a direction more than a finished change.
+
+That may be the healthy Nine's direction: still going with the flow, but more often choosing where it goes.
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 9 vs. Type 6 and Type 4 for Johnny Flynn</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 6?
 
 The [Six](/enneagram-corner/enneagram-type-6) case is the strongest rival, and it is built from Flynn's own words. It isn't the bold Six who tests authority. It is the doubting Six who backs off before rejection and waits for someone trusted to push.
 
@@ -334,24 +357,11 @@ _The Idiot(s)_ points the same way. He did say "We will do whatever you say and 
 
 Fear is all over this record. In the episodes he tells in full, it ends in letting go rather than in finding safety.
 
-## Why not Type 4?
+### Why not Type 4?
 
 There is a [Four](/enneagram-corner/enneagram-type-4) reading too. He prizes authenticity: "We all have masks, but I want to strip everything away and get to the truth, even if that is a mask itself." He calls a run of his darker parts "my broken-neck roles."
 
 But a Four puts the singular self at the centre of the art. Flynn keeps saying the opposite, from "My singular story doesn't actually relate to anyone else" in 2010 to "it's about the sound together" in 2026. A Four wants to be seen. Flynn keeps getting out of the frame.
 
-## What doesn't fit
-
-Step four covers some of his refusals: _The Score_, the star-making roles, the limits he sets for his family. It covers others less well. "You tell the people around you who you are by how you say no" makes refusal a source of identity, which is more open will than many Nines show. So is the "sense of ownership" that made _Ripley_ hard, which cuts against step one.
-
-His refusals also have their own reasons. He had been cast as Roger Taylor in the Queen band film, he told The Times, but "the script kept changing to something more homogenised and less interesting until eventually I pulled out." Asked to play Bowie, he said, "No. Absolutely not." In February 2018 an installation of Bowie's childhood home at the _David Bowie Is_ exhibition in Brooklyn reminded him of his own in Hampshire, and he changed his mind. "So I thought, might as well be me."
-
-Other things the type doesn't settle. He told The Guardian in 2020 that he "definitely" has attention deficit disorder, without a formal diagnosis. That may explain his many-projects life as well as any type does. His moral seriousness might point to a One wing: a [Wonderland](https://www.wonderlandmagazine.com/2020/10/30/johnny-flynn-stardust-david-bowie-man-about-town/) interviewer in 2020 noted him worrying whether he had answered questions about diversity in _Emma_ responsibly. The record can't decide that.
-
-And the people who have worked with him see more edge than the soft-spoken surface suggests. Martin McDonagh told The Guardian that Flynn's _Hangmen_ audition "blew us all away," citing "Danger, sex, kindness. A beautiful attention to detail." De Wilde said in the same production notes that he reminded her of Steve McQueen, of whom she said, "you couldn't tell if he was going to cry or punch someone."
-
-Most of the evidence on this page is still his own account, given on press tours. Close testimony about how he handles a real disagreement in private is missing.
-
-In May 2023, at 40, he described a change. "It's fun just to feel a little bit less anxious about things as I get older — I feel more relaxed and more able to commit to the things I believe in without hesitating or feeling self-conscious," he told the Evening Standard. The 2025 and 2026 interviews still describe panic, so this reads as a direction more than a finished change.
-
-That may be the healthy Nine's direction: still going with the flow, but more often choosing where it goes.
+</div>
+</details>

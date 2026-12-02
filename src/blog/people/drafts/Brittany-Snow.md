@@ -153,7 +153,7 @@ Snow gave him more than he asked for. "It's my biggest thing that I deal with in
 
 Most people hear "hypervigilant" and think of someone watching for danger. That isn't the reason Snow gave. She described a child watching the room for what would make everyone happy, because that was when the love came.
 
-Safety and control come into her story too, and the Type 6 section below takes them up. But when she explains where the watching started, she names love.
+Safety and control come into her story too, and the Enneagram Rabbit Hole at the end of this page weighs them as a case for Type 6. But when she explains where the watching started, she names love.
 
 That difference is the case this analysis makes about her.
 
@@ -294,7 +294,20 @@ She called that conversation "such a true marking of my recovery."
 
 The drive is old. She told Danes that as a child she "was always trying to get to the next level of something that was destined for me." What changed by 2025 was what a bigger part was allowed to mean. She told Bustle that November: "That doesn't mean that I'm pompous or self-serving or anyone's going to think of me any differently. It's OK to take up more space."
 
-## Why not Type 6?
+## Just exist
+
+After her marriage ended, Snow texted one of the Bellas from _Pitch Perfect_ and asked how to handle that much pain. The answer, as Snow told Alex Cooper: "you just sit there. You just sit there and you just take it and you just exist. Just exist."
+
+"I just remember sitting there being like, okay, I'm just going to exist," Snow said.
+
+For someone who once said she was running from "the just normalcy of just being," that is the hardest instruction there is. She followed it. Asked in the same conversation what the divorce had taught her, she said: "I'm so proud of myself, and I'm never proud of myself."
+
+<details class="enneagram-rabbit-hole">
+<summary class="accordion">Enneagram Rabbit Hole: Type 3 vs. Type 6 and Type 2 for Brittany Snow</summary>
+<div class="panel">
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
+
+### Why not Type 6?
 
 The [Six](/enneagram-corner/enneagram-type-6) case is the strongest rival, and Snow supplies most of it herself. Sixes want security: someone or something to trust, and a plan for what could go wrong. Their core fear is being left without support.
 
@@ -314,7 +327,7 @@ The same link runs through her accounts across the years. In 2018 she said _Milk
 
 A Six's crisis turns on losing support or certainty. Snow's turns, again and again, on worth that disappears when the achieving stops.
 
-## Why not Type 2?
+### Why not Type 2?
 
 Snow is warm. She calls herself "a little bit of the camp counselor" of her friend group and says, "I need the most connection." She told Bustle, "I get a nervous feeling when I don't text someone back," because "I don't want anyone to feel like I ignored them." She co-founded Love Is Louder, a Jed Foundation project, so people "didn't feel alone" ([ET, 2016](https://www.etonline.com/features/194419_exclusive_brittany_snow_directs_music_video_gemio_bands_talks_hairspray_american_dreams)). Her childhood strategy included "managing everyone's emotions," which sounds like a [Two](/enneagram-corner/enneagram-type-2). So does the way she directed _Parachute_, checking every day that no one would be hurt.
 
@@ -322,10 +335,5 @@ But a Two earns love by giving. The love Snow says she earned came for something
 
 When a friend needed her, she didn't always reach for comfort. [Anna Kendrick](/personality-analysis/anna-kendrick) said she called Snow before directing her first film, "expecting a really sugary-sweet pep talk 'cause that's kinda who she is." Instead Snow said, "Anna, you're gonna get on set and you're gonna know what to do" ([PEOPLE via Yahoo, October 2024](https://au.lifestyle.yahoo.com/anna-kendrick-got-no-nonsense-181158385.html)). That is warmth, but it's reassurance about competence.
 
-## Just exist
-
-After her marriage ended, Snow texted one of the Bellas from _Pitch Perfect_ and asked how to handle that much pain. The answer, as Snow told Alex Cooper: "you just sit there. You just sit there and you just take it and you just exist. Just exist."
-
-"I just remember sitting there being like, okay, I'm just going to exist," Snow said.
-
-For someone who once said she was running from "the just normalcy of just being," that is the hardest instruction there is. She followed it. Asked in the same conversation what the divorce had taught her, she said: "I'm so proud of myself, and I'm never proud of myself."
+</div>
+</details>
