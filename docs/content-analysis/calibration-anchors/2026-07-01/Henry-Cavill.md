@@ -28,7 +28,7 @@ wikipedia: 'https://en.wikipedia.org/wiki/Henry_Cavill'
 twitter: 'henrycavill'
 instagram: 'henrycavill'
 tiktok:
-path: docs/content-analysis/calibration-anchors/2026-07-01/Henry-Cavill.md
+path: src/blog/people/drafts/Henry-Cavill.md
 ---
 
 <p class="firstLetter">Ever wondered what makes Henry Cavill tick?</p>

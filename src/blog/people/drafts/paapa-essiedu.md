@@ -137,6 +137,21 @@ path: src/blog/people/drafts/paapa-essiedu.md
 editorial_workflow:
   version: 3
   run_dir: docs/content-analysis/pipeline-logs/2026-12-02_00-57-01-873_paapa-essiedu
+content_quality:
+  evidence: 8.5
+  enneagram: 7.5
+  originality: 8.5
+  writing: 8
+  durability: 8
+  hook: 8.5
+  discoverability: 8
+  overall: 8.1
+  letter: B
+  rubric_version: 3
+  graded_at: '2026-12-02'
+  caps_applied: []
+  needs_review: false
+  content_sha256: 3c7554597140887602b9f3a401e913ba2f17e701cd1f1c643b4317241cef780a
 ---
 
 In June 2022, the Guardian's Simon Hattenstone sat down with Paapa Essiedu in a café and opened with a compliment: you're a very good actor.

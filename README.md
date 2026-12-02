@@ -29,18 +29,25 @@ See [CLAUDE.md](./CLAUDE.md) for a thorough map of routes, admin sections, API e
 
 ## Prerequisites
 
-- Node `>=22`
-- pnpm `>=8`
-- Supabase project + service role key
-- A populated `.env.local` — see the Environment Variables section of [CLAUDE.md](./CLAUDE.md#environment-variables)
+- Use the Node release in `.nvmrc` (`nvm use`) or a supported Node 24 release from `package.json`.
+- Use the pnpm version pinned in `package.json` (`corepack enable` if using Corepack).
+- Configure the Supabase connection in `.env` using `.env.example`. Database type generation also reads `.env.local`.
 
 ## Quick start
 
 ```bash
 pnpm install
-pnpm gen:all     # Optional: regenerate types, sitemap, search index, etc.
+pnpm gen:all     # Optional content and database refresh (see below)
 pnpm dev         # http://localhost:5173
 ```
+
+### What `bun run gen:all` does
+
+After `pnpm install`, either `bun run gen:all` or `pnpm run gen:all` starts the same Node runner. The default run formats and path-labels files changed on the current branch, including staged, unstaged and untracked files. It refreshes database types, portrait metadata, image variants, personality data, corpus stats, the sitemap, `llms.txt` and the cross-link reports. Each generator prints its duration.
+
+With a Supabase service key configured, the last step syncs the blog search index, including unpublishing removed articles. To preview just that sync, use `pnpm index:blogs:dry`. The personality generator can call the classifier for newly published profiles when an OpenRouter key is available.
+
+Use `pnpm run gen:all --generators-only` to skip formatting and labeling, or `pnpm run gen:all:full` for a full format and label pass.
 
 ## Common commands
 
@@ -75,7 +82,7 @@ Corpus-wide numbers (type distribution, over-/under-representation by domain, pi
 ## Testing
 
 - **Unit**: Vitest. Specs live next to the code they test (`src/lib/server/*.spec.ts`, `src/routes/**/*.spec.ts`). Run `pnpm test` (single run) or `pnpm test:unit` (watch).
-- **Smoke**: Playwright specs in `e2e/`. Run `pnpm test:smoke`.
+- Install Chromium with `pnpm exec playwright install chromium` after installing or upgrading Playwright. Run `pnpm test:smoke` for the browser tests in `e2e/`.
 
 See [test cleanup and priorities](docs/development/testing-priorities.md) for coverage gaps and guidance on writing useful tests.
 

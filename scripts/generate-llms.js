@@ -7,7 +7,7 @@
 //
 // Run: pnpm gen:llms (also runs as part of build:vercel)
 
-import fs from 'fs/promises';
+import { writeGeneratedFile } from './lib/writeGeneratedFile.js';
 import path from 'path';
 import { fileURLToPath } from 'url';
 
@@ -77,8 +77,8 @@ Core belief: the internet collapses nine perspectives into one winning take. 9ta
 
 async function main() {
 	console.log('Generating curated llms.txt...');
-	await fs.writeFile(path.join(STATIC_DIR, 'llms.txt'), buildLlmsTxt(), 'utf-8');
-	console.log('Wrote static/llms.txt.');
+	const changed = await writeGeneratedFile(path.join(STATIC_DIR, 'llms.txt'), buildLlmsTxt());
+	console.log(changed ? 'Wrote static/llms.txt.' : 'static/llms.txt is current.');
 }
 
 main().catch((error) => {

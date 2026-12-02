@@ -81,7 +81,7 @@ faqs:
   - question: 'What did Mira Murati say about Sam Altman under oath?'
     answer: 'In sworn testimony in May 2026, asked whether Altman had been candid with her, Murati paused and answered "Not always" — a reversal from the 2024 stage where she had waved off his aggression as "not an issue for me." She testified that he undermined her as CTO, pitted OpenAI''s leaders against each other, and built "a very difficult and chaotic environment." For a Nine, it is the buried anger of a decade finally getting a name and a courtroom.'
     anchor: 'the-thing-she-was-built-to-prevent'
-path: docs/content-analysis/calibration-anchors/2026-07-01/Mira-Murati.md
+path: src/blog/people/drafts/Mira-Murati.md
 ---
 
 > "OpenAI was at catastrophic risk of falling apart. I was concerned about the company completely blowing up." — Mira Murati, sworn testimony, May 2026

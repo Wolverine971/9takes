@@ -8,6 +8,7 @@ import { createClient } from '@supabase/supabase-js';
 import dotenv from 'dotenv';
 import { buildPersonalityImagePath, normalizePersonalitySlug } from './lib/personalitySeo.js';
 import { labelPeople, readClassifications } from './lib/peopleClassifier.mjs';
+import { writeGeneratedFile } from './lib/writeGeneratedFile.js';
 
 // Load environment variables
 dotenv.config();
@@ -251,7 +252,7 @@ async function generateFamousTypes() {
 			'molecules',
 			'famousTypes.ts'
 		);
-		await fs.writeFile(outputPath, content, 'utf-8');
+		await writeGeneratedFile(outputPath, content);
 
 		console.log('✅ famousTypes.ts generated successfully');
 
@@ -295,7 +296,7 @@ async function writeSimilaritySnapshot(people) {
 		);
 		const content = `[\n${rows.map((row) => `\t${JSON.stringify(row)}`).join(',\n')}\n]\n`;
 
-		await fs.writeFile(snapshotPath, content, 'utf-8');
+		await writeGeneratedFile(snapshotPath, content);
 		console.log(`✅ personalitySimilaritySnapshot.json generated (${rows.length} published rows)`);
 	} catch (error) {
 		console.error('❌ Error generating personalitySimilaritySnapshot.json:', error);

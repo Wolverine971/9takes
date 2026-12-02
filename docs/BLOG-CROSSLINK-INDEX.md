@@ -132,7 +132,7 @@ nearly every person, but those are not contextual links).
 ## People pages that need links
 
 A people page "needs links" with 2 or fewer contextual links in (blog posts + other people pages).
-**217 of 478** people pages need links; 72 have none.
+**216 of 478** people pages need links; 72 have none.
 Unlinked mentions on other people pages are queued in `link-opportunities.md` §4.
 
 | Person | Impressions | Position | Blog links in | People links in |
@@ -169,7 +169,7 @@ Unlinked mentions on other people pages are queued in `link-opportunities.md` §
 
 | In | Out | Impressions | Page |
 |---|---|---|---|
-| 213 | 17 | 1,870 | `/enneagram-corner/enneagram-types-in-stress` |
+| 212 | 17 | 1,870 | `/enneagram-corner/enneagram-types-in-stress` |
 | 194 | 41 | 7,552 | `/enneagram-corner/enneagram-wings-complete-guide` |
 | 168 | 16 | 13,556 | `/enneagram-corner/enneagram-instinctual-subtypes` |
 | 167 | 15 | 2,678 | `/enneagram-corner/enneagram-type-3` |
@@ -212,7 +212,7 @@ Unpublished posts in routable folders. Word count ≥2,500 with links already in
 | 3,599 | 2026-11-21 | 22 | SP Blind, SO Blind, SX Blind: Your Enneagram Instinct Blind Spot | `enneagram/sp-blind-so-blind-sx-blind-enneagram.md` |
 | 3,537 | 2026-05-19 | 7 | My First Million's Real Engine: What Happens When a Type 7 and a Type… | `pop-culture/my-first-million-shaan-sam-enneagram-dynamic.md` |
 | 3,369 | 2026-10-28 | 7 | Dario and Daniela Amodei: Why a CEO Who Plans for the Worst Trusts Hi… | `pop-culture/dario-daniela-amodei-enneagram-dynamic.md` |
-| 3,122 | 2026-04-30 | 2 | You Can't Inherit a Personality: The Succession Trap That Topples Fou… | `pop-culture/succession-personality-trap.md` |
+| 3,136 | 2026-04-30 | 2 | You Can't Inherit a Personality: The Succession Trap That Topples Fou… | `pop-culture/succession-personality-trap.md` |
 | 3,060 | 2026-11-21 | 15 | Which Enneagram Type Is the Most Jealous? Our Pick Is Type 4 | `enneagram/which-enneagram-type-is-the-most-jealous.md` |
 | 2,954 | 2026-11-21 | 15 | Which Enneagram Type Is the Most Emotional? Type 4, and the Research … | `enneagram/which-enneagram-type-is-the-most-emotional.md` |
 | 2,842 | 2026-11-21 | 16 | Which Enneagram Type Is the Most Intelligent? Type 5, With One Big Ca… | `enneagram/which-enneagram-type-is-the-most-intelligent.md` |
@@ -298,7 +298,7 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | 2,034 | 8.5 | 15 (15/0) | 6 (6/0) | The Enneagram's Place in Personality Science: An Honest Audit | `/enneagram-corner/enneagram-vs-personality-frameworks-comparison` |
 | 1,895 | 11.8 | 129 (55/74) | 14 (14/0) | Enneagram Type 5: Observer - Inside the Fortress Mind | `/enneagram-corner/enneagram-type-5` |
 | 1,892 | 8.1 | 12 (7/5) | 15 (15/0) | Enneagram and Addiction: Why Each Type Self-Medicates Differently | `/enneagram-corner/mental-health/enneagram-addiction-recovery-guide` |
-| 1,870 | 18.2 | 213 (72/141) | 17 (17/0) | Enneagram Types in Stress: Stress Points, Arrows, and the Loop Undern… | `/enneagram-corner/enneagram-types-in-stress` |
+| 1,870 | 18.2 | 212 (72/140) | 17 (17/0) | Enneagram Types in Stress: Stress Points, Arrows, and the Loop Undern… | `/enneagram-corner/enneagram-types-in-stress` |
 | 1,560 | 11.1 | 30 (15/15) | 9 (9/0) | Why Type 6 Isn't the Only Anxious Type (Every Type's Hidden Anxiety P… | `/enneagram-corner/mental-health/enneagram-anxiety-complete-guide` |
 | 1,531 | 51.9 | 153 (52/101) | 28 (17/11) | Enneagram Type 6: Loyalist - Search for Solid Ground | `/enneagram-corner/enneagram-type-6` |
 | 1,472 | 51.6 | 5 (5/0) | 19 (19/0) | The 9 Coworker Types: Each Enneagram as Boss, Peer, Report | `/enneagram-corner/enneagram-types-working-in-teams` |

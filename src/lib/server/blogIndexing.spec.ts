@@ -6,6 +6,7 @@ import { afterEach, describe, expect, it } from 'vitest';
 import {
 	cleanContent,
 	extractHeadings,
+	findMarkdownFiles,
 	getEntryOperation,
 	isPublishedFrontmatter,
 	parseMarkdownFile
@@ -20,6 +21,14 @@ afterEach(async () => {
 });
 
 describe('blog indexing helpers', () => {
+	it('rejects an incomplete scan before missing articles can be unpublished', async () => {
+		const root = await mkdtemp(path.join(os.tmpdir(), 'blog-index-scan-'));
+		tempDirectories.push(root);
+		await expect(findMarkdownFiles(path.join(root, 'missing'))).rejects.toMatchObject({
+			code: 'ENOENT'
+		});
+	});
+
 	it('preserves markdown headings while stripping noisy markup', () => {
 		const cleaned = cleanContent(`
 ## Searchable Heading

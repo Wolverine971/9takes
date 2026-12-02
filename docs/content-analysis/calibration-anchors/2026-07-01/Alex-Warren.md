@@ -82,7 +82,7 @@ faqs:
   - question: "What is Alex Warren's album You'll Be Alright, Kid about?"
     answer: "Released through Atlantic in July 2025, the album is not addressed to his fans but to a specific nine-year-old — his younger self, standing over a sink pouring out bottles and being told nothing. The reassurance Warren broadcasts to millions is the exact sentence no adult ever said to him: he performs, on repeat, the one act of care he was denied."
     anchor: 'the-album-he-wrote-to-a-kid-he-no-longer-believes'
-path: docs/content-analysis/calibration-anchors/2026-07-01/Alex-Warren.md
+path: src/blog/people/drafts/Alex-Warren.md
 ---
 
 > "When I see comments that are hateful, I think that's the truth. And everyone who's being nice is just gaslighting me." — Alex Warren, _On Purpose with Jay Shetty_, 2025

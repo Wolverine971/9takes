@@ -302,7 +302,7 @@ export async function generateQuestionCategoryIntro(
 		contextHash: context.contextHash,
 		lastError: null,
 		model: CATEGORY_INTRO_MODEL
-	} satisfies Record<string, unknown>;
+	} satisfies Json;
 
 	const { data: runRow, error: runInsertError } = await supabase
 		.from('question_category_intro_runs')
@@ -312,7 +312,7 @@ export async function generateQuestionCategoryIntro(
 			trigger: 'manual',
 			prompt_version: CATEGORY_INTRO_PROMPT_VERSION,
 			model: CATEGORY_INTRO_MODEL,
-			context: persistedContext as unknown as Json,
+			context: persistedContext,
 			created_by: adminUserId,
 			started_at: generationStartedAt
 		})
@@ -333,7 +333,7 @@ export async function generateQuestionCategoryIntro(
 			intro_prompt_version: CATEGORY_INTRO_PROMPT_VERSION,
 			intro_updated_at: generationStartedAt,
 			intro_updated_by: adminUserId,
-			intro_context: persistedContext as unknown as Json
+			intro_context: persistedContext
 		})
 		.eq('id', categoryId);
 
@@ -398,7 +398,7 @@ export async function generateQuestionCategoryIntro(
 				intro_updated_at: finishedAt,
 				intro_updated_by: adminUserId,
 				intro_reviewed_at: null,
-				intro_context: nextContext as unknown as Json
+				intro_context: nextContext
 			})
 			.eq('id', categoryId)
 			.eq('intro_status', 'processing')
@@ -423,7 +423,7 @@ export async function generateQuestionCategoryIntro(
 						intro_markdown: introMarkdown,
 						intro_description: introDescription,
 						semantic_terms: nextContext.semanticTerms
-					} as unknown as Json
+					}
 				})
 				.eq('id', runRow.id);
 		}
@@ -457,7 +457,7 @@ export async function generateQuestionCategoryIntro(
 				intro_status: 'failed',
 				intro_updated_at: failedAt,
 				intro_updated_by: adminUserId,
-				intro_context: failureContext as unknown as Json
+				intro_context: failureContext
 			})
 			.eq('id', categoryId)
 			.eq('intro_status', 'processing')
@@ -562,7 +562,7 @@ export async function saveQuestionCategoryIntro(
 		...(isRecord(currentCategory.intro_context) ? currentCategory.intro_context : {}),
 		lastError: null,
 		manuallyUpdatedAt: now
-	} as Record<string, unknown>;
+	};
 
 	const { data: updatedCategory, error: updateError } = await supabase
 		.from('question_categories')
@@ -574,7 +574,7 @@ export async function saveQuestionCategoryIntro(
 			intro_updated_at: now,
 			intro_updated_by: adminUserId,
 			intro_reviewed_at: null,
-			intro_context: nextContext as unknown as Json
+			intro_context: nextContext
 		})
 		.eq('id', categoryId)
 		.select('*')
@@ -624,7 +624,7 @@ export async function reviewQuestionCategoryIntro(
 		lastError: null,
 		reviewedAt: now,
 		reviewedBy: adminUserId
-	} as Record<string, unknown>;
+	};
 
 	const { data: updatedCategory, error: updateError } = await supabase
 		.from('question_categories')
@@ -632,7 +632,7 @@ export async function reviewQuestionCategoryIntro(
 			intro_status: 'completed',
 			intro_reviewed_at: now,
 			intro_updated_by: adminUserId,
-			intro_context: nextContext as unknown as Json
+			intro_context: nextContext
 		})
 		.eq('id', categoryId)
 		.select('*')
@@ -698,7 +698,7 @@ export async function markQuestionCategoryIntrosStale(
 			.from('question_categories')
 			.update({
 				intro_status: nextStatus,
-				intro_context: nextContext as unknown as Json
+				intro_context: nextContext
 			})
 			.eq('id', category.id);
 
@@ -948,6 +948,6 @@ function isSafeHref(href: string): boolean {
 	return /^(https?:\/\/|\/(?![\/\\])|#)/i.test(href);
 }
 
-function isRecord(value: unknown): value is Record<string, unknown> {
+function isRecord(value: Json): value is { [key: string]: Json | undefined } {
 	return Boolean(value) && typeof value === 'object' && !Array.isArray(value);
 }

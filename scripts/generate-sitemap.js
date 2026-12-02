@@ -1,5 +1,6 @@
 // scripts/generate-sitemap.js
 import { execFileSync } from 'child_process';
+import { writeGeneratedFile } from './lib/writeGeneratedFile.js';
 import { existsSync } from 'fs';
 import fs from 'fs/promises';
 import path from 'path';
@@ -1070,7 +1071,7 @@ ${entries.map(renderUrlEntry).join('\n')}
 </urlset>`;
 
 	const sitemapPath = path.join(__dirname, '..', 'static', 'sitemap.xml');
-	await fs.writeFile(sitemapPath, xml, 'utf-8');
+	await writeGeneratedFile(sitemapPath, xml);
 
 	const stats = await fs.stat(sitemapPath);
 	console.log(`Sitemap generated at static/sitemap.xml (${(stats.size / 1024).toFixed(2)} KB)`);

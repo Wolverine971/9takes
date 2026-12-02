@@ -1,20 +1,28 @@
+// scripts/generate-personality-portrait-alignment.mjs
 // Measure the baked-in violet eye marks without rewriting the portrait assets.
 // Run with gen:personality-image-map after adding or replacing a portrait.
+import { createHash } from 'node:crypto';
 import fs from 'node:fs/promises';
 import path from 'node:path';
 import { fileURLToPath } from 'node:url';
 import sharp from 'sharp';
+import { writeGeneratedFile } from './lib/writeGeneratedFile.js';
 
 const root = fileURLToPath(new URL('../', import.meta.url));
 const portraitRoot = path.join(root, 'static/types');
 const output = path.join(root, 'src/lib/generated/personalityPortraitAlignment.json');
 const files = (await fs.readdir(portraitRoot, { recursive: true }))
+	.map((file) => file.split(path.sep).join('/'))
 	.filter((file) => /^[1-9]s\/s-.*\.webp$/.test(file))
 	.sort();
-const alignment = {};
+const cacheFile = path.join(root, 'node_modules/.cache/9takes/portrait-alignment.json');
+// A new measurement algorithm or image decoder invalidates old measurements.
+const hash = createHash('sha256')
+	.update(await fs.readFile(new URL(import.meta.url)))
+	.update(JSON.stringify(sharp.versions));
 
-for (const file of files) {
-	const { data, info } = await sharp(path.join(portraitRoot, file))
+async function measure(file, bytes) {
+	const { data, info } = await sharp(bytes)
 		.ensureAlpha()
 		.raw()
 		.toBuffer({ resolveWithObject: true });
@@ -53,8 +61,37 @@ for (const file of files) {
 	}
 	const center = (top + bottom + 1) / (2 * info.height);
 	if (center < 0.3 || center > 0.6) throw new Error(`Review eye mark position: ${file}`);
-	alignment[`/types/${file}`] = Number(center.toFixed(6));
+	return Number(center.toFixed(6));
 }
 
-await fs.writeFile(output, `${JSON.stringify(alignment, null, '\t')}\n`);
-console.log(`Measured ${files.length} portrait eye marks.`);
+let cached;
+try {
+	cached = JSON.parse(await fs.readFile(cacheFile, 'utf8'));
+} catch {
+	// A fresh checkout or an interrupted cache write can rebuild from the portraits.
+}
+const alignment = {};
+const nextCache = {};
+let measured = 0;
+for (const file of files) {
+	const bytes = await fs.readFile(path.join(portraitRoot, file));
+	const digest = hash.copy().update(bytes).digest('hex');
+	let center = cached?.[digest];
+	if (!Number.isFinite(center) || center < 0.3 || center > 0.6) {
+		center = await measure(file, bytes);
+		measured++;
+	}
+	alignment[`/types/${file}`] = center;
+	nextCache[digest] = center;
+}
+
+await writeGeneratedFile(output, `${JSON.stringify(alignment, null, '\t')}\n`);
+if (measured || Object.keys(cached ?? {}).length !== Object.keys(nextCache).length) {
+	try {
+		await fs.mkdir(path.dirname(cacheFile), { recursive: true });
+		await writeGeneratedFile(cacheFile, JSON.stringify(nextCache));
+	} catch (error) {
+		console.warn(`Could not cache portrait measurements: ${error.message}`);
+	}
+}
+console.log(`Portrait eye marks: ${files.length} total, ${measured} measured.`);

@@ -45,7 +45,7 @@ Runes mode is forced for every component except mdsvex markdown and `node_module
 (`svelte.config.js`). Svelte 4 syntax (`export let`, `$:`, `<slot>`, `on:click`, `createEventDispatcher`,
 `$app/stores`) fails the build. Before editing Svelte, load the `svelte:svelte-core-bestpractices` and
 `svelte:svelte-code-writer` skills. Afterwards, run
-`npx @sveltejs/mcp svelte-autofixer <file> --svelte-version 5.57.1` on each file you touched. In shell
+`npx @sveltejs/mcp svelte-autofixer <file> --svelte-version 5.59.2` on each file you touched. In shell
 commands, single-quote rune names (`'$state,$derived'`); don't backslash-escape `$` inside single quotes.
 
 House rules:

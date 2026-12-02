@@ -2,6 +2,7 @@
 import fs from 'fs/promises';
 import path from 'path';
 import { fileURLToPath } from 'url';
+import { writeGeneratedFile } from './lib/writeGeneratedFile.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -42,9 +43,9 @@ async function collectImageSlugs() {
 async function main() {
 	const slugMap = await collectImageSlugs();
 	await fs.mkdir(path.dirname(OUTPUT_PATH), { recursive: true });
-	await fs.writeFile(OUTPUT_PATH, JSON.stringify(slugMap, null, 2) + '\n', 'utf8');
+	await writeGeneratedFile(OUTPUT_PATH, JSON.stringify(slugMap, null, 2) + '\n');
 	console.log(
-		`Wrote ${Object.keys(slugMap).length} personality image slug mappings to ${path.relative(ROOT_DIR, OUTPUT_PATH)}`
+		`${Object.keys(slugMap).length} personality image slug mappings in ${path.relative(ROOT_DIR, OUTPUT_PATH)}`
 	);
 }
 

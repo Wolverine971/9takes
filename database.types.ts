@@ -7,11 +7,6 @@ export type Json =
   | Json[]
 
 export type Database = {
-  // Allows to automatically instantiate createClient with right options
-  // instead of createClient<Database, { PostgrestVersion: 'XX' }>(URL, KEY)
-  __InternalSupabase: {
-    PostgrestVersion: "10.2.0 (e07807d)"
-  }
   public: {
     Tables: {
       addresses: {
@@ -30,6 +25,7 @@ export type Database = {
           state: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           address_line_1?: string | null
           address_line_2?: string | null
@@ -69,6 +65,7 @@ export type Database = {
           type: string | null
           value: boolean | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: number
@@ -83,9 +80,31 @@ export type Database = {
         }
         Relationships: []
       }
+      api_rate_limit_events: {
+        Row: {
+          bucket: string
+          created_at: string
+          id: string
+          subject_hash: string
+        }
+        ComputedFields: never
+        Insert: {
+          bucket: string
+          created_at?: string
+          id?: string
+          subject_hash: string
+        }
+        Update: {
+          bucket?: string
+          created_at?: string
+          id?: string
+          subject_hash?: string
+        }
+        Relationships: []
+      }
       app_error_events: {
         Row: {
-          context: Json
+          context: NonNullable<Json>
           created_at: string
           error_message: string | null
           error_name: string | null
@@ -99,8 +118,9 @@ export type Database = {
           stack: string | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
-          context?: Json
+          context?: NonNullable<Json>
           created_at?: string
           error_message?: string | null
           error_name?: string | null
@@ -115,7 +135,7 @@ export type Database = {
           user_id?: string | null
         }
         Update: {
-          context?: Json
+          context?: NonNullable<Json>
           created_at?: string
           error_message?: string | null
           error_name?: string | null
@@ -133,7 +153,7 @@ export type Database = {
       }
       auth_security_events: {
         Row: {
-          context: Json
+          context: NonNullable<Json>
           created_at: string
           flow: string
           id: string
@@ -141,8 +161,9 @@ export type Database = {
           ip_hash: string
           outcome: string
         }
+        ComputedFields: never
         Insert: {
-          context?: Json
+          context?: NonNullable<Json>
           created_at?: string
           flow: string
           id?: string
@@ -151,7 +172,7 @@ export type Database = {
           outcome: string
         }
         Update: {
-          context?: Json
+          context?: NonNullable<Json>
           created_at?: string
           flow?: string
           id?: string
@@ -172,6 +193,7 @@ export type Database = {
           id: number
           ip: string | null
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           blog_link?: string | null
@@ -201,12 +223,19 @@ export type Database = {
             referencedColumns: ["id"]
           },
           {
+            foreignKeyName: "blog_comments_author_id_fkey"
+            columns: ["author_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          },
+          {
             foreignKeyName: "blog_comments_fingerprint_fkey"
             columns: ["fingerprint"]
             isOneToOne: false
             referencedRelation: "visitors"
             referencedColumns: ["fingerprint"]
-          },
+          }
         ]
       }
       blogs_content: {
@@ -238,6 +267,7 @@ export type Database = {
           updated_at: string | null
           url: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           blog?: boolean | null
@@ -341,6 +371,7 @@ export type Database = {
           wikidata_qid: string | null
           wikipedia: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           birth_date?: string | null
@@ -440,6 +471,7 @@ export type Database = {
           new_content: string | null
           old_content: string | null
         }
+        ComputedFields: never
         Insert: {
           changed_at?: string | null
           changed_by?: string | null
@@ -463,7 +495,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "blogs_famous_people"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       campaigns: {
@@ -482,6 +514,7 @@ export type Database = {
           themes_and_topics: string | null
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           campaign_hashtags?: string | null
           campaign_promotion_accounts?: string | null
@@ -517,6 +550,7 @@ export type Database = {
       coaching_waitlist: {
         Row: {
           created_at: string | null
+          details_sent_at: string | null
           email: string
           enneagram_type: string | null
           flagged_at: string | null
@@ -526,8 +560,10 @@ export type Database = {
           session_goal: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
+          details_sent_at?: string | null
           email: string
           enneagram_type?: string | null
           flagged_at?: string | null
@@ -539,6 +575,7 @@ export type Database = {
         }
         Update: {
           created_at?: string | null
+          details_sent_at?: string | null
           email?: string
           enneagram_type?: string | null
           flagged_at?: string | null
@@ -560,6 +597,7 @@ export type Database = {
           start_date: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           campaign_description?: string | null
           campaign_name: string
@@ -592,6 +630,7 @@ export type Database = {
           utm_medium: string | null
           waitlist_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: string
@@ -628,7 +667,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "coaching_waitlist_view"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       comment_like: {
@@ -638,6 +677,7 @@ export type Database = {
           id: number
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           comment_id?: number | null
           created_at?: string | null
@@ -665,6 +705,13 @@ export type Database = {
             referencedRelation: "profiles"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "comment_like_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
         ]
       }
       comment_like_demo: {
@@ -674,6 +721,7 @@ export type Database = {
           id: number
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           comment_id?: number | null
           created_at?: string | null
@@ -701,7 +749,106 @@ export type Database = {
             referencedRelation: "profiles_demo"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "comment_like_demo_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles_demo"
+            referencedColumns: ["id"]
+          }
         ]
+      }
+      comment_reply_subscriptions: {
+        Row: {
+          comment_id: number
+          consent_at: string
+          consent_source: string
+          created_at: string
+          fingerprint: string
+          id: number
+          last_notification_at: string | null
+          management_token: string
+          normalized_email: string
+          notification_count: number
+          question_id: number
+          unsubscribed_at: string | null
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          comment_id: number
+          consent_at?: string
+          consent_source?: string
+          created_at?: string
+          fingerprint: string
+          id?: number
+          last_notification_at?: string | null
+          management_token?: string
+          normalized_email: string
+          notification_count?: number
+          question_id: number
+          unsubscribed_at?: string | null
+          updated_at?: string
+        }
+        Update: {
+          comment_id?: number
+          consent_at?: string
+          consent_source?: string
+          created_at?: string
+          fingerprint?: string
+          id?: number
+          last_notification_at?: string | null
+          management_token?: string
+          normalized_email?: string
+          notification_count?: number
+          question_id?: number
+          unsubscribed_at?: string | null
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "comment_reply_subscriptions_comment_id_fkey"
+            columns: ["comment_id"]
+            isOneToOne: false
+            referencedRelation: "comments"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "comment_reply_subscriptions_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "questions"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
+      comment_view_reset_audit: {
+        Row: {
+          actor_id: string
+          created_at: string
+          id: number
+          previous_view_count: number
+          question_id: number
+          reset_take_count: number
+        }
+        ComputedFields: never
+        Insert: {
+          actor_id: string
+          created_at?: string
+          id?: never
+          previous_view_count: number
+          question_id: number
+          reset_take_count: number
+        }
+        Update: {
+          actor_id?: string
+          created_at?: string
+          id?: never
+          previous_view_count?: number
+          question_id?: number
+          reset_take_count?: number
+        }
+        Relationships: []
       }
       comments: {
         Row: {
@@ -718,9 +865,10 @@ export type Database = {
           parent_id: number | null
           parent_type: string | null
           removed: boolean
-          view_count: number
           removed_at: string | null
+          view_count: number
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           comment?: string | null
@@ -735,8 +883,8 @@ export type Database = {
           parent_id?: number | null
           parent_type?: string | null
           removed?: boolean
-          view_count?: number
           removed_at?: string | null
+          view_count?: number
         }
         Update: {
           author_id?: string | null
@@ -752,8 +900,8 @@ export type Database = {
           parent_id?: number | null
           parent_type?: string | null
           removed?: boolean
-          view_count?: number
           removed_at?: string | null
+          view_count?: number
         }
         Relationships: [
           {
@@ -763,6 +911,13 @@ export type Database = {
             referencedRelation: "profiles"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "comments_author_id_fkey"
+            columns: ["author_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
         ]
       }
       comments_ai: {
@@ -773,6 +928,7 @@ export type Database = {
           id: number
           question_id: number | null
         }
+        ComputedFields: never
         Insert: {
           comment?: string | null
           created_at?: string
@@ -797,6 +953,7 @@ export type Database = {
           id: number
           question_id: number | null
         }
+        ComputedFields: never
         Insert: {
           comment?: string | null
           created_at?: string
@@ -830,6 +987,7 @@ export type Database = {
           removed: boolean
           removed_at: string | null
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           comment?: string | null
@@ -870,6 +1028,13 @@ export type Database = {
             referencedRelation: "profiles_demo"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "comments_demo_author_id_fkey"
+            columns: ["author_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles_demo"
+            referencedColumns: ["id"]
+          }
         ]
       }
       consulting_client_notes: {
@@ -885,6 +1050,7 @@ export type Database = {
           title: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           client_id?: string | null
           content: string
@@ -937,7 +1103,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "consulting_upcoming_sessions"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       consulting_clients: {
@@ -964,6 +1130,7 @@ export type Database = {
           updated_at: string | null
           waitlist_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           email: string
@@ -1027,6 +1194,7 @@ export type Database = {
           updated_at: string | null
           viewed_at: string | null
         }
+        ComputedFields: never
         Insert: {
           client_id?: string | null
           content?: string | null
@@ -1083,7 +1251,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "consulting_upcoming_sessions"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       consulting_intake_forms: {
@@ -1123,6 +1291,7 @@ export type Database = {
           urgency_level: string | null
           why_this_type: string | null
         }
+        ComputedFields: never
         Insert: {
           age_range?: string | null
           childhood_message?: string | null
@@ -1209,7 +1378,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "consulting_clients_overview"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       consulting_resources: {
@@ -1226,6 +1395,7 @@ export type Database = {
           title: string
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           category: string
           content: string
@@ -1286,6 +1456,7 @@ export type Database = {
           trust_layer_start: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           action_items?: string | null
           agenda?: string | null
@@ -1362,7 +1533,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "consulting_clients_overview"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       consulting_templates: {
@@ -1378,6 +1549,7 @@ export type Database = {
           updated_at: string | null
           usage_count: number | null
         }
+        ComputedFields: never
         Insert: {
           content: string
           created_at?: string | null
@@ -1418,6 +1590,7 @@ export type Database = {
           status: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id?: string | null
           content_hashtags?: string | null
@@ -1451,7 +1624,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "campaigns"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       content_access_events: {
@@ -1465,6 +1638,7 @@ export type Database = {
           request_kind: string
           requested_at: string
         }
+        ComputedFields: never
         Insert: {
           actor_key: string
           actor_name: string
@@ -1508,12 +1682,13 @@ export type Database = {
           path: string
           path_group: string
           published_at: string | null
-          referrer_breakdown: Json
-          source_breakdown: Json
+          referrer_breakdown: NonNullable<Json>
+          source_breakdown: NonNullable<Json>
           unique_visitors: number
           updated_at: string
           visits: number
         }
+        ComputedFields: never
         Insert: {
           anonymous_visits?: number
           authenticated_visits?: number
@@ -1534,8 +1709,8 @@ export type Database = {
           path: string
           path_group?: string
           published_at?: string | null
-          referrer_breakdown?: Json
-          source_breakdown?: Json
+          referrer_breakdown?: NonNullable<Json>
+          source_breakdown?: NonNullable<Json>
           unique_visitors?: number
           updated_at?: string
           visits?: number
@@ -1560,8 +1735,8 @@ export type Database = {
           path?: string
           path_group?: string
           published_at?: string | null
-          referrer_breakdown?: Json
-          source_breakdown?: Json
+          referrer_breakdown?: NonNullable<Json>
+          source_breakdown?: NonNullable<Json>
           unique_visitors?: number
           updated_at?: string
           visits?: number
@@ -1582,6 +1757,7 @@ export type Database = {
           title: string | null
           type: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           created_at?: string
@@ -1624,6 +1800,7 @@ export type Database = {
           title: string | null
           type: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           created_at?: string
@@ -1666,6 +1843,7 @@ export type Database = {
           title: string | null
           type: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           created_at?: string
@@ -1708,6 +1886,7 @@ export type Database = {
           title: string | null
           type: string | null
         }
+        ComputedFields: never
         Insert: {
           author?: string | null
           created_at?: string
@@ -1744,10 +1923,11 @@ export type Database = {
           event_at: string
           event_type: string
           id: number
-          metadata: Json
+          metadata: NonNullable<Json>
           path: string | null
           source: string | null
         }
+        ComputedFields: never
         Insert: {
           content_slug: string
           content_type: string
@@ -1755,7 +1935,7 @@ export type Database = {
           event_at?: string
           event_type: string
           id?: number
-          metadata?: Json
+          metadata?: NonNullable<Json>
           path?: string | null
           source?: string | null
         }
@@ -1766,9 +1946,46 @@ export type Database = {
           event_at?: string
           event_type?: string
           id?: number
-          metadata?: Json
+          metadata?: NonNullable<Json>
           path?: string | null
           source?: string | null
+        }
+        Relationships: []
+      }
+      cta_experiment_events: {
+        Row: {
+          created_at: string
+          event: string
+          experiment: string
+          fingerprint: string | null
+          id: number
+          path: string | null
+          placement: string | null
+          surface: string | null
+          variant: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          event: string
+          experiment: string
+          fingerprint?: string | null
+          id?: never
+          path?: string | null
+          placement?: string | null
+          surface?: string | null
+          variant: string
+        }
+        Update: {
+          created_at?: string
+          event?: string
+          experiment?: string
+          fingerprint?: string | null
+          id?: never
+          path?: string | null
+          placement?: string | null
+          surface?: string | null
+          variant?: string
         }
         Relationships: []
       }
@@ -1794,6 +2011,7 @@ export type Database = {
           signed_up_d0: number
           signed_up_within_d7: number
         }
+        ComputedFields: never
         Insert: {
           acquisition_source: string
           cohort_date: string
@@ -1848,6 +2066,7 @@ export type Database = {
           status: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           created_by?: string | null
@@ -1874,6 +2093,13 @@ export type Database = {
             referencedRelation: "profiles"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "email_campaigns_created_by_fkey"
+            columns: ["created_by"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
         ]
       }
       email_cron_config: {
@@ -1886,6 +2112,7 @@ export type Database = {
           last_run_status: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           api_endpoint?: string
           cron_secret?: string | null
@@ -1917,6 +2144,7 @@ export type Database = {
           subject: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           created_by?: string | null
@@ -1945,6 +2173,13 @@ export type Database = {
             referencedRelation: "profiles"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "email_drafts_created_by_fkey"
+            columns: ["created_by"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
         ]
       }
       email_provider_events: {
@@ -1953,19 +2188,20 @@ export type Database = {
           event_type: string
           id: string
           occurred_at: string
-          payload: Json
+          payload: NonNullable<Json>
           processed_at: string | null
           processing_error: string | null
           provider: string
           provider_message_id: string
           received_at: string
         }
+        ComputedFields: never
         Insert: {
           event_id: string
           event_type: string
           id?: string
           occurred_at: string
-          payload: Json
+          payload: NonNullable<Json>
           processed_at?: string | null
           processing_error?: string | null
           provider: string
@@ -1977,7 +2213,7 @@ export type Database = {
           event_type?: string
           id?: string
           occurred_at?: string
-          payload?: Json
+          payload?: NonNullable<Json>
           processed_at?: string | null
           processing_error?: string | null
           provider?: string
@@ -2011,16 +2247,17 @@ export type Database = {
           recipient_source: string
           recipient_source_id: string
           retry_count: number | null
+          sent_at: string | null
+          sent_by: string | null
           sequence_enrollment_id: string | null
           sequence_id: string | null
           sequence_step_number: number | null
-          sent_at: string | null
-          sent_by: string | null
           status: string | null
           subject: string
           tracking_id: string | null
           unsubscribed_at: string | null
         }
+        ComputedFields: never
         Insert: {
           bounce_reason?: string | null
           bounced_at?: string | null
@@ -2045,11 +2282,11 @@ export type Database = {
           recipient_source: string
           recipient_source_id: string
           retry_count?: number | null
+          sent_at?: string | null
+          sent_by?: string | null
           sequence_enrollment_id?: string | null
           sequence_id?: string | null
           sequence_step_number?: number | null
-          sent_at?: string | null
-          sent_by?: string | null
           status?: string | null
           subject: string
           tracking_id?: string | null
@@ -2079,11 +2316,11 @@ export type Database = {
           recipient_source?: string
           recipient_source_id?: string
           retry_count?: number | null
+          sent_at?: string | null
+          sent_by?: string | null
           sequence_enrollment_id?: string | null
           sequence_id?: string | null
           sequence_step_number?: number | null
-          sent_at?: string | null
-          sent_by?: string | null
           status?: string | null
           subject?: string
           tracking_id?: string | null
@@ -2095,6 +2332,20 @@ export type Database = {
             columns: ["campaign_id"]
             isOneToOne: false
             referencedRelation: "email_campaigns"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "email_sends_sent_by_fkey"
+            columns: ["sent_by"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "email_sends_sent_by_fkey"
+            columns: ["sent_by"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
             referencedColumns: ["id"]
           },
           {
@@ -2117,14 +2368,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "email_sequence_steps"
             referencedColumns: ["sequence_id", "step_number"]
-          },
-          {
-            foreignKeyName: "email_sends_sent_by_fkey"
-            columns: ["sent_by"]
-            isOneToOne: false
-            referencedRelation: "profiles"
-            referencedColumns: ["id"]
-          },
+          }
         ]
       }
       email_sequence_enrollments: {
@@ -2149,6 +2393,7 @@ export type Database = {
           updated_at: string
           user_id: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           current_step_number?: number
@@ -2205,7 +2450,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "email_sequences"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       email_sequence_steps: {
@@ -2220,6 +2465,7 @@ export type Database = {
           subject: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           delay_days_after_previous?: number
@@ -2249,7 +2495,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "email_sequences"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       email_sequences: {
@@ -2263,6 +2509,7 @@ export type Database = {
           trigger_type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           description?: string | null
@@ -2297,6 +2544,7 @@ export type Database = {
           subject: string
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           created_by?: string | null
@@ -2327,6 +2575,13 @@ export type Database = {
             referencedRelation: "profiles"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "email_templates_created_by_fkey"
+            columns: ["created_by"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
         ]
       }
       email_tracking_events: {
@@ -2345,6 +2600,7 @@ export type Database = {
           provider_event_id: string | null
           user_agent: string | null
         }
+        ComputedFields: never
         Insert: {
           city?: string | null
           classification?: string
@@ -2382,7 +2638,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "email_sends"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       email_unsubscribes: {
@@ -2394,6 +2650,7 @@ export type Database = {
           source_id: string | null
           unsubscribed_at: string | null
         }
+        ComputedFields: never
         Insert: {
           email: string
           id?: string
@@ -2418,6 +2675,7 @@ export type Database = {
           id: number
           value: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: number
@@ -2430,6 +2688,155 @@ export type Database = {
         }
         Relationships: []
       }
+      enneagram_test_follows: {
+        Row: {
+          comment_id: number | null
+          created_at: string
+          fingerprint: string | null
+          id: number
+          last_notified_at: string | null
+          last_seen_comment_id: number
+          question_id: number
+          result_id: number
+          step: number | null
+          user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          comment_id?: number | null
+          created_at?: string
+          fingerprint?: string | null
+          id?: never
+          last_notified_at?: string | null
+          last_seen_comment_id?: number
+          question_id: number
+          result_id: number
+          step?: number | null
+          user_id?: string | null
+        }
+        Update: {
+          comment_id?: number | null
+          created_at?: string
+          fingerprint?: string | null
+          id?: never
+          last_notified_at?: string | null
+          last_seen_comment_id?: number
+          question_id?: number
+          result_id?: number
+          step?: number | null
+          user_id?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "enneagram_test_follows_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "questions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "enneagram_test_follows_result_id_fkey"
+            columns: ["result_id"]
+            isOneToOne: false
+            referencedRelation: "enneagram_test_results"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
+      enneagram_test_reads: {
+        Row: {
+          created_at: string
+          emotion: string
+          id: number
+          note: string | null
+          notified_at: string | null
+          picked_type: number
+          reader_name: string | null
+          result_id: number
+          strength: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          emotion: string
+          id?: never
+          note?: string | null
+          notified_at?: string | null
+          picked_type: number
+          reader_name?: string | null
+          result_id: number
+          strength: string
+        }
+        Update: {
+          created_at?: string
+          emotion?: string
+          id?: never
+          note?: string | null
+          notified_at?: string | null
+          picked_type?: number
+          reader_name?: string | null
+          result_id?: number
+          strength?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "enneagram_test_reads_result_id_fkey"
+            columns: ["result_id"]
+            isOneToOne: false
+            referencedRelation: "enneagram_test_results"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
+      enneagram_test_results: {
+        Row: {
+          created_at: string
+          display_name: string | null
+          emotion: string
+          id: number
+          notify_email: string | null
+          notify_opted_in_at: string | null
+          notify_sent_count: number
+          path: NonNullable<Json>
+          read_token: string
+          result_token: string
+          strength: string
+          types: number[]
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          display_name?: string | null
+          emotion: string
+          id?: never
+          notify_email?: string | null
+          notify_opted_in_at?: string | null
+          notify_sent_count?: number
+          path?: NonNullable<Json>
+          read_token: string
+          result_token: string
+          strength: string
+          types: number[]
+          updated_at?: string
+        }
+        Update: {
+          created_at?: string
+          display_name?: string | null
+          emotion?: string
+          id?: never
+          notify_email?: string | null
+          notify_opted_in_at?: string | null
+          notify_sent_count?: number
+          path?: NonNullable<Json>
+          read_token?: string
+          result_token?: string
+          strength?: string
+          types?: number[]
+          updated_at?: string
+        }
+        Relationships: []
+      }
       flag_reasons: {
         Row: {
           created_at: string
@@ -2437,6 +2844,7 @@ export type Database = {
           id: number
           reason: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           deleted_at?: string | null
@@ -2462,6 +2870,7 @@ export type Database = {
           reason_id: number | null
           removed_at: string | null
         }
+        ComputedFields: never
         Insert: {
           cleared_at?: string | null
           comment_id?: number | null
@@ -2498,12 +2907,19 @@ export type Database = {
             referencedColumns: ["id"]
           },
           {
+            foreignKeyName: "flagged_comments_flagged_by_fkey"
+            columns: ["flagged_by"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          },
+          {
             foreignKeyName: "flagged_comments_reason_id_fkey"
             columns: ["reason_id"]
             isOneToOne: false
             referencedRelation: "flag_reasons"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       give_first_funnel_events: {
@@ -2516,6 +2932,7 @@ export type Database = {
           question_id: number
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           event_type: string
@@ -2536,6 +2953,69 @@ export type Database = {
         }
         Relationships: []
       }
+      host_reply_drafts: {
+        Row: {
+          acted_at: string | null
+          comment_id: number
+          created_at: string
+          digest_sent_at: string | null
+          draft_a: string
+          draft_b: string
+          id: number
+          low_effort: boolean
+          model: string | null
+          posted_comment_id: number | null
+          posted_text: string | null
+          question_id: number | null
+          status: string
+          take_rank_at_post: number | null
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          acted_at?: string | null
+          comment_id: number
+          created_at?: string
+          digest_sent_at?: string | null
+          draft_a: string
+          draft_b: string
+          id?: number
+          low_effort?: boolean
+          model?: string | null
+          posted_comment_id?: number | null
+          posted_text?: string | null
+          question_id?: number | null
+          status?: string
+          take_rank_at_post?: number | null
+          updated_at?: string
+        }
+        Update: {
+          acted_at?: string | null
+          comment_id?: number
+          created_at?: string
+          digest_sent_at?: string | null
+          draft_a?: string
+          draft_b?: string
+          id?: number
+          low_effort?: boolean
+          model?: string | null
+          posted_comment_id?: number | null
+          posted_text?: string | null
+          question_id?: number | null
+          status?: string
+          take_rank_at_post?: number | null
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "host_reply_drafts_comment_id_fkey"
+            columns: ["comment_id"]
+            isOneToOne: true
+            referencedRelation: "comments"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
       link_domain_owners: {
         Row: {
           created_at: string | null
@@ -2546,6 +3026,7 @@ export type Database = {
           linked_domain_id: number | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           email?: string | null
@@ -2571,7 +3052,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "link_domains"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       link_domains: {
@@ -2581,6 +3062,7 @@ export type Database = {
           id: number
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           domain?: string | null
@@ -2605,6 +3087,7 @@ export type Database = {
           number_of_hits: number | null
           question_id: number | null
         }
+        ComputedFields: never
         Insert: {
           address_id?: number | null
           created_at?: string
@@ -2637,7 +3120,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "questions"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       links: {
@@ -2654,6 +3137,7 @@ export type Database = {
           updated_at: string | null
           url: string | null
         }
+        ComputedFields: never
         Insert: {
           clicks?: number | null
           created_at?: string | null
@@ -2694,7 +3178,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "questions"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       "new-words": {
@@ -2704,6 +3188,7 @@ export type Database = {
           stem: string | null
           word: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: number
@@ -2720,7 +3205,7 @@ export type Database = {
       }
       newsletter_signup_security_events: {
         Row: {
-          context: Json
+          context: NonNullable<Json>
           created_at: string
           fingerprint: string | null
           id: string
@@ -2729,8 +3214,9 @@ export type Database = {
           outcome: string
           user_agent_hash: string | null
         }
+        ComputedFields: never
         Insert: {
-          context?: Json
+          context?: NonNullable<Json>
           created_at?: string
           fingerprint?: string | null
           id?: string
@@ -2740,7 +3226,7 @@ export type Database = {
           user_agent_hash?: string | null
         }
         Update: {
-          context?: Json
+          context?: NonNullable<Json>
           created_at?: string
           fingerprint?: string | null
           id?: string
@@ -2759,9 +3245,10 @@ export type Database = {
           situation: string
           subject_slug: string
           subject_type: string
-          takes: Json
+          takes: NonNullable<Json>
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: number
@@ -2769,7 +3256,7 @@ export type Database = {
           situation: string
           subject_slug: string
           subject_type: string
-          takes: Json
+          takes: NonNullable<Json>
           updated_at?: string
         }
         Update: {
@@ -2779,7 +3266,7 @@ export type Database = {
           situation?: string
           subject_slug?: string
           subject_type?: string
-          takes?: Json
+          takes?: NonNullable<Json>
           updated_at?: string
         }
         Relationships: []
@@ -2796,6 +3283,7 @@ export type Database = {
           take: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           fingerprint?: string | null
@@ -2820,6 +3308,125 @@ export type Database = {
         }
         Relationships: []
       }
+      notification_preferences: {
+        Row: {
+          email_digest: boolean
+          email_replies: boolean
+          like_on_take: boolean
+          reply_to_take: boolean
+          take_on_answered_question: boolean
+          take_on_your_question: boolean
+          updated_at: string
+          user_id: string
+        }
+        ComputedFields: never
+        Insert: {
+          email_digest?: boolean
+          email_replies?: boolean
+          like_on_take?: boolean
+          reply_to_take?: boolean
+          take_on_answered_question?: boolean
+          take_on_your_question?: boolean
+          updated_at?: string
+          user_id: string
+        }
+        Update: {
+          email_digest?: boolean
+          email_replies?: boolean
+          like_on_take?: boolean
+          reply_to_take?: boolean
+          take_on_answered_question?: boolean
+          take_on_your_question?: boolean
+          updated_at?: string
+          user_id?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "notification_preferences_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: true
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "notification_preferences_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: true
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
+      notifications: {
+        Row: {
+          actor_enneagram: string
+          comment_id: number | null
+          created_at: string
+          email_attempts: number
+          email_claimed_at: string | null
+          email_error: string | null
+          email_status: string
+          emailed_at: string | null
+          id: number
+          kind: string
+          question_id: number | null
+          read_at: string | null
+          recipient_id: string
+          source_id: number
+          subject_comment_id: number | null
+        }
+        ComputedFields: never
+        Insert: {
+          actor_enneagram: string
+          comment_id?: number | null
+          created_at?: string
+          email_attempts?: number
+          email_claimed_at?: string | null
+          email_error?: string | null
+          email_status?: string
+          emailed_at?: string | null
+          id?: number
+          kind: string
+          question_id?: number | null
+          read_at?: string | null
+          recipient_id: string
+          source_id: number
+          subject_comment_id?: number | null
+        }
+        Update: {
+          actor_enneagram?: string
+          comment_id?: number | null
+          created_at?: string
+          email_attempts?: number
+          email_claimed_at?: string | null
+          email_error?: string | null
+          email_status?: string
+          emailed_at?: string | null
+          id?: number
+          kind?: string
+          question_id?: number | null
+          read_at?: string | null
+          recipient_id?: string
+          source_id?: number
+          subject_comment_id?: number | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "notifications_recipient_id_fkey"
+            columns: ["recipient_id"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "notifications_recipient_id_fkey"
+            columns: ["recipient_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
       page_analytics_sessions: {
         Row: {
           created_at: string
@@ -2835,6 +3442,7 @@ export type Database = {
           updated_at: string
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           ended_at?: string | null
@@ -2895,6 +3503,7 @@ export type Database = {
           utm_term: string | null
           visit_key: string
         }
+        ComputedFields: never
         Insert: {
           acquisition_source?: string | null
           click_id_type?: string | null
@@ -2960,7 +3569,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "page_analytics_sessions"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       permissions: {
@@ -2970,6 +3579,7 @@ export type Database = {
           id: number
           profile_id: string | null
         }
+        ComputedFields: never
         Insert: {
           can_ask_question?: boolean | null
           created_at?: string
@@ -2990,6 +3600,13 @@ export type Database = {
             referencedRelation: "profiles"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "permissions_profile_id_fkey"
+            columns: ["profile_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
         ]
       }
       permissions_demo: {
@@ -2999,6 +3616,7 @@ export type Database = {
           id: number
           profile_id: string | null
         }
+        ComputedFields: never
         Insert: {
           can_ask_question?: boolean | null
           created_at?: string
@@ -3019,6 +3637,13 @@ export type Database = {
             referencedRelation: "profiles_demo"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "permissions_demo_profile_id_fkey"
+            columns: ["profile_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles_demo"
+            referencedColumns: ["id"]
+          }
         ]
       }
       person_suggestions: {
@@ -3028,6 +3653,7 @@ export type Database = {
           id: number
           person_name: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           email?: string | null
@@ -3064,6 +3690,7 @@ export type Database = {
           username: string | null
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           admin?: boolean | null
           avatar_url?: string | null
@@ -3123,6 +3750,7 @@ export type Database = {
           username: string | null
           website: string | null
         }
+        ComputedFields: never
         Insert: {
           admin?: boolean | null
           avatar_url?: string | null
@@ -3163,6 +3791,7 @@ export type Database = {
           source_comment_count: number
           summary: string | null
         }
+        ComputedFields: never
         Insert: {
           failed_at?: string | null
           failed_comment_count?: number | null
@@ -3188,14 +3817,14 @@ export type Database = {
             isOneToOne: true
             referencedRelation: "questions"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       question_categories: {
         Row: {
           category_name: string
           id: number
-          intro_context: Json
+          intro_context: NonNullable<Json>
           intro_description: string | null
           intro_generated_at: string | null
           intro_markdown: string | null
@@ -3211,10 +3840,11 @@ export type Database = {
           slug: string
           topic_key: string | null
         }
+        ComputedFields: never
         Insert: {
           category_name: string
           id: number
-          intro_context?: Json
+          intro_context?: NonNullable<Json>
           intro_description?: string | null
           intro_generated_at?: string | null
           intro_markdown?: string | null
@@ -3233,7 +3863,7 @@ export type Database = {
         Update: {
           category_name?: string
           id?: number
-          intro_context?: Json
+          intro_context?: NonNullable<Json>
           intro_description?: string | null
           intro_generated_at?: string | null
           intro_markdown?: string | null
@@ -3258,18 +3888,25 @@ export type Database = {
             referencedColumns: ["id"]
           },
           {
+            foreignKeyName: "question_categories_intro_updated_by_fkey"
+            columns: ["intro_updated_by"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          },
+          {
             foreignKeyName: "question_categories_parent_id_fkey"
             columns: ["parent_id"]
             isOneToOne: false
             referencedRelation: "question_categories"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       question_category_intro_runs: {
         Row: {
           category_id: number
-          context: Json
+          context: NonNullable<Json>
           created_at: string
           created_by: string | null
           error: string | null
@@ -3282,9 +3919,10 @@ export type Database = {
           status: string
           trigger: string
         }
+        ComputedFields: never
         Insert: {
           category_id: number
-          context?: Json
+          context?: NonNullable<Json>
           created_at?: string
           created_by?: string | null
           error?: string | null
@@ -3299,7 +3937,7 @@ export type Database = {
         }
         Update: {
           category_id?: number
-          context?: Json
+          context?: NonNullable<Json>
           created_at?: string
           created_by?: string | null
           error?: string | null
@@ -3327,6 +3965,13 @@ export type Database = {
             referencedRelation: "profiles"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "question_category_intro_runs_created_by_fkey"
+            columns: ["created_by"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
         ]
       }
       question_category_tags: {
@@ -3336,6 +3981,7 @@ export type Database = {
           source: string
           tag_id: number
         }
+        ComputedFields: never
         Insert: {
           fit?: number | null
           question_id: number
@@ -3355,42 +4001,65 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "question_categories"
             referencedColumns: ["id"]
-          },
+          }
         ]
+      }
+      question_category_tags_backup_20261122: {
+        Row: {
+          captured_at: string | null
+          category_name: string | null
+          question_id: number | null
+          tag_id: number | null
+        }
+        ComputedFields: never
+        Insert: {
+          captured_at?: string | null
+          category_name?: string | null
+          question_id?: number | null
+          tag_id?: number | null
+        }
+        Update: {
+          captured_at?: string | null
+          category_name?: string | null
+          question_id?: number | null
+          tag_id?: number | null
+        }
+        Relationships: []
       }
       question_classifications: {
         Row: {
-          candidates: Json
+          candidates: NonNullable<Json>
           classified_at: string
           input_hash: string
           model: string
           question_id: number
-          scores: Json
+          scores: NonNullable<Json>
           status: string
           taxonomy_hash: string
-          topics: Json
+          topics: NonNullable<Json>
         }
+        ComputedFields: never
         Insert: {
-          candidates?: Json
+          candidates?: NonNullable<Json>
           classified_at?: string
           input_hash: string
           model: string
           question_id: number
-          scores?: Json
+          scores?: NonNullable<Json>
           status: string
           taxonomy_hash: string
-          topics?: Json
+          topics?: NonNullable<Json>
         }
         Update: {
-          candidates?: Json
+          candidates?: NonNullable<Json>
           classified_at?: string
           input_hash?: string
           model?: string
           question_id?: number
-          scores?: Json
+          scores?: NonNullable<Json>
           status?: string
           taxonomy_hash?: string
-          topics?: Json
+          topics?: NonNullable<Json>
         }
         Relationships: [
           {
@@ -3399,7 +4068,265 @@ export type Database = {
             isOneToOne: true
             referencedRelation: "questions"
             referencedColumns: ["id"]
+          }
+        ]
+      }
+      question_distribution_settings: {
+        Row: {
+          default_max_duration_days: number
+          default_target_unique_impressions: number
+          fallback_question_id: number | null
+          id: boolean
+          updated_at: string
+          updated_by: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          default_max_duration_days?: number
+          default_target_unique_impressions?: number
+          fallback_question_id?: number | null
+          id?: boolean
+          updated_at?: string
+          updated_by?: string | null
+        }
+        Update: {
+          default_max_duration_days?: number
+          default_target_unique_impressions?: number
+          fallback_question_id?: number | null
+          id?: boolean
+          updated_at?: string
+          updated_by?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "question_distribution_settings_fallback_question_id_fkey"
+            columns: ["fallback_question_id"]
+            isOneToOne: false
+            referencedRelation: "questions"
+            referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "question_distribution_settings_updated_by_fkey"
+            columns: ["updated_by"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "question_distribution_settings_updated_by_fkey"
+            columns: ["updated_by"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
+      question_feature_impressions: {
+        Row: {
+          created_at: string
+          fingerprint_hash: string
+          run_id: number
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          fingerprint_hash: string
+          run_id: number
+        }
+        Update: {
+          created_at?: string
+          fingerprint_hash?: string
+          run_id?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "question_feature_impressions_run_id_fkey"
+            columns: ["run_id"]
+            isOneToOne: false
+            referencedRelation: "question_feature_runs"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
+      question_feature_runs: {
+        Row: {
+          created_at: string
+          created_by: string | null
+          ended_at: string | null
+          ended_reason: string | null
+          ends_at: string
+          id: number
+          max_duration_days: number
+          operator_notes: string | null
+          paused_at: string | null
+          qualified_unique_impressions: number
+          question_id: number
+          reason_selected: string
+          selection_mode: string
+          started_at: string
+          status: string
+          target_unique_impressions: number
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          created_by?: string | null
+          ended_at?: string | null
+          ended_reason?: string | null
+          ends_at: string
+          id?: number
+          max_duration_days?: number
+          operator_notes?: string | null
+          paused_at?: string | null
+          qualified_unique_impressions?: number
+          question_id: number
+          reason_selected: string
+          selection_mode?: string
+          started_at?: string
+          status?: string
+          target_unique_impressions?: number
+          updated_at?: string
+        }
+        Update: {
+          created_at?: string
+          created_by?: string | null
+          ended_at?: string | null
+          ended_reason?: string | null
+          ends_at?: string
+          id?: number
+          max_duration_days?: number
+          operator_notes?: string | null
+          paused_at?: string | null
+          qualified_unique_impressions?: number
+          question_id?: number
+          reason_selected?: string
+          selection_mode?: string
+          started_at?: string
+          status?: string
+          target_unique_impressions?: number
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "question_feature_runs_created_by_fkey"
+            columns: ["created_by"]
+            isOneToOne: false
+            referencedRelation: "profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "question_feature_runs_created_by_fkey"
+            columns: ["created_by"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "question_feature_runs_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "questions"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
+      question_invite_answers: {
+        Row: {
+          comment_id: number
+          created_at: string
+          friend_name: string | null
+          id: number
+          invite_id: string
+          notified_at: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          comment_id: number
+          created_at?: string
+          friend_name?: string | null
+          id?: never
+          invite_id: string
+          notified_at?: string | null
+        }
+        Update: {
+          comment_id?: number
+          created_at?: string
+          friend_name?: string | null
+          id?: never
+          invite_id?: string
+          notified_at?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "question_invite_answers_comment_id_fkey"
+            columns: ["comment_id"]
+            isOneToOne: false
+            referencedRelation: "comments"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "question_invite_answers_invite_id_fkey"
+            columns: ["invite_id"]
+            isOneToOne: false
+            referencedRelation: "question_invites"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
+      question_invites: {
+        Row: {
+          created_at: string
+          id: string
+          notify_sent_count: number
+          notify_stopped_at: string | null
+          question_id: number
+          sender_comment_id: number
+          sender_email: string
+          sender_fingerprint: string | null
+          sender_name: string
+          sender_user_id: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          id?: string
+          notify_sent_count?: number
+          notify_stopped_at?: string | null
+          question_id: number
+          sender_comment_id: number
+          sender_email: string
+          sender_fingerprint?: string | null
+          sender_name: string
+          sender_user_id?: string | null
+        }
+        Update: {
+          created_at?: string
+          id?: string
+          notify_sent_count?: number
+          notify_stopped_at?: string | null
+          question_id?: number
+          sender_comment_id?: number
+          sender_email?: string
+          sender_fingerprint?: string | null
+          sender_name?: string
+          sender_user_id?: string | null
+        }
+        Relationships: [
+          {
+            foreignKeyName: "question_invites_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "questions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "question_invites_sender_comment_id_fkey"
+            columns: ["sender_comment_id"]
+            isOneToOne: true
+            referencedRelation: "comments"
+            referencedColumns: ["id"]
+          }
         ]
       }
       question_keywords: {
@@ -3409,6 +4336,7 @@ export type Database = {
           keywords: string | null
           question_id: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           id?: number
@@ -3428,7 +4356,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "questions"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       question_subcategories: {
@@ -3437,6 +4365,7 @@ export type Database = {
           parent_id: number | null
           subcategory_name: string
         }
+        ComputedFields: never
         Insert: {
           id?: number
           parent_id?: number | null
@@ -3454,7 +4383,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "question_subcategories"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       question_tag: {
@@ -3463,6 +4392,7 @@ export type Database = {
           tag_id: number
           tag_name: string
         }
+        ComputedFields: never
         Insert: {
           subcategory_id?: number | null
           tag_id?: number
@@ -3480,7 +4410,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "question_subcategories"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       question_tags: {
@@ -3489,6 +4419,7 @@ export type Database = {
           question_id: number
           tag_id: number
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           question_id: number
@@ -3513,7 +4444,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "question_tag"
             referencedColumns: ["tag_id"]
-          },
+          }
         ]
       }
       question_tags_demo: {
@@ -3521,6 +4452,7 @@ export type Database = {
           question_id: number
           tag_id: number
         }
+        ComputedFields: never
         Insert: {
           question_id: number
           tag_id: number
@@ -3543,7 +4475,7 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "question_tag"
             referencedColumns: ["tag_id"]
-          },
+          }
         ]
       }
       questions: {
@@ -3559,14 +4491,17 @@ export type Database = {
           img_url: string | null
           last_comment_date: string | null
           name: string | null
+          pinned_comment_ids: number[]
           question: string | null
           question_formatted: string | null
           removed: boolean | null
           search_vector: unknown
+          starter_rank: number | null
           tagged: boolean | null
           updated_at: string
           url: string | null
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           comment_count?: number
@@ -3579,10 +4514,12 @@ export type Database = {
           img_url?: string | null
           last_comment_date?: string | null
           name?: string | null
+          pinned_comment_ids?: number[]
           question?: string | null
           question_formatted?: string | null
           removed?: boolean | null
           search_vector?: unknown
+          starter_rank?: number | null
           tagged?: boolean | null
           updated_at?: string
           url?: string | null
@@ -3599,10 +4536,12 @@ export type Database = {
           img_url?: string | null
           last_comment_date?: string | null
           name?: string | null
+          pinned_comment_ids?: number[]
           question?: string | null
           question_formatted?: string | null
           removed?: boolean | null
           search_vector?: unknown
+          starter_rank?: number | null
           tagged?: boolean | null
           updated_at?: string
           url?: string | null
@@ -3615,6 +4554,13 @@ export type Database = {
             referencedRelation: "profiles"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "questions_author_id_fkey"
+            columns: ["author_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
         ]
       }
       questions_demo: {
@@ -3636,6 +4582,7 @@ export type Database = {
           updated_at: string
           url: string | null
         }
+        ComputedFields: never
         Insert: {
           author_id?: string | null
           comment_count?: number | null
@@ -3680,6 +4627,97 @@ export type Database = {
             referencedRelation: "profiles_demo"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "questions_demo_author_id_fkey"
+            columns: ["author_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles_demo"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
+      reply_notification_outbox: {
+        Row: {
+          attempt_count: number
+          available_at: string
+          claimed_at: string | null
+          created_at: string
+          email_send_id: string | null
+          error_category: string | null
+          id: number
+          provider_message_id: string | null
+          question_id: number
+          reply_comment_id: number
+          return_token: string
+          sent_at: string | null
+          status: string
+          subscription_id: number
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          attempt_count?: number
+          available_at?: string
+          claimed_at?: string | null
+          created_at?: string
+          email_send_id?: string | null
+          error_category?: string | null
+          id?: number
+          provider_message_id?: string | null
+          question_id: number
+          reply_comment_id: number
+          return_token?: string
+          sent_at?: string | null
+          status?: string
+          subscription_id: number
+          updated_at?: string
+        }
+        Update: {
+          attempt_count?: number
+          available_at?: string
+          claimed_at?: string | null
+          created_at?: string
+          email_send_id?: string | null
+          error_category?: string | null
+          id?: number
+          provider_message_id?: string | null
+          question_id?: number
+          reply_comment_id?: number
+          return_token?: string
+          sent_at?: string | null
+          status?: string
+          subscription_id?: number
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "reply_notification_outbox_email_send_id_fkey"
+            columns: ["email_send_id"]
+            isOneToOne: false
+            referencedRelation: "email_sends"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "reply_notification_outbox_question_id_fkey"
+            columns: ["question_id"]
+            isOneToOne: false
+            referencedRelation: "questions"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "reply_notification_outbox_reply_comment_id_fkey"
+            columns: ["reply_comment_id"]
+            isOneToOne: false
+            referencedRelation: "comments"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "reply_notification_outbox_subscription_id_fkey"
+            columns: ["subscription_id"]
+            isOneToOne: false
+            referencedRelation: "comment_reply_subscriptions"
+            referencedColumns: ["id"]
+          }
         ]
       }
       scheduled_emails: {
@@ -3696,11 +4734,12 @@ export type Database = {
           id: string
           processed_at: string | null
           processing_started_at: string | null
-          recipients: Json
+          recipients: NonNullable<Json>
           scheduled_for: string
           status: string | null
           subject: string
         }
+        ComputedFields: never
         Insert: {
           campaign_id?: string | null
           claim_token?: string | null
@@ -3714,7 +4753,7 @@ export type Database = {
           id?: string
           processed_at?: string | null
           processing_started_at?: string | null
-          recipients: Json
+          recipients: NonNullable<Json>
           scheduled_for: string
           status?: string | null
           subject: string
@@ -3732,7 +4771,7 @@ export type Database = {
           id?: string
           processed_at?: string | null
           processing_started_at?: string | null
-          recipients?: Json
+          recipients?: NonNullable<Json>
           scheduled_for?: string
           status?: string | null
           subject?: string
@@ -3753,12 +4792,19 @@ export type Database = {
             referencedColumns: ["id"]
           },
           {
+            foreignKeyName: "scheduled_emails_created_by_fkey"
+            columns: ["created_by"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          },
+          {
             foreignKeyName: "scheduled_emails_draft_id_fkey"
             columns: ["draft_id"]
             isOneToOne: false
             referencedRelation: "email_drafts"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       signups: {
@@ -3777,6 +4823,7 @@ export type Database = {
           unsubscribe_iv: string | null
           unsubscribed_date: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           email?: string | null
@@ -3816,6 +4863,7 @@ export type Database = {
           question_id: number | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: number
@@ -3843,6 +4891,13 @@ export type Database = {
             referencedRelation: "profiles"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "subscriptions_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles"
+            referencedColumns: ["id"]
+          }
         ]
       }
       subscriptions_demo: {
@@ -3852,6 +4907,7 @@ export type Database = {
           question_id: number | null
           user_id: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           id?: number
@@ -3879,6 +4935,13 @@ export type Database = {
             referencedRelation: "profiles_demo"
             referencedColumns: ["id"]
           },
+          {
+            foreignKeyName: "subscriptions_demo_user_id_fkey"
+            columns: ["user_id"]
+            isOneToOne: false
+            referencedRelation: "public_profiles_demo"
+            referencedColumns: ["id"]
+          }
         ]
       }
       superlative_votes: {
@@ -3894,6 +4957,7 @@ export type Database = {
           user_id: string | null
           voter_type: number | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           fingerprint: string
@@ -3920,12 +4984,119 @@ export type Database = {
         }
         Relationships: []
       }
+      talk_notes: {
+        Row: {
+          audio_mime: string | null
+          audio_path: string | null
+          audio_seconds: number | null
+          body: string
+          created_at: string
+          details_submitted_at: string | null
+          details_token: string
+          email: string | null
+          id: string
+          input_mode: string
+          ip_hash: string | null
+          name: string | null
+          referrer: string | null
+          replied_at: string | null
+          reply_audio_mime: string | null
+          reply_audio_path: string | null
+          reply_email_sent_at: string | null
+          reply_text: string | null
+          reply_token: string | null
+          source_path: string | null
+          status: string
+          updated_at: string
+          user_agent: string | null
+          utm: Json | null
+          viewed_at: string | null
+          waitlist_id: string | null
+          wants_session: boolean
+        }
+        ComputedFields: never
+        Insert: {
+          audio_mime?: string | null
+          audio_path?: string | null
+          audio_seconds?: number | null
+          body: string
+          created_at?: string
+          details_submitted_at?: string | null
+          details_token: string
+          email?: string | null
+          id?: string
+          input_mode?: string
+          ip_hash?: string | null
+          name?: string | null
+          referrer?: string | null
+          replied_at?: string | null
+          reply_audio_mime?: string | null
+          reply_audio_path?: string | null
+          reply_email_sent_at?: string | null
+          reply_text?: string | null
+          reply_token?: string | null
+          source_path?: string | null
+          status?: string
+          updated_at?: string
+          user_agent?: string | null
+          utm?: Json | null
+          viewed_at?: string | null
+          waitlist_id?: string | null
+          wants_session?: boolean
+        }
+        Update: {
+          audio_mime?: string | null
+          audio_path?: string | null
+          audio_seconds?: number | null
+          body?: string
+          created_at?: string
+          details_submitted_at?: string | null
+          details_token?: string
+          email?: string | null
+          id?: string
+          input_mode?: string
+          ip_hash?: string | null
+          name?: string | null
+          referrer?: string | null
+          replied_at?: string | null
+          reply_audio_mime?: string | null
+          reply_audio_path?: string | null
+          reply_email_sent_at?: string | null
+          reply_text?: string | null
+          reply_token?: string | null
+          source_path?: string | null
+          status?: string
+          updated_at?: string
+          user_agent?: string | null
+          utm?: Json | null
+          viewed_at?: string | null
+          waitlist_id?: string | null
+          wants_session?: boolean
+        }
+        Relationships: [
+          {
+            foreignKeyName: "talk_notes_waitlist_id_fkey"
+            columns: ["waitlist_id"]
+            isOneToOne: false
+            referencedRelation: "coaching_waitlist"
+            referencedColumns: ["id"]
+          },
+          {
+            foreignKeyName: "talk_notes_waitlist_id_fkey"
+            columns: ["waitlist_id"]
+            isOneToOne: false
+            referencedRelation: "coaching_waitlist_view"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
       telemetry_maintenance_state: {
         Row: {
           created_at: string
           last_run_at: string
           task_name: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           last_run_at?: string
@@ -3947,6 +5118,7 @@ export type Database = {
           type: string
           updated_at: string
         }
+        ComputedFields: never
         Insert: {
           content_text: string
           created_at?: string
@@ -3970,6 +5142,7 @@ export type Database = {
           id: number
           value: boolean | null
         }
+        ComputedFields: never
         Insert: {
           id?: number
           value?: boolean | null
@@ -3999,6 +5172,7 @@ export type Database = {
           updated_at: string | null
           youtube: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           facebook?: string | null
@@ -4052,6 +5226,7 @@ export type Database = {
           signup_count: number
           visit_count: number
         }
+        ComputedFields: never
         Insert: {
           activity_date: string
           comment_count?: number
@@ -4104,6 +5279,7 @@ export type Database = {
           first_visit_at: string
           first_visit_date: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           fingerprint: string
@@ -4155,6 +5331,7 @@ export type Database = {
           id: number
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           created_at?: string
           fingerprint: string
@@ -4174,33 +5351,34 @@ export type Database = {
       coaching_waitlist_view: {
         Row: {
           created_at: string | null
-          email: string | null
+          email: string
           enneagram_type: string | null
-          id: string | null
-          name: string | null
+          id: string
+          name: string
           session_goal: string | null
           source: string | null
           utm_campaign: string | null
           utm_content: string | null
           utm_medium: string | null
         }
+        ComputedFields: never
         Relationships: []
       }
       consulting_clients_overview: {
         Row: {
           completed_sessions: number | null
           created_at: string | null
-          email: string | null
+          email: string
           enneagram_confirmed: boolean | null
           enneagram_type: number | null
           enneagram_wing: number | null
           first_session_at: string | null
-          id: string | null
+          id: string
           initial_goal: string | null
           instinctual_variant: string | null
           last_session_at: string | null
           lifetime_value: number | null
-          name: string | null
+          name: string
           next_session: string | null
           notes: string | null
           original_goal: string | null
@@ -4214,15 +5392,16 @@ export type Database = {
           updated_at: string | null
           waitlist_id: string | null
         }
+        ComputedFields: never
         Relationships: []
       }
       consulting_upcoming_sessions: {
         Row: {
           action_items: string | null
           agenda: string | null
-          client_email: string | null
+          client_email: string
           client_id: string | null
-          client_name: string | null
+          client_name: string
           client_trust_layer: string | null
           client_type: number | null
           created_at: string | null
@@ -4231,7 +5410,7 @@ export type Database = {
           follow_up_needed: boolean | null
           follow_up_notes: string | null
           growth_indicators: string | null
-          id: string | null
+          id: string
           key_insights: string | null
           meeting_link: string | null
           next_session_focus: string | null
@@ -4243,7 +5422,7 @@ export type Database = {
           recording_link: string | null
           scheduled_at: string | null
           session_notes: string | null
-          session_number: number | null
+          session_number: number
           session_type: string | null
           started_at: string | null
           status: string | null
@@ -4252,6 +5431,7 @@ export type Database = {
           trust_layer_start: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Relationships: [
           {
             foreignKeyName: "consulting_sessions_client_id_fkey"
@@ -4266,13 +5446,14 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "consulting_clients_overview"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       distinct_question_categories: {
         Row: {
-          tag_id: number | null
+          tag_id: number
         }
+        ComputedFields: never
         Relationships: [
           {
             foreignKeyName: "question_category_tags_tag_id_fkey"
@@ -4280,13 +5461,14 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "question_categories"
             referencedColumns: ["id"]
-          },
+          }
         ]
       }
       distinct_question_tags: {
         Row: {
-          tag_id: number | null
+          tag_id: number
         }
+        ComputedFields: never
         Relationships: [
           {
             foreignKeyName: "question_tags_tag_id_fkey"
@@ -4294,13 +5476,14 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "question_tag"
             referencedColumns: ["tag_id"]
-          },
+          }
         ]
       }
       distinct_question_tags_demo: {
         Row: {
-          tag_id: number | null
+          tag_id: number
         }
+        ComputedFields: never
         Relationships: [
           {
             foreignKeyName: "question_tags_demo_tag_id_fkey"
@@ -4308,18 +5491,19 @@ export type Database = {
             isOneToOne: false
             referencedRelation: "question_tag"
             referencedColumns: ["tag_id"]
-          },
+          }
         ]
       }
       email_cron_status: {
         Row: {
-          api_endpoint: string | null
+          api_endpoint: string
           enabled: boolean | null
           health_status: string | null
           last_run_at: string | null
           last_run_status: string | null
           updated_at: string | null
         }
+        ComputedFields: never
         Insert: {
           api_endpoint?: string | null
           enabled?: boolean | null
@@ -4342,12 +5526,13 @@ export type Database = {
         Row: {
           created_at: string | null
           due_status: string | null
-          id: string | null
+          id: string
           recipient_count: number | null
-          scheduled_for: string | null
+          scheduled_for: string
           status: string | null
-          subject: string | null
+          subject: string
         }
+        ComputedFields: never
         Insert: {
           created_at?: string | null
           due_status?: never
@@ -4368,6 +5553,74 @@ export type Database = {
         }
         Relationships: []
       }
+      public_profiles: {
+        Row: {
+          avatar_url: string | null
+          created_at: string | null
+          enneagram: string | null
+          external_id: string | null
+          first_name: string | null
+          id: string
+          username: string | null
+          website: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          avatar_url?: string | null
+          created_at?: string | null
+          enneagram?: string | null
+          external_id?: string | null
+          first_name?: string | null
+          id?: string | null
+          username?: string | null
+          website?: string | null
+        }
+        Update: {
+          avatar_url?: string | null
+          created_at?: string | null
+          enneagram?: string | null
+          external_id?: string | null
+          first_name?: string | null
+          id?: string | null
+          username?: string | null
+          website?: string | null
+        }
+        Relationships: []
+      }
+      public_profiles_demo: {
+        Row: {
+          avatar_url: string | null
+          created_at: string | null
+          enneagram: string | null
+          external_id: string | null
+          first_name: string | null
+          id: string
+          username: string | null
+          website: string | null
+        }
+        ComputedFields: never
+        Insert: {
+          avatar_url?: string | null
+          created_at?: string | null
+          enneagram?: string | null
+          external_id?: string | null
+          first_name?: string | null
+          id?: string | null
+          username?: string | null
+          website?: string | null
+        }
+        Update: {
+          avatar_url?: string | null
+          created_at?: string | null
+          enneagram?: string | null
+          external_id?: string | null
+          first_name?: string | null
+          id?: string | null
+          username?: string | null
+          website?: string | null
+        }
+        Relationships: []
+      }
       v_all_blogs: {
         Row: {
           category: string | null
@@ -4382,18 +5635,54 @@ export type Database = {
           title: string | null
           type: Json | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
     Functions: {
-      apply_question_topics: {
-        Args: {
-          p_classification?: Json
-          p_question_id: number
-          p_source: string
-          p_topics: Json
-        }
-        Returns: Json
+      admin_engagement_trends_30_days: {
+        Args: { p_demo_time?: boolean }
+        Returns: {
+          coaching: number
+          comments_created: number
+          days: string
+          questions_asked: number
+          signups: number
+          user_signups: number
+          visitors: number
+          visitors_with_comments: number
+        }[]
+      }
+      admin_engagement_trends_weekly_v2: {
+        Args: { p_demo_time?: boolean; p_weeks?: number }
+        Returns: {
+          bookings: number
+          consulting_sessions: number
+          contributors: number
+          human_comments: number
+          human_visitors: number
+          raw_bookings: number
+          raw_comments: number
+          raw_registrations: number
+          raw_signups: number
+          raw_visitors: number
+          real_signups: number
+          registrations: number
+          returning_contributors: number
+          returning_human_visitors: number
+          talk_notes: number
+          waitlist_adds: number
+          week_start: string
+        }[]
+      }
+      admin_sequence_step_metrics: {
+        Args: { p_sequence_id: string }
+        Returns: {
+          step_number: number
+          total_clicked: number
+          total_opened: number
+          total_sent: number
+        }[]
       }
       analytics_effective_people_published_at: {
         Args: {
@@ -4428,6 +5717,15 @@ export type Database = {
       analytics_scope_match: {
         Args: { p_content_type: string; p_path: string; p_scope: string }
         Returns: boolean
+      }
+      apply_question_topics: {
+        Args: {
+          p_classification?: Json
+          p_question_id: number
+          p_source: string
+          p_topics: Json
+        }
+        Returns: Json
       }
       attach_profile_first_touch: {
         Args: { p_fingerprint: string; p_profile_id: string }
@@ -4496,6 +5794,52 @@ export type Database = {
         }
         Returns: boolean
       }
+      claim_account_reply_notification_emails: {
+        Args: { p_limit?: number }
+        Returns: {
+          actor_enneagram: string
+          attempt_count: number
+          email_replies: boolean
+          notification_id: number
+          question_id: number
+          question_text: string
+          question_url: string
+          recipient_email: string
+          recipient_first_name: string
+          recipient_id: string
+          reply_comment_id: number
+          reply_text: string
+          subject_comment_id: number
+          subject_text: string
+        }[]
+      }
+      claim_due_scheduled_emails: {
+        Args: { p_limit?: number }
+        Returns: {
+          campaign_id: string | null
+          claim_token: string | null
+          created_at: string | null
+          created_by: string | null
+          draft_id: string | null
+          emails_failed: number | null
+          emails_sent: number | null
+          error_log: Json | null
+          html_content: string
+          id: string
+          processed_at: string | null
+          processing_started_at: string | null
+          recipients: NonNullable<Json>
+          scheduled_for: string
+          status: string | null
+          subject: string
+        }[]
+        SetofOptions: {
+          from: "*"
+          to: "scheduled_emails"
+          isOneToOne: false
+          isSetofReturn: true
+        }
+      }
       claim_pending_sequence_sends: {
         Args: { p_limit?: number }
         Returns: {
@@ -4513,6 +5857,23 @@ export type Database = {
           step_number: number
           subject: string
           user_id: string
+        }[]
+      }
+      claim_reply_notification_outbox: {
+        Args: { p_limit?: number }
+        Returns: {
+          attempt_count: number
+          comment_id: number
+          email_send_id: string
+          management_token: string
+          outbox_id: number
+          question_id: number
+          question_url: string
+          recipient_email: string
+          reply_comment_id: number
+          return_token: string
+          subscription_id: number
+          tracking_id: string
         }[]
       }
       claim_specific_sequence_send: {
@@ -4538,60 +5899,41 @@ export type Database = {
         Args: { p_min_interval?: string; p_now?: string; p_task_name: string }
         Returns: boolean
       }
-      claim_due_scheduled_emails: {
-        Args: { p_limit?: number }
-        Returns: Database["public"]["Tables"]["scheduled_emails"]["Row"][]
-      }
       cleanup_blogs_famous_people_history: {
         Args: { p_famous_people_id: number; p_keep_count?: number }
         Returns: undefined
       }
       cleanup_site_telemetry: { Args: { p_now?: string }; Returns: Json }
       comments_last_30_days: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           days: string
           number_modified: number
           number_of_comments: number
         }[]
       }
-      admin_engagement_trends_30_days: {
-        Args: { p_demo_time?: boolean }
-        Returns: {
-          days: string
-          visitors: number
-          visitors_with_comments: number
-          coaching: number
-          signups: number
-          user_signups: number
-          questions_asked: number
-          comments_created: number
-        }[]
-      }
-      admin_engagement_trends_weekly_v2: {
-        Args: { p_demo_time?: boolean; p_weeks?: number }
-        Returns: {
-          week_start: string
-          human_visitors: number
-          returning_human_visitors: number
-          raw_visitors: number
-          human_comments: number
-          raw_comments: number
-          contributors: number
-          returning_contributors: number
-          real_signups: number
-          raw_signups: number
-          registrations: number
-          raw_registrations: number
-          bookings: number
-          raw_bookings: number
-          waitlist_adds: number
-          talk_notes: number
-          consulting_sessions: number
-        }[]
+      complete_reply_notification_delivery: {
+        Args: {
+          p_email_send_id: string
+          p_outbox_id: number
+          p_provider_message_id: string
+        }
+        Returns: Json
       }
       complete_sequence_send: {
         Args: { p_email_send_id?: string; p_enrollment_id: string }
+        Returns: undefined
+      }
+      consume_api_rate_limit: {
+        Args: {
+          p_bucket: string
+          p_subject_hash: string
+          p_window_seconds: number
+        }
+        Returns: number
+      }
+      control_question_feature_run: {
+        Args: { p_action: string; p_extension_days?: number; p_run_id: number }
         Returns: undefined
       }
       count_email_dashboard_users: {
@@ -4610,8 +5952,26 @@ export type Database = {
         }
         Returns: Json
       }
+      create_comment_reply_subscription: {
+        Args: {
+          p_comment_id: number
+          p_email: string
+          p_fingerprint: string
+          p_question_id: number
+        }
+        Returns: Json
+      }
+      create_reply_notification_tracking: {
+        Args: {
+          p_html_content: string
+          p_outbox_id: number
+          p_plain_text_content: string
+          p_subject: string
+        }
+        Returns: Json
+      }
       daily_questions_stats: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           created_at: string
           id: number
@@ -4625,6 +5985,18 @@ export type Database = {
         }[]
       }
       decrement_like_count: { Args: { comment_id: number }; Returns: undefined }
+      enqueue_notification: {
+        Args: {
+          p_actor_enneagram: string
+          p_comment_id: number
+          p_kind: string
+          p_question_id: number
+          p_recipient_id: string
+          p_source_id: number
+          p_subject_comment_id: number
+        }
+        Returns: undefined
+      }
       enroll_user_in_sequence: {
         Args: {
           p_email: string
@@ -4643,8 +6015,18 @@ export type Database = {
         Args: { p_reason: string; p_sequence_key: string; p_user_id: string }
         Returns: number
       }
+      fail_reply_notification_delivery: {
+        Args: {
+          p_email_send_id: string
+          p_error_category: string
+          p_outbox_id: number
+          p_provider_attempted: boolean
+          p_retry_safe: boolean
+        }
+        Returns: Json
+      }
       get_10_question_tags: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           author_id: string
           comment_count: number
@@ -4673,7 +6055,7 @@ export type Database = {
         }[]
       }
       get_admin_consulting_dashboard_summary: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           active_clients: number
           pending_intakes: number
@@ -4683,6 +6065,14 @@ export type Database = {
           waitlist_count: number
         }[]
       }
+      get_admin_dashboard_snapshot: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          key: string
+          payload: Json
+          refreshed_at: string
+        }[]
+      }
       get_admin_enneagram_distribution: {
         Args: { p_demo_time?: boolean }
         Returns: {
@@ -4690,26 +6080,26 @@ export type Database = {
           user_count: number
         }[]
       }
-      get_admin_retention_summary: {
-        Args: { p_anchor_date?: string }
-        Returns: Json
-      }
       get_admin_question_category_rollup: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           category_name: string
           direct_question_count: number
           id: number
-          intro_generated_at: string | null
-          intro_reviewed_at: string | null
-          intro_source: string | null
-          intro_status: string | null
-          intro_updated_at: string | null
-          level: number | null
-          parent_id: number | null
-          slug: string | null
+          intro_generated_at: string
+          intro_reviewed_at: string
+          intro_source: string
+          intro_status: string
+          intro_updated_at: string
+          level: number
+          parent_id: number
+          slug: string
           subtree_question_count: number
         }[]
+      }
+      get_admin_retention_summary: {
+        Args: { p_anchor_date?: string }
+        Returns: Json
       }
       get_admin_users_page: {
         Args: {
@@ -4723,25 +6113,25 @@ export type Database = {
         Returns: {
           admin: boolean
           aud: string
-          confirmation_sent_at: string | null
-          confirmed_at: string | null
+          confirmation_sent_at: string
+          confirmed_at: string
           created_at: string
           email: string
-          enneagram: string | null
-          external_id: string | null
-          first_name: string | null
+          enneagram: string
+          external_id: string
+          first_name: string
           id: string
-          invited_at: string | null
-          last_name: string | null
-          last_sign_in_at: string | null
-          phone: string | null
+          invited_at: string
+          last_name: string
+          last_sign_in_at: string
+          phone: string
           role: string
           total_rows: number
-          username: string | null
+          username: string
         }[]
       }
       get_all_users: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           admin: boolean
           aud: string
@@ -4762,22 +6152,21 @@ export type Database = {
         }[]
       }
       get_categories: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           question_count: number
           tag_name: string
           tagid: number
         }[]
       }
-      get_reactivation_candidate_summary: {
-        Args: { p_buckets?: string[]; p_limit?: number }
-        Returns: Json
-      }
       get_category_children_structure: {
         Args: { input_category_name: string }
         Returns: Json
       }
-      get_category_hierarchy: { Args: never; Returns: Json }
+      get_category_hierarchy: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
       get_category_parent_structure: {
         Args: { input_category_name: string }
         Returns: Json
@@ -4843,7 +6232,7 @@ export type Database = {
         }[]
       }
       get_content_release_demand_metrics: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           direct_unique: number
           engaged_external_unique: number
@@ -4932,6 +6321,21 @@ export type Database = {
           views_7d_percentile: number
         }[]
       }
+      get_current_homepage_feature: {
+        Args: Record<PropertyKey, never>
+        Returns: {
+          ends_at: string
+          is_fallback: boolean
+          qualified_unique_impressions: number
+          question_id: number
+          question_text: string
+          question_url: string
+          run_id: number
+          selection_mode: string
+          started_at: string
+          target_unique_impressions: number
+        }[]
+      }
       get_email_analytics: {
         Args: {
           p_campaign_id?: string
@@ -4956,6 +6360,10 @@ export type Database = {
           source: string
           unsubscribed: boolean
         }[]
+      }
+      get_enneagram_type_prompt_send_guard: {
+        Args: { p_email: string; p_user_id: string }
+        Returns: Json
       }
       get_entry_surface_overview: {
         Args: { p_acquisition_source?: string; p_from?: string; p_to?: string }
@@ -4996,6 +6404,35 @@ export type Database = {
           next_path: string
           share_pct: number
           visitor_count: number
+        }[]
+      }
+      get_host_digest_candidates: {
+        Args: { p_host_user_id: string; p_limit?: number; p_since: string }
+        Returns: {
+          author_type_key: string
+          comment_id: number
+          comment_text: string
+          created_at: string
+          is_anonymous: boolean
+          low_effort: boolean
+          parent_comment_text: string
+          question_id: number
+          question_text: string
+          question_url: string
+        }[]
+      }
+      get_notification_feed: {
+        Args: { p_limit?: number }
+        Returns: {
+          actor_enneagram: string
+          comment_excerpt: string
+          created_at: string
+          id: number
+          kind: string
+          question_id: number
+          question_text: string
+          question_url: string
+          read_at: string
         }[]
       }
       get_page_analytics_overview: {
@@ -5179,6 +6616,31 @@ export type Database = {
         Args: { p_actor_id: string; p_project_id: string }
         Returns: Json
       }
+      get_question_take_data: {
+        Args: {
+          p_before?: string
+          p_before_id?: number
+          p_fingerprint?: string
+          p_host_user_id?: string
+          p_limit?: number
+          p_question_id: number
+          p_viewer_id?: string
+        }
+        Returns: Json
+      }
+      get_question_take_ranking: {
+        Args: { p_host_user_id: string; p_question_id: number }
+        Returns: {
+          below_floor: boolean
+          id: number
+          likes: number
+          quality: number
+          rank: number
+          replies: number
+          round: number
+          views: number
+        }[]
+      }
       get_questions_by_category: {
         Args: { p_category_id: number; p_limit?: number; p_offset?: number }
         Returns: {
@@ -5202,6 +6664,10 @@ export type Database = {
         }
         Returns: Json
       }
+      get_reactivation_candidate_summary: {
+        Args: { p_buckets?: string[]; p_limit?: number }
+        Returns: Json
+      }
       get_recent_people_by_type: {
         Args: { people_per_type?: number }
         Returns: {
@@ -5221,6 +6687,14 @@ export type Database = {
           title: string
           url: string
         }[]
+      }
+      get_reply_notification_analytics_context: {
+        Args: { p_tracking_id: string }
+        Returns: Json
+      }
+      get_reply_notification_return_context: {
+        Args: { p_return_token: string }
+        Returns: Json
       }
       get_source_overview: {
         Args: { p_entry_surface?: string; p_from?: string; p_to?: string }
@@ -5248,24 +6722,9 @@ export type Database = {
           email: string
         }[]
       }
-      get_user_question_comments: {
-        Args: { authorid: string }
-        Returns: {
-          author_id: string
-          comment: string
-          comment_count: number
-          created_at: string
-          es_id: string
-          fingerprint: string
-          id: number
-          ip: string
-          like_count: number
-          parent_id: number
-          parent_type: string
-          question: string
-          question_formatted: string
-          url: string
-        }[]
+      get_unread_notification_count: {
+        Args: Record<PropertyKey, never>
+        Returns: number
       }
       get_user_question_comments2: {
         Args: { authorid: string }
@@ -5291,14 +6750,43 @@ export type Database = {
         Args: { comment_parent_id: number }
         Returns: undefined
       }
+      increment_comment_views: {
+        Args: {
+          p_comment_ids: number[]
+          p_fingerprint?: string
+          p_question_id: number
+          p_viewer_id?: string
+        }
+        Returns: number
+      }
       increment_like_count: { Args: { comment_id: number }; Returns: undefined }
       increment_link_hit: { Args: { link_id: number }; Returns: undefined }
-      insert_daily_row: { Args: never; Returns: undefined }
-      install_available_extensions_and_test: { Args: never; Returns: boolean }
-      is_admin: { Args: never; Returns: boolean }
+      insert_daily_row: { Args: Record<PropertyKey, never>; Returns: undefined }
+      is_admin: { Args: Record<PropertyKey, never>; Returns: boolean }
       is_analytics_utility_path: { Args: { p_path: string }; Returns: boolean }
+      is_likely_bot_visit: {
+        Args: {
+          p_engaged_ms: number
+          p_max_scroll_pct: number
+          p_referrer_host: string
+          p_user_id: string
+        }
+        Returns: boolean
+      }
+      is_question_chorus_ready: {
+        Args: { p_question_id: number }
+        Returns: boolean
+      }
       jsonb_array_to_text: { Args: { arr: Json }; Returns: string }
-      mark_emails_ready_for_processing: { Args: never; Returns: number }
+      mark_account_reply_notification_email: {
+        Args: { p_error?: string; p_notification_id: number; p_status: string }
+        Returns: string
+      }
+      mark_emails_ready_for_processing: {
+        Args: Record<PropertyKey, never>
+        Returns: number
+      }
+      mark_notifications_read: { Args: { p_ids?: number[] }; Returns: number }
       markdown_heading_search_text: {
         Args: { p_content: string }
         Returns: string
@@ -5317,7 +6805,32 @@ export type Database = {
         Args: { p_content_type: string; p_path: string }
         Returns: string
       }
+      notification_actor_type: {
+        Args: { p_author_id: string }
+        Returns: string
+      }
+      notification_kind_enabled: {
+        Args: { p_kind: string; p_user_id: string }
+        Returns: boolean
+      }
+      notification_root_question_id: {
+        Args: { p_comment_id: number }
+        Returns: number
+      }
       parse_json_with_escapes: { Args: { json_text: string }; Returns: Json }
+      post_host_reply: {
+        Args: {
+          p_draft_id: number
+          p_host_user_id: string
+          p_ip?: string
+          p_text: string
+        }
+        Returns: number
+      }
+      prepare_reply_notification_delivery: {
+        Args: { p_outbox_id: number }
+        Returns: Json
+      }
       process_email_provider_event: {
         Args: {
           p_event_id: string
@@ -5329,10 +6842,17 @@ export type Database = {
         }
         Returns: Json
       }
-      process_scheduled_emails: { Args: never; Returns: undefined }
+      process_scheduled_emails: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
+      }
       promote_waitlist_to_client: {
         Args: { waitlist_id_input: string }
         Returns: string
+      }
+      prune_api_rate_limit_events: {
+        Args: Record<PropertyKey, never>
+        Returns: undefined
       }
       qualify_pending_email_clicks: {
         Args: { p_limit?: number; p_min_age?: string }
@@ -5348,7 +6868,7 @@ export type Database = {
       }
       question_with_comments:
         | {
-            Args: never
+            Args: Record<PropertyKey, never>
             Returns: {
               author_id: string | null
               comment_count: number
@@ -5361,10 +6881,12 @@ export type Database = {
               img_url: string | null
               last_comment_date: string | null
               name: string | null
+              pinned_comment_ids: number[]
               question: string | null
               question_formatted: string | null
               removed: boolean | null
               search_vector: unknown
+              starter_rank: number | null
               tagged: boolean | null
               updated_at: string
               url: string | null
@@ -5390,10 +6912,12 @@ export type Database = {
               img_url: string | null
               last_comment_date: string | null
               name: string | null
+              pinned_comment_ids: number[]
               question: string | null
               question_formatted: string | null
               removed: boolean | null
               search_vector: unknown
+              starter_rank: number | null
               tagged: boolean | null
               updated_at: string
               url: string | null
@@ -5455,6 +6979,14 @@ export type Database = {
         }
         Returns: boolean
       }
+      record_question_feature_impression: {
+        Args: {
+          p_fingerprint_hash: string
+          p_question_id: number
+          p_run_id: number
+        }
+        Returns: boolean
+      }
       record_visitor_first_touch: {
         Args: {
           p_click_id_type?: string
@@ -5495,18 +7027,17 @@ export type Database = {
         Args: { p_from?: string; p_to?: string }
         Returns: number
       }
+      reprocess_email_provider_events: {
+        Args: { p_limit?: number }
+        Returns: Json
+      }
+      reset_question_comment_views: {
+        Args: { p_actor_id: string; p_question_id: number }
+        Returns: number
+      }
       retry_or_fail_sequence_send: {
         Args: { p_enrollment_id: string; p_error: string }
         Returns: undefined
-      }
-      sync_question_taxonomy: {
-        Args: { p_topics: Json }
-        Returns: {
-          action: string
-          category_id: number
-          slug: string
-          topic_key: string
-        }[]
       }
       search_all_blogs: {
         Args: {
@@ -5559,18 +7090,53 @@ export type Database = {
           id: string
         }[]
       }
-      reprocess_email_provider_events: {
-        Args: { p_limit?: number }
+      set_email_replies_preference: {
+        Args: { p_enabled: boolean; p_user_id: string }
+        Returns: undefined
+      }
+      set_homepage_fallback_question: {
+        Args: { p_question_id: number; p_updated_by?: string }
+        Returns: undefined
+      }
+      set_question_curation: {
+        Args: {
+          p_pinned_comment_ids?: number[]
+          p_question_id: number
+          p_starter_rank?: number
+        }
         Returns: Json
       }
-      show_limit: { Args: never; Returns: number }
-      show_trgm: { Args: { "": string }; Returns: string[] }
+      skip_host_reply: { Args: { p_draft_id: number }; Returns: string }
       slugify_question_category_name: {
         Args: { value: string }
         Returns: string
       }
+      start_question_feature_run: {
+        Args: {
+          p_created_by?: string
+          p_max_duration_days?: number
+          p_operator_notes?: string
+          p_question_id: number
+          p_reason_selected: string
+          p_selection_mode?: string
+          p_target_unique_impressions?: number
+        }
+        Returns: number
+      }
+      superlative_vote_summary: {
+        Args: Record<PropertyKey, never>
+        Returns: Json
+      }
+      sync_question_taxonomy: {
+        Args: { p_topics: Json }
+        Returns: {
+          action: string
+          category_id: number
+          slug: string
+          topic_key: string
+        }[]
+      }
       text_array_search_text: { Args: { p_values: string[] }; Returns: string }
-      superlative_vote_summary: { Args: never; Returns: Json }
       track_email_event: {
         Args: {
           p_classification?: string
@@ -5617,6 +7183,10 @@ export type Database = {
           url: string
         }[]
       }
+      unsubscribe_comment_reply_subscription: {
+        Args: { p_management_token: string }
+        Returns: Json
+      }
       unsubscribe_email_direct: {
         Args: {
           p_email: string
@@ -5625,6 +7195,75 @@ export type Database = {
           p_source_id?: string
         }
         Returns: string
+      }
+      update_blogs_famous_people_if_unchanged: {
+        Args: {
+          p_expected_content_hash: string
+          p_expected_managed: Json
+          p_id: number
+          p_patch: Json
+        }
+        Returns: {
+          author: string | null
+          birth_date: string | null
+          birth_place: string | null
+          category: string | null
+          changefreq: string | null
+          chorus_question: string | null
+          chorus_question_url: string | null
+          citations: string[] | null
+          content: string | null
+          content_quality: Json | null
+          created_at: string
+          date: string | null
+          description: string | null
+          enneagram: string | null
+          faqs: Json | null
+          first_published_at: string | null
+          id: number
+          imdb_id: string | null
+          instagram: string | null
+          jsonld_snippet: Json | null
+          keywords: string[] | null
+          knows_about: string[] | null
+          lastmod: string | null
+          loc: string | null
+          meta_title: string | null
+          nationality: string | null
+          occupation: string[] | null
+          person: string | null
+          persona_title: string | null
+          priority: string | null
+          published: boolean | null
+          published_at: string | null
+          same_as: string[] | null
+          search_vector: unknown
+          suggestions: Json | null
+          tags: string[] | null
+          tiktok: string | null
+          title: string | null
+          twitter: string | null
+          type: Json | null
+          wikidata_qid: string | null
+          wikipedia: string | null
+        }
+        SetofOptions: {
+          from: "*"
+          to: "blogs_famous_people"
+          isOneToOne: true
+          isSetofReturn: false
+        }
+      }
+      update_notification_preferences: {
+        Args: {
+          p_email_digest: boolean
+          p_email_replies?: boolean
+          p_like_on_take: boolean
+          p_reply_to_take: boolean
+          p_take_on_answered_question: boolean
+          p_take_on_your_question: boolean
+        }
+        Returns: undefined
       }
       upsert_page_analytics_visit: {
         Args: {
@@ -5653,7 +7292,7 @@ export type Database = {
         }[]
       }
       visitors_last_30_days: {
-        Args: never
+        Args: Record<PropertyKey, never>
         Returns: {
           days: string
           number_of_visitors: number
@@ -5677,12 +7316,12 @@ export type Tables<
   DefaultSchemaTableNameOrOptions extends
     | keyof (DefaultSchema["Tables"] & DefaultSchema["Views"])
     | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof (DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"] &
         DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Views"])
-    : never = never,
+    : never) = never
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -5704,13 +7343,12 @@ export type Tables<
 
 export type TablesInsert<
   DefaultSchemaTableNameOrOptions extends
-    | keyof DefaultSchema["Tables"]
-    | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+    keyof DefaultSchema["Tables"] | { schema: keyof DatabaseWithoutInternals },
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -5729,13 +7367,12 @@ export type TablesInsert<
 
 export type TablesUpdate<
   DefaultSchemaTableNameOrOptions extends
-    | keyof DefaultSchema["Tables"]
-    | { schema: keyof DatabaseWithoutInternals },
-  TableName extends DefaultSchemaTableNameOrOptions extends {
+    keyof DefaultSchema["Tables"] | { schema: keyof DatabaseWithoutInternals },
+  TableName extends (DefaultSchemaTableNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaTableNameOrOptions["schema"]]["Tables"]
-    : never = never,
+    : never) = never
 > = DefaultSchemaTableNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -5754,13 +7391,12 @@ export type TablesUpdate<
 
 export type Enums<
   DefaultSchemaEnumNameOrOptions extends
-    | keyof DefaultSchema["Enums"]
-    | { schema: keyof DatabaseWithoutInternals },
-  EnumName extends DefaultSchemaEnumNameOrOptions extends {
+    keyof DefaultSchema["Enums"] | { schema: keyof DatabaseWithoutInternals },
+  EnumName extends (DefaultSchemaEnumNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[DefaultSchemaEnumNameOrOptions["schema"]]["Enums"]
-    : never = never,
+    : never) = never
 > = DefaultSchemaEnumNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -5773,11 +7409,11 @@ export type CompositeTypes<
   PublicCompositeTypeNameOrOptions extends
     | keyof DefaultSchema["CompositeTypes"]
     | { schema: keyof DatabaseWithoutInternals },
-  CompositeTypeName extends PublicCompositeTypeNameOrOptions extends {
+  CompositeTypeName extends (PublicCompositeTypeNameOrOptions extends {
     schema: keyof DatabaseWithoutInternals
   }
     ? keyof DatabaseWithoutInternals[PublicCompositeTypeNameOrOptions["schema"]]["CompositeTypes"]
-    : never = never,
+    : never) = never
 > = PublicCompositeTypeNameOrOptions extends {
   schema: keyof DatabaseWithoutInternals
 }
@@ -5788,6 +7424,6 @@ export type CompositeTypes<
 
 export const Constants = {
   public: {
-    Enums: {},
-  },
+    Enums: {}
+  }
 } as const

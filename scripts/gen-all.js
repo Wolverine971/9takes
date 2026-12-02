@@ -10,7 +10,8 @@
 // matching the old behavior. (Wired up as `pnpm gen:all:full`.)
 
 import { execFileSync, spawnSync } from 'child_process';
-import { existsSync } from 'fs';
+import { lstatSync, realpathSync } from 'node:fs';
+import path from 'node:path';
 
 const FULL = process.argv.includes('--all') || process.argv.includes('--full');
 const GENERATORS_ONLY = process.argv.includes('--generators-only');
@@ -21,79 +22,79 @@ const MAIN_BRANCH = process.env.GEN_ALL_BASE_BRANCH || 'main';
 const GENERATORS = [
 	'gen:types',
 	'gen:personality-image-map',
+	'gen:image-variants',
 	'gen:famous-types',
 	'gen:corpus-stats',
 	'gen:sitemap',
+	'gen:llms',
 	'gen:crosslinks',
 	'gen:search-index'
 ];
 
-function run(cmd, args, opts = {}) {
-	const result = spawnSync(cmd, args, { stdio: 'inherit', shell: false, ...opts });
+function runScript(script, args = []) {
+	// Both supported Node releases can run package scripts with local binaries on PATH.
+	const result = spawnSync(process.execPath, ['--run', script, '--', ...args], {
+		stdio: 'inherit'
+	});
+	if (result.error) throw result.error;
 	if (result.status !== 0) {
-		const label = [cmd, ...args].join(' ');
-		throw new Error(`Command failed (${result.status}): ${label}`);
+		throw new Error(`Command failed (${result.signal ?? result.status}): ${script}`);
 	}
 }
 
-function gitLines(args) {
-	try {
-		const out = execFileSync('git', args, { encoding: 'utf8' });
-		return out
-			.split('\n')
-			.map((l) => l.trim())
-			.filter(Boolean);
-	} catch {
-		return [];
-	}
+function gitPaths(args) {
+	const out = execFileSync('git', args, { encoding: 'utf8', maxBuffer: 32 * 1024 * 1024 });
+	return out.split('\0').filter(Boolean);
 }
 
-// Everything changed on this branch relative to its branch point, plus local
-// working-tree changes (staged/unstaged), plus new untracked files. On `main`
-// itself the merge-base is HEAD, so this naturally reduces to just your
-// uncommitted local changes.
 function getChangedFiles() {
-	let base;
-	try {
-		base = execFileSync('git', ['merge-base', 'HEAD', MAIN_BRANCH], {
-			encoding: 'utf8'
-		}).trim();
-	} catch {
-		base = '';
-	}
-
 	const files = new Set();
-	// Tracked changes vs branch point (committed + staged + unstaged), excluding
-	// deletions (--diff-filter=d, lowercase = exclude Deleted).
-	if (base) {
-		for (const f of gitLines(['diff', '--name-only', '--diff-filter=d', base])) {
-			files.add(f);
+	// A single-branch checkout may only have the remote-tracking base.
+	const refs = process.env.GEN_ALL_BASE_BRANCH
+		? [MAIN_BRANCH]
+		: [MAIN_BRANCH, `origin/${MAIN_BRANCH}`];
+	let base;
+	for (const ref of refs) {
+		const result = spawnSync('git', ['merge-base', 'HEAD', ref], { encoding: 'utf8' });
+		if (result.status === 0) {
+			base = result.stdout.trim();
+			break;
 		}
 	}
-	// Working-tree changes (covers the `main` case and anything not yet committed).
-	for (const f of gitLines(['diff', '--name-only', '--diff-filter=d', 'HEAD'])) {
-		files.add(f);
+	if (base) {
+		for (const file of gitPaths(['diff', '--name-only', '--diff-filter=d', '-z', base, 'HEAD'])) {
+			files.add(file);
+		}
+	} else {
+		console.warn(`Could not resolve branch point for ${MAIN_BRANCH}. Checking local changes only.`);
 	}
-	for (const f of gitLines(['diff', '--cached', '--name-only', '--diff-filter=d'])) {
-		files.add(f);
+	// With rename detection off every NUL-delimited record has one XY prefix and one path.
+	for (const record of gitPaths(['status', '--porcelain=v1', '--no-renames', '-z', '-uall'])) {
+		files.add(record.slice(3));
 	}
-	// New untracked files (respecting .gitignore).
-	for (const f of gitLines(['ls-files', '--others', '--exclude-standard'])) {
-		files.add(f);
-	}
+	// A directory replaced by a symlink can leave tracked children in Git's deletion list.
+	const root = realpathSync('.');
+	return [...files].filter(
+		(file) =>
+			lstatSync(file, { throwIfNoEntry: false })?.isFile() &&
+			realpathSync(file) === path.join(root, file)
+	);
+}
 
-	return [...files];
+function formatBatch(files) {
+	runScript('format:files', files);
+	runScript('label-paths', ['--files', ...files]);
 }
 
 function formatAndLabel() {
 	if (FULL) {
 		console.log('\n▶ Full rescan: formatting and labeling all files\n');
-		run('pnpm', ['format']);
-		run('pnpm', ['label-paths']);
+		runScript('format');
+		runScript('label-paths');
 		return;
 	}
 
-	const changed = getChangedFiles().filter((file) => existsSync(file));
+	const changed = getChangedFiles();
 	if (changed.length === 0) {
 		console.log('\n▶ No changed files detected — skipping format + label\n');
 		return;
@@ -103,22 +104,35 @@ function formatAndLabel() {
 	for (const f of changed) console.log(`  • ${f}`);
 	console.log('');
 
-	// Prettier respects .prettierignore; --ignore-unknown skips files it can't parse.
-	run('pnpm', ['exec', 'prettier', '--write', '--ignore-unknown', ...changed]);
-
-	// label-paths filters unsupported/excluded files internally.
-	run('pnpm', ['label-paths', '--files', ...changed]);
+	// Leave headroom below the OS argument limit on large feature branches.
+	let batch = [];
+	let bytes = 0;
+	for (const file of changed) {
+		const arg = `./${file}`; // A filename starting with "-" is still a file argument.
+		const size = Buffer.byteLength(arg) + 1;
+		if (bytes + size > 24 * 1024 && batch.length) {
+			formatBatch(batch);
+			batch = [];
+			bytes = 0;
+		}
+		batch.push(arg);
+		bytes += size;
+	}
+	if (batch.length) formatBatch(batch);
 }
 
 function main() {
+	const started = performance.now();
 	if (!GENERATORS_ONLY) formatAndLabel();
 
 	console.log('\n▶ Running generators\n');
 	for (const script of GENERATORS) {
-		run('pnpm', [script]);
+		const step = performance.now();
+		runScript(script);
+		console.log(`✓ ${script} (${((performance.now() - step) / 1000).toFixed(1)}s)`);
 	}
 
-	console.log('\n✓ gen:all complete\n');
+	console.log(`\n✓ gen:all complete in ${((performance.now() - started) / 1000).toFixed(1)}s\n`);
 }
 
 try {

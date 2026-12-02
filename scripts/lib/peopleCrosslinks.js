@@ -21,6 +21,13 @@ export const PEOPLE_LINK_DEFAULTS = Object.freeze({
 // These words after a one-word name still refer to the person ("Jynxzi Podcast").
 const OK_AFTER_ONE_WORD = /^\s(?:Podcast|Show|Live|Tour|Stream|Streams|Clips)\b/;
 
+function personNamePattern(name) {
+	const variants = new Set([name, name.replace(/'/g, '’'), name.replace(/’/g, "'")]);
+	return new RegExp(
+		`(?<![\\w\\-/\\[])(?:${[...variants].map(escapeRegExp).join('|')})(?![\\w\\-])`
+	);
+}
+
 /**
  * First mention of `name` in `body` that can carry a link, or null.
  * Skips headings, tables, components, existing links (via proseLines), plus
@@ -28,15 +35,14 @@ const OK_AFTER_ONE_WORD = /^\s(?:Podcast|Show|Live|Tour|Stream|Streams|Clips)\b/
  * text right after the name claims a type that disagrees with `pageType`.
  */
 export function findPersonMention(body, name, pageType = null) {
-	const variants = new Set([name, name.replace(/'/g, '’'), name.replace(/’/g, "'")]);
-	const re = new RegExp(
-		`(?<![\\w\\-/\\[])(?:${[...variants].map(escapeRegExp).join('|')})(?![\\w\\-])`
-	);
-	const lines = body.split('\n');
-	for (const line of proseLines(body)) {
-		const match = re.exec(line.masked);
+	return findMentionInLines(proseLines(body), personNamePattern(name), name, pageType);
+}
+
+function findMentionInLines(lines, pattern, name, pageType) {
+	for (const line of lines) {
+		const match = pattern.exec(line.masked);
 		if (!match) continue;
-		const raw = lines[line.line - 1];
+		const raw = line.text;
 		const before = raw.slice(0, match.index);
 		const after = raw.slice(match.index + match[0].length);
 		if (!name.includes(' ')) {
@@ -94,19 +100,29 @@ export function findPeopleToPeopleOpportunities({
 	const targets = personNodes
 		.filter((n) => inCount(n) <= opts.needMaxIn && people.get(n.url)?.name)
 		.sort((a, b) => inCount(a) - inCount(b) || impressions(b.url) - impressions(a.url));
-	const sources = personNodes.filter(
-		(n) => people.get(n.url)?.draftFile && outCount(n) < opts.sourceOutCap
-	);
+	const sources = personNodes
+		.filter((n) => people.get(n.url)?.draftFile && outCount(n) < opts.sourceOutCap)
+		.map((node) => {
+			const person = people.get(node.url);
+			const lines = proseLines(person.body ?? '');
+			const text = lines
+				.map((line) => line.masked)
+				.join('\n')
+				.replaceAll('’', "'");
+			return { node, person, lines, text };
+		});
 
 	const candidates = [];
 	for (const target of targets) {
 		const person = people.get(target.url);
-		for (const source of sources) {
+		const pattern = personNamePattern(person.name);
+		const name = person.name.replaceAll('’', "'");
+		for (const { node: source, person: src, lines, text } of sources) {
+			if (!text.includes(name)) continue;
 			if (source.url === target.url || source.outPeople.includes(target.url)) continue;
 			const id = `${source.url} -> ${target.url}`;
 			if (skipped.has(id)) continue;
-			const src = people.get(source.url);
-			const hit = findPersonMention(src.body ?? '', person.name, person.enneagram);
+			const hit = findMentionInLines(lines, pattern, person.name, person.enneagram);
 			if (!hit) continue;
 			candidates.push({
 				id,

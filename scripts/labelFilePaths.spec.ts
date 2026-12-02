@@ -45,6 +45,37 @@ describe('labelFilePaths dot-segment rule', () => {
 		expect(shouldProcessFile(`${root}/.claude/commands/x.md`, root)).toBe(false);
 	});
 
+	it('preserves frozen calibration files in both incremental and full runs', () => {
+		const root = workspace();
+		const file = 'docs/content-analysis/calibration-anchors/2026-07-01/profile.md';
+		const original = '---\npath: src/blog/people/drafts/profile.md\n---\nOriginal draft\n';
+		fs.mkdirSync(path.dirname(path.join(root, file)), { recursive: true });
+		fs.writeFileSync(path.join(root, file), original);
+		processFiles([file], root);
+		processDirectory(root, root);
+		expect(read(root, file)).toBe(original);
+	});
+
+	it('leaves the generated report headers to their generators', () => {
+		for (const file of [
+			'docs/BLOG-CROSSLINK-INDEX.md',
+			'docs/crosslinks/link-opportunities.md',
+			'docs/data/corpus-stats.md'
+		]) {
+			expect(shouldProcessFile(file, '/repo')).toBe(false);
+		}
+		expect(shouldProcessFile('docs/crosslinks/README.md', '/repo')).toBe(true);
+	});
+
+	it('labels Unicode filenames once and keeps line breaks out of source comments', () => {
+		const root = workspace();
+		const file = 'src/lib/café.ts';
+		fs.writeFileSync(path.join(root, file), 'export const value = 1;\n');
+		expect(processFiles([file], root).updated).toBe(1);
+		expect(processFiles([file], root).updated).toBe(0);
+		expect(shouldProcessFile(path.join(root, 'bad\nlabel.ts'), root)).toBe(false);
+	});
+
 	it('skips dot paths in --files mode and the full walk', () => {
 		vi.spyOn(console, 'log').mockImplementation(() => {});
 		for (const mode of ['files', 'walk'] as const) {

@@ -3,8 +3,8 @@
 	"version": 2,
 	"alias": "9takes.com",
 	"framework": "sveltekit",
-	"installCommand": "npx -y pnpm@11.7.0 i --frozen-lockfile",
-	"buildCommand": "npx -y pnpm@11.7.0 run build:vercel",
+	"installCommand": "npx -y pnpm@11.29.0 i --frozen-lockfile",
+	"buildCommand": "npx -y pnpm@11.29.0 run build:vercel",
 	"headers": [
 		{
 			"source": "/(.*)",

@@ -78,7 +78,7 @@ faqs:
   - question: "What is Matt Smith's Enneagram wing?"
     answer: "The evidence points to 7w8, the most assertive and appetite-forward version of the Enthusiast. The 8 wing shows up in his hunger for the extreme look, his appetite for volatility, and the 'permission to be a punk' he seized on Caught Stealing. A 7w6 would chase security and belonging inside the next experience; Smith chases intensity, gravitating to characters with teeth whose aggression he plays from the inside. That edge is why his Daemon feels genuinely dangerous rather than charming-with-menace."
     anchor: 'matt-smiths-wing-7w8'
-path: docs/content-analysis/calibration-anchors/2026-07-01/Matt-Smith.md
+path: src/blog/people/drafts/Matt-Smith.md
 ---
 
 > "At school I was the footballer, and suddenly I wasn't that." — Matt Smith, The Irish News, 2018

@@ -29,7 +29,7 @@ wikipedia: 'https://en.wikipedia.org/wiki/Ghislaine_Maxwell'
 twitter: ''
 instagram: ''
 tiktok: ''
-path: docs/content-analysis/calibration-anchors/2026-07-01/Ghislaine-Maxwell.md
+path: src/blog/pop-culture/epstien-research/Ghislaine-Maxwell.md
 ---
 
 <!--

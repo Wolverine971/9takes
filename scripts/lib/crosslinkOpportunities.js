@@ -280,9 +280,9 @@ function excerptAround(text, index) {
 }
 
 /** Best sentence in `source` to carry a link to `target`, or null. */
-export function findBestMention(sourcePost, phrases) {
+export function findBestMention(sourcePost, phrases, lines = proseLines(sourcePost.body)) {
 	let best = null;
-	for (const line of proseLines(sourcePost.body)) {
+	for (const line of lines) {
 		const hits = [];
 		for (const phrase of phrases) {
 			const match = phrase.re.exec(line.masked);
@@ -326,6 +326,7 @@ export function findOpportunities({
 }) {
 	const livePosts = posts.filter((post) => post.live);
 	const docFrequency = createDocFrequency(livePosts);
+	const linesBySource = new Map();
 	const sources = [...graph.values()].filter((node) => node.kind !== 'person');
 	const targets = [...graph.values()].filter(
 		(node) => (node.kind === 'blog' || node.kind === 'person') && !isTypePage(node.url)
@@ -347,7 +348,9 @@ export function findOpportunities({
 
 			// Cheap whole-body test before the line scan.
 			if (!phrases.some((phrase) => phrase.re.test(source.post.body))) continue;
-			const mention = findBestMention(source.post, phrases);
+			if (!linesBySource.has(source.url))
+				linesBySource.set(source.url, proseLines(source.post.body));
+			const mention = findBestMention(source.post, phrases, linesBySource.get(source.url));
 			if (!mention || mention.score < minScore) continue;
 
 			const sourceStats = gsc?.pages.get(source.url);

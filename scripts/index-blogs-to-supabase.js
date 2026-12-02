@@ -159,30 +159,18 @@ function createSupabaseServiceClient() {
  * @returns {Promise<string[]>}
  */
 async function findMarkdownFiles(dir, fileList = []) {
-	try {
-		const files = await fs.readdir(dir);
-
-		for (const file of files) {
-			const filePath = path.join(dir, file);
-			const stat = await fs.stat(filePath);
-
-			if (stat.isDirectory()) {
-				await findMarkdownFiles(filePath, fileList);
-				continue;
-			}
-
-			if (!file.endsWith('.md') && !file.endsWith('.mdx')) {
-				continue;
-			}
-
-			const shouldSkip = SKIP_PATTERNS.some((pattern) => filePath.includes(pattern));
-			if (!shouldSkip) {
-				fileList.push(filePath);
-			}
+	const files = await fs.readdir(dir, { withFileTypes: true });
+	for (const file of files) {
+		const filePath = path.join(dir, file.name);
+		const stat = file.isSymbolicLink() ? await fs.stat(filePath) : file;
+		if (stat.isDirectory()) {
+			await findMarkdownFiles(filePath, fileList);
+		} else if (
+			/\.mdx?$/.test(file.name) &&
+			!SKIP_PATTERNS.some((pattern) => filePath.includes(pattern))
+		) {
+			fileList.push(filePath);
 		}
-	} catch (error) {
-		const message = error instanceof Error ? error.message : String(error);
-		console.error(`Error reading directory ${dir}:`, message);
 	}
 
 	return fileList;
@@ -730,7 +718,7 @@ async function upsertToSupabase(
 
 	const activeSlugs = new Set(entries.map((entry) => entry.slug));
 	const staleSyncResult =
-		dryRun || supabase
+		errors === 0
 			? await syncRemovedEntries(existingEntries, activeSlugs, options, supabase)
 			: { deactivated: 0, errors: 0 };
 
@@ -814,7 +802,7 @@ async function main() {
 				}
 			} catch (error) {
 				const message = error instanceof Error ? error.message : String(error);
-				console.error(`Error parsing ${file}:`, message);
+				throw new Error(`Cannot index ${file}: ${message}`, { cause: error });
 			}
 		}
 	}
@@ -843,6 +831,7 @@ async function main() {
 	console.log(`  Unpublished: ${results.deactivated}`);
 	console.log(`  Errors:      ${results.errors}`);
 	console.log('='.repeat(70));
+	if (results.errors) throw new Error(`Blog search sync failed with ${results.errors} error(s).`);
 	console.log('\nDone!');
 }
 

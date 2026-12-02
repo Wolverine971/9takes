@@ -40,6 +40,7 @@ import {
 } from './lib/crosslinkOpportunities.js';
 import { GATE_THRESHOLDS, loadBaseline } from './lib/crosslinkGate.js';
 import { PEOPLE_LINK_DEFAULTS, findPeopleToPeopleOpportunities } from './lib/peopleCrosslinks.js';
+import { writeGeneratedFile } from './lib/writeGeneratedFile.js';
 
 const REPORT_FILE = path.join(REPO_ROOT, 'docs/BLOG-CROSSLINK-INDEX.md');
 const CROSSLINK_DIR = path.join(REPO_ROOT, 'docs/crosslinks');
@@ -525,9 +526,9 @@ ${
 }`;
 
 fs.mkdirSync(CROSSLINK_DIR, { recursive: true });
-fs.writeFileSync(REPORT_FILE, md);
-fs.writeFileSync(QUEUE_JSON, `${JSON.stringify(queue, null, '\t')}\n`);
-fs.writeFileSync(QUEUE_MD, qmd);
+await writeGeneratedFile(REPORT_FILE, md);
+await writeGeneratedFile(QUEUE_JSON, `${JSON.stringify(queue, null, '\t')}\n`);
+await writeGeneratedFile(QUEUE_MD, qmd);
 
 console.log(`✅ ${path.relative(REPO_ROOT, REPORT_FILE)}`);
 console.log(`✅ ${path.relative(REPO_ROOT, QUEUE_MD)} (+ .json)`);

@@ -6,6 +6,8 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import { promisify } from 'util';
 import dotenv from 'dotenv';
+import { format } from 'prettier';
+import { writeGeneratedFile } from './lib/writeGeneratedFile.js';
 
 const execFileAsync = promisify(execFile);
 
@@ -41,28 +43,6 @@ async function resolveSupabaseBin() {
 	throw new Error(
 		'Supabase CLI binary not found. Run "pnpm install", then "pnpm rebuild supabase".'
 	);
-}
-
-async function dockerIsAvailable() {
-	try {
-		await execFileAsync('docker', ['info'], {
-			env: process.env,
-			timeout: 5000,
-			maxBuffer: 1024 * 1024
-		});
-		return true;
-	} catch {
-		return false;
-	}
-}
-
-async function existingTypesAreUsable(typesPath) {
-	try {
-		const content = await fs.readFile(typesPath, 'utf-8');
-		return content.includes('export type Database');
-	} catch {
-		return false;
-	}
 }
 
 function getProjectId() {
@@ -154,19 +134,6 @@ async function generateTypes() {
 		if (process.env.SUPABASE_ACCESS_TOKEN) {
 			args.push('--project-id', getProjectId());
 		} else if (process.env.SUPABASE_DB_URL) {
-			if (!(await dockerIsAvailable())) {
-				if (await existingTypesAreUsable(typesPath)) {
-					console.warn(
-						'⚠️  Skipping database type regeneration: SUPABASE_DB_URL requires Docker and SUPABASE_ACCESS_TOKEN is not set. Keeping existing database.types.ts.'
-					);
-					return;
-				}
-
-				throw new Error(
-					'SUPABASE_DB_URL generation requires Docker, and no usable database.types.ts file exists. Start Docker or set SUPABASE_ACCESS_TOKEN.'
-				);
-			}
-
 			args.push('--db-url', normalizePostgresUrl(process.env.SUPABASE_DB_URL));
 		} else {
 			throw new Error(
@@ -179,55 +146,24 @@ async function generateTypes() {
 			maxBuffer: 20 * 1024 * 1024
 		});
 
-		if (stderr && !stderr.includes('warning')) {
-			console.error('⚠️  Warnings during type generation:', redactSecrets(stderr));
+		if (stderr.trim()) console.log(redactSecrets(stderr.trim()));
+		if (!/^export type Database\s*=/m.test(stdout)) {
+			throw new Error('The CLI output is missing the Database type.');
 		}
-
-		// Write the types to database.types.ts
-		await fs.writeFile(typesPath, stdout, 'utf-8');
-
-		console.log('✅ Database types generated successfully');
-
-		// Check if the file is UTF-16 encoded (common with some Windows tools)
-		const fileContent = await fs.readFile(typesPath);
-
-		// Check for UTF-16 BOM
-		if (fileContent[0] === 0xff && fileContent[1] === 0xfe) {
-			console.log('🔄 Converting UTF-16 to UTF-8...');
-
-			// Convert UTF-16LE to UTF-8
-			const utf16String = fileContent.toString('utf16le');
-			await fs.writeFile(typesPath, utf16String, 'utf-8');
-
-			console.log('✅ Converted to UTF-8');
-		} else if (fileContent[0] === 0xfe && fileContent[1] === 0xff) {
-			console.log('🔄 Converting UTF-16BE to UTF-8...');
-
-			// Convert UTF-16BE to UTF-8
-			const decoder = new TextDecoder('utf-16be');
-			const utf16String = decoder.decode(fileContent);
-			await fs.writeFile(typesPath, utf16String, 'utf-8');
-
-			console.log('✅ Converted to UTF-8');
-		}
-
-		// Verify the file is readable
-		const finalContent = await fs.readFile(typesPath, 'utf-8');
-		if (finalContent.includes('export type Database')) {
-			console.log('✅ Database types are valid and readable');
-		} else {
-			console.warn('⚠️  Database types may not be properly formatted');
-		}
+		// The direct database path emits unformatted TypeScript. Parsing it here also
+		// ensures a partial or invalid response can never replace the checked-in types.
+		const types = await format(stdout, {
+			parser: 'typescript',
+			semi: false,
+			trailingComma: 'none'
+		});
+		const changed = await writeGeneratedFile(typesPath, types);
+		console.log(
+			changed ? '✅ Database types generated successfully' : 'Database types are current.'
+		);
 	} catch (error) {
-		const message = error.stderr || error.message || String(error);
+		const message = [error.stderr, error.stdout, error.message].filter(Boolean).join('\n');
 		console.error('❌ Error generating types:', redactSecrets(message));
-
-		if (message.includes('Docker daemon') && !process.env.SUPABASE_ACCESS_TOKEN) {
-			console.error(
-				'\n⚠️  The SUPABASE_DB_URL fallback requires Docker. Start Docker, or set SUPABASE_ACCESS_TOKEN to use the project-id path instead.'
-			);
-		}
-
 		process.exit(1);
 	}
 }

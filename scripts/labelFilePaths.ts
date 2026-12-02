@@ -24,6 +24,7 @@ const EXCLUDED_DIRS = [
 	// Frozen review evidence: rewriting the `path:` line changes bytes the
 	// perspective gate froze, so the snapshot no longer matches its contract hash.
 	'perspective-reviews',
+	'calibration-anchors',
 	// Same for v3 runs: release.json pins sha256 of every artifact (baseline.md, draft.md).
 	// A 2026-10-04 run over these silently invalidated live-eligible releases.
 	'pipeline-logs'
@@ -39,6 +40,13 @@ const EXCLUDED_FILES = [
 	'yarn.lock',
 	'database.types.ts'
 ];
+
+// The generators own the header and full contents of these reports.
+const GENERATED_REPORTS = new Set([
+	'docs/BLOG-CROSSLINK-INDEX.md',
+	'docs/crosslinks/link-opportunities.md',
+	'docs/data/corpus-stats.md'
+]);
 
 // Comment patterns for different file types
 const COMMENT_PATTERNS = {
@@ -113,7 +121,11 @@ export function shouldProcessFile(filePath: string, rootDir: string = process.cw
 	// (.claude/worktrees/<id>, .codex/worktrees/<id>) or /tmp still gets labeled.
 	// Any dot segment is skipped: .claude/ holds agent prompts whose first line is read as
 	// the command description, and the v3 pipeline hashes its stage files mid-run.
-	const segments = getRelativePath(path.resolve(rootDir, filePath), rootDir).split('/');
+	const relative = getRelativePath(path.resolve(rootDir, filePath), rootDir);
+	if (GENERATED_REPORTS.has(relative)) return false;
+	const segments = relative.split('/');
+	// A path label must fit on a single source line.
+	if (segments.some((segment) => /[\r\n\u2028\u2029]/u.test(segment))) return false;
 	if (segments.some((segment) => segment.startsWith('.') || EXCLUDED_DIRS.includes(segment))) {
 		return false;
 	}
@@ -154,13 +166,6 @@ function isExistingPathCommentLine(line: string): boolean {
 	return EXISTING_PATH_COMMENT_PATTERNS.some((pattern) => pattern.test(trimmedLine));
 }
 
-function hasExistingPathComment(content: string): boolean {
-	const lines = content.split('\n');
-	if (lines.length === 0) return false;
-
-	return isExistingPathCommentLine(lines[0]);
-}
-
 function isShebangLine(line: string): boolean {
 	return line.startsWith('#!');
 }
@@ -192,14 +197,17 @@ function addOrUpdatePathCommentInContent(content: string, pathComment: string): 
 	if (shebangIndex !== -1) {
 		const afterShebang = lines.slice(shebangIndex + 1);
 
-		while (afterShebang.length > 0 && isExistingPathCommentLine(afterShebang[0])) {
+		while (
+			afterShebang.length > 0 &&
+			(afterShebang[0] === pathComment || isExistingPathCommentLine(afterShebang[0]))
+		) {
 			afterShebang.shift();
 		}
 
 		return [lines[shebangIndex], pathComment, ...afterShebang].join('\n');
 	}
 
-	if (hasExistingPathComment(content)) {
+	if (lines[0] === pathComment || isExistingPathCommentLine(lines[0])) {
 		lines[0] = pathComment;
 		return lines.join('\n');
 	}
@@ -236,7 +244,10 @@ function addPathToFrontmatter(content: string, relativePath: string): string {
 	// Check if path already exists
 	if (/^path:\s*/m.test(frontmatterContent)) {
 		// Update existing path
-		const updatedFrontmatter = frontmatterContent.replace(/^path:\s*.*$/m, `path: ${relativePath}`);
+		const updatedFrontmatter = frontmatterContent.replace(
+			/^path:[^\S\r\n]*.*$/m,
+			() => `path: ${relativePath}`
+		);
 		return opening + updatedFrontmatter + closing + restOfFile;
 	} else {
 		// Add path at the end of frontmatter (before closing ---)
@@ -294,19 +305,18 @@ export function processDirectory(
 	let updated = 0;
 
 	try {
-		const items = fs.readdirSync(dirPath);
+		const items = fs.readdirSync(dirPath, { withFileTypes: true });
 
 		for (const item of items) {
-			const fullPath = path.join(dirPath, item);
-			const stat = fs.statSync(fullPath);
+			const fullPath = path.join(dirPath, item.name);
 
-			if (stat.isDirectory()) {
+			if (item.isDirectory()) {
 				if (shouldProcessDirectory(fullPath)) {
 					const result = processDirectory(fullPath, rootDir);
 					processed += result.processed;
 					updated += result.updated;
 				}
-			} else if (stat.isFile()) {
+			} else if (item.isFile()) {
 				if (shouldProcessFile(fullPath, rootDir)) {
 					processed++;
 					const wasUpdated = addOrUpdatePathComment(fullPath, rootDir);
@@ -335,7 +345,7 @@ export function processFiles(
 		const fullPath = path.resolve(rootDir, file);
 
 		// Skip files that no longer exist (e.g. deleted/renamed away).
-		if (!fs.existsSync(fullPath) || !fs.statSync(fullPath).isFile()) {
+		if (!fs.lstatSync(fullPath, { throwIfNoEntry: false })?.isFile()) {
 			continue;
 		}
 

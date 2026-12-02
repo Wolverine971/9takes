@@ -29,7 +29,7 @@ wikipedia: 'https://en.wikipedia.org/wiki/Peter_Thiel'
 twitter: ''
 instagram: ''
 tiktok: ''
-path: docs/content-analysis/calibration-anchors/2026-07-01/Peter-Thiel.md
+path: src/blog/people/drafts/Peter-Thiel.md
 ---
 
 > "Man, I feel I am an extreme opposite of a nihilist. I believe in ideas. Maybe I believe in ideas too much."
