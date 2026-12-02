@@ -50,7 +50,9 @@ overrides:
   postcss: 8.5.34
   'qs@6': 6.16.1
   rollup@4.55.1: 4.59.0
-  'tar@7': 7.5.21
+  # tar 8 fixes the archive advisories and uses promises instead of Node streams
+  # and callbacks. Remove this override and the patch when node-pre-gyp supports it.
+  '@mapbox/node-pre-gyp@2.0.3>tar': 8.0.4
   'undici@6': 6.29.1
   'undici@7': 7.30.1
   yaml@2.8.1: 2.8.3
@@ -67,3 +69,5 @@ overrides:
 peerDependencyRules:
   allowedVersions:
     '@tailwindcss/typography>tailwindcss': '3'
+patchedDependencies:
+  '@mapbox/node-pre-gyp@2.0.3': patches/@mapbox__node-pre-gyp@2.0.3.patch
