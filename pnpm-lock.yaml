@@ -87,8 +87,8 @@ importers:
         specifier: ^7.9.0
         version: 7.9.0
       d3-cloud:
-        specifier: ^1.2.9
-        version: 1.2.9
+        specifier: ^2.0.1
+        version: 2.0.1
       d3-hierarchy:
         specifier: 3.1.2
         version: 3.1.2
@@ -2057,8 +2057,9 @@ packages:
     resolution: {integrity: sha512-VE5S6TNa+j8msksl7HwjxMHDM2yNK3XCkusIlpX5kwauBfXuyLAtNg9jCp/iHH61tgI4sb6R/EIMWCqEIdjT/g==}
     engines: {node: '>=12'}
 
-  d3-cloud@1.2.9:
-    resolution: {integrity: sha512-leL1GLneC9ZQtnV+6TGWrNlGfI1WX7S2arcTv2vae12DaXo5wjm6GBCkskXbrDlyOymd/A75Pyj1H37MW4BZ/Q==}
+  d3-cloud@2.0.1:
+    resolution: {integrity: sha512-Tfn+qkpIrRfQ2hRxCJMTAZDz44Q+XxZDSm68arslCHncNFXrvgNYMFegxYzx9xm3ru3BHsfF0nytrw/AGnCDEQ==}
+    engines: {node: '>=20'}
 
   d3-color@3.1.0:
     resolution: {integrity: sha512-zg/chbXyeBtMQ1LbD/WSoW2DpC3I0mpmPdW+ynRTj/x2DAWYrIY7qeZIHidozwV24m4iavr15lNwIwLxRmOxhA==}
@@ -2071,9 +2072,6 @@ packages:
   d3-delaunay@6.0.4:
     resolution: {integrity: sha512-mdjtIZ1XLAM8bm/hx3WwjfHt6Sggek7qH043O8KEjDXN40xi3vx/6pYSVTwLjEgiXQTbvaouWKynLBiUZ6SK6A==}
     engines: {node: '>=12'}
-
-  d3-dispatch@1.0.6:
-    resolution: {integrity: sha512-fVjoElzjhCEy+Hbn8KygnmMS7Or0a9sI2UzGwoB7cCtvI1XpVN9GpoYlnb3xt2YV66oXYb1fLJ8GMvP4hdU1RA==}
 
   d3-dispatch@3.0.1:
     resolution: {integrity: sha512-rzUyPU/S7rwUflMyLc1ETDeBj0NRuHKKAcvukozwhshr6g6c5d8zh4c2gQjY2bZ0dXeGLWc1PF174P2tVvKhfg==}
@@ -5781,9 +5779,7 @@ snapshots:
     dependencies:
       d3-path: 3.1.0
 
-  d3-cloud@1.2.9:
-    dependencies:
-      d3-dispatch: 1.0.6
+  d3-cloud@2.0.1: {}
 
   d3-color@3.1.0: {}
 
@@ -5794,8 +5790,6 @@ snapshots:
   d3-delaunay@6.0.4:
     dependencies:
       delaunator: 5.1.0
-
-  d3-dispatch@1.0.6: {}
 
   d3-dispatch@3.0.1: {}
 
