@@ -1,37 +1,11 @@
 {
-	"lastUpdated": "2026-12-01T08:02:48Z",
+	"lastUpdated": "2026-12-03T08:03:27Z",
 	"stats": {
 		"totalUnpublished": 132,
 		"totalPublished": 391,
 		"completionRate": "74.8%"
 	},
 	"queue": [
-		{
-			"name": "whitney-peak",
-			"displayName": "Whitney Peak",
-			"type": null,
-			"priority": 86,
-			"priorityReason": "Sunrise on the Reaping (Lenore Dove, second-billed) opened $119.3M Nov 20. Wikipedia 0.5K Jun -> 15.6K/day. Record is thin-to-medium: look for long-form press-tour sit-downs before drafting. Rechecked Nov 29: 13.7K/day over the last 7 days.",
-			"estimatedTraffic": "high",
-			"searchVolume": "medium",
-			"personaTitle": null,
-			"addedToQueue": "2026-11-29",
-			"retryCount": 0,
-			"strategicValue": "hunger-games-cluster"
-		},
-		{
-			"name": "dan-houser",
-			"displayName": "Dan Houser",
-			"type": null,
-			"priority": 85,
-			"priorityReason": "GTA VI released Nov 19 without him; he says he is avoiding it. Wikipedia 1.6K -> 25.2K/day. Deep recent record (Variety podcast, long-form interviews) after years of silence. Rechecked Nov 29: 15.0K/day over the last 7 days.",
-			"estimatedTraffic": "high",
-			"searchVolume": "medium",
-			"personaTitle": null,
-			"addedToQueue": "2026-11-29",
-			"retryCount": 0,
-			"strategicValue": "creator-economy-cluster"
-		},
 		{
 			"name": "jack-clark",
 			"displayName": "Jack Clark",
@@ -151,6 +125,50 @@
 		}
 	],
 	"completed": [
+		{
+			"name": "dan-houser",
+			"displayName": "Dan Houser",
+			"type": null,
+			"priority": 85,
+			"priorityReason": "GTA VI released Nov 19 without him; he says he is avoiding it. Wikipedia 1.6K -> 25.2K/day. Deep recent record (Variety podcast, long-form interviews) after years of silence. Rechecked Nov 29: 15.0K/day over the last 7 days.",
+			"estimatedTraffic": "high",
+			"searchVolume": "medium",
+			"personaTitle": null,
+			"addedToQueue": "2026-11-29",
+			"retryCount": 0,
+			"strategicValue": "creator-economy-cluster",
+			"startedAt": "2026-12-03T07:00:00Z",
+			"completedAt": "2026-12-03T08:03:27Z",
+			"contentGrade": "8.2",
+			"letter": "B",
+			"discoverability": "8",
+			"duration": "~63 min",
+			"needsReview": true,
+			"publishReady": false,
+			"publishBlockers": ["missing_full_image", "missing_thumbnail_image"]
+		},
+		{
+			"name": "whitney-peak",
+			"displayName": "Whitney Peak",
+			"type": null,
+			"priority": 86,
+			"priorityReason": "Sunrise on the Reaping (Lenore Dove, second-billed) opened $119.3M Nov 20. Wikipedia 0.5K Jun -> 15.6K/day. Record is thin-to-medium: look for long-form press-tour sit-downs before drafting. Rechecked Nov 29: 13.7K/day over the last 7 days.",
+			"estimatedTraffic": "high",
+			"searchVolume": "medium",
+			"personaTitle": null,
+			"addedToQueue": "2026-11-29",
+			"retryCount": 0,
+			"strategicValue": "hunger-games-cluster",
+			"startedAt": "2026-12-02T07:00:00Z",
+			"completedAt": "2026-12-02T08:07:07Z",
+			"contentGrade": "8.1",
+			"letter": "B",
+			"discoverability": "8",
+			"duration": "~67 min",
+			"needsReview": true,
+			"publishReady": false,
+			"publishBlockers": ["missing_full_image", "missing_thumbnail_image"]
+		},
 		{
 			"name": "denis-villeneuve",
 			"displayName": "Denis Villeneuve",

@@ -324,7 +324,7 @@ By adulthood the scaffolding is invisible and load-bearing, and the court no lon
 
 ## The three kinds of Ones
 
-In subtype teaching, the Type 1 pattern comes in three flavors depending on which instinct it fuses with, and the three don't look alike. This is why so many Ones reject the "perfectionist" label on first contact.
+In [subtype teaching](/enneagram-corner/enneagram-instinctual-subtypes), the Type 1 pattern comes in three flavors depending on which instinct it fuses with, and the three don't look alike. This is why so many Ones reject the "perfectionist" label on first contact.
 
 **The self-preservation One (Worry):** The true perfectionist. Anger runs most repressed here, converted into anxiety, foresight, and relentless self-improvement. Warm, conscientious, and hardest on themselves. The stereotype fits this One best.
 

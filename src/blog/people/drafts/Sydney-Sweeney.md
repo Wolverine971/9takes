@@ -380,7 +380,7 @@ _The Housemaid_, produced through Fifty-Fifty, has grossed more than $400 millio
 
 It arrived after three consecutive box office disappointments: _Madame Web_, _Immaculate_, and _Christy_. The narrative was forming: maybe she wasn't a draw. Then she drew $400 million.
 
-Her public response was characteristically contained. She tagged Amanda Seyfried on Instagram: "So happy everyone has been enjoying it." No victory lap. No exhale. The biggest commercial validation of her career got the same measured composure as everything else.
+Her public response was characteristically contained. She tagged <a href="/personality-analysis/amanda-seyfried">Amanda Seyfried</a> on Instagram: "So happy everyone has been enjoying it." No victory lap. No exhale. The biggest commercial validation of her career got the same measured composure as everything else.
 
 ### The rom-com that revived a genre — and the press tour that revived a Sweeney
 

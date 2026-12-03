@@ -532,7 +532,7 @@ Use this as a cheat sheet once you've gathered observations. **Want to go deeper
 - **Image:** "I'm fun and spontaneous"
 - **Pursuit:** Freedom and satisfaction
 - **Fear:** Being trapped or in pain
-- **Coping:** Reframing negatives, keeping options open, escaping constraints
+- **Coping:** Reframing negatives, [keeping options open](/enneagram-corner/why-the-next-thing-wont-fix-it-type-7), escaping constraints
 - **Tells:** Multiple projects going, reframes problems as opportunities, resists commitment
 
 ### The Challenger (Type 8)

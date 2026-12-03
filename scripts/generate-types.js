@@ -129,6 +129,8 @@ async function generateTypes() {
 	try {
 		const supabaseBin = await resolveSupabaseBin();
 		const args = ['gen', 'types', 'typescript', '--schema', 'public'];
+		// The CLI loads a profile even with --db-url. Avoid inheriting another project's login.
+		args.push('--profile', process.env.SUPABASE_PROFILE || 'supabase');
 		const typesPath = path.join(rootDir, 'database.types.ts');
 
 		if (process.env.SUPABASE_ACCESS_TOKEN) {

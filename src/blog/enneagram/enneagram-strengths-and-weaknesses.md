@@ -208,7 +208,7 @@ Not noticing the shame also means not noticing their own feelings much. Ask a Th
 
 ## Fear types (6, 7, 5): intellectual intelligence
 
-The head types think their way through life. They plan, they analyze, and they spot the problem and the options before anyone else. Fear keeps all that thinking running, and each of the three does something different with it.
+The [head types](/community/fear-triad-intellectual-fortress-or-prison) think their way through life. They plan, they analyze, and they spot the problem and the options before anyone else. Fear keeps all that thinking running, and each of the three does something different with it.
 
 ### Type 6 strengths and weaknesses: the what-if engine vs. the loop
 

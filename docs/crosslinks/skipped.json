@@ -1940,6 +1940,16 @@
 			"id": "/pop-culture/tech-titans-platform-emperors -> /enneagram-corner/shadow-work-by-enneagram-type",
 			"reason": "'dark side' of a platform, not shadow work",
 			"date": "2026-11-26"
+		},
+		{
+			"id": "/personality-analysis/paul-mescal -> /personality-analysis/andrew-scott",
+			"reason": "only mention sits in the mother's cancer diagnosis paragraph",
+			"date": "2026-12-03"
+		},
+		{
+			"id": "/enneagram-corner/what-enneagram-type-are-most-ceos -> /pop-culture/tech-titans-enneagram-analysis",
+			"reason": "'Elizabeth' (Holmes) in a type roster, not the tech titans post",
+			"date": "2026-12-03"
 		}
 	]
 }

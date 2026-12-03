@@ -14,6 +14,7 @@ const PERSONALITY_DISPLAY_NAME_OVERRIDES: Record<string, string> = {
 	'anya-taylor-joy': 'Anya Taylor-Joy',
 	ashby: 'Ashby Florence',
 	'beyonce-knowles': 'Beyoncé Knowles',
+	'brene-brown': 'Brené Brown',
 	'charli-damelio': "Charli D'Amelio",
 	'charli-xcx': 'Charli XCX',
 	'conan-obrien': "Conan O'Brien",

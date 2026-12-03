@@ -561,3 +561,27 @@ DJ approved linking people pages to each other ("link the pages that need links 
   - Still stale after the Hinton publish: `artificial-movie-real-people` L82 FAQ and the L121 cast table say Hinton is not yet typed (page: Type 1).
   - `Andrew-Callaghan.md` frontmatter carries `lastmod: 2026-07-25` and `type: [creator, author, news-commentator]`; the live row has `2026-02-17` and `[journalist, creator, news-commentator]`. Both are protected fields a sync never writes, so this is DJ's call, not drift to fix here.
   - Top-40 noise, fourth week: 20 of 40 topBlog candidates were word matches and 12 more were standing holds. 8 of today's 10 blog links came from below the cut or from last week's notes.
+
+### 2026-12-03 (10 links added, gate debt 0 → 0)
+
+- Added: `enneagram/enneagram-type-7` → `/enneagram-corner/enneagram-instinctual-subtypes` ("Self-Preservation Sevens", L247 "Three Flavors of Seven")
+- Added: `enneagram/enneagram-type-1` → `/enneagram-corner/enneagram-instinctual-subtypes` ("subtype teaching", L327 "The three kinds of Ones" opener)
+- Added: `enneagram/enneagram-strengths-and-weaknesses` → `/community/fear-triad-intellectual-fortress-or-prison` ("head types", L211 Fear types opener)
+- Added: `enneagram/enneagram-self-development` → `/how-to-guides/definitive-guide-to-relationship-conflict-part-2` ("recurring conflicts", L253 relationships list; target is "Why Your Arguments Keep Repeating")
+- Added: `guides/how-to-psychoanalyze-people` → `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` ("keeping options open", L535 Type 7 coping bullet)
+- Added: `pop-culture/artificial-movie-real-people` → `/personality-analysis/geoffrey-hinton` ("Geoffrey Hinton", L108, first prose mention; earlier mentions are JSON-LD)
+- Added (people, synced): `/personality-analysis/brittany-broski` → `/personality-analysis/drew-afualo` ("Drew Afualo", L300). `Verified update: brittany-broski; lastmod=2026-01-23`; live href confirmed on the second fetch.
+- Added (people, synced): `/personality-analysis/sydney-sweeney` → `/personality-analysis/amanda-seyfried` ("Amanda Seyfried", L383, `<a href>` to match the section). `Verified update: sydney-sweeney; lastmod=2026-05-19`; live href confirmed on the second fetch.
+- Added (people, synced): `/personality-analysis/keira-knightley` → `/personality-analysis/kate-middleton` ("Kate Middleton", L224, "The Weaker Sex" essay, `<a href>`). `Verified update: keira-knightley; lastmod=2026-08-17`; live href confirmed on the second fetch.
+- Added (people, synced): `/personality-analysis/eminem` → `/personality-analysis/britney-spears` ("Britney Spears", L170, "The Real Slim Shady"). `Verified update: eminem; lastmod=2026-01-26`; live href confirmed on the second fetch.
+- Bridging sentences: none.
+- Reverted in-run: `community/software-and-hardware-of-the-mind` L114 → frameworks comparison (paragraph already carries 2 links: Wikipedia Big Five + PubMed). `tbpn-john-coogan-jordi-hays-enneagram-dynamic` → Scott Galloway (the first prose mention, L169, is inside an existing link to the Prof G episode; L417 is not first).
+- Rejected: 2 into `skipped.json`: `paul-mescal` → Andrew Scott (only mention is in the mother's cancer paragraph), CEO roster's "Elizabeth" → tech-titans analysis. Everything else held, not skipped: word matches whose pair may be valid elsewhere ("percentage points" ×3 → how-common, "disorder", "careers", "Hook" in citations, "human nature" ×2), 2+-link paragraphs (podcaster-map → Cooper/Rogan/Shepard, societal → ADHD/Greta/Parr/Puri, wings → Gates, astrology → next-thing, toxic-traits-relationships → introducing-9takes, neurodiversity → science, frameworks comparison → fear-triad, Garfield callout), components/headings (type-2 MarqueeHorizontal, team-building bold heading, twitter-x FAQ), name anchors to non-person pages (Altman/Zuckerberg → movie and platform-emperors posts).
+- People-draft drift (skipped, not fixed): `steve-jobs` (live `type` has `business-operator`, draft has `big-tech-founder`), `dhar-mann`, `meghan-markle` (draft `lastmod` 2026-08-13 vs live 2026-04-29), `sombr`, all on protected fields. `robert-greene` → Rick Rubin: first mention (L143) is inside a transcript link.
+- Phrases: no changes. The repeat offenders are GSC tokens, not curated phrases.
+- Gate: below-bar posts 0 → 0, grandfathered 0 → 0, broken links 0. Queue 191 → 184 opportunities; people bridge 14 → 13; people → people 13 → 7; people pages needing links 216 → 214.
+- Noticed:
+  - Sixth week: `toxic-traits-of-each-enneagram-type` L71 says "no peer-reviewed study linking any type to Dark Triad traits like narcissism"; the narcissist post cites two small studies where Types 3 and 8 stood out. "No large or replicated study" would reconcile them and unblock the queue's top link (2,675 impressions).
+  - Ninth week: `enneagram-leadership` types Jobs as 4 (page: 1), Bezos as 3 (page: 8), Nadella as 9 (page: 5), in both the "Reality Check" lines and the examples list. It blocks three people links. `tech-titans-leadership-styles` already uses the page types.
+  - Still stale: `artificial-movie-real-people` L121 cast table says Hinton is "Not yet typed" (page: Type 1); the L82 FAQ likewise.
+  - Four people drafts drifted on protected fields (above). A sync never writes those, but they block link edits until DJ reconciles them.

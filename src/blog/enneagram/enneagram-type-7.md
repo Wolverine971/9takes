@@ -244,7 +244,7 @@ The only catch: when you're always generating the next experience, you might mis
 
 Not all Sevens chase the same things:
 
-**Self-Preservation Sevens** build networks of options and resources. You're the practical adventurer who makes sure you always have enough alternatives to never feel trapped. Freedom through preparation.
+**[Self-Preservation Sevens](/enneagram-corner/enneagram-instinctual-subtypes)** build networks of options and resources. You're the practical adventurer who makes sure you always have enough alternatives to never feel trapped. Freedom through preparation.
 
 **Sexual Sevens** chase intensity. You want the peak experiences, the transformative connections, the highest possible highs. You're drawn to whatever feels most alive and electric.
 

@@ -105,7 +105,7 @@ Within five days, OpenAI had agreed to bring him back.
 
 In between, the people around him read the same news in very different ways. Mira Murati, suddenly interim CEO, tried to keep the company from splitting. [Ilya Sutskever](/personality-analysis/ilya-sutskever) voted Altman out on Friday and signed a letter demanding his return on Monday, by which time Greg Brockman had already quit. Microsoft's Satya Nadella offered Altman a landing spot while saying he still backed OpenAI.
 
-_Artificial_ premiered at the New York Film Festival on October 5, and the first reviews describe two big choices. The film begins twenty years before that Friday, with a 17-year-old Sutskever walking into Geoffrey Hinton's office in Toronto. And it picks a hero and a villain. Awards Radar calls Borisov's Sutskever "the moral center of the film." The Playlist's Gregory Ellwood posted that Garfield gives Altman "the most epic character assassination ever."
+_Artificial_ premiered at the New York Film Festival on October 5, and the first reviews describe two big choices. The film begins twenty years before that Friday, with a 17-year-old Sutskever walking into [Geoffrey Hinton](/personality-analysis/geoffrey-hinton)'s office in Toronto. And it picks a hero and a villain. Awards Radar calls Borisov's Sutskever "the moral center of the film." The Playlist's Gregory Ellwood posted that Garfield gives Altman "the most epic character assassination ever."
 
 The film builds its story around those two men. Here is everyone involved, and what the record shows about each of them.
 

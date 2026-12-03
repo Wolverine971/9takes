@@ -251,7 +251,7 @@ The Enneagram offers deep insights into relationship dynamics:
 
 - Your type reveals what you unconsciously seek from relationships
 - It illuminates your blind spots in communication and intimacy
-- It explains recurring conflicts with specific personality types
+- It explains [recurring conflicts](/how-to-guides/definitive-guide-to-relationship-conflict-part-2) with specific personality types
 - It provides a roadmap for growth in relationship skills
 
 **When relationship conflict arises, try this approach:**
