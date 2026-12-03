@@ -161,7 +161,7 @@
 		"@vercel/functions": "3.9.5",
 		"cheerio": "^1.2.0",
 		"d3": "^7.9.0",
-		"d3-cloud": "^1.2.9",
+		"d3-cloud": "^2.0.1",
 		"d3-hierarchy": "3.1.2",
 		"dotenv": "^16.6.1",
 		"googleapis": "^173.0.0",
