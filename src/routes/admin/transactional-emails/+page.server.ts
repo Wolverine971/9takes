@@ -59,7 +59,9 @@ export const actions: Actions = guardAdminActions({
 				emailTypeToSend = signupEmail();
 				break;
 			case 'forgotPass':
-				emailTypeToSend = forgotPass('https://9takes.com/reset-password?token=sample');
+				emailTypeToSend = forgotPass(
+					'https://9takes.com/resetPassword?token_hash=sample&type=recovery'
+				);
 				break;
 			default:
 				emailTypeToSend = joinEmail();

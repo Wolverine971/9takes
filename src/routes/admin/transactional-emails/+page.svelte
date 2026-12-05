@@ -1,6 +1,13 @@
 <!-- src/routes/admin/transactional-emails/+page.svelte -->
 <script lang="ts">
-	import { joinEmail, joinEmail2, signupEmail, forgotPass, emailTemplate } from '../../../emails';
+	import {
+		joinEmail,
+		joinEmail2,
+		signupEmail,
+		forgotPass,
+		emailTemplate,
+		previewEmailHtml
+	} from '../../../emails';
 	import { notifications } from '$lib/components/molecules/notifications';
 	import { onMount } from 'svelte';
 	import Modal from '$lib/components/atoms/Modal.svelte';
@@ -15,6 +22,8 @@
 	let validationError: string = $state('');
 	let selectedTemplate: string = $state('joinEmail');
 
+	const SAMPLE_RESET_LINK = 'https://9takes.com/resetPassword?token_hash=sample&type=recovery';
+
 	// Editor instance
 	let editor: any = null;
 
@@ -25,9 +34,20 @@
 		{
 			name: 'forgotPass',
 			title: 'Password Reset',
-			render: () => forgotPass('https://9takes.com/reset-password?token=sample')
+			render: () => forgotPass(SAMPLE_RESET_LINK)
 		}
 	];
+
+	// Previews use the same shell sendEmail wraps every message in.
+	let templatePreview = $derived(
+		previewEmailHtml(
+			subject || 'Preview',
+			templateGallery.find((template) => template.name === selectedTemplate)?.render() ?? ''
+		)
+	);
+	let customPreview = $derived(
+		previewEmailHtml(subject, emailTemplate(subject, header, emailBody), { footer: true })
+	);
 
 	onMount(() => {
 		// Initialize the rich text editor
@@ -313,7 +333,7 @@
 					{#if subject && header && emailBody}
 						<iframe
 							title="Email Preview"
-							srcdoc={emailTemplate(subject, header, emailBody)}
+							srcdoc={customPreview}
 							class="h-full w-full"
 							sandbox="allow-same-origin"
 						></iframe>
@@ -429,15 +449,7 @@
 					{#if selectedTemplate}
 						<iframe
 							title="Template Preview"
-							srcdoc={selectedTemplate === 'joinEmail'
-								? joinEmail()
-								: selectedTemplate === 'joinEmail2'
-									? joinEmail2()
-									: selectedTemplate === 'signupEmail'
-										? signupEmail()
-										: selectedTemplate === 'forgotPass'
-											? forgotPass('https://9takes.com/reset-password?token=sample')
-											: ''}
+							srcdoc={templatePreview}
 							class="h-full w-full"
 							sandbox="allow-same-origin"
 						></iframe>

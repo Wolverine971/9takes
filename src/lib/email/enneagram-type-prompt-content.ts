@@ -36,14 +36,14 @@ export const ENNEAGRAM_TYPE_PROMPT_CONTENT: EnneagramTypePromptContent = {
 <p>Next time a conversation gets tense, try asking yourself: <strong>What am I trying to protect right now?</strong> My independence, my connection with someone, or my sense of safety?</p>
 <p>On 9takes, you can ask questions anonymously and compare answers by Enneagram type. You share your own take before seeing everyone else's. One question, nine perspectives.</p>
 <p>Already know your type? Add it to your profile so people can see the perspective behind your answers.</p>
-<p style="margin:20px 0;"><a class="button" href="https://9takes.com/account" style="background-color:#F59E0B;color:#0A0807 !important;border-radius:10px;">Add my type</a></p>
+<p style="margin:20px 0;"><a class="button" href="https://9takes.com/account">Add my type</a></p>
 <!-- personality-asset:start -->
 <p style="margin:24px 0;"><a href="https://9takes.com/enneagram-corner/beginners-guide-to-determining-your-enneagram-type" style="text-decoration:none;"><img src="${ENNEAGRAM_TYPE_PROMPT_IMAGE_URL}" width="520" alt="Your personality? Instinctual — anger triad (8, 9, 1). Intellectual — fear triad (7, 6, 5). Emotional — shame triad (2, 3, 4). Explore your Enneagram type." style="display:block;width:100%;max-width:520px;height:auto;border:0;" /></a></p>
 <!-- personality-asset:end -->
 <p>Your perspective matters, and your take matters.</p>
 <p>I'd love to get your takes.</p>
 <p>DJ<br />9takes</p>
-<p>P.S. Still figuring out your type? <a href="https://9takes.com/enneagram-corner/beginners-guide-to-determining-your-enneagram-type" style="color:#B45309;">Start with this guide.</a></p>`,
+<p>P.S. Still figuring out your type? <a href="https://9takes.com/enneagram-corner/beginners-guide-to-determining-your-enneagram-type">Start with this guide.</a></p>`,
 	plainText: `Life is hard. It's harder when you don't understand people, and it's even harder if you don't understand yourself.
 
 I'm DJ, the person behind 9takes. You created an account, so I wanted to share the idea behind it.

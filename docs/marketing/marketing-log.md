@@ -10,6 +10,37 @@ Maintained by the `marketing-pm` agent + DJ. Cross-link to `docs/growth/growth-l
 
 ## Active workstreams
 
+### 2026-12-04: Off-cycle unattended brief (Friday): STALE growth data (last audit 11-30); 810 unreplied at 10 days and outbox still 0 rows; 1 take since 11-30 (PM spot-check); 163 live people pages released before any 12-01 GSC baseline (newest pull still 11-10); Druski portrait 404 live; nightly 4/4 passes, DB 478 / 158; Quora and X crons back, Instagram blocked 4 days
+
+- **Brief:** [`docs/daily-briefs/2026-12-04_marketing-status.md`](../daily-briefs/2026-12-04_marketing-status.md).
+  - Growth freshness gate FAILED (expected on a Friday): the newest entry is `### 2026-11-30`, 4 days old. TL;DR leads with the stale flag. No current growth numbers, only labeled PM spot-checks.
+  - Supabase MCP down (14th week). Data came from read-only `scripts/db-query.sh`, `pnpm people:ready` and the publisher JSON.
+- **Return leg:**
+  - 810 has 0 replies after 10 days. It is a bare YouTube link, not written text.
+  - `reply_notification_outbox` has 0 rows ever. Desk 62 pending / 1 posted.
+  - No commit moves the test-chain capture.
+  - PM spot-check: 1 take since 11-30 (12-02, 12 characters, anonymous).
+- **Search:**
+  - DB history shows 163 live people pages changed from about 21:00 ET 11-30 through 12-01: T-46 corrections, ~50 reviewed titles, Rabbit Hole moves, Sam and Shaan (per memory). Spot-checked titles now match the drafts. Galloway is still old.
+  - The 12-01 GSC re-pull never ran (`latest.json` is from 11-10).
+  - Clean read still possible: `pnpm audit:core-update -- --before 2026-11-03:2026-11-09 --after 2026-11-24:2026-11-30`.
+- **Live bug:** Druski's portrait moved to `types/3s` in `615521de0` (deployed), while the DB still says Type 8. `/types/8s/Druski.webp` 404s on the page and in the og:image. A class check across 478 live pages found only Druski.
+- **Content:**
+  - DB 474 -> 478 / 158: Afualo, Blackwell, Andrew Scott, Codie Sanchez (12-01).
+  - Nightly 4/4, all portrait-only, all under 8.5: Villeneuve 8.3, Whitney Peak 8.1, Dan Houser 8.2, Jack Clark 8.0 (after a repair). Weekly cap 5/5. Queue 8.
+  - Publisher 0/2 on 12-02..12-04. `people:ready` still calls Ovard, Olah and Harries "ready" although all three are rights-blocked.
+  - Warren Buffett (died 12-01) was updated and live the same day. 1 engaged visitor since.
+  - Corner drafts still unpublished (4th brief).
+- **Social (draft-only):**
+  - Quora: back after 197 days. 6 answers drafted 12-03, none posted; 5 more queued 12-04.
+  - X: warmup ran 12-01.
+  - Instagram: blocked 12-01..12-04 because the 9takes Chrome profile's extension isn't connected (a 2-minute fix). Queue RED 0/10, plus 1 validation error (Robert Greene brief deleted).
+- **Tooling:** DJ's 11-30 cleanup (`dbdd90b76`) deleted 718 files, including 15 old dated briefs (04-17..09-28). Status-snapshot links to the 09-14, 09-21 and 09-28 briefs below are now dead; git history keeps them.
+- **Next move (ranked):**
+  1. Reply to or retire 810, and say go on the lean capture move.
+  2. Run the core-update audit on the window ending 11-30.
+  3. Post the 6 Quora answers and reconnect the Instagram profile.
+
 ### 2026-11-30 — Unattended weekly brief: the one emailable contributor (810) has 0 replies and the reply outbox has 0 rows ever; the 11-23 test chain's capture sits after take 2, which 0 of 2 reached; 4 people publishes (DB 474 / 157) but a new portrait-rights gate leaves the publisher 0/2 most mornings; T-46 corrected 109 legacy drafts, 0 live (90 are title-neutral)
 
 - **Brief:** [`docs/daily-briefs/2026-11-30_marketing-status.md`](../daily-briefs/2026-11-30_marketing-status.md).
@@ -634,6 +665,26 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Blocked / waiting
 
+### 2026-12-04: Current blockers needing DJ / eng decision
+
+- **810 (DJ):** reply, or retire it? 10 days, and it's a bare YouTube link. It is the only live test of the outbox (0 rows ever).
+- **Test-chain capture (DJ go, 2nd ask):** lean (under take 1) or ambitious (on every surface). No commit yet.
+- **Druski (DJ, live bug):** ship the Type 3 retype (flip the DB type and sync), or move the portrait back to `types/8s`.
+- **Portrait rights (DJ policy, 2nd ask):** Ovard, Olah and Harries pass every other gate. Ellison, Fike and Salomé are also rights-pending.
+- **Core-update audit (DJ go, or Monday growth):** run it on the window ending 11-30 before the clean read is lost.
+- **Quora (DJ posts):** 6 drafted answers (12-03).
+- **Instagram (DJ, 2 min):** reconnect the 9takes Chrome profile's Claude extension.
+- **q573 -> q118 (4th ask) and the 8 Corner drafts (4th brief):** the PM drops both after Monday if there's no answer.
+- **Carried:**
+  - Galloway's type.
+  - The 3 never-rechecked drafts (Fike, Brittany Snow, Flynn).
+  - Pugh inbound links.
+  - Daniela Amodei.
+  - The history purge.
+  - Enneagram Monthly.
+  - `BYPASS_TOKEN`.
+- **Resolved since 11-30:** T-46 sync, the 63/50 titles, and Shaan and Sam (all released 11-30/12-01).
+
 ### 2026-11-30 — Current blockers needing DJ / eng decision
 
 - **810 reply (DJ, growth bet #1):** the only opted-in contributor since 10-01; 0 replies after 6 days. It is the first live test of `reply_notification_outbox` (0 rows ever).
@@ -911,6 +962,13 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Decisions
 
+### 2026-12-04: Observed from artifacts + memory (not stated to the PM directly)
+
+- **11-30/12-01:** DJ released the held people-page updates in one batch: T-46 corrections, ~50 reviewed titles, Rabbit Hole moves, Sam Parr and Shaan Puri. That's 163 live pages in DB history, released before any GSC baseline, instead of the PM's "sync 90 on 12-02 after the baseline".
+- **11-30:** DJ ran a project cleanup (`dbdd90b76`), deleting 718 files, including old dated briefs and archives.
+- **12-01:** the Warren Buffett page was updated for his death the same day. `lastmod` was left alone.
+- **12-01:** Druski's portrait was moved to the Type 3 folder ahead of the retype. The DB type flip is still pending.
+
 ### 2026-11-30 — Observed from artifacts + memory (not stated to the PM directly)
 
 - **11-23:** DJ answered the post-answer question by shipping the ambitious three-question test chain plus a daily test-take digest (`66bef5135`). The capture sits after take 2.
@@ -1051,6 +1109,7 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Status snapshots
 
+- [2026-12-04](../daily-briefs/2026-12-04_marketing-status.md): Off-cycle Friday brief. Growth gate FAILED (last audit 11-30, 4 days stale; no current growth numbers). 810 unreplied at 10 days (a bare YouTube link); outbox 0 rows ever; desk 62/1; PM spot-check 1 take since 11-30. 163 live people pages released from about 21:00 ET 11-30 before any GSC baseline (newest pull 11-10). Druski portrait 404 live (files in `types/3s`, DB Type 8). DB 478 / 158 (4 publishes 12-01). Nightly 4/4 portrait-only passes, weekly cap 5/5. Quora back (6 drafted, unposted), X warmup 12-01, Instagram blocked 4 days. Recs: (1) reply to or retire 810 and approve the lean capture move, (2) core-update audit on the window ending 11-30, (3) post the Quora answers and reconnect Instagram.
 - [2026-11-30](../daily-briefs/2026-11-30_marketing-status.md) — Growth gate passed (audit exit 0 at 06:04:24). Headline: human visitors fell to 411 (#24 of 25) while takes rose to 12 (#3); the test chain never reached step 2, so its capture never showed. The one emailable contributor (810) has 0 replies, and the outbox has 0 rows ever. Returning contributors 0 for a 10th week. Desk 61 pending / 1 posted. 4 people publishes (DB 474 / 157). A new portrait-rights gate means 0/2 releasable most mornings (6 passed profiles blocked, 14 slugs pending). T-46 corrected 109 legacy drafts, 0 live (90 title-neutral). Queue empty 11-25..11-29, refilled with 11. Corner drafts still unpublished. GSC re-pull 12-01. Recs: (1) reply to 810 and verify the outbox, (2) move the capture under take 1, (3) sync the 90 title-neutral corrections on 12-02.
 - [2026-11-23](../daily-briefs/2026-11-23_marketing-status.md) — Growth gate passed (audit exit 0 at 08:38:14). Headline: Google entries fell another 63%, but takes doubled (4 -> 8) because the test-result answer card converts 4 of 14. 0 of 6 contributors and 0 of 16 test-takers are reachable; returning contributors 0 for a 9th week. Desk 49 pending / 1 posted. 6 people publishes (DB 470 / 156); 4 nightly passes, all portrait-only (7 waiting); queue down to 1. Publisher's first try fails every morning (fetch failed), and `http://` citations block 3 drafts. 8 Corner concept drafts (11-21) unpublished. 11-21 SEO fixes and the 11-19 taxonomy change are confounds for the 12-01 read. Recs: (1) answer the post-answer interview to unblock the test-result email capture, (2) reply to 787/788 and approve q118, (3) ship the Corner concept drafts instead of more bio pages.
 - [2026-11-16](../daily-briefs/2026-11-16_marketing-status.md) — Growth gate passed (audit exit 0 at 08:34:09). Headline: Google cut search entries by about 70% from 11-13 (core update, inferred; pages indexed, Bing and DDG held). 787/788, the first reachable contributor since 10-19, got no reply. q573 went 0/100 (lost). Returning contributors 0 for an 8th week. Desk 42 pending / 1 posted. 0 people publishes for a 2nd week (DB 464 / 159); 10 portrait-only passes; 1 nightly pass in 7 (Aspyn Ovard 8.2). Runner preflight killed 2 nights, cron fired 4x on 11-13, Telegram failed. 63 draft meta titles rewritten, unsynced (hold until 12-01). Transcripts untracked; GSC pulled 11-10. Recs: (1) reply to 787/788 today, (2) q573 -> q118, (3) release the portrait-ready holds.
@@ -1082,6 +1141,14 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 ## Experiment + campaign log
 
 Cross-link only. Detail lives in `docs/growth/growth-log.md`.
+
+### 2026-11-30 -> 12-04: Mid-week observations (no growth audit; PM spot-checks only)
+
+- Growth-log newest is still `### 2026-11-30`. The 12-07 audit reads 810 and the test chain.
+- **810:** still 0 replies. **Outbox:** 0 rows. **Test-chain capture move:** not shipped. **q573:** no rotation commit.
+- **Takes since the audit:** 1 (12-02, anonymous, q119), PM spot-check.
+- **Quora:** the first drafts since 05-19 (6 answers, 12-03); none posted. **Instagram:** warmup blocked 12-01..12-04.
+- **Buffett death (12-01):** page updated same day. 1 engaged visitor 12-01..12-04 (PM spot-check).
 
 ### 2026-11-23 -> 11-29 — Test answer chain week 1 (failing by construction); 810 first opt-in since 10-01 (unreplied); q573 week 4 (lost, still live); answer-next card 0 follow-ons; invites and scenarios launched 11-30; core update week 3 (Thanksgiving week)
 

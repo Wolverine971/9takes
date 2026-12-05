@@ -1,24 +1,11 @@
 {
-	"lastUpdated": "2026-12-03T08:03:27Z",
+	"lastUpdated": "2026-12-04T08:12:32Z",
 	"stats": {
 		"totalUnpublished": 132,
 		"totalPublished": 391,
 		"completionRate": "74.8%"
 	},
 	"queue": [
-		{
-			"name": "jack-clark",
-			"displayName": "Jack Clark",
-			"type": null,
-			"priority": 84,
-			"priorityReason": "Anthropic co-founder; company listed Nov 19. Wikipedia 26/day -> 3.1K (10K peak Nov 20). Years of weekly first-person writing (Import AI). Completes the Anthropic cluster.",
-			"estimatedTraffic": "medium",
-			"searchVolume": "medium",
-			"personaTitle": null,
-			"addedToQueue": "2026-11-29",
-			"retryCount": 0,
-			"strategicValue": "ai-founders-cluster"
-		},
 		{
 			"name": "raye",
 			"displayName": "RAYE",
@@ -125,6 +112,28 @@
 		}
 	],
 	"completed": [
+		{
+			"name": "jack-clark",
+			"displayName": "Jack Clark",
+			"type": null,
+			"priority": 84,
+			"priorityReason": "Anthropic co-founder; company listed Nov 19. Wikipedia 26/day -> 3.1K (10K peak Nov 20). Years of weekly first-person writing (Import AI). Completes the Anthropic cluster.",
+			"estimatedTraffic": "medium",
+			"searchVolume": "medium",
+			"personaTitle": null,
+			"addedToQueue": "2026-11-29",
+			"retryCount": 0,
+			"strategicValue": "ai-founders-cluster",
+			"startedAt": "2026-12-04T07:00:00Z",
+			"completedAt": "2026-12-04T08:12:32Z",
+			"contentGrade": "8",
+			"letter": "B",
+			"discoverability": "8.2",
+			"duration": "~72 min",
+			"needsReview": true,
+			"publishReady": false,
+			"publishBlockers": ["missing_full_image", "missing_thumbnail_image"]
+		},
 		{
 			"name": "dan-houser",
 			"displayName": "Dan Houser",
