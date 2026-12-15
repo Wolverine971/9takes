@@ -73,40 +73,40 @@
       "name": "Brittany Snow",
       "type": 3,
       "source": {
-        "page": "https://commons.wikimedia.org/wiki/File:Brittany_Snow_in_2018_(26429768627).jpg",
-        "author": "Greg2600",
-        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Brittany_Snow_in_2018_%2826429768627%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
-        "license": "CC BY-SA 2.0",
-        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "page": "https://commons.wikimedia.org/wiki/File:Brittany_Snow,_Adam_Scott_and_Lee_Toland_Krieger_with_the_LG_Electronics_Kompressor_Vacuum_on_25th_Spirit_Awards_Blue_Carpet_held_at_Nokia_Theatre_L.A._Live_on_March_5,_2010_in_LA.jpg",
+        "author": "George Pimentel / WireImage, via LGEPR",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/0e/Brittany_Snow%2C_Adam_Scott_and_Lee_Toland_Krieger_with_the_LG_Electronics_Kompressor_Vacuum_on_25th_Spirit_Awards_Blue_Carpet_held_at_Nokia_Theatre_L.A._Live_on_March_5%2C_2010_in_LA.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
         "publicationRightsPending": false,
-        "localOriginal": "output/portrait-sources/2026-12-15/fullBsrc.htm",
-        "sha256": "5cf5af7159beec958a0aa59245d25c83a356c2a984266f3c8caf504f255748c3"
+        "localOriginal": "output/portrait-sources/2026-12-15/gal13.src",
+        "sha256": "9a31ce819f0313d34d72399bb09b8f799903f3d032c8053c41d808e4f579d836"
       },
-      "modifications": "We isolated Brittany Snow from the original 2018 photograph and manually refined the jacket edge. We removed the background with Apple Vision, leveled the eyes, converted the photo to grayscale, adjusted contrast and applied the 9takes violet eye mark. The photographed face is unchanged.",
+      "modifications": "We isolated Brittany Snow from the 2010 Independent Spirit Awards group photo and refined the alpha mask around her hoop earring and shoulder. We removed the background with Apple Vision, leveled the eyes, converted the photo to grayscale, adjusted contrast and applied the 9takes violet eye mark. The photographed face is unchanged.",
       "sourceCrop": [
-        950,
-        790,
-        1326,
-        1760
+        190,
+        160,
+        572,
+        600
       ],
       "composition": {
         "sourceRgbPreserved": true,
-        "rotation": -2.36466019352266,
+        "rotation": -3.4454900278858274,
         "options": {
-          "height": 1132,
-          "anchor-x": 728.8373515568953,
-          "anchor-y": 642.8565845252072,
-          "offset-x": 0,
-          "erode": 2,
-          "contrast": 1.06,
-          "brightness": 1.01
+          "height": 1106,
+          "anchor-x": 294.7173777651292,
+          "anchor-y": 260.0097522207385,
+          "offset-x": 39,
+          "erode": 0,
+          "contrast": 1.045,
+          "brightness": 0.985
         },
         "eyeY": 490,
-        "eyeX": 543.1788681370201,
-        "span": 177.65262498369384
+        "eyeX": 576.5775923100435,
+        "span": 166.3080624837154
       },
       "master": "output/portrait-processed/2026-12-15/brittany-snow-master.png",
-      "masterSha256": "bcef95f0c4020e2d2a29e132ed74e85a4b928fe271f34ae910fe6266f4ea52a4",
+      "masterSha256": "bfaff73dab0eb8fe5c9e7e0b6df723787e4f65ff838c934e9a2f94f0d07900f0",
       "opaqueTemplatePixelsVerified": 22457,
       "assets": [
         {
@@ -114,21 +114,21 @@
           "width": 1080,
           "height": 1080,
           "alpha": true,
-          "sha256": "5048d5ae2d9a8d1d86b17a6458be8c365fa79a341d5b633a2ac8a177fc2cf0ad"
+          "sha256": "6ea2c52d306b9b1c42356dde3e3e0aaedfad9217f4c3d1930f7bd1a843b52af7"
         },
         {
           "file": "static/types/3s/s-brittany-snow.webp",
           "width": 480,
           "height": 480,
           "alpha": true,
-          "sha256": "afbd8cd48eb91257119528eb0b96e9cf8e325ad0583923d38332582d08927105"
+          "sha256": "8e92c1e4f24b19eb6c0f15bab85dd53080e1b5ed88075723a989bb257690a7cc"
         },
         {
           "file": "static/variants/types/640/3s/brittany-snow.avif",
           "width": 640,
           "height": 640,
           "alpha": true,
-          "sha256": "ffc53b60f8aa742b9aca6e3102c9b2b8b87d09985e8f331b23e3699fe3e8ba14"
+          "sha256": "b20b0493a616d94ba7334357f1098e9a3f649d83b5ea16af0008872e10b8f2cf"
         }
       ]
     }

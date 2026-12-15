@@ -700,12 +700,12 @@
     {
       "person": "brittany-snow",
       "name": "Brittany Snow",
-      "author": "Greg2600",
-      "source": "https://commons.wikimedia.org/wiki/File:Brittany_Snow_in_2018_(26429768627).jpg",
-      "license": "CC BY-SA 2.0",
-      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "modifications": "We isolated Brittany Snow from the original 2018 photograph and manually refined the jacket edge. We removed the background with Apple Vision, leveled the eyes, converted the photo to grayscale, adjusted contrast and applied the 9takes violet eye mark. The photographed face is unchanged.",
-      "adaptationLicense": "CC BY-SA 2.0",
+      "author": "George Pimentel / WireImage, via LGEPR",
+      "source": "https://commons.wikimedia.org/wiki/File:Brittany_Snow,_Adam_Scott_and_Lee_Toland_Krieger_with_the_LG_Electronics_Kompressor_Vacuum_on_25th_Spirit_Awards_Blue_Carpet_held_at_Nokia_Theatre_L.A._Live_on_March_5,_2010_in_LA.jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "We isolated Brittany Snow from the 2010 Independent Spirit Awards group photo and refined the alpha mask around her hoop earring and shoulder. We removed the background with Apple Vision, leveled the eyes, converted the photo to grayscale, adjusted contrast and applied the 9takes violet eye mark. The photographed face is unchanged.",
+      "adaptationLicense": "CC BY 2.0",
       "images": [
         "/types/3s/brittany-snow.webp",
         "/types/3s/s-brittany-snow.webp",
