@@ -435,7 +435,7 @@ Once you can read people (including yourself), your relationships transform. Her
 
 ### In Relationships
 
-**Instead of:** "Why don't they love me the way I need?"
+**Instead of:** "Why don't they love me the way I need?"<br>
 **Try:** "What does love look like to someone with their fears and desires?"
 
 **Example:**
@@ -443,7 +443,7 @@ Your partner who needs constant reassurance isn't doubting your love – they're
 
 ### In Conflict
 
-**Instead of:** "They're being unreasonable"
+**Instead of:** "They're being unreasonable"<br>
 **Try:** "What fear is driving this reaction?"
 
 **Example:**
@@ -451,7 +451,7 @@ I was in a planning meeting where a senior engineer kept killing every proposal.
 
 ### In Leadership
 
-**Instead of:** "One size fits all motivation"
+**Instead of:** "One size fits all motivation"<br>
 **Try:** "What specifically motivates this person?"
 
 **Example:**
@@ -463,7 +463,7 @@ I was in a planning meeting where a senior engineer kept killing every proposal.
 
 ### In Parenting
 
-**Instead of:** "Why won't my kid listen?"
+**Instead of:** "Why won't my kid listen?"<br>
 **Try:** "What is my child's behavior trying to accomplish?"
 
 **Example:**

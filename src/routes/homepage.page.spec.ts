@@ -41,7 +41,13 @@ const live = {
 const liveTypes = {
 	recent: [8, null, 4, null],
 	answered: [4, 8, 9],
-	newestAt: '2026-10-31T18:00:00Z'
+	newestAt: '2026-10-31T18:00:00Z',
+	tally: [
+		{ type: 4, count: 1 },
+		{ type: 8, count: 1 },
+		{ type: 9, count: 1 }
+	],
+	untyped: 7
 };
 const ANSWER = 'Someone who shows up when it is inconvenient.';
 const postedBody = {
@@ -171,10 +177,17 @@ describe('homepage live question card', () => {
 	it('shows the count and who answered, but no take text before posting', () => {
 		const { container } = renderHome();
 		expect(screen.getByRole('heading', { name: live.title })).toBeTruthy();
-		expect(screen.getByText('10 takes · newest Oct 31')).toBeTruthy();
+		// A take older than a week gets no date: a quiet question never shows a stale one.
+		expect(container.querySelector('.live-meta .count')?.textContent).toBe('10 takes');
 		expect(screen.getByRole('button', { name: /Post & see all 10/ })).toBeTruthy();
 		expect(container.querySelector('#live-note')?.textContent).toContain('Anonymous.');
-		expect(screen.getByText(/No 1, 2, 3, 5, 6 or 7 has answered yet\./)).toBeTruthy();
+		// Who is here, never who isn't.
+		expect(
+			screen.getByText(
+				'A Type 4, a Type 8, a Type 9 and seven people who skipped the type answered.'
+			)
+		).toBeTruthy();
+		expect(container.textContent).not.toMatch(/has answered yet/);
 		expect(container.querySelector('.lock-count')?.textContent).toMatch(
 			/10 takes\s*unlock when you post yours\./
 		);
@@ -209,7 +222,7 @@ describe('homepage live question card', () => {
 		expect(screen.getByText('Posted anonymously', { exact: false })).toBeTruthy();
 		expect(container.querySelector('.take-row.own')?.textContent).toContain(ANSWER);
 		expect(screen.getByText('They remember the small things.')).toBeTruthy();
-		expect(screen.getByText('11 takes · newest Oct 31')).toBeTruthy();
+		expect(container.querySelector('.live-meta .count')?.textContent).toBe('11 takes');
 		expect(
 			screen.getByRole('link', { name: 'Open the full conversation' }).getAttribute('href')
 		).toBe(`/questions/${SLUG}`);

@@ -37,7 +37,7 @@ I've spent years observing these patterns, and what I've discovered might surpri
 
 Understanding these patterns can transform your [communication style](/enneagram-corner/relationship-communication-guide) with greater empathy.
 
-> **Quick disclaimer:** "Flexing" looks different depending on health level, instinctual subtype (self-pres/social/one-to-one), culture, and context. Use this as a lens for empathy and self-awareness—not as a way to diagnose or box people in.
+> **Quick disclaimer:** "Flexing" looks different depending on health level, [instinctual subtype](/enneagram-corner/enneagram-instinctual-subtypes) (self-pres/social/one-to-one), culture, and context. Use this as a lens for empathy and self-awareness—not as a way to diagnose or box people in.
 
 ## The Psychology Behind Why We Flex
 

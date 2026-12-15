@@ -280,7 +280,7 @@ The issue is not your partner. The problem is how the situation is being handled
 
 You and the person you are fighting with usually have more in common than it feels like mid-argument. Find the shared goal and name it out loud. If the situation were handled differently, you would not be fighting.
 
-Tony Robbins talks about the importance of focusing on <a class="external-link" target="_blank" rel="noopener" href="https://www.tonyrobbins.com/ultimate-relationship-guide/resolve-conflict-save-relationship/">resolving the issue rather than defending yourself</a>. If you walk into conflict trying to win, you'll usually lose connection. If you walk in trying to understand, you'll usually uncover the real ask.
+<a href="/personality-analysis/tony-robbins">Tony Robbins</a> talks about the importance of focusing on <a class="external-link" target="_blank" rel="noopener" href="https://www.tonyrobbins.com/ultimate-relationship-guide/resolve-conflict-save-relationship/">resolving the issue rather than defending yourself</a>. If you walk into conflict trying to win, you'll usually lose connection. If you walk in trying to understand, you'll usually uncover the real ask.
 
 ### The 2-second pause before you respond
 

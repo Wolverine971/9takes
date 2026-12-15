@@ -64,10 +64,4 @@
 		margin: 0 0 0.75rem;
 		line-height: 1.4;
 	}
-
-	@media (max-width: 640px) {
-		:global(.callout) .quick-answer__question {
-			font-size: var(--font-size-base);
-		}
-	}
 </style>

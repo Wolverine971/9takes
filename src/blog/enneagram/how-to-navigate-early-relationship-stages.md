@@ -147,7 +147,7 @@ While they're sharing their dreams, you're cataloging their split ends. While th
 
 ### The Shift That Unlocks Connection
 
-**From:** "I need the perfect partner"
+**From:** "I need the perfect partner"<br>
 **To:** "I need a real partner who's committed to growth"
 
 Perfection is a myth that keeps you alone. Growth together is the real goal.
@@ -208,7 +208,7 @@ Be honest with yourself: <a href="/questions/s-something-say-don-t-mind-when-act
 
 ### The Shift That Unlocks Connection
 
-**From:** "I earn love through giving"
+**From:** "I earn love through giving"<br>
 **To:** "I deserve love for existing"
 
 Your value isn't in your utility. The right person loves you at rest.
@@ -267,7 +267,7 @@ You optimize for impressiveness: career, abs, witty banter. Meanwhile, you miss 
 
 ### The Shift That Unlocks Connection
 
-**From:** "I am my achievements"
+**From:** "I am my achievements"<br>
 **To:** "I am worthy at rest"
 
 Your value exists between the victories. Love happens in the quiet moments.
@@ -330,7 +330,7 @@ You mistake drama for depth. Chaos for connection. You create problems just to f
 
 ### The Shift That Unlocks Connection
 
-**From:** "I need extraordinary love"
+**From:** "I need extraordinary love"<br>
 **To:** "Ordinary moments with the right person ARE extraordinary"
 
 Real love is boring sometimes. That's not emptiness. It's peace.
@@ -389,7 +389,7 @@ You understand the concept of love. You've read the research. You can explain at
 
 ### The Shift That Unlocks Connection
 
-**From:** "I need to understand before I engage"
+**From:** "I need to understand before I engage"<br>
 **To:** "I can learn through experiencing"
 
 Analysis paralysis keeps you alone. Sometimes you have to jump before mapping the landing.
@@ -448,7 +448,7 @@ You mistake fear for foresight. Create problems to solve them. Test until they f
 
 ### The Shift That Unlocks Connection
 
-**From:** "What if everything goes wrong?"
+**From:** "What if everything goes wrong?"<br>
 **To:** "What if everything goes right?"
 
 Your fears are usually worse than reality. Trust is a choice, not a guarantee.
@@ -507,7 +507,7 @@ You keep things light, fun, exciting. But connection requires going into the dar
 
 ### The Shift That Unlocks Connection
 
-**From:** "I need constant stimulation"
+**From:** "I need constant stimulation"<br>
 **To:** "There's adventure in going deep with one person"
 
 The greatest thrills require staying still. The best adventures happen internally.
@@ -564,7 +564,7 @@ You show strength, intensity, passion. Everything except the soft parts that act
 
 ### The Shift That Unlocks Connection
 
-**From:** "I must never show weakness"
+**From:** "I must never show weakness"<br>
 **To:** "Vulnerability is the ultimate strength"
 
 Real power includes the courage to be soft. The strongest thing you can do is lower your guard.
@@ -623,7 +623,7 @@ You merge so completely there's no "you" left to love. They're dating their own 
 
 ### The Shift That Unlocks Connection
 
-**From:** "My needs create problems"
+**From:** "My needs create problems"<br>
 **To:** "My truth creates connection"
 
 Real harmony includes all voices, especially yours. Peace without presence is just absence.

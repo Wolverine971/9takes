@@ -228,7 +228,7 @@ The bargain underneath the prep is simple. A character is a frame. A six-month i
 Reviewing Masters of the Air for The Hollywood Reporter in 2024, Daniel Fienberg singled out Turner’s performance as the series progressed.
 
 
-Austin Butler told TV Insider in 2024 that the friendship between the two airmen drew him to the project.
+[Austin Butler](/personality-analysis/austin-butler) told TV Insider in 2024 that the friendship between the two airmen drew him to the project.
 
 The performance Butler describes as a partnership, Turner describes as joy. "Some days, I was going into work just to make Austin laugh. It gave me such joy."
 

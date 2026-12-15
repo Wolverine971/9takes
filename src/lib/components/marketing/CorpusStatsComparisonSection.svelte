@@ -294,56 +294,60 @@
 	</aside>
 
 	<!-- ========== JOINED TABLE ========== -->
-	<div class="table-wrap">
-		<table class="comparison-table">
-			<caption>
-				9takes corpus vs two largest public Enneagram test-taker datasets. Shares in %.
-			</caption>
-			<thead>
-				<tr>
-					<th scope="col">Type</th>
-					<th scope="col">Name</th>
-					<th scope="col" class="num">
-						9takes
-						<span class="col-sub">n={corpusTotal}</span>
-					</th>
-					<th scope="col" class="num">
-						{primarySource.short_name}
-						<span class="col-sub">n≈{fmtN(primarySource.sample_size)}</span>
-					</th>
-					<th scope="col" class="num">
-						{secondarySource.short_name}
-						<span class="col-sub">n≈{fmtN(secondarySource.sample_size)}</span>
-					</th>
-					<th scope="col" class="num">Δ vs {primarySource.short_name}</th>
-				</tr>
-			</thead>
-			<tbody>
-				{#each rows as row (row.type)}
+	<!-- Shared sideways-scroll box (src/scss/_responsive-tables.scss): fades the
+	     right edge and shows a swipe hint while the table is wider than the screen. -->
+	<div class="table-scroll table-scroll--wide">
+		<div class="table-scroll__inner">
+			<table class="comparison-table">
+				<caption>
+					9takes corpus vs two largest public Enneagram test-taker datasets. Shares in %.
+				</caption>
+				<thead>
 					<tr>
-						<th scope="row">{row.type}</th>
-						<td>{row.name}</td>
-						<td class="num corpus">{pct(row.corpusShare)}</td>
-						<td class="num">{pct(row.primaryShare)}</td>
-						<td class="num">
-							{pct(row.secondaryShare)}
-							{#if row.secondaryShare === null}
-								<span class="missing-note" title="Truity has not published this type's share"
-									>n/d</span
-								>
-							{/if}
-						</td>
-						<td
-							class="num"
-							class:pos={direction(row.deltaVsPrimaryPp) === 'over'}
-							class:neg={direction(row.deltaVsPrimaryPp) === 'under'}
-						>
-							{fmtDelta(row.deltaVsPrimaryPp)} pp
-						</td>
+						<th scope="col">Type</th>
+						<th scope="col">Name</th>
+						<th scope="col" class="num">
+							9takes
+							<span class="col-sub">n={corpusTotal}</span>
+						</th>
+						<th scope="col" class="num">
+							{primarySource.short_name}
+							<span class="col-sub">n≈{fmtN(primarySource.sample_size)}</span>
+						</th>
+						<th scope="col" class="num">
+							{secondarySource.short_name}
+							<span class="col-sub">n≈{fmtN(secondarySource.sample_size)}</span>
+						</th>
+						<th scope="col" class="num">Δ vs {primarySource.short_name}</th>
 					</tr>
-				{/each}
-			</tbody>
-		</table>
+				</thead>
+				<tbody>
+					{#each rows as row (row.type)}
+						<tr>
+							<th scope="row">{row.type}</th>
+							<td>{row.name}</td>
+							<td class="num corpus">{pct(row.corpusShare)}</td>
+							<td class="num">{pct(row.primaryShare)}</td>
+							<td class="num">
+								{pct(row.secondaryShare)}
+								{#if row.secondaryShare === null}
+									<span class="missing-note" title="Truity has not published this type's share"
+										>n/d</span
+									>
+								{/if}
+							</td>
+							<td
+								class="num"
+								class:pos={direction(row.deltaVsPrimaryPp) === 'over'}
+								class:neg={direction(row.deltaVsPrimaryPp) === 'under'}
+							>
+								{fmtDelta(row.deltaVsPrimaryPp)} pp
+							</td>
+						</tr>
+					{/each}
+				</tbody>
+			</table>
+		</div>
 	</div>
 	<p class="table-note">
 		<strong>n/d</strong> = not disclosed. Truity has never published a consolidated 9-type table. Only
@@ -505,9 +509,8 @@
 	}
 
 	/* ===== Table ===== */
-	.table-wrap {
-		overflow-x: auto;
-		margin: 0 0 0.5rem;
+	.table-scroll {
+		margin: 0 0 2.25rem;
 	}
 	.comparison-table {
 		width: 100%;

@@ -6,6 +6,7 @@
 	import { SectionKicker } from '$lib/components/atoms';
 	import ArrowRightIcon from '$lib/components/icons/arrowRightIcon.svelte';
 	import PeopleTimeline from '$lib/components/molecules/PeopleTimeline.svelte';
+	import SeeAllOnPhone from '$lib/components/marketing/SeeAllOnPhone.svelte';
 	import {
 		buildPersonalityAnalysisPath,
 		buildPersonalityImagePath,
@@ -544,32 +545,34 @@
 									{/if}
 								</div>
 
-								<div class="people-grid">
-									{#each group.people as person (person.slug)}
-										<a href={buildPersonalityAnalysisPath(person.slug)} class="person-card">
-											<div class="person-image personality-portrait-well">
-												<img
-													src={buildPersonalityImagePath(
-														person.enneagram,
-														person.slug,
-														'thumbnail'
-													)}
-													alt={`Portrait of ${person.name}`}
-													class="personality-portrait-image"
-													loading="lazy"
-													width="240"
-													height="240"
-												/>
-											</div>
-											<div class="person-overlay"></div>
-											<div class="person-copy">
-												<span class="person-type">Type {person.enneagram}</span>
-												<h3>{formatPersonName(person.slug)}</h3>
-												<p>{person.personaTitle ?? person.title ?? person.description}</p>
-											</div>
-										</a>
-									{/each}
-								</div>
+								<SeeAllOnPhone limit={3} total={group.people.length} noun="profiles">
+									<div class="people-grid">
+										{#each group.people as person (person.slug)}
+											<a href={buildPersonalityAnalysisPath(person.slug)} class="person-card">
+												<div class="person-image personality-portrait-well">
+													<img
+														src={buildPersonalityImagePath(
+															person.enneagram,
+															person.slug,
+															'thumbnail'
+														)}
+														alt={`Portrait of ${person.name}`}
+														class="personality-portrait-image"
+														loading="lazy"
+														width="240"
+														height="240"
+													/>
+												</div>
+												<div class="person-overlay"></div>
+												<div class="person-copy">
+													<span class="person-type">Type {person.enneagram}</span>
+													<h3>{formatPersonName(person.slug)}</h3>
+													<p>{person.personaTitle ?? person.title ?? person.description}</p>
+												</div>
+											</a>
+										{/each}
+									</div>
+								</SeeAllOnPhone>
 								{#if group.alsoInLane.length}
 									<p class="shared-members">
 										Also in this group
@@ -585,28 +588,30 @@
 						{/each}
 					</div>
 				{:else}
-					<div class="people-grid">
-						{#each data.people as person (person.slug)}
-							<a href={buildPersonalityAnalysisPath(person.slug)} class="person-card">
-								<div class="person-image personality-portrait-well">
-									<img
-										src={buildPersonalityImagePath(person.enneagram, person.slug, 'thumbnail')}
-										alt={`Portrait of ${person.name}`}
-										class="personality-portrait-image"
-										loading="lazy"
-										width="240"
-										height="240"
-									/>
-								</div>
-								<div class="person-overlay"></div>
-								<div class="person-copy">
-									<span class="person-type">Type {person.enneagram}</span>
-									<h3>{formatPersonName(person.slug)}</h3>
-									<p>{person.personaTitle ?? person.title ?? person.description}</p>
-								</div>
-							</a>
-						{/each}
-					</div>
+					<SeeAllOnPhone limit={3} total={data.people.length} noun="profiles">
+						<div class="people-grid">
+							{#each data.people as person (person.slug)}
+								<a href={buildPersonalityAnalysisPath(person.slug)} class="person-card">
+									<div class="person-image personality-portrait-well">
+										<img
+											src={buildPersonalityImagePath(person.enneagram, person.slug, 'thumbnail')}
+											alt={`Portrait of ${person.name}`}
+											class="personality-portrait-image"
+											loading="lazy"
+											width="240"
+											height="240"
+										/>
+									</div>
+									<div class="person-overlay"></div>
+									<div class="person-copy">
+										<span class="person-type">Type {person.enneagram}</span>
+										<h3>{formatPersonName(person.slug)}</h3>
+										<p>{person.personaTitle ?? person.title ?? person.description}</p>
+									</div>
+								</a>
+							{/each}
+						</div>
+					</SeeAllOnPhone>
 				{/if}
 			{:else}
 				<div class="empty-state">

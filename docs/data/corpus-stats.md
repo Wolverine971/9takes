@@ -2,7 +2,7 @@
 
 # 9takes Corpus Stats
 
-_Generated: 2026-12-05T03:15:30.450Z_
+_Generated: 2026-12-14T21:34:16.210Z_
 
 Verifiable numbers from the `blogs_famous_people` database. Blog writers and LLM-citation-optimized content MUST pull from this file — no hand-waved statistics, no fabricated percentages.
 
@@ -301,13 +301,13 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 
 - **Unpublished drafts (2000+ characters):** 108
 - **Published in the last 30 days:** 14
-- **Published in the last 90 days:** 32
-- **Average new profiles per month (trailing 90d):** 10.7
+- **Published in the last 90 days:** 28
+- **Average new profiles per month (trailing 90d):** 9.3
 
 ## Freshness
 
 - **Updated in last 30 days:** 16
-- **Updated in last 90 days:** 33 (6.9%)
+- **Updated in last 90 days:** 30 (6.3%)
 - **Missing `lastmod`:** 0
 
 ## Ready-to-Cite Claims
@@ -329,7 +329,7 @@ Snapshot wording for reference. In posts, write the numbers as live tokens (next
 - Among 27 profiles in the Style, Food & Home category on 9takes, Type 8 (Challenger) is over-represented at 18.5% — +8.27 percentage points above the corpus baseline.
 - Among 15 profiles in the Self-Help & Wellness category on 9takes, Type 8 (Challenger) is over-represented at 26.7% — +16.42 percentage points above the corpus baseline.
 - Among 82 profiles in the Tech, Founders & Business category on 9takes, Type 5 (Investigator) is over-represented at 23.2% — +15.01 percentage points above the corpus baseline.
-- 108 more profiles exist as unpublished drafts on 9takes, and ~10.7 new profiles were published per month over the last 90 days.
+- 108 more profiles exist as unpublished drafts on 9takes, and ~9.3 new profiles were published per month over the last 90 days.
 
 ## Live tokens
 
@@ -339,11 +339,11 @@ Posts never hand-type corpus numbers. Write `{{corpus.<path>}}` and the build sw
 | ----- | ----------- |
 | `{{corpus.total}}` | 478 |
 | `{{corpus.drafts}}` | 108 |
-| `{{corpus.per-month}}` | 10.7 |
+| `{{corpus.per-month}}` | 9.3 |
 | `{{corpus.published-30}}` | 14 |
-| `{{corpus.published-90}}` | 32 |
-| `{{corpus.updated-90}}` | 33 |
-| `{{corpus.updated-90-share}}` | 6.9% |
+| `{{corpus.published-90}}` | 28 |
+| `{{corpus.updated-90}}` | 30 |
+| `{{corpus.updated-90-share}}` | 6.3% |
 | `{{corpus.as-of}}` | December 2026 |
 | `{{corpus.type.4.share}}` | 14.2% |
 | `{{corpus.type.4.count}}` | 68 |

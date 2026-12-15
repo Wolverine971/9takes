@@ -94,10 +94,10 @@ Here's what separates quality Enneagram tests from the junk:
 
 ### 1. 🥇 **Enneagram Institute RHETI (Version 2.5)**
 
-**Best For:** People who want the gold standard
-**Cost:** $12
-**Time:** 40 minutes
-**Questions:** 144
+- **Best For:** People who want the gold standard
+- **Cost:** $12
+- **Time:** 40 minutes
+- **Questions:** 144
 
 The RHETI is the test most other tests are quietly imitating. Built by Don Riso and Russ Hudson at the Enneagram Institute in the early 1990s, it's the closest thing the Enneagram world has to an industry standard — most certified coaches and many academic studies of the Enneagram use it as their reference instrument. The 144 forced-choice pairs are uncomfortable on purpose: you're choosing between two statements that often _both_ sound like you, which forces a deeper sort than rating-scale tests can produce. Expect to feel slightly cornered by the questions — that's the point.
 
@@ -124,10 +124,10 @@ The RHETI is the test most other tests are quietly imitating. Built by Don Riso 
 
 ### 2. 🥈 **Truity Enneagram Test**
 
-**Best For:** Visual learners who want comprehensive results
-**Cost:** Free (basic) / $19 (full report)
-**Time:** 15 minutes
-**Questions:** 105
+- **Best For:** Visual learners who want comprehensive results
+- **Cost:** Free (basic) / $19 (full report)
+- **Time:** 15 minutes
+- **Questions:** 105
 
 Truity is what happens when a modern UX team rebuilds the personality-test category. The 105 questions are well-written and the result page is genuinely useful — you see your scores across all nine types as a chart, which is the first place most people realize they're "mostly an 8 with a strong 9 line, not a clean 8." It leans slightly toward the trait/behavior end of the spectrum (rather than pure motivation), which makes it better at _confirming_ a type you already suspect than discovering an unfamiliar one. Their methodology is informed by published Enneagram theory but not directly tied to a single school, so it's a useful second opinion alongside the RHETI.
 
@@ -154,10 +154,10 @@ Truity is what happens when a modern UX team rebuilds the personality-test categ
 
 ### 3. 🥉 **Eclectic Energies Test (With Instincts)**
 
-**Best For:** Deep divers who want instinctual variants
-**Cost:** FREE
-**Time:** 20 minutes
-**Questions:** 108
+- **Best For:** Deep divers who want instinctual variants
+- **Cost:** FREE
+- **Time:** 20 minutes
+- **Questions:** 108
 
 Eclectic Energies is the test the Enneagram subreddit recommends when someone asks for "free, but real." The site looks ancient — because it is — but the methodology is solid and the instinctual stacking module (sp/sx/so) is something most paid tests don't include without a premium tier. The two-version structure (a classic test and a separate instinct-based test) is also the cheapest way to triangulate yourself: people who score the same type on both versions can be reasonably confident, and people who don't almost always benefit from a deeper read with a coach or a longer instrument. Treat the ugly UI as a feature — there's no marketing funnel pulling at the result.
 
@@ -184,10 +184,10 @@ Eclectic Energies is the test the Enneagram subreddit recommends when someone as
 
 ### 4. **Integrative Enneagram Questionnaire (iEQ9)**
 
-**Best For:** Professionals and organizations
-**Cost:** $60-120
-**Time:** 30-45 minutes
-**Questions:** 175
+- **Best For:** Professionals and organizations
+- **Cost:** $60-120
+- **Time:** 30-45 minutes
+- **Questions:** 175
 
 The iEQ9 is the test corporate L&D departments use, and it shows. It's the most rigorously validated Enneagram instrument in the field — Integrative Enneagram Solutions has invested heavily in psychometric work, and the report you get back reads closer to a small psychological assessment than a personality quiz. You'll see your dominant type, wing, instinctual stacking, levels of integration, and centers of expression mapped against population norms. The price is genuinely justified if you're using results as the basis for executive coaching, hiring conversations, or team development — and genuine overkill if you just want to know your type at brunch.
 
@@ -217,10 +217,10 @@ The iEQ9 is the test corporate L&D departments use, and it shows. It's the most 
 
 ### 5. **Crystal Knows Free Test**
 
-**Best For:** Quick results with practical applications
-**Cost:** Free
-**Time:** 10 minutes
-**Questions:** 64
+- **Best For:** Quick results with practical applications
+- **Cost:** Free
+- **Time:** 10 minutes
+- **Questions:** 64
 
 Crystal Knows isn't really an Enneagram tool — it's a sales-and-communication platform that bundles Enneagram alongside DISC and Big Five. That framing matters: the questions skew toward observable behavior because the product is optimized for "how do I email this person," not "what childhood pattern shaped me." Useful as a lightweight overlay on people you already work with (especially with the LinkedIn extension), and weak as a tool for genuine self-discovery. Take it for the tactical communication tips, not for the typing.
 
@@ -245,10 +245,10 @@ Crystal Knows isn't really an Enneagram tool — it's a sales-and-communication 
 
 ### 6. **9types Quick Test**
 
-**Best For:** Complete beginners
-**Cost:** Free
-**Time:** 5 minutes
-**Questions:** 36
+- **Best For:** Complete beginners
+- **Cost:** Free
+- **Time:** 5 minutes
+- **Questions:** 36
 
 This is the test you give a curious friend who won't sit through 40 minutes. At 36 questions it can't do real triangulation between similar types, but it returns a top-3 ranking that's usually directionally correct — and "directionally correct" is enough for someone who just wants to know whether they should keep reading about the Enneagram. Treat the output as a hypothesis, not a verdict, and follow up with a longer test before doing any growth work on it.
 
@@ -273,10 +273,10 @@ This is the test you give a curious friend who won't sit through 40 minutes. At 
 
 ### 7. **Personality Path Enneagram Test**
 
-**Best For:** People who want detailed free results
-**Cost:** Free
-**Time:** 12 minutes
-**Questions:** 93
+- **Best For:** People who want detailed free results
+- **Cost:** Free
+- **Time:** 12 minutes
+- **Questions:** 93
 
 Personality Path is a solid middle option: long enough to be useful, free with full results, and clean enough to read on a phone. Its weakness is that the type descriptions in the result lean generic — you'll get a typed verdict and a percentage breakdown, but not much insight into _why_ that type, which is most of what makes the Enneagram useful in the first place. Best as a second free test to compare against Eclectic Energies when your results don't match.
 
@@ -299,10 +299,10 @@ Personality Path is a solid middle option: long enough to be useful, free with f
 
 ### 8. **RHETI Sampler (Enneagram Institute)**
 
-**Best For:** Testing the waters before paying
-**Cost:** Free
-**Time:** 10 minutes
-**Questions:** 36
+- **Best For:** Testing the waters before paying
+- **Cost:** Free
+- **Time:** 10 minutes
+- **Questions:** 36
 
 The Sampler is essentially a 25%-strength version of the full RHETI — same authors, same forced-choice methodology, dramatically fewer items. That means it has the right priors but not enough questions to resolve close calls between similar types (3 vs. 7, 4 vs. 9, 6 vs. 2 are common collisions). Best used as a "do I want to pay $12 for the full version" decision tool, not as a standalone result you act on.
 
@@ -325,10 +325,10 @@ The Sampler is essentially a 25%-strength version of the full RHETI — same aut
 
 ### 9. **Your Enneagram Coach Assessment**
 
-**Best For:** Christians and spiritual seekers
-**Cost:** $12
-**Time:** 15 minutes
-**Questions:** 90
+- **Best For:** Christians and spiritual seekers
+- **Cost:** $12
+- **Time:** 15 minutes
+- **Questions:** 90
 
 Built by Beth McCord, this test reads the Enneagram explicitly through a Christian lens — every type description includes a "gospel for your type" framing, and the growth recommendations are paired with prayer and scripture suggestions. If that worldview fits yours, the practical and relational guidance is some of the most actionable in the space — McCord's marriage and parenting material is widely recommended within Christian counseling circles. If the doctrinal frame doesn't fit, it will overwrite the typing experience and you'll be better served by a secular instrument.
 
@@ -351,10 +351,10 @@ Built by Beth McCord, this test reads the Enneagram explicitly through a Christi
 
 ### 10. **Cloverleaf Enneagram Assessment**
 
-**Best For:** Teams and workplace development
-**Cost:** Free (individual) / Paid (teams)
-**Time:** 10 minutes
-**Questions:** 54
+- **Best For:** Teams and workplace development
+- **Cost:** Free (individual) / Paid (teams)
+- **Time:** 10 minutes
+- **Questions:** 54
 
 Cloverleaf is built for managers running teams, not individuals doing self-work. The assessment is short and the results are framed almost entirely around how you collaborate, communicate, and conflict at work — there's even a feature that pulls daily coaching tips into Slack based on the colleague you have a meeting with next. That makes it strong for "how do I work with this person" and weak for "what am I afraid of," which is the entire point of the Enneagram for personal growth. Use it as a workplace tool, not a self-discovery one.
 
@@ -574,9 +574,9 @@ For maximum accuracy, combine self-discovery with structured testing:
 5. **Validate with a paid test** — take the **RHETI** ($12) to confirm or challenge your results.
 6. **Deep dive instincts (free)** — retake Eclectic Energies with instincts for your stacking.
 
-**Total Cost:** $12 (or $0 if you skip paid validation)
-**Total Time:** 90 minutes of testing + one week of observation
-**Expected Accuracy:** Significantly higher than any single test
+- **Total Cost:** $12 (or $0 if you skip paid validation)
+- **Total Time:** 90 minutes of testing + one week of observation
+- **Expected Accuracy:** Significantly higher than any single test
 
 ## The Truth About Finding Your Type
 

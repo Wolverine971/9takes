@@ -18,6 +18,7 @@ import {
 	type StarterQuestionRow
 } from '$lib/components/questions/curatedReveal';
 import { getLiveTakeTypes } from '$lib/server/homepageLiveTypes';
+import { QUESTIONS_PER_PAGE, loadQuestionsByActivity } from '$lib/server/questionsByActivity';
 import { z } from 'zod';
 
 import type { Actions } from './$types';
@@ -25,8 +26,6 @@ import type { PageServerLoad } from './$types';
 import { checkDemoTime } from '../../utils/api';
 import { mapDemoValues } from '../../utils/demo';
 import { replaceQuestionTags } from '../../utils/server/openai';
-
-const QUESTIONS_PER_PAGE = 20;
 
 type ActiveQuestionRow = { id: number };
 type QuestionCategoryPathCrumb = {
@@ -125,25 +124,21 @@ export const load: PageServerLoad = async (event) => {
 			}
 		}
 
-		// Use optimized RPC function that combines the question list + high-level counts.
-		const pageDataResult = await (supabase.rpc as any)('get_questions_page_data', {
-			p_user_id: session?.user?.id ?? undefined,
-			p_limit: QUESTIONS_PER_PAGE,
-			p_offset: (page - 1) * QUESTIONS_PER_PAGE,
-			p_category_id: undefined
+		// The question list + high-level counts, in activity order: answered questions
+		// lead by their latest take, with a fresh unanswered one every few rows.
+		const activity = await loadQuestionsByActivity<QuestionsPageRow, QuestionsPageData>(supabase, {
+			userId: session?.user?.id,
+			page
 		});
 
-		const { data: rawPageData, error: pageDataError } = pageDataResult;
-
-		if (pageDataError) {
-			// Error('Error fetching page data:', pageDataError);
+		if (activity.error) {
 			throw error(500, {
 				message: 'Error loading questions'
 			});
 		}
 
-		const pageData = rawPageData as QuestionsPageData | null;
-		const pageQuestions = pageData?.questions ?? [];
+		const pageData = activity.pageData;
+		const pageQuestions = activity.questions;
 		const starterQuestions = page === 1 ? parseStarterQuestions(pageData?.starters) : [];
 		// The featured starter's answered types (types + timestamps only, never take text).
 		const featuredStarter = starterQuestions[0];
@@ -177,7 +172,7 @@ export const load: PageServerLoad = async (event) => {
 			totalQuestions: pageData?.totalQuestions || 0,
 			totalAnswers: pageData?.totalAnswers || 0,
 			currentPage: page,
-			hasMore: (pageData?.questions || []).length === QUESTIONS_PER_PAGE,
+			hasMore: activity.hasMore,
 			selectedCategory: null
 		};
 
@@ -232,34 +227,28 @@ export const actions: Actions = {
 			const page = parseInt(body.page as string) || 2;
 			const categoryId = body.categoryId ? parseInt(body.categoryId as string) : null;
 
-			const { data: rawPageData, error: loadError } = await (supabase.rpc as any)(
-				'get_questions_page_data',
-				{
-					p_user_id: locals.session?.user?.id ?? undefined,
-					p_limit: QUESTIONS_PER_PAGE,
-					p_offset: (page - 1) * QUESTIONS_PER_PAGE,
-					p_category_id: categoryId ?? undefined
-				}
+			const activity = await loadQuestionsByActivity<QuestionsPageRow, QuestionsPageData>(
+				supabase,
+				{ userId: locals.session?.user?.id, page, categoryId }
 			);
 
-			if (loadError) {
-				// Error('Load more error:', loadError);
+			if (activity.error) {
 				return { questions: [], hasMore: false };
 			}
 
-			const pageData = rawPageData as QuestionsPageData | null;
+			const pageQuestions = activity.questions;
 			const questions = demo_time
-				? mapDemoValues(pageData?.questions || [])
+				? mapDemoValues(pageQuestions)
 				: decorateQuestionsWithCategoryPaths(
-						pageData?.questions || [],
+						pageQuestions,
 						await loadQuestionCategoryContext(supabase, 'questions', {
-							questionIds: (pageData?.questions || []).map((question) => question.id)
+							questionIds: pageQuestions.map((question) => question.id)
 						})
 					);
 
 			return {
 				questions,
-				hasMore: (pageData?.questions || []).length === QUESTIONS_PER_PAGE,
+				hasMore: activity.hasMore,
 				page
 			};
 		} catch (e) {

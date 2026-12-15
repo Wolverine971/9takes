@@ -47,7 +47,7 @@
 	} from '$lib/socialCards/questionSocialCard';
 	import { ogImageUrl } from '$lib/brand/brandCardPresets';
 	import { buildGatedContentFlags } from '$lib/components/questions/answerGist';
-	import { shortDate } from '$lib/components/questions/sealedTakes';
+	import { takeFreshness } from '$lib/components/questions/sealedTakes';
 	import { waitForTakeHandoff } from '$lib/components/questions/takeHandoff';
 
 	let { data }: { data: PageData } = $props();
@@ -364,7 +364,10 @@
 	// "give-first" mechanic). Mirror the same flag QuestionContent uses so the
 	// meta badge tells the truth once comments are revealed.
 	let commentsUnlocked = $derived(data.flags?.userHasAnswered || optimisticUserHasAnswered);
-	let newestTakeDate = $derived(shortDate(data.sealedTakes?.newestAt ?? null));
+	// "latest take 3h ago" while a take is under a week old; a quiet question says nothing.
+	let takeRecency = $derived(
+		data.sealedTakes ? takeFreshness(data.sealedTakes.newestAt, data.sealedTakes.now) : null
+	);
 
 	// "Be the first" in the sealed takes: back up to the composer, ready to type.
 	function focusComposer() {
@@ -983,10 +986,10 @@
 							? ''
 							: totalTakes === 1
 								? 'take'
-								: 'takes'}{#if newestTakeDate && !commentsUnlocked}<span
+								: 'takes'}{#if takeRecency && !commentsUnlocked}<span
 								class="q-meta__sep"
 								aria-hidden="true">·</span
-							>newest {newestTakeDate}{/if}
+							>{takeRecency}{/if}
 					</span>
 					{#if commentsUnlocked || totalTakes > 0}
 						<span class={['q-meta__state', commentsUnlocked && 'is-open']}>

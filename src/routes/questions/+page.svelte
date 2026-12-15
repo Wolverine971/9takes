@@ -13,8 +13,8 @@
 	import { deserialize } from '$app/forms';
 	import { page } from '$app/state';
 	import { Button } from '$lib/components/atoms';
-	import AnsweredTypes from '$lib/components/questions/AnsweredTypes.svelte';
-	import { listTypes, missingTypes } from '$lib/data/homepageLiveTypes';
+	import { describeWhoAnswered } from '$lib/data/homepageLiveTypes';
+	import { takeFreshness } from '$lib/components/questions/sealedTakes';
 	import SEOHead from '$lib/components/SEOHead.svelte';
 	import { ogImageUrl } from '$lib/brand/brandCardPresets';
 	import SearchQuestion from '$lib/components/questions/SearchQuestion.svelte';
@@ -54,6 +54,8 @@
 		tag_id?: number;
 		tag_name?: string;
 		starter_rank?: number | null;
+		/** Latest take time (archive rows only), for the activity order's meta line. */
+		last_take_at?: string | null;
 		category_paths?: QuestionCategoryPath[];
 	};
 
@@ -224,19 +226,19 @@
 	// ------------------------------------------------------------------
 	// Helpers.
 	// ------------------------------------------------------------------
-	function relativeTime(iso: string | undefined | null): string {
-		if (!iso) return 'POSTED RECENTLY';
+	function relativeTime(iso: string | undefined | null, verb = 'POSTED'): string {
+		if (!iso) return `${verb} RECENTLY`;
 		const ts = new Date(iso).getTime();
-		if (!Number.isFinite(ts)) return 'POSTED RECENTLY';
+		if (!Number.isFinite(ts)) return `${verb} RECENTLY`;
 		const diff = Date.now() - ts;
 		const minutes = Math.floor(diff / 60000);
-		if (minutes < 1) return 'POSTED JUST NOW';
-		if (minutes < 60) return `POSTED ${minutes}M AGO`;
+		if (minutes < 1) return `${verb} JUST NOW`;
+		if (minutes < 60) return `${verb} ${minutes}M AGO`;
 		const hours = Math.floor(minutes / 60);
-		if (hours < 24) return `POSTED ${hours}H AGO`;
+		if (hours < 24) return `${verb} ${hours}H AGO`;
 		const days = Math.floor(hours / 24);
-		if (days < 30) return `POSTED ${days}D AGO`;
-		return `POSTED ${new Date(iso)
+		if (days < 30) return `${verb} ${days}D AGO`;
+		return `${verb} ${new Date(iso)
 			.toLocaleDateString('en-US', { month: 'short', day: 'numeric' })
 			.toUpperCase()}`;
 	}
@@ -260,19 +262,13 @@
 	let featured = $derived(starterQuestions[0] ?? null);
 	let otherStarters = $derived(starterQuestions.slice(1));
 	// Who has answered the featured question: types and timestamps only, never take text.
+	// It says who is here, never who isn't, and mentions recency only while it is recent.
 	let featuredTypes = $derived(data.featuredTypes ?? null);
-	let featuredMissing = $derived(
-		featuredTypes && featuredTypes.answered.length > 0 ? missingTypes(featuredTypes.answered) : []
+	let featuredWho = $derived(
+		featuredTypes ? describeWhoAnswered(featuredTypes.tally, featuredTypes.untyped) : null
 	);
-	let featuredNewest = $derived(
-		featuredTypes?.newestAt
-			? new Date(featuredTypes.newestAt).toLocaleDateString('en-US', {
-					month: 'short',
-					day: 'numeric',
-					timeZone: 'America/New_York'
-				})
-			: null
-	);
+	const renderedAt = new Date().toISOString();
+	let featuredRecency = $derived(takeFreshness(featuredTypes?.newestAt, renderedAt));
 
 	function takesLabel(count: number | null | undefined): string {
 		const n = count ?? 0;
@@ -318,9 +314,19 @@
 				<span class="qi-meta__topic">{q.tag_name}</span>
 				<span class="qi-meta__sep" aria-hidden="true">·</span>
 			{/if}
-			<span class="qi-meta__takes">{takesLabel(q.comment_count)}</span>
-			<span class="qi-meta__sep" aria-hidden="true">·</span>
-			<span>{relativeTime(q.created_at)}</span>
+			{#if (q.comment_count ?? 0) > 0}
+				<span class="qi-meta__takes">{takesLabel(q.comment_count)}</span>
+				<span class="qi-meta__sep" aria-hidden="true">·</span>
+				<span
+					>{q.last_take_at
+						? relativeTime(q.last_take_at, 'LAST TAKE')
+						: relativeTime(q.created_at)}</span
+				>
+			{:else}
+				<span class="qi-meta__first">Be the first</span>
+				<span class="qi-meta__sep" aria-hidden="true">·</span>
+				<span>{relativeTime(q.created_at)}</span>
+			{/if}
 		</span>
 	{/snippet}
 
@@ -342,14 +348,6 @@
 			<p class="qi-lede">
 				Pick a question. Give your honest take. Then see how all nine types answered it.
 			</p>
-			<div class="qi-hero__actions">
-				{#if data.canAskQuestion}
-					<Button size="lg" variant="secondary" href="/questions/create">Ask a question</Button>
-				{:else if !data?.user?.id}
-					<Button size="lg" variant="secondary" href="/register">Sign up to ask</Button>
-				{/if}
-				<a class="qi-text-link" href="#open-floor">Browse every question ↓</a>
-			</div>
 		</header>
 
 		{#if featured}
@@ -361,9 +359,9 @@
 				<p class="featured__meta">
 					<span class="featured__pick">Start here</span>
 					<span class="mono featured__count">
-						{takesLabel(featured.comment_count)}{featuredNewest
-							? ` · newest ${featuredNewest}`
-							: ''}
+						{(featured.comment_count ?? 0) > 0
+							? `${takesLabel(featured.comment_count)}${featuredRecency ? ` · ${featuredRecency}` : ''}`
+							: 'Be the first'}
 					</span>
 				</p>
 				<h2 id="pick-one-title" class="featured__question">
@@ -376,19 +374,8 @@
 					</a>
 				</h2>
 
-				{#if featuredTypes && (featured.comment_count ?? 0) > 0}
-					<div class="featured__types">
-						<AnsweredTypes answered={featuredTypes.answered} />
-						<p class="featured__types-note">
-							{#if featuredTypes.answered.length === 0}
-								Nobody has picked a type yet.
-							{:else if featuredMissing.length === 0}
-								All nine types are in.
-							{:else}
-								No {listTypes(featuredMissing)} has answered yet.
-							{/if}
-						</p>
-					</div>
+				{#if featuredWho && (featured.comment_count ?? 0) > 0}
+					<p class="featured__who">{featuredWho}</p>
 				{/if}
 
 				<div class="featured__foot">
@@ -410,6 +397,16 @@
 				</div>
 			</article>
 		{/if}
+
+		<!-- After the featured card in the markup, so on a phone the answer button comes first. -->
+		<div class="qi-hero__actions">
+			{#if data.canAskQuestion}
+				<Button size="lg" variant="secondary" href="/questions/create">Ask a question</Button>
+			{:else if !data?.user?.id}
+				<Button size="lg" variant="secondary" href="/register">Sign up to ask</Button>
+			{/if}
+			<a class="qi-text-link" href="#open-floor">Browse every question ↓</a>
+		</div>
 	</div>
 
 	{#if otherStarters.length}
@@ -428,7 +425,11 @@
 								<span class="starters__text" data-question-text
 									>{q.question_formatted ?? q.question}</span
 								>
-								<span class="mono qi-meta">{takesLabel(q.comment_count)}</span>
+								<span class="mono qi-meta"
+									>{#if (q.comment_count ?? 0) > 0}{takesLabel(q.comment_count)}{:else}<span
+											class="qi-meta__first">Be the first</span
+										>{/if}</span
+								>
 							</span>
 						</a>
 					</li>
@@ -462,7 +463,7 @@
 	<section id="open-floor" class="archive" aria-labelledby="archive-title">
 		<header class="archive__head">
 			<h2 id="archive-title" class="archive__title">Every open question</h2>
-			<p class="archive__sub">Newest first. Search, or filter by topic.</p>
+			<p class="archive__sub">Latest takes first. Search, or filter by topic.</p>
 		</header>
 
 		<div class="archive__toolbar">
@@ -686,12 +687,29 @@
 	.qi-top {
 		display: grid;
 		grid-template-columns: minmax(0, 6fr) minmax(0, 5fr);
-		gap: clamp(28px, 4vw, 64px);
+		grid-template-areas:
+			'hero featured'
+			'actions featured';
+		column-gap: clamp(28px, 4vw, 64px);
+		row-gap: 22px;
 		align-items: center;
 		padding: clamp(40px, 6vw, 80px) 0 clamp(32px, 4vw, 48px);
 	}
+	/* Hero and its actions hug each other beside the taller featured card. */
+	.qi-top > .qi-hero {
+		grid-area: hero;
+		align-self: end;
+	}
+	.qi-top > .featured {
+		grid-area: featured;
+	}
+	.qi-top > .qi-hero__actions {
+		grid-area: actions;
+		align-self: start;
+	}
 	.qi-top--solo {
 		grid-template-columns: minmax(0, 1fr);
+		grid-template-areas: 'hero' 'actions';
 	}
 	.featured {
 		display: flex;
@@ -744,14 +762,10 @@
 	.featured__question-link:hover {
 		color: var(--highlight);
 	}
-	.featured__types {
-		display: flex;
-		flex-direction: column;
-		gap: 10px;
-	}
-	.featured__types-note {
-		font-size: var(--font-size-sm);
-		color: var(--text-muted);
+	.featured__who {
+		font-size: var(--font-size-base);
+		line-height: 1.5;
+		color: var(--text);
 	}
 	.featured__foot {
 		display: flex;
@@ -1016,6 +1030,10 @@
 	.qi-meta__sep {
 		opacity: 0.7;
 	}
+	.qi-meta__first {
+		font-weight: 600;
+		color: var(--highlight);
+	}
 
 	.archive__empty {
 		display: flex;
@@ -1051,7 +1069,11 @@
 	@media (max-width: 900px) {
 		.qi-top {
 			grid-template-columns: minmax(0, 1fr);
+			grid-template-areas: 'hero' 'featured' 'actions';
 			align-items: start;
+		}
+		.qi-top--solo {
+			grid-template-areas: 'hero' 'actions';
 		}
 		.starters__list {
 			grid-template-columns: minmax(0, 1fr);
@@ -1081,12 +1103,6 @@
 		}
 		.featured {
 			gap: 18px;
-		}
-		/* Keep all nine types on one row inside the card. */
-		.featured :global(.answered-types) {
-			--dot: 28px;
-			flex-wrap: nowrap;
-			gap: 4px;
 		}
 		.featured__foot :global(.btn) {
 			width: 100%;

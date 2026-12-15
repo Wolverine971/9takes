@@ -1,7 +1,8 @@
 // src/lib/analytics/replyOptInEvents.ts
 import { capture } from '$lib/analytics/posthog';
 
-export type ReplyOptInSurface = 'homepage' | 'question_page' | 'enneagram_test' | 'answer_chain';
+export type ReplyOptInSurface =
+	'homepage' | 'question_page' | 'enneagram_test' | 'answer_chain' | 'blog';
 export type ReplyOptInFailureCategory =
 	'invalid_email' | 'suppressed' | 'ineligible' | 'network_error' | 'server_error';
 

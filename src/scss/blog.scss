@@ -7,8 +7,9 @@
  * sizes. Before this, callouts used ~20 fluid/one-off sizes (9.6–27.2px).
  *   0.75rem  12px  labels, mono metadata, speaker names, uppercase titles
  *   0.875rem 14px  captions, attributions, cites, context lines
- *   1rem     16px  callout body text — the floor for anything multi-sentence
- *   1.125rem 18px  emphasis: mobile pull quotes, compact evidence quotes
+ *   1rem     16px  compact text: tables, stat labels, timelines, source cards
+ *   1.125rem 18px  callout body text (the article body size), mobile pull
+ *                  quotes, compact evidence quotes
  *   1.5rem   24px  lead: pull quotes, evidence quotes and captions
  *   1.75rem  28px  portrait evidence quote
  *   2rem / 2.5rem  32 / 40px  stat numbers (mobile / desktop)
@@ -21,6 +22,7 @@
 $fs-label: var(--font-size-xs); /* 12px */
 $fs-caption: var(--font-size-sm); /* 14px */
 $fs-body: var(--font-size-base); /* 16px */
+$fs-callout: var(--font-size-lg); /* 18px, callout prose reads at the article size */
 $fs-emph: var(--font-size-lg); /* 18px, also the article reading size */
 $fs-title: var(--font-size-xl); /* 20px */
 $fs-lead: 1.5rem; /* 24px */
@@ -119,6 +121,22 @@ $fs-quote: 1.05em;
    callout that colors its own <strong> still wins. */
 :where(.blog, .pop-culture-article .article-content) strong {
 	color: var(--text);
+}
+
+/* Numbered lists keep their numbers in post bodies. Tailwind's preflight strips
+   list markers and index.scss only restores bullets for <ul>. Only lists that
+   markdown writes are touched: classless, or carrying just the post's own
+   svelte-* scope class (posts with a <style> block). The host class alone sets
+   the weight (one class), so preflight loses and any component or post style
+   that sets its own list-style on a classed <ol> still wins. */
+.blog,
+.dossier-page .article-body,
+.pop-culture-article .article-content,
+.article-body {
+	:where(ol:not([class]), ol[class^='svelte-']:not([class*=' '])) {
+		list-style-type: decimal;
+		margin-left: 1em;
+	}
 }
 
 /* Quotes (Cold Light): indigo bar on --surface, the quote itself in --text at
@@ -585,7 +603,7 @@ blockquote {
 	background-color: var(--surface);
 	border-left: 3px solid var(--accent);
 	border-radius: 0 0.625rem 0.625rem 0;
-	font-size: $fs-body;
+	font-size: $fs-callout;
 	color: var(--text-muted);
 
 	p {
@@ -918,7 +936,7 @@ blockquote {
 
 	p {
 		margin: 0 0 0.5rem;
-		font-size: $fs-body;
+		font-size: $fs-callout;
 		color: var(--text-muted);
 
 		&:last-child {
@@ -1027,7 +1045,7 @@ blockquote {
 	}
 
 	&__text {
-		font-size: $fs-body;
+		font-size: $fs-callout;
 		line-height: 1.6;
 		color: var(--text-muted);
 	}
@@ -1052,7 +1070,7 @@ blockquote {
 	border-radius: 10px;
 	background: var(--surface);
 	border: 1px solid var(--rule);
-	font-size: $fs-body;
+	font-size: $fs-callout;
 	line-height: 1.65;
 	color: var(--text-muted);
 
@@ -1184,7 +1202,7 @@ blockquote {
 	   at the 16px body floor instead of dropping to 15px/14px. */
 	> .panel {
 		padding: 0 1.25rem 1.25rem;
-		font-size: $fs-body;
+		font-size: $fs-callout;
 		line-height: 1.7;
 
 		h3 {
@@ -1327,14 +1345,14 @@ blockquote {
 		}
 
 		&__text {
-			font-size: $fs-body;
+			font-size: $fs-callout;
 		}
 	}
 
 	.aside-box {
 		margin: 1.5rem -0.25rem;
 		padding: 0.875rem 1rem 0.875rem 3rem;
-		font-size: $fs-body;
+		font-size: $fs-callout;
 	}
 
 	.enneagram-rabbit-hole {
@@ -1638,9 +1656,16 @@ blockquote {
 	/* `article.blog` so the shell spacing outranks index.scss's own
 	   `article.blog` phone rule without !important. */
 	article.blog {
-		/* Minimal horizontal padding to maximize content width */
-		padding: 0.5rem 0.25rem;
+		/* Text sits 20px from the screen edge, the same as the hub pages:
+		   <main> adds 8px (p-2) and this adds 12px. */
+		padding: 0.5rem 0.75rem;
 		margin: 0;
+	}
+
+	/* Same 20px margin for the pop-culture shell (index.scss gives every
+	   <article> 8px, which left its text at 16px). */
+	article.pop-culture-article {
+		padding-inline: 0.75rem;
 	}
 
 	.blog {
@@ -1656,15 +1681,14 @@ blockquote {
 		pre {
 			font-size: $fs-label;
 			padding: 0.6rem;
-			margin: 1rem -0.25rem; /* Extend to edges */
+			margin: 1rem 0;
 			border-radius: var(--border-radius-sm);
 			overflow-x: auto;
 		}
 
-		/* Ensure images don't overflow and extend to edges */
+		/* Images stay inside the 20px text margin */
 		img {
-			max-width: calc(100% + 0.5rem);
-			margin-left: -0.25rem;
+			max-width: 100%;
 			height: auto;
 			border-radius: var(--border-radius-sm);
 		}
@@ -1681,11 +1705,12 @@ blockquote {
 			}
 		}
 
-		/* Make tables scrollable on mobile */
-		table {
+		/* Fallback for tables the responsive-tables pass didn't label (raw HTML
+		   tables in markdown): scroll sideways. Labeled tables (.rt) get cards or
+		   a scroll box with a hint from _responsive-tables.scss. */
+		table:not(.rt) {
 			display: block;
-			width: calc(100% + 0.5rem);
-			margin-left: -0.25rem;
+			width: 100%;
 			overflow-x: auto;
 			font-size: $fs-caption;
 			-webkit-overflow-scrolling: touch;
@@ -1711,7 +1736,7 @@ blockquote {
 	   (no edge-bleed: their padding scheme differs from .blog) */
 	.dossier-page .article-body,
 	.pop-culture-article .article-content {
-		table {
+		table:not(.rt) {
 			display: block;
 			width: 100%;
 			overflow-x: auto;
@@ -1737,7 +1762,7 @@ blockquote {
 	.dossier-page .article-body,
 	.pop-culture-article .article-content {
 		.section-content {
-			margin: 1.5rem -0.25rem;
+			margin: 1.5rem 0;
 			padding: 1rem;
 			border-radius: 0.625rem;
 
@@ -1774,8 +1799,8 @@ blockquote {
 /* Extra small mobile optimizations */
 @include mobile-sm {
 	article.blog {
-		/* Zero horizontal padding on very small screens */
-		padding: 0.25rem 0;
+		/* Keeps the 20px phone text margin (8px from <main> + 12px) */
+		padding: 0.25rem 0.75rem;
 	}
 
 	.blog {
@@ -1789,19 +1814,9 @@ blockquote {
 			font-size: $fs-label;
 		}
 
-		img {
-			max-width: 100%;
-			margin-left: 0;
-		}
-
 		ul,
 		ol {
 			padding-left: 1rem;
-		}
-
-		table {
-			width: 100%;
-			margin-left: 0;
 		}
 	}
 

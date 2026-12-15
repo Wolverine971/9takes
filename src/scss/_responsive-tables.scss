@@ -1,0 +1,246 @@
+/* src/scss/_responsive-tables.scss */
+/*
+ * Phone layouts for article tables. The classes come from
+ * src/lib/responsiveTables.js (mdsvex rehype plugin + the person-page marked
+ * renderer), which picks a layout per table shape:
+ *
+ *   table.rt--stack   text-heavy or single-record tables. On phones each row
+ *                     becomes a card and each cell is labeled with its column
+ *                     header (data-label).
+ *   .table-scroll     genuine grids of short values. A sideways-scroll box that
+ *                     fades its right edge and shows a "swipe" hint, but only
+ *                     while the table is actually wider than the box.
+ *
+ * Desktop layout is unchanged. `.table-scroll` is also used directly by
+ * components with hand-built grids (the corpus comparison table).
+ */
+
+@use 'mixins' as *;
+
+/*==============================================
+  SIDEWAYS-SCROLL BOX (grids)
+==============================================*/
+.table-scroll {
+	/* The fade blends into whatever sits behind the table. */
+	--table-scroll-fade: var(--bg);
+	position: relative;
+	/* Some posts center tables in a flex row; let the box shrink to the column
+	   instead of growing to the table's full width. */
+	min-width: 0;
+	max-width: 100%;
+	margin: 2rem 0 2.5rem;
+	timeline-scope: --table-scroll-x;
+}
+
+.section-content .table-scroll {
+	--table-scroll-fade: var(--surface);
+}
+
+.table-scroll__inner {
+	overflow-x: auto;
+	overscroll-behavior-x: contain;
+	-webkit-overflow-scrolling: touch;
+	scroll-timeline: --table-scroll-x inline;
+}
+
+.table-scroll > .table-scroll__inner > table {
+	margin: 0;
+}
+
+/* Right-edge fade: says "there is more this way" without words. */
+.table-scroll::after {
+	content: '';
+	position: absolute;
+	top: 0;
+	right: 0;
+	bottom: 0;
+	width: 2.75rem;
+	pointer-events: none;
+	background: linear-gradient(to right, transparent, var(--table-scroll-fade) 85%);
+	opacity: 0;
+}
+
+/* The hint sits under the box, in its bottom margin, so it never moves text. */
+.table-scroll::before {
+	content: 'Swipe to see more →';
+	content: 'Swipe to see more →' / '';
+	position: absolute;
+	top: 100%;
+	right: 0;
+	margin-top: 0.45rem;
+	font-family: var(--font-talk);
+	font-size: var(--font-size-xs);
+	font-weight: 600;
+	line-height: 1.2;
+	letter-spacing: 0.06em;
+	text-transform: uppercase;
+	color: var(--highlight);
+	pointer-events: none;
+	opacity: 0;
+}
+
+/* Where the browser can tell whether the box scrolls, the fade and hint only
+   exist while it does: a table that fits has an inactive scroll timeline, so
+   the animation never applies and both stay hidden. They fade out as the
+   reader reaches the last column. */
+@supports (animation-timeline: scroll()) {
+	.table-scroll::after,
+	.table-scroll::before {
+		animation: table-scroll-hint linear both;
+		animation-timeline: --table-scroll-x;
+	}
+}
+
+@keyframes table-scroll-hint {
+	0%,
+	88% {
+		opacity: 1;
+	}
+	100% {
+		opacity: 0;
+	}
+}
+
+/* Older browsers: show the hint on phones for wide grids, which overflow there. */
+@supports not (animation-timeline: scroll()) {
+	@include mobile {
+		.table-scroll--wide::after,
+		.table-scroll--wide::before {
+			opacity: 1;
+		}
+	}
+}
+
+@include mobile {
+	.table-scroll > .table-scroll__inner > table.rt {
+		font-size: var(--font-size-sm);
+
+		th,
+		td {
+			padding: 0.45rem 0.6rem;
+		}
+
+		th {
+			white-space: nowrap;
+		}
+	}
+
+	.table-scroll--wide > .table-scroll__inner > table.rt td {
+		min-width: 6rem;
+	}
+}
+
+/*==============================================
+  STACKED CARDS (text-heavy tables on phones; wide single-row
+  "record" tables at every width)
+  `.rt.rt--stack` doubles the class so these outrank the shells' table rules
+  in blog.scss without !important.
+==============================================*/
+@mixin stacked-table {
+	display: block;
+	width: 100%;
+	margin: 1.5rem 0;
+	border: 0;
+	font-size: var(--font-size-base);
+	line-height: 1.5;
+
+	/* Headers move into each cell's label; keep them for screen readers. */
+	> thead {
+		position: absolute;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
+		clip-path: inset(50%);
+		white-space: nowrap;
+	}
+
+	> tbody {
+		display: grid;
+		gap: 0.75rem;
+	}
+
+	> tbody > tr:nth-child(n) {
+		display: block;
+		padding: 0.15rem 1rem;
+		border: 1px solid var(--rule);
+		border-radius: 0.625rem;
+		background: var(--surface);
+	}
+
+	> tbody > tr > td,
+	> tbody > tr > th {
+		display: block;
+		min-width: 0;
+		padding: 0.7rem 0;
+		border: 0;
+		border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+		background: transparent;
+		color: var(--text-muted);
+		text-align: left;
+		white-space: normal;
+	}
+
+	> tbody > tr > :last-child {
+		border-bottom: 0;
+	}
+
+	/* The first column usually names the row (the type, the person). */
+	> tbody > tr > :first-child {
+		color: var(--text);
+		font-weight: 600;
+	}
+
+	> tbody > tr > :empty {
+		display: none;
+	}
+
+	> tbody > tr > [data-label]::before {
+		content: attr(data-label);
+		display: block;
+		margin-bottom: 0.2rem;
+		font-family: var(--font-talk);
+		font-size: var(--font-size-xs);
+		font-weight: 600;
+		line-height: 1.3;
+		letter-spacing: 0.08em;
+		text-transform: uppercase;
+		color: var(--text-faint);
+	}
+}
+
+table.rt.rt--record {
+	@include stacked-table;
+}
+
+/* Wider screens: a record's fields sit in a spec-sheet grid instead of one
+   long column. */
+@media (min-width: 577px) {
+	table.rt.rt--record > tbody > tr:nth-child(n) {
+		display: grid;
+		grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr));
+		column-gap: 1.5rem;
+		padding: 0.5rem 1.25rem;
+
+		> td,
+		> th {
+			border-bottom: 1px solid color-mix(in srgb, var(--rule) 70%, transparent);
+		}
+	}
+}
+
+@include mobile {
+	table.rt.rt--stack {
+		@include stacked-table;
+	}
+}
+
+/* Cards inside a section card step one shade darker so they still read as cards. */
+.section-content table.rt.rt--record > tbody > tr:nth-child(n) {
+	background: color-mix(in srgb, var(--bg) 40%, var(--surface));
+}
+
+@include mobile {
+	.section-content table.rt.rt--stack > tbody > tr:nth-child(n) {
+		background: color-mix(in srgb, var(--bg) 40%, var(--surface));
+	}
+}

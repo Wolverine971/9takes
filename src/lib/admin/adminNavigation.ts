@@ -4,6 +4,7 @@ import {
 	ChartNoAxesCombined,
 	FileCode2,
 	FileText,
+	FlaskConical,
 	FolderKanban,
 	LayoutDashboard,
 	Link2,
@@ -51,6 +52,7 @@ export const adminNavGroups = [
 		items: [
 			{ href: '/admin', label: 'Dashboard', icon: LayoutDashboard, exact: true },
 			{ href: '/admin/analytics', label: 'Analytics', icon: ChartNoAxesCombined },
+			{ href: '/admin/home-test', label: 'Homepage test', icon: FlaskConical },
 			{ href: '/admin/search', label: 'Search', icon: Search }
 		]
 	},

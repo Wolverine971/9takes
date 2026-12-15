@@ -70,6 +70,8 @@ If another session already exists for the same date, create a suffixed variant:
 - `YYYY-MM-DD_quora-warmup-pm.md`
 - `YYYY-MM-DD_quora-warmup-eve.md`
 
+Every run also leaves a visual review folder, `logs/social-review/quora/YYYY-MM-DD[-suffix]/` (screenshots + `review.json`). See **Visual Review Page** below.
+
 ---
 
 ## Strategic Context (Why This Command Works)
@@ -498,6 +500,60 @@ Track which behavioral patterns and Enneagram angles have been covered to ensure
 
 _Last Updated: [date]_
 ```
+
+---
+
+## Visual Review Page (required, every run)
+
+DJ reviews each run from a visual page built out of real screenshots, not from the doc. `scripts/social-warmup-cron.sh` builds and publishes it from what you leave in the run folder; you never publish anything yourself. Full reference: `docs/social-review/README.md` (not a required pre-read; the rules below are enough).
+
+**Run folder:** `logs/social-review/quora/YYYY-MM-DD[-suffix]/` with a `shots/` subfolder, same date and suffix as today's doc. Create it in Phase 0 (`mkdir -p .../shots`). It is git-ignored on purpose: other people's posts stay out of this public repo.
+
+**Screenshots, as you go:**
+
+1. At the start of browsing, call `resize_window` once (1280 x 1000). If the window doesn't change, carry on.
+2. Before each capture, run `document.querySelectorAll('img[loading=lazy]').forEach(i => i.loading = 'eager')` with `javascript_tool`, then wait 2 seconds (the automation tab can report hidden, which leaves lazy images blank).
+3. Capture with `computer` `screenshot` (or `zoom` on the question's region) using `save_to_disk: true` and **no `scale`** (the saved file is only as large as the scale you ask for).
+4. Right away, copy the saved path into the folder: `cp "<saved path>" logs/social-review/quora/YYYY-MM-DD/shots/NN-short-name.jpg` (NN = the pick's rank).
+5. One screenshot per queued question: the question page as it loads (title, tags, Answer and Follow counts, top answer).
+6. Up to 3 passed-on items may get a screenshot if it shows why they were passed on.
+7. Never capture DMs, notifications that show private details, account settings, saved logins, email addresses, or anything with a password or payment detail on screen.
+
+**Before you finish, write `review.json` in the folder** (plain text values; nothing that isn't in today's doc; no em dashes):
+
+```json
+{
+	"platform": "quora",
+	"date": "YYYY-MM-DD",
+	"status": "ok | partial | blocked",
+	"headline": "5 Quora questions to answer, led by \"<top question>\"",
+	"doc": "docs/quora/sessions/YYYY-MM-DD_quora-warmup.md",
+	"stats": [{ "label": "Questions queued", "value": "N" }],
+	"items": [
+		{
+			"rank": 1,
+			"title": "The question, as Quora writes it",
+			"url": "https://...",
+			"shot": "shots/01-short-name.jpg",
+			"action": "Answer: lead with Type 6, then 8 and 5",
+			"facts": [{ "label": "Answers", "value": "..." }],
+			"why": "One or two sentences: why this is worth DJ's time.",
+			"angle": "The Enneagram angle and the blog post to link."
+		}
+	],
+	"skipped": [
+		{ "title": "...", "url": "https://...", "reason": "...", "shot": "shots/NN-x.jpg (optional)" }
+	],
+	"blocked": {
+		"reason": "Only when blocked: what stopped the run.",
+		"fix": "The exact steps DJ takes.",
+		"shot": "shots/00-blocked.jpg"
+	},
+	"notes": ["Anything DJ should know that isn't a pick."]
+}
+```
+
+Order `items` the way the doc's priority list does. Up to 6 `stats`, taken from the doc's summary. Leave out any field you have nothing for. **A blocked run still writes `review.json`** with `"status": "blocked"`, an empty `items` list, the `blocked` block, and a screenshot of what the browser showed (login wall, wrong account) when you have one. In the final report, add the line `REVIEW: logs/social-review/quora/YYYY-MM-DD[-suffix]/review.json`.
 
 ---
 

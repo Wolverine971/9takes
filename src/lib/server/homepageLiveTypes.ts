@@ -1,8 +1,12 @@
 // src/lib/server/homepageLiveTypes.ts
 // Which Enneagram types have answered the homepage's live question, for the locked
-// question card ("No 1, 5 or 7 has answered yet"). Give-first: this reads author types
+// question card ("A Type 8 and one person who skipped the type answered"). Give-first: this reads author types
 // and timestamps only, never take text, so it is safe to show before the visitor posts.
-import { LIVE_TYPE_PREVIEW_ROWS, type LiveTakeTypes } from '$lib/data/homepageLiveTypes';
+import {
+	LIVE_TYPE_PREVIEW_ROWS,
+	tallyTypes,
+	type LiveTakeTypes
+} from '$lib/data/homepageLiveTypes';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import { logger } from '$lib/utils/logger';
 
@@ -54,7 +58,8 @@ export async function getLiveTakeTypes(questionId: number): Promise<LiveTakeType
 		return {
 			recent,
 			answered,
-			newestAt: rows[0]?.created_at ?? null
+			newestAt: rows[0]?.created_at ?? null,
+			...tallyTypes(types)
 		};
 	} catch (typesError) {
 		logger.warn('Homepage live take: answered types unavailable', {

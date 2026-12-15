@@ -5,6 +5,7 @@ import { fileURLToPath } from 'url';
 import rehypeSlug from 'rehype-slug';
 import rehypeExtractHeadings from './src/lib/rehype-extract-headings.js';
 import rehypeInternalLinks from './src/lib/rehype-internal-links.js';
+import rehypeResponsiveTables from './src/lib/responsiveTables.js';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -24,7 +25,8 @@ const config = defineConfig({
 	rehypePlugins: [
 		rehypeSlug,
 		rehypeExtractHeadings, // must run after rehype-slug to read assigned IDs
-		rehypeInternalLinks // undo mdsvex's forced nofollow on absolute 9takes.com links
+		rehypeInternalLinks, // undo mdsvex's forced nofollow on absolute 9takes.com links
+		rehypeResponsiveTables // phone layout per table shape: labeled cards or a sideways-scroll box
 		// Uncomment the following lines if you want to use rehypeAutolinkHeadings
 		// [
 		//   rehypeAutolinkHeadings,

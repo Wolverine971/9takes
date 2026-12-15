@@ -262,9 +262,9 @@ The answer will reveal something not just about Trump, but about what happens wh
 
 Step back from the individual presidencies and the cycle becomes clear:
 
-**Type 9** (calm, unity) → the calm eventually fails to address mounting problems →
-**Type 6** (security, threat-scanning) → the security focus creates overreach →
-**Type 9** (calm again) → the cycle repeats →
+**Type 9** (calm, unity) → the calm eventually fails to address mounting problems →<br>
+**Type 6** (security, threat-scanning) → the security focus creates overreach →<br>
+**Type 9** (calm again) → the cycle repeats →<br>
 Until the system breaks → **Type 3** (disruptor) or **Type 7** (possibility) resets everything.
 
 Lincoln (9) held the fracture together. Kennedy (7) injected possibility. Reagan (9) restored calm after chaos. Bush Sr. (6) managed the transition cautiously. Bush Jr. (6) overreacted to threat. Obama (9) tried to calm the overreaction. Trump (3) blew up the pattern entirely. Biden (2) tried to heal the explosion—and the nation chose the 3 again.

@@ -359,29 +359,29 @@ Every type has a tell. Once you know what a real apology looks like from a Type 
 
 ### Reading Apology Sincerity by Type
 
-**Type 1:** Sincere if they don't add qualifiers or justifications
-**Type 2:** Sincere if they focus on your experience, not their guilt
-**Type 3:** Sincere if they slow down and give full attention
-**Type 4:** Sincere if they stay present instead of withdrawing
-**Type 5:** Sincere if delivered face-to-face with emotion
-**Type 6:** Sincere if they don't seek immediate reassurance
-**Type 7:** Sincere if they stay serious and follow up later
-**Type 8:** Sincere if they show actual vulnerability
-**Type 9:** Sincere if specific and direct, not vague
+- **Type 1:** Sincere if they don't add qualifiers or justifications
+- **Type 2:** Sincere if they focus on your experience, not their guilt
+- **Type 3:** Sincere if they slow down and give full attention
+- **Type 4:** Sincere if they stay present instead of withdrawing
+- **Type 5:** Sincere if delivered face-to-face with emotion
+- **Type 6:** Sincere if they don't seek immediate reassurance
+- **Type 7:** Sincere if they stay serious and follow up later
+- **Type 8:** Sincere if they show actual vulnerability
+- **Type 9:** Sincere if specific and direct, not vague
 
 ### What Each Type Needs to Hear
 
 When someone apologizes to you, here's what helps you receive it:
 
-**Type 1:** Specific acknowledgment of what was wrong
-**Type 2:** Recognition of your hurt without asking for comfort
-**Type 3:** Respect for the time this conversation needs
-**Type 4:** Validation that your feelings are understood
-**Type 5:** Space to process without pressure
-**Type 6:** Consistent follow-through over time
-**Type 7:** Acknowledgment that this is serious
-**Type 8:** Genuine vulnerability and yielded control
-**Type 9:** Direct address of the specific issue
+- **Type 1:** Specific acknowledgment of what was wrong
+- **Type 2:** Recognition of your hurt without asking for comfort
+- **Type 3:** Respect for the time this conversation needs
+- **Type 4:** Validation that your feelings are understood
+- **Type 5:** Space to process without pressure
+- **Type 6:** Consistent follow-through over time
+- **Type 7:** Acknowledgment that this is serious
+- **Type 8:** Genuine vulnerability and yielded control
+- **Type 9:** Direct address of the specific issue
 
 ## When Your Apology Meets Their Type
 

@@ -3,7 +3,8 @@
 // /questions index load: the curated "Start here" block comes from the
 // `starters` key of get_questions_page_data and must (a) survive older RPC
 // deployments that omit the key, (b) arrive rank-ordered, and (c) drive the
-// load-more flag from the archive page only.
+// load-more flag from the archive page only. The archive itself is read whole
+// and paged in activity order (src/lib/server/questionsByActivity.ts).
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 
 const { rpcMock, checkDemoTimeMock, getLiveTakeTypesMock } = vi.hoisted(() => ({
@@ -63,6 +64,13 @@ function buildSupabase() {
 				}))
 			};
 		}
+		if (table === 'questions') {
+			return {
+				select: vi.fn(() => ({
+					in: vi.fn(async () => ({ data: [], error: null }))
+				}))
+			};
+		}
 		if (table === 'question_categories') {
 			return {
 				select: vi.fn(() => ({
@@ -112,11 +120,11 @@ describe('/questions load: Start here block', () => {
 
 		expect(rpcMock).toHaveBeenCalledWith(
 			'get_questions_page_data',
-			expect.objectContaining({ p_limit: 20, p_offset: 0 })
+			expect.objectContaining({ p_limit: 1000, p_offset: 0 })
 		);
 		expect(result.starters.map((q: { id: number }) => q.id)).toEqual([118, 203, 567]);
 		expect(result.starters[0].category_paths).toEqual([]);
-		expect(result.questionsAndTags.map((q: { id: number }) => q.id)).toEqual([900, 899]);
+		expect(result.questionsAndTags.map((q: { id: number }) => q.id)).toEqual([899, 900]);
 		expect(result.hasMore).toBe(false);
 	});
 
@@ -125,7 +133,7 @@ describe('/questions load: Start here block', () => {
 			data: {
 				canAskQuestion: true,
 				categories: [],
-				questions: Array.from({ length: 20 }, (_, index) => row(100 + index)),
+				questions: Array.from({ length: 21 }, (_, index) => row(100 + index)),
 				totalQuestions: 40,
 				totalAnswers: 3
 			},
@@ -185,7 +193,7 @@ describe('/questions load: Start here block', () => {
 				canAskQuestion: false,
 				categories: [],
 				starters: [row(118, { starter_rank: 1 })],
-				questions: [row(50)],
+				questions: Array.from({ length: 21 }, (_, index) => row(50 + index)),
 				totalQuestions: 21,
 				totalAnswers: 0
 			},
@@ -196,8 +204,9 @@ describe('/questions load: Start here block', () => {
 
 		expect(rpcMock).toHaveBeenCalledWith(
 			'get_questions_page_data',
-			expect.objectContaining({ p_offset: 20 })
+			expect.objectContaining({ p_offset: 0 })
 		);
+		expect(result.questionsAndTags).toHaveLength(1);
 		expect(result.starters).toEqual([]);
 		expect(result.currentPage).toBe(2);
 	});
@@ -209,14 +218,14 @@ describe('/questions loadMore action', () => {
 		checkDemoTimeMock.mockResolvedValue(false);
 	});
 
-	it('requests the next offset and reports hasMore from the page size', async () => {
+	it('slices the requested page from the whole archive and reports hasMore', async () => {
 		rpcMock.mockResolvedValue({
 			data: {
 				canAskQuestion: false,
 				categories: [],
 				starters: [],
-				questions: Array.from({ length: 20 }, (_, index) => row(300 + index)),
-				totalQuestions: 60,
+				questions: Array.from({ length: 61 }, (_, index) => row(300 + index)),
+				totalQuestions: 61,
 				totalAnswers: 0
 			},
 			error: null
@@ -234,7 +243,7 @@ describe('/questions loadMore action', () => {
 
 		expect(rpcMock).toHaveBeenCalledWith(
 			'get_questions_page_data',
-			expect.objectContaining({ p_limit: 20, p_offset: 40 })
+			expect.objectContaining({ p_limit: 1000, p_offset: 0 })
 		);
 		expect(result.page).toBe(3);
 		expect(result.hasMore).toBe(true);

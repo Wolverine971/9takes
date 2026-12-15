@@ -123,7 +123,7 @@ Inbox zero by 7 a.m. The answer ready before the question is finished. You can r
 
 **Try this week:** Show one person work that isn't ready, or tell them about something that failed. Watch what happens to their respect for you.
 
-**If you love a 3:** Value them for something with zero output attached. "I like being around you when you're not doing anything" can land harder than any compliment on their work. More in [the Type 3 guide](/enneagram-corner/enneagram-type-3#the-path-forward).
+**If you love a 3:** Value them for something with zero output attached. "I like being around you when you're not doing anything" can land harder than [any compliment on their work](/enneagram-corner/biggest-compliments-to-give-each-enneagram-type). More in [the Type 3 guide](/enneagram-corner/enneagram-type-3#the-path-forward).
 
 ### Type 4 growth: act before the feeling arrives
 

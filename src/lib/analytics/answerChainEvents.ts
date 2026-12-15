@@ -6,7 +6,7 @@
 // `host` is the surface the reveal sat on; `step` is 1 for the first extra question.
 import { capture } from '$lib/analytics/posthog';
 
-export type AnswerNextHost = 'personality_chorus' | 'homepage';
+export type AnswerNextHost = 'personality_chorus' | 'homepage' | 'blog';
 
 type Input = { host: AnswerNextHost; step: number; sourcePath: string };
 

@@ -1,6 +1,7 @@
 // src/lib/components/questions/sealedTakes.ts
 // The locked question page's view of the takes it can't show yet: who answered (by
 // self-picked type) and when. Give-first: types and timestamps only, never take text.
+import type { TypeTally } from '$lib/data/homepageLiveTypes';
 
 /** Sealed rows the locked question page shows. */
 export const SEALED_ROWS = 6;
@@ -21,6 +22,10 @@ export type SealedTakes = {
 	newestAt: string | null;
 	/** Server clock when this was read, so relative times render the same on server and client. */
 	now: string;
+	/** Takes per self-picked type, most first. Optional so older payloads still render. */
+	tally?: TypeTally;
+	/** Takes whose author skipped the type (or posted without an account). */
+	untyped?: number;
 };
 
 const MINUTE = 60_000;
@@ -37,6 +42,21 @@ export function relativeAge(at: string, now: string): string {
 	if (elapsed < 60 * DAY) return `${Math.floor(elapsed / (7 * DAY))}w`;
 	if (elapsed < 365 * DAY) return `${Math.floor(elapsed / (30 * DAY))}mo`;
 	return `${Math.floor(elapsed / (365 * DAY))}y`;
+}
+
+/** How long a take stays "recent" enough to mention. Older than this, say nothing. */
+const FRESH_FOR = 7 * DAY;
+
+/**
+ * "latest take 3h ago" while the newest take is under a week old, else null, so a
+ * quiet question never advertises how long it has been quiet.
+ */
+export function takeFreshness(newestAt: string | null | undefined, now: string): string | null {
+	if (!newestAt) return null;
+	const elapsed = Date.parse(now) - Date.parse(newestAt);
+	if (!Number.isFinite(elapsed) || elapsed >= FRESH_FOR) return null;
+	const age = relativeAge(newestAt, now);
+	return age === 'now' ? 'latest take just now' : `latest take ${age} ago`;
 }
 
 /** "Oct 21", in the site's home time zone so server and client agree. */

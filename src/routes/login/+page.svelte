@@ -12,6 +12,7 @@
 	import { fade, fly } from 'svelte/transition';
 	import { notifications } from '$lib/components/molecules/notifications';
 	import { invalidateAll } from '$app/navigation';
+	import { resolve } from '$app/paths';
 	import type { SubmitFunction } from '@sveltejs/kit';
 	import { PUBLIC_RECAPTCHA_SITE_KEY } from '$env/static/public';
 	import { Button, Field, Input } from '$lib/components/atoms';
@@ -154,6 +155,10 @@
 	<p class="auth-switch" in:fly={{ y: -12, duration: 300, delay: 200 }}>
 		Don't have an account? <a href="/register">Sign up</a>
 	</p>
+	<p class="auth-note" in:fly={{ y: -12, duration: 300, delay: 220 }}>
+		Answering a question needs no account. Only asking one does.
+		<a href={resolve('/questions')}>Answer one now</a>
+	</p>
 	{#if data.confirmationError}
 		<div class="confirm-error" role="alert">
 			That confirmation link is invalid or has expired. Try logging in, or sign up again to get a
@@ -235,7 +240,7 @@
 	}
 
 	.auth-switch {
-		margin: 0 0 2rem;
+		margin: 0 0 0.75rem;
 		text-align: center;
 		color: var(--ink-mid);
 		font-size: 0.95rem;
@@ -249,6 +254,20 @@
 			&:hover {
 				color: var(--lamp-deep);
 			}
+		}
+	}
+
+	.auth-note {
+		margin: 0 0 2rem;
+		text-align: center;
+		color: var(--text-muted);
+		font-size: var(--font-size-sm);
+
+		a {
+			color: var(--highlight);
+			font-weight: 600;
+			text-decoration: underline;
+			text-underline-offset: 3px;
 		}
 	}
 

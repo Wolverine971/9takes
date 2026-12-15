@@ -15,13 +15,35 @@
 	import HomeTriads from './HomeTriads.svelte';
 	import LiveQuestionCard from './LiveQuestionCard.svelte';
 	import PosterHeading from './PosterHeading.svelte';
-	import { trackHomeClicks } from './homeAnalytics';
+	import HomeHeroTest from './HomeHeroTest.svelte';
+	import { reportHomeTest, setHomeVariant, trackHomeClicks } from './homeAnalytics';
 	import AnswerNext from '$lib/components/questions/AnswerNext.svelte';
+	import type { HomeVariantId } from '$lib/data/homeExperiment';
 
 	let {
 		live = null,
-		liveTypes = null
-	}: { live?: LiveTake | null; liveTypes?: LiveTakeTypes | null } = $props();
+		liveTypes = null,
+		home = { variant: 'a', preview: true }
+	}: {
+		live?: LiveTake | null;
+		liveTypes?: LiveTakeTypes | null;
+		/** Homepage test version (homeExperiment.ts). A preview (`/?home=c`) is never counted. */
+		home?: { variant: HomeVariantId; preview: boolean };
+	} = $props();
+
+	let variant = $derived(home.variant);
+	let counted = $derived(!home.preview);
+
+	// Report the visit once per page load, and tag PostHog's homepage events with the version.
+	$effect(() => {
+		setHomeVariant(counted ? variant : null);
+		if (counted) reportHomeTest('seen');
+		return () => setHomeVariant(null);
+	});
+
+	function startedTyping() {
+		if (counted) reportHomeTest('typing');
+	}
 
 	// After the visitor's take unlocks the live question, offer the next one in place.
 	let postedHere = $state(false);
@@ -52,48 +74,64 @@
 	}}
 />
 
-<div class="home" {@attach trackHomeClicks(() => live?.slug ?? null)}>
-	<HomeHero />
+{#snippet answerCard()}
+	<LiveQuestionCard
+		{live}
+		types={liveTypes}
+		onstart={startedTyping}
+		onpost={() => (postedHere = true)}
+	/>
+	{#if showNext && live}
+		<AnswerNext afterSlug={live.slug} sourcePath="/" host="homepage" />
+	{/if}
+{/snippet}
 
-	<section class="band" aria-labelledby="band-title">
-		<div class="wrap band-grid">
-			<div class="band-copy">
-				<PosterHeading id="band-title" big="Answer before" ital="the crowd does" />
-				<p class="body">
-					Most sites show you the top comment first, so the loudest take starts to feel like the
-					only one. Here, takes stay locked until you write yours, so the first one you read can't
-					steer you. <strong>Then you see everyone's honest version, and the type behind it.</strong
-					>
-				</p>
-				<ul class="promises">
-					<li>A take is your honest answer. Three words counts.</li>
-					{#if live?.signedIn}
-						<li>You're signed in, so your take posts from your account.</li>
-					{:else}
-						<li>Anonymous. Your name and email are never shown.</li>
-					{/if}
-					<li>No account needed. Add your type later, or skip it.</li>
-				</ul>
-				<p class="type-test">
-					Not sure of your type? <a
-						href={resolve('/enneagram-test')}
-						data-track="link"
-						data-placement="band_test">Take the free test</a
-					>
-					or
-					<a href={resolve('/enneagram-corner')} data-track="link" data-placement="band_types"
-						>explore the nine</a
-					>.
-				</p>
+<div class="home" {@attach trackHomeClicks(() => live?.slug ?? null)}>
+	{#if variant === 'a'}
+		<HomeHero />
+	{:else}
+		<HomeHeroTest {variant} responses={live?.responses ?? 0} answer={answerCard} />
+	{/if}
+
+	{#if variant === 'a'}
+		<section class="band" aria-labelledby="band-title">
+			<div class="wrap band-grid">
+				<div class="band-copy">
+					<PosterHeading id="band-title" big="Answer before" ital="the crowd does" />
+					<p class="body">
+						Most sites show you the top comment first, so the loudest take starts to feel like the
+						only one. Here, takes stay locked until you write yours, so the first one you read can't
+						steer you. <strong
+							>Then you see everyone's honest version, and the type behind it.</strong
+						>
+					</p>
+					<ul class="promises">
+						<li>A take is your honest answer. Three words counts.</li>
+						{#if live?.signedIn}
+							<li>You're signed in, so your take posts from your account.</li>
+						{:else}
+							<li>Anonymous. Your name and email are never shown.</li>
+						{/if}
+						<li>No account needed. Add your type later, or skip it.</li>
+					</ul>
+					<p class="type-test">
+						Not sure of your type? <a
+							href={resolve('/enneagram-test')}
+							data-track="link"
+							data-placement="band_test">Take the free test</a
+						>
+						or
+						<a href={resolve('/enneagram-corner')} data-track="link" data-placement="band_types"
+							>explore the nine</a
+						>.
+					</p>
+				</div>
+				<div class="band-answer">
+					{@render answerCard()}
+				</div>
 			</div>
-			<div class="band-answer">
-				<LiveQuestionCard {live} types={liveTypes} onpost={() => (postedHere = true)} />
-				{#if showNext && live}
-					<AnswerNext afterSlug={live.slug} sourcePath="/" host="homepage" />
-				{/if}
-			</div>
-		</div>
-	</section>
+		</section>
+	{/if}
 
 	<HomeTriads />
 	<HomeFaq />
@@ -189,7 +227,7 @@
 
 	@media (max-width: 980px) {
 		.band {
-			padding-block: 64px;
+			padding-block: 40px 64px;
 		}
 		.band-grid {
 			grid-template-columns: 1fr;
@@ -197,6 +235,11 @@
 		}
 		.band-copy {
 			position: static;
+		}
+		/* One column: the answer box comes straight after the hero, on the second phone
+		   screen, and the why-copy follows it. */
+		.band-answer {
+			order: -1;
 		}
 	}
 </style>

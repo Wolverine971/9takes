@@ -7,6 +7,12 @@ import { sanitizeArticleHtml } from './sanitizeArticleHtml';
 import { smartQuotesHtml, smartQuotesText } from '$lib/utils/smartQuotes';
 import { getBlogEvidenceMedia } from '$lib/blogEvidenceMedia';
 import { ENNEAGRAM_TYPE_DOSSIER_SLOT_MARKER } from '$lib/utils/articleSlots';
+import {
+	chooseTableLayout,
+	scrollWrapperClassNames,
+	tableClassNames,
+	tableLabel
+} from '$lib/responsiveTables.js';
 
 interface Placeholder {
 	id: string;
@@ -51,6 +57,57 @@ function slugify(text: string): string {
 		.replace(/^-|-$/g, ''); // trim leading/trailing hyphens
 }
 
+/**
+ * GFM tables for the database-backed person pages, matching what the mdsvex
+ * rehype plugin does for markdown posts (src/lib/responsiveTables.js): a
+ * layout class, a `data-label` on every body cell, and the sideways-scroll box
+ * around genuine grids.
+ */
+function renderResponsiveTable(
+	this: InstanceType<typeof marked.Renderer>,
+	token: Tokens.Table
+): string {
+	const inline = (cell: Tokens.TableCell) => String(this.parser.parseInline(cell.tokens));
+	const alignAttr = (cell: Tokens.TableCell) => (cell.align ? ` align="${cell.align}"` : '');
+	const plain = (html: string) =>
+		html
+			.replace(/<[^>]*>/g, '')
+			.replace(/&quot;/g, '"')
+			.replace(/&#39;/g, "'")
+			.replace(/&lt;/g, '<')
+			.replace(/&gt;/g, '>')
+			.replace(/&amp;/g, '&');
+	const labels = token.header.map((cell) => tableLabel(plain(inline(cell))));
+	const bodyHtml = token.rows.map((row) => row.map((cell) => inline(cell)));
+	const layout = chooseTableLayout({
+		columns: token.header.length,
+		bodyRows: token.rows.length,
+		cellTexts: bodyHtml.flat().map(plain)
+	});
+
+	const head = token.header.map((cell) => `<th${alignAttr(cell)}>${inline(cell)}</th>`).join('');
+	const body = token.rows
+		.map((row, r) => {
+			const cells = row
+				.map((cell, i) => {
+					const label = labels[i] ? ` data-label="${escapeHtmlAttribute(labels[i])}"` : '';
+					return `<td${alignAttr(cell)}${label}>${bodyHtml[r][i]}</td>`;
+				})
+				.join('');
+			return `<tr>${cells}</tr>`;
+		})
+		.join('\n');
+	const classes = tableClassNames(layout, {
+		columns: token.header.length,
+		bodyRows: token.rows.length
+	});
+	const table = `<table class="${classes.join(' ')}"><thead><tr>${head}</tr></thead>${
+		body ? `<tbody>${body}</tbody>` : ''
+	}</table>\n`;
+	if (layout !== 'grid') return table;
+	return `<div class="${scrollWrapperClassNames(token.header.length).join(' ')}"><div class="table-scroll__inner">${table}</div></div>\n`;
+}
+
 // Component tags that can appear in blog content
 const COMPONENT_TAGS = [
 	'PopCard',
@@ -80,6 +137,7 @@ export async function processBlogContent(
 		headings.push({ level: depth, text, id });
 		return `<h${depth} id="${id}">${text}</h${depth}>\n`;
 	};
+	renderer.table = renderResponsiveTable;
 
 	// Keep the older database-backed Elon heading aligned with the subject-led
 	// local draft until its next body sync.

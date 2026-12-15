@@ -56,7 +56,8 @@ function buildEvent(
 		url: new URL('https://9takes.com/'),
 		request: new Request('https://9takes.com/', { headers }),
 		cookies: {
-			get: (name: string) => (name === '9tfingerprint' ? options.cookie : undefined)
+			get: (name: string) => (name === '9tfingerprint' ? options.cookie : undefined),
+			set: vi.fn()
 		},
 		locals: {
 			session: options.userId ? { user: { id: options.userId } } : null,
@@ -203,16 +204,16 @@ describe('homepage live take load', () => {
 	it('falls back to the no-question card in demo mode or when the question is gone', async () => {
 		const empty = { live: null, liveTypes: null };
 		demoTimeMock.mockResolvedValueOnce(true);
-		expect(await load(buildEvent({ cookie: 'visitor-1' }).event as never)).toEqual(empty);
+		expect(await load(buildEvent({ cookie: 'visitor-1' }).event as never)).toMatchObject(empty);
 
-		expect(await load(buildEvent({ question: null }).event as never)).toEqual(empty);
+		expect(await load(buildEvent({ question: null }).event as never)).toMatchObject(empty);
 		expect(gateEvents()).toHaveLength(0);
 		expect(adminFrom).not.toHaveBeenCalled();
 	});
 
 	it('never fails the homepage when the live question cannot load', async () => {
 		demoTimeMock.mockRejectedValueOnce(new Error('settings timeout'));
-		expect(await load(buildEvent({ cookie: 'visitor-1' }).event as never)).toEqual({
+		expect(await load(buildEvent({ cookie: 'visitor-1' }).event as never)).toMatchObject({
 			live: null,
 			liveTypes: null
 		});
@@ -240,7 +241,12 @@ describe('homepage live take load', () => {
 		expect(data.liveTypes).toEqual({
 			recent: [8, 4, 8, null],
 			answered: [4, 8],
-			newestAt: '2026-10-31T15:00:00Z'
+			newestAt: '2026-10-31T15:00:00Z',
+			tally: [
+				{ type: 8, count: 2 },
+				{ type: 4, count: 1 }
+			],
+			untyped: 2
 		});
 		expect(selects.comments).toBe('author_id, created_at');
 		expect(selects.comments).not.toContain('comment,');

@@ -1950,6 +1950,26 @@
 			"id": "/enneagram-corner/what-enneagram-type-are-most-ceos -> /pop-culture/tech-titans-enneagram-analysis",
 			"reason": "'Elizabeth' (Holmes) in a type roster, not the tech titans post",
 			"date": "2026-12-03"
+		},
+		{
+			"id": "/pop-culture/tech-titans-enneagram-analysis -> /pop-culture/artificial-movie-real-people",
+			"reason": "Altman named only in series cast lines about the AI Wars post; no board-fight or movie mention",
+			"date": "2026-12-10"
+		},
+		{
+			"id": "/pop-culture/twitter-x-personality-types-toxic -> /personality-analysis/elon-musk",
+			"reason": "only prose mention is already an anchor to platform-emperors; the other is the FAQ heading/schema",
+			"date": "2026-12-10"
+		},
+		{
+			"id": "/pop-culture/tbpn-john-coogan-jordi-hays-enneagram-dynamic -> /personality-analysis/scott-galloway",
+			"reason": "first prose mention sits inside the Prof G episode link; later mentions are about John and Jordi",
+			"date": "2026-12-10"
+		},
+		{
+			"id": "/personality-analysis/robert-greene -> /personality-analysis/rick-rubin",
+			"reason": "first mention is inside a transcript link; later mention is not first",
+			"date": "2026-12-10"
 		}
 	]
 }

@@ -11,6 +11,8 @@
   src/scss/index.scss; this file references them via var(--…).
 -->
 <script lang="ts">
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { hubQuestionCandidates } from '$lib/data/blogQuestions';
 	import type { PageData } from './$types';
 	import type { FAQItem } from '$lib/types/faq';
 	import SEOHead from '$lib/components/SEOHead.svelte';
@@ -22,6 +24,7 @@
 	import IndexHero from '$lib/components/marketing/IndexHero.svelte';
 	import CaseCard from '$lib/components/marketing/CaseCard.svelte';
 	import CaseGrid from '$lib/components/marketing/CaseGrid.svelte';
+	import SeeAllOnPhone from '$lib/components/marketing/SeeAllOnPhone.svelte';
 	import { getCornerSection } from '$lib/data/enneagramCornerTaxonomy.js';
 
 	let { data }: { data: PageData } = $props();
@@ -384,6 +387,13 @@
 		{/snippet}
 	</IndexHero>
 
+	<!-- The hub's question (BlogAnswerCard): answer it here, then the real takes unlock. -->
+	<BlogAnswerCard
+		hub
+		candidates={hubQuestionCandidates('/enneagram-corner')}
+		sourcePath="/enneagram-corner"
+	/>
+
 	<!-- =====================================================================
 	  §02 FEATURED — two large case-file cards
 	  ===================================================================== -->
@@ -464,6 +474,8 @@
 					? [...(blogsByType.get(topic.type) ?? [])].sort((a, b) => a.slug.localeCompare(b.slug))
 					: (blogsByType.get(topic.type) ?? [])}
 			{@const topicLimit = topic.type === 'nine-types' ? 9 : 6}
+			{@const isNineTypes = topic.type === 'nine-types'}
+			{@const shownPosts = topicPosts.slice(0, topicLimit)}
 			{@const topicTotal =
 				data.sectionSubtopics?.[topic.type]?.total ??
 				data.topicCounts?.[topic.type] ??
@@ -494,25 +506,44 @@
 					</header>
 
 					<!-- Fixed 3-up recipe (3/2/1 across breakpoints) that CaseGrid's
-					     auto-fit columns={3} doesn't reproduce — wrapper kept local. -->
-					<div class="topic-grid">
-						{#each topicPosts.slice(0, topicLimit) as post (post.slug)}
-							<CaseCard
-								href="/enneagram-corner/{post.slug}"
-								title={post.title}
-								description={topic.type !== 'nine-types' ? post.description : ''}
-								imageSrc={post.pic ? picUrl(post.pic, true) : null}
-								recency={getRecencyLabel(post.lastmod, post.date) ?? ''}
-							/>
-						{/each}
-					</div>
+					     auto-fit columns={3} doesn't reproduce, so the wrapper stays local.
+					     Phones: the nine types sit 2-up so all nine stay in view; every
+					     other topic shows 3 cards, then its "View all" link below. -->
+					{#snippet topicGrid()}
+						<div class={['topic-grid', isNineTypes && 'topic-grid--types']}>
+							{#each shownPosts as post (post.slug)}
+								<CaseCard
+									href="/enneagram-corner/{post.slug}"
+									title={post.title}
+									description={!isNineTypes ? post.description : ''}
+									imageSrc={post.pic ? picUrl(post.pic, true) : null}
+									recency={getRecencyLabel(post.lastmod, post.date) ?? ''}
+									compactMobile={isNineTypes}
+								/>
+							{/each}
+						</div>
+					{/snippet}
+					{#if isNineTypes}
+						{@render topicGrid()}
+					{:else}
+						<SeeAllOnPhone
+							limit={3}
+							total={shownPosts.length}
+							noun="reads"
+							button={!topic.viewAllHref}
+						>
+							{@render topicGrid()}
+						</SeeAllOnPhone>
+					{/if}
 
 					{#if topic.viewAllHref}
 						<div class="topic-block-cta">
 							<Button size="lg" variant="secondary" href={topic.viewAllHref}>
 								View all {topicTotal > 0 ? `${topicTotal} ` : ''}{topic.title} reads
 								{#if remaining > 0}
-									<span class="cta-extra">&middot; {remaining} more &rarr;</span>
+									<span class="cta-extra"
+										><span class="cta-more">&middot; {remaining} more </span>&rarr;</span
+									>
 								{:else}
 									<span class="cta-extra">&rarr;</span>
 								{/if}
@@ -685,8 +716,16 @@
 			grid-template-columns: repeat(2, 1fr);
 		}
 
-		@media (max-width: 480px) {
+		@media (max-width: 540px) {
 			grid-template-columns: 1fr;
+		}
+	}
+
+	/* The nine types stay 2-up on phones (compact portrait cards). */
+	.topic-grid--types {
+		@media (max-width: 540px) {
+			grid-template-columns: repeat(2, minmax(0, 1fr));
+			gap: 14px;
 		}
 	}
 
@@ -813,6 +852,11 @@
 			:global(.btn) {
 				width: 100%;
 				justify-content: center;
+			}
+
+			/* "N more" counts from the desktop grid; phones show fewer cards. */
+			.cta-more {
+				display: none;
 			}
 		}
 	}

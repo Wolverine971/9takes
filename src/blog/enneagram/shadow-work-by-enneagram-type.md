@@ -611,15 +611,15 @@ Sometimes we carry shadow elements from other types, especially:
 
 Each type holds shadow in different parts of the body:
 
-**Type 1:** Tension in jaw, shoulders, and back from holding anger - practice releasing through movement
-**Type 2:** Heart area tension from unmet needs - practice heart-opening exercises
-**Type 3:** Solar plexus area from image management - practice core strengthening and authentic expression
-**Type 4:** Chest and throat from unexpressed authenticity - practice vocal expression and breathing
-**Type 5:** Head and neck tension from mental energy - practice grounding and embodiment
-**Type 6:** Gut area from anxiety - practice belly breathing and security-building
-**Type 7:** Scattered energy throughout body - practice stillness and single-pointed focus
-**Type 8:** Whole body tension from held power - practice softness and surrender
-**Type 9:** Low energy and dissociation - practice energizing movement and presence
+- **Type 1:** Tension in jaw, shoulders, and back from holding anger - practice releasing through movement
+- **Type 2:** Heart area tension from unmet needs - practice heart-opening exercises
+- **Type 3:** Solar plexus area from image management - practice core strengthening and authentic expression
+- **Type 4:** Chest and throat from unexpressed authenticity - practice vocal expression and breathing
+- **Type 5:** Head and neck tension from mental energy - practice grounding and embodiment
+- **Type 6:** Gut area from anxiety - practice belly breathing and security-building
+- **Type 7:** Scattered energy throughout body - practice stillness and single-pointed focus
+- **Type 8:** Whole body tension from held power - practice softness and surrender
+- **Type 9:** Low energy and dissociation - practice energizing movement and presence
 
 ### Shadow Work Journaling Prompts by Type
 

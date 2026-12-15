@@ -52,7 +52,7 @@
 			<th scope="col" class="num">Count</th>
 			<th scope="col" class="num">Share</th>
 			{#if diffsPp}
-				<th scope="col" class="num">Δ vs baseline</th>
+				<th scope="col" class="num">Δ vs baseline <span class="unit-head">(pp)</span></th>
 			{/if}
 		</tr>
 	</thead>
@@ -64,8 +64,8 @@
 				<td class="num">{row.count}</td>
 				<td class="num">{pct(row.share)}%</td>
 				{#if diffsPp && row.delta !== null}
-					<td class="num" class:pos={row.delta > 0} class:neg={row.delta < 0}>
-						{fmtDelta(row.delta)} pp
+					<td class={['num', row.delta > 0 && 'pos', row.delta < 0 && 'neg']}>
+						{fmtDelta(row.delta)}<span class="unit"> pp</span>
 					</td>
 				{/if}
 			</tr>
@@ -119,5 +119,32 @@
 	}
 	.corpus-table td.neg {
 		color: var(--text-mist);
+	}
+	.unit-head {
+		display: none;
+	}
+
+	/* Phones: five columns fit a 390px screen once the padding tightens and the
+	   headers may wrap, so the whole table stays visible with no sideways scroll.
+	   The "pp" unit is dropped from each cell (the column header names it). */
+	@media (max-width: 576px) {
+		.corpus-table {
+			font-size: var(--font-size-sm);
+		}
+		.corpus-table th,
+		.corpus-table td {
+			padding: 0.5rem 0.25rem;
+		}
+		.corpus-table thead th {
+			letter-spacing: 0.04em;
+			line-height: 1.25;
+			vertical-align: bottom;
+		}
+		.corpus-table .unit {
+			display: none;
+		}
+		.unit-head {
+			display: inline;
+		}
 	}
 </style>

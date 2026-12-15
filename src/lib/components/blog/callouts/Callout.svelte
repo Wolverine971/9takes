@@ -158,7 +158,7 @@
 	/* Anchored to .callout so article-level heading rules can't restyle it. */
 	.callout .callout__title {
 		font-family: var(--font-talk);
-		font-size: var(--font-size-base);
+		font-size: var(--font-size-lg);
 		font-weight: 600;
 		color: var(--text);
 		margin: 0 0 0.5rem;
@@ -167,9 +167,11 @@
 	}
 
 	/* Shared prose styles for slotted content. */
+	/* Body text matches the 18px article reading size, so a callout never
+	   reads as fine print next to the paragraphs around it. */
 	.callout__content {
 		font-family: var(--font-talk);
-		font-size: var(--font-size-base);
+		font-size: var(--font-size-lg);
 		line-height: 1.65;
 		color: var(--text-muted);
 

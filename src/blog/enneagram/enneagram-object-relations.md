@@ -168,64 +168,91 @@ Same template each time: **Internalized object → Childhood echo → Adult tell
 ### Type Three — Attachment
 
 **Internalized object:** the audience that decides if you're valuable.
+
 **Childhood echo:** somewhere early, performance got rewarded and stillness didn't. The child read the room and went into production.
+
 **Adult tell:** can describe what their last five quarters delivered with surgical clarity, and goes blank when asked what they actually want this Saturday.
+
 **One small move:** spend an hour doing something with no audience, no metric, no shareable outcome. Notice the discomfort. That discomfort is the False Self losing its grip.
 
 ### Type Six — Attachment
 
 **Internalized object:** an authority (person, system, ideology) that confers safety in exchange for loyalty.
+
 **Childhood echo:** the world wasn't predictably safe, so safety got outsourced — to a parent's mood, a rule book, a trusted figure.
+
 **Adult tell:** has strong opinions that are entirely downstream of whichever authority they're currently bonded to, and reverses sharply when the authority loses credibility.
+
 **One small move:** make a low-stakes decision without consulting your usual authorities. Stay with the wobble. The wobble is your own judgment trying to come back online.
 
 ### Type Nine — Attachment
 
 **Internalized object:** a harmonious whole — a relationship, a family, a peace — the self can dissolve into.
+
 **Childhood echo:** asserting a need produced friction, so the child learned that the way to stay close was to stop registering needs at all.
+
 **Adult tell:** can describe their partner's preferences, schedule, and emotional state with uncanny precision and goes vague when asked about their own.
+
 **One small move:** finish the sentence "I want \_\_\_" out loud, every day, for a week. Don't act on it. Just say it. The voice you're recovering is the one that opted out.
 
 ### Type One — Frustration
 
 **Internalized object:** the perfect order — moral, aesthetic, procedural — they were appointed to restore.
+
 **Childhood echo:** love or approval came tied to being _good_, so the inner critic became the inner parent. The child became the small adult.
+
 **Adult tell:** can find what's wrong with a sunset. Lives in the gap between the actual and the ideal, and feels morally obligated to close it.
+
 **One small move:** identify one thing in your immediate environment that is "wrong" and deliberately don't fix it for 24 hours. The compulsion is data, not duty.
 
 ### Type Four — Frustration
 
 **Internalized object:** the soulmate who will see and understand the parts of you no one else can.
+
 **Childhood echo:** somewhere early, the felt-experience was that the people present were missing _you_ specifically — and missing-ness became identity.
+
 **Adult tell:** the relationship is most romantic when it's longed-for or lost. Present partners get cast as not-quite-it. The pining is more reliable than the having.
+
 **One small move:** when the "this isn't quite it" feeling shows up about a present partner, stay in contact for ten more minutes before moving toward fantasy. Ten minutes. That's where the integration starts.
 
 ### Type Seven — Frustration
 
 **Internalized object:** the experience, the option, the future that will finally satisfy in a way the present can't.
+
 **Childhood echo:** present reality became, at some point, unbearable — a loss, a wound, a constraint. The mind learned to leap forward as a survival move.
+
 **Adult tell:** has six tabs open on the next thing while the current thing is still happening. Frames pivots as "growth"; sometimes they are. Sometimes they're escape from a moment that's about to require something.
+
 **One small move:** when you feel the pull toward the next plan, stay in the current room for five more minutes before opening anything. Boredom is not the enemy. Boredom is the door.
 
 ### Type Two — Rejection
 
 **Internalized object:** the unloved self, hidden behind an idealized image of the loving giver.
+
 **Childhood echo:** love was conditional on being useful. Direct asks didn't work; offering did.
+
 **Adult tell:** can sense your unspoken need from across a room and flinches when asked what they need themselves. The flinch is the disowned half of the self trying to surface.
+
 **One small move:** ask for one specific thing this week, plainly, without a frame ("I'd love help with \_\_\_"). Notice the urge to retract or apologize. That urge is the rejection pattern, on tape.
 
 ### Type Five — Rejection
 
 **Internalized object:** the intrusive or engulfing other, escaped by retreating into the inner world.
+
 **Childhood echo:** the environment felt depleting in a way the child couldn't manage from inside it. Withdrawal became survival, and the inner world got rich because it had to.
+
 **Adult tell:** can produce an authoritative answer on a topic they've researched for fifteen minutes and goes opaque when asked how they're _feeling_ about it.
+
 **One small move:** in one conversation this week, share something you don't yet have an answer about. Tolerate not being the expert. The competence isn't the problem. The competence as a wall is.
 
 ### Type Eight — Rejection
 
 **Internalized object:** the betraying or punishing other, replaced by force as proof of self.
+
 **Childhood echo:** vulnerability got punished or exploited early, so the self armored fast and stayed armored.
+
 **Adult tell:** can absorb a confrontation that would crush most people and visibly stiffens at being _cared for_. Receiving tenderness is harder than absorbing pressure.
+
 **One small move:** let someone do something for you you could absolutely do yourself. Don't return the favor immediately. The discomfort is the place the early object told you wasn't safe. It is now.
 
 <BookSessionCTA slug="enneagram-object-relations" surface="enneagram-corner" />

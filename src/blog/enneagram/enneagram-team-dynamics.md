@@ -174,7 +174,7 @@ Each Enneagram type brings distinct strengths and blind spots to team environmen
 
 **Common Scenario:** Product launch timeline debates
 
-**Type 1 Perspective:** "We need three more rounds of testing"
+**Type 1 Perspective:** "We need three more rounds of testing"<br>
 **Type 7 Perspective:** "Perfect is the enemy of good—let's ship it!"
 
 **Resolution Strategy:**
@@ -188,7 +188,7 @@ Each Enneagram type brings distinct strengths and blind spots to team environmen
 
 **Common Scenario:** Support staff feeling underappreciated
 
-**Type 2 Experience:** "I work twice as hard but get no recognition"
+**Type 2 Experience:** "I work twice as hard but get no recognition"<br>
 **Type 3 Response:** "Recognition comes through results, not effort"
 
 **Resolution Strategy:**
@@ -202,7 +202,7 @@ Each Enneagram type brings distinct strengths and blind spots to team environmen
 
 **Common Scenario:** Research team vs. client services tension
 
-**Type 5 Experience:** "Constant interruptions prevent deep work"
+**Type 5 Experience:** "Constant interruptions prevent deep work"<br>
 **Type 2 Response:** "They're antisocial and don't care about team needs"
 
 **Resolution Strategy:**

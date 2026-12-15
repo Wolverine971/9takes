@@ -437,7 +437,7 @@ You're treating people like experiences to consume. Constantly seeking novelty, 
 
 1. **Choose activities that stimulate without overwhelming.** A food tour or interactive exhibit provides novelty while leaving room for conversation. Not everything needs to be extreme.
 
-2. **Practice staying with the moment.** When you catch yourself planning the next thing or the next date or the next adventure, come back. This person. This moment.
+2. **Practice staying with the moment.** When you catch yourself [planning the next thing](/enneagram-corner/why-the-next-thing-wont-fix-it-type-7) or the next date or the next adventure, come back. This person. This moment.
 
 3. **Set a mini-goal.** "Find one thing we both love" or "Learn something surprising about them." It channels your energy productively.
 

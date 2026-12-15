@@ -16,8 +16,20 @@
 	import { getPopCultureBridges } from '$lib/data/popCultureBridges';
 	import { getPersonalityCategoryBySlug } from '$lib/personalityCategories';
 	import { getAuthShell } from '$lib/authShell.svelte';
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { blogQuestionCandidates } from '$lib/data/blogQuestions';
 	let { data }: { data: PageData } = $props();
 	const authShell = getAuthShell();
+
+	// The end-of-article question (BlogAnswerCard): the post's own `answer_question`
+	// first, then its topic's questions, then the site-wide fallbacks.
+	const answerCandidates = $derived(
+		blogQuestionCandidates({
+			slug: data.slug,
+			title: data.frontmatter?.title,
+			own: (data.frontmatter as { answer_question?: unknown } | undefined)?.answer_question
+		})
+	);
 	type C = Component;
 	let Article = $derived(data.component as unknown as C);
 
@@ -112,6 +124,8 @@
 		<Article />
 	</div>
 
+	<BlogAnswerCard candidates={answerCandidates} sourcePath={`/pop-culture/${data.slug}`} />
+
 	<!-- Related Content Section -->
 	<section class="related-content">
 		<p class="related-eyebrow">Keep Reading</p>
@@ -167,7 +181,7 @@
 	</section>
 </article>
 
-<TestYourTypeCTA />
+<TestYourTypeCTA compact />
 
 <hr class="section-divider" />
 
@@ -435,7 +449,7 @@
 	}
 
 	.section-divider {
-		margin: 5rem 0;
+		margin: 2rem 0;
 		border: 0;
 		border-top: 1px solid var(--rule);
 	}

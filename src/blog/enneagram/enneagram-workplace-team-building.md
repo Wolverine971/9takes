@@ -77,7 +77,7 @@ Each Enneagram type brings distinct strengths and challenges to your team. Here'
 
 **What Drives Them at Work**
 
-**Core Motivation:** To be right, to reform, to improve
+**Core Motivation:** To be right, to reform, to improve<br>
 **Greatest Fear:** Being corrupt, defective, or imperfect
 
 Type 1s are your quality control specialists. They ensure everything meets the highest standards. They notice what others miss and hold themselves and others to exacting principles.
@@ -114,7 +114,7 @@ Clear standards and the autonomy to maintain them. Recognition for their integri
 
 **What Drives Them at Work**
 
-**Core Motivation:** To be needed, appreciated, and loved
+**Core Motivation:** To be needed, appreciated, and loved<br>
 **Greatest Fear:** Being unwanted or unworthy of love
 
 Type 2s are your relationship specialists. They build bridges between team members and create the emotional glue that holds projects together. They sense others' needs intuitively.
@@ -151,7 +151,7 @@ Regular appreciation and recognition. Clear boundaries to prevent burnout. Permi
 
 **What Drives Them at Work**
 
-**Core Motivation:** To be successful, admired, and valuable
+**Core Motivation:** To be successful, admired, and valuable<br>
 **Greatest Fear:** Being worthless or failing to achieve
 
 Type 3s are your results specialists. They drive projects forward and maintain momentum when others lose focus. They adapt quickly to whatever will lead to success.
@@ -188,7 +188,7 @@ Clear metrics for success. Recognition for achievements. Challenges that leverag
 
 **What Drives Them at Work**
 
-**Core Motivation:** To be unique, authentic, and deeply understood
+**Core Motivation:** To be unique, authentic, and deeply understood<br>
 **Greatest Fear:** Being ordinary or having no significant identity
 
 Type 4s are your meaning specialists. They bring depth, creativity, and emotional intelligence to projects. They excel at making work resonate on a human level.
@@ -225,7 +225,7 @@ Space for self-expression. Recognition of their unique contributions. Projects w
 
 **What Drives Them at Work**
 
-**Core Motivation:** To be knowledgeable, capable, and self-sufficient
+**Core Motivation:** To be knowledgeable, capable, and self-sufficient<br>
 **Greatest Fear:** Being useless, incapable, or overwhelmed
 
 Type 5s are your knowledge specialists. They dive deep into subjects and emerge with insights others miss. They conserve energy for what matters most.
@@ -266,7 +266,7 @@ Intellectual autonomy. Clear boundaries around their time and energy. Advance no
 
 **What Drives Them at Work**
 
-**Core Motivation:** To be secure, supported, and certain
+**Core Motivation:** To be secure, supported, and certain<br>
 **Greatest Fear:** Being without guidance, unprepared for danger
 
 Type 6s are your risk management specialists. They anticipate problems before they happen and make sure the team isn't blindsided by unforeseen challenges.
@@ -303,7 +303,7 @@ Consistent and transparent communication. Clear decision-making processes. Ackno
 
 **What Drives Them at Work**
 
-**Core Motivation:** To be happy, satisfied, and free from limitation
+**Core Motivation:** To be happy, satisfied, and free from limitation<br>
 **Greatest Fear:** Being deprived, trapped, or in pain
 
 Type 7s are your innovation specialists. They generate exciting possibilities and infuse energy into projects. They see opportunities others miss.
@@ -340,7 +340,7 @@ Freedom to explore ideas. Appreciation for their vision. Systems to help them fo
 
 **What Drives Them at Work**
 
-**Core Motivation:** To be strong, in control, and protect others
+**Core Motivation:** To be strong, in control, and protect others<br>
 **Greatest Fear:** Being harmed, controlled, or violated
 
 Type 8s are your power specialists. They move projects forward through sheer force of will and protect team members from external threats.
@@ -377,7 +377,7 @@ Respect for their autonomy. Direct feedback without manipulation. Recognition of
 
 **What Drives Them at Work**
 
-**Core Motivation:** To maintain peace, harmony, and stability
+**Core Motivation:** To maintain peace, harmony, and stability<br>
 **Greatest Fear:** Loss, separation, or conflict
 
 Type 9s are your consensus specialists. They ensure all perspectives are considered and teams move forward together rather than fragmenting.
@@ -527,22 +527,22 @@ As with any powerful tool, there are ways the Enneagram can be misused in teams:
 
 ### Pitfall #1: Typecasting and Stereotyping
 
-**The problem:** "Oh, you're just saying that because you're a Six."
+**The problem:** "Oh, you're just saying that because you're a Six."<br>
 **The solution:** Focus on understanding rather than explaining away. Use type as context, not excuse.
 
 ### Pitfall #2: Pigeonholing in Limited Roles
 
-**The problem:** Only giving certain types of work to certain types.
+**The problem:** Only giving certain types of work to certain types.<br>
 **The solution:** Use type insights for development, not limitation. Everyone should grow beyond their type's comfort zone.
 
 ### Pitfall #3: Overemphasizing Type Differences
 
-**The problem:** Creating unnecessary divisions within the team.
+**The problem:** Creating unnecessary divisions within the team.<br>
 **The solution:** Balance type awareness with emphasis on shared goals and complementary strengths.
 
 ### Pitfall #4: Using Type as a Hiring Filter
 
-**The problem:** Only hiring certain types for certain roles.
+**The problem:** Only hiring certain types for certain roles.<br>
 **The solution:** Types can excel in any role. Use Enneagram for development after hiring, not as a selection tool.
 
 ## From Friction to Function: Putting Type Awareness to Work

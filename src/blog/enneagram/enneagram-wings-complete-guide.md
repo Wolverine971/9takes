@@ -397,35 +397,35 @@ Try a small practice suggested by either adjacent type. Then ask:
 
 ### The "Aspirational Wing" Trap
 
-**Mistake:** Choosing the wing you wish you had
+**Mistake:** Choosing the wing you wish you had<br>
 **Reality:** Your wing is what you naturally access, not what you admire
 
 **Example:** A 4w5 choosing 4w3 because they want to be more successful
 
 ### The "Behavior Wing" Trap
 
-**Mistake:** Choosing based on what you do sometimes
+**Mistake:** Choosing based on what you do sometimes<br>
 **Reality:** One behavior can serve several motives; compare the reason and the context
 
 **Example:** A 1w9 choosing 1w2 because they sometimes help people
 
 ### The "Mood Wing" Trap
 
-**Mistake:** Thinking your wing changes based on your mood
+**Mistake:** Thinking your wing changes based on your mood<br>
 **Reality:** A quiet day alone is too little information to choose a different wing
 
 **Example:** A 6w7 thinking they're 6w5 on introverted days
 
 ### The "Strength Wing" Trap
 
-**Mistake:** Assuming your stronger-seeming wing is your dominant one
+**Mistake:** Assuming your stronger-seeming wing is your dominant one<br>
 **Reality:** Sometimes your wing is a quiet, constant influence rather than dramatic
 
 **Example:** A 5w6 choosing 5w4 because their creativity is more noticeable than their loyalty
 
 ### 4w5 vs 6w5: The "Shared Wing" Trap
 
-**Mistake:** Treating the shared 5 wing as the whole personality
+**Mistake:** Treating the shared 5 wing as the whole personality<br>
 **Reality:** Both can read as quiet, private, and research-heavy, but the core type underneath is different, and so is the reason for pulling back
 
 For 4w5, the retreat protects a sense of identity: "Who am I, and does anyone actually see it?" For 6w5, it makes room to prepare: "What could go wrong, and who can I trust?"
@@ -506,20 +506,20 @@ Disliking a description is worth examining, but it does not prove the descriptio
 
 As a [shadow-work reflection](/enneagram-corner/shadow-work-by-enneagram-type), consider whether a disliked label hides a behavior worth examining:
 
-**9w8 Resistance:** "I'm not aggressive or controlling"
+**9w8 Resistance:** "I'm not aggressive or controlling"<br>
 **Question:** When did you last state a preference clearly, and what made that difficult?
 
-**5w4 Resistance:** "I'm not emotional or dramatic"
+**5w4 Resistance:** "I'm not emotional or dramatic"<br>
 **Question:** When did explaining a feeling help you share it, and when did it let you avoid saying it?
 
 ### The Competency Wing Effect
 
 Sometimes the comparison gets tangled with a skill judgment:
 
-**3w4 Resistance:** "I'm not artistic or unique enough"
+**3w4 Resistance:** "I'm not artistic or unique enough"<br>
 **Question:** Does personal expression matter to you even when the result is ordinary?
 
-**6w5 Resistance:** "I'm not smart or independent enough"
+**6w5 Resistance:** "I'm not smart or independent enough"<br>
 **Question:** Do you seek understanding before acting, even in subjects where you are a beginner?
 
 ### Embracing Your Wing Shadow

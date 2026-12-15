@@ -303,47 +303,47 @@ Conflict avoidance. Delayed difficult decisions. Passive-aggressive responses. L
 
 ### Type 1: The Criticism Cascade
 
-**The Pattern:** High standards create a culture of fear. People hide mistakes, which leads to bigger problems down the line.
+**The Pattern:** High standards create a culture of fear. People hide mistakes, which leads to bigger problems down the line.<br>
 **The Fix:** Run "learning from failure" sessions where mistakes get analyzed without blame.
 
 ### Type 2: The Burnout Spiral
 
-**The Pattern:** You give until depleted, then resent your team for not appreciating you enough.
+**The Pattern:** You give until depleted, then resent your team for not appreciating you enough.<br>
 **The Fix:** Schedule non-negotiable self-care and set clear boundaries about your availability.
 
 ### Type 3: The Human Calculator
 
-**The Pattern:** You treat people as productivity units, creating turnover and disengagement.
+**The Pattern:** You treat people as productivity units, creating turnover and disengagement.<br>
 **The Fix:** Run regular "human check-ins" separate from performance discussions.
 
 ### Type 4: The Emotional Rollercoaster
 
-**The Pattern:** Your moods dictate team atmosphere, creating instability and a walking-on-eggshells culture.
+**The Pattern:** Your moods dictate team atmosphere, creating instability and a walking-on-eggshells culture.<br>
 **The Fix:** Develop emotional regulation practices and communicate your internal state clearly.
 
 ### Type 5: The Ivory Tower
 
-**The Pattern:** You withdraw into strategy while your team flounders without guidance.
+**The Pattern:** You withdraw into strategy while your team flounders without guidance.<br>
 **The Fix:** Schedule regular "office hours" for team interaction and support.
 
 ### Type 6: The Anxiety Amplifier
 
-**The Pattern:** Your worst-case thinking creates the very instability you are trying to prevent.
+**The Pattern:** Your worst-case thinking creates the very instability you are trying to prevent.<br>
 **The Fix:** Practice "best-case scenario" planning to balance your natural pessimism.
 
 ### Type 7: The Shiny Object Syndrome
 
-**The Pattern:** You chase new opportunities before completing current initiatives, exhausting your team.
+**The Pattern:** You chase new opportunities before completing current initiatives, exhausting your team.<br>
 **The Fix:** Enforce a "one thing complete before next thing starts" rule.
 
 ### Type 8: The Scorched Earth Policy
 
-**The Pattern:** You win battles but lose wars by destroying relationships in pursuit of goals.
+**The Pattern:** You win battles but lose wars by destroying relationships in pursuit of goals.<br>
 **The Fix:** Practice "power with" instead of "power over" leadership approaches.
 
 ### Type 9: The Slow Bleed
 
-**The Pattern:** You avoid addressing problems until they become crises requiring dramatic action.
+**The Pattern:** You avoid addressing problems until they become crises requiring dramatic action.<br>
 **The Fix:** Schedule weekly "difficult conversation" time to address issues early.
 
 ## A Quick Leadership Diagnostic
@@ -563,27 +563,27 @@ Include them in decisions. Give them time to process. Do not pressure for quick 
 
 ### When Each Type Shines in Crisis
 
-**Type 1:** Creating order from chaos with systematic response
-**Type 2:** Keeping team morale and cohesion intact
-**Type 3:** Driving rapid results and adaptation
-**Type 4:** Bringing creative solutions others miss
-**Type 5:** Analyzing complex problems strategically
-**Type 6:** Anticipating problems and having contingencies
-**Type 7:** Maintaining optimism and finding opportunities
-**Type 8:** Taking decisive action when others freeze
-**Type 9:** Keeping everyone calm and united
+- **Type 1:** Creating order from chaos with systematic response
+- **Type 2:** Keeping team morale and cohesion intact
+- **Type 3:** Driving rapid results and adaptation
+- **Type 4:** Bringing creative solutions others miss
+- **Type 5:** Analyzing complex problems strategically
+- **Type 6:** Anticipating problems and having contingencies
+- **Type 7:** Maintaining optimism and finding opportunities
+- **Type 8:** Taking decisive action when others freeze
+- **Type 9:** Keeping everyone calm and united
 
 ### Crisis Leadership Pitfalls
 
-**Type 1:** Perfectionism when speed matters more
-**Type 2:** Burning out trying to save everyone
-**Type 3:** Sacrificing long-term for short-term wins
-**Type 4:** Getting overwhelmed by intensity
-**Type 5:** Over-analyzing when action is needed
-**Type 6:** Spreading anxiety through the team
-**Type 7:** Minimizing real dangers
-**Type 8:** Bulldozing without buy-in
-**Type 9:** Avoiding tough decisions too long
+- **Type 1:** Perfectionism when speed matters more
+- **Type 2:** Burning out trying to save everyone
+- **Type 3:** Sacrificing long-term for short-term wins
+- **Type 4:** Getting overwhelmed by intensity
+- **Type 5:** Over-analyzing when action is needed
+- **Type 6:** Spreading anxiety through the team
+- **Type 7:** Minimizing real dangers
+- **Type 8:** Bulldozing without buy-in
+- **Type 9:** Avoiding tough decisions too long
 
 ## Developing Missing Leadership Muscles
 
@@ -593,15 +593,15 @@ Include them in decisions. Give them time to process. Do not pressure for quick 
 
 Each type can develop by integrating qualities of other types:
 
-**Type 1 → Type 7:** Add spontaneity and joy to your perfectionism
-**Type 2 → Type 4:** Develop authentic self-expression beyond helping
-**Type 3 → Type 6:** Build loyal teams, not just successful ones
-**Type 4 → Type 1:** Add discipline to your creative vision
-**Type 5 → Type 8:** Transform knowledge into decisive action
-**Type 6 → Type 9:** Find calm confidence in uncertainty
-**Type 7 → Type 5:** Add depth and expertise to enthusiasm
-**Type 8 → Type 2:** Lead through empowerment, not domination
-**Type 9 → Type 3:** Drive results while maintaining harmony
+- **Type 1 → Type 7:** Add spontaneity and joy to your perfectionism
+- **Type 2 → Type 4:** Develop authentic self-expression beyond helping
+- **Type 3 → Type 6:** Build loyal teams, not just successful ones
+- **Type 4 → Type 1:** Add discipline to your creative vision
+- **Type 5 → Type 8:** Transform knowledge into decisive action
+- **Type 6 → Type 9:** Find calm confidence in uncertainty
+- **Type 7 → Type 5:** Add depth and expertise to enthusiasm
+- **Type 8 → Type 2:** Lead through empowerment, not domination
+- **Type 9 → Type 3:** Drive results while maintaining harmony
 
 ### Cross-Training Exercises
 
@@ -758,15 +758,15 @@ Practice gut instinct decisions. Develop body awareness. Take action before full
 
 ### Daily Leadership Practices by Type
 
-**Type 1:** Start day acknowledging what's working well
-**Type 2:** Set one boundary before helping anyone
-**Type 3:** Have one non-goal conversation daily
-**Type 4:** Do one ordinary task with presence
-**Type 5:** Initiate one personal connection
-**Type 6:** Make one confident decision quickly
-**Type 7:** Complete one thing fully
-**Type 8:** Show vulnerability once
-**Type 9:** State one clear preference
+- **Type 1:** Start day acknowledging what's working well
+- **Type 2:** Set one boundary before helping anyone
+- **Type 3:** Have one non-goal conversation daily
+- **Type 4:** Do one ordinary task with presence
+- **Type 5:** Initiate one personal connection
+- **Type 6:** Make one confident decision quickly
+- **Type 7:** Complete one thing fully
+- **Type 8:** Show vulnerability once
+- **Type 9:** State one clear preference
 
 ## What Each Type Fears Most
 
@@ -776,15 +776,15 @@ Tim Ferriss observed: _"What we fear doing most is usually what we most need to 
 
 Every type has a core fear that shapes their leadership blind spot:
 
-**Type 1:** Being imperfect or wrong
-**Type 2:** Being unloved or unneeded
-**Type 3:** Being worthless or failing
-**Type 4:** Being ordinary or insignificant
-**Type 5:** Being incompetent or overwhelmed
-**Type 6:** Being without support or guidance
-**Type 7:** Being trapped in pain or boredom
-**Type 8:** Being controlled or vulnerable
-**Type 9:** Conflict and separation
+- **Type 1:** Being imperfect or wrong
+- **Type 2:** Being unloved or unneeded
+- **Type 3:** Being worthless or failing
+- **Type 4:** Being ordinary or insignificant
+- **Type 5:** Being incompetent or overwhelmed
+- **Type 6:** Being without support or guidance
+- **Type 7:** Being trapped in pain or boredom
+- **Type 8:** Being controlled or vulnerable
+- **Type 9:** Conflict and separation
 
 Your fear drives your overcompensation. Name it and you can work with it instead of around it.
 

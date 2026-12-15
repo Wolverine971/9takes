@@ -1,6 +1,7 @@
 <!-- src/lib/components/blog/SuggestionsBlog.svelte -->
 <script lang="ts">
 	import { serializeJsonLd } from '$lib/utils/jsonLd';
+	import CaseCard from '$lib/components/marketing/CaseCard.svelte';
 
 	interface Props {
 		posts?: App.BlogPost[];
@@ -9,7 +10,6 @@
 	}
 
 	let { posts = [], blogType = '', slugPrefix = '' }: Props = $props();
-	let innerWidth = $state(0);
 
 	const normalizeSlugPrefix = (value: string | undefined): string =>
 		value ? value.replace(/^\/+|\/+$/g, '') : '';
@@ -29,7 +29,8 @@
 	let normalizedSlugPrefix = $derived(normalizeSlugPrefix(slugPrefix));
 	let blogTypeLabel = $derived((blogType || '').trim() || 'Blog');
 	let blogTypeLower = $derived(blogTypeLabel.toLowerCase());
-	let visiblePosts = $derived(resolvedPosts.slice(0, innerWidth > 920 ? 10 : 6));
+	// Up to 10 render; CSS shows 4 on phones and 6 on tablets, so the count
+	// no longer jumps after hydration.
 	let itemListPosts = $derived(resolvedPosts.slice(0, 10));
 
 	// Generate ItemList JSON-LD for related articles
@@ -64,27 +65,18 @@
 	{/if}
 </svelte:head>
 
-<svelte:window bind:innerWidth />
-
 <section class="blog-suggestions" aria-labelledby="suggestions-title">
 	<h2 id="suggestions-title" class="suggestions-title">More {blogTypeLabel} Articles</h2>
+	<!-- The hub card (picture on top, text below), so headlines never sit on a busy picture. -->
 	<ul class="blog-grid-container">
-		{#each visiblePosts as blog (blog.slug)}
+		{#each itemListPosts as blog (blog.slug)}
 			<li class="grid-item">
-				<a
+				<CaseCard
 					href={buildBlogPath(normalizedSlugPrefix, blog)}
-					class="blog-link"
-					style={blog.pic ? `background-image: url(/blogs/s-${blog.pic}.webp);` : ''}
-					data-sveltekit-preload-data="tap"
-					aria-labelledby="title-{blog.slug}"
-				>
-					<div class="blog-content {blog.pic ? 'has-image' : ''}">
-						<h3 id="title-{blog.slug}" class="blog-title">
-							{blog.title}
-						</h3>
-						<p class="blog-description">{blog.description}</p>
-					</div>
-				</a>
+					title={blog.title}
+					description={blog.description ?? ''}
+					imageSrc={blog.pic ? `/blogs/s-${blog.pic}.webp` : null}
+				/>
 			</li>
 		{/each}
 	</ul>
@@ -104,92 +96,43 @@
 
 	.blog-grid-container {
 		display: grid;
-		grid-template-columns: repeat(auto-fill, minmax(250px, 1fr));
-		gap: 1rem;
+		grid-template-columns: repeat(auto-fill, minmax(260px, 1fr));
+		gap: 22px;
 		list-style-type: none;
+		margin: 0;
 		padding: 0;
 	}
 
 	.grid-item {
+		display: flex;
 		break-inside: avoid;
 		page-break-inside: avoid;
-	}
 
-	.blog-link {
-		display: block;
-		height: 100%;
-		min-height: 200px;
-		background-color: var(--surface);
-		background-size: cover;
-		background-position: center;
-		border: 1px solid var(--rule);
-		border-radius: 1rem;
-		overflow: hidden;
-		text-decoration: none;
-		transition: all 0.3s ease;
-
-		&:hover,
-		&:focus-visible {
-			border-color: color-mix(in srgb, var(--accent) 70%, transparent);
-			box-shadow: 0 0 25px color-mix(in srgb, var(--accent) 35%, transparent);
-			transform: translateY(-3px);
-		}
-
-		/* Keyboard focus keeps the lavender ring (never indigo). */
-		&:focus-visible {
-			outline: 2px solid var(--focus);
-			outline-offset: 2px;
+		> :global(.case-card) {
+			flex: 1;
 		}
 	}
 
-	.blog-content {
-		height: 100%;
-		padding: 1rem;
-		background: linear-gradient(135deg, var(--surface) 0%, var(--bg) 100%);
-		transition: background 0.3s ease;
-
-		&.has-image {
-			background: linear-gradient(
-				to top,
-				var(--image-overlay-strong) 0%,
-				var(--image-overlay-medium) 45%,
-				var(--image-overlay-soft) 100%
-			);
+	/* Tablets: 6 cards (two rows of a 2-3 column grid). */
+	@media (max-width: 920px) {
+		.grid-item:nth-child(n + 7) {
+			display: none;
 		}
 	}
 
-	.blog-title {
-		font-family: var(--font-talk);
-		font-size: var(--font-size-xl);
-		font-weight: 600;
-		margin-bottom: 0.5rem;
-		color: var(--text);
-
-		.has-image & {
-			color: var(--text-on-image);
+	/* Phones: one column, 4 cards, on the article's 20px side margin. */
+	@media (max-width: 576px) {
+		.blog-suggestions {
+			padding-inline: 0.75rem;
 		}
-	}
 
-	.blog-description {
-		font-size: var(--font-size-sm);
-		color: var(--text-muted);
-
-		.has-image & {
-			color: var(--text-on-image-muted);
-		}
-	}
-
-	@media (max-width: 768px) {
 		.blog-grid-container {
-			grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+			grid-template-columns: 1fr;
+			gap: 16px;
 		}
 
-		.blog-title {
-			font-size: var(--font-size-base);
-		}
-
-		.blog-description {
-			font-size: var(--font-size-xs);
+		.grid-item:nth-child(n + 5) {
+			display: none;
 		}
 	}
 </style>

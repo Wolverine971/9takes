@@ -5,6 +5,7 @@
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import { logger } from '$lib/utils/logger';
 import { SEALED_ROWS, type SealedTakes } from '$lib/components/questions/sealedTakes';
+import { tallyTypes } from '$lib/data/homepageLiveTypes';
 
 // Enough recent takes to cover nearly every question without scanning the whole table.
 const TAKE_SCAN_LIMIT = 400;
@@ -85,7 +86,8 @@ export async function getSealedTakes(questionId: number): Promise<SealedTakes | 
 			].slice(0, SEALED_ROWS),
 			answered,
 			newestAt: typed[0]?.at ?? null,
-			now: new Date().toISOString()
+			now: new Date().toISOString(),
+			...tallyTypes(typed.map((take) => take.type))
 		};
 	} catch (sealedError) {
 		logger.warn('Question page: sealed takes unavailable', {

@@ -92,9 +92,9 @@ You live in your head. Anxiety drives you to prepare, escape, or understand.
 
 ### [Type 1: The Perfectionist](/enneagram-corner/enneagram-type-1) ➔ The Quality Controller
 
-**Core drive**: Make everything correct and improved
-**Secret fear**: Being fundamentally flawed or corrupt
-**Blind spot**: Their "helpful" criticism feels like attacks to others
+- **Core drive**: Make everything correct and improved
+- **Secret fear**: Being fundamentally flawed or corrupt
+- **Blind spot**: Their "helpful" criticism feels like attacks to others
 
 **How to spot them**: Notice the person catching errors, making improvement suggestions, or getting frustrated with "good enough." They sigh at how the dishwasher was loaded. They rewrite your email at 11pm "just to fix a few things."
 
@@ -108,9 +108,9 @@ You live in your head. Anxiety drives you to prepare, escape, or understand.
 
 ### [Type 2: The Helper](/enneagram-corner/enneagram-type-2) ➔ The People Pleaser
 
-**Core drive**: Be needed and appreciated by others
-**Secret fear**: Being unwanted or unloved
-**Blind spot**: They give to get, creating resentment when others don't reciprocate
+- **Core drive**: Be needed and appreciated by others
+- **Secret fear**: Being unwanted or unloved
+- **Blind spot**: They give to get, creating resentment when others don't reciprocate
 
 **How to spot them**: Notice who anticipates needs, asks "how can I help?" or gets hurt when their efforts go unnoticed. They remember your coffee order, your mother's birthday, and that thing you mentioned three months ago.
 
@@ -124,9 +124,9 @@ You live in your head. Anxiety drives you to prepare, escape, or understand.
 
 ### [Type 3: The Achiever](/enneagram-corner/enneagram-type-3) ➔ The Success Machine
 
-**Core drive**: Achieve success and gain admiration
-**Secret fear**: Being worthless without achievements
-**Blind spot**: They optimize image over authenticity, losing their true self
+- **Core drive**: Achieve success and gain admiration
+- **Secret fear**: Being worthless without achievements
+- **Blind spot**: They optimize image over authenticity, losing their true self
 
 **How to spot them**: Notice who talks about accomplishments, checks their phone constantly, or measures everything by results. They're already thinking about the next goal before celebrating this one.
 
@@ -140,9 +140,9 @@ You live in your head. Anxiety drives you to prepare, escape, or understand.
 
 ### [Type 4: The Individualist](/enneagram-corner/enneagram-type-4) ➔ The Emotional Intensity
 
-**Core drive**: Find and express their authentic identity
-**Secret fear**: Having no identity or personal significance
-**Blind spot**: They romanticize suffering and reject "ordinary" happiness
+- **Core drive**: Find and express their authentic identity
+- **Secret fear**: Having no identity or personal significance
+- **Blind spot**: They romanticize suffering and reject "ordinary" happiness
 
 **How to spot them**: Notice who sees beauty others miss, feels misunderstood, or creates meaning from pain. They have an aesthetic. Their Spotify wrapped is a personality statement.
 
@@ -156,9 +156,9 @@ You live in your head. Anxiety drives you to prepare, escape, or understand.
 
 ### [Type 5: The Investigator](/enneagram-corner/enneagram-type-5) ➔ The Energy Conservationist
 
-**Core drive**: Understand the world and protect their resources
-**Secret fear**: Being overwhelmed by others' demands
-**Blind spot**: They hoard knowledge and energy, missing out on connection
+- **Core drive**: Understand the world and protect their resources
+- **Secret fear**: Being overwhelmed by others' demands
+- **Blind spot**: They hoard knowledge and energy, missing out on connection
 
 **How to spot them**: Notice who observes before participating, needs alone time to recharge, or explains things in detail. They've already researched the thing you just discovered. They have a "system" for everything.
 
@@ -172,9 +172,9 @@ You live in your head. Anxiety drives you to prepare, escape, or understand.
 
 ### [Type 6: The Loyalist](/enneagram-corner/enneagram-type-6) ➔ The Security Seeker
 
-**Core drive**: Find security and reliable support
-**Secret fear**: Being without support or guidance
-**Blind spot**: They create the problems they're trying to prevent through anxiety
+- **Core drive**: Find security and reliable support
+- **Secret fear**: Being without support or guidance
+- **Blind spot**: They create the problems they're trying to prevent through anxiety
 
 **How to spot them**: Notice who asks "what if" questions, seeks reassurance, or scans for potential problems. They've already identified three exit routes in this restaurant. They have a contingency plan for their contingency plan.
 
@@ -188,9 +188,9 @@ You live in your head. Anxiety drives you to prepare, escape, or understand.
 
 ### [Type 7: The Enthusiast](/enneagram-corner/enneagram-type-7) ➔ The Possibility Addict
 
-**Core drive**: Experience everything life offers and avoid pain
-**Secret fear**: Being trapped in pain or deprivation
-**Blind spot**: They escape problems instead of solving them, missing depth
+- **Core drive**: Experience everything life offers and avoid pain
+- **Secret fear**: Being trapped in pain or deprivation
+- **Blind spot**: They escape problems instead of solving them, missing depth
 
 **How to spot them**: Notice who's always planning the next thing, reframes problems positively, or gets bored easily. They have 47 browser tabs open and three vacation ideas in progress. Commitment sounds like a trap.
 
@@ -204,9 +204,9 @@ You live in your head. Anxiety drives you to prepare, escape, or understand.
 
 ### [Type 8: The Challenger](/enneagram-corner/enneagram-type-8) ➔ The Power Player
 
-**Core drive**: Control their environment and protect others
-**Secret fear**: Being controlled or vulnerable
-**Blind spot**: They intimidate people while trying to help them
+- **Core drive**: Control their environment and protect others
+- **Secret fear**: Being controlled or vulnerable
+- **Blind spot**: They intimidate people while trying to help them
 
 **How to spot them**: Notice who takes charge naturally, speaks directly, or gets impatient with weakness. They ask "what's the bottom line?" within the first 30 seconds. Vulnerability feels like death.
 
@@ -220,9 +220,9 @@ You live in your head. Anxiety drives you to prepare, escape, or understand.
 
 ### [Type 9: The Peacemaker](/enneagram-corner/enneagram-type-9) ➔ The Conflict Avoider
 
-**Core drive**: Maintain inner and outer harmony
-**Secret fear**: Loss of connection and fragmentation
-**Blind spot**: They keep peace by disappearing, losing themselves in the process
+- **Core drive**: Maintain inner and outer harmony
+- **Secret fear**: Loss of connection and fragmentation
+- **Blind spot**: They keep peace by disappearing, losing themselves in the process
 
 **How to spot them**: Notice who goes with the flow, avoids stating preferences, or mediates between others. "I'm fine with whatever" is their default. They genuinely don't know what they want for dinner.
 

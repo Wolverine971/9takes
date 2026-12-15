@@ -1,7 +1,7 @@
 # Link Opportunities
 
-_Generated: 2026-12-04 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
-_Search data: GSC 2026-08-10 → 2026-11-08. 64 candidate links found (+120 weaker ones offered only for gate debt); 390 suppressed in `docs/crosslinks/skipped.json`._
+_Generated: 2026-12-14 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
+_Search data: GSC 2026-08-10 → 2026-11-08. 54 candidate links found (+120 weaker ones offered only for gate debt); 394 suppressed in `docs/crosslinks/skipped.json`._
 
 Each row is a sentence in a live post that already talks about another page without linking to it.
 Score = target's search demand × link deficit × mention strength × source visibility (cross-section links get a bonus).
@@ -29,22 +29,18 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 | 1.56 | `/enneagram-corner/enneagram-dating-guide-for-men` (L72) | `/enneagram-corner/why-dating-apps-are-harder-for-certain-personality-types` | "apps" | > **Dating mostly on apps?** This guide's companion is built for that. The [Online Dating Companion Guide](/enneagram-corner/enneagram-onli… |
 | 1.47 | `/enneagram-corner/mental-health/enneagram-anxiety-complete-guide` (L160) | `/enneagram-corner/enneagram-and-mental-illness` | "disorder" | …for meaning in them) has the strongest association with anxiety across multiple disorder categories (Aldao et al., 2010). Neuroimaging res… |
 | 1.47 | `/enneagram-corner/which-enneagram-type-is-most-likely-to-be-a-narcissist` (L401) | `/enneagram-corner/mental-health/enneagram-science-mental-health` | "Hook" | - Hook, J. N., Hall, T. W., Davis, D. E., Van Tongeren, D. R., & Conner, M. (2021). [The Enneagram: A systematic review of the literature a… |
-| 1.43 | `/enneagram-corner/astrology-and-the-enneagram` (L91) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "next thing" | …ou're a [Type 7](/enneagram-corner/enneagram-type-7). If freedom means nobody tells you what to do, look at [Type 8](/enneagram-corner/enn… |
+| 1.39 | `/enneagram-corner/astrology-and-the-enneagram` (L91) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "next thing" | …ou're a [Type 7](/enneagram-corner/enneagram-type-7). If freedom means nobody tells you what to do, look at [Type 8](/enneagram-corner/enn… |
 | 1.24 | `/how-to-guides/using-the-enneagram-for-self-development` (L105) | `/enneagram-corner/mental-health/enneagram-science-mental-health` | "Hook" | Enneagram researcher Joshua Hook, Ph.D. (University of North Texas) describes two levels of growth. The first: meeting your type's core nee… |
-| 1.16 | `/enneagram-corner/enneagram-leadership` (L337) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "next thing" | **The Fix:** Enforce a "one thing complete before next thing starts" rule. |
+| 1.13 | `/enneagram-corner/enneagram-leadership` (L337) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "next thing" | **The Fix:** Enforce a "one thing complete before next thing starts" rule. |
 | 1.12 | `/enneagram-corner/enneagram-workplace-team-building` (L93) | `/enneagram-corner/enneagram-team-dynamics` | "Team Dynamics" | **How They Sabotage Team Dynamics** |
 | 1.11 | `/enneagram-corner/neurodiversity-vs-personality` (L260) | `/enneagram-corner/mental-health/enneagram-science-mental-health` | "Hook" | …="_blank" rel="noopener">2021 systematic review of 104 independent samples</a> (Hook et al., <em>Journal of Clinical Psychology</em>) foun… |
-| 1.06 | `/enneagram-corner/how-each-enneagram-flexes` (L40) | `/enneagram-corner/enneagram-instinctual-subtypes` | "instinctual subtype" | > **Quick disclaimer:** "Flexing" looks different depending on health level, instinctual subtype (self-pres/social/one-to-one), culture, an… |
-| 0.91 | `/enneagram-corner/enneagram-dating-guide-for-women` (L440) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "next thing" | 2. **Practice staying with the moment.** When you catch yourself planning the next thing or the next date or the next adventure, come back.… |
-| 0.61 | `/pop-culture/tech-titans-ai-wars` (L42) | `/pop-culture/artificial-movie-real-people` | "Sam Altman" | The AI race is mostly led by Type 4, 5 and 6 patterns. Sam Altman reads as a Type 4 chasing a defining act of significance. Elon Musk and M… |
-| 0.5 | `/enneagram-corner/enneagram-vs-personality-frameworks-comparison` (L62) | `/community/fear-triad-intellectual-fortress-or-prison` | "Head Center" | …s://psycnet.apa.org/record/1998-07276-000) affective neuroscience research. These are primary emotional systems observed in all mammals: F… |
+| 0.79 | `/enneagram-corner/90-day-personality-maxing-blueprint` (L797) | `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` | "options open" | - Commit to one thing fully rather than keeping options open |
 | 0.49 | `/pop-culture/tech-titans-leadership-styles` (L317) | `/pop-culture/tech-titans-platform-emperors` | "Zuckerberg" | …nders** cluster around Types 1, 4, 5, and 8. Jobs (1). Altman (4). Gates, Musk, Zuckerberg, Dorsey (all 5s). Bezos, Kalanick (8s). These a… |
-| 0.46 | `/enneagram-corner/enneagram-concepts` (L88) | `/community/fear-triad-intellectual-fortress-or-prison` | "Head Center" | 1. Head Center (5, 6, 7): These types lead with their thinking. |
-| 0.46 | `/enneagram-corner/enneagram-leadership` (L82) | `/community/fear-triad-intellectual-fortress-or-prison` | "Thinking Center" | **Head/Thinking Center (Types 5, 6, 7)** |
+| 0.48 | `/enneagram-corner/enneagram-vs-personality-frameworks-comparison` (L62) | `/community/fear-triad-intellectual-fortress-or-prison` | "Head Center" | …s://psycnet.apa.org/record/1998-07276-000) affective neuroscience research. These are primary emotional systems observed in all mammals: F… |
 | 0.46 | `/enneagram-corner/toxic-traits-relationships-warning-signs` (L374) | `/community/introducing-9takes` | "answer first" | Two questions to start that conversation, both live on 9takes, where you answer first and then see what everyone else said: ["How do you ty… |
-| 0.45 | `/pop-culture/tech-titans-enneagram-analysis` (L89) | `/pop-culture/artificial-movie-real-people` | "Sam Altman" | **Cast**: Sam Altman (Type 4) vs Dario Amodei (Type 6) vs Elon Musk (Type 5) |
+| 0.44 | `/enneagram-corner/enneagram-leadership` (L82) | `/community/fear-triad-intellectual-fortress-or-prison` | "Thinking Center" | **Head/Thinking Center (Types 5, 6, 7)** |
+| 0.44 | `/enneagram-corner/enneagram-team-dynamics` (L61) | `/community/fear-triad-intellectual-fortress-or-prison` | "Head Types" | **Head Types (5, 6, 7): The Strategy & Solutions Center** |
 | 0.41 | `/how-to-guides/dating-dynamics-by-enneagram-type` (L802) | `/community/introducing-9takes` | "Compare perspectives" | 5. **Compare perspectives**: [How do you figure out who is right for you?](/questions/how-do-you-figure-out-who-is-right) |
-| 0.35 | `/enneagram-corner/enneagram-self-development` (L257) | `/how-to-guides/definitive-guide-to-relationship-conflict-part-1` | "relationship conflict" | **When relationship conflict arises, try this approach:** |
 | 0.28 | `/how-to-guides/how-to-psychoanalyze-people` (L388) | `/community/consensus-on-human-nature` | "human nature" | …ncient Greeks didn't just worship their gods — they used them as a language for human nature. Athena was the pattern of strategic calm und… |
 | 0.26 | `/enneagram-corner/enneagram-criticisms` (L71) | `/community/consensus-on-human-nature` | "human nature" | …ough widely accepted in academia, emerged from statistical analysis rather than theory. It measures what's easy to observe and quantify - … |
 | 0.24 | `/enneagram-corner/what-enneagram-type-are-most-ceos` (L316) | `/pop-culture/tech-titans-platform-emperors` | "Zuckerberg" | - Type 5: Bill Gates, David Friedberg, Demis Hassabis, Elon Musk, Jack Dorsey, John D. Rockefeller, Larry Page, Liang Wenfeng, Mark Zuckerb… |
@@ -56,23 +52,21 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 | 5.89 | `/pop-culture/podcaster-personality-map` (L62) | `/personality-analysis/alex-cooper` | "Alex Cooper" | …ile his interviews repeatedly search for a deeper model of how the world works. Alex Cooper turns sex, dating, and celebrity into high-ene… |
 | 5.72 | `/pop-culture/tech-titans-leadership-styles` (L129) | `/personality-analysis/andrew-garfield` | "Andrew Garfield" | …o long to sue, so the Type 5 vs Type 4 collision never got a verdict on the merits. The 2023 boardroom fight is now a movie, too: [_Artifi… |
 | 5.63 | `/community/societal-ticking-time-bombs` (L452) | `/personality-analysis/greta-thunberg` | "Greta Thunberg" | 3. **Making it their entire identity.** Think Greta Thunberg. When outrage becomes not something you feel but something you _are_, it consu… |
-| 4.88 | `/pop-culture/podcaster-personality-map` (L128) | `/personality-analysis/dax-shepard` | "Dax Shepard" | **Alex Cooper. [Theo Von](/personality-analysis/theo-von). Dax Shepard. [Brittany Broski](/personality-analysis/brittany-broski). Shaan Pur… |
-| 4.69 | `/pop-culture/podcaster-personality-map` (L80) | `/personality-analysis/joe-rogan` | "Joe Rogan" | **Joe Rogan. [Dave Portnoy](/personality-analysis/dave-portnoy). [Sam Parr](/personality-analysis/sam-parr).** |
 | 4.47 | `/enneagram-corner/enneagram-leadership` (L171) | `/personality-analysis/steve-jobs` | "Steve Jobs" | **Reality Check:** Has your mood determined a meeting's outcome this week? Steve Jobs built Apple into a trillion-dollar company, but his e… |
 | 4.17 | `/enneagram-corner/enneagram-leadership` (L639) | `/personality-analysis/jeff-bezos` | "Jeff Bezos" | **Example:** Jeff Bezos (Amazon) |
 | 3.85 | `/community/societal-ticking-time-bombs` (L374) | `/personality-analysis/sam-parr` | "Sam Parr" | The numbers bear this out. Sam Parr and Shaan Puri discussed this on [My First Million (Episode 797)](https://www.youtube.com/watch?v=Jd3he… |
 | 3.21 | `/enneagram-corner/enneagram-leadership` (L276) | `/personality-analysis/satya-nadella` | "Satya Nadella" | …itting on a decision right now? One you have been sitting on for days or weeks? Satya Nadella transformed Microsoft with a consensus-build… |
-| 2.87 | `/pop-culture/twitter-x-personality-types-toxic` (L225) | `/personality-analysis/elon-musk` | "Elon Musk" | **Did X become more toxic after Elon Musk bought Twitter?** |
 | 2.86 | `/community/societal-ticking-time-bombs` (L374) | `/personality-analysis/shaan-puri` | "Shaan Puri" | The numbers bear this out. Sam Parr and Shaan Puri discussed this on [My First Million (Episode 797)](https://www.youtube.com/watch?v=Jd3he… |
 | 2.57 | `/enneagram-corner/enneagram-wings-complete-guide` (L240) | `/personality-analysis/bill-gates` | "Bill Gates" | **Public-figure interpretations:** Bill Gates, [Stephen Hawking](/personality-analysis/stephen-hawking), [Mark Zuckerberg](/personality-ana… |
-| 0.96 | `/pop-culture/tbpn-john-coogan-jordi-hays-enneagram-dynamic` (L417) | `/personality-analysis/scott-galloway` | "Scott Galloway" | … such as abandoning their original no-guests rule. One split played out live on Scott Galloway's podcast: Jordi called integrating gamblin… |
+| 0.91 | `/pop-culture/podcaster-personality-map` (L213) | `/personality-analysis/saagar-enjeti` | "Saagar Enjeti" | …ysis), with [Krystal Ball](/personality-analysis/krystal-ball) typed as a 1 and Saagar Enjeti as a 7. The 7 opens the aperture; the ground… |
+| 0.74 | `/pop-culture/podcaster-personality-map` (L96) | `/personality-analysis/andrew-huberman` | "Andrew Huberman" | **[Lex Fridman](/personality-analysis/lex-fridman). [Shawn Ryan](/personality-analysis/shawn-ryan). Andrew Huberman.** |
 
 ## 4. People → people (personality-analysis → personality-analysis)
 
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-9 unlinked mentions found; top 7 after caps.
+5 unlinked mentions found; top 5 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
@@ -81,5 +75,3 @@ These pages live in the database: edit the draft, then sync (see `/crosslink-que
 | `/personality-analysis/steve-wozniak` (0, 0) | `src/blog/people/drafts/Steve-Jobs.md` (L250) | "Steve Wozniak" | The next eleven years were what journalists called "the wilderness." He founded NeXT Computer — beautiful, expensive, a commercial failure.… |
 | `/personality-analysis/quenlin-blackwell` (0, 0) | `src/blog/people/drafts/sombr.md` (L283) | "Quenlin Blackwell" | Seven has its own evidence. "Touring is the biggest high you can get as an artist," he told Variety. "For me, it's more about how I can sur… |
 | `/personality-analysis/kate-middleton` (1, 0) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |
-| `/personality-analysis/austin-butler` (2, 50) | `src/blog/people/drafts/Callum-Turner.md` (L231) | "Austin Butler" | Austin Butler told TV Insider in 2024 that the friendship between the two airmen drew him to the project. |
-| `/personality-analysis/rick-rubin` (2, 4) | `src/blog/people/drafts/Robert-Greene.md` (L251) | "Rick Rubin" | In his December 2023 conversation with Rick Rubin, Greene acknowledged the book’s appeal to people who wanted to manipulate others. He also… |

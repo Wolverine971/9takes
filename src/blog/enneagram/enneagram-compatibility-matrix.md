@@ -235,7 +235,7 @@ Never use type as an excuse for harmful behavior. Use it to understand your part
 
 Any pairing can work with consciousness. But some behaviors signal genuine problems rather than growth opportunities.
 
-**Type-Specific Red Flags:**
+**[Type-Specific Red Flags](/enneagram-corner/toxic-traits-relationships-warning-signs):**
 
 Using type as an excuse: "I'm an Eight, I can't help being aggressive." Refusing to acknowledge unhealthy patterns. Expecting your partner to heal your core wound. Competing rather than complementing.
 

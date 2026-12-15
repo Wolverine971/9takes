@@ -85,7 +85,7 @@ The Enneagram is all about:
 
 The Enneagram groups these types into three centers:
 
-1. Head Center (5, 6, 7): These types lead with their thinking.
+1. [Head Center](/community/fear-triad-intellectual-fortress-or-prison) (5, 6, 7): These types lead with their thinking.
 2. Heart Center (2, 3, 4): These types lead with their feelings.
 3. Gut Center (8, 9, 1): These types lead with their instincts.
 

@@ -128,13 +128,7 @@
 			/>
 			<p class="field-help" id={helpId}>No spam. Unsubscribe whenever you want.</p>
 		</div>
-		<Button
-			type="submit"
-			size="lg"
-			{loading}
-			disabled={loading || !email.trim().length}
-			class="waitlist-submit"
-		>
+		<Button type="submit" size="lg" {loading} disabled={loading} class="waitlist-submit">
 			Subscribe
 		</Button>
 	</form>

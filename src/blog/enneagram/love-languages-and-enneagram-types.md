@@ -112,7 +112,7 @@ Each Enneagram type carries a core fear and a core desire. The love language is 
 
 <a href="/enneagram-corner/enneagram-type-1">→ Learn more about Type 1: The Perfectionist</a>
 
-**Primary:** Acts of Service &nbsp;·&nbsp; **Secondary:** Words of Affirmation
+**Primary:** Acts of Service &nbsp;·&nbsp; **Secondary:** Words of Affirmation<br>
 **What it often answers:** The belief that if they stop maintaining the world, everything falls apart. Acts of Service is someone else picking up a corner of the load.
 
 ### How Type 1s give love:
@@ -137,7 +137,7 @@ Name the specific effort, help them hit their standard instead of dismissing it,
 
 <a href="/enneagram-corner/enneagram-type-2">→ Learn more about Type 2: The Helper</a>
 
-**Primary:** Words of Affirmation &nbsp;·&nbsp; **Secondary:** Physical Touch
+**Primary:** Words of Affirmation &nbsp;·&nbsp; **Secondary:** Physical Touch<br>
 **What it often answers:** The fear that they're only loved for what they give. Words of Affirmation are the proof their _existence_ is lovable, not just their usefulness.
 
 ### How Type 2s give love:
@@ -166,7 +166,7 @@ Name what they are, not what they do. Catch them in the middle of _not_ helping 
 
 <a href="/enneagram-corner/enneagram-type-3">→ Learn more about Type 3: The Achiever</a>
 
-**Primary:** Receiving Gifts &nbsp;·&nbsp; **Secondary:** Words of Affirmation
+**Primary:** Receiving Gifts &nbsp;·&nbsp; **Secondary:** Words of Affirmation<br>
 **What it often answers:** The suspicion that they're only loved for their wins. A thoughtful, specific gift is evidence that someone saw _them_—their taste, their rhythm, their weird niche preferences—not just the highlight reel.
 
 ### How Type 3s give love:
@@ -191,7 +191,7 @@ Catch them doing nothing and love them there. Celebrate their wins, yes—but al
 
 <a href="/enneagram-corner/enneagram-type-4">→ Learn more about Type 4: The Individualist</a>
 
-**Primary:** Quality Time &nbsp;·&nbsp; **Secondary:** Receiving Gifts (when personalized)
+**Primary:** Quality Time &nbsp;·&nbsp; **Secondary:** Receiving Gifts (when personalized)<br>
 **What it often answers:** The fear of being fundamentally missing something everyone else has. Quality Time is the one place where being deeply _seen_ is possible, and being seen is how they come to believe they're real.
 
 ### How Type 4s give love:
@@ -216,7 +216,7 @@ Trade generic for specific every time. Ask the follow-up question. Say out loud 
 
 <a href="/enneagram-corner/enneagram-type-5">→ Learn more about Type 5: The Investigator</a>
 
-**Primary:** Acts of Service &nbsp;·&nbsp; **Secondary:** Quality Time (with space)
+**Primary:** Acts of Service &nbsp;·&nbsp; **Secondary:** Quality Time (with space)<br>
 **What it often answers:** The fear of being overwhelmed and drained until nothing is left. Acts of Service done _without making a thing of it_ is love that costs them nothing—which, for a Type 5, is the only kind they can actually accept.
 
 ### How Type 5s give love:
@@ -257,7 +257,7 @@ Do the practical thing quietly. Don't ask for a reaction. Give them space withou
 
 <a href="/enneagram-corner/enneagram-type-6">→ Learn more about Type 6: The Loyalist</a>
 
-**Primary:** Words of Affirmation &nbsp;·&nbsp; **Secondary:** Acts of Service
+**Primary:** Words of Affirmation &nbsp;·&nbsp; **Secondary:** Acts of Service<br>
 **What it often answers:** The constant low-grade anxiety that the floor is about to drop out. Words are the railing their inner committee grabs for when the stairs creak—a concrete, repeatable "I'm still here."
 
 ### How Type 6s give love:
@@ -282,7 +282,7 @@ Reassure before they ask. Be boringly consistent. When they spiral, don't argue 
 
 <a href="/enneagram-corner/enneagram-type-7">→ Learn more about Type 7: The Enthusiast</a>
 
-**Primary:** Quality Time (shared adventure) &nbsp;·&nbsp; **Secondary:** Physical Touch
+**Primary:** Quality Time (shared adventure) &nbsp;·&nbsp; **Secondary:** Physical Touch<br>
 **What it often answers:** The terror of being trapped in pain with nowhere to escape to. Shared adventure is Quality Time that keeps moving, so the inner "no exit" alarm never fires.
 
 ### How Type 7s give love:
@@ -307,7 +307,7 @@ Match their pace, then slow it once in a while. Bring them adventures _and_ hold
 
 <a href="/enneagram-corner/enneagram-type-8">→ Learn more about Type 8: The Challenger</a>
 
-**Primary:** Physical Touch &nbsp;·&nbsp; **Secondary:** Acts of Service
+**Primary:** Physical Touch &nbsp;·&nbsp; **Secondary:** Acts of Service<br>
 **What it often answers:** The belief that the world is hostile and softness is a weakness that gets you punished. Physical Touch bypasses language and hits the armor directly—it's the only dialect they can't argue with.
 
 ### How Type 8s give love:
@@ -336,7 +336,7 @@ Don't flinch. Don't perform calm either—they can smell it. Match their weight 
 
 <a href="/enneagram-corner/enneagram-type-9">→ Learn more about Type 9: The Peacemaker</a>
 
-**Primary:** Physical Touch (gentle) &nbsp;·&nbsp; **Secondary:** Quality Time
+**Primary:** Physical Touch (gentle) &nbsp;·&nbsp; **Secondary:** Quality Time<br>
 **What it often answers:** The belief that their presence disturbs the peace and their needs start fights. Gentle touch is connection that doesn't require them to assert anything—love that meets them where they already are.
 
 ### How Type 9s give love:

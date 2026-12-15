@@ -14,6 +14,7 @@ import {
 
 import type { PageServerLoad } from './$types';
 import { readVisitorFingerprint } from '$lib/server/visitorFingerprint';
+import { validQuestionSlug } from '$lib/data/blogQuestions';
 
 const MAX_POSTS = 6;
 const RAW_ENNEAGRAM_MODULES = import.meta.glob(
@@ -132,9 +133,11 @@ export const load: PageServerLoad = async (event) => {
 	// widget (frontmatter strategic_question_url), record a gate_shown funnel
 	// event keyed by fingerprint, attributed to this blog via path. Best-effort;
 	// the funnel table dedupes to one row per visitor per question.
-	const strategicQuestionUrl = (currentPost as { strategic_question_url?: unknown } | undefined)
-		?.strategic_question_url;
-	if (typeof strategicQuestionUrl === 'string' && strategicQuestionUrl) {
+	// Placeholder values ('<questions.url>') in posts still waiting on their question are skipped.
+	const strategicQuestionUrl = validQuestionSlug(
+		(currentPost as { strategic_question_url?: unknown } | undefined)?.strategic_question_url
+	);
+	if (strategicQuestionUrl) {
 		const fingerprint = readVisitorFingerprint(event.cookies);
 		if (fingerprint) {
 			runBestEffortTelemetry(

@@ -18,14 +18,27 @@
 #   2. Wakes the platform's dedicated Chrome profile so its extension is connectable
 #      (mapping: docs/instagram/instagram-cron-browser-setup.md).
 #   3. Runs `claude --chrome` with the platform's command, output only to a per-day log.
-#   4. Judges success by the artifact the command must write today, not by exit code.
-#   5. Sends its own Telegram summary (same bot/chat as the weekly crosslinks job).
+#   4. Builds the run's visual review page (screenshots + picks + drafts) from
+#      logs/social-review/<platform>/<date>/review.json and publishes it as a private
+#      claude.ai artifact (scripts/social-review/, docs/social-review/README.md).
+#   5. Judges success by the doc the command must write today, not by exit code.
+#   6. Sends its own Telegram summary (same bot/chat as the weekly crosslinks job),
+#      with the review page's link on the second line.
 #
 # Env overrides: SOCIAL_CHROME_PROFILE (Chrome profile directory), SKIP_CLAUDE=1
-# (plumbing test: skip the claude run and judge today's existing artifact).
+# (plumbing test: skip the claude run and judge today's existing artifact),
+# SKIP_PUBLISH=1 (build the review page but don't publish it).
 
 set -uo pipefail
 export PATH="$HOME/.local/bin:/opt/homebrew/bin:/usr/local/bin:/usr/bin:/bin"
+
+# Long-lived sign-in for unattended runs, made once with `claude setup-token` and saved
+# to this file. Without it the runs use the interactive login, which expires.
+CLAUDE_TOKEN_FILE="${CLAUDE_TOKEN_FILE:-$HOME/.openclaw/credentials/claude-code-oauth.token}"
+if [[ -z "${CLAUDE_CODE_OAUTH_TOKEN:-}" && -f "$CLAUDE_TOKEN_FILE" ]]; then
+  CLAUDE_CODE_OAUTH_TOKEN="$(tr -d '[:space:]' < "$CLAUDE_TOKEN_FILE")"
+  export CLAUDE_CODE_OAUTH_TOKEN
+fi
 
 PLATFORM="${1:-}"
 REPO="$(cd "$(dirname "${BASH_SOURCE[0]}")/.." && pwd)"
@@ -64,6 +77,8 @@ LOCK_DIR="$LOG_DIR/.lock"
 SUMMARY_BYTES=2500
 TELEGRAM_TOKEN_FILE="${TELEGRAM_TOKEN_FILE:-${HOME:-/nonexistent}/.openclaw/credentials/telegram-ninetakes.token}"
 TELEGRAM_CHAT_ID="${TELEGRAM_CHAT_ID:--1003724832638}"
+REVIEW_BASE="$REPO/logs/social-review/$PLATFORM"
+REVIEW_LINE=""
 mkdir -p "$LOG_DIR"
 
 log() { echo "[$(date '+%Y-%m-%d %H:%M:%S')] [$1] ${*:2}" >> "$LOG"; }
@@ -79,7 +94,11 @@ notify() {
 
 finish() {
   local status="$1" msg="$2"
-  local line="9takes $LABEL warmup — $TODAY — $msg"
+  local first="${msg%%$'\n'*}" rest=""
+  [[ "$msg" == *$'\n'* ]] && rest="${msg#*$'\n'}"
+  local line="9takes $LABEL warmup — $TODAY — $first"
+  [[ -n "$REVIEW_LINE" ]] && line+=$'\n'"$REVIEW_LINE"
+  [[ -n "$rest" ]] && line+=$'\n'"$rest"
   log INFO "$line"
   echo "$line"
   notify "$line"
@@ -121,6 +140,26 @@ else
 fi
 
 tail_text="$(tail -c "+$(( start_size + 1 ))" "$LOG" 2>/dev/null | tail -c "$SUMMARY_BYTES")"
+
+# --- visual review page ------------------------------------------------------------
+# The warmup command saves screenshots + review.json into logs/social-review/<platform>/<date>[-suffix]/.
+review_dir="$(ls -dt "$REVIEW_BASE/$TODAY"* 2>/dev/null | head -1)"
+if [[ -n "$review_dir" && -f "$review_dir/review.json" ]]; then
+  if node "$REPO/scripts/social-review/build-review-page.mjs" "$review_dir" >> "$LOG" 2>&1; then
+    if [[ "${SKIP_PUBLISH:-0}" == "1" ]]; then
+      REVIEW_LINE="Visual review (not published): ${review_dir#"$REPO"/}/index.html"
+    elif review_url="$("$REPO/scripts/social-review/publish-review.sh" "$review_dir" 2>> "$LOG")"; then
+      REVIEW_LINE="Visual review: $review_url"
+      log INFO "Published review page: $review_url"
+    else
+      REVIEW_LINE="Visual review page built but not published (see log). Local copy: ${review_dir#"$REPO"/}/index.html"
+    fi
+  else
+    REVIEW_LINE="Visual review page failed to build (see log)."
+  fi
+else
+  REVIEW_LINE="No visual review page this run: the warmup didn't save review.json."
+fi
 # shellcheck disable=SC2086
 artifact="$(ls -t $ARTIFACT_GLOB 2>/dev/null | head -1)"
 

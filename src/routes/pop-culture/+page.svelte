@@ -15,6 +15,8 @@
   because `type[0]` is intentionally generic across this section.
 -->
 <script lang="ts">
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { hubQuestionCandidates } from '$lib/data/blogQuestions';
 	import type { PageData } from './$types';
 	import SEOHead from '$lib/components/SEOHead.svelte';
 	import { Button, SectionKicker } from '$lib/components/atoms';
@@ -23,6 +25,7 @@
 	import IndexHero from '$lib/components/marketing/IndexHero.svelte';
 	import CaseCard from '$lib/components/marketing/CaseCard.svelte';
 	import CaseGrid from '$lib/components/marketing/CaseGrid.svelte';
+	import SeeAllOnPhone from '$lib/components/marketing/SeeAllOnPhone.svelte';
 
 	let { data }: { data: PageData } = $props();
 	type PopCultureIndexPost = PageData['popCultureBlogs'][number];
@@ -162,6 +165,13 @@
 		{/snippet}
 	</IndexHero>
 
+	<!-- The hub's question (BlogAnswerCard): answer it here, then the real takes unlock. -->
+	<BlogAnswerCard
+		hub
+		candidates={hubQuestionCandidates('/pop-culture')}
+		sourcePath="/pop-culture"
+	/>
+
 	<!-- =====================================================================
 	  §02 FEATURED — large case-file card (server provides 1)
 	  ===================================================================== -->
@@ -265,8 +275,29 @@
 									</span>
 								</header>
 
+								<SeeAllOnPhone limit={3} total={subcategoryGroup.posts.length} noun="reads">
+									<CaseGrid columns={4}>
+										{#each subcategoryGroup.posts as post (post.slug)}
+											<CaseCard
+												href="/pop-culture/{post.slug}"
+												title={post.title}
+												eyebrow={group.category.title.toUpperCase()}
+												description={post.description}
+												imageSrc={post.pic ? `/blogs/s-${post.pic}.webp` : null}
+												date={post.date ? formatDate(post.date) : ''}
+												recency={getRecencyLabel(post.lastmod, post.date) ?? ''}
+												stubLabel="[ANALYSIS]"
+											/>
+										{/each}
+									</CaseGrid>
+								</SeeAllOnPhone>
+							</div>
+						{/each}
+					{:else}
+						<div class="cluster-block">
+							<SeeAllOnPhone limit={3} total={group.posts.length} noun="reads">
 								<CaseGrid columns={4}>
-									{#each subcategoryGroup.posts as post (post.slug)}
+									{#each group.posts as post (post.slug)}
 										<CaseCard
 											href="/pop-culture/{post.slug}"
 											title={post.title}
@@ -279,24 +310,7 @@
 										/>
 									{/each}
 								</CaseGrid>
-							</div>
-						{/each}
-					{:else}
-						<div class="cluster-block">
-							<CaseGrid columns={4}>
-								{#each group.posts as post (post.slug)}
-									<CaseCard
-										href="/pop-culture/{post.slug}"
-										title={post.title}
-										eyebrow={group.category.title.toUpperCase()}
-										description={post.description}
-										imageSrc={post.pic ? `/blogs/s-${post.pic}.webp` : null}
-										date={post.date ? formatDate(post.date) : ''}
-										recency={getRecencyLabel(post.lastmod, post.date) ?? ''}
-										stubLabel="[ANALYSIS]"
-									/>
-								{/each}
-							</CaseGrid>
+							</SeeAllOnPhone>
 						</div>
 					{/if}
 				</div>

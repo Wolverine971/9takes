@@ -594,7 +594,7 @@ Now let's get practical. Here are specific protocols from leading researchers an
 
 ### Protocol 1: The Pennebaker Journaling Method (Andrew Huberman)
 
-Dr. Andrew Huberman highlights research from Dr. James Pennebaker showing that a specific writing protocol, validated in 200+ studies, produces lasting mental and physical health improvements.
+Dr. [Andrew Huberman](/personality-analysis/andrew-huberman) highlights research from Dr. James Pennebaker showing that a specific writing protocol, validated in 200+ studies, produces lasting mental and physical health improvements.
 
 **The Protocol:**
 

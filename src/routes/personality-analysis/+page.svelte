@@ -13,6 +13,8 @@
   Rails scroll sideways; each ends in a "See all" tile to the type hub.
 -->
 <script lang="ts">
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { hubQuestionCandidates } from '$lib/data/blogQuestions';
 	import type { PageData } from './$types';
 	import SEOHead from '$lib/components/SEOHead.svelte';
 	import { ogImageUrl } from '$lib/brand/brandCardPresets';
@@ -214,6 +216,12 @@
 			{/each}
 		</nav>
 	</header>
+	<!-- The hub's question (BlogAnswerCard): answer it here, then the real takes unlock. -->
+	<BlogAnswerCard
+		hub
+		candidates={hubQuestionCandidates('/personality-analysis')}
+		sourcePath="/personality-analysis"
+	/>
 
 	<!-- Just added: the one freshness row (replaces Featured + Recently updated). -->
 	{#if justAdded.length > 0}

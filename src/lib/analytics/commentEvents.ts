@@ -8,7 +8,8 @@ export type CommentCreatedSurface =
 	| 'strategic_question'
 	| 'personality_chorus'
 	| 'enneagram_test'
-	| 'answer_chain';
+	| 'answer_chain'
+	| 'blog';
 export type CommentCreatedKind = 'answer' | 'comment' | 'reply';
 export type CommentFailureStage = 'request' | 'response' | 'server_action';
 export type CommentFailureCategory =

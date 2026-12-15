@@ -6,6 +6,8 @@
   Lanes come from the `subtopics` frontmatter (enneagramCornerTaxonomy.js).
 -->
 <script lang="ts">
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { hubQuestionCandidates } from '$lib/data/blogQuestions';
 	import type { PageData } from './$types';
 	import { Button } from '$lib/components/atoms';
 	import EnneagramSectionPage from '$lib/components/blog/EnneagramSectionPage.svelte';
@@ -163,6 +165,12 @@
 	{/snippet}
 
 	{#snippet beforeLanes()}
+		<!-- The hub's question (BlogAnswerCard): answer it here, then the real takes unlock. -->
+		<BlogAnswerCard
+			hub
+			candidates={hubQuestionCandidates('/enneagram-corner/mental-health')}
+			sourcePath="/enneagram-corner/mental-health"
+		/>
 		<section class="band" id="why" aria-labelledby="why-title">
 			<div class="wrap">
 				<header class="band-head">

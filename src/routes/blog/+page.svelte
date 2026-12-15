@@ -1,5 +1,7 @@
 <!-- src/routes/blog/+page.svelte -->
 <script lang="ts">
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { hubQuestionCandidates } from '$lib/data/blogQuestions';
 	import SEOHead from '$lib/components/SEOHead.svelte';
 	import {
 		buildPersonalityAnalysisPath,
@@ -142,6 +144,9 @@
 			Enneagram.
 		</p>
 	</header>
+
+	<!-- The hub's question (BlogAnswerCard): answer it here, then the real takes unlock. -->
+	<BlogAnswerCard hub candidates={hubQuestionCandidates('/blog')} sourcePath="/blog" />
 
 	<!-- Quick Navigation -->
 	<nav class="quick-nav" aria-label="Blog sections">

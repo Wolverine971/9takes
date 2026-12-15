@@ -11,6 +11,8 @@
   src/scss/index.scss; this file references them via var(--…).
 -->
 <script lang="ts">
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { hubQuestionCandidates } from '$lib/data/blogQuestions';
 	import type { PageData } from './$types';
 	import type { FAQItem } from '$lib/types/faq';
 	import SEOHead from '$lib/components/SEOHead.svelte';
@@ -203,9 +205,12 @@
 		{#snippet actions()}
 			<Button size="lg" variant="secondary" href="#latest">Read Latest</Button>
 			<!-- The page's one mint action: answering is the 9takes ritual. -->
-			<Button size="lg" variant="action" href="/questions">Answer Questions</Button>
+			<Button size="lg" variant="secondary" href="/questions">Answer Questions</Button>
 		{/snippet}
 	</IndexHero>
+
+	<!-- The hub's question (BlogAnswerCard): answer it here, then the real takes unlock. -->
+	<BlogAnswerCard hub candidates={hubQuestionCandidates('/community')} sourcePath="/community" />
 
 	<!-- =====================================================================
 	  §02 FEATURED — large case-file cards (server provides up to 2)

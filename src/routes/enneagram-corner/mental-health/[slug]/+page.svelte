@@ -13,6 +13,8 @@
 	import TestNudge from '$lib/components/blog/TestNudge.svelte';
 	import TestYourTypeCTA from '$lib/components/blog/TestYourTypeCTA.svelte';
 	import { getAuthShell } from '$lib/authShell.svelte';
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { blogQuestionCandidates } from '$lib/data/blogQuestions';
 
 	interface Props {
 		data: PageData;
@@ -20,6 +22,16 @@
 
 	let { data }: Props = $props();
 	const authShell = getAuthShell();
+
+	// The end-of-article question (BlogAnswerCard): the post's own `answer_question`
+	// first, then its topic's questions, then the site-wide fallbacks.
+	const answerCandidates = $derived(
+		blogQuestionCandidates({
+			slug: data.slug,
+			title: data.frontmatter?.title,
+			own: (data.frontmatter as { answer_question?: unknown } | undefined)?.answer_question
+		})
+	);
 	type C = Component;
 	const Article = $derived(data.component as unknown as C);
 
@@ -70,6 +82,11 @@
 	<TestNudge placement="mental_health_top" />
 
 	<Article />
+
+	<BlogAnswerCard
+		candidates={answerCandidates}
+		sourcePath={`/enneagram-corner/mental-health/${data.slug}`}
+	/>
 </article>
 
 <TestYourTypeCTA compact />
@@ -161,7 +178,7 @@
 	}
 
 	.section-divider {
-		margin: 5rem 0;
+		margin: 2rem 0;
 		border: 0;
 		border-top: 1px solid var(--rule);
 	}

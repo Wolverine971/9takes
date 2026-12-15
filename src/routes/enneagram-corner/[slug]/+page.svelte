@@ -25,6 +25,8 @@
 	import KeepThisPageInvite from '$lib/components/blog/KeepThisPageInvite.svelte';
 	import ExperimentalTherapyInvite from '$lib/components/blog/ExperimentalTherapyInvite.svelte';
 	import { getAuthShell } from '$lib/authShell.svelte';
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { blogQuestionCandidates, validQuestionSlug } from '$lib/data/blogQuestions';
 
 	let { data }: { data: PageData } = $props();
 	const authShell = getAuthShell();
@@ -38,11 +40,23 @@
 	// frontmatter. The question is the page's primary ask there, so the quiz
 	// card is demoted to its compact form (kept, not removed; email capture
 	// surfaces stay untouched per the resolved decision 3).
+	// Placeholder values ('<questions.url>', left in posts still waiting on their
+	// question) don't count: those posts get the end-of-article question instead.
 	const hasStrategicQuestion = $derived(
-		Boolean(
+		validQuestionSlug(
 			(data?.frontmatter as { strategic_question_url?: unknown } | undefined)
 				?.strategic_question_url
-		)
+		) !== null
+	);
+
+	// The end-of-article question (BlogAnswerCard): the post's own `answer_question`
+	// first, then its topic's questions, then the site-wide fallbacks.
+	const answerCandidates = $derived(
+		blogQuestionCandidates({
+			slug: data.slug,
+			title: data.frontmatter?.title,
+			own: (data.frontmatter as { answer_question?: unknown } | undefined)?.answer_question
+		})
 	);
 
 	// Detect enneagram type pages (enneagram-type-1 … enneagram-type-9). When
@@ -89,14 +103,15 @@
 		<Article />
 	</div>
 
+	{#if !hasStrategicQuestion}
+		<BlogAnswerCard candidates={answerCandidates} sourcePath={`/enneagram-corner/${data.slug}`} />
+	{/if}
+
 	<AuthorBio author={data.frontmatter.author} />
 </article>
 
-<TestYourTypeCTA
-	compact={hasStrategicQuestion}
-	secondaryHref={hasStrategicQuestion ? null : '/corpus-stats'}
-	secondaryLabel={hasStrategicQuestion ? null : 'See the corpus stats'}
-/>
+<!-- Every post now ends on a question (inline or BlogAnswerCard), so the quiz card is compact. -->
+<TestYourTypeCTA compact secondaryHref={null} secondaryLabel={null} />
 
 <hr class="section-divider" />
 
@@ -218,7 +233,7 @@
 	}
 
 	.section-divider {
-		margin: 5rem 0;
+		margin: 2rem 0;
 		border: 0;
 		border-top: 1px solid var(--rule);
 	}

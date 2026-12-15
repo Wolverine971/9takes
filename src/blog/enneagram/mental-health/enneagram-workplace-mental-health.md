@@ -81,9 +81,9 @@ Every type has a workplace kryptonite—the specific condition that breaks them.
 
 ### Early Warning System
 
-**Body tells truth first**: TMJ, back pain, tension headaches
-**Then comes the rage**: Everyone's an idiot
-**Finally, paralysis**: Can't start because can't perfect
+- **Body tells truth first**: TMJ, back pain, tension headaches
+- **Then comes the rage**: Everyone's an idiot
+- **Finally, paralysis**: Can't start because can't perfect
 
 ### Strategies That Often Help
 

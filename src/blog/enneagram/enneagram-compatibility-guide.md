@@ -52,8 +52,8 @@ But first, let's talk about why compatibility charts are seductive, and why they
 
 Every Enneagram compatibility chart does the same thing: reduces the infinite complexity of human connection to a simple grid.
 
-**Type 4 + Type 9? Great match!**
-**Type 8 + Type 5? Challenging but rewarding!**
+**Type 4 + Type 9? Great match!**<br>
+**Type 8 + Type 5? Challenging but rewarding!**<br>
 **Type 1 + Type 7? Proceed with caution!**
 
 These labels feel helpful. They give you something to hold onto when love feels uncertain. They promise that if you just find the right type, relationships will finally be... easier.
@@ -247,7 +247,7 @@ These combinations feel easy. You "get" each other quickly. Communication flows.
 
 **Examples:** Same-type pairings, adjacent types (1-2, 2-3, etc.), same center pairings (all Heart types, all Head types)
 
-**The gift:** Ease, understanding, shared language
+**The gift:** Ease, understanding, shared language<br>
 **The trap:** Enabling each other's blind spots, avoiding growth, stagnation
 
 **What makes it work:** Intentionally creating growth challenges. Refusing to coast on comfort.
@@ -258,7 +258,7 @@ These combinations stretch you. Your partner has strengths you lack. Conflict re
 
 **Examples:** Type 1 + 7, Type 4 + 8, Type 5 + 2
 
-**The gift:** Rapid growth, expanded capacity, balanced perspectives
+**The gift:** Rapid growth, expanded capacity, balanced perspectives<br>
 **The trap:** Chronic frustration, feeling unseen, exhaustion
 
 **What makes it work:** Framing differences as gifts. Using triggers as growth data. Celebrating what your partner brings that you can't.
@@ -269,7 +269,7 @@ These combinations create powerful chemistry—for better or worse. High passion
 
 **Examples:** Type 4 + 4, Type 8 + 8, integration/stress line connections
 
-**The gift:** Depth, passion, transformation potential
+**The gift:** Depth, passion, transformation potential<br>
 **The trap:** Volatility, destruction, trauma bonding
 
 **What makes it work:** Mature emotional regulation. Repair skills. Knowing when to take space. Professional support.
@@ -298,63 +298,63 @@ Rather than "best matches," here's what each type genuinely needs, which can com
 
 **Needs:** A partner who appreciates their standards without feeling judged. Someone who helps them relax and accept imperfection. Permission to be human.
 
-**Gets triggered by:** Chaos, irresponsibility, "good enough" attitudes
+**Gets triggered by:** Chaos, irresponsibility, "good enough" attitudes<br>
 **Grows when:** Learning that love isn't earned through perfection
 
 ### Type 2: The Helper
 
 **Needs:** A partner who gives without being asked. Someone who sees through the helping to the person underneath. Reciprocity that isn't demanded.
 
-**Gets triggered by:** Independence that feels like rejection, unreciprocated giving
+**Gets triggered by:** Independence that feels like rejection, unreciprocated giving<br>
 **Grows when:** Learning to receive, setting boundaries, knowing their worth without usefulness
 
 ### Type 3: The Achiever
 
 **Needs:** A partner who values their being, not just doing. Someone who creates safety for vulnerability. Permission to fail and still be loved.
 
-**Gets triggered by:** Feeling unseen, unsuccessful, ordinary
+**Gets triggered by:** Feeling unseen, unsuccessful, ordinary<br>
 **Grows when:** Learning that love isn't a performance metric
 
 ### Type 4: The Individualist
 
 **Needs:** A partner who can hold emotional intensity without running. Someone who sees their depth as beautiful, not dramatic. Stable presence through storms.
 
-**Gets triggered by:** Feeling ordinary, misunderstood, emotionally abandoned
+**Gets triggered by:** Feeling ordinary, misunderstood, emotionally abandoned<br>
 **Grows when:** Finding beauty in ordinary moments, trusting consistent love
 
 ### Type 5: The Investigator
 
 **Needs:** A partner who respects their space without taking it personally. Someone who doesn't overwhelm with emotional demands. Connection that doesn't deplete.
 
-**Gets triggered by:** Intrusion, emotional flooding, incompetence
+**Gets triggered by:** Intrusion, emotional flooding, incompetence<br>
 **Grows when:** Learning that connection replenishes rather than drains
 
 ### Type 6: The Loyalist
 
 **Needs:** A partner who's boringly consistent. Someone whose actions match words. Reliability that doesn't need constant testing.
 
-**Gets triggered by:** Inconsistency, hidden agendas, uncertainty
+**Gets triggered by:** Inconsistency, hidden agendas, uncertainty<br>
 **Grows when:** Learning to trust without testing, tolerating uncertainty
 
 ### Type 7: The Enthusiast
 
 **Needs:** A partner who makes depth feel like adventure. Someone who doesn't trap them in heaviness. Freedom within commitment.
 
-**Gets triggered by:** Limitation, negativity, emotional demands
+**Gets triggered by:** Limitation, negativity, emotional demands<br>
 **Grows when:** Learning that pain won't kill them, that depth is its own adventure
 
 ### Type 8: The Challenger
 
 **Needs:** A partner who can't be controlled but chooses to stay. Someone who meets their strength with strength. A safe place for their hidden softness.
 
-**Gets triggered by:** Weakness, manipulation, betrayal
+**Gets triggered by:** Weakness, manipulation, betrayal<br>
 **Grows when:** Learning that vulnerability creates connection, not exploitation
 
 ### Type 9: The Peacemaker
 
 **Needs:** A partner who draws them out without pushing. Someone who values their preferences. Being seen as a separate person, not just a supporting character.
 
-**Gets triggered by:** Conflict, being overlooked, having to assert
+**Gets triggered by:** Conflict, being overlooked, having to assert<br>
 **Grows when:** Learning their presence matters, their needs deserve voice
 
 ## Making Any Pairing Work: The Practical Framework

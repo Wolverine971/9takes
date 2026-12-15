@@ -69,13 +69,13 @@ They're not trying to be difficult. Their brain is wired to spot errors like you
 
 ### The Language Patterns
 
-**They say:** "It should be done this way"
+**They say:** "It should be done this way"<br>
 **They mean:** "There's a right way that protects us from chaos"
 
-**They say:** "That's not quite accurate"
+**They say:** "That's not quite accurate"<br>
 **They mean:** "I'm anxious about imperfection"
 
-**They say:** _heavy sigh_
+**They say:** _heavy sigh_<br>
 **They mean:** "I'm overwhelmed by all the wrongness around me"
 
 ### The Master Key
@@ -132,13 +132,13 @@ The plot twist: They have no idea what they themselves need. They've outsourced 
 
 ### The Language Patterns
 
-**They say:** "How are you?" (for the 5th time)
+**They say:** "How are you?" (for the 5th time)<br>
 **They mean:** "Please need me"
 
-**They say:** "I'm fine!" (clearly not fine)
+**They say:** "I'm fine!" (clearly not fine)<br>
 **They mean:** "I can't have needs or you'll leave"
 
-**They say:** "Let me help!"
+**They say:** "Let me help!"<br>
 **They mean:** "This is how I earn love"
 
 ### The Master Key
@@ -196,13 +196,13 @@ Their hidden fear: If they stop achieving, they'll disappear. Not metaphorically
 
 ### The Language Patterns
 
-**They say:** "Let's circle back on that"
+**They say:** "Let's circle back on that"<br>
 **They mean:** "This isn't productive right now"
 
-**They say:** "Great job, team!"
+**They say:** "Great job, team!"<br>
 **They mean:** "Keep performing so I look good"
 
-**They say:** "I'm fine!" (while falling apart)
+**They say:** "I'm fine!" (while falling apart)<br>
 **They mean:** "Weakness isn't part of my brand"
 
 ### The Master Key
@@ -265,13 +265,13 @@ Their core belief: "Nobody truly understands me." This isn't arrogance. It's lon
 
 ### The Language Patterns
 
-**They say:** "You wouldn't understand"
+**They say:** "You wouldn't understand"<br>
 **They mean:** "Please try to understand"
 
-**They say:** "I'm fine" (clearly not fine)
+**They say:** "I'm fine" (clearly not fine)<br>
 **They mean:** "I'm not fine but you can't handle my truth"
 
-**They say:** "That's so basic/ordinary"
+**They say:** "That's so basic/ordinary"<br>
 **They mean:** "I need to feel special to exist"
 
 ### The Master Key
@@ -331,13 +331,13 @@ Their secret fear: "If I engage fully, I'll be consumed." They're not rejecting 
 
 ### The Language Patterns
 
-**They say:** "That's interesting" (flat tone)
+**They say:** "That's interesting" (flat tone)<br>
 **They mean:** "I'm processing at maximum capacity"
 
-**They say:** "I need to think about it"
+**They say:** "I need to think about it"<br>
 **They mean:** "I need to be alone NOW"
 
-**They say:** _shares random fact_
+**They say:** _shares random fact_<br>
 **They mean:** "This is me showing affection"
 
 ### The Master Key
@@ -397,13 +397,13 @@ Their core fear: Being left without support when disaster strikes. Their questio
 
 ### The Language Patterns
 
-**They say:** "What if..."
+**They say:** "What if..."<br>
 **They mean:** "I need to prepare"
 
-**They say:** "Are you sure?"
+**They say:** "Are you sure?"<br>
 **They mean:** "Please don't lie to me"
 
-**They say:** "Let me think about it"
+**They say:** "Let me think about it"<br>
 **They mean:** "I need to check this against every worst-case scenario"
 
 ### The Master Key
@@ -463,13 +463,13 @@ The hidden truth: Beneath all that positivity, they're running from pain they ne
 
 ### The Language Patterns
 
-**They say:** "That sounds fun!"
+**They say:** "That sounds fun!"<br>
 **They mean:** "I'll commit to approximately 40% of this"
 
-**They say:** "Let's talk about it later"
+**They say:** "Let's talk about it later"<br>
 **They mean:** "This feels heavy and I need space"
 
-**They say:** "There's always a silver lining!"
+**They say:** "There's always a silver lining!"<br>
 **They mean:** "Please don't make me sit in this uncomfortable feeling"
 
 ### The Master Key
@@ -529,13 +529,13 @@ What they're protecting: A vulnerability they learned early was too dangerous to
 
 ### The Language Patterns
 
-**They say:** "Here's the deal..."
+**They say:** "Here's the deal..."<br>
 **They mean:** "I'm telling you the truth whether you like it or not"
 
-**They say:** "That's weak"
+**They say:** "That's weak"<br>
 **They mean:** "You're not being direct enough"
 
-**They say:** _intense stare_
+**They say:** _intense stare_<br>
 **They mean:** "I'm testing if you can handle me"
 
 ### The Master Key
@@ -595,13 +595,13 @@ What they won't say out loud: "I'm afraid if I take up space, you'll leave."
 
 ### The Language Patterns
 
-**They say:** "It doesn't matter to me"
+**They say:** "It doesn't matter to me"<br>
 **They mean:** "I've forgotten how to want things"
 
-**They say:** "I see both sides"
+**They say:** "I see both sides"<br>
 **They mean:** "I'm afraid to take a position"
 
-**They say:** _silence_
+**They say:** _silence_<br>
 **They mean:** "I'm either processing or checking out. Maybe both."
 
 ### The Master Key

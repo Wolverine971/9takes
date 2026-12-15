@@ -10,6 +10,74 @@ Maintained by the `marketing-pm` agent + DJ. Cross-link to `docs/growth/growth-l
 
 ## Active workstreams
 
+### 2026-12-14: Unattended weekly brief: nothing went live and the week repeated (5 people, 8 takes, 0 emails, 0 replies; returning 0 for a 12th week; human visitors 387, lowest since June); no push since 12-04 and no hand edit since 12-06; finished people drafts waiting on DJ 9 to 14 with the runner's list now empty; Druski picture broken day 13; Instagram job switched off after 11 blocked mornings; Quora 6 unposted, 23 undrafted
+
+- **Brief:** [`docs/daily-briefs/2026-12-14_marketing-status.md`](../daily-briefs/2026-12-14_marketing-status.md).
+  - Growth freshness check PASSED: growth log `### 2026-12-14`, audit "claude exited 0" at 06:08:14. Headline and biggest leak are quoted word for word.
+  - Agent database connector down (16th week). Data came from the read-only query script, `pnpm people:ready`, the publisher report file and the scheduler's job list.
+- **Growth headline (quoted):** _"no code went live and the week repeated itself: 5 people left 8 takes on three surfaces, none left an email and none got a reply; human visitors fell to 387 (lowest since June); returning contributors 0 for a twelfth week"_
+- **Biggest leak (quoted):** _"still the return leg, for twelve straight weeks. Of 60 people who left a take since mid-September, 5 came back to look and 0 took again; this week's 5 left no email (0 of 9 who started the test's question chain have), and none of the 18 takes from the last two weeks got a reply."_
+  - Growth bet 1 (unchanged, not shipped): the "email me when the other types answer" line inside the first take's reveal, plus a "seen" record. Growth now recommends the wider version (test result, celebrity pages, homepage). Success = 3 or more emails in 4 weeks, test result answer rate stays at 15% or more.
+  - Growth bet 2 (not shipped): a "Which type are you? 2-minute test" card above the celebrity page question. Keep the question (it produced 2 takes this week), so the swap is off the table.
+  - Growth's two 10-minute calls: clear the drafted replies (79 pending / 1 posted), and re-pull Search Console and run the Google update read (third ask).
+  - Take 810 is retired by growth and no longer carried.
+- **Tooling:**
+  - **Instagram morning job switched off (new).** The scheduler lists it as "disabled (10x)", last run 12-11. No run 12-12 or 12-13. Inferred: the scheduler did this after 10 failed runs. It needs the browser sign-in and then to be turned back on.
+  - **People runner's list is empty (new).** Queue 0, held 19. It will idle from the 12-15 run.
+  - **Automation sign-in did not lapse.** Every scheduled job ran. The expiry warning last printed 12-06. The long-lived sign-in file is still missing. Unknown whether DJ renewed it.
+  - Visual review pages work: every Instagram and Quora run since 12-07 produced one (8 this week).
+  - Publisher: 0 of 2 for 13 mornings (12-02..12-14). On 12-09 the retry after the network error did not run.
+- **Content:**
+  - People pages 478 live / 158 not live, unchanged. Nothing first published since 12-01. One live page edit since 12-03 (Callum Turner, a crosslink, 12-10).
+  - Nightly runner 12-08..12-14: Rosalía 8.0, Stephen Wilson Jr. 8.2, Cat Wu 8.1, Ben Wang 8.2, Ben Meer 8.0 passed. Slayyyter 8.2 held (protected passages changed). 12-12 skipped on the weekly limit.
+  - Waiting on DJ, 44 total (was 38): 11 portrait-only (Meer, Wang, Wu, Houser, Villeneuve, Clark, Culkin, RAYE, Rosalía, Wilson Jr., Peak), 3 blocked on photo rights (Ovard, Olah, Harries), 30 held or edited.
+  - Druski: database Type 8, portrait in the Type 3 folder. `/types/8s/Druski.webp` 404, share image points at it (re-checked live today, day 13).
+  - No other blog post switched to live. Crosslinks 12-10: 12 links across 11 posts, 0 broken, 11 of them in uncommitted files.
+- **Social (draft-only):**
+  - Quora: research 12-07, 12-09, 12-11 (18 questions). December totals: 23 queued with no draft, 6 drafted (12-03) not posted.
+  - Instagram: blocked 12-01..12-11, then off. Posting queue 0 of 10, 1 broken entry.
+  - X: nothing since 12-01.
+- **Search:** Google engaged entries 117 to 92 (growth), a new low, 79% under the week of 11-02. Search Console pull still 11-10 (34 days old). Google update read still not run.
+- **DJ's work since 12-07:** none on disk. No commit since 12-04 22:28, no hand edit since 12-06 14:45. The 12-05 and 12-06 batch (answer card on every blog post, phone-friendly tables, homepage picture test B, review pages) is still uncommitted. Working tree: 123 changed or new files.
+- **Next move (ranked):**
+  1. Reply "go" on the email line (growth and PM pick: the wider version). Fourth ask.
+  2. One 45-minute people sitting: Druski, the photo-rights rule, portraits for the best-known names. Leave the runner's list empty until the pile is under 5.
+  3. Decide Instagram and Quora: use them or pause them.
+
+### 2026-12-07: Unattended weekly brief: all 10 takes came from the test result and 3 people answered all three questions, but 0 left an email (returning 0 for an 11th week); automation sign-in flagged to end today; 0 people pages live since 12-01 (478 / 158) with 9 finished drafts stuck on portraits or photo rights; Druski picture broken day 6; 6 Quora answers unposted, Instagram blocked 6 mornings
+
+- **Brief:** [`docs/daily-briefs/2026-12-07_marketing-status.md`](../daily-briefs/2026-12-07_marketing-status.md).
+  - Growth freshness check PASSED: growth log `### 2026-12-07`, audit "claude exited 0" at 06:09:06. Headline and biggest leak are quoted word for word.
+  - Agent database connector down (15th week). Data came from the read-only query script, `pnpm people:ready` and the publisher report file.
+- **Growth headline (quoted):** _"three people answered all three questions on the test result (a first), but the email ask got 0 of them; every other surface produced 0 takes; human visitors held at 408 (second-lowest of 25 weeks); returning contributors 0 for an eleventh week"_
+- **Biggest leak (quoted):** _"still the return leg, for eleven straight weeks. 0 of the 7 people who took in the 11-23 week came back within 7 days, 0 of this week's 4 have so far, and the three people who answered three questions each all left within a minute without leaving an address."_
+  - Growth bet 1: put the "email me when the other types answer" line inside the first answer's reveal on the test result, and record when it is seen. Success = 3 or more emails in 4 weeks, answer rate stays at 15% or more.
+  - Growth bet 2: a "take the 2-minute test" card above the question on celebrity pages (replaces the q573 to q118 swap, dropped after five asks).
+  - Growth also says: retire take 810, and run the Google update read on the window ending 11-30.
+- **Tooling:**
+  - **Sign-in expiry (new).** Instagram logs 12-04..12-06 and the Quora log 12-04 print "this sign-in can end at any time from now until 2026-12-07". The long-lived sign-in file the uncommitted social script reads (`~/.openclaw/credentials/claude-code-oauth.token`) does not exist. Only the social script reads it. Today's 03:00 people run and 06:00 audit still worked.
+  - New visual review pages for the social runs (built 12-06, uncommitted). One sample from the 12-04 Quora run. No scheduled run has made one yet.
+  - Publisher first try still fails on the network every morning (20 straight, harmless).
+- **Content:**
+  - People pages 478 live / 158 not live, unchanged. Nothing first published since 12-01, no live page edited since 12-03.
+  - Nightly runner: skipped 12-05 on the weekly limit, then RAYE 8.1 (12-06) and Kieran Culkin 8.3 (12-07). Week count 2 of 5. Queue 6.
+  - Waiting on DJ: 6 portrait-only (Houser, Villeneuve, Clark, Culkin, RAYE, Peak), 3 blocked on photo rights (Ovard, Olah, Harries), 29 held or edited. Publisher 0 of 2 on 12-02..12-07.
+  - Druski: database Type 8, portrait in the Type 3 folder. `/types/8s/Druski.webp` 404 (re-checked live today).
+  - No other blog post switched to live since 11-24. The 8 Corner drafts are still not live.
+- **Social (draft-only):**
+  - Quora: 6 answers from 12-03 still not posted, 5 questions queued 12-04. Next run today 09:30.
+  - Instagram: blocked 12-01..12-06 (9takes browser profile not signed in). Queue 0 of 10, 1 broken entry.
+  - X: nothing since 12-01.
+- **Search:** Google engaged entries 96 to 116 (growth), first rise in five weeks. Search Console pull still 11-10 (27 days old). Google update read still not run.
+- **DJ's work since 12-04:**
+  - Committed and pushed (12-04 night): email redesign, Jack Clark draft, refreshed site statistics.
+  - Uncommitted (12-05, 12-06): answer card on every blog post and 7 hub pages, phone-friendly tables on 17 posts, homepage picture test version B (three image layers, animated prototype, not in the site), the visual review pages.
+- **Dropped by the PM (as promised 12-04):** the 8 Corner drafts and the q573 to q118 swap are no longer raised.
+- **Next move (ranked):**
+  1. Renew the automation sign-in today (about 5 minutes), then have the other scheduled scripts read the same file.
+  2. Say go on growth bet 1 (lean: test result only).
+  3. One 30-minute sitting on the people backlog: Druski, the photo-rights rule, whether to pause the nightly runner.
+
 ### 2026-12-04: Off-cycle unattended brief (Friday): STALE growth data (last audit 11-30); 810 unreplied at 10 days and outbox still 0 rows; 1 take since 11-30 (PM spot-check); 163 live people pages released before any 12-01 GSC baseline (newest pull still 11-10); Druski portrait 404 live; nightly 4/4 passes, DB 478 / 158; Quora and X crons back, Instagram blocked 4 days
 
 - **Brief:** [`docs/daily-briefs/2026-12-04_marketing-status.md`](../daily-briefs/2026-12-04_marketing-status.md).
@@ -665,6 +733,52 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Blocked / waiting
 
+### 2026-12-14: Current blockers needing DJ / eng decision
+
+- **Email line (DJ go, 4th ask, growth bet 1):** lean (first reveal on the test result only, plus a "seen" record) or ambitious (celebrity page and homepage reveals too). Growth and PM pick: ambitious.
+- **Druski (DJ, live page broken 13 days):** ship the Type 3 change, or move the picture back to the Type 8 folder.
+- **Photo rights (DJ rule, 4th ask):** Ovard, Olah and Harries are blocked only on this.
+- **Portraits (DJ):** 11 finished drafts: Meer, Wang, Wu, Houser, Villeneuve, Clark, Culkin, RAYE, Rosalía, Wilson Jr., Peak.
+- **People runner's list is empty (DJ call):** refill now, or leave it empty until the portrait pile is under 5. PM pick: leave it.
+- **Instagram (DJ call):** the morning job is switched off. Sign the 9takes browser profile's Claude extension in and turn the job back on, or leave it off on purpose.
+- **Quora (DJ posts, DJ call):** 6 drafted answers (12-03) unposted, 23 December questions with no draft. Pause research until the 6 are posted? PM pick: pause.
+- **Celebrity pages (DJ yes or no, growth bet 2):** add a test card above the question, keep the question.
+- **Google update read (DJ go, 3rd ask):** re-pull Search Console and run it.
+- **Drafted replies (DJ, 10 min):** 79 waiting. Dismiss everything older than 14 days, decide on this week's 8.
+- **Answer card batch (DJ review):** uncommitted since 12-05.
+- **Closed:** automation sign-in (did not lapse), take 810 (retired by growth).
+- **Carried:**
+  - Three content calls from the crosslink job (toxic-traits wording, leadership post types, the _Artificial_ cast table).
+  - Galloway's type.
+  - The 3 never-rechecked drafts (Fike, Brittany Snow, Flynn).
+  - Pugh inbound links (after 12-18).
+  - Daniela Amodei.
+  - The amber wheel image in the type email.
+  - The deleted Robert Greene Instagram brief.
+  - Enneagram Monthly.
+
+### 2026-12-07: Current blockers needing DJ / eng decision
+
+- **Automation sign-in (DJ, about 5 min, new):** flagged to end today. Run `claude setup-token` and save it to `~/.openclaw/credentials/claude-code-oauth.token`. Only the social script reads that file so far.
+- **Email ask on the test result (DJ go, 3rd ask, now growth bet 1):** lean (inside the first answer's reveal on the test result, plus a "seen" record) or ambitious (after the first take everywhere).
+- **Druski (DJ, live page broken 6 days):** ship the Type 3 change, or move the picture back to the Type 8 folder.
+- **Photo rights (DJ rule, 3rd ask):** Ovard, Olah and Harries are blocked only on this.
+- **Portraits (DJ):** Houser, Villeneuve, Clark, Culkin, RAYE, Peak. Open question: pause the nightly runner until the pile is cleared?
+- **Celebrity pages (DJ call, growth bet 2):** add a test card above the question, or swap the question for it for 2 weeks.
+- **Google update read (DJ go, 2nd ask):** run it on the window ending 11-30.
+- **Take 810 (DJ confirm):** growth says retire.
+- **Quora (DJ posts):** 6 drafted answers (12-03), 5 more queued.
+- **Instagram (DJ, 2 min):** sign the 9takes browser profile's Claude extension back in.
+- **Answer card batch (DJ review):** uncommitted since 12-05.
+- **Carried:**
+  - Galloway's type.
+  - The 3 never-rechecked drafts (Fike, Brittany Snow, Flynn).
+  - Pugh inbound links (after 12-18).
+  - Daniela Amodei.
+  - The amber wheel image in the type email.
+  - The deleted Robert Greene Instagram brief.
+  - Enneagram Monthly.
+
 ### 2026-12-04: Current blockers needing DJ / eng decision
 
 - **810 (DJ):** reply, or retire it? 10 days, and it's a bare YouTube link. It is the only live test of the outbox (0 rows ever).
@@ -1109,6 +1223,8 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Status snapshots
 
+- [2026-12-14](../daily-briefs/2026-12-14_marketing-status.md): Growth check passed (audit exit 0 at 06:08:14). Headline: no code went live and the week repeated itself: 5 people left 8 takes on three surfaces, 0 emails, 0 replies; human visitors 387 (lowest since June); returning contributors 0 for a 12th week. Drafted replies 79 pending / 1 posted; reply emails 0 ever. No push since 12-04, no hand edit on disk since 12-06, 123 uncommitted files. People pages 478 / 158, nothing live since 12-01; 11 portrait-only and 3 rights-blocked drafts (was 6 and 3); runner 5 passes and 1 hold, list now empty; publisher 0 of 2 for 13 mornings. Druski picture 404 on day 13. Instagram job switched off by the scheduler after 11 blocked mornings. Quora 6 drafted and unposted, 23 queued with no draft. Google engaged entries 117 to 92; Search Console pull 34 days old. Automation sign-in did not lapse. Recs: (1) "go" on the email line, wider version, (2) one 45-minute people sitting, (3) use or pause Instagram and Quora.
+- [2026-12-07](../daily-briefs/2026-12-07_marketing-status.md): Growth check passed (audit exit 0 at 06:09:06). Headline: three people answered all three test result questions (a first) but 0 left an email; every other surface produced 0 takes; human visitors 408 (#24 of 25); returning contributors 0 for an 11th week. Drafted replies 68 pending / 1 posted; reply emails 0 ever. Automation sign-in flagged to end 12-07 and the long-lived sign-in file is missing. People pages 478 / 158, nothing live since 12-01; 6 portrait-only and 3 rights-blocked drafts; publisher 0 of 2 for six mornings. Druski picture 404 on day 6. Quora 6 drafted and unposted; Instagram blocked 6 mornings. Search Console pull 27 days old. DJ's answer card batch, homepage picture test B and social review pages are uncommitted.
 - [2026-12-04](../daily-briefs/2026-12-04_marketing-status.md): Off-cycle Friday brief. Growth gate FAILED (last audit 11-30, 4 days stale; no current growth numbers). 810 unreplied at 10 days (a bare YouTube link); outbox 0 rows ever; desk 62/1; PM spot-check 1 take since 11-30. 163 live people pages released from about 21:00 ET 11-30 before any GSC baseline (newest pull 11-10). Druski portrait 404 live (files in `types/3s`, DB Type 8). DB 478 / 158 (4 publishes 12-01). Nightly 4/4 portrait-only passes, weekly cap 5/5. Quora back (6 drafted, unposted), X warmup 12-01, Instagram blocked 4 days. Recs: (1) reply to or retire 810 and approve the lean capture move, (2) core-update audit on the window ending 11-30, (3) post the Quora answers and reconnect Instagram.
 - [2026-11-30](../daily-briefs/2026-11-30_marketing-status.md) — Growth gate passed (audit exit 0 at 06:04:24). Headline: human visitors fell to 411 (#24 of 25) while takes rose to 12 (#3); the test chain never reached step 2, so its capture never showed. The one emailable contributor (810) has 0 replies, and the outbox has 0 rows ever. Returning contributors 0 for a 10th week. Desk 61 pending / 1 posted. 4 people publishes (DB 474 / 157). A new portrait-rights gate means 0/2 releasable most mornings (6 passed profiles blocked, 14 slugs pending). T-46 corrected 109 legacy drafts, 0 live (90 title-neutral). Queue empty 11-25..11-29, refilled with 11. Corner drafts still unpublished. GSC re-pull 12-01. Recs: (1) reply to 810 and verify the outbox, (2) move the capture under take 1, (3) sync the 90 title-neutral corrections on 12-02.
 - [2026-11-23](../daily-briefs/2026-11-23_marketing-status.md) — Growth gate passed (audit exit 0 at 08:38:14). Headline: Google entries fell another 63%, but takes doubled (4 -> 8) because the test-result answer card converts 4 of 14. 0 of 6 contributors and 0 of 16 test-takers are reachable; returning contributors 0 for a 9th week. Desk 49 pending / 1 posted. 6 people publishes (DB 470 / 156); 4 nightly passes, all portrait-only (7 waiting); queue down to 1. Publisher's first try fails every morning (fetch failed), and `http://` citations block 3 drafts. 8 Corner concept drafts (11-21) unpublished. 11-21 SEO fixes and the 11-19 taxonomy change are confounds for the 12-01 read. Recs: (1) answer the post-answer interview to unblock the test-result email capture, (2) reply to 787/788 and approve q118, (3) ship the Corner concept drafts instead of more bio pages.

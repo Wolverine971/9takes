@@ -927,7 +927,9 @@
 
 {#if toc && (renderMode === 'both' || renderMode === 'accordion-only')}
 	<nav aria-label="Table of contents" class="toc-nav-wrapper">
-		<details class="toc-accordion" open={accordionOpen ?? windowWidth >= desktopBreakpoint}>
+		<!-- Closed by default on every screen size so the article starts on the
+		     first screen; one tap on the summary opens it. -->
+		<details class="toc-accordion" open={accordionOpen ?? false}>
 			<summary class="toc-summary">{title}</summary>
 			<div class="toc-accordion-content">
 				{@html toc}

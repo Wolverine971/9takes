@@ -1,6 +1,6 @@
 // src/lib/components/questions/sealedTakes.spec.ts
 import { describe, expect, it } from 'vitest';
-import { relativeAge, shortDate } from './sealedTakes';
+import { relativeAge, shortDate, takeFreshness } from './sealedTakes';
 
 const NOW = '2026-11-05T12:00:00.000Z';
 
@@ -32,5 +32,21 @@ describe('shortDate', () => {
 	it('returns an empty string for missing or bad input', () => {
 		expect(shortDate(null)).toBe('');
 		expect(shortDate('nope')).toBe('');
+	});
+});
+
+describe('takeFreshness', () => {
+	it.each([
+		['2026-11-05T11:59:30.000Z', 'latest take just now'],
+		['2026-11-05T09:00:00.000Z', 'latest take 3h ago'],
+		['2026-10-30T11:00:00.000Z', 'latest take 6d ago']
+	])('%s -> %s', (at, expected) => {
+		expect(takeFreshness(at, NOW)).toBe(expected);
+	});
+
+	it('says nothing once the newest take is a week old, or when there is none', () => {
+		expect(takeFreshness('2026-10-29T12:00:00.000Z', NOW)).toBeNull();
+		expect(takeFreshness(null, NOW)).toBeNull();
+		expect(takeFreshness('nope', NOW)).toBeNull();
 	});
 });

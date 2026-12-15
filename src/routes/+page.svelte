@@ -6,4 +6,4 @@
 	let { data }: { data: PageData } = $props();
 </script>
 
-<HomePage live={data?.live ?? null} liveTypes={data?.liveTypes ?? null} />
+<HomePage live={data?.live ?? null} liveTypes={data?.liveTypes ?? null} home={data?.home} />

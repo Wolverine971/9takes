@@ -254,7 +254,7 @@ The Enneagram offers deep insights into relationship dynamics:
 - It explains [recurring conflicts](/how-to-guides/definitive-guide-to-relationship-conflict-part-2) with specific personality types
 - It provides a roadmap for growth in relationship skills
 
-**When relationship conflict arises, try this approach:**
+**When [relationship conflict](/how-to-guides/definitive-guide-to-relationship-conflict-part-1) arises, try this approach:**
 
 1. Identify which of your core fears or needs might be triggering your reaction
 2. Consider how your partner's type influences their perspective

@@ -3,7 +3,8 @@
   The answer-first card: a live question with a composer that posts a real take. Built for the
   homepage (POST /api/homepage/answer) and reused on the Enneagram test result page, which
   passes its own endpoint and surface. Give-first: before the visitor posts, the card shows
-  the take count, which types answered and blurred placeholder rows, never take text. After a
+  the take count, who answered (by self-picked type, never who hasn't) and blurred placeholder
+  rows, never take text. After a
   post (or for a visitor who already answered) it shows their take and the unlocked answers.
 -->
 <script lang="ts">
@@ -14,7 +15,8 @@
 	import { resolve } from '$app/paths';
 	import { ArrowRight, Check } from '@lucide/svelte';
 	import type { LiveTake, LiveTakePostResult } from '$lib/data/homepageLiveTake';
-	import { listTypes, missingTypes, type LiveTakeTypes } from '$lib/data/homepageLiveTypes';
+	import { describeWhoAnswered, type LiveTakeTypes } from '$lib/data/homepageLiveTypes';
+	import { takeFreshness } from '$lib/components/questions/sealedTakes';
 	import {
 		captureCommentCreated,
 		captureCommentFailed,
@@ -34,7 +36,7 @@
 		live: LiveTake | null;
 		types?: LiveTakeTypes | null;
 		/** Where the card sits. Anything but the homepage must pass its own `endpoint`. */
-		surface?: 'homepage' | 'enneagram_test' | 'answer_chain';
+		surface?: 'homepage' | 'enneagram_test' | 'answer_chain' | 'blog';
 		/** POST target that accepts { slug, comment, fingerprint } and returns LiveTakePostResult. */
 		endpoint?: string;
 		/** Path reported to analytics. Set it when the page URL carries a private token. */
@@ -115,16 +117,11 @@
 	let liveHref = $derived(
 		live ? resolve('/questions/[slug]', { slug: live.slug }) : resolve('/questions')
 	);
-	let newest = $derived(
-		types?.newestAt
-			? new Date(types.newestAt).toLocaleDateString('en-US', {
-					month: 'short',
-					day: 'numeric',
-					timeZone: 'America/New_York'
-				})
-			: null
-	);
-	let missing = $derived(types && types.answered.length > 0 ? missingTypes(types.answered) : []);
+	// "latest take 3h ago" only while a take is under a week old, so a quiet question
+	// never shows a stale date. One clock per render keeps server and client in step.
+	const renderedAt = new Date().toISOString();
+	let recency = $derived(takeFreshness(types?.newestAt, renderedAt));
+	let whoAnswered = $derived(types ? describeWhoAnswered(types.tally, types.untyped) : null);
 	let lockedRows = $derived(
 		(types?.recent.length ? types.recent : [null, null, null])
 			.slice(0, Math.min(LOCKED_TEXT.length, Math.max(responses, 0)))
@@ -157,7 +154,7 @@
 		if (started || !answer.trim()) return;
 		started = true;
 		if (onHomepage) trackHomePractice('started', live?.slug);
-		else onstart?.();
+		onstart?.();
 	}
 
 	function replyOptInWasDismissed(): boolean {
@@ -286,11 +283,6 @@
 		unlockedHeading?.focus({ preventScroll: true });
 		unlockedHeading?.scrollIntoView({ block: 'center', behavior: 'instant' });
 	}
-
-	function focusComposer() {
-		composer?.focus({ preventScroll: true });
-		composer?.scrollIntoView({ block: 'center', behavior: 'instant' });
-	}
 </script>
 
 {#snippet arrow()}<ArrowRight size={17} aria-hidden="true" />{/snippet}
@@ -313,7 +305,7 @@
 			<span class="pill-open">{label}</span>
 			{#if responses > 0}
 				<span class="count"
-					>{plural(responses, 'take', 'takes')}{newest ? ` · newest ${newest}` : ''}</span
+					>{plural(responses, 'take', 'takes')}{recency ? ` · ${recency}` : ''}</span
 				>
 			{/if}
 		</div>
@@ -370,8 +362,9 @@
 
 			{#if responses > 0}
 				<div class="preview">
-					<p class="preview-label">
-						Each number is the type that person picked for themselves. A dash means they skipped it.
+					<p class={['preview-label', whoAnswered && 'who']}>
+						{whoAnswered ??
+							'Each number is the type that person picked for themselves. A dash means they skipped it.'}
 					</p>
 					<div class="locked" aria-hidden="true">
 						{#each lockedRows as row (row.key)}
@@ -381,14 +374,6 @@
 							</div>
 						{/each}
 					</div>
-					{#if missing.length > 0}
-						<p class="missing">
-							No {listTypes(missing)} has answered yet.
-							<button type="button" class="link-button" onclick={focusComposer}
-								>Be the first.</button
-							>
-						</p>
-					{/if}
 					<p class="lock-count">
 						<b>{plural(responses, 'take', 'takes')}</b>
 						{responses === 1 ? 'unlocks' : 'unlock'} when you post yours.
@@ -567,8 +552,7 @@
 		font-weight: 600;
 		color: var(--text);
 	}
-	a:not(.btn),
-	.link-button {
+	a:not(.btn) {
 		color: var(--highlight);
 		text-decoration: underline;
 		text-underline-offset: 3px;
@@ -622,6 +606,10 @@
 		margin-bottom: 2px;
 		font-size: var(--font-size-sm);
 		color: var(--text-muted);
+	}
+	.preview-label.who {
+		font-size: var(--font-size-base);
+		color: var(--text);
 	}
 	.take-row {
 		display: grid;
@@ -680,20 +668,6 @@
 		filter: blur(4px);
 		user-select: none;
 		color: var(--highlight);
-	}
-	.missing {
-		padding: 4px 2px 2px;
-		font-size: var(--font-size-sm);
-		color: var(--text-muted);
-	}
-	.link-button {
-		min-height: 44px;
-		padding: 0 2px;
-		border: 0;
-		background: none;
-		font: inherit;
-		font-weight: 600;
-		cursor: pointer;
 	}
 	.lock-count {
 		font-size: var(--font-size-base);

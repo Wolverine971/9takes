@@ -21,9 +21,21 @@
 	import AuthorBio from '$lib/components/blog/AuthorBio.svelte';
 	import PopCard from '$lib/components/atoms/PopCard.svelte';
 	import { getAuthShell } from '$lib/authShell.svelte';
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { blogQuestionCandidates } from '$lib/data/blogQuestions';
 
 	let { data }: { data: PageData } = $props();
 	const authShell = getAuthShell();
+
+	// The end-of-article question (BlogAnswerCard): the post's own `answer_question`
+	// first, then its topic's questions, then the site-wide fallbacks.
+	const answerCandidates = $derived(
+		blogQuestionCandidates({
+			slug: data.slug,
+			title: data.frontmatter?.title,
+			own: (data.frontmatter as { answer_question?: unknown } | undefined)?.answer_question
+		})
+	);
 	type C = Component;
 	let Article = $derived(data.component as unknown as C);
 
@@ -59,6 +71,8 @@
 
 	<Article />
 
+	<BlogAnswerCard candidates={answerCandidates} sourcePath={`/community/${data.slug}`} />
+
 	<AuthorBio author={data.frontmatter.author} />
 </article>
 
@@ -86,7 +100,7 @@
 <style lang="scss">
 	.section-divider {
 		max-width: var(--prose-measure);
-		margin: 3rem auto;
+		margin: 2rem auto;
 		border: none;
 		border-top: 1px solid var(--rule);
 	}

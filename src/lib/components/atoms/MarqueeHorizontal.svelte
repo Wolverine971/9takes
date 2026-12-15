@@ -1,6 +1,5 @@
 <!-- src/lib/components/atoms/MarqueeHorizontal.svelte -->
 <script lang="ts">
-	import { onMount } from 'svelte';
 	import { serializeJsonLd } from '$lib/utils/jsonLd';
 
 	type DisplayItem = {
@@ -17,9 +16,9 @@
 		theme?: Theme;
 	}
 
-	let { displayList = [], noMove = false, speed = 30, theme = 'custom' }: Props = $props();
-
-	let marqueeWidth = $state<number>();
+	// `noMove` and `speed` stay in Props so older posts that pass them still compile;
+	// the row no longer scrolls, so neither does anything.
+	let { displayList = [], theme = 'custom' }: Props = $props();
 
 	// Predefined theme lists for smart cross-linking
 	const themeDisplayLists: Record<Exclude<Theme, 'custom'>, DisplayItem[]> = {
@@ -81,10 +80,6 @@
 		displayList.length > 0 ? displayList : theme === 'custom' ? [] : themeDisplayLists[theme]
 	);
 
-	onMount(() => {
-		marqueeWidth = finalDisplayList.length * 250; // Adjust based on your content
-	});
-
 	let jsonLd = $derived({
 		'@context': 'https://schema.org',
 		'@type': 'WebPageElement',
@@ -92,9 +87,9 @@
 			'@type': 'WebPage',
 			'@id': 'https://9takes.com'
 		},
-		name: '9takes Enneagram Types Marquee',
-		description: 'A scrolling marquee displaying Enneagram personality types and related content',
-		cssSelector: '.marquee-container',
+		name: '9takes related reading',
+		description: 'Links to related Enneagram articles on 9takes',
+		cssSelector: '.related-links',
 		hasPart: finalDisplayList.map((item: DisplayItem) => {
 			return {
 				'@type': 'WebPageElement',
@@ -110,127 +105,71 @@
 	{@html `<script type="application/ld+json">${serializeJsonLd(jsonLd)}</script>`}
 </svelte:head>
 
-<div
-	class="marquee-container"
-	style="--marquee-width: {marqueeWidth}px; --marquee-speed: {speed}s;"
->
-	<div class="marquee" class:paused={noMove} role="marquee">
-		<div class="marquee-content">
+<!-- Plain related-reading links. This used to be a scrolling ticker, which read
+     like an ad strip; a still, wrapping row reads as part of the article. -->
+{#if finalDisplayList.length > 0}
+	<nav class="related-links" aria-label="Related reading">
+		<span class="related-links__label">Related</span>
+		<ul class="related-links__list">
 			{#each finalDisplayList as item (`${item.name}|${item.link}`)}
-				<a href={item.link} class="marquee-item">{item.name}</a>
+				<li><a href={item.link}>{item.name}</a></li>
 			{/each}
-		</div>
-		<!-- Visual duplicate for the seamless loop: inert keeps its links out of the tab order -->
-		<div class="marquee-content" aria-hidden="true" inert>
-			{#each finalDisplayList as item (`${item.name}|${item.link}`)}
-				<a href={item.link} class="marquee-item">{item.name}</a>
-			{/each}
-		</div>
-	</div>
-</div>
+		</ul>
+	</nav>
+{/if}
 
 <style lang="scss">
-	/* Cold Light: a quiet --surface band; the items are links, so they read
-	   lavender and underlined (the same in and out of a post body). */
-	.marquee-container {
-		width: 100%;
-		overflow: hidden;
-		background: var(--surface);
+	/* Cold Light: a quiet row between two rules. Links are lavender and
+	   underlined like every other link in a post body. */
+	.related-links {
+		display: flex;
+		flex-direction: column;
+		gap: 0.25rem;
+		margin: 1.5rem 0;
+		padding: 0.75rem 0;
 		border-top: 1px solid var(--rule);
 		border-bottom: 1px solid var(--rule);
-		position: relative;
 	}
 
-	.marquee-container::before,
-	.marquee-container::after {
-		content: '';
-		position: absolute;
-		top: 0;
-		width: 10rem;
-		height: 100%;
-		z-index: 1;
-		pointer-events: none;
-	}
-
-	.marquee-container::before {
-		left: 0;
-		background: linear-gradient(to right, var(--surface), transparent);
-	}
-
-	.marquee-container::after {
-		right: 0;
-		background: linear-gradient(to left, var(--surface), transparent);
-	}
-
-	.marquee {
-		display: flex;
-		width: calc(var(--marquee-width) * 2);
-		animation: scroll var(--marquee-speed) linear infinite;
-
-		&.paused,
-		&:hover,
-		&:focus-within {
-			animation-play-state: paused;
-		}
-	}
-
-	@keyframes scroll {
-		0% {
-			transform: translateX(0);
-		}
-		100% {
-			transform: translateX(calc(-1 * var(--marquee-width)));
-		}
-	}
-
-	.marquee-content {
-		display: flex;
-		align-items: center;
-		flex: 0 0 var(--marquee-width);
-		white-space: nowrap;
-	}
-
-	.marquee-item {
-		display: inline-flex;
-		align-items: center;
-		min-height: 44px;
-		padding: 1rem 2rem;
+	.related-links__label {
 		font-family: var(--font-talk);
-		color: var(--highlight);
-		text-transform: uppercase;
-		font-size: var(--font-size-lg);
+		font-size: var(--font-size-xs);
 		font-weight: 600;
+		text-transform: uppercase;
 		letter-spacing: 0.08em;
-		text-decoration: underline;
-		text-decoration-thickness: 1px;
-		text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
-		text-underline-offset: 4px;
-		transition:
-			color 0.3s ease,
-			transform 0.3s ease;
-		position: relative;
-
-		&:hover {
-			color: var(--text);
-			transform: scale(1.05);
-		}
-
-		/* Separator between items. inline-block keeps the link underline off it. */
-		&::after {
-			content: '•';
-			display: inline-block;
-			margin-left: 2rem;
-			color: var(--text-faint);
-			font-size: var(--font-size-xs);
-		}
+		color: var(--text-faint);
 	}
 
-	@media (prefers-reduced-motion: reduce) {
-		.marquee {
-			animation: none;
+	/* Anchored to .related-links so the article's own list rules (indent, item
+	   spacing) can't reach in. */
+	.related-links .related-links__list {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0 1.25rem;
+		margin: 0;
+		padding: 0;
+		list-style: none;
+
+		li {
+			margin: 0;
+			line-height: 1.4;
 		}
-		.marquee-item {
-			transition: none;
+
+		a {
+			display: inline-block;
+			padding-block: 0.5rem;
+			font-family: var(--font-talk);
+			font-size: var(--font-size-base);
+			color: var(--highlight);
+			text-decoration: underline;
+			text-decoration-thickness: 1px;
+			text-decoration-color: color-mix(in srgb, currentColor 55%, transparent);
+			text-underline-offset: 3px;
+
+			&:hover {
+				color: var(--text);
+				text-decoration-color: currentColor;
+			}
 		}
 	}
 </style>

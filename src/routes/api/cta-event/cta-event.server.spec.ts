@@ -17,6 +17,7 @@ import { POST } from './+server';
 import { BETA_CARD_EXPERIMENT, BETA_CARD_VARIANTS } from '$lib/utils/betaCardCopy';
 import { NAV_OFFER, NAV_OFFER_EXPERIMENT } from '$lib/utils/navOffer';
 import { TALK_SITUATIONS_EXPERIMENT } from '$lib/utils/talkSituations';
+import { HOME_EXPERIMENT } from '$lib/data/homeExperiment';
 
 const BROWSER_UA =
 	'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148';
@@ -112,5 +113,84 @@ describe('POST /api/cta-event', () => {
 
 		expect(response.status).toBe(204);
 		expect(recordCtaExperimentEventMock).not.toHaveBeenCalled();
+	});
+
+	describe('homepage test', () => {
+		const seen = {
+			experiment: HOME_EXPERIMENT,
+			event: 'viewed',
+			surface: 'homepage',
+			placement: 'first_screen',
+			sourcePath: '/'
+		};
+
+		function callHome(body: unknown, options: { homeCookie?: string; admin?: boolean } = {}) {
+			const cookies: Record<string, string | undefined> = {
+				'9tfingerprint': 'fp-9',
+				'9t_home': options.homeCookie
+			};
+			const profile = {
+				select: () => profile,
+				eq: () => profile,
+				maybeSingle: async () => ({ data: { admin: Boolean(options.admin) } })
+			};
+			return POST({
+				request: new Request('http://localhost/api/cta-event', {
+					method: 'POST',
+					headers: { 'content-type': 'application/json', 'user-agent': BROWSER_UA },
+					body: JSON.stringify(body)
+				}),
+				cookies: { get: (name: string) => cookies[name] },
+				locals: {
+					session: options.admin === undefined ? null : { user: { id: 'u1' } },
+					supabase: { from: () => profile }
+				}
+			} as unknown as Parameters<typeof POST>[0]);
+		}
+
+		it('takes the version from the visitor cookie, not the request', async () => {
+			const response = await callHome(
+				{ ...seen, variant: 'e' },
+				{ homeCookie: `${HOME_EXPERIMENT}:c` }
+			);
+			expect(response.status).toBe(204);
+			expect(recordCtaExperimentEventMock).toHaveBeenCalledWith(
+				expect.objectContaining({
+					experiment: HOME_EXPERIMENT,
+					variant: 'c',
+					event: 'viewed',
+					placement: 'first_screen',
+					fingerprint: 'fp-9'
+				})
+			);
+		});
+
+		it('records typing, and skips visitors with no dealt version and admins', async () => {
+			await callHome(
+				{ ...seen, event: 'opened', placement: 'typing' },
+				{ homeCookie: `${HOME_EXPERIMENT}:b` }
+			);
+			expect(recordCtaExperimentEventMock).toHaveBeenCalledWith(
+				expect.objectContaining({ variant: 'b', event: 'opened', placement: 'typing' })
+			);
+			vi.clearAllMocks();
+
+			expect((await callHome(seen)).status).toBe(204);
+			expect((await callHome(seen, { homeCookie: 'old_test:b' })).status).toBe(204);
+			expect(
+				(await callHome(seen, { homeCookie: `${HOME_EXPERIMENT}:b`, admin: true })).status
+			).toBe(204);
+			expect(recordCtaExperimentEventMock).not.toHaveBeenCalled();
+
+			await callHome(seen, { homeCookie: `${HOME_EXPERIMENT}:b`, admin: false });
+			expect(recordCtaExperimentEventMock).toHaveBeenCalledTimes(1);
+		});
+
+		it('rejects other placements', async () => {
+			expect(
+				(await callHome({ ...seen, placement: 'menu' }, { homeCookie: `${HOME_EXPERIMENT}:b` }))
+					.status
+			).toBe(400);
+		});
 	});
 });

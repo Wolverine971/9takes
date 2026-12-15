@@ -585,3 +585,29 @@ DJ approved linking people pages to each other ("link the pages that need links 
   - Ninth week: `enneagram-leadership` types Jobs as 4 (page: 1), Bezos as 3 (page: 8), Nadella as 9 (page: 5), in both the "Reality Check" lines and the examples list. It blocks three people links. `tech-titans-leadership-styles` already uses the page types.
   - Still stale: `artificial-movie-real-people` L121 cast table says Hinton is "Not yet typed" (page: Type 1); the L82 FAQ likewise.
   - Four people drafts drifted on protected fields (above). A sync never writes those, but they block link edits until DJ reconciles them.
+
+### 2026-12-10 (12 links added, gate debt 0 → 0)
+
+- Added: `enneagram/enneagram-dating-guide-for-women` → `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` ("planning the next thing", L440, Type 7 first-date strategy; flagged in the 11-26 notes)
+- Added: `enneagram/how-each-enneagram-flexes` → `/enneagram-corner/enneagram-instinctual-subtypes` ("instinctual subtype", L40 disclaimer blockquote, plain markdown, not a callout component)
+- Added: `enneagram/enneagram-concepts` → `/community/fear-triad-intellectual-fortress-or-prison` ("Head Center", L88 three-centers list)
+- Added: `enneagram/enneagram-self-development` → `/how-to-guides/definitive-guide-to-relationship-conflict-part-1` ("relationship conflict", L257 bold lead-in; part 2 is linked from L254)
+- Added: `pop-culture/podcaster-personality-map` → `/personality-analysis/joe-rogan` ("Joe Rogan", L80 Type 8 roster line; the L60 mention is inside a Spotify link). Roster lines already link every other profiled host, so this matches the format; it breaks the 2-link-paragraph rule on purpose. Page says 8, post says 8.
+- Added: `pop-culture/podcaster-personality-map` → `/personality-analysis/dax-shepard` ("Dax Shepard", L128 Type 7 roster line, first mention). Same roster exception. Page says 7, post says 7.
+- Added: `pop-culture/tech-titans-ai-wars` → `/pop-culture/artificial-movie-real-people` ("The Board That Fired Altman", L316 Rabbit Holes item asking what types sat on OpenAI's board; the target types Sutskever, Murati and the rest)
+- Added: `enneagram/90-day-personality-maxing-blueprint` → `/personality-analysis/andrew-huberman` ("Andrew Huberman", L597, first prose mention; L595 is a heading)
+- Added: `guides/definitive-guide-to-relationship-conflict-part-1` → `/personality-analysis/tony-robbins` ("Tony Robbins", L283, `<a href>` to match the paragraph)
+- Added: `enneagram/enneagram-personal-growth` → `/enneagram-corner/biggest-compliments-to-give-each-enneagram-type` ("any compliment on their work", L126 "If you love a 3"; the target's Type 3 section says the same thing: praise character, not output). Target: 4 links in, position 7.0.
+- Added: `enneagram/enneagram-compatibility-matrix` → `/enneagram-corner/toxic-traits-relationships-warning-signs` ("Type-Specific Red Flags", L238 bold lead-in). Target: 4 links in, position 8.5, 2,507 impressions.
+- Added (people, synced): `/personality-analysis/callum-turner` → `/personality-analysis/austin-butler` ("Austin Butler", L231, first plain-prose mention; earlier mentions are the testimony-ledger HTML comment and the TL;DR accordion). `Verified update: callum-turner; lastmod=2026-05-23`; live href confirmed on the second fetch.
+- Bridging sentences: none.
+- Rejected: 4 into `skipped.json`: tech-titans-enneagram-analysis → _Artificial_ (Altman only in series cast lines), twitter-x → Elon Musk (only prose mention already links platform-emperors), TBPN → Scott Galloway (first mention inside the Prof G link), `robert-greene` → Rick Rubin (first mention inside a transcript link).
+- Held, not skipped: the standing word-match holds ("percentage points" ×3 → how-common, "disorder", "careers", "Hook" ×3 → science post, "human nature" ×2, "answer first"/"Compare perspectives" → introducing-9takes, "apps", Zuckerberg/Altman names → platform-emperors), 2-link paragraphs (societal → ADHD/Greta/Parr/Puri, astrology → next-thing, breaking-points → matrix, software-and-hardware → frameworks, Garfield callout, podcaster L62 → Alex Cooper), type-2 MarqueeHorizontal prop. Skipped this run because DJ or another agent has them open: `enneagram-leadership`, `enneagram-tldr`, `enneagram-wings-complete-guide`, `enneagram-workplace-team-building`, `how-to-psychoanalyze-people`.
+- People-draft drift, unchanged since 12-03 (skipped, not fixed): `steve-jobs` (`type`), `meghan-markle` (`lastmod`), `sombr` (`type`), `dhar-mann` (`type`). `andrew-callaghan` → Hunter Biden still held (legal-claim paragraph).
+- Phrases: no changes.
+- Gate: below-bar posts 0 → 0, grandfathered 0 → 0, broken links 0. Queue 184 → 174 opportunities; people bridge 13 → 11; people → people 7 → 5; people pages needing links 214 → 213.
+- Noticed:
+  - Next run, checked today: `podcaster-personality-map` L96 roster / L114 → Andrew Huberman (unlinked; 2-per-file cap hit). `societal-ticking-time-bombs`, `comedy-kings`, `kardashian-family` people mentions are all relationship or "spiral" lists, not about the person; leave them.
+  - Seventh week: `toxic-traits-of-each-enneagram-type` L71 says "no peer-reviewed study linking any type to Dark Triad traits like narcissism"; the narcissist post cites two small studies where Types 3 and 8 stood out. "No large or replicated study" would reconcile them and unblock the queue's top link (2,675 impressions).
+  - Tenth week: `enneagram-leadership` types Jobs as 4 (page: 1), Bezos as 3 (page: 8), Nadella as 9 (page: 5). The file has 54 uncommitted line changes from someone else right now, so this run did not touch it; check whether that edit fixes the types.
+  - Still stale: `artificial-movie-real-people` L121 cast table says Hinton is "Not yet typed" (page: Type 1); L119 Brockman likewise if a page has since shipped.

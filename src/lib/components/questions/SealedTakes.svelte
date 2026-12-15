@@ -1,11 +1,11 @@
 <!-- src/lib/components/questions/SealedTakes.svelte -->
 <!--
-  The takes a visitor can't read yet. Give-first: it shows that takes exist, which types
-  wrote them and when, never what they say. The bars are placeholders, not blurred text.
+  The takes a visitor can't read yet. Give-first: it shows that takes exist and which types
+  wrote them, never what they say. The bars are placeholders, not blurred text. It says who
+  is here ("A Type 8 and one person who skipped the type answered"), never who isn't.
 -->
 <script lang="ts">
-	import AnsweredTypes from './AnsweredTypes.svelte';
-	import { listTypes, missingTypes } from '$lib/data/homepageLiveTypes';
+	import { describeWhoAnswered } from '$lib/data/homepageLiveTypes';
 	import { SEALED_ROWS, type SealedTakes } from './sealedTakes';
 
 	let {
@@ -32,8 +32,7 @@
 			bars: BAR_WIDTHS[index % BAR_WIDTHS.length]
 		}));
 	});
-	let answered = $derived(sealed?.answered ?? []);
-	let missing = $derived(answered.length > 0 ? missingTypes(answered) : []);
+	let whoAnswered = $derived(sealed ? describeWhoAnswered(sealed.tally, sealed.untyped) : null);
 
 	function plural(value: number, one: string, many: string) {
 		return `${value.toLocaleString('en-US')} ${value === 1 ? one : many}`;
@@ -47,14 +46,8 @@
 			<h2 id="sealed-heading">What did everyone else say?</h2>
 		</header>
 
-		{#if sealed}
-			<div class="sealed__types">
-				<AnsweredTypes {answered} />
-				<p class="sealed__hint">
-					Lit numbers are the types who've answered, each picked by the person. A dash means they
-					skipped it.
-				</p>
-			</div>
+		{#if whoAnswered}
+			<p class="sealed__who">{whoAnswered}</p>
 		{/if}
 
 		<ol class="sealed__rows" aria-hidden="true">
@@ -74,22 +67,16 @@
 			<b>{plural(count, 'take', 'takes')}</b>
 			{count === 1 ? 'unlocks' : 'unlock'} when you post yours.
 		</p>
-
-		{#if missing.length > 0}
-			<p class="sealed__missing">
-				No {listTypes(missing)} has answered yet.
-				{#if oncompose}
-					<button type="button" class="sealed__link" onclick={oncompose}>Be the first.</button>
-				{/if}
-			</p>
-		{/if}
 	{:else}
 		<header class="sealed__head">
-			<p class="sealed__kicker">Nobody yet</p>
+			<p class="sealed__kicker">Be the first</p>
 			<h2 id="sealed-heading">Yours will be the first take here.</h2>
 		</header>
 		<p class="sealed__hint">
 			Whoever answers next reads yours only after they've written their own.
+			{#if oncompose}
+				<button type="button" class="sealed__link" onclick={oncompose}>Start writing</button>
+			{/if}
 		</p>
 	{/if}
 </section>
@@ -125,13 +112,13 @@
 		color: var(--text);
 		text-wrap: balance;
 	}
-	.sealed__types {
-		display: flex;
-		flex-direction: column;
-		gap: 8px;
+	.sealed__who {
+		margin: 0;
+		font-size: var(--font-size-base);
+		line-height: 1.5;
+		color: var(--text);
 	}
-	.sealed__hint,
-	.sealed__missing {
+	.sealed__hint {
 		margin: 0;
 		font-size: var(--font-size-sm);
 		line-height: 1.5;

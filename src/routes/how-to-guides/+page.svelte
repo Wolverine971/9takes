@@ -14,6 +14,8 @@
   for this index and present a single "All Guides" sub-section under §04.
 -->
 <script lang="ts">
+	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
+	import { hubQuestionCandidates } from '$lib/data/blogQuestions';
 	import type { PageData } from './$types';
 	import type { FAQItem } from '$lib/types/faq';
 	import SEOHead from '$lib/components/SEOHead.svelte';
@@ -161,6 +163,13 @@
 			<Button size="lg" variant="secondary" href="/enneagram-corner">Learn the Enneagram</Button>
 		{/snippet}
 	</IndexHero>
+
+	<!-- The hub's question (BlogAnswerCard): answer it here, then the real takes unlock. -->
+	<BlogAnswerCard
+		hub
+		candidates={hubQuestionCandidates('/how-to-guides')}
+		sourcePath="/how-to-guides"
+	/>
 
 	<!-- =====================================================================
 	  §02 FEATURED — large case-file card (server provides 1)

@@ -141,11 +141,14 @@ type HomepagePracticeInput = SharedMarketingContext & {
 	practiceId: string;
 	liveSlug?: string | null;
 	placement?: string;
+	/** Homepage test version the visitor saw ($lib/data/homeExperiment.ts). */
+	homeVariant?: string | null;
 };
 
 type HomepageLinkClickedInput = SharedMarketingContext & {
 	placement: string;
 	destination: string;
+	homeVariant?: string | null;
 };
 
 // Homepage practice funnel. Never send the visitor's answer text.
@@ -158,6 +161,7 @@ export function captureHomepagePractice(input: HomepagePracticeInput): Promise<v
 	};
 	if (input.liveSlug?.trim()) properties.live_slug = input.liveSlug.trim();
 	if (input.placement?.trim()) properties.placement = input.placement.trim();
+	if (input.homeVariant) properties.home_variant = input.homeVariant;
 
 	return capture(`homepage_practice_${input.step}`, properties);
 }
@@ -168,7 +172,8 @@ export function captureHomepageLinkClicked(input: HomepageLinkClickedInput): Pro
 	return capture('homepage_link_clicked', {
 		...sharedProperties(input),
 		placement: input.placement,
-		destination: input.destination
+		destination: input.destination,
+		...(input.homeVariant ? { home_variant: input.homeVariant } : {})
 	});
 }
 

@@ -194,4 +194,22 @@ Deep dive.
 		expect(result.content).toMatch(/<code>(?:"|&quot;)code(?:"|&quot;)<\/code>/);
 		expect(result.content).toContain('<p>“I could have done it, Father.”</p>');
 	});
+
+	it('labels table cells for the phone card layout and boxes wide grids', async () => {
+		const result = await processBlogContent(`| Date | What he said |
+| --- | --- |
+| Oct 2025 | He did not care what **critics** said about the Riyadh show |
+
+| Test | Cost | Time | Questions | Accuracy |
+| --- | --- | --- | --- | --- |
+| RHETI | $12 | 40 min | 144 | High |
+| Truity | Free | 10 min | 105 | Medium |`);
+
+		expect(result.content).toContain('<table class="rt rt--stack">');
+		expect(result.content).toContain('<td data-label="What he said">');
+		expect(result.content).toContain(
+			'<div class="table-scroll table-scroll--wide"><div class="table-scroll__inner"><table class="rt rt--grid">'
+		);
+		expect(result.content).toContain('<td data-label="Accuracy">High</td>');
+	});
 });
