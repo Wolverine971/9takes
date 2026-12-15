@@ -700,11 +700,11 @@
     {
       "person": "brittany-snow",
       "name": "Brittany Snow",
-      "author": "The Heart Truth",
-      "source": "https://commons.wikimedia.org/wiki/File:Brittany_Snow_in_2009.jpg",
+      "author": "Greg2600",
+      "source": "https://commons.wikimedia.org/wiki/File:Brittany_Snow_in_2018_(26429768627).jpg",
       "license": "CC BY-SA 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
-      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "modifications": "We isolated Brittany Snow from the original 2018 photograph and manually refined the jacket edge. We removed the background with Apple Vision, leveled the eyes, converted the photo to grayscale, adjusted contrast and applied the 9takes violet eye mark. The photographed face is unchanged.",
       "adaptationLicense": "CC BY-SA 2.0",
       "images": [
         "/types/3s/brittany-snow.webp",
@@ -731,10 +731,10 @@
       "person": "slayyyter",
       "name": "Slayyyter",
       "author": "Justin Higuchi",
-      "source": "https://commons.wikimedia.org/wiki/File:Slayyyter_@_Greek_Theatre_10_09_2024_(54229625185)_(headshot).jpg",
+      "source": "https://commons.wikimedia.org/wiki/File:Slayyyter_@_Greek_Theatre_10_09_2024_(54229625185).jpg",
       "license": "CC BY 2.0",
       "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
-      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "modifications": "We used a wider crop of the original concert photo to show more of her hair and shoulders. We removed the background with Apple Vision, leveled the eyes, converted the photo to grayscale, adjusted contrast and applied the 9takes violet eye mark. The photographed face is unchanged.",
       "adaptationLicense": "CC BY 2.0",
       "images": [
         "/types/4s/slayyyter.webp",

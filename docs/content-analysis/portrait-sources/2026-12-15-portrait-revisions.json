@@ -1,0 +1,136 @@
+{
+  "date": "2026-12-15",
+  "template": "scripts/assets/face-line-template.png",
+  "templateSha256": "74b6538bbdbf61cb61ce29a7c8e7a97041108f7fdc20851291c1cd388da09344",
+  "eyeLineY": 490,
+  "portraits": [
+    {
+      "slug": "slayyyter",
+      "name": "Slayyyter",
+      "type": 4,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Slayyyter_@_Greek_Theatre_10_09_2024_(54229625185).jpg",
+        "author": "Justin Higuchi",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/a/a6/Slayyyter_%40_Greek_Theatre_10_09_2024_%2854229625185%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "publicationRightsPending": false,
+        "localOriginal": "output/portrait-sources/2026-12-15/slayyyter.src",
+        "sha256": "ba0b6809e918e4b10662ced995413db7d883ef3e8d4d1875cceb8c29bcd44e0b"
+      },
+      "modifications": "We used a wider crop of the original concert photo to show more of her hair and shoulders. We removed the background with Apple Vision, leveled the eyes, converted the photo to grayscale, adjusted contrast and applied the 9takes violet eye mark. The photographed face is unchanged.",
+      "sourceCrop": [
+        620,
+        250,
+        1480,
+        1670
+      ],
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 13.047420349361833,
+        "options": {
+          "height": 1048,
+          "anchor-x": 701.2264193080487,
+          "anchor-y": 618.3598450911462,
+          "offset-x": -5,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 540.1253754934739,
+        "span": 162.10460951056874
+      },
+      "master": "output/portrait-processed/2026-12-15/slayyyter-master.png",
+      "masterSha256": "585b872de6dee693f66d427d1608a29444e1072ddad453d73bb09a47abe85191",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/4s/slayyyter.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "2f339c2f6feda3e185b80cb68ec96de39ff2b3ae225c32f79723a2861c0ad9a0"
+        },
+        {
+          "file": "static/types/4s/s-slayyyter.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "beefd663234b25c1c1592b8ebd554800e5887f6dd88fd870d06821eb5d7309e5"
+        },
+        {
+          "file": "static/variants/types/640/4s/slayyyter.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "c768f50f4022f34398fc5737a8573d4da7e89c19b7d291193fbd71e1bad1081f"
+        }
+      ]
+    },
+    {
+      "slug": "brittany-snow",
+      "name": "Brittany Snow",
+      "type": 3,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Brittany_Snow_in_2018_(26429768627).jpg",
+        "author": "Greg2600",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/67/Brittany_Snow_in_2018_%2826429768627%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "publicationRightsPending": false,
+        "localOriginal": "output/portrait-sources/2026-12-15/fullBsrc.htm",
+        "sha256": "5cf5af7159beec958a0aa59245d25c83a356c2a984266f3c8caf504f255748c3"
+      },
+      "modifications": "We isolated Brittany Snow from the original 2018 photograph and manually refined the jacket edge. We removed the background with Apple Vision, leveled the eyes, converted the photo to grayscale, adjusted contrast and applied the 9takes violet eye mark. The photographed face is unchanged.",
+      "sourceCrop": [
+        950,
+        790,
+        1326,
+        1760
+      ],
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": -2.36466019352266,
+        "options": {
+          "height": 1132,
+          "anchor-x": 728.8373515568953,
+          "anchor-y": 642.8565845252072,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.06,
+          "brightness": 1.01
+        },
+        "eyeY": 490,
+        "eyeX": 543.1788681370201,
+        "span": 177.65262498369384
+      },
+      "master": "output/portrait-processed/2026-12-15/brittany-snow-master.png",
+      "masterSha256": "bcef95f0c4020e2d2a29e132ed74e85a4b928fe271f34ae910fe6266f4ea52a4",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/3s/brittany-snow.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "5048d5ae2d9a8d1d86b17a6458be8c365fa79a341d5b633a2ac8a177fc2cf0ad"
+        },
+        {
+          "file": "static/types/3s/s-brittany-snow.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "afbd8cd48eb91257119528eb0b96e9cf8e325ad0583923d38332582d08927105"
+        },
+        {
+          "file": "static/variants/types/640/3s/brittany-snow.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "ffc53b60f8aa742b9aca6e3102c9b2b8b87d09985e8f331b23e3699fe3e8ba14"
+        }
+      ]
+    }
+  ]
+}
