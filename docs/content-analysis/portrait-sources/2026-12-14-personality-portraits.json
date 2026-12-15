@@ -1,0 +1,826 @@
+{
+  "date": "2026-12-14",
+  "template": "scripts/assets/face-line-template.png",
+  "templateSha256": "74b6538bbdbf61cb61ce29a7c8e7a97041108f7fdc20851291c1cd388da09344",
+  "eyeLineY": 490,
+  "portraits": [
+    {
+      "person": "ben-meer",
+      "name": "Ben Meer",
+      "type": 3,
+      "source": {
+        "page": "https://benmeer.com/",
+        "imageUrl": "https://benmeer.com/wp-content/uploads/2026/06/img-ben-meer@2x.jpg",
+        "creditPage": "https://www.penguinrandomhouse.com/authors/2319127/ben-meer/",
+        "author": "Andrew Wakefield, via Ben Meer",
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "localOriginal": "output/portrait-sources/2026-12-14/mee2.jpg",
+        "sha256": "247b8d3f79a5656204031c5097c918e7be0b50aa1ef254400c05db6204f07b91"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": -1.4490917413043574,
+        "options": {
+          "height": 1133,
+          "anchor-x": 431.35758333470653,
+          "anchor-y": 318.89186710843995,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 542.9626558437702,
+        "span": 171.9254915535958
+      },
+      "master": "output/portrait-processed/2026-12-14/ben-meer-master.png",
+      "masterSha256": "e29483930b64dfec1180ae7170367f0cc7ac065d61d06202244aad01d374d464",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/3s/ben-meer.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "8b7121ea7f260abad55065cd68493e7008c29d85bc25ed7df7208356ad01bf54"
+        },
+        {
+          "file": "static/types/3s/s-ben-meer.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "5267dd9b36832db9aa097ce262be6b777d208357b493a8142703f1d2c2237786"
+        },
+        {
+          "file": "static/variants/types/640/3s/ben-meer.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "47674a7619ce1a768a15b16bcde8c66a58c844c2049c28da2646b178c216bd56"
+        }
+      ]
+    },
+    {
+      "person": "ben-wang",
+      "name": "Ben Wang",
+      "type": 9,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Ben_Wang_(54460589837).jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/3/3b/Ben_Wang_%2854460589837%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "Gage Skidmore",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "localOriginal": "output/portrait-sources/2026-12-14/wang_6.src",
+        "sha256": "7bf301551de3d53346c9336d40ac758d5dfd03c88ebd4a4ef76710b83be97c3e"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 10.475931554899198,
+        "options": {
+          "height": 1104,
+          "anchor-x": 563.8583674679417,
+          "anchor-y": 454.9990475396669,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 540.040007533335,
+        "span": 180.0549238746709
+      },
+      "master": "output/portrait-processed/2026-12-14/ben-wang-master.png",
+      "masterSha256": "a0c95125df97d60afcc44f101d3bb298da7f667ee054277a8d0f75c0365efdc9",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/9s/ben-wang.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "e0a91968e7427d5befda379ed64ee53438a4680c2686c8d8b68ae1b8fa5626cd"
+        },
+        {
+          "file": "static/types/9s/s-ben-wang.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "4f59efc59d3e3a0200f509e842f7184d81f675943754e7581ce5b89e335464e4"
+        },
+        {
+          "file": "static/variants/types/640/9s/ben-wang.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "4740cdd703a463d7af2700b59cb0861dcceaf3da04dcb42a774493428b4d88c4"
+        }
+      ]
+    },
+    {
+      "person": "cat-wu",
+      "name": "Cat Wu",
+      "type": 1,
+      "source": {
+        "page": "https://www.vcsheet.com/who/cat-wu",
+        "imageUrl": "https://cdn.prod.website-files.com/62f543f81cd426262b783c80/64027aa1612fb544d64e5977_1637131584397.jpeg",
+        "author": "Professional headshot via VC Sheet, photographer unlisted",
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "localOriginal": "output/portrait-sources/2026-12-14/ref0-3.jpg",
+        "sha256": "f4e356eed6a9c0a13327fca661ded3ad24dff8287a5b6b518855287caba60140"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 0.46957118255951985,
+        "options": {
+          "height": 1092,
+          "anchor-x": 192.6504329778286,
+          "anchor-y": 124.6600694666311,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1.03
+        },
+        "eyeY": 490,
+        "eyeX": 543.0153408267622,
+        "span": 167.60086153733187
+      },
+      "master": "output/portrait-processed/2026-12-14/cat-wu-master.png",
+      "masterSha256": "690c796c48ab62125207c8717ea866b4e7824229f236694000d431b4fea3949a",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/1s/cat-wu.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "153eff324b6f5a92e8cd646e9d0ae73dca9d765dbc02ce234b0f5f57713a9439"
+        },
+        {
+          "file": "static/types/1s/s-cat-wu.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "6e817b8ae9bf16630ee3c5a5b8ff27f96015ef7a11d3a39391e4fdd8aeae063b"
+        },
+        {
+          "file": "static/variants/types/640/1s/cat-wu.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "beb3be854a3145e0f84c19838270471f4a59f53f8cb16ce7fe404aa5f960a06f"
+        }
+      ]
+    },
+    {
+      "person": "dan-houser",
+      "name": "Dan Houser",
+      "type": 4,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Sam_Houser_and_Dan_Houser.png",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Sam_Houser_and_Dan_Houser.png?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "Anthony Parello",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "localOriginal": "output/portrait-sources/2026-12-14/dan-houser_2.src",
+        "sha256": "1703e7060293b239c5db78445185db81dda3a1481079e86846d5e25a75c2ed5c"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "sourceCrop": [
+        420,
+        158,
+        554,
+        565
+      ],
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": -5.906001896805695,
+        "options": {
+          "height": 1126,
+          "anchor-x": 257.9587677491853,
+          "anchor-y": 228.46606917508342,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.02,
+          "brightness": 1.26
+        },
+        "eyeY": 490,
+        "eyeX": 540.4568935701593,
+        "span": 198.10447512382493
+      },
+      "master": "output/portrait-processed/2026-12-14/dan-houser-master.png",
+      "masterSha256": "53c11088553c72d31d96e0ecf9faa980dc3bf285c076dd128b5abaa85b768afd",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/4s/dan-houser.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "6a146e35298e0faf43faf3516005464a3d2824fe2ff26a4d7acbf62b9b0ed466"
+        },
+        {
+          "file": "static/types/4s/s-dan-houser.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "aeeea9bfaeb0cf692846d271022e18082ffd5e8331417f7edb4676ca24232a16"
+        },
+        {
+          "file": "static/variants/types/640/4s/dan-houser.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "8f609c99c9baad0855877bedaf4376a1e03cafcf83421d6463829b9990efca39"
+        }
+      ]
+    },
+    {
+      "person": "denis-villeneuve",
+      "name": "Denis Villeneuve",
+      "type": 4,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_Cannes_2018.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/66/Denis_Villeneuve_Cannes_2018.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "Georges Biard",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "localOriginal": "output/portrait-sources/2026-12-14/denis-villeneuve_15.src",
+        "sha256": "6d0bd0a978a4c0101e1fd7b630b739f3558aaf8a06a6fc0040d20fd07cb26ff2"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 1.984413130832819,
+        "options": {
+          "height": 1109,
+          "anchor-x": 341.4394374948478,
+          "anchor-y": 258.5043882103937,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1.03
+        },
+        "eyeY": 490,
+        "eyeX": 543.1205858198261,
+        "span": 166.11192899739723
+      },
+      "master": "output/portrait-processed/2026-12-14/denis-villeneuve-master.png",
+      "masterSha256": "f85bc30f82d80f55c48a2afd8e29fb8380b3bc7237cb50a70fa7a3dc77cd34ed",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/4s/denis-villeneuve.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "68c7427965d70305e8e3cd54e6416ee22e9863f0f3716605efc96dda356b82a6"
+        },
+        {
+          "file": "static/types/4s/s-denis-villeneuve.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "f85782ce55eec59ff1f888432d36038940db2425e2523b5fe03c981aac78ddc1"
+        },
+        {
+          "file": "static/variants/types/640/4s/denis-villeneuve.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "e94d57ee53cd06354df9f66d7962a52d8abf2245ee80208e3e6bd2dc79f36bf0"
+        }
+      ]
+    },
+    {
+      "person": "jack-clark",
+      "name": "Jack Clark",
+      "type": 6,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/02/Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._%2854098999333%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "Alecsandra Dragoi / Department for Science, Innovation and Technology",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "localOriginal": "output/portrait-sources/2026-12-14/jc_2.src",
+        "sha256": "8a5541dd4d3574173336f6d655099d605f000f9ad0713f29bf88167bf3715e1a"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "sourceCrop": [
+        2420,
+        995,
+        1320,
+        1470
+      ],
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": -3.5077745941470777,
+        "options": {
+          "height": 1105,
+          "anchor-x": 554.6569934959743,
+          "anchor-y": 489.4658831678231,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.01,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 543.8986246186436,
+        "span": 172.0801173599821
+      },
+      "master": "output/portrait-processed/2026-12-14/jack-clark-master.png",
+      "masterSha256": "3822122a24ff81d5c8b2c21876fd0c538b16e9086a09feac869af21a69480385",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/6s/jack-clark.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "89967f32dac9b2cf8896ac225e6fbc3baca3fc34b46c9d9c4d10f791612a749d"
+        },
+        {
+          "file": "static/types/6s/s-jack-clark.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "edb68f67eee515e23aabaae9e17cad833d1e9cc81df5556e91a692965d4354a1"
+        },
+        {
+          "file": "static/variants/types/640/6s/jack-clark.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "a0c8d063cab495a4204404778557f2bddfc390f3d42ae6e4f08c6dd8a2523d62"
+        }
+      ]
+    },
+    {
+      "person": "kieran-culkin",
+      "name": "Kieran Culkin",
+      "type": 6,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Kieran_Culkin_at_the_2024_New_York_Film_Festival_2.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/7/77/Kieran_Culkin_at_the_2024_New_York_Film_Festival_2.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "Bryan Berlin",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "localOriginal": "output/portrait-sources/2026-12-14/kieran-culkin_81.src",
+        "sha256": "05a2e17d1c8f5263718a6af85a0c83c2afa4520598abd68852b27540ab6b2c53"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 4.267881503828946,
+        "options": {
+          "height": 1148,
+          "anchor-x": 594.232863645285,
+          "anchor-y": 461.9328808850156,
+          "offset-x": -9,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 534.3518360096526,
+        "span": 162.743928617186
+      },
+      "master": "output/portrait-processed/2026-12-14/kieran-culkin-master.png",
+      "masterSha256": "652e3a1031a61c257c59801261d204633c29e1474a5ea9a005914108e67d9f58",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/6s/kieran-culkin.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "f5c5932292f76576e097d27a6032c5a56e7560456d9b63994a030f9e2f70ff08"
+        },
+        {
+          "file": "static/types/6s/s-kieran-culkin.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "1ef2c3adc93607eab66b75de3bb971b835d79e1970c3f9af99935c29dc605100"
+        },
+        {
+          "file": "static/variants/types/640/6s/kieran-culkin.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "fcd4ed2a7d7ebaf7200f69e9c15c07177b5b3f95f14647e1db72ecdc7fb6d505"
+        }
+      ]
+    },
+    {
+      "person": "raye",
+      "name": "RAYE",
+      "type": 4,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Raye8888.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/1/12/Raye8888.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "Genesis7777777",
+        "license": "CC0",
+        "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+        "localOriginal": "output/portrait-sources/2026-12-14/ray2025_14.src",
+        "sha256": "28181606ea495fdb305b9669eb19238c15db0e4c947c9bfbb77131315939cd78"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": -1.627274730942352,
+        "options": {
+          "height": 1025,
+          "anchor-x": 485.4926068088115,
+          "anchor-y": 260.81453117287504,
+          "offset-x": 33,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 568.7270898497234,
+        "span": 146.0231285993464
+      },
+      "master": "output/portrait-processed/2026-12-14/raye-master.png",
+      "masterSha256": "ed4d6a2070db651b93a58499d00fb2f629d7bc18a4d19fedb3f72a581dca7098",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/4s/raye.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "b2a9458f0ab1596075261e8875ef32a2638f0788caa3e7d691eecf600d77c988"
+        },
+        {
+          "file": "static/types/4s/s-raye.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "c9ae63ebb684d551e19a91ad3120f3d54ffdecbde6a1a6ca17e3c5b085f7e9da"
+        },
+        {
+          "file": "static/variants/types/640/4s/raye.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "c19e9cea3c7be1e1d0f66bc5cecb4185434db940288533d1b33602b2ad4c09a0"
+        }
+      ]
+    },
+    {
+      "person": "rosalia",
+      "name": "Rosalía",
+      "type": 3,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0275_-_Rosal%C3%ADa_Vila_Tobella_(cropped_2).jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/2/25/27th_Latin_GRAMMY_Awards_-_Red_Carpet_0275_-_Rosal%C3%ADa_Vila_Tobella_%28cropped_2%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "Jorge Jaramillo | @JJxFile",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "localOriginal": "output/portrait-sources/2026-12-14/rg26_9.src",
+        "sha256": "a1e5aca69f6d2aa95f55816ec1940ebe84be92471c7d4bc01e8e79d53d8f1a1d"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 4.3821396003214526,
+        "options": {
+          "height": 1150,
+          "anchor-x": 757.6177746783977,
+          "anchor-y": 686.5788504297459,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 538.9627215834653,
+        "span": 166.03552455687137
+      },
+      "master": "output/portrait-processed/2026-12-14/rosalia-master.png",
+      "masterSha256": "e87962993c59502cb59e82d40103b2cfb6ab2fcd1f6186c2b299f2d78153ce14",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/3s/rosalia.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "23bc34bef9c8108f4ab7a29b4738b4b56e2ff0fb9749751c3b8da5bd2b7824fe"
+        },
+        {
+          "file": "static/types/3s/s-rosalia.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "fac52973af61843313290f57766b97298a0d962cdf56f49e2b843722ec8b315d"
+        },
+        {
+          "file": "static/variants/types/640/3s/rosalia.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "ea2f9ef69cdec065e5f633080d2d52cb79232ae2acf93f5d56e1dd470a6fae7e"
+        }
+      ]
+    },
+    {
+      "person": "stephen-wilson-jr",
+      "name": "Stephen Wilson Jr.",
+      "type": 9,
+      "source": {
+        "page": "https://holler.country/feature/interview/stephen-wilson-jr-the-moments-that-made-me/",
+        "imageUrl": "https://cdn.sanity.io/images/o6uq28nb/production/dd5424394fdc9b73f87f581c99c6b8c8268cb925-2000x1534.jpg",
+        "creditPage": "https://bigloud.com/stephen-wilson-jr-announces-debut-double-album-son-of-dad-out-september-15-via-big-loud-records/",
+        "author": "Tim Cofield, via Holler and Big Loud Records",
+        "license": "No open reuse license established",
+        "licenseUrl": null,
+        "localOriginal": "output/portrait-sources/2026-12-14/sw5.jpg",
+        "sha256": "a9d4ab96b9389c9999bb55063a90ae2786eb0e1873b386719a4e88e1cc9cd967"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 11.748134320373657,
+        "options": {
+          "height": 1163,
+          "anchor-x": 382.6042925091581,
+          "anchor-y": 338.3357905941254,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.06,
+          "brightness": 1.26
+        },
+        "eyeY": 490,
+        "eyeX": 532.8051735210397,
+        "span": 184.71347361520216
+      },
+      "master": "output/portrait-processed/2026-12-14/stephen-wilson-jr-master.png",
+      "masterSha256": "9580077e2a0b4eacbc157b07cbfbf556db67227c8d5852b67cf5a90269a79724",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/9s/stephen-wilson-jr.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "8e076d4fdf62ada8b47fe5c5e8ee53e26f222eecd8727407779f40a7b48e1e9f"
+        },
+        {
+          "file": "static/types/9s/s-stephen-wilson-jr.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "96ad19c1dd90ce5efe8af1f0f9aadb3f3e0c939010dc3f7464168f46e62ceaf5"
+        },
+        {
+          "file": "static/variants/types/640/9s/stephen-wilson-jr.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "c718892f349969ca1ed1d8e083f9174eb50a14a0ca197f6dfe06206f2149bd7e"
+        }
+      ]
+    },
+    {
+      "person": "whitney-peak",
+      "name": "Whitney Peak",
+      "type": 9,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:WhitneyPeak-byPhilipRomano.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/WhitneyPeak-byPhilipRomano.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "PhilipRomanoPhoto",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "localOriginal": "output/portrait-sources/2026-12-14/peak_0.src",
+        "sha256": "77bb4892c2ea63a46066aac077b61cabc1ddd0b0e3763f06104906c878b8d703"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 4.244146669029351,
+        "options": {
+          "height": 1189,
+          "anchor-x": 721.8154518894489,
+          "anchor-y": 719.593360028626,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 538.3356744995305,
+        "span": 206.46712756750196
+      },
+      "master": "output/portrait-processed/2026-12-14/whitney-peak-master.png",
+      "masterSha256": "723bda085ab540ac0f6735915018dfc3282b91e5aa27aabfbefd37201395fc5d",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/9s/whitney-peak.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "a0e139c9f6e168aedf7b10d4f7f884542440c147d5edc55a9ee6a8ba2e312fd8"
+        },
+        {
+          "file": "static/types/9s/s-whitney-peak.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "dac2feabb2acc2d0b71cd40f4e32bac38b050a81fe9e8e2a4f20e73ab1690812"
+        },
+        {
+          "file": "static/variants/types/640/9s/whitney-peak.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "4bb5d60189f07a70adff8693d7f6edd1fe8321db8bd2e56fa6f0e72518be350b"
+        }
+      ]
+    },
+    {
+      "person": "brittany-snow",
+      "name": "Brittany Snow",
+      "type": 3,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Brittany_Snow_in_2009.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/6/6b/Brittany_Snow_in_2009.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "The Heart Truth",
+        "license": "CC BY-SA 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+        "localOriginal": "output/portrait-sources/2026-12-14/brittany-snow_7.src",
+        "sha256": "211c51eda9dcd851b3bc1e810fa4add4122c22b637d28c2ce7e0732109efce12"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 5.384735796855828,
+        "options": {
+          "height": 1110,
+          "anchor-x": 464.6955409717556,
+          "anchor-y": 350.3695997032535,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 538.7206953893487,
+        "span": 169.04530451014438
+      },
+      "master": "output/portrait-processed/2026-12-14/brittany-snow-master.png",
+      "masterSha256": "a3ac97421c75d38725fd2ee9053569772b92fe4a619ff258c9b7496cfbde3fe6",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/3s/brittany-snow.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "578f85182700d54d8f6d33b81a78202d7776b995e8038f583cafe31fad2b6354"
+        },
+        {
+          "file": "static/types/3s/s-brittany-snow.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "aeed19764ce8a08a9d4d391c7690c905f1e2182c4269e2f40da12f66d0288d9e"
+        },
+        {
+          "file": "static/variants/types/640/3s/brittany-snow.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "aa9abbec450e650a9141e2a801af39e705a8a98ba397e2f3cf8f551b039da6bc"
+        }
+      ]
+    },
+    {
+      "person": "johnny-flynn",
+      "name": "Johnny Flynn",
+      "type": 9,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Johnny_Flynn_TIFF_2026.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/0/05/Johnny_Flynn_TIFF_2026.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "Marlene Landu",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+        "localOriginal": "output/portrait-sources/2026-12-14/johnny-flynn_11.src",
+        "sha256": "b1d56e8b419170cfbea5d0748e4e8ae85bf049fdb94145db43ce5263d7bb5f4b"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 3.4048789891530427,
+        "options": {
+          "height": 1111,
+          "anchor-x": 432.2245437765032,
+          "anchor-y": 380.59491209606995,
+          "offset-x": 0,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 539.0754407341598,
+        "span": 168.92448762954672
+      },
+      "master": "output/portrait-processed/2026-12-14/johnny-flynn-master.png",
+      "masterSha256": "4432e837aed2c36d45532bfbc427f38ee9cb30c08cf606a25d33d6bbdea7e27f",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/9s/johnny-flynn.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "57cbc2699890912ac541a33f307282e5355196c7cc7c1f108c40bcd4d0f76f1f"
+        },
+        {
+          "file": "static/types/9s/s-johnny-flynn.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "a6e3dc43b98bf157715ae00ac0c17cf65fe4741481ee4de82d7354ffd0d5dc23"
+        },
+        {
+          "file": "static/variants/types/640/9s/johnny-flynn.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "6d236b71a85da8d57864b91a8493b9330cd60fe4c7b1b47df3ed04ccbe746014"
+        }
+      ]
+    },
+    {
+      "person": "slayyyter",
+      "name": "Slayyyter",
+      "type": 4,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Slayyyter_@_Greek_Theatre_10_09_2024_(54229625185)_(headshot).jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e1/Slayyyter_%40_Greek_Theatre_10_09_2024_%2854229625185%29_%28headshot%29.jpg?utm_source=commons.wikimedia.org&utm_campaign=index&utm_content=original",
+        "author": "Justin Higuchi",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+        "localOriginal": "output/portrait-sources/2026-12-14/slayyyter_10.src",
+        "sha256": "7175711e941f936994869ab6b46a281ac7cc9c3dc670d12b112438e5c5a64905"
+      },
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "composition": {
+        "sourceRgbPreserved": true,
+        "rotation": 12.517927376608345,
+        "options": {
+          "height": 1128,
+          "anchor-x": 542.3048957714146,
+          "anchor-y": 428.7988097281435,
+          "offset-x": -16,
+          "erode": 2,
+          "contrast": 1.04,
+          "brightness": 1
+        },
+        "eyeY": 490,
+        "eyeX": 528.3386692359159,
+        "span": 205.7123850060449
+      },
+      "master": "output/portrait-processed/2026-12-14/slayyyter-master.png",
+      "masterSha256": "c321de4a1cdf78989f4be51b780d3a13333467117be63b35fa141203b357b8eb",
+      "opaqueTemplatePixelsVerified": 22457,
+      "assets": [
+        {
+          "file": "static/types/4s/slayyyter.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "sha256": "83ec55121bf2c537965b5410861f82296ade8b7200a731c2d7c241b5aad7851c"
+        },
+        {
+          "file": "static/types/4s/s-slayyyter.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "sha256": "93638b7aeb8f0d4231815c6d7cc3cad12e1c8b9a02635ff62802ffc3a2d77115"
+        },
+        {
+          "file": "static/variants/types/640/4s/slayyyter.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "sha256": "4f083e8df74275795f974be8178f241c798b12568842c869da08a90cb974082e"
+        }
+      ]
+    }
+  ],
+  "existingPortrait": {
+    "person": "druski",
+    "source": "static/types/3s/Druski.webp",
+    "sha256": "9917865b17b4bfe1bff5bdabcdd9a2bcf6052a8a284b806b08acd79d1937ac83",
+    "reason": "Live Type 8 URLs were missing. Kept the original full image and made a 480px thumbnail for those URLs. The article and its type are unchanged."
+  }
+}

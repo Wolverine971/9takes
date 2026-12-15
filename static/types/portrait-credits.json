@@ -561,6 +561,216 @@
         "/types/4s/Frank-Ocean.webp",
         "/types/4s/s-Frank-Ocean.webp"
       ]
+    },
+    {
+      "person": "ben-meer",
+      "name": "Ben Meer",
+      "author": "Andrew Wakefield, via Ben Meer",
+      "source": "https://benmeer.com/",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/3s/ben-meer.webp",
+        "/types/3s/s-ben-meer.webp",
+        "/variants/types/640/3s/ben-meer.avif"
+      ]
+    },
+    {
+      "person": "ben-wang",
+      "name": "Ben Wang",
+      "author": "Gage Skidmore",
+      "source": "https://commons.wikimedia.org/wiki/File:Ben_Wang_(54460589837).jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 2.0",
+      "images": [
+        "/types/9s/ben-wang.webp",
+        "/types/9s/s-ben-wang.webp",
+        "/variants/types/640/9s/ben-wang.avif"
+      ]
+    },
+    {
+      "person": "cat-wu",
+      "name": "Cat Wu",
+      "author": "Professional headshot via VC Sheet, photographer unlisted",
+      "source": "https://www.vcsheet.com/who/cat-wu",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/1s/cat-wu.webp",
+        "/types/1s/s-cat-wu.webp",
+        "/variants/types/640/1s/cat-wu.avif"
+      ]
+    },
+    {
+      "person": "dan-houser",
+      "name": "Dan Houser",
+      "author": "Anthony Parello",
+      "source": "https://commons.wikimedia.org/wiki/File:Sam_Houser_and_Dan_Houser.png",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/4s/dan-houser.webp",
+        "/types/4s/s-dan-houser.webp",
+        "/variants/types/640/4s/dan-houser.avif"
+      ]
+    },
+    {
+      "person": "denis-villeneuve",
+      "name": "Denis Villeneuve",
+      "author": "Georges Biard",
+      "source": "https://commons.wikimedia.org/wiki/File:Denis_Villeneuve_Cannes_2018.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/4s/denis-villeneuve.webp",
+        "/types/4s/s-denis-villeneuve.webp",
+        "/variants/types/640/4s/denis-villeneuve.avif"
+      ]
+    },
+    {
+      "person": "jack-clark",
+      "name": "Jack Clark",
+      "author": "Alecsandra Dragoi / Department for Science, Innovation and Technology",
+      "source": "https://commons.wikimedia.org/wiki/File:Secretary_of_State_Peter_Kyle_visits_Anthropic_in_San_Francisco._(54098999333).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY 2.0",
+      "images": [
+        "/types/6s/jack-clark.webp",
+        "/types/6s/s-jack-clark.webp",
+        "/variants/types/640/6s/jack-clark.avif"
+      ]
+    },
+    {
+      "person": "kieran-culkin",
+      "name": "Kieran Culkin",
+      "author": "Bryan Berlin",
+      "source": "https://commons.wikimedia.org/wiki/File:Kieran_Culkin_at_the_2024_New_York_Film_Festival_2.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/6s/kieran-culkin.webp",
+        "/types/6s/s-kieran-culkin.webp",
+        "/variants/types/640/6s/kieran-culkin.avif"
+      ]
+    },
+    {
+      "person": "raye",
+      "name": "RAYE",
+      "author": "Genesis7777777",
+      "source": "https://commons.wikimedia.org/wiki/File:Raye8888.jpg",
+      "license": "CC0",
+      "licenseUrl": "https://creativecommons.org/publicdomain/zero/1.0/deed.en",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC0",
+      "images": [
+        "/types/4s/raye.webp",
+        "/types/4s/s-raye.webp",
+        "/variants/types/640/4s/raye.avif"
+      ]
+    },
+    {
+      "person": "rosalia",
+      "name": "Rosalía",
+      "author": "Jorge Jaramillo | @JJxFile",
+      "source": "https://commons.wikimedia.org/wiki/File:27th_Latin_GRAMMY_Awards_-_Red_Carpet_0275_-_Rosal%C3%ADa_Vila_Tobella_(cropped_2).jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/3s/rosalia.webp",
+        "/types/3s/s-rosalia.webp",
+        "/variants/types/640/3s/rosalia.avif"
+      ]
+    },
+    {
+      "person": "stephen-wilson-jr",
+      "name": "Stephen Wilson Jr.",
+      "author": "Tim Cofield, via Holler and Big Loud Records",
+      "source": "https://holler.country/feature/interview/stephen-wilson-jr-the-moments-that-made-me/",
+      "license": "No open reuse license established",
+      "licenseUrl": null,
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/9s/stephen-wilson-jr.webp",
+        "/types/9s/s-stephen-wilson-jr.webp",
+        "/variants/types/640/9s/stephen-wilson-jr.avif"
+      ]
+    },
+    {
+      "person": "whitney-peak",
+      "name": "Whitney Peak",
+      "author": "PhilipRomanoPhoto",
+      "source": "https://commons.wikimedia.org/wiki/File:WhitneyPeak-byPhilipRomano.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/9s/whitney-peak.webp",
+        "/types/9s/s-whitney-peak.webp",
+        "/variants/types/640/9s/whitney-peak.avif"
+      ]
+    },
+    {
+      "person": "brittany-snow",
+      "name": "Brittany Snow",
+      "author": "The Heart Truth",
+      "source": "https://commons.wikimedia.org/wiki/File:Brittany_Snow_in_2009.jpg",
+      "license": "CC BY-SA 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/2.0",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 2.0",
+      "images": [
+        "/types/3s/brittany-snow.webp",
+        "/types/3s/s-brittany-snow.webp",
+        "/variants/types/640/3s/brittany-snow.avif"
+      ]
+    },
+    {
+      "person": "johnny-flynn",
+      "name": "Johnny Flynn",
+      "author": "Marlene Landu",
+      "source": "https://commons.wikimedia.org/wiki/File:Johnny_Flynn_TIFF_2026.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/9s/johnny-flynn.webp",
+        "/types/9s/s-johnny-flynn.webp",
+        "/variants/types/640/9s/johnny-flynn.avif"
+      ]
+    },
+    {
+      "person": "slayyyter",
+      "name": "Slayyyter",
+      "author": "Justin Higuchi",
+      "source": "https://commons.wikimedia.org/wiki/File:Slayyyter_@_Greek_Theatre_10_09_2024_(54229625185)_(headshot).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0",
+      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY 2.0",
+      "images": [
+        "/types/4s/slayyyter.webp",
+        "/types/4s/s-slayyyter.webp",
+        "/variants/types/640/4s/slayyyter.avif"
+      ]
     }
   ]
 }
