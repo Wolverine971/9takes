@@ -6,12 +6,12 @@ description: >-
   Ben Wang says his whole career is built on luck and calls casting a black box
   he won't open. Leading read: Enneagram Type 9, with Type 7 still in play.
 author: DJ Wayne
-date: '2026-12-13'
+date: '2026-12-15'
 loc: 'https://9takes.com/personality-analysis/ben-wang'
-lastmod: '2026-12-13'
+lastmod: '2026-12-15'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '9'
 type:
   - movieStar

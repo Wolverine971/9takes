@@ -641,6 +641,18 @@
 		"why": "Conservative commentator, Daily Wire co-founder, and podcast host.",
 		"source": "agent-draft"
 	},
+	"ben-wang": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"benny-blanco": {
 		"home": ["music", "electronic"],
 		"also": [],
@@ -5283,6 +5295,18 @@
 		"confidence": "high",
 		"why": "Theoretical physicist known for black-hole radiation.",
 		"source": "agent-draft"
+	},
+	"stephen-wilson-jr": {
+		"home": ["music", "country"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "medium",
+		"why": "",
+		"source": "jev"
 	},
 	"steve-carell": {
 		"home": ["screen", "actors"],

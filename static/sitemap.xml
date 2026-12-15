@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://9takes.com/blog</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/book-session</loc>
@@ -950,7 +950,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/aaron-pierre</loc>
@@ -1310,6 +1310,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://9takes.com/personality-analysis/ben-wang</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/9s/ben-wang.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://9takes.com/personality-analysis/benny-blanco</loc>
     <lastmod>2026-07-19</lastmod>
     <image:image>
@@ -1514,7 +1521,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/authors-thinkers</loc>
@@ -1542,7 +1549,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/film-tv</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/hosts-media</loc>
@@ -1550,7 +1557,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/music</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/politics-public</loc>
@@ -3985,6 +3992,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://9takes.com/personality-analysis/stephen-wilson-jr</loc>
+    <lastmod>2026-12-15</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/9s/stephen-wilson-jr.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://9takes.com/personality-analysis/steve-carell</loc>
     <lastmod>2026-04-14</lastmod>
     <image:image>
@@ -4291,7 +4305,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/9</loc>
-    <lastmod>2026-11-29</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/victoria-justice</loc>
@@ -4849,6 +4863,10 @@
     <lastmod>2026-12-01</lastmod>
   </url>
   <url>
+    <loc>https://9takes.com/questions/what-s-the-most-honest-thing-you-ever-accidentally-put</loc>
+    <lastmod>2026-12-15</lastmod>
+  </url>
+  <url>
     <loc>https://9takes.com/questions/what-s-the-smallest-thing-you-ve-turned-into-a</loc>
     <lastmod>2026-11-17</lastmod>
   </url>
@@ -4863,6 +4881,10 @@
   <url>
     <loc>https://9takes.com/questions/what-was-your-dream-job-as-a-child</loc>
     <lastmod>2025-02-27</lastmod>
+  </url>
+  <url>
+    <loc>https://9takes.com/questions/what-was-your-first-move-after-finding-out-everyone-else</loc>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/questions/what-was-your-job-in-your-family-growing-up</loc>

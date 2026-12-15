@@ -6,12 +6,12 @@ description: >-
   Stephen Wilson Jr. wrote songs and told his father someone else should sing
   them. At 47 he won CMA New Artist of the Year. Leading read: Enneagram Type 9.
 author: DJ Wayne
-date: '2026-12-09'
+date: '2026-12-15'
 loc: 'https://9takes.com/personality-analysis/stephen-wilson-jr'
-lastmod: '2026-12-09'
+lastmod: '2026-12-15'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '9'
 type:
   - musician
