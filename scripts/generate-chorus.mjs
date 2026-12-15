@@ -36,7 +36,7 @@ const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_KEY;
 const OPENROUTER_KEY = process.env.PRIVATE_OPENROUTER_API_KEY;
 const QUESTION_MODEL = process.env.CHORUS_QUESTION_MODEL || 'anthropic/claude-sonnet-5.5';
 const REVIEW_MODEL = process.env.CHORUS_REVIEW_MODEL || QUESTION_MODEL;
-const TAKES_MODEL = process.env.CHORUS_MODEL || 'google/gemini-2.5-flash';
+const TAKES_MODEL = process.env.CHORUS_MODEL || 'google/gemini-3.5-flash-lite';
 
 if (!SUPABASE_URL || !SUPABASE_SERVICE_KEY) throw new Error('Supabase env not set');
 if (!OPENROUTER_KEY) throw new Error('PRIVATE_OPENROUTER_API_KEY not set');

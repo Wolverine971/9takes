@@ -563,21 +563,6 @@
       ]
     },
     {
-      "person": "ben-meer",
-      "name": "Ben Meer",
-      "author": "Andrew Wakefield, via Ben Meer",
-      "source": "https://benmeer.com/",
-      "license": "No open reuse license established",
-      "licenseUrl": null,
-      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
-      "adaptationLicense": null,
-      "images": [
-        "/types/3s/ben-meer.webp",
-        "/types/3s/s-ben-meer.webp",
-        "/variants/types/640/3s/ben-meer.avif"
-      ]
-    },
-    {
       "person": "ben-wang",
       "name": "Ben Wang",
       "author": "Gage Skidmore",
@@ -590,21 +575,6 @@
         "/types/9s/ben-wang.webp",
         "/types/9s/s-ben-wang.webp",
         "/variants/types/640/9s/ben-wang.avif"
-      ]
-    },
-    {
-      "person": "cat-wu",
-      "name": "Cat Wu",
-      "author": "Professional headshot via VC Sheet, photographer unlisted",
-      "source": "https://www.vcsheet.com/who/cat-wu",
-      "license": "No open reuse license established",
-      "licenseUrl": null,
-      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
-      "adaptationLicense": null,
-      "images": [
-        "/types/1s/cat-wu.webp",
-        "/types/1s/s-cat-wu.webp",
-        "/variants/types/640/1s/cat-wu.avif"
       ]
     },
     {
@@ -700,12 +670,12 @@
     {
       "person": "stephen-wilson-jr",
       "name": "Stephen Wilson Jr.",
-      "author": "Tim Cofield, via Holler and Big Loud Records",
-      "source": "https://holler.country/feature/interview/stephen-wilson-jr-the-moments-that-made-me/",
-      "license": "No open reuse license established",
-      "licenseUrl": null,
-      "modifications": "Apple Vision removed the background. The original face is preserved. We leveled the eyes, cropped the photograph, adjusted grayscale and contrast, and applied the 9takes violet eye mark.",
-      "adaptationLicense": null,
+      "author": "Mikephand",
+      "source": "https://commons.wikimedia.org/wiki/File:SWJr_15MAR25.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "We cropped the concert photograph, removed the background and microphone with an Apple Vision mask and manual edge tracing, adjusted grayscale and contrast, and positioned the violet mark over the visible eye. The photographed face is unchanged.",
+      "adaptationLicense": "CC BY-SA 4.0",
       "images": [
         "/types/9s/stephen-wilson-jr.webp",
         "/types/9s/s-stephen-wilson-jr.webp",

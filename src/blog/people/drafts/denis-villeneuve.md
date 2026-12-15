@@ -7,12 +7,12 @@ description: >-
   stopped making features for nine years. Why the director of Dune and Arrival
   is a Type 4.
 author: DJ Wayne
-date: '2026-12-01'
+date: '2026-12-14'
 loc: 'https://9takes.com/personality-analysis/denis-villeneuve'
-lastmod: '2026-12-01'
+lastmod: '2026-12-14'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '4'
 type:
   - director

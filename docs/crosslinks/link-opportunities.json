@@ -13,11 +13,11 @@
 		"minOut": 3
 	},
 	"counts": {
-		"candidates": 174,
+		"candidates": 175,
 		"gateDebt": 0,
 		"topBlog": 29,
-		"peopleBridge": 11,
-		"peopleToPeople": 5,
+		"peopleBridge": 12,
+		"peopleToPeople": 6,
 		"skipped": 394
 	},
 	"gateDebt": [],
@@ -1051,6 +1051,33 @@
 			"excerpt": "**Public-figure interpretations:** Bill Gates, [Stephen Hawking](/personality-analysis/stephen-hawking), [Mark Zuckerberg](/personality-analysis/mark-zuckerberg)"
 		},
 		{
+			"id": "/pop-culture/hollywood-heartthrobs-enneagram-analysis -> /personality-analysis/denis-villeneuve",
+			"score": 1.31,
+			"target": {
+				"url": "/personality-analysis/denis-villeneuve",
+				"title": "Denis Villeneuve",
+				"kind": "person",
+				"section": "people",
+				"impressions": 0,
+				"clicks": 0,
+				"position": null,
+				"inbound": 0
+			},
+			"source": {
+				"url": "/pop-culture/hollywood-heartthrobs-enneagram-analysis",
+				"file": "src/blog/pop-culture/hollywood-heartthrobs-enneagram-analysis.md",
+				"section": "pop-culture",
+				"impressions": 92,
+				"outCount": 12
+			},
+			"line": 305,
+			"anchor": "Denis Villeneuve",
+			"phrase": "Denis Villeneuve",
+			"phraseKind": "name",
+			"mentionScore": 3,
+			"excerpt": "…career if it worked and be forgiven if it didn't. _Dune_ was a massive franchise bet—but with Denis Villeneuve directing. _Wonka_ was a commercial play—but one that let him show range without taking a real creative risk."
+		},
+		{
 			"id": "/pop-culture/podcaster-personality-map -> /personality-analysis/saagar-enjeti",
 			"score": 0.91,
 			"target": {
@@ -1180,6 +1207,25 @@
 			"line": 283,
 			"anchor": "Quenlin Blackwell",
 			"excerpt": "Seven has its own evidence. \"Touring is the biggest high you can get as an artist,\" he told Variety. \"For me, it's more about how I can survive not being on tour.\" He slept through his VMA and Grammy nominations because, he told Thiele, \"I just can't deal with the pressure of like waiting for the moment.\" Quenlin Blackwell, who co-starred in his \"Homewrecker\" video, told ELLE he is \"so happy, ready, and willing to explore and create.\" Against it, the fears he names concern judgment, failure and letting people down, and in the songs he stays with pain instead of reframing it.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/robert-pattinson -> /personality-analysis/denis-villeneuve",
+			"source": {
+				"url": "/personality-analysis/robert-pattinson",
+				"file": "src/blog/people/drafts/Robert-Pattinson.md",
+				"outCount": 7
+			},
+			"target": {
+				"url": "/personality-analysis/denis-villeneuve",
+				"name": "Denis Villeneuve",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 311,
+			"anchor": "Denis Villeneuve",
+			"excerpt": "Fourteen years later he has the baggage. On November 16, 2026, [Amazon MGM Studios named him the seventh James Bond](https://www.007.com/robert-pattinson-is-the-new-james-bond), in a film Denis Villeneuve will direct from a Steven Knight script. His statement called the role \"the honour of a lifetime\" and \"a dream come true.\" It may be the most conventional thing he has ever said in public. The gremlin stayed home.",
 			"typeClaim": null
 		},
 		{

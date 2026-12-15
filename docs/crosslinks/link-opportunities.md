@@ -1,7 +1,7 @@
 # Link Opportunities
 
 _Generated: 2026-12-14 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
-_Search data: GSC 2026-08-10 → 2026-11-08. 54 candidate links found (+120 weaker ones offered only for gate debt); 394 suppressed in `docs/crosslinks/skipped.json`._
+_Search data: GSC 2026-08-10 → 2026-11-08. 55 candidate links found (+120 weaker ones offered only for gate debt); 394 suppressed in `docs/crosslinks/skipped.json`._
 
 Each row is a sentence in a live post that already talks about another page without linking to it.
 Score = target's search demand × link deficit × mention strength × source visibility (cross-section links get a bonus).
@@ -58,6 +58,7 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 | 3.21 | `/enneagram-corner/enneagram-leadership` (L276) | `/personality-analysis/satya-nadella` | "Satya Nadella" | …itting on a decision right now? One you have been sitting on for days or weeks? Satya Nadella transformed Microsoft with a consensus-build… |
 | 2.86 | `/community/societal-ticking-time-bombs` (L374) | `/personality-analysis/shaan-puri` | "Shaan Puri" | The numbers bear this out. Sam Parr and Shaan Puri discussed this on [My First Million (Episode 797)](https://www.youtube.com/watch?v=Jd3he… |
 | 2.57 | `/enneagram-corner/enneagram-wings-complete-guide` (L240) | `/personality-analysis/bill-gates` | "Bill Gates" | **Public-figure interpretations:** Bill Gates, [Stephen Hawking](/personality-analysis/stephen-hawking), [Mark Zuckerberg](/personality-ana… |
+| 1.31 | `/pop-culture/hollywood-heartthrobs-enneagram-analysis` (L305) | `/personality-analysis/denis-villeneuve` | "Denis Villeneuve" | …career if it worked and be forgiven if it didn't. _Dune_ was a massive franchise bet—but with Denis Villeneuve directing. _Wonka_ was a co… |
 | 0.91 | `/pop-culture/podcaster-personality-map` (L213) | `/personality-analysis/saagar-enjeti` | "Saagar Enjeti" | …ysis), with [Krystal Ball](/personality-analysis/krystal-ball) typed as a 1 and Saagar Enjeti as a 7. The 7 opens the aperture; the ground… |
 | 0.74 | `/pop-culture/podcaster-personality-map` (L96) | `/personality-analysis/andrew-huberman` | "Andrew Huberman" | **[Lex Fridman](/personality-analysis/lex-fridman). [Shawn Ryan](/personality-analysis/shawn-ryan). Andrew Huberman.** |
 
@@ -66,7 +67,7 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-5 unlinked mentions found; top 5 after caps.
+6 unlinked mentions found; top 6 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
@@ -74,4 +75,5 @@ These pages live in the database: edit the draft, then sync (see `/crosslink-que
 | `/personality-analysis/codie-sanchez` (0, 0) | `src/blog/people/drafts/dhar-mann.md` (L262) | "Codie Sanchez" | "For me, as a 30-year-old Indian man, I was looking at it as like my family is ashamed of me, my culture I'm letting down," he told Codie S… |
 | `/personality-analysis/steve-wozniak` (0, 0) | `src/blog/people/drafts/Steve-Jobs.md` (L250) | "Steve Wozniak" | The next eleven years were what journalists called "the wilderness." He founded NeXT Computer — beautiful, expensive, a commercial failure.… |
 | `/personality-analysis/quenlin-blackwell` (0, 0) | `src/blog/people/drafts/sombr.md` (L283) | "Quenlin Blackwell" | Seven has its own evidence. "Touring is the biggest high you can get as an artist," he told Variety. "For me, it's more about how I can sur… |
+| `/personality-analysis/denis-villeneuve` (0, 0) | `src/blog/people/drafts/Robert-Pattinson.md` (L311) | "Denis Villeneuve" | Fourteen years later he has the baggage. On November 16, 2026, [Amazon MGM Studios named him the seventh James Bond](https://www.007.com/ro… |
 | `/personality-analysis/kate-middleton` (1, 0) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |

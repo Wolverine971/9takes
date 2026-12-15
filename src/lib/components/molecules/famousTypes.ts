@@ -171,6 +171,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'clavicular', link: true, hasImage: true, lastmod: '2026-05-13', personaTitle: 'Looksmaxxing\'s Beautiful Wound', contentGrade: 9.3, types: ['influencer', 'creator', 'streamer'], field: 'creators' },
 		{ name: 'dakota-johnson', link: true, hasImage: true, lastmod: '2026-10-09', personaTitle: 'The Tender Fighter', contentGrade: 8.6, types: ['movieStar', 'celebrity', 'screen-icon'], field: 'screen' },
 		{ name: 'demi-lovato', link: true, hasImage: true, lastmod: '2025-06-25', personaTitle: 'Pop\'s Rebuilt Original', contentGrade: 8.8, types: ['musician', 'pop-star'], field: 'music' },
+		{ name: 'denis-villeneuve', link: true, hasImage: true, lastmod: '2026-12-14', personaTitle: 'The Director Who Had to Find His Voice', contentGrade: 8.3, types: ['director', 'filmmaker'], field: 'screen' },
 		{ name: 'dixie-damelio', link: true, hasImage: true, lastmod: '2026-01-17', personaTitle: 'TikTok\'s Shadow Sister', contentGrade: 8.1, types: ['tiktoker', 'lifestyle-builder'], field: 'creators' },
 		{ name: 'elton-john', link: true, hasImage: true, lastmod: '2026-07-01', personaTitle: 'Rock\'s Sequined Loner', contentGrade: 8.6, types: ['musician', 'pop-star'], field: 'music' },
 		{ name: 'emma-chamberlain', link: true, hasImage: true, lastmod: '2026-04-19', personaTitle: 'Gen Z\'s Reluctant Aristocrat', contentGrade: 9, types: ['creator', 'lifestyleInfluencer', 'entrepreneur', 'business-creator', 'business-operator'], field: 'creators' },
@@ -296,6 +297,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'kaia-gerber', link: true, hasImage: true, lastmod: '2026-07-19', personaTitle: 'Fashion\'s Undercover Librarian', contentGrade: 8.8, types: ['newMovieStar', 'celebrity', 'celebrity-image'], field: 'style' },
 		{ name: 'keira-knightley', link: true, hasImage: true, lastmod: '2026-08-17', personaTitle: 'Cinema\'s Sword-Drawn Skeptic', contentGrade: 8.6, types: ['movieStar', 'screen-icon'], field: 'screen' },
 		{ name: 'kendall-jenner', link: true, hasImage: true, lastmod: '2026-04-01', personaTitle: 'Fashion\'s Quiet Sentinel', contentGrade: 8.8, types: ['celebrity', 'celebrity-image'], field: 'famous' },
+		{ name: 'kieran-culkin', link: true, hasImage: true, lastmod: '2026-12-14', personaTitle: 'The Brother Who Counts Heads at the Door', contentGrade: 8.3, types: ['movieStar', 'screen-icon'], field: 'screen' },
 		{ name: 'laura-loomer', link: true, hasImage: true, lastmod: '2026-11-22', personaTitle: 'MAGA\'s Loyalty Sentinel', contentGrade: 8.6, types: ['politician', 'campaign-politician', 'creator', 'news-commentator'], field: 'politics' },
 		{ name: 'marilyn-monroe', link: true, hasImage: true, lastmod: '2026-02-19', personaTitle: 'Hollywood\'s Armored Icon', contentGrade: 9, types: ['movieStar', 'screen-icon'], field: 'screen' },
 		{ name: 'meghan-trainor', link: true, hasImage: true, lastmod: '2026-05-06', personaTitle: 'Pop\'s Bubblegum Sentinel', contentGrade: 8.9, types: ['musician', 'celebrity', 'celebrity-image', 'music-crossover'], field: 'music' },
@@ -410,6 +412,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'denzel-washington', link: true, hasImage: true, lastmod: '2026-03-01', personaTitle: 'The Preacher Who Chose a Different Pulpit', contentGrade: 9, types: ['movieStar', 'screen-icon'], field: 'screen' },
 		{ name: 'dr-phil', link: true, hasImage: true, lastmod: '2026-03-29', personaTitle: 'Television\'s Tough-Love Patriarch', contentGrade: 8.8, types: ['other'], field: 'media' },
 		{ name: 'drew-afualo', link: true, hasImage: true, lastmod: '2026-12-01', personaTitle: 'The Bodyguard of the Comment Section', contentGrade: 8.4, types: ['creator', 'viral-entertainer'], field: 'creators' },
+		{ name: 'druski', link: true, hasImage: true, lastmod: '2026-04-29', personaTitle: 'Comedy\'s Self-Appointed CEO', contentGrade: 8.4, types: ['comedian', 'creator', 'viral-entertainer', 'internet-comic'], field: 'comedy' },
 		{ name: 'duke-dennis', link: true, hasImage: true, lastmod: '2026-08-15', personaTitle: 'Streaming\'s Unbossable Titan', contentGrade: 8.7, types: ['creator', 'streamer'], field: 'creators' },
 		{ name: 'ella-langley', link: true, hasImage: true, lastmod: '2026-07-03', personaTitle: 'Alabama\'s Stubborn Wildflower', contentGrade: 8.9, types: ['musician', 'celebrity', 'celebrity-image', 'music-crossover'], field: 'music' },
 		{ name: 'emily-ratajkowski', link: true, hasImage: true, lastmod: '2026-04-29', personaTitle: 'The Intellectual Provocateur', contentGrade: 9, types: ['celebrity', 'celebrity-image'], field: 'style' },
@@ -444,8 +447,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'tyler1', link: true, hasImage: true, lastmod: '2026-07-29', personaTitle: 'Streaming\'s Disciplined Brawler', contentGrade: 8.7, types: ['creator', 'streamer'], field: 'creators' },
 		{ name: 'vladimir-putin', link: true, hasImage: true, lastmod: '2026-02-19', personaTitle: 'The Cornered Rat Who Became Czar', contentGrade: 9, types: ['politician', 'modern-leader'], field: 'politics' },
 		{ name: 'winston-churchill', link: true, hasImage: true, lastmod: '2026-04-03', personaTitle: 'Britain\'s Weeping Iron', contentGrade: null, types: ['politician', 'modern-leader'], field: 'politics' },
-		{ name: 'xi-jinping', link: true, hasImage: true, lastmod: '2026-01-23', personaTitle: 'China\'s Iron Hand', contentGrade: 9, types: ['politician', 'modern-leader'], field: 'politics' },
-		{ name: 'druski', link: true, hasImage: false, lastmod: '2026-04-29', personaTitle: 'Comedy\'s Self-Appointed CEO', contentGrade: 8.4, types: ['comedian', 'creator', 'viral-entertainer', 'internet-comic'], field: 'comedy' }
+		{ name: 'xi-jinping', link: true, hasImage: true, lastmod: '2026-01-23', personaTitle: 'China\'s Iron Hand', contentGrade: 9, types: ['politician', 'modern-leader'], field: 'politics' }
 	],
 	9: [
 		{ name: 'abraham-lincoln', link: true, hasImage: true, lastmod: '2026-04-03', personaTitle: 'America\'s Melancholy Peacemaker', contentGrade: 9, types: ['historical', 'politician', 'historical-leader'], field: 'politics' },

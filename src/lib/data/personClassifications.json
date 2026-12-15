@@ -1402,6 +1402,18 @@
 		"why": "Neuroscientist and DeepMind CEO behind AlphaGo and AlphaFold.",
 		"source": "agent-draft"
 	},
+	"denis-villeneuve": {
+		"home": ["screen", "directors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1967,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"denzel-washington": {
 		"home": ["screen", "actors"],
 		"also": [],
@@ -3153,6 +3165,18 @@
 		"confidence": "high",
 		"why": "Reality star and Kardashian family member.",
 		"source": "agent-draft"
+	},
+	"kieran-culkin": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1982,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
 	},
 	"kim-kardashian": {
 		"home": ["famous", "famous-families"],

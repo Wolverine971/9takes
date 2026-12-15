@@ -6,12 +6,12 @@ description: >-
   Kieran Culkin ran from fame at 20 and later set a rule of no more than eight
   days away from his kids. Why the loosest actor on set is an Enneagram Type 6.
 author: DJ Wayne
-date: '2026-12-07'
+date: '2026-12-14'
 loc: 'https://9takes.com/personality-analysis/kieran-culkin'
-lastmod: '2026-12-07'
+lastmod: '2026-12-14'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '6'
 type:
   - movieStar
