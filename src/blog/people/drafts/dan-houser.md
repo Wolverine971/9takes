@@ -6,12 +6,12 @@ description: >-
   Dan Houser co-wrote Grand Theft Auto and Red Dead Redemption, yet says he
   feels like "a dreadful hack" most of the time. Why he is an Enneagram Type 4.
 author: DJ Wayne
-date: '2026-12-03'
+date: '2026-12-16'
 loc: 'https://9takes.com/personality-analysis/dan-houser'
-lastmod: '2026-12-03'
+lastmod: '2026-12-16'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '4'
 type:
   - author
