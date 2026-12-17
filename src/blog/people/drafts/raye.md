@@ -8,12 +8,12 @@ description: >-
   RAYE had hits, a Beyoncé credit and a label deal, and felt like a puppet. Why
   the singer behind a record six BRITs in 2024 is an Enneagram Type 4.
 author: DJ Wayne
-date: '2026-12-06'
+date: '2026-12-17'
 loc: 'https://9takes.com/personality-analysis/raye'
-lastmod: '2026-12-06'
+lastmod: '2026-12-17'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '4'
 type:
   - musician

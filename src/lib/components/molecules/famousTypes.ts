@@ -170,6 +170,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'charlie-puth', link: true, hasImage: true, lastmod: '2026-07-01', personaTitle: 'Pop\'s Perfect-Pitch Romantic', contentGrade: 8.7, types: ['musician', 'pop-star'], field: 'music' },
 		{ name: 'clavicular', link: true, hasImage: true, lastmod: '2026-05-13', personaTitle: 'Looksmaxxing\'s Beautiful Wound', contentGrade: 9.3, types: ['influencer', 'creator', 'streamer'], field: 'creators' },
 		{ name: 'dakota-johnson', link: true, hasImage: true, lastmod: '2026-10-09', personaTitle: 'The Tender Fighter', contentGrade: 8.6, types: ['movieStar', 'celebrity', 'screen-icon'], field: 'screen' },
+		{ name: 'dan-houser', link: true, hasImage: true, lastmod: '2026-12-16', personaTitle: 'The Satirist Who Expects to Be Found Out', contentGrade: 8.2, types: ['author', 'novelist', 'director', 'filmmaker'], field: 'ideas' },
 		{ name: 'demi-lovato', link: true, hasImage: true, lastmod: '2025-06-25', personaTitle: 'Pop\'s Rebuilt Original', contentGrade: 8.8, types: ['musician', 'pop-star'], field: 'music' },
 		{ name: 'denis-villeneuve', link: true, hasImage: true, lastmod: '2026-12-14', personaTitle: 'The Director Who Had to Find His Voice', contentGrade: 8.3, types: ['director', 'filmmaker'], field: 'screen' },
 		{ name: 'dixie-damelio', link: true, hasImage: true, lastmod: '2026-01-17', personaTitle: 'TikTok\'s Shadow Sister', contentGrade: 8.1, types: ['tiktoker', 'lifestyle-builder'], field: 'creators' },
@@ -209,6 +210,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'paul-mescal', link: true, hasImage: true, lastmod: '2026-05-02', personaTitle: 'Cinema\'s Guarded Romantic', contentGrade: 8.9, types: ['movieStar', 'newMovieStar', 'rising-star'], field: 'screen' },
 		{ name: 'phoebe-bridgers', link: true, hasImage: true, lastmod: '2026-08-15', personaTitle: 'The Intimacy Architect', contentGrade: 9.1, types: ['musician', 'singer-songwriter'], field: 'music' },
 		{ name: 'prince', link: true, hasImage: true, lastmod: '2026-07-03', personaTitle: 'The Purple Individualist', contentGrade: 8.8, types: ['musician', 'pop-star'], field: 'music' },
+		{ name: 'raye', link: true, hasImage: true, lastmod: '2026-12-17', personaTitle: 'The Hitmaker Who Refused to Be a Puppet', contentGrade: 8.1, types: ['musician', 'singer-songwriter', 'pop-star', 'celebrity'], field: 'music' },
 		{ name: 'rick-rubin', link: true, hasImage: true, lastmod: '2026-04-25', personaTitle: 'The Producer of Missing Pieces', contentGrade: 9.1, types: ['musician', 'creator', 'music-crossover'], field: 'music' },
 		{ name: 'riz-ahmed', link: true, hasImage: true, lastmod: '2026-05-25', personaTitle: 'Cinema\'s Translated Outsider', contentGrade: 9, types: ['movieStar', 'musician', 'screen-icon'], field: 'screen' },
 		{ name: 'robert-oppenheimer', link: true, hasImage: true, lastmod: '2026-04-15', personaTitle: 'Physics\' Tragic Romantic', contentGrade: 8.6, types: ['historical', 'historical-scientist'], field: 'ideas' },
@@ -500,6 +502,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'steve-wozniak', link: true, hasImage: true, lastmod: '2026-11-29', personaTitle: 'The Engineer Who Never Wanted to Be the Boss', contentGrade: 8.3, types: ['techie', 'inventor'], field: 'tech' },
 		{ name: 'sundar-pichai', link: true, hasImage: true, lastmod: '2026-02-23', personaTitle: 'Google\'s Quiet Shock Absorber', contentGrade: 8.8, types: ['techie', 'big-tech-founder'], field: 'tech' },
 		{ name: 'travis-scott', link: true, hasImage: true, lastmod: '2026-02-17', personaTitle: 'Hip-Hop\'s Quiet Architect', contentGrade: 9.3, types: ['musician', 'rapper'], field: 'music' },
-		{ name: 'victoria-justice', link: true, hasImage: true, lastmod: '2026-08-19', personaTitle: 'Hollywood\'s Reluctant Headliner', contentGrade: 8.5, types: ['celebrity', 'movieStar', 'musician', 'tv-comedy-crossover'], field: 'screen' }
+		{ name: 'victoria-justice', link: true, hasImage: true, lastmod: '2026-08-19', personaTitle: 'Hollywood\'s Reluctant Headliner', contentGrade: 8.5, types: ['celebrity', 'movieStar', 'musician', 'tv-comedy-crossover'], field: 'screen' },
+		{ name: 'whitney-peak', link: true, hasImage: true, lastmod: '2026-12-17', personaTitle: 'The Quiet Lead Learning to Take Up Space', contentGrade: 8.1, types: ['newMovieStar', 'celebrity', 'rising-star'], field: 'screen' }
 	]
 };

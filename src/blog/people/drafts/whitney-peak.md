@@ -7,12 +7,12 @@ description: >-
   called her growth learning to take up space. Why the Lenore Dove actress is a
   Type 9.
 author: DJ Wayne
-date: '2026-12-02'
+date: '2026-12-17'
 loc: 'https://9takes.com/personality-analysis/whitney-peak'
-lastmod: '2026-12-02'
+lastmod: '2026-12-17'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '9'
 type:
   - newMovieStar

@@ -1267,6 +1267,18 @@
 		"why": "Y Combinator partner and investor, earlier founder of imeem and App.net.",
 		"source": "agent-draft"
 	},
+	"dan-houser": {
+		"home": ["ideas", "playwrights"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "low",
+		"why": "",
+		"source": "jev"
+	},
 	"dario-amodei": {
 		"home": ["tech", "founders", "ai"],
 		"also": [],
@@ -4639,6 +4651,18 @@
 		"why": "Founded Bridgewater Associates, the largest hedge fund.",
 		"source": "agent-draft"
 	},
+	"raye": {
+		"home": ["music", "pop"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1997,
+		"era": null,
+		"confidence": "low",
+		"why": "",
+		"source": "jev"
+	},
 	"reed-hastings": {
 		"home": ["tech", "founders", "big-tech"],
 		"also": [],
@@ -5842,6 +5866,18 @@
 		"confidence": "high",
 		"why": "Chairman of Berkshire Hathaway and legendary investor.",
 		"source": "agent-draft"
+	},
+	"whitney-peak": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
 	},
 	"will-smith": {
 		"home": ["screen", "actors"],

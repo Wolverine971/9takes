@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://9takes.com/blog</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/book-session</loc>
@@ -149,7 +149,7 @@
   </url>
   <url>
     <loc>https://9takes.com/corpus-stats</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-15</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/enneagram-corner</loc>
@@ -950,7 +950,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/aaron-pierre</loc>
@@ -1521,11 +1521,11 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/authors-thinkers</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-16</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/business</loc>
@@ -1549,7 +1549,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/film-tv</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/hosts-media</loc>
@@ -1557,7 +1557,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/music</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/politics-public</loc>
@@ -1728,6 +1728,13 @@
     <lastmod>2026-04-20</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/6s/Dalton-Caldwell.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://9takes.com/personality-analysis/dan-houser</loc>
+    <lastmod>2026-12-16</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/4s/dan-houser.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -3628,6 +3635,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://9takes.com/personality-analysis/raye</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/4s/raye.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://9takes.com/personality-analysis/reed-hastings</loc>
     <lastmod>2026-02-20</lastmod>
     <image:image>
@@ -4285,7 +4299,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/4</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/5</loc>
@@ -4305,7 +4319,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/9</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/victoria-justice</loc>
@@ -4340,6 +4354,13 @@
     <lastmod>2026-07-08</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/5s/Warren-Buffett.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://9takes.com/personality-analysis/whitney-peak</loc>
+    <lastmod>2026-12-17</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/9s/whitney-peak.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -4664,7 +4685,7 @@
   </url>
   <url>
     <loc>https://9takes.com/questions</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/questions/advice-18-year-old-wants-go-college-doesnt-know-wants</loc>
@@ -4803,6 +4824,10 @@
     <lastmod>2026-10-26</lastmod>
   </url>
   <url>
+    <loc>https://9takes.com/questions/what-did-you-do-right-after-sending-a-text-that</loc>
+    <lastmod>2026-12-16</lastmod>
+  </url>
+  <url>
     <loc>https://9takes.com/questions/what-did-your-face-do-the-last-time-a-friend</loc>
     <lastmod>2026-11-18</lastmod>
   </url>
@@ -4823,8 +4848,16 @@
     <lastmod>2026-12-15</lastmod>
   </url>
   <url>
+    <loc>https://9takes.com/questions/what-do-you-do-with-your-phone-after-seeing-read</loc>
+    <lastmod>2026-12-17</lastmod>
+  </url>
+  <url>
     <loc>https://9takes.com/questions/what-do-you-do-with-your-phone-when-a-friend</loc>
     <lastmod>2026-11-18</lastmod>
+  </url>
+  <url>
+    <loc>https://9takes.com/questions/what-do-you-do-with-your-phone-when-a-friend-2</loc>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/questions/what-do-you-provide-so-that-you-never-have-to-ask</loc>
