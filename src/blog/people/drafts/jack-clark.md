@@ -6,12 +6,12 @@ description: >-
   Anthropic co-founder Jack Clark says he is scared of the AI he builds, then
   asks the public to force his company to share what it knows. Why he is a Six.
 author: DJ Wayne
-date: '2026-12-04'
+date: '2026-12-18'
 loc: 'https://9takes.com/personality-analysis/jack-clark'
-lastmod: '2026-12-04'
+lastmod: '2026-12-18'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '6'
 type:
   - techie

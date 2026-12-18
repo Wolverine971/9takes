@@ -11,7 +11,7 @@
   </url>
   <url>
     <loc>https://9takes.com/blog</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/book-session</loc>
@@ -149,7 +149,7 @@
   </url>
   <url>
     <loc>https://9takes.com/corpus-stats</loc>
-    <lastmod>2026-12-15</lastmod>
+    <lastmod>2026-12-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/enneagram-corner</loc>
@@ -950,7 +950,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/aaron-pierre</loc>
@@ -1521,7 +1521,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/authors-thinkers</loc>
@@ -1557,7 +1557,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/music</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/politics-public</loc>
@@ -1577,11 +1577,11 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/tech-business</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/technology</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/cathie-wood</loc>
@@ -2323,6 +2323,13 @@
     <lastmod>2026-02-18</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/7s/Jack-Black.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://9takes.com/personality-analysis/jack-clark</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/6s/jack-clark.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -3733,6 +3740,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://9takes.com/personality-analysis/rosalia</loc>
+    <lastmod>2026-12-18</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/3s/rosalia.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://9takes.com/personality-analysis/rupert-murdoch</loc>
     <lastmod>2026-05-14</lastmod>
     <image:image>
@@ -4295,7 +4309,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/3</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/4</loc>
@@ -4307,7 +4321,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/6</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/7</loc>
@@ -4685,7 +4699,7 @@
   </url>
   <url>
     <loc>https://9takes.com/questions</loc>
-    <lastmod>2026-12-17</lastmod>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/questions/advice-18-year-old-wants-go-college-doesnt-know-wants</loc>
@@ -4880,6 +4894,10 @@
     <lastmod>2023-10-12</lastmod>
   </url>
   <url>
+    <loc>https://9takes.com/questions/what-s-a-joke-at-your-expense-that-you-laughed</loc>
+    <lastmod>2026-12-18</lastmod>
+  </url>
+  <url>
     <loc>https://9takes.com/questions/what-s-a-text-you-sent-that-said-more-than</loc>
     <lastmod>2026-11-22</lastmod>
   </url>
@@ -4922,6 +4940,10 @@
   <url>
     <loc>https://9takes.com/questions/what-was-your-job-in-your-family-growing-up</loc>
     <lastmod>2026-11-04</lastmod>
+  </url>
+  <url>
+    <loc>https://9takes.com/questions/what-went-through-your-head-the-last-time-you-shared</loc>
+    <lastmod>2026-12-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/questions/what-were-you-like-as-a-kid-in-3-words</loc>

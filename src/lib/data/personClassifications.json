@@ -2320,6 +2320,18 @@
 		"why": "Actor of School of Rock and Kung Fu Panda.",
 		"source": "agent-draft"
 	},
+	"jack-clark": {
+		"home": ["tech", "founders", "ai"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"jack-dorsey": {
 		"home": ["tech", "founders", "big-tech"],
 		"also": [],
@@ -4826,6 +4838,18 @@
 		"confidence": "high",
 		"why": "Actress known for The Girl with the Dragon Tattoo and Carol.",
 		"source": "agent-draft"
+	},
+	"rosalia": {
+		"home": ["music", "latin"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1992,
+		"era": null,
+		"confidence": "medium",
+		"why": "",
+		"source": "jev"
 	},
 	"rupert-murdoch": {
 		"home": ["business", "moguls"],
