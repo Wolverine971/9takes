@@ -7,12 +7,12 @@ description: >-
   people who hurt him, yet won't budge on a few things. Why he's a Type 9, not a
   6.
 author: DJ Wayne
-date: '2026-11-30'
+date: '2026-12-21'
 loc: 'https://9takes.com/personality-analysis/johnny-flynn'
-lastmod: '2026-11-30'
+lastmod: '2026-12-21'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '9'
 type:
   - movieStar
@@ -120,8 +120,8 @@ faqs:
       In a Hollywood Reporter interview published on February 14, 2026, asked
       about co-star Lox Pratt and the show, he raised Rowling himself, said
       there was "quite a lot of stuff" around her and called it all "important
-      conversations to have," then praised the people on set. Social media users
-      quoted by PinkNews called the answer "spineless." In September 2026 he
+      conversations to have," then praised the people on set. PinkNews used the
+      word "spineless" in its coverage of the backlash. In September 2026 he
       told Radio Times he has feelings about it but wanted to talk about
       gratitude.
     anchor: the-rowling-answer
@@ -144,25 +144,25 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/johnny-flynn.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-30_07-00-05-946_johnny-flynn
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-21_15-41-45-083_johnny-flynn
 content_quality:
-  evidence: 8
-  enneagram: 7.5
-  originality: 8.5
-  writing: 8
-  durability: 8.3
-  hook: 8.5
+  evidence: 8.5
+  enneagram: 8
+  originality: 8.6
+  writing: 7.9
+  durability: 8.4
+  hook: 8.7
   discoverability: 8.3
-  overall: 8
+  overall: 8.3
   letter: B
   rubric_version: 3
-  graded_at: '2026-11-30'
+  graded_at: '2026-12-21'
   caps_applied: []
   needs_review: false
-  content_sha256: 8d4a9ad5d656101759e679bb795f2e3be0d073b0bc3e088f540c250015c36d2c
-path: src/blog/people/drafts/johnny-flynn.md
+  content_sha256: 39c334c3071b3cffc01db8bcb299389b903e0d053084afc543afa4e5271a164e
 ---
 
 In the late 2000s, Johnny Flynn decided to quit acting. He had been touring two plays around the world since mid-2007, and he had a band he believed in. So he wrote to his agent.
@@ -216,13 +216,13 @@ His father was the first big test. Eric Flynn was a musical-theatre actor who wa
 
 After his first lead in a school play, Flynn ran to his father for approval. Eric spent ten minutes praising his co-star. Then: "You need to keep your hands still."
 
-For years he went along with the sensible plan. He was set to read English, as his father wanted. Then he applied to drama school, and The Observer says that was when "he and his father really clashed." "I turned around and said I was going to be an actor and was applying for drama school," Flynn told Interview. "He was like, head-in-hands." He added, "But you just can't stop a kid from following their heart."
+He was set to read English, as his father wanted. At the last minute he [turned down his university place](https://www.theguardian.com/film/2020/oct/17/johnny-flynn-i-feel-i-need-to-do-things-with-urgency-cordelia-stardust-bowie-emma) to apply to drama school, and The Observer says that was when "he and his father really clashed." "I turned around and said I was going to be an actor and was applying for drama school," Flynn told Interview. "He was like, head-in-hands." He added, "But you just can't stop a kid from following their heart."
 
 Asked in 2023 about advising his own son, he said, "My dad was quite overbearing with the advice and I think I just tuned out" ([Evening Standard, May 2023](https://uk.news.yahoo.com/johnny-flynn-rehearsal-spaces-turn-110719812.html)). Eric Flynn died of cancer in 2002, when his son was 18.
 
 > "He was great, my dad, but kind of judgmental and hard on me, so his death gave me the freedom to become an actor with a blank canvas." ([The Times via NZ Herald, January 2021](https://www.nzherald.co.nz/entertainment/johnny-flynn-david-bowie-stardust-and-me/FA76ERCEXZM5VT2OG4QVDCTZJQ/))
 
-"Tuned out" is the Nine's word for it, and the order matters. Years of going along with the advice, then one late decision that held.
+"Tuned out" is the Nine's word for it, and the order matters. He went along with the plan, then made one late decision that held.
 
 ## Where the pressure goes
 
@@ -300,7 +300,7 @@ An early public test of how Flynn handles conflict came in February 2026.
 
 In a [Hollywood Reporter interview published February 14, 2026](https://www.hollywoodreporter.com/movies/movie-news/johnny-flynn-interview-a-prayer-for-the-dying-harry-potter-1236500621/), asked about his young co-star Lox Pratt and the show so far, he raised Rowling himself: "Obviously, there's quite a lot of stuff around Jo [J.K.] Rowling. I suppose that's been quite interesting to navigate, the conversations there — but all important conversations to have." He then praised the people on the show, who "create a really special atmosphere."
 
-The criticism concerns Rowling's gender-critical views on transgender people and her role as an executive producer of the series. Social media users quoted by [PinkNews on February 16, 2026](https://thepinknews.com/2026/02/16/harry-potter-johnny-flynn-criticised-jk-rowling-controversy) called his answer "spineless." One made the career argument: "It's so shamelessly selfish to put your career and money ahead of trans lives." Another made the argument about the answer itself: "To say it is an important conversation to have, but offer nothing to it, no argument, no point of view or belief, is just a waste of air."
+The criticism concerns Rowling's gender-critical views on transgender people and her role as an executive producer of the series. [PinkNews](https://thepinknews.com/2026/02/16/harry-potter-johnny-flynn-criticised-jk-rowling-controversy) used the word "spineless" in its February 16, 2026 report on the backlash. One of the social media users it quoted made the career argument. "It's so shamelessly selfish to put your career and money ahead of trans lives." Another took issue with the answer itself. "To say it is an important conversation to have, but offer nothing to it, no argument, no point of view or belief, is just a waste of air."
 
 Radio Times reported in September 2026 that some pro-trans activists had criticised him for working with Rowling at all. "Of course I have feelings about that, but I want to talk about the gratitude I feel at being able to do what I do," he replied.
 
@@ -351,7 +351,9 @@ All of that is real, and an anxious Nine and a Six can look alike from outside.
 
 The difference is what settles the fear. A Six settles it by finding something safe to hold: a trusted authority, a clear plan, an ally, a guarantee. Flynn's fear, in the scenes he describes most fully, settles when he gives up his own position and merges.
 
-The best test is _Ripley_. Steven Zaillian arrived with a precise plan, the kind of structure that steadies a Six. Flynn told [The Times in April 2024](https://www.nzherald.co.nz/entertainment/johnny-flynn-ripley-it-was-my-hardest-job-ever/NOQ2LCLQVBCQVHA4GEJXULKKPE/) it was "the hardest filming experience I've had," and he prefers "directors who say, 'I don't know what this is; let's find out together.'" Then he gave his reason: "Because I come from theatre I have a sense of ownership." He wants no authority to follow, only a shared making his part can dissolve into.
+On _Ripley_, Steven Zaillian knew exactly what he wanted. Flynn had to guess. He told [The Times in April 2024](https://www.nzherald.co.nz/entertainment/johnny-flynn-ripley-it-was-my-hardest-job-ever/NOQ2LCLQVBCQVHA4GEJXULKKPE/) it was "the hardest filming experience I've had." Sometimes, he said, "it felt like playing darts in the dark." A Six could struggle with a plan only the director could see.
+
+What tilts the balance toward Nine is the alternative Flynn volunteered. He prefers "directors who say, 'I don't know what this is; let's find out together.'" He was happy to work without a clear answer if they could find it together. "Because I come from theatre I have a sense of ownership," he explained.
 
 _The Idiot(s)_ points the same way. He did say "We will do whatever you say and we will trust you and we'll all be in this together," but the directors offered no safe plan, only days off the script. What ended his panic was the Fool and what he needed "to get out of myself."
 

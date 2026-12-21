@@ -7,12 +7,12 @@ description: >-
   well. Why the Pitch Perfect and Hunting Wives star is an Enneagram Type 3, not
   a 6.
 author: DJ Wayne
-date: '2026-11-30'
+date: '2026-12-21'
 loc: 'https://9takes.com/personality-analysis/brittany-snow'
-lastmod: '2026-11-30'
+lastmod: '2026-12-21'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '3'
 type:
   - movieStar
@@ -122,25 +122,25 @@ production_pretext:
     - regenerate_famous_types
     - image_check
   blockers: []
+path: src/blog/people/drafts/Brittany-Snow.md
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-12-01_02-21-50-166_Brittany-Snow
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-21_15-36-34-250_Brittany-Snow
 content_quality:
-  evidence: 8.3
-  enneagram: 8.2
-  originality: 8.6
+  evidence: 8.5
+  enneagram: 8.5
+  originality: 8.5
   writing: 8
-  durability: 8.2
-  hook: 8.8
-  discoverability: 8.3
-  overall: 8.3
-  letter: B
+  durability: 8.5
+  hook: 9
+  discoverability: 8
+  overall: 8.5
+  letter: B+
   rubric_version: 3
-  graded_at: '2026-12-01'
+  graded_at: '2026-12-21'
   caps_applied: []
   needs_review: false
-  content_sha256: b87679ccdd24deaab5dccbc36774a3f679f6e8f00ec1fdd0716788269c8b32fa
-path: src/blog/people/drafts/Brittany-Snow.md
+  content_sha256: b13490781a7b216656b3566acbb9c9d39a4f28e28250f8c0708e058508ea649e
 ---
 
 In November 2026, Brittany Snow, Chloe from _Pitch Perfect_ and the lead of Netflix's _The Hunting Wives_, sat down on _Armchair Expert_ to promote the show's second season. About twelve minutes in, while she was talking to co-host Monica Padman, Dax Shepard slipped some nicotine into his mouth. Snow caught it.
@@ -163,7 +163,7 @@ Brittany Snow is an Enneagram Type 3, the Achiever. She says she learned as a ba
 
 Threes sit in the heart triad with Twos and Fours. The heart types run on shame, the quiet worry that you aren't worth much as you are. Gut types organize around anger and head types around fear. Heart types keep asking how they are coming across: Twos answer by giving, Fours by standing apart, and Threes by becoming whatever succeeds.
 
-Snow's origin story is a heart account. The watching she describes began as reading everyone's feelings and making them "really happy," with love as the payoff. Shepard's gloss, that she could "control the temperature in the room," fits: the control she describes kept the room happy and the love coming.
+Snow's origin story is a heart account. The watching she describes began as reading everyone's feelings and making them "really happy," with love as the payoff. One host's observation that she could "control the temperature in the room" fits here. The control she describes kept the room happy and the love coming.
 
 The [Three's](/enneagram-corner/enneagram-type-3) pattern runs in plain steps:
 
@@ -218,7 +218,7 @@ At 23 she stopped. She spent a year in outpatient treatment, and she told SELF, 
 
 The way back was rough. On NBC's _Harry's Law_ in 2011, she "was usually unable to speak on set," InStyle reported in 2019. On _Armchair Expert_ she said simply, "I got fired," and added, "It was too soon for me to go back to work."
 
-Shepard asked, "Were you having financial insecurity at that point?" Snow said no:
+One of the hosts asked, "Were you having financial insecurity at that point?" Snow replied:
 
 > "I mean, not really. Not to say that I wasn't like drowning in money or anything. I think my biggest concern was that I couldn't do the thing that I loved the most and that I know I was supposed to do."
 
@@ -311,7 +311,7 @@ For someone who once said she was running from "the just normalcy of just being,
 
 The [Six](/enneagram-corner/enneagram-type-6) case is the strongest rival, and Snow supplies most of it herself. Sixes want security: someone or something to trust, and a plan for what could go wrong. Their core fear is being left without support.
 
-She told Bustle, "I'm really hypervigilant about my surroundings and about noticing things," and called herself "really loyal and gullible." She told PEOPLE in 2025, "I'm sort of a nervous person by nature." She calls her old self in a tense room "controll-y, sheriff-y looking," and she says the scale "made me feel safe." On _Call Her Daddy_ she said, "I got an anxious attachment style for a good reason because I got a reward system."
+She told Bustle, "I'm really hypervigilant about my surroundings and about noticing things," and called herself "really loyal and gullible." She told PEOPLE in 2025, "I'm sort of a nervous person by nature." On _Armchair Expert_ she described a recent situation where she would usually act "very hypervigilantly." A host offered "controll-y." Snow picked up the word and added to it. "Controll-y, sheriff-y looking." She says the scale "made me feel safe." On _Call Her Daddy_ she said, "I got an anxious attachment style for a good reason because I got a reward system."
 
 She loves true crime. "If I can solve the murder before the detectives do, then I get like a high," she said on _Armchair Expert_. The automated transcript, which doesn't mark speakers, continues: "that means you're safe," "I will never be a victim of this," "I can see this coming." Someone says "Correct" partway through, so either she said it or agreed with it. She also gives relief as a reason: "If I'm thinking about someone else's problem and how to fix it, I don't necessarily have to be thinking about my own problems," she told Bustle.
 
@@ -323,7 +323,7 @@ A Six who learned early that the safest place was a happy room could produce muc
 
 The difference is what the love was conditional on. On _Call Her Daddy_ in March 2024, she described her childhood love as "very conditional," tied to "a reward system." The love she got hooked on in her twenties mattered because it ignored results: "If you fail, if you win." A Six who finds a protector prizes the protection. Snow prized not having to win to get it.
 
-The same link runs through her accounts across the years. In 2018 she said _Milkshake_ was about the idea "that what you do is more important than who you are." In 2024 she said, "when I wasn't, I didn't feel like myself." In 2026, asked by Shepard to talk about loving control, she described directing as "that validation and that high of putting a puzzle piece together," ending, "ah, I'm the best!"
+The same link runs through her accounts across the years. In 2018 she said _Milkshake_ was about the idea "that what you do is more important than who you are." In 2024 she said, "when I wasn't, I didn't feel like myself." In 2026, asked by a host to talk about loving control, she described directing as "that validation and that high of putting a puzzle piece together," ending, "ah, I'm the best!"
 
 A Six's crisis turns on losing support or certainty. Snow's turns, again and again, on worth that disappears when the achieving stops.
 

@@ -355,5 +355,33 @@
 			"status": "required",
 			"mustMention": ["upside-down|upside down", "lip-sync"]
 		}
+	],
+	"brittany-snow": [
+		{
+			"id": "2024-divorce-interview",
+			"label": "March 2024 discussion of Snow’s divorce and Stanaland’s denial of infidelity",
+			"status": "required",
+			"mustMention": [
+				"March 27, 2024",
+				"Call Her Daddy",
+				"Stanaland",
+				"denied cheating|never unfaithful"
+			]
+		}
+	],
+	"johnny-flynn": [
+		{
+			"id": "2026-rowling-remarks",
+			"label": "February 2026 comments about J.K. Rowling, the criticism and Flynn’s September response",
+			"status": "required",
+			"mustMention": [
+				"February 14, 2026",
+				"Rowling",
+				"important conversations",
+				"PinkNews",
+				"September 2026",
+				"gratitude"
+			]
+		}
 	]
 }

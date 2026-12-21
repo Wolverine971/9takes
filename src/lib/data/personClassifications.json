@@ -887,6 +887,18 @@
 		"why": "Internet comedian known for the Kombucha Girl meme and Royal Court.",
 		"source": "agent-draft"
 	},
+	"brittany-snow": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1986,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"brooke-monk": {
 		"home": ["creators", "lifestyle"],
 		"also": [],
@@ -2827,6 +2839,18 @@
 		"confidence": "high",
 		"why": "Actor famous for Pirates of the Caribbean and Edward Scissorhands.",
 		"source": "agent-draft"
+	},
+	"johnny-flynn": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1983,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
 	},
 	"jon-bernthal": {
 		"home": ["screen", "actors"],
