@@ -4,6 +4,8 @@
 
 ## Owner type call (2026-12-01)
 
+Confirmed 2026-12-21: DJ reconsidered 7 vs 3 and settled on **Type 3**. Published that day.
+
 DJ's read: Type 3. Live row 761 was still Type 8 on 2026-12-01. The draft was moved to the House-voice
 shape that day: committed type answer (heart triad, shame; read the room, become what it rewards, keep score), the 8 and 7 contests
 inside the Enneagram Rabbit Hole. Discriminator against 8: his scoreboard is other people's attention

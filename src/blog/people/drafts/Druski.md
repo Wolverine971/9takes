@@ -307,7 +307,9 @@ He explained the refusal to Bartlett in September 2026. "I'm going to show them 
 
 "Now they want to purchase these shows that we've made," he told Bartlett. Six days after the episode came out, [TIME reported](https://time.com/article/2026/09/30/druski-time100-next/) that Netflix had "snapped up" Collect & Praise, a series built on his [January 2026 megachurch-pastor sketch](https://religionnews.com/2026/01/20/druskis-viral-video-skit-sparks-criticism-on-megachurch-culture/).
 
-On November 2, Netflix, one of the companies that had turned him down, announced a [multiyear deal](https://thegrio.com/2026/11/02/druski-netflix-collect-and-praise/): 4Lifers would develop original shows only for Netflix, starting with Collect & Praise, co-starring Mike Epps and scheduled to premiere December 1. Netflix also licensed three of his YouTube series, including Coulda Been Love.
+On November 2, Netflix, one of the companies that had turned him down, announced a [multiyear deal](https://thegrio.com/2026/11/02/druski-netflix-collect-and-praise/): 4Lifers would develop original shows only for Netflix, starting with Collect & Praise, co-starring Mike Epps. Netflix also licensed three of his YouTube series, including Coulda Been Love.
+
+The show premiered December 1. A day later it was No. 3 on Netflix's U.S. TV chart, according to a tracker [cited by Popviewers](https://popviewers.com/druski-netflix-comedy-megachurch-netflix-hit/). Some critics were cooler. [What's on Netflix](https://www.whats-on-netflix.com/what-to-watch/collect-praise-review-druskis-netflix-comedy-waters-down-his-best-viral-skit/) gave it 1.5 out of 5 and called it "an unfunny watering down of one of the internet's most interesting comedy creators."
 
 The statement theGrio quoted from him was about reach: the deal would "give me the resources to build on that comedy foundation," and it was "a tremendous opportunity for our team at 4LIFERS Entertainment to expand our reach."
 

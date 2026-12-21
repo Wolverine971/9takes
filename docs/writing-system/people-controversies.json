@@ -383,5 +383,13 @@
 				"gratitude"
 			]
 		}
+	],
+	"clavicular": [
+		{
+			"id": "2026-ma-charges",
+			"label": "Massachusetts criminal case (next court date 2027-02-02; recheck after it)",
+			"status": "required",
+			"mustMention": ["pleaded not guilty", "presumed innocent"]
+		}
 	]
 }
