@@ -4,7 +4,7 @@ description: "Stop dating the wrong way for your personality. Decode your Enneag
 author: 'DJ Wayne'
 date: '2025-02-25'
 loc: 'https://9takes.com/enneagram-corner/enneagram-dating-guide-for-women'
-lastmod: '2025-07-18'
+lastmod: '2026-01-18'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

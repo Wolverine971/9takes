@@ -1,10 +1,10 @@
 ---
-title: 'Enneagram at Work: What Each Type Needs, Fears, Brings'
-description: 'The behaviors that frustrate you at work follow predictable patterns. Here are all 9 Enneagram types mapped to their workplace triggers, blind spots, and exactly what they need from a leader.'
+title: 'Enneagram Team Building: A Five-Step Workshop for Managers'
+description: 'Run a team exercise on what each person protects at work. Agree on feedback, handoffs and roles without assigning types to people.'
 author: 'DJ Wayne'
 date: '2023-03-27'
 loc: 'https://9takes.com/enneagram-corner/enneagram-workplace-team-building'
-lastmod: '2025-01-06'
+lastmod: '2026-04-15'
 changefreq: 'monthly'
 priority: '0.6'
 published: true
@@ -37,9 +37,11 @@ Greek statues constructing modern architectural structure together, each statue 
 
 <p class="firstLetter">"I don't understand why they did that."</p>
 
-Sound familiar?
+Try this at your next team meeting. Ask everyone to finish “I slow a project down when I'm trying to protect ___.” Compare the answers before anyone names a type.
 
-That coworker who derails every meeting with questions. The team member who avoids conflict like it's contagious. The boss who obsesses over tiny details when you just want the big picture.
+Jump to the [five-step workshop](#implementing-the-enneagram-in-your-team-a-5-step-action-plan). For a one-on-one conversation, use the [feedback guide by role](/enneagram-corner/enneagram-types-working-in-teams).
+
+Think of that coworker who derails every meeting with questions. The team member who avoids conflict like it's contagious. The boss who obsesses over tiny details when you just want the big picture.
 
 They're not trying to drive you crazy. They're speaking a different personality language.
 

@@ -5,7 +5,7 @@ description: 'Same love language, different motive. See the love language each E
 author: 'DJ Wayne'
 date: '2025-08-25'
 loc: 'https://9takes.com/enneagram-corner/love-languages-and-enneagram-types'
-lastmod: '2026-04-08'
+lastmod: '2026-10-04'
 changefreq: 'monthly'
 priority: '0.9'
 published: true

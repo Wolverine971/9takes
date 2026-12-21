@@ -5,7 +5,7 @@ description: 'Type 1s set impossible standards. Type 5s hoard information. Type 
 author: 'DJ Wayne'
 date: '2026-03-21'
 loc: 'https://9takes.com/pop-culture/tech-titans-leadership-styles'
-lastmod: '2026-05-07'
+lastmod: '2026-07-28'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

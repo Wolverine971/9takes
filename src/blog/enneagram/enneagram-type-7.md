@@ -5,7 +5,7 @@ description: "Can't stop planning the next adventure before finishing this one? 
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-7'
-lastmod: '2026-01-29'
+lastmod: '2026-05-05'
 changefreq: 'weekly'
 priority: '0.6'
 published: true

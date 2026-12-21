@@ -1,7 +1,7 @@
 ---
 title: "Kai Cenat: The Psychology Behind Twitch's Perpetual Motion Machine"
-meta_title: "Why Kai Cenat Can't Stop Moving: His Personality Explained"
-description: "Why can't Kai Cenat slow down? We decode the Type 7 drive behind the chaos, Mafiathon, burnout, and his search for peace when the camera turns off."
+meta_title: "Kai Cenat’s Personality and the Case for Enneagram 7"
+description: "What keeps Kai Cenat looking for the next challenge? We weigh the energy of Mafiathon against his comments about life away from the stream."
 author: 'DJ Wayne'
 date: '2025-03-25'
 loc: 'https://9takes.com/personality-analysis/kai-cenat'

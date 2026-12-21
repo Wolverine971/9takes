@@ -1,11 +1,11 @@
 ---
 title: 'Tech Titans Through the Enneagram: A Series on the Personality Types Shaping the Future'
-meta_title: 'Tech CEO Enneagram Types - Complete Analysis Series'
-description: "A series mapping the personality patterns behind Silicon Valley's most consequential decisions. From the AI wars to Google succession, fallen founders, and why your favorite platform feels the way it does."
+meta_title: 'Tech CEOs and Founders by Enneagram Type'
+description: 'Compare 9takes’ readings of tech founders and CEOs, from Steve Jobs and Tim Cook to Elon Musk. Explore the leadership choices behind each interpretation.'
 author: 'DJ Wayne'
 date: '2026-03-04'
 loc: 'https://9takes.com/pop-culture/tech-titans-enneagram-analysis'
-lastmod: '2026-05-07'
+lastmod: '2026-12-21'
 changefreq: 'monthly'
 priority: '0.6'
 published: true
@@ -44,15 +44,13 @@ path: src/blog/pop-culture/tech-titans-enneagram-analysis.md
 	import QuickAnswer from "$lib/components/blog/callouts/QuickAnswer.svelte";
 </script>
 
-<QuickAnswer question="What Enneagram types run the tech industry?">
-Tech is disproportionately shaped by Type 5 systems thinkers, Type 8 challengers, Type 3 executors, Type 6 contrarians, Type 1 standard-setters, Type 4 vision-casters, and Type 9 maintainers. The pattern matters because each type solves different problems and misses different human costs. The types missing from tech explain many of its blind spots.
+<QuickAnswer question="Which Enneagram types show up among tech founders and CEOs?">
+Our profiles include Steve Jobs and Tim Cook as Type 1, Brian Chesky as Type 3 and Jensen Huang as Type 6. The table links each interpretation to a profile. These are readings of public decisions and interviews. The list cannot establish how common a type is across tech.
 </QuickAnswer>
 
-<p class="firstLetter">The tech industry isn't shaped by ideas. It's shaped by the personality types of the people who have the power to execute them.</p>
+<p class="firstLetter">How do Steve Jobs and Tim Cook end up in the same row of the Enneagram? One pushed on the details of a product. The other pushed on the details of the operation that gets it into your hands.</p>
 
-The major tech leaders, founders, and cautionary cases keep clustering around the same few Enneagram patterns. Every major decision (which AI gets built, which platform gets funded, which industry gets disrupted) is filtered through the psychological wiring of a small group of people whose personality patterns are surprisingly predictable.
-
-This series maps those patterns. Not as gossip. As intelligence.
+Start with a leader in the table, or [browse the series](#the-series) by the decision you care about. Try comparing the founder and the person who took over.
 
 ## The Complete Tech Titan Map
 
@@ -102,11 +100,9 @@ Facebook feels like surveillance. Amazon feels frictionless. Twitter felt unmana
 
 Apple replaced a 1 with a 1. Microsoft replaced a 5 with a 5. Google replaced its founders with a 9. The successor's personality type reveals what the company actually needed (stability, empathy, or diplomacy) and what it was willing to sacrifice: magic, killer instinct, or ambition.
 
-### 4. The PayPal Mafia: How One Company Produced More Tech Billionaires Than Any Startup in History (Coming soon)
+### 4. The PayPal founders and the bets they made next
 
-**Cast**: Peter Thiel (Type 6) + Elon Musk (Type 5) + David Sacks (Type 6)
-
-Two 6s and a 5 walked into a startup. Then they split up and conquered separate empires. The PayPal Mafia isn't a network. It's a loyalty structure forged by specific personality types under specific pressure. Thiel's contrarian threat-detection. Musk's systems obsession. Sacks' operational loyalty. The personality dynamics that made PayPal a billionaire factory.
+[Peter Thiel](/personality-analysis/peter-thiel) and [David Sacks](/personality-analysis/david-sacks) both appear in our Type 6 column. Compare Thiel's interest in overlooked threats with the emphasis Sacks places on trusted networks. Then look at [Elon Musk](/personality-analysis/elon-musk), our Type 5 reading. Which decisions make more sense as a bid to understand a system, and which depend on knowing whom to trust?
 
 ### 5. [The Disruptors: Why Type 8s Break Industries and Type 5s Decode Them](/pop-culture/tech-titans-disruptors)
 

@@ -2,12 +2,9 @@
 title: >-
   Inde Navarrette, Obsession's Nikki: An Open Case, Leading Read Enneagram Type
   6
-meta_title: 'Inde Navarrette Personality Type: Open Case, Leading Read Type 6'
+meta_title: "Inde Navarrette’s Personality: Enneagram 6 or 3?"
 persona_title: The Horror Lead Who Had to Learn to Scream
-description: >-
-  Inde Navarrette told Obsession's director she didn't know how to scream, then
-  wouldn't rehearse her freakouts for him. Leading read: Type 6, nearly tied
-  with 3.
+description: "What does Inde Navarrette’s approach to filming Obsession suggest about her personality? We weigh the evidence for Enneagram Type 6 against Type 3."
 author: DJ Wayne
 date: '2026-10-22'
 loc: 'https://9takes.com/personality-analysis/inde-navarrette'

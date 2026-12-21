@@ -4,7 +4,7 @@ description: "Looksmaxxing optimizes what people see for three seconds. Personal
 author: 'DJ Wayne'
 date: '2025-05-22'
 loc: 'https://9takes.com/enneagram-corner/personality-maxing'
-lastmod: '2026-01-18'
+lastmod: '2026-04-16'
 changefreq: 'monthly'
 priority: '0.9'
 published: true

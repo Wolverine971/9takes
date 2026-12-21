@@ -439,7 +439,7 @@ Ask a Question on 9takes
 <h2 class="mb-6 text-2xl font-bold">Related Reading</h2>
 <div class="prose prose-lg max-w-none">
 
-- **[Neurodiversity vs. Personality: Stop Looking for Labels, Start Looking Inward](/enneagram-corner/neurodiversity-vs-personality)** — Part 1: Why TikTok self-diagnosis misses the point
+- **[Neurodiversity vs. Personality: What the Label Can't Tell You](/enneagram-corner/neurodiversity-vs-personality)** — Part 1: Why TikTok self-diagnosis misses the point
 - **[Enneagram and ADHD: Which Types Struggle Most](/enneagram-corner/enneagram-and-adhd-which-types-struggle-most)** — How ADHD intersects with each Enneagram type
 - **[Mental Health Risks by Enneagram Type](/enneagram-corner/enneagram-and-mental-illness)** — Understanding each type's predispositions
 - **[Shadow Work by Enneagram Type](/enneagram-corner/shadow-work-by-enneagram-type)** — The growth work that starts after you name the pattern

@@ -39,27 +39,24 @@
 	let tocContent = $state('');
 </script>
 
-<!-- Crisis Notice Banner -->
-<div class="crisis-notice">
-	<strong>Crisis Resources:</strong> If you need immediate help, please call the National Suicide
-	Prevention Lifeline at <strong>988</strong> or Crisis Text Line by texting HOME to
-	<strong>741741</strong>.
-</div>
+<!-- One help box for every mental-health post (DJ, 2026-12-21: the old red banner
+     plus a separate "educational purposes only" box stacked two warnings above the title). -->
+<aside class="crisis-notice" aria-label="Crisis help">
+	<p>
+		<strong>Need help now?</strong> In the US, call or text <strong>988</strong> or text HOME to
+		<strong>741741</strong>. Call <strong>911</strong> if someone is in immediate danger. Elsewhere,
+		<a href="https://findahelpline.com" target="_blank" rel="noopener"
+			>find a free line in your country</a
+		>.
+	</p>
+	<p class="crisis-notice-fine">This page is education, not a substitute for professional care.</p>
+</aside>
 
 <article class="blog" id="blogA" {@attach trackArticleHtml((html) => (tocContent = html))}>
 	<div class="article-header">
 		<BlogPageHead data={data.frontmatter} slug={`enneagram-corner/mental-health/${data.slug}`} />
 		<ArticleTitle title={data.frontmatter.title} />
 		<ArticleSubTitle metaData={data.frontmatter} />
-	</div>
-
-	<!-- Disclaimer Box -->
-	<div class="disclaimer-box">
-		<p>
-			<strong>Important:</strong> This content is for educational purposes only and should not replace
-			professional mental health care. If you're struggling, please reach out to a qualified mental health
-			professional.
-		</p>
 	</div>
 
 	{#if data?.frontmatter?.pic}
@@ -142,33 +139,28 @@
 		text-align: center;
 		max-width: 800px;
 
+		p {
+			margin: 0;
+		}
+
 		strong {
 			font-weight: 700;
+		}
+
+		a {
+			color: inherit;
+			text-decoration: underline;
+		}
+
+		.crisis-notice-fine {
+			margin-top: 0.35rem;
+			font-size: var(--font-size-sm);
+			opacity: 0.85;
 		}
 	}
 
 	.article-header {
 		margin-bottom: 2rem;
-	}
-
-	/* Cold Light: no yellow. The disclaimer is a quiet indigo-barred note. */
-	.disclaimer-box {
-		background-color: var(--surface);
-		border-left: 3px solid var(--accent);
-		padding: 1rem;
-		margin: 1.5rem auto;
-		max-width: 800px;
-		border-radius: 4px;
-
-		p {
-			margin: 0;
-			color: var(--text-muted);
-			line-height: 1.6;
-		}
-
-		strong {
-			color: var(--text);
-		}
 	}
 
 	.featured-image {

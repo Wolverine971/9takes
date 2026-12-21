@@ -4,7 +4,7 @@ description: 'Generic compliments fall flat. Learn what each Enneagram type want
 author: 'DJ Wayne'
 date: '2023-08-09'
 loc: 'https://9takes.com/enneagram-corner/biggest-compliments-to-give-each-enneagram-type'
-lastmod: '2025-12-03'
+lastmod: '2026-07-15'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

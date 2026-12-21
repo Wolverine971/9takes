@@ -1,6 +1,6 @@
 ---
-title: 'Enneagram Team Dynamics: Which Pairs Click, Which Implode'
-description: 'Some Enneagram pairs amplify each other. Others quietly destroy projects. Here are the high-synergy combinations to build teams around — and the volatile pairings that need conscious management before they blow up.'
+title: 'Enneagram Team Dynamics: How Type Pairs Handle Conflict'
+description: 'See why coworkers can disagree about quality, deadlines and help. Try practical ways to resolve conflicts between Types 1 and 7, 2 and 3, or 5 and 2.'
 author: 'DJ Wayne'
 date: '2023-04-01'
 loc: 'https://9takes.com/enneagram-corner/enneagram-team-dynamics'
@@ -34,13 +34,11 @@ here the project is endlessly debated. Good for legislation or
 
 -->
 
-<p class="firstLetter">Your team's biggest problems aren't technical. They're personal.</p>
+<p class="firstLetter">A One wants another pass at the proposal. A Seven already promised the client a draft by lunch. What does each think the word “draft” means?</p>
 
-That project three weeks behind? The meeting where nobody speaks up? The brilliant idea that died in committee? Look closer at who's in the room, not what's being said. The root cause is almost always two personality types running incompatible programs without realizing it.
+Try agreeing on what has to be accurate by noon and which details can wait until the client responds. That gives the One a quality standard and the Seven a way to keep the project moving.
 
-This guide maps the 81 possible Enneagram type pairings into three buckets: the high-synergy combinations that quietly carry teams, the productive tension pairings that spark innovation when managed, and the volatile combinations that need explicit guardrails before they detonate a project.
-
-You can't change who's on your team. You can change how they're paired and what each of them is expected to do.
+Jump to [three common coworker conflicts](#how-to-resolve-common-team-conflicts-by-type) or look up [how each type works as a boss, peer or direct report](/enneagram-corner/enneagram-types-working-in-teams). These examples are starting points for a conversation. Ask your colleagues what they need before assuming a pairing will work one way.
 
 ## How Do Different Enneagram Types Function in Teams?
 

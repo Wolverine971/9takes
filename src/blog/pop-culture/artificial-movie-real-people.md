@@ -5,7 +5,7 @@ description: "Is Artificial a true story? The real people behind Guadagnino's Op
 author: 'DJ Wayne'
 date: '2026-10-04'
 loc: 'https://9takes.com/pop-culture/artificial-movie-real-people'
-lastmod: '2026-10-26'
+lastmod: '2026-12-21'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

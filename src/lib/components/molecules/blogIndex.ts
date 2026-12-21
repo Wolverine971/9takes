@@ -36,8 +36,8 @@ export const blogDomains: { [key: string]: BlogDomain } = {
 			},
 			{
 				slug: 'enneagram-type-2',
-				title: "Why You Can't Say No (Type 2 People-Pleasing)",
-				description: 'Type 2 deep dive - people-pleasing, boundaries, and needs',
+				title: 'Enneagram Type 2 (The Helper): Traits, Wings and Needs',
+				description: 'Offering help, setting boundaries and asking for care',
 				lastmod: '2025-10-23',
 				tags: ['nine-types', 'type-2', 'people-pleasing', 'boundaries']
 			},
@@ -100,8 +100,8 @@ export const blogDomains: { [key: string]: BlogDomain } = {
 			},
 			{
 				slug: 'enneagram-concepts',
-				title: 'Enneagram Concepts: Your Personality Decoded',
-				description: 'Nine personalities, instincts, wings, and connecting lines',
+				title: 'Enneagram Concepts: Types, Wings, Instincts and Arrows',
+				description: 'The nine types and how the main parts of the Enneagram fit together',
 				lastmod: '2024-08-10',
 				tags: ['overview', 'concepts', 'theory', 'fundamentals']
 			},
@@ -397,8 +397,8 @@ export const blogDomains: { [key: string]: BlogDomain } = {
 			},
 			{
 				slug: 'neurodiversity-vs-personality',
-				title: 'Neurodiversity vs. Personality',
-				description: 'Understanding labels vs. personality patterns',
+				title: 'Neurodiversity vs. Personality: What’s the Difference?',
+				description: 'Five questions about context, effort and support',
 				lastmod: '2025-05-26',
 				tags: ['mental-health', 'neurodiversity', 'identity', 'self-understanding']
 			},
@@ -447,14 +447,14 @@ export const blogDomains: { [key: string]: BlogDomain } = {
 			},
 			{
 				slug: 'enneagram-types-working-in-teams',
-				title: 'Enneagram Types Working in Teams',
+				title: 'Enneagram at Work: Each Type as Boss, Peer or Direct Report',
 				description: 'How each type communicates and collaborates',
 				lastmod: '2025-05-26',
 				tags: ['workplace', 'teams', 'collaboration', 'communication']
 			},
 			{
 				slug: 'enneagram-workplace-team-building',
-				title: 'Transforming Workplace Teams Using Enneagram',
+				title: 'Enneagram Team Building: A Five-Step Workshop for Managers',
 				description: "Leader's guide to personality-driven collaboration",
 				lastmod: '2025-03-10',
 				tags: ['workplace', 'team-building', 'leadership', 'productivity']
@@ -568,8 +568,8 @@ export const blogDomains: { [key: string]: BlogDomain } = {
 			},
 			{
 				slug: 'astrology-and-the-enneagram',
-				title: 'Astrology Meets Enneagram',
-				description: 'Combining cosmic and personality insights',
+				title: 'Enneagram and Astrology: Zodiac Sign Comparison Chart',
+				description: 'Look up themes by zodiac sign or by Enneagram type',
 				lastmod: '2025-10-23',
 				tags: ['resources', 'astrology', 'integration', 'systems']
 			},

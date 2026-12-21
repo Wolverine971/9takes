@@ -1,8 +1,8 @@
 ---
 title: 'Nara Smith: Enneagram Type 8 and the Frame She Controls'
-meta_title: 'Why Nara Smith Rejects the Tradwife Label: Enneagram Type 8'
+meta_title: "Nara Smith’s Personality Through Enneagram Type 8"
 persona_title: 'The Whisper That Never Asks'
-description: 'Why does Nara Smith reject the tradwife label she built a business on? An Enneagram Type 8 read of the whisper, the frame, and eight months of silence.'
+description: "Why does Nara Smith push back on the tradwife label? We explore the contrast between her quiet cooking videos and her insistence on defining her own work."
 author: 'DJ Wayne'
 date: '2026-08-04'
 loc: 'https://9takes.com/personality-analysis/Nara-Smith'

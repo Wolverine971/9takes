@@ -343,7 +343,9 @@
 	let faqId = $derived(`${typeUrl}#faq`);
 
 	let seoTitle = $derived(
-		`${peopleCount} Famous Enneagram Type ${data.slug}s: ${typeInfo.name} (Examples & Analyses)`
+		data.slug === '1'
+			? `${peopleCount} Enneagram Type 1 Celebrities and Famous People`
+			: `${peopleCount} Famous Enneagram Type ${data.slug}s: ${typeInfo.name} (Examples & Analyses)`
 	);
 	// Lands at 136-154 chars for every type at any count from 1 to 150.
 	let seoDescription = $derived(

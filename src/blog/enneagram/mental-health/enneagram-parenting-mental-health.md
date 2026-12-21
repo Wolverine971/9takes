@@ -4,7 +4,7 @@ description: "The withdrawn child might be processing — or spiraling. The 'per
 author: 'DJ Wayne'
 date: '2025-08-25'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-parenting-mental-health'
-lastmod: '2026-03-10'
+lastmod: '2026-04-16'
 changefreq: 'monthly'
 priority: '0.8'
 published: true

@@ -1,8 +1,8 @@
 ---
 title: "Hozier: The Poetic Soul Behind Ireland's Most Moving Songwriting"
 persona_title: "Ireland's Devotional Mourner"
-meta_title: "Why Hozier Keeps Turning Pain Into Art"
-description: "Discover the psychological depth behind Hozier's melancholic genius. Explore how his Type 4 personality shapes his music, activism, and poetic vision."
+meta_title: "Hozier’s Personality Through Enneagram Type 4"
+description: "Why pair love songs with political protest? Hozier’s lyrics, interviews and activism offer a way to explore the case for Enneagram Type 4."
 author: 'DJ Wayne'
 date: '2025-12-09'
 loc: 'https://9takes.com/personality-analysis/hozier'

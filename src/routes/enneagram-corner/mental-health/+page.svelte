@@ -20,19 +20,19 @@
 	const benefitCards = [
 		{
 			title: 'Different types break differently',
-			body: 'Type 1 burns out as moral failure. Type 4 falls into identity collapse. Type 6 spirals into anxiety. Same diagnosis, different lived experience.'
+			body: 'A burned-out Type 1 reads it as moral failure. A struggling Type 4 feels their identity cracking. A stressed Type 6 spirals into worst cases. Same diagnosis, different lived experience.'
 		},
 		{
 			title: 'Symptoms get hidden by personality',
-			body: "Type 7 covers depression with plans. Type 8 with control. Type 9 by going quiet. If you don't know the type, you miss it, including in yourself."
+			body: "Type 7 often covers depression with plans. Type 8 with control. Type 9 by going quiet. If you don't know the pattern, it's easy to miss, including in yourself."
 		},
 		{
-			title: 'What helps is type-specific',
-			body: "Type 5s need a framework before they'll engage. Type 2s need permission to receive care. Type 8s need to be the agent of their own recovery. Same therapy, different doors in."
+			title: 'Asking for help looks different too',
+			body: "A Type 5 often wants to understand the framework before they'll engage. A Type 2 may need permission to receive care. A Type 8 wants to stay in charge of their own recovery. The treatment comes from a professional. The type shows you the door in."
 		},
 		{
-			title: 'You can see it coming',
-			body: 'Each type has a predictable path into stress and a predictable path out. Knowing yours means catching the slide weeks before it hits the wall.'
+			title: 'You can learn your slide',
+			body: 'Each type tends to follow a familiar path into stress. Knowing yours means noticing the early signs, like the extra hours or the canceled plans, before you hit the wall.'
 		}
 	];
 
@@ -41,7 +41,7 @@
 	const typeData = [
 		{
 			vulnerabilities: [
-				'The inner critic that mutates into clinical anxiety',
+				'An inner critic that gets louder until it runs every decision',
 				'Compulsions disguised as "high standards"',
 				'Burnout that reads to them as moral failure'
 			],
@@ -60,13 +60,13 @@
 			strengths: [
 				'A real support network, already built',
 				'Emotional fluency most types are still learning',
-				'Helping others is genuinely metabolizing for them'
+				'Knows how to show up for people, and can learn to let people show up for them'
 			]
 		},
 		{
 			vulnerabilities: [
 				'Workaholism that the culture keeps applauding',
-				'Depression that hits when the achievements stop landing',
+				'A low that can hit when the achievements stop landing',
 				'The body sending the bill the mind refused to read'
 			],
 			strengths: [
@@ -77,8 +77,8 @@
 		},
 		{
 			vulnerabilities: [
-				'Major depressive episodes triggered by identity rupture',
-				'Emotion intensity that spills into dysregulation',
+				'Depression that can set in when their sense of self cracks',
+				'Feelings so intense they swamp the whole day',
 				'A shifting sense of self that can feel terrifying inside'
 			],
 			strengths: [
@@ -89,19 +89,19 @@
 		},
 		{
 			vulnerabilities: [
-				'Social anxiety mistaken for "just an introvert"',
+				'Withdrawal everyone writes off as "just an introvert"',
 				'Avoidance that quietly shrinks the life',
-				'Dissociation as the default exit door'
+				'Retreating into their head as the default exit door'
 			],
 			strengths: [
-				'Will research their condition cold',
+				"Will research what they're up against, cold",
 				'Self-sufficient in a way that survives bad therapists',
-				'Understanding the mechanism is half their healing'
+				'Once they understand how it works, they commit to the work'
 			]
 		},
 		{
 			vulnerabilities: [
-				'Generalized anxiety humming under everything',
+				'Worry humming under everything',
 				'Catastrophizing that feels like prudence',
 				'Hypervigilance the body never gets to put down'
 			],
@@ -113,8 +113,8 @@
 		},
 		{
 			vulnerabilities: [
-				'ADHD-like overload from constant tab-switching',
-				'Addiction risk hiding inside "having fun"',
+				'Overload from constant tab-switching',
+				'Escape habits hiding inside "having fun"',
 				'Depression masked by motion until it stops them cold'
 			],
 			strengths: [
@@ -127,7 +127,7 @@
 			vulnerabilities: [
 				'Rage as the only emotion that feels safe to feel',
 				'Vulnerability avoided until it bursts the seam',
-				'Stress that lands in the body: heart, gut, blood pressure'
+				'Stress they push through until the body forces a stop'
 			],
 			strengths: [
 				'Unstoppable once they decide to do the work',
@@ -137,12 +137,12 @@
 		},
 		{
 			vulnerabilities: [
-				'Clinical depression hiding behind "I\'m fine"',
-				'Dissociation that reads to others as calm',
-				"Chronic fatigue that nobody sees because nobody's told"
+				'Depression hiding behind "I\'m fine"',
+				'Numbness that reads to others as calm',
+				"Exhaustion nobody sees because nobody's been told"
 			],
 			strengths: [
-				'Holistic approach: nothing single-modality survives them',
+				'Open to more than one kind of help at a time',
 				'Natural mediator who can hold both sides of an inner conflict',
 				'Steady pace that finishes long after the dramatic types quit'
 			]
@@ -197,7 +197,8 @@
 						How each type breaks, and what it brings back
 					</h2>
 					<p class="band-sub">
-						Where each type tends to break, and what tends to put it back together.
+						Where each type tends to break under stress, and what it brings to getting better.
+						Patterns to watch for, not diagnoses.
 					</p>
 				</header>
 				<nav class="type-jump" aria-label="Jump to a type">

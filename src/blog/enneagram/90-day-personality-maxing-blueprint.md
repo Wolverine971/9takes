@@ -4,7 +4,7 @@ description: 'A 90-day system for maxing your personality — perspective-taking
 author: 'DJ Wayne'
 date: '2025-09-02'
 loc: 'https://9takes.com/enneagram-corner/90-day-personality-maxing-blueprint'
-lastmod: '2025-12-04'
+lastmod: '2026-05-19'
 changefreq: 'monthly'
 priority: '1.0'
 published: true

@@ -357,7 +357,7 @@
 		<li>
 			<a href="/enneagram-corner/depression-patterns-by-enneagram-type"
 				>Depression Patterns by Type</a
-			>: how Type 4 melancholy turns clinical
+			>: when Type 4 melancholy needs more than reflection
 		</li>
 		<li>
 			<a href="/enneagram-corner/enneagram-and-mental-illness">Enneagram and Mental Illness</a>:
@@ -531,13 +531,13 @@
 		</li>
 		<li>
 			<a href="/enneagram-corner/mental-health/enneagram-anxiety-complete-guide"
-				>Enneagram Anxiety Management Guide</a
-			>: the playbook tuned for Type 6 specifically
+				>Anxiety and the Enneagram</a
+			>: why Type 6 isn't the only anxious type, and how the worry looks different in each
 		</li>
 		<li>
-			<a href="/enneagram-corner/mental-health/enneagram-anxiety-complete-guide"
-				>Anxiety and the Enneagram</a
-			>: how anxiety actually differs between types
+			<a href="/enneagram-corner/why-you-cant-stop-overthinking-enneagram"
+				>Why You Can't Stop Overthinking</a
+			>: the worst-case loop a Type 6 runs, and how to interrupt it
 		</li>
 		<li>
 			<a href="/enneagram-corner/enneagram-mental-health-flags">Mental Health Flags by Type</a>:
@@ -619,7 +619,8 @@
 			breakdown of restlessness, FOMO, and what they're really running from
 		</li>
 		<li>
-			<a href="/enneagram-corner/enneagram-and-adhd-which-types-struggle-most">Enneagram and ADHD</a
+			<a href="/enneagram-corner/enneagram-and-adhd-which-types-struggle-most"
+				>Enneagram and ADHD: Which Types Struggle Most</a
 			>: how Type 7 patterns overlap with ADHD, and how they differ
 		</li>
 		<li>

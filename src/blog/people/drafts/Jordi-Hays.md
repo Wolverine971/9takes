@@ -1,8 +1,8 @@
 ---
 title: 'Jordi Hays: The Type 3 Scoreboard Behind TBPN'
-meta_title: 'Jordi Hays: The TBPN Showman Who Takes the Work Seriously'
+meta_title: "Jordi Hays’s Personality Through Enneagram Type 3"
 persona_title: "Tech's Serious Showman"
-description: 'Jordi Hays co-hosts TBPN, the live tech show OpenAI bought in April 2026. Six hours of prep for three on air shows the Type 3 scoreboard behind the act.'
+description: "A live tech show can look effortless. The work Jordi Hays puts into TBPN before the cameras roll is a clue to why we read him as an Enneagram Type 3."
 author: 'DJ Wayne'
 date: '2026-03-21'
 loc: 'https://9takes.com/personality-analysis/jordi-hays'

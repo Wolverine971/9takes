@@ -4,7 +4,7 @@ description: 'Get straight answers about the Enneagram personality system. From 
 author: 'DJ Wayne'
 date: '2023-02-10'
 loc: 'https://9takes.com/enneagram-corner/enneagram-faqs'
-lastmod: '2025-08-15'
+lastmod: '2026-05-07'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

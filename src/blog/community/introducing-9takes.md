@@ -4,7 +4,7 @@ description: 'A Q&A platform where you answer before you read, built to surface 
 author: 'DJ Wayne'
 date: '2023-04-17'
 loc: 'https://9takes.com/community/introducing-9takes'
-lastmod: '2026-03-12'
+lastmod: '2026-06-11'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

@@ -4,7 +4,7 @@ description: 'Therapy outcomes depend on goals, clinical needs, therapist fit, p
 author: 'DJ Wayne'
 date: '2026-01-30'
 loc: 'https://9takes.com/enneagram-corner/why-therapy-doesnt-work-the-same-for-every-type'
-lastmod: '2026-04-01'
+lastmod: '2026-07-16'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

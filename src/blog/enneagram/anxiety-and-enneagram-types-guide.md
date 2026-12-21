@@ -1,6 +1,6 @@
 ---
 title: 'Why Your Anxiety Is Different (And What Actually Works for Your Type)'
-description: 'Your anxiety has a pattern. Discover how each Enneagram type experiences anxiety differently—and get practical strategies that actually work for your wiring.'
+description: 'Compare nine examples of worry and find questions you can bring to a conversation about anxiety with a qualified professional.'
 author: 'DJ Wayne'
 date: '2026-02-01'
 loc: 'https://9takes.com/enneagram-corner/anxiety-and-enneagram-types-guide'
@@ -371,9 +371,11 @@ The core fear? Being helpless, incompetent, or having too many demands placed on
 
 **How anxiety actually looks for Type 6:**
 
-This is THE anxiety type. Anxiety isn't an occasional visitor. It's the background hum of your existence.
+**Which Enneagram type is most prone to anxiety?**
 
-[Research shows](https://9takes.com/enneagram-corner/enneagram-and-mental-illness) that Type 6s have the highest correlation with anxiety (72% in one major study). This isn't a weakness; it's your wiring. You see threats others miss. You prepare for contingencies others ignore. The problem is when the threat-detection system never turns off.
+We don’t have reliable evidence to rank Enneagram types by anxiety risk. Type 6 descriptions often mention planning for uncertainty. That overlap cannot establish the rate of anxiety disorders.
+
+Read more about [the limits of personality and mental health research](/enneagram-corner/enneagram-and-mental-illness).
 
 The core fear? Being without guidance, support, or security. Worst-case scenario thinking feels like protection: if you imagine every possible disaster, you can prepare for it. But you can't actually prepare for everything. And the constant vigilance is exhausting.
 
@@ -567,7 +569,7 @@ You might find someone in the comments who gets it.
           "@type": "Question",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Type 6 has the highest correlation with anxiety (72% in research studies). Their core fear (being without guidance or security) leads to constant threat-scanning, worst-case scenario thinking, and difficulty trusting their own judgment. However, all types experience anxiety; it just manifests differently."
+            "text": "We don’t have reliable evidence to rank Enneagram types by anxiety risk. Type 6 descriptions often mention planning for uncertainty. That overlap cannot establish the rate of anxiety disorders."
           },
           "name": "Which Enneagram type is most prone to anxiety?"
         },

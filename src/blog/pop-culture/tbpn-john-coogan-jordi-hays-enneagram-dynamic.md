@@ -5,7 +5,7 @@ description: 'John Coogan brings curiosity. Jordi Hays makes it consequential. I
 author: 'DJ Wayne'
 date: '2026-07-15'
 loc: 'https://9takes.com/pop-culture/tbpn-john-coogan-jordi-hays-enneagram-dynamic'
-lastmod: '2026-07-15'
+lastmod: '2026-07-25'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

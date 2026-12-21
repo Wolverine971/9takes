@@ -5,7 +5,7 @@ description: "A Type 4 who needs to be the one. A Type 6 who needs to make it sa
 author: 'DJ Wayne'
 date: '2026-03-21'
 loc: 'https://9takes.com/pop-culture/tech-titans-ai-wars'
-lastmod: '2026-03-28'
+lastmod: '2026-11-17'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

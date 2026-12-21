@@ -1,6 +1,6 @@
 ---
 title: 'The Pattern-Breaking Guide to Fighting Depression'
-description: 'Decode the emotional mechanics behind depression using the Enneagram. Learn why each personality type gets stuck differently and discover type-specific escape routes.'
+description: 'Explore habits people notice when they feel low, questions for reflection and when to seek professional support for depression.'
 author: 'DJ Wayne'
 date: '2025-05-22'
 loc: 'https://9takes.com/how-to-guides/guide-to-fighting-depression'
@@ -100,7 +100,7 @@ path: src/blog/guides/guide-to-fighting-depression.md
           "name": "Which personality types are most prone to depression?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Some Enneagram research suggests Type 4s, Type 9s, and Type 1s may be more vulnerable to depression — through emotional intensity, numbness, and self-criticism respectively. However, all nine types can experience depression through different patterns."
+            "text": "We don’t have reliable evidence to rank Enneagram types by depression risk. People of any type can experience depression. A change in mood, interest or daily functioning is worth discussing with a health professional."
           }
         },
         {
@@ -797,7 +797,7 @@ Because personality shapes how you experience depression. The same advice that g
 
 ### Which personality types are most prone to depression?
 
-Some Enneagram research suggests Type 4s, Type 9s, and Type 1s may be more vulnerable — through emotional intensity, numbness, and self-criticism respectively. But all nine types experience depression through different patterns.
+We don’t have reliable evidence to rank Enneagram types by depression risk. People of any type can experience depression. A change in mood, interest or daily functioning is worth discussing with a health professional.
 
 ### How do I break out of my depression loop?
 

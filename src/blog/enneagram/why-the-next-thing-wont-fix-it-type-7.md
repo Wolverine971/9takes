@@ -1,18 +1,18 @@
 ---
 title: "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)"
-meta_title: 'The Type 7 Trap: Why Keeping Your Options Open Is Actually Your Cage'
-description: '16 famous Type 7s studied. Every one chased the next thing. None of them found fulfillment until they stopped. The 7 patterns that actually unlocked what they were searching for.'
+meta_title: 'Enneagram Type 7: Why the Next Thing Never Feels Enough'
+description: 'Compare 16 public profiles through the lens of Type 7. Try a short exercise to decide which project deserves a second week before starting another.'
 author: 'DJ Wayne'
 date: '2026-02-08'
 loc: 'https://9takes.com/enneagram-corner/why-the-next-thing-wont-fix-it-type-7'
-lastmod: '2026-02-09'
+lastmod: '2026-12-21'
 changefreq: 'monthly'
 priority: '0.6'
 published: true
 type: ['situational']
 subtopics: ['ambition', 'growth-plans']
 blog: true
-previewHtml: 'Every famous Type 7 chased the next thing. None of them found fulfillment until they stopped. After studying 16 Enthusiasts from Kevin Hart to Palmer Luckey to Bad Bunny, here are the 7 patterns that actually unlocked what they were searching for.'
+previewHtml: 'A Type 7 exercise for deciding when to stick with an idea, with examples from music, comedy and tech.'
 pic: 'alone-with-thoughts'
 path: src/blog/enneagram/why-the-next-thing-wont-fix-it-type-7.md
 quality_grade: 'B'
@@ -39,9 +39,11 @@ type-7-depth-not-novelty
 	import QuickAnswer from "$lib/components/blog/callouts/QuickAnswer.svelte";
 </script>
 
-<QuickAnswer question="Why do Type 7s keep chasing the next thing but never feel satisfied?">
-Because "keeping all options open" feels like freedom but functions as a cage. Every Enthusiast studied here chased novelty, variety, and the next experience. They broke through when they stopped running from one specific pain, committed deeply enough to transform it, and discovered that depth produces more joy than breadth ever did. The next thing won't fix it. Going deeper will.
+<QuickAnswer question="Why do Type 7s keep chasing the next thing?">
+A new idea has all the fun of possibility and none of the awkward parts of finishing. If you recognize that Type 7 pattern, ask what got uncomfortable in the project you were working on just before the new idea arrived.
 </QuickAnswer>
+
+**Try this for one week.** Choose one unfinished project. Write down the smallest piece you could show someone on Friday. When a new idea comes up, save it in a note and keep the Friday appointment. Then decide which idea deserves the next week.
 
 <p class="firstLetter">You've got seventeen browser tabs open. Three projects half-finished. A dozen ideas that each feel like they could be "the one." You're optimistic, energetic, endlessly curious. You've tried more things by 30 than most people try in a lifetime.</p>
 
@@ -51,9 +53,9 @@ You watch people with half your creativity and a tenth of your ideas build somet
 
 So what do they know that you don't?
 
-After studying 16 famous [Type 7 Enthusiasts](/enneagram-corner/enneagram-type-7), one pattern became undeniable: **every single one chased the next thing, and none found fulfillment until they stopped chasing and started staying.**
+I looked at 16 public figures we’ve profiled as [Type 7 Enthusiasts](/enneagram-corner/enneagram-type-7). These are interpretations of public careers. We can see which projects someone stuck with. We can't know from the outside when they felt fulfilled.
 
-The next thing wasn't the answer. Going deeper was. The Enneagram calls this integrating toward [Type 5](/enneagram-corner/enneagram-type-5), the Investigator: trading scattered breadth for focused depth. Every pattern below shows what that looks like in practice.
+The Enneagram calls one version of that shift integrating toward [Type 5](/enneagram-corner/enneagram-type-5), the Investigator. What if the freedom you're looking for comes from learning one thing well enough to improvise?
 
 <div style="overflow: hidden;">
 <MarqueeHorizontal displayList={[{name: 'at a party 🎉', link: '/enneagram-corner/enneagram-types-at-party'}, {name: 'in stress 😰', link: '/enneagram-corner/enneagram-types-in-stress'}, {name: 'being ghosted 👻', link: '/enneagram-corner/enneagram-types-being-ghosted'}, {name: 'self-sabotage 🔥', link: '/enneagram-corner/how-each-enneagram-type-self-sabotages-success'}, {name: 'communication styles 🙊', link: '/enneagram-corner/relationship-communication-guide'} ]} />
@@ -84,7 +86,7 @@ This analysis draws from profiles of 16 Enthusiasts across eras and domains:
 
 Your breakthrough doesn't come from finding the next exciting thing. **It comes from sitting with the one thing you've been avoiding.**
 
-Every 7 in this study had a specific pain they were outrunning. Not general discomfort. One wound.
+Some of these stories raise a personal question. Is there one uncomfortable feeling that keeps coming up just before you change course?
 
 [Kevin Hart's](/personality-analysis/kevin-hart) was his father. Absent, addicted, a source of deep shame. Hart's comedy was born from this pain, turning his dad into punchlines, using the audience's laughter as distance from the wound. But his _transformation_ came when he stopped performing the pain and faced the man behind it. He reconciled with his father. That shift changed not just his material, but his marriage, his parenting, everything.
 
@@ -98,7 +100,7 @@ The pattern isn't "face all your pain." It's sharper than that: **identify the O
 
 You don't need fewer options. You need the right container for your energy, one that channels the chaos instead of eliminating it.
 
-[Palmer Luckey](/personality-analysis/palmer-luckey) is the clearest example. At Oculus, he bounced between twenty ideas in a single meeting. Brilliant but scattered. Then he got fired from Facebook and built Anduril Industries. Same creativity. Same enthusiasm. But channeled into one domain: defense technology. An engineer who worked with him at both companies put it this way: "At Oculus, he'd bounce between twenty ideas in a meeting. Now he'll drill into one problem for days, even weeks, until he cracks it." Anduril is worth $30 billion. Not because Luckey got less creative, but because the container matched his energy.
+[Palmer Luckey](/personality-analysis/palmer-luckey) moved from virtual reality at Oculus to defense technology at Anduril. Both projects gave him a reason to explore different technologies in pursuit of one long-term goal.
 
 [Paul Graham](/personality-analysis/paul-graham) went from philosophy to computer science to art to startup founding. Scattered? Only if you miss the pattern. His container became Y Combinator: instead of making one big bet (which feels like a cage), he designed a system for making _many small bets_. Portfolio approach. Maximum optionality within a single vehicle. The dream structure for a 7.
 
@@ -112,7 +114,7 @@ This is the big one.
 
 You believe commitment means limitation. Choosing one thing means losing all the others. Settling down means settling.
 
-Every 7 in this study proved that wrong.
+Here are four different ways commitment can leave room to move.
 
 [Andrew Schulz](/personality-analysis/andrew-schulz) negotiated with commitment his whole life. Fear of limitation drove everything. Then he married Emma Turner. Went through IVF. Became a father. His comedy got _deeper_, not narrower. Commitment gave him new material, new dimensions, new reasons to push harder.
 
@@ -210,11 +212,7 @@ One way to start: set a timer for ten minutes. Sit somewhere quiet. No phone. No
 
 You don't have to face it all at once. You just have to stop running long enough to see what it is.
 
-Every 7 in this study found what they were looking for on the other side of the discomfort they kept running from. Not in the next experience. Not in the next pivot.
-
-In the depth they were afraid would trap them.
-
-It didn't trap them. It freed them.
+Come back to that Friday appointment. If you stayed with the project, which part got more interesting once you pushed past the first awkward bit? If you switched, what did the new idea let you put off?
 
 <svelte:head>
 
@@ -230,7 +228,7 @@ It didn't trap them. It freed them.
           "name": "Why do Type 7s keep chasing the next thing?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Type 7s fear being trapped in pain, boredom, or limitation. They keep their options open and chase new experiences as a defense mechanism against suffering they couldn't process, usually rooted in childhood. The constant motion feels like freedom but often becomes its own cage."
+            "text": "A new idea has all the fun of possibility and none of the awkward parts of finishing. If you recognize that Type 7 pattern, ask what got uncomfortable in the project you were working on just before the new idea arrived."
           }
         },
         {

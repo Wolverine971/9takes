@@ -1,11 +1,11 @@
 ---
 title: 'Enneagram Type 2: Helper - The One-Way Mirror'
-meta_title: "Why You Can't Say No (Type 2 People-Pleasing Exhaustion)"
-description: "Type 2s see everyone's needs in high definition while their own go dark. The one-way mirror, the invisible ledger, and how the mirror becomes a window."
+meta_title: 'Enneagram Type 2 (The Helper): Traits, Wings and Needs'
+description: 'What makes Enneagram Type 2 the Helper? Explore the wish to feel needed, the difference between 2w1 and 2w3, and how to ask for care in return.'
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-2'
-lastmod: '2025-01-29'
+lastmod: '2026-07-18'
 changefreq: 'weekly'
 priority: '0.6'
 published: true
@@ -41,8 +41,8 @@ type-2-empty-amphora
 
 </script>
 
-<QuickAnswer question="Why can't Type 2s say no?">
-Inside the Type 2 pattern, attention runs through a one-way mirror: everyone else's needs arrive in high definition while their own barely register. Somewhere along the way, giving became the currency that buys belonging, so a no feels like cutting the thread that keeps them loved. The blindness to their own needs is real. After years of tracking everyone else, the signal from inside arrives faint, late, or garbled. What looks like selflessness operates as a strategy for staying kept.
+<QuickAnswer question="What is Enneagram Type 2?">
+Type 2, the Helper, looks for connection by noticing what others need and offering support. The catch is that being needed can start to feel like the price of being loved. That makes it hard to say no, even when a Two would love someone else to take a turn.
 </QuickAnswer>
 
 **Read time**: 16 minutes | **Core fear**: Being unwanted, unworthy of being loved

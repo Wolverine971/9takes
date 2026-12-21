@@ -1,6 +1,6 @@
 ---
-title: 'The 9 Coworker Types: Each Enneagram as Boss, Peer, Report'
-description: "Every team has nine ways of working — and nine ways of falling apart. Here's what each Enneagram type brings, what to never do with them, and the feedback that actually lands."
+title: 'Enneagram at Work: Each Type as Boss, Peer or Direct Report'
+description: 'How to give feedback, divide work and handle friction with each Enneagram type. Find examples for managers, colleagues and direct reports.'
 author: 'DJ Wayne'
 date: '2023-03-26'
 loc: 'https://9takes.com/enneagram-corner/enneagram-types-working-in-teams'
@@ -25,11 +25,11 @@ quality_safety_gate: 'n/a'
 	import MarqueeHorizontal from "$lib/components/atoms/MarqueeHorizontal.svelte";
 </script>
 
-<p class="firstLetter">Some teams crush it. Others are slow-moving disasters where every meeting feels like a hostage situation.</p>
+<p class="firstLetter">A coworker asks for one more review on Friday afternoon. You hear “I don’t trust your work.” They’re thinking about the bug that slipped through last time.</p>
 
-The difference isn't skill or work ethic. It's that nine kinds of people are sitting at the same table speaking nine different operating languages, and nobody's translating.
+The [Enneagram](/enneagram-corner/enneagram-tldr) gives you a way to ask what each person is trying to protect. Try asking “What would you want us to catch before we ship?” A question about the risk is easier to answer than an accusation about trust.
 
-The [Enneagram](/enneagram-corner/enneagram-tldr) is the translator. Once you see the patterns — what each type brings, what breaks them, how they want to be told they're wrong — you can't unsee them.
+The same concern sounds different depending on who has the final say. With a boss, ask what would make the work ready to approve. With a peer, agree on who checks which part. With a direct report, explain what they can decide on their own.
 
 ## How Each Enneagram Type Works in a Team
 
@@ -53,7 +53,7 @@ Detail-oriented and demanding. Provides clear instructions and expects them foll
 
 Reliable and diligent. Goes above and beyond. May critique your work if it doesn't meet their standards. This comes from wanting the best outcome, not personal attack.
 
-**As a subordinate**
+**As a direct report**
 
 Follows processes meticulously. Expects clear direction. Gets frustrated when leadership seems inconsistent or when standards slip.
 
@@ -91,7 +91,7 @@ Supportive and nurturing. Creates positive, collaborative environments. May stru
 
 Friendly, attuned to emotions, will take on extra work to lighten your load. Goes out of their way to make you feel valued. May put others' needs ahead of their own deadlines.
 
-**As a subordinate**
+**As a direct report**
 
 Eager to help, quick to volunteer. Struggles with boundaries and saying no. May overcommit and burn out.
 
@@ -129,7 +129,7 @@ Sets high expectations and a fast pace. Goal-oriented, leads by example. Has lit
 
 Competitive and driven. Takes on high-visibility projects. Can be collaborative when it aligns with goals, but may view peers as rivals. May not naturally share credit.
 
-**As a subordinate**
+**As a direct report**
 
 Results-focused, eager to prove worth. Seeks challenging assignments and frequent recognition. May need guidance aligning personal ambition with team goals.
 
@@ -167,7 +167,7 @@ Creative and innovative. Encourages original thinking. Values self-expression. M
 
 Passionate about their contributions. Brings unique perspectives. May become deeply invested in their ideas and sensitive to criticism or rejection. Needs some validation that their contributions matter.
 
-**As a subordinate**
+**As a direct report**
 
 Needs creative latitude. Struggles with overly structured or routine work. Appreciates autonomy to put their own spin on things. More vulnerable to self-doubt and may need emotional support during high-pressure periods.
 
@@ -205,7 +205,7 @@ Provides deep expertise and guides with thorough understanding. Encourages criti
 
 Analytical and thoughtful. Reliable source of knowledge, willing to share expertise. Prefers task focus over small talk. Maintains some emotional distance.
 
-**As a subordinate**
+**As a direct report**
 
 Independent and capable of autonomous work. Appreciates freedom to explore solutions. May need guidance on communication and collaboration. Comfortable working alone, less so explaining their thinking to others.
 
@@ -247,7 +247,7 @@ Prioritizes safety and clear procedures. Diligent in planning, always weighing r
 
 Loyal and dependable. Looks out for the team's interests. May question decisions, not to undermine, but to pressure-test them. Goes above and beyond for teammates they trust.
 
-**As a subordinate**
+**As a direct report**
 
 Seeks clear guidance and appreciates structure. Values feedback and direction. May be hesitant to take initiative without reassurance, but becomes a rock-solid performer once trust is established.
 
@@ -285,7 +285,7 @@ Enthusiastic and inspiring. Fosters creative, dynamic environments. Encourages e
 
 Energetic, always suggesting new ideas. Source of inspiration and motivation. Eager to collaborate and brainstorm. Gets restless with routine and is [always looking for the next thing](/enneagram-corner/why-the-next-thing-wont-fix-it-type-7).
 
-**As a subordinate**
+**As a direct report**
 
 Needs variety and exploration. Struggles with repetitive work. Appreciates freedom to bring new ideas. May need help prioritizing and finishing what they start.
 
@@ -323,7 +323,7 @@ Decisive and authoritative. Sets high expectations for performance and accountab
 
 Powerful and assertive, often leads even without the title. Strong advocate for their ideas. May challenge others' perspectives. Needs to balance assertiveness with collaboration.
 
-**As a subordinate**
+**As a direct report**
 
 Independent and capable of significant responsibility. Needs autonomy to make decisions. May challenge authority when they disagree, not out of disrespect, but because they believe they're right. Gets frustrated with perceived incompetence.
 
@@ -361,7 +361,7 @@ Prioritizes harmony and collaboration. Fosters inclusive environments with open 
 
 Supportive and agreeable. Good listener and natural mediator. Helps resolve disputes and find common ground. May suppress their own opinions to maintain group consensus.
 
-**As a subordinate**
+**As a direct report**
 
 Cooperative and adaptable. Reliable and hardworking. Struggles to assert themselves or express disagreement. With encouragement, becomes more confident in contributions.
 
@@ -403,7 +403,7 @@ Want to watch these pairings collide on screen? [The Office's Enneagram types](/
 
 The key isn't avoiding conflict. It's understanding the pattern so you can navigate it.
 
-For the full breakdown of all 81 type combinations, see [Enneagram Compatibility Matrix](/enneagram-corner/enneagram-compatibility-matrix) and [Enneagram Team Dynamics](/enneagram-corner/enneagram-team-dynamics).
+For two colleagues in a recurring dispute, start with [conflict examples for specific type pairings](/enneagram-corner/enneagram-team-dynamics). For a group session, try the [five-step team-building plan](/enneagram-corner/enneagram-workplace-team-building). The [compatibility chart](/enneagram-corner/enneagram-compatibility-matrix) covers relationship pairings.
 
 ## The Bottom Line
 

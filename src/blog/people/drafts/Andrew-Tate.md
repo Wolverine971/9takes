@@ -1,8 +1,8 @@
 ---
 title: 'Andrew Tate: The Armor That Became the Skin'
-meta_title: 'Andrew Tate Enneagram Type 8: Dominance, Control, and Armor'
+meta_title: "Andrew Tate’s Public Persona Through Enneagram Type 8"
 persona_title: "Masculinity's Unapologetic Warlord"
-description: 'Explore Andrew Tate psychology through the Enneagram Type 8 lens. Discover the childhood wounds, father influence, and fear of weakness driving his persona.'
+description: "What does an Enneagram Type 8 reading explain about Andrew Tate’s public persona? Look at the role of control, competition and displays of strength."
 author: 'DJ Wayne'
 date: '2026-01-23'
 loc: 'https://9takes.com/personality-analysis/andrew-tate'

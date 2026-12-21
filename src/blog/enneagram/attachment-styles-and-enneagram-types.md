@@ -5,7 +5,7 @@ description: "The attachment style most often seen in each of the 9 Enneagram ty
 author: 'DJ Wayne'
 date: '2025-08-29'
 loc: 'https://9takes.com/enneagram-corner/attachment-styles-and-enneagram-types'
-lastmod: '2026-01-18'
+lastmod: '2026-10-04'
 changefreq: 'monthly'
 priority: '0.9'
 published: true

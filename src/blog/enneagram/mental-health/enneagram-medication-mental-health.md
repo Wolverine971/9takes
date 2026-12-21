@@ -853,7 +853,7 @@ Medication might not be your path. That's a legitimate choice. But if you're str
 
 **Your next step**: Find a provider who respects your autonomy. Share what you've learned about your type's patterns. Ask the five questions. Give the process a real trial. And if you're not sure where to start, explore [therapy approaches for your type](/enneagram-corner/mental-health/enneagram-therapy-guide), [trauma work](/enneagram-corner/mental-health/enneagram-trauma-response-guide), or [crisis management](/enneagram-corner/mental-health/enneagram-crisis-management-guide) first.
 
-And if you want the bigger picture — why 34 million Americans are on SSRIs indefinitely and what's broken at a systemic level — read [3 Societal Ticking Time Bombs Nobody Is Connecting](/community/societal-ticking-time-bombs).
+And if you want the bigger picture (why about 1 in 9 U.S. adults take medication for depression, many of them for years, and what's broken at a systemic level), read [3 Societal Ticking Time Bombs Nobody Is Connecting](/community/societal-ticking-time-bombs).
 
 ## Frequently Asked Questions
 

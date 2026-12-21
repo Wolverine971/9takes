@@ -5,7 +5,7 @@ description: 'Three Type 8s and a Type 5 who destroyed entire industries. The 8s
 author: 'DJ Wayne'
 date: '2026-03-21'
 loc: 'https://9takes.com/pop-culture/tech-titans-disruptors'
-lastmod: '2026-03-21'
+lastmod: '2026-07-04'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

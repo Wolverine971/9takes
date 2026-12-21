@@ -32,6 +32,8 @@ quality_safety_gate: 'n/a'
 Instinctual variants (also called subtypes or instincts) are the reason two people with the same Enneagram type can seem like different people. There are three: <strong>Self-Preservation (SP)</strong>, focused on safety, health, and money; <strong>Social (SO)</strong>, focused on belonging and standing in groups; and <strong>One-to-One (SX)</strong>, also called Sexual, focused on chemistry and intense close bonds. Your dominant instinct flavors how your type shows up, which turns 9 types into 27 subtypes. Your least-used instinct is your blind spot: the part of life you tend to neglect until it turns into a problem.
 </QuickAnswer>
 
+Which instinct gets overlooked? Jump to [SP blind and everyday upkeep](#sp-blind-the-body-and-the-bank-account-send-the-bill-late), [SO blind and group dynamics](#so-blind-social-blind-you-find-out-where-you-stood-after-the-decision-is-made) or [SX blind and one-to-one closeness](#sx-blind-plenty-of-friends-very-few-people-who-really-know-you).
+
 | Subtype                    | Focus      | You Prioritize                  | You Neglect                         |
 | -------------------------- | ---------- | ------------------------------- | ----------------------------------- |
 | **Self-Preservation (SP)** | Survival   | Security, comfort, health       | Group belonging, intensity          |

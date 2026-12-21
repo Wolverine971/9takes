@@ -13,9 +13,9 @@
 		"minOut": 3
 	},
 	"counts": {
-		"candidates": 164,
+		"candidates": 187,
 		"gateDebt": 0,
-		"topBlog": 19,
+		"topBlog": 30,
 		"peopleBridge": 11,
 		"peopleToPeople": 8,
 		"skipped": 409
@@ -48,6 +48,87 @@
 			"phraseKind": "gsc",
 			"mentionScore": 3,
 			"excerpt": "…one. We found no peer-reviewed study linking any type to Dark Triad traits like narcissism or psychopathy. Here's [what we can actually say about the Dark Triad and the Enneagram](/pop-culture/dark-triad-meets-enneagram)…"
+		},
+		{
+			"id": "/enneagram-corner/toxic-traits-of-each-enneagram-type -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+			"score": 4.52,
+			"target": {
+				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+				"title": "How to Have Difficult Conversations With Your Partner",
+				"kind": "blog",
+				"section": "how-to-guides",
+				"impressions": 482,
+				"clicks": 0,
+				"position": 9.9,
+				"inbound": 3
+			},
+			"source": {
+				"url": "/enneagram-corner/toxic-traits-of-each-enneagram-type",
+				"file": "src/blog/enneagram/toxic-traits-of-each-enneagram-type.md",
+				"section": "enneagram-corner",
+				"impressions": 5131,
+				"outCount": 19
+			},
+			"line": 361,
+			"anchor": "Difficult conversations",
+			"phrase": "difficult conversation",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "- The procrastinator who lets problems fester. Bills pile up unopened. Difficult conversations get postponed for months while the problem grows."
+		},
+		{
+			"id": "/enneagram-corner/enneagram-types-in-relationships -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+			"score": 4.37,
+			"target": {
+				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+				"title": "How to Have Difficult Conversations With Your Partner",
+				"kind": "blog",
+				"section": "how-to-guides",
+				"impressions": 482,
+				"clicks": 0,
+				"position": 9.9,
+				"inbound": 3
+			},
+			"source": {
+				"url": "/enneagram-corner/enneagram-types-in-relationships",
+				"file": "src/blog/enneagram/enneagram-types-in-relationships.md",
+				"section": "enneagram-corner",
+				"impressions": 3107,
+				"outCount": 17
+			},
+			"line": 409,
+			"anchor": "difficult conversations",
+			"phrase": "difficult conversation",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "- **[Enneagram Communication Styles](/enneagram-corner/relationship-communication-guide)**: How each type tends to process difficult conversations"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-type-9 -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+			"score": 4.14,
+			"target": {
+				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+				"title": "How to Have Difficult Conversations With Your Partner",
+				"kind": "blog",
+				"section": "how-to-guides",
+				"impressions": 482,
+				"clicks": 0,
+				"position": 9.9,
+				"inbound": 3
+			},
+			"source": {
+				"url": "/enneagram-corner/enneagram-type-9",
+				"file": "src/blog/enneagram/enneagram-type-9.md",
+				"section": "enneagram-corner",
+				"impressions": 1402,
+				"outCount": 18
+			},
+			"line": 283,
+			"anchor": "difficult conversations",
+			"phrase": "difficult conversation",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "…lenge: you might struggle to set firm boundaries, enforce consequences, or have difficult conversations. Keeping the peace can mean avoiding necessary discipline. Your kids might learn that their needs matter more than y…"
 		},
 		{
 			"id": "/enneagram-corner/enneagram-type-2 -> /enneagram-corner/what-is-a-love-language",
@@ -185,6 +266,87 @@
 			"excerpt": "…avid quoted Jesus back at her, \"He that is without sin among you, let him first cast a stone,\" and pointed out that Megan's own mother had committed a sin Leviticus also counts as a capital crime: she'd had a child befor…"
 		},
 		{
+			"id": "/enneagram-corner/enneagram-type-3 -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
+			"score": 2,
+			"target": {
+				"url": "/enneagram-corner/mental-health/enneagram-crisis-management-guide",
+				"title": "Mental Health Crisis Support and the Enneagram",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 360,
+				"clicks": 4,
+				"position": 8.5,
+				"inbound": 9
+			},
+			"source": {
+				"url": "/enneagram-corner/enneagram-type-3",
+				"file": "src/blog/enneagram/enneagram-type-3.md",
+				"section": "enneagram-corner",
+				"impressions": 1465,
+				"outCount": 15
+			},
+			"line": 196,
+			"anchor": "health crisis",
+			"phrase": "health crisi",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "**The emotional bypass.** Feelings that don't serve goals get filed away \"for later.\" That later never comes until your body forces a reckoning through burnout, health crisis, or breakdown."
+		},
+		{
+			"id": "/enneagram-corner/enneagram-mental-health-flags -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
+			"score": 1.9,
+			"target": {
+				"url": "/enneagram-corner/mental-health/enneagram-crisis-management-guide",
+				"title": "Mental Health Crisis Support and the Enneagram",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 360,
+				"clicks": 4,
+				"position": 8.5,
+				"inbound": 9
+			},
+			"source": {
+				"url": "/enneagram-corner/enneagram-mental-health-flags",
+				"file": "src/blog/enneagram/enneagram-mental-health-flags.md",
+				"section": "enneagram-corner",
+				"impressions": 673,
+				"outCount": 18
+			},
+			"line": 508,
+			"anchor": "health crisis",
+			"phrase": "health crisi",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "**If you or someone you know is experiencing suicidal thoughts or severe mental health crisis:**"
+		},
+		{
+			"id": "/pop-culture/tech-titans-leadership-styles -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
+			"score": 1.88,
+			"target": {
+				"url": "/enneagram-corner/mental-health/enneagram-crisis-management-guide",
+				"title": "Mental Health Crisis Support and the Enneagram",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 360,
+				"clicks": 4,
+				"position": 8.5,
+				"inbound": 9
+			},
+			"source": {
+				"url": "/pop-culture/tech-titans-leadership-styles",
+				"file": "src/blog/pop-culture/tech-titans-leadership-styles.md",
+				"section": "pop-culture",
+				"impressions": 600,
+				"outCount": 34
+			},
+			"line": 329,
+			"anchor": "health crisis",
+			"phrase": "health crisi",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "… a soft question. It's the question that might have prevented Facebook's mental health crisis, Instagram's body image epidemic, and every algorithmic feed optimized for outrage over wellbeing. The closest the industry ha…"
+		},
+		{
 			"id": "/community/societal-ticking-time-bombs -> /enneagram-corner/enneagram-and-adhd-which-types-struggle-most",
 			"score": 1.62,
 			"target": {
@@ -204,7 +366,7 @@
 				"impressions": 0,
 				"outCount": 6
 			},
-			"line": 360,
+			"line": 379,
 			"anchor": "ADHD",
 			"phrase": "adhd",
 			"phraseKind": "gsc",
@@ -239,8 +401,35 @@
 			"excerpt": "> **Dating mostly on apps?** This guide's companion is built for that. The [Online Dating Companion Guide](/enneagram-corner/enneagram-online-dating-guide) covers profiles, photos, opening messages, and the first five mi…"
 		},
 		{
+			"id": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7 -> /enneagram-corner/enneagram-types-and-career-choices",
+			"score": 1.23,
+			"target": {
+				"url": "/enneagram-corner/enneagram-types-and-career-choices",
+				"title": "Enneagram Careers: Find the Working Conditions That Fit You",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 1761,
+				"clicks": 22,
+				"position": 14.7,
+				"inbound": 9
+			},
+			"source": {
+				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
+				"file": "src/blog/enneagram/why-the-next-thing-wont-fix-it-type-7.md",
+				"section": "enneagram-corner",
+				"impressions": 84,
+				"outCount": 25
+			},
+			"line": 56,
+			"anchor": "careers",
+			"phrase": "careers",
+			"phraseKind": "gsc",
+			"mentionScore": 1.5,
+			"excerpt": "…ve profiled as [Type 7 Enthusiasts](/enneagram-corner/enneagram-type-7). These are interpretations of public careers. We can see which projects someone stuck with. We can't know from the outside when they felt fulfilled."
+		},
+		{
 			"id": "/enneagram-corner/astrology-and-the-enneagram -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-			"score": 1.15,
+			"score": 1.13,
 			"target": {
 				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
 				"title": "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)",
@@ -249,7 +438,7 @@
 				"impressions": 84,
 				"clicks": 0,
 				"position": 17.4,
-				"inbound": 22
+				"inbound": 23
 			},
 			"source": {
 				"url": "/enneagram-corner/astrology-and-the-enneagram",
@@ -267,16 +456,16 @@
 		},
 		{
 			"id": "/enneagram-corner/enneagram-workplace-team-building -> /enneagram-corner/enneagram-team-dynamics",
-			"score": 1.05,
+			"score": 0.97,
 			"target": {
 				"url": "/enneagram-corner/enneagram-team-dynamics",
-				"title": "Enneagram Team Dynamics: Which Pairs Click, Which Implode",
+				"title": "Enneagram Team Dynamics: How Type Pairs Handle Conflict",
 				"kind": "blog",
 				"section": "enneagram-corner",
 				"impressions": 476,
 				"clicks": 0,
 				"position": 28.8,
-				"inbound": 5
+				"inbound": 6
 			},
 			"source": {
 				"url": "/enneagram-corner/enneagram-workplace-team-building",
@@ -285,7 +474,7 @@
 				"impressions": 0,
 				"outCount": 17
 			},
-			"line": 93,
+			"line": 95,
 			"anchor": "Team Dynamics",
 			"phrase": "team dynamic",
 			"phraseKind": "title",
@@ -293,8 +482,8 @@
 			"excerpt": "**How They Sabotage Team Dynamics**"
 		},
 		{
-			"id": "/enneagram-corner/enneagram-object-relations -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-			"score": 0.66,
+			"id": "/enneagram-corner/mental-health/enneagram-anxiety-complete-guide -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
+			"score": 0.96,
 			"target": {
 				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
 				"title": "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)",
@@ -303,7 +492,115 @@
 				"impressions": 84,
 				"clicks": 0,
 				"position": 17.4,
-				"inbound": 22
+				"inbound": 23
+			},
+			"source": {
+				"url": "/enneagram-corner/mental-health/enneagram-anxiety-complete-guide",
+				"file": "src/blog/enneagram/mental-health/enneagram-anxiety-complete-guide.md",
+				"section": "enneagram-corner",
+				"impressions": 926,
+				"outCount": 11
+			},
+			"line": 208,
+			"anchor": "next thing",
+			"phrase": "next thing",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "Think of a time you made a backup plan for a trip. Did the plan settle the worry, or did you immediately start looking for the next thing that could go wrong?"
+		},
+		{
+			"id": "/enneagram-corner/mental-health/enneagram-trauma-response-guide -> /enneagram-corner/mental-health/enneagram-science-mental-health",
+			"score": 0.88,
+			"target": {
+				"url": "/enneagram-corner/mental-health/enneagram-science-mental-health",
+				"title": "Is the Enneagram Scientifically Valid? What Research Says",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 1522,
+				"clicks": 6,
+				"position": 10.5,
+				"inbound": 18
+			},
+			"source": {
+				"url": "/enneagram-corner/mental-health/enneagram-trauma-response-guide",
+				"file": "src/blog/enneagram/mental-health/enneagram-trauma-response-guide.md",
+				"section": "enneagram-corner",
+				"impressions": 0,
+				"outCount": 13
+			},
+			"line": 78,
+			"anchor": "hook",
+			"phrase": "hook",
+			"phraseKind": "gsc",
+			"mentionScore": 1.5,
+			"excerpt": "- Self-compassion that feels like letting yourself off the hook"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-type-3 -> /enneagram-corner/enneagram-types-working-in-teams",
+			"score": 0.77,
+			"target": {
+				"url": "/enneagram-corner/enneagram-types-working-in-teams",
+				"title": "Enneagram at Work: Each Type as Boss, Peer or Direct Report",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 900,
+				"clicks": 5,
+				"position": 44,
+				"inbound": 7
+			},
+			"source": {
+				"url": "/enneagram-corner/enneagram-type-3",
+				"file": "src/blog/enneagram/enneagram-type-3.md",
+				"section": "enneagram-corner",
+				"impressions": 1465,
+				"outCount": 15
+			},
+			"line": 326,
+			"anchor": "direct reports",
+			"phrase": "direct report",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "…edit for team wins while distancing from losses. You hire people who make you look good rather than people who challenge you. Your direct reports become extensions of your personal brand rather than developing their own."
+		},
+		{
+			"id": "/pop-culture/tech-titans-leadership-styles -> /enneagram-corner/enneagram-types-working-in-teams",
+			"score": 0.73,
+			"target": {
+				"url": "/enneagram-corner/enneagram-types-working-in-teams",
+				"title": "Enneagram at Work: Each Type as Boss, Peer or Direct Report",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 900,
+				"clicks": 5,
+				"position": 44,
+				"inbound": 7
+			},
+			"source": {
+				"url": "/pop-culture/tech-titans-leadership-styles",
+				"file": "src/blog/pop-culture/tech-titans-leadership-styles.md",
+				"section": "pop-culture",
+				"impressions": 600,
+				"outCount": 34
+			},
+			"line": 211,
+			"anchor": "direct reports",
+			"phrase": "direct report",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "… NVIDIA as perpetually close to failure. His flat information system, dozens of direct reports, and constant sampling of employee \"top five\" emails are designed to keep bad news from being filtered out before it reaches …"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-object-relations -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
+			"score": 0.64,
+			"target": {
+				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
+				"title": "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 84,
+				"clicks": 0,
+				"position": 17.4,
+				"inbound": 23
 			},
 			"source": {
 				"url": "/enneagram-corner/enneagram-object-relations",
@@ -318,33 +615,6 @@
 			"phraseKind": "title",
 			"mentionScore": 2,
 			"excerpt": "**Adult tell:** has six tabs open on the next thing while the current thing is still happening. Frames pivots as \"growth\"; sometimes they are. Sometimes they're escape from a moment that's about to require something."
-		},
-		{
-			"id": "/enneagram-corner/red-flags-dating-each-enneagram-type -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-			"score": 0.66,
-			"target": {
-				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-				"title": "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)",
-				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 84,
-				"clicks": 0,
-				"position": 17.4,
-				"inbound": 22
-			},
-			"source": {
-				"url": "/enneagram-corner/red-flags-dating-each-enneagram-type",
-				"file": "src/blog/enneagram/red-flags-dating-each-enneagram-type.md",
-				"section": "enneagram-corner",
-				"impressions": 0,
-				"outCount": 22
-			},
-			"line": 270,
-			"anchor": "options open",
-			"phrase": "options open",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "- **Commitment phobia** - They always keep their options open. You're never quite sure where you stand."
 		},
 		{
 			"id": "/enneagram-corner/toxic-traits-relationships-warning-signs -> /community/introducing-9takes",
@@ -445,9 +715,9 @@
 				"file": "src/blog/enneagram/enneagram-team-dynamics.md",
 				"section": "enneagram-corner",
 				"impressions": 476,
-				"outCount": 3
+				"outCount": 4
 			},
-			"line": 61,
+			"line": 59,
 			"anchor": "Head Types",
 			"phrase": "head types",
 			"phraseKind": "curated",
@@ -472,14 +742,41 @@
 				"file": "src/blog/enneagram/mental-health/enneagram-crisis-management-guide.md",
 				"section": "enneagram-corner",
 				"impressions": 360,
-				"outCount": 8
+				"outCount": 5
 			},
-			"line": 52,
+			"line": 141,
 			"anchor": "Head types",
 			"phrase": "head types",
 			"phraseKind": "curated",
 			"mentionScore": 3,
-			"excerpt": "… and grounding; Heart types (2, 3, 4) need emotional validation and connection; Head types (5, 6, 7) need reduced demands and safety. Each type has distinct triggers, warning signs, and recovery strategies. This guide pr…"
+			"excerpt": "- **Head types (5, 6, 7), usually fear.** Help them get out of their head and back into their body, and remind them of the people who love them."
+		},
+		{
+			"id": "/enneagram-corner/mental-health/enneagram-workplace-mental-health -> /enneagram-corner/enneagram-workplace-team-building",
+			"score": 0.33,
+			"target": {
+				"url": "/enneagram-corner/enneagram-workplace-team-building",
+				"title": "Enneagram Team Building: A Five-Step Workshop for Managers",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 0,
+				"clicks": 0,
+				"position": null,
+				"inbound": 4
+			},
+			"source": {
+				"url": "/enneagram-corner/mental-health/enneagram-workplace-mental-health",
+				"file": "src/blog/enneagram/mental-health/enneagram-workplace-mental-health.md",
+				"section": "enneagram-corner",
+				"impressions": 198,
+				"outCount": 9
+			},
+			"line": 268,
+			"anchor": "team building",
+			"phrase": "team building",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "- Forced fun team building"
 		},
 		{
 			"id": "/how-to-guides/how-to-psychoanalyze-people -> /community/consensus-on-human-nature",
@@ -611,7 +908,7 @@
 				"impressions": 0,
 				"outCount": 6
 			},
-			"line": 452,
+			"line": 471,
 			"anchor": "Greta Thunberg",
 			"phrase": "Greta Thunberg",
 			"phraseKind": "name",
@@ -665,7 +962,7 @@
 				"impressions": 0,
 				"outCount": 6
 			},
-			"line": 374,
+			"line": 393,
 			"anchor": "Sam Parr",
 			"phrase": "Sam Parr",
 			"phraseKind": "name",
@@ -827,7 +1124,7 @@
 				"impressions": 0,
 				"outCount": 6
 			},
-			"line": 374,
+			"line": 393,
 			"anchor": "Shaan Puri",
 			"phrase": "Shaan Puri",
 			"phraseKind": "name",

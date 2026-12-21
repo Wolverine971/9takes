@@ -5,7 +5,7 @@ description: "Can't stop achieving even when you're exhausted? That's Type 3. Le
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-3'
-lastmod: '2025-01-29'
+lastmod: '2026-05-05'
 changefreq: 'monthly'
 priority: '0.7'
 published: true

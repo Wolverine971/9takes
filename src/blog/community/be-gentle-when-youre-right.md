@@ -5,7 +5,7 @@ description: "Dunking on people who are wrong makes it unsafe to admit being wro
 author: 'DJ Wayne'
 date: '2026-09-26'
 loc: 'https://9takes.com/community/be-gentle-when-youre-right'
-lastmod: '2026-09-26'
+lastmod: '2026-10-04'
 changefreq: 'monthly'
 priority: '0.8'
 published: true

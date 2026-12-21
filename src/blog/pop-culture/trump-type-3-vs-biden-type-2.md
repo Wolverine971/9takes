@@ -5,7 +5,7 @@ description: "Is Trump an Enneagram 8 or 3? We read him as a 3 who needs to be a
 author: 'DJ Wayne'
 date: '2025-12-11'
 loc: 'https://9takes.com/pop-culture/trump-type-3-vs-biden-type-2'
-lastmod: '2026-02-26'
+lastmod: '2026-10-03'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

@@ -4,7 +4,7 @@ description: 'The Enneagram has no single creator. Trace its lineage from Sufi m
 author: 'DJ Wayne'
 date: '2023-03-02'
 loc: 'https://9takes.com/enneagram-corner/enneagram-influences'
-lastmod: '2025-01-06'
+lastmod: '2026-01-18'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

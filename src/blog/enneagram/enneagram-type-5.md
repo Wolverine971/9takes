@@ -5,7 +5,7 @@ description: "Feel drained by people and crave constant alone time? That's Type 
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-5'
-lastmod: '2025-01-29'
+lastmod: '2026-05-05'
 changefreq: 'weekly'
 priority: '0.6'
 published: true

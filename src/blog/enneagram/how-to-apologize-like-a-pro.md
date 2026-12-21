@@ -4,7 +4,7 @@ description: 'Each Enneagram type skips a different part of the apology. See whi
 author: 'DJ Wayne'
 date: '2025-09-14'
 loc: 'https://9takes.com/enneagram-corner/how-to-apologize-like-a-pro'
-lastmod: '2026-02-22'
+lastmod: '2026-04-16'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

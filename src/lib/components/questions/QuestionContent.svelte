@@ -319,7 +319,7 @@
 									{/if}
 								</div>
 							{/if}
-						{:else if section === 'Articles'}
+						{:else if section === 'Articles' && data.flags.userHasAnswered}
 							<ArticleLinks
 								questionId={data.question.id}
 								{data}

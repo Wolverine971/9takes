@@ -5,7 +5,7 @@ description: 'Kim and Kris read as Type 3s, Kourtney a 1, Khloé a 2, Kendall a 
 author: 'DJ Wayne'
 date: '2026-05-09'
 loc: 'https://9takes.com/pop-culture/kardashian-family-enneagram-analysis'
-lastmod: '2026-05-09'
+lastmod: '2026-10-06'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

@@ -4,7 +4,7 @@ description: 'The secret to a great party? Knowing what makes each personality t
 author: 'DJ Wayne'
 date: '2023-12-09'
 loc: 'https://9takes.com/enneagram-corner/enneagram-party-planner'
-lastmod: '2025-01-06'
+lastmod: '2026-01-06'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

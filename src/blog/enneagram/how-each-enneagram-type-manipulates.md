@@ -5,7 +5,7 @@ description: "Which Enneagram type is the most manipulative? Unhealthy 2s, 3s, a
 author: 'DJ Wayne'
 date: '2025-12-04'
 loc: 'https://9takes.com/enneagram-corner/how-each-enneagram-type-manipulates'
-lastmod: '2025-12-31'
+lastmod: '2026-10-04'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

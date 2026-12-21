@@ -5,7 +5,7 @@ description: 'How Elizabeth Holmes, Adam Neumann, and Sam Bankman-Fried ran the 
 author: 'DJ Wayne'
 date: '2026-05-07'
 loc: 'https://9takes.com/pop-culture/fallen-founders-enneagram-analysis'
-lastmod: '2026-05-07'
+lastmod: '2026-05-09'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

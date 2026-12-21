@@ -4,14 +4,13 @@ description: 'SSRIs, gambling addiction, and collective IQ decline are quietly r
 author: 'DJ Wayne'
 date: '2026-02-20'
 loc: 'https://9takes.com/community/societal-ticking-time-bombs'
-lastmod: '2026-05-15'
+lastmod: '2026-12-21'
 changefreq: monthly
 priority: '0.7'
 published: true
 type: [idea]
 blog: true
-previewHtml: 'SSRIs, gambling, and IQ decline — three ticking time bombs nobody is connecting.'
-pic: 'empty-room-after-the-game-v3'
+previewHtml: 'SSRIs, gambling, and IQ decline: three ticking time bombs nobody is connecting.'
 image_aspect_ratio: '1672 / 941'
 path: src/blog/community/societal-ticking-time-bombs.md
 article_citations:
@@ -147,56 +146,72 @@ faqs:
 Image refreshed 2026-11-05. An empty stool and an unfinished dice game in an ancient household. A remedy flask and a set-aside wax tablet connect the other threads of the article.
 Master: source-assets/blogs/empty-room-after-the-game-v3.png
 Brief and previous artwork: docs/design/image-refresh-2026-11-04/.
+Hero removed from frontmatter 2026-12-21 (DJ: the picture didn't read as the three time bombs). The files above are untouched. Set `pic:` again once a replacement exists.
 -->
 
 <script>
 	import InsightBox from '$lib/components/blog/callouts/InsightBox.svelte';
+	import Callout from '$lib/components/blog/callouts/Callout.svelte';
 </script>
 
-<p class="firstLetter">My dad repeatedly told me that constantly listening to the news makes you dumber.</p>
-
-He was right about that -- which is ironic because one of the things I want to talk about is literally about us getting dumber. But we'll get there.
-
-I hate being an alarmist. But there are three things I can't stop thinking about. Three slow-motion disasters playing out right in front of us, and nobody is putting the pieces together.
+<p class="firstLetter">I hate being an alarmist. But there are three things I can't stop thinking about. Three societal ticking time bombs, going off in slow motion right in front of us:</p>
 
 1. **SSRIs and the quiet failure of psychiatry**
 2. **Gambling and the rigged game targeting young men**
-3. **Collective IQ decline and the generation that jokes about brainrot**
+3. **Collective IQ decline in the generation that jokes about brain rot**
 
-These aren't separate problems. They feed into each other in ways that make all three worse. SSRIs numb the emotional signals that might make someone recognize they have a gambling problem. The dopamine treadmill of screens and betting apps creates the anxiety and depression that drives people to SSRIs. And the cognitive overwhelm from all of it makes people more vulnerable to every predatory system in sight. The people profiting from all three are completely insulated from the damage.
+And they feed into one another. That's the part nobody is connecting.
 
-One thread runs through all of them: shame, fear, and anger. They're the emotional engine underneath each of these disasters. Keep an eye out for them as you read.
+Here's my hunch, and I can't prove it. Phones and betting apps run the same dopamine treadmill, and the anxiety and depression it leaves behind sends people to a doctor for an SSRI. The SSRI numbs the bad feelings that might warn someone they have a gambling problem. And all of it piles up until people can't think straight. When you're overwhelmed and can't think straight, you're easier to sell to, easier to hook, and easier to scam.
+
+Here's what makes it crazier: the people profiting from all three are completely insulated from the damage. The drug companies, the betting apps and the tech platforms get paid either way. The rest of us take the hit.
+
+One thread runs through all three: shame, fear, and anger. They're the emotional engine underneath each of these time bombs, and they'll come up again and again. When people feel shame, fear, and anger and don't know what to do with them, they reach for whatever makes the feeling stop: a pill, a bet, another hour of scrolling. They hide instead of trying. And their thinking brain shuts off, so they make choices that look dumb from the outside.
+
+<Callout tone="warning" label="Warning: opinion, not medical advice">
+<p>I'm not a doctor or a researcher. This is my opinion. I read the studies and link them so you can check my work. The studies are theirs. The dot-connecting is mine. If you take an antidepressant, don't stop or change it because of anything you read here. Talk to your prescriber first.</p>
+</Callout>
 
 ---
 
 ## SSRIs Freak Me Out
 
-SSRIs scare the hell out of me. Not because of some abstract policy concern. Because I've heard the stories.
+SSRIs scare the hell out of me. I've heard too many stories about what they do to people.
 
-For some people in acute crisis, SSRIs are a genuine lifeline. I'm not arguing nobody should take them. I'm arguing that the system that keeps 34 million Americans on them indefinitely is broken. SSRIs are effective the way opioids are effective -- they manage the pain but they don't fix what's causing it. And because they work well enough in the short term, people stay on them. And stay on them. And then they try to stop and discover they can't.
+If you don't know the term: SSRIs are a family of antidepressants. Prozac, Zoloft, Lexapro and Paxil are all SSRIs.
+
+For some people in a real crisis, SSRIs are a lifeline. I'm not arguing nobody should take them. I'm arguing that the system around them is broken. It keeps about [1 in 9 U.S. adults](https://www.cdc.gov/nchs/products/databriefs/db528.htm) on medication for depression, [many of them for years](https://www.cdc.gov/nchs/products/databriefs/db283.htm). SSRIs work the way opioids work: they manage the pain, but they don't fix what's causing it. And because they work well enough in the short term, people stay on them. And stay on them. And then they try to stop and find out they can't.
 
 I've heard about people who go on antidepressants and slowly turn into zombies. Not the dramatic "One Flew Over the Cuckoo's Nest" kind. The quiet kind. The kind where you stop feeling sad but you also stop feeling happy. You stop feeling anything. Your partner notices before you do. Your creativity dies. Your drive flatlines. You're functional but you're not really _you_ anymore.
 
-And then when they try to come off the meds, all the feelings they've been suppressing for months or years come crashing in like a freight train. Their world gets obliterated. They fluctuate between feeling nothing and having full-blown mental health crises where they're thinking about taking their own life. The thing that was supposed to help them has turned into a trap they can't escape.
+And then when they try to come off the meds, all the feelings they've been holding down for months or years come crashing in like a freight train. Their world gets obliterated. They swing between feeling nothing and full-blown mental health crises where they're thinking about taking their own life. The thing that was supposed to help them has turned into a trap they can't escape.
 
-This isn't rare -- though exactly how common is hotly debated. Estimates range widely depending on how you define and measure withdrawal. The most rigorous recent work -- a [2024 Lancet Psychiatry meta-analysis](https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366%2824%2900133-0/fulltext) -- put the rate at roughly 15% of patients having symptoms directly attributable to stopping, with about 3% experiencing severe symptoms. Earlier survey work reported [much higher rates in some patient groups](https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2836262). But even the conservative numbers mean hundreds of thousands of people are experiencing brain zaps, insomnia, anxiety _worse_ than what they started with, depersonalization, and suicidal ideation. Worse -- doctors can mistake this withdrawal for a _relapse_, which puts patients right back on the medication. It becomes a cycle you can't break.
+This isn't rare. How common it is depends on who you ask and how they measure withdrawal.
+
+On the low end, a [2024 Lancet Psychiatry meta-analysis](https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366%2824%2900133-0/fulltext) found that roughly 15% of patients get symptoms caused directly by stopping, and about 3% get severe ones. A [2025 JAMA Psychiatry meta-analysis](https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2836262), mostly of clinical trials, found even milder effects.
+
+On the high end, [an earlier review that leaned heavily on patient surveys](https://pubmed.ncbi.nlm.nih.gov/30292574/) put withdrawal at over half of people who stop. And critics point out that [most of the 2024 data](https://pubmed.ncbi.nlm.nih.gov/40692314/) comes from drug-company trials built to test whether the drug works, where withdrawal was an afterthought. The true rate is still a fight.
+
+But even the low numbers mean hundreds of thousands of people are going through brain zaps, insomnia, anxiety _worse_ than what they started with, feeling cut off from themselves (doctors call it depersonalization), and thoughts of suicide. Worse, doctors can mistake this withdrawal for the depression coming back, a _relapse_, and put the patient right back on the medication. It becomes a cycle you can't break.
 
 What does a "brain zap" actually feel like?
 
 <InsightBox title="What a Brain Zap Feels Like" tone="warning">
-<p>A brain zap is a sudden, brief electrical shock sensation inside your skull. Like someone flipped a light switch in your brain. It lasts a fraction of a second -- sometimes accompanied by dizziness, a buzzing sound, or a moment where your whole world skips like a scratched DVD.</p>
-<p>They can be triggered by something as simple as <b>moving your eyes to the side</b>. They can happen dozens or hundreds of times a day. There is no established treatment -- doctors basically say "wait it out" or "go back on the meds." They can persist for weeks, months, or in some cases <b>years</b> after stopping SSRIs.</p>
-<p>For a long time, the medical establishment denied they existed. People were told it was "in their head." It is in their head -- that's the problem. Their brain's electrical signaling is misfiring because it's trying to recalibrate after the drug it was dependent on got taken away.</p>
+<p>A brain zap is a sudden, brief electrical shock sensation inside your skull. Like someone flipped a light switch in your brain. It lasts a fraction of a second, sometimes with dizziness, a buzzing sound, or a moment where your whole world skips like a scratched DVD.</p>
+<p>They can be triggered by something as simple as <b>moving your eyes to the side</b>. They can happen dozens or hundreds of times a day. There is no established treatment. Doctors basically say "wait it out" or "go back on the meds." They can persist for weeks, months, or in some cases <b>years</b> after stopping SSRIs.</p>
+<p>For years, many patients say they were told it was "in their head." It is in their head. That's the problem. Researchers still can't fully explain what causes them. What people report is that they start when the drug stops.</p>
 <p>Imagine random electric shocks in your brain all day, every day, with no clear end date. That's what people are going through when they try to stop these medications.</p>
 </InsightBox>
 
-A [2021 study in the New England Journal of Medicine](https://www.nejm.org/doi/full/10.1056/NEJMoa2106356) found that 44% of long-term users who stopped did NOT relapse. Almost half of the people on these drugs long-term don't even need them. They're just stuck.
+A [2021 study in the New England Journal of Medicine](https://www.nejm.org/doi/full/10.1056/NEJMoa2106356) followed long-term users who felt well enough to stop. Within a year, 56% of the people who came off relapsed, versus 39% of the people who stayed on. The other 44% who came off were fine. For some people the drug is doing real work. For a lot of others, nobody is checking whether they still need it.
+
+If that's you, don't just quit. Talk to your prescriber about a slow taper. The [NHS puts it plainly](https://www.nhs.uk/medicines/antidepressants/): don't stop an antidepressant suddenly or without talking to your doctor first.
 
 ### The Chemical Imbalance Was a Lie
 
 You've probably heard the pitch: "Depression is caused by a chemical imbalance in your brain. SSRIs correct that imbalance." It's clean. It's simple. It makes taking a pill feel logical.
 
-It's also not true. Dr. Josef -- a board-certified psychiatrist and former FDA Medical Officer -- explains it better than I can:
+It's also not true. Dr. Josef, a board-certified psychiatrist and former FDA Medical Officer, explains it better than I can:
 
 <div class="iframe-container" style="max-width: 350px; margin: 1.5rem auto;">
 	<iframe
@@ -212,11 +227,13 @@ It's also not true. Dr. Josef -- a board-certified psychiatrist and former FDA M
 	></iframe>
 </div>
 
-In 2022, a massive [umbrella review led by Professor Joanna Moncrieff at UCL](https://www.nature.com/articles/s41380-022-01661-0) looked at decades of serotonin research and concluded: **"There is no convincing evidence that depression is caused by serotonin abnormalities."** None. After decades of research across six major areas of study.
+In 2022, a massive [umbrella review led by Professor Joanna Moncrieff at UCL](https://www.nature.com/articles/s41380-022-01661-0) (a review of all the reviews) looked at decades of serotonin research and concluded: **"There is no convincing evidence that depression is caused by serotonin abnormalities."** None. After decades of research across six major areas of study.
 
-The review also found evidence that long-term antidepressant use may produce compensatory changes in serotonergic signaling -- your brain's receptors adapt in ways that could work against you. The drugs might be destabilizing the very system they claim to fix.
+The review also found evidence that taking antidepressants long term may change how your brain handles serotonin. Your brain's serotonin system adapts to the drug in ways that could work against you. The drugs might be destabilizing the very system they claim to fix.
 
-And about those drugs "working" -- [Irving Kirsch's meta-analysis of all FDA clinical trial data](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050045) found that **82% of the antidepressant response was duplicated by sugar pills**. The actual drug-placebo difference? 1.8 points on a 54-point scale. The UK's threshold for clinical significance is 3 points. SSRIs didn't even clear that bar.
+And about those drugs "working." [Irving Kirsch's meta-analysis of the trial data drug companies submitted to the FDA](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050045) found that **sugar pills produced 82% of the improvement the antidepressants did**. The real gap between drug and sugar pill? 1.8 points on a 54-point depression scale. The UK's bar for a difference big enough to matter clinically is 3 points. The drugs didn't even clear that bar.
+
+To be fair, a [2018 review of 522 trials](https://pubmed.ncbi.nlm.nih.gov/29477251/) found every antidepressant it tested beat a placebo. The fight is over how much, not whether.
 
 ### The Incentives Are Hella Off
 
@@ -224,29 +241,29 @@ So if the science is this shaky, why are [11.4% of U.S. adults](https://www.cdc.
 
 Follow the money.
 
-**55.7% of practicing psychiatrists** receive payments from pharmaceutical companies -- [totaling $110.5 million in just two years](https://pmc.ncbi.nlm.nih.gov/articles/PMC7260092/). And it doesn't take much to shift behavior. A [JAMA Internal Medicine study](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2528290) found that a single pharma-sponsored meal -- **average value less than $20** -- was associated with significantly higher rates of prescribing the promoted drug. A twenty-dollar lunch changes prescribing patterns. Doctors who received payments prescribed [58% more](https://www.propublica.org/article/doctors-prescribe-more-of-a-drug-if-they-receive-money-from-a-pharma-company-tied-to-it) of the paid drug.
+**55.7% of practicing psychiatrists** receive payments from pharmaceutical companies, [totaling $110.5 million in just two years](https://pmc.ncbi.nlm.nih.gov/articles/PMC7260092/). And it doesn't take much to shift behavior. A [JAMA Internal Medicine study](https://jamanetwork.com/journals/jamainternalmedicine/fullarticle/2528290) found that doctors who got a single drug-company-sponsored meal, **worth less than $20 on average**, prescribed the promoted drug at significantly higher rates. A twenty-dollar lunch changes prescribing patterns. Doctors who received payments prescribed [58% more](https://www.propublica.org/article/doctors-prescribe-more-of-a-drug-if-they-receive-money-from-a-pharma-company-tied-to-it) of the paid drug.
 
-But it's not just direct bribery. The entire system is structurally broken:
+And direct payments are only part of it. The way the whole system is set up is broken too:
 
 - **The 15-minute assembly line**: A psychiatrist earns $150 for three 15-minute "med checks" versus $90 for a single 45-minute therapy session. The math pushes them toward pills. Between 1996 and 2016, [the share of psychiatry visits including psychotherapy was cut roughly in half](https://www.columbiapsychiatry.org/news/psychiatrists-providing-talk-therapy-declined-half-1990s), dropping to about 22%. Today, **53% of psychiatrists provide zero therapy** to any of their patients.
-- **Primary care docs doing psychiatry**: 79% of antidepressants aren't even prescribed by psychiatrists -- they're written by [primary care doctors](https://pmc.ncbi.nlm.nih.gov/articles/PMC3670434/), typically in short visits with no therapy component. And [72.7% of those prescriptions](https://www.healthaffairs.org/doi/10.1377/hlthaff.2010.1024) are written without a psychiatric diagnosis even being noted.
-- **The DSM keeps expanding**: The diagnostic manual went from 106 conditions in 1952 to 297 by 1994. More conditions = more prescriptions. And [69% of DSM-5 task force members](https://pmc.ncbi.nlm.nih.gov/articles/PMC3302834/) had financial ties to pharmaceutical companies. The people deciding what counts as a mental illness are funded by the people selling the treatment.
-- **The revolving door**: [9 out of 10 recent FDA commissioners](https://qz.com/1656529/yet-another-fda-commissioner-joins-the-pharmaceutical-industry) went on to work for pharmaceutical companies after leaving the agency. The regulator becomes the regulated.
-- **Outright fraud**: GlaxoSmithKline paid a [$3 billion fraud settlement](https://study329.org/) (Study 329) after they literally ghostwrote a study claiming Paxil was safe for kids when it wasn't -- and the journal _still_ hasn't retracted the paper.
+- **Primary care docs doing psychiatry**: 79% of antidepressants aren't even prescribed by psychiatrists. They're written by [primary care doctors](https://pmc.ncbi.nlm.nih.gov/articles/PMC3670434/), typically in short visits with no therapy. And [72.7% of those prescriptions](https://www.healthaffairs.org/doi/10.1377/hlthaff.2010.1024) are written without a psychiatric diagnosis even being noted.
+- **The DSM keeps expanding**: The diagnostic manual went from 106 conditions in 1952 to 297 by 1994. More conditions means more prescriptions. And [69% of DSM-5 task force members](https://pmc.ncbi.nlm.nih.gov/articles/PMC3302834/) had financial ties to pharmaceutical companies. The people deciding what counts as a mental illness are funded by the people selling the treatment.
+- **The revolving door**: [9 out of 10 recent FDA commissioners](https://qz.com/1656529/yet-another-fda-commissioner-joins-the-pharmaceutical-industry) went on to work for pharmaceutical companies after leaving the agency. The people who regulate the industry end up working for it.
+- **Outright fraud**: GlaxoSmithKline paid a [$3 billion fraud settlement](https://study329.org/) (Study 329) after they literally ghostwrote a study claiming Paxil was safe for kids when it wasn't. The journal _still_ hasn't retracted the paper.
 
 ### And Women Are Getting Hit the Hardest
 
-In 2023, [15.3% of American women](https://www.cdc.gov/nchs/products/databriefs/db528.htm) were on antidepressants versus 7.4% of men. More than double the rate. Among women over 60, it's [nearly 1 in 4](https://www.cdc.gov/nchs/products/databriefs/db377.htm). The 2:1 gender gap has held steady for over two decades -- and it's not because women are twice as depressed.
+In 2023, [15.3% of American women](https://www.cdc.gov/nchs/products/databriefs/db528.htm) were on antidepressants versus 7.4% of men. More than double the rate. Among women over 60, it's [nearly 1 in 4](https://www.cdc.gov/nchs/products/databriefs/db377.htm). The 2:1 gender gap has held steady for over two decades. And it's not because women are twice as depressed.
 
 Part of it is that women are more likely to seek help and report emotional symptoms. But [research from Sweden](https://pmc.ncbi.nlm.nih.gov/articles/PMC5451647/) found something more troubling: women were prescribed antidepressants without even reporting depression more often than men, while men who _did_ report depression were prescribed at lower rates. Women are being over-treated. Men are being under-treated. The system is failing both.
 
-The brutal irony: men -- who are prescribed antidepressants at half the rate -- [die by suicide at nearly 4 times the rate](https://www.cdc.gov/suicide/facts/data.html) (22.8 per 100,000 vs. 5.9). Nearly 80% of suicide deaths in 2023 were men. Depression in men often shows up as irritability, recklessness, and substance abuse rather than the sadness and worthlessness that clinicians are trained to spot. So it goes unrecognized. Undiagnosed. Untreated.
+The brutal irony: men, who are prescribed antidepressants at half the rate, [die by suicide at nearly 4 times the rate](https://www.cdc.gov/suicide/facts/data.html) (22.8 per 100,000 vs. 5.9). Nearly 80% of suicide deaths in 2023 were men. Depression in men often shows up as irritability, recklessness, and substance abuse rather than the sadness and worthlessness that clinicians are trained to spot. So it goes unrecognized. Undiagnosed. Untreated.
 
 Two sides of the same broken system. Women get medicated when they might not need to be. Men don't get help when they desperately do.
 
 ### Therapy Actually Works. And They Buried It.
 
-In the short term, talk therapy (specifically CBT -- cognitive behavioral therapy) and antidepressants perform about the same. A [landmark 2005 study by DeRubeis et al.](https://pubmed.ncbi.nlm.nih.gov/15809408/) randomized 240 patients with moderate-to-severe depression and found identical response rates: **58% for therapy, 58% for medication.** The largest meta-analysis ever conducted on CBT -- [409 trials, 52,702 patients](https://pmc.ncbi.nlm.nih.gov/articles/PMC9840507/) (Cuijpers et al., 2023) -- confirmed no significant short-term difference.
+In the short term, talk therapy (specifically CBT, cognitive behavioral therapy) and antidepressants perform about the same. A [landmark 2005 study by DeRubeis et al.](https://pubmed.ncbi.nlm.nih.gov/15809408/) randomly split 240 patients with moderate-to-severe depression between the two and found identical response rates: **58% for therapy, 58% for medication.** The largest meta-analysis ever conducted on CBT, [409 trials and 52,702 patients](https://pmc.ncbi.nlm.nih.gov/articles/PMC9840507/) (Cuijpers et al., 2023), confirmed no significant short-term difference.
 
 So they look equal at first glance. But watch what happens next.
 
@@ -267,23 +284,23 @@ The same research team followed those patients after treatment stopped. [The rel
 	</div>
 </div>
 
-Read that again. People who learned therapy skills and then stopped therapy had a **31% relapse rate**. People who stopped taking their pills relapsed at **76%**. And people who _stayed on their medication_ still relapsed at **47%** -- worse than the therapy group that wasn't doing anything anymore.
+Read that again. People who learned therapy skills and then stopped therapy had a **31% relapse rate**. People who stopped taking their pills relapsed at **76%**. And people who _stayed on their medication_ still relapsed at **47%**. In a study this small, the gap between 31% and 47% wasn't statistically significant (it could be chance). But think about who's in each group. One was still taking pills every day. The other was done with therapy, apart from three booster sessions at most.
 
-Therapy after it ends was more protective than medication _during ongoing use_.
+Therapy that had already ended held up at least as well as medication people were _still taking_.
 
 [Cuijpers' 2023 meta-analysis](https://pmc.ncbi.nlm.nih.gov/articles/PMC9840507/) confirmed this at scale: at 6-12 month follow-up, CBT significantly outperformed medication (effect size g = 0.34). A [2024 meta-analysis of 19 RCTs](https://www.frontiersin.org/journals/psychiatry/articles/10.3389/fpsyt.2024.1415905/full) found that psychotherapy reduced relapse risk by **42%** compared to medication alone.
 
-**Why?** Because therapy and medication do fundamentally different things to your brain. [Neuroimaging studies](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481941) show that CBT strengthens "top-down" prefrontal cortex control over your emotional brain -- it builds a skill your brain keeps. SSRIs suppress emotional reactivity "bottom-up" by flooding serotonin -- an effect that vanishes the moment you stop taking them. Therapy is like physical therapy that teaches your muscles to work properly. Medication is like a painkiller that numbs the area. One builds capacity. The other creates dependency.
+**Why?** Because therapy and medication do different things to your brain. [Brain-scan studies](https://jamanetwork.com/journals/jamapsychiatry/fullarticle/481941) show that CBT strengthens your thinking brain's control over your emotional brain (researchers call it "top-down"). It builds a skill your brain keeps. SSRIs work from the other end, "bottom-up": they turn down how strongly you react by boosting serotonin, and that effect goes away once you stop taking them. Therapy is like physical therapy that teaches your muscles to work properly. Medication is like a painkiller that numbs the area. One builds capacity. The other creates dependency.
 
-And [exercise alone matches SSRIs](https://pmc.ncbi.nlm.nih.gov/articles/PMC2702700/) in the short term -- with [a fraction of the relapse rate](https://today.duke.edu/2000/09/exercise922.html) (8% vs 38% at 10-month follow-up). So the thing that works best long-term (therapy) is being replaced by the thing that creates dependency (medication), while the thing that's almost free (exercise) is barely mentioned. The entire incentive structure is backwards.
+And [exercise alone matches SSRIs](https://pmc.ncbi.nlm.nih.gov/articles/PMC2702700/) in the short term, with [a fraction of the relapse rate](https://today.duke.edu/2000/09/exercise922.html) (8% vs 38% at the 10-month follow-up). So the thing that works best long-term (therapy) is being replaced by the thing that creates dependency (medication), while the thing that's almost free (exercise) is barely mentioned. The entire incentive structure is backwards.
 
 The system isn't designed to heal people. It's designed to create customers.
 
-And the results speak for themselves. Robert Whitaker documented in [_Anatomy of an Epidemic_](https://power2u.org/wp-content/uploads/2017/01/AnatomyofanEpidemic-SummaryofFindings-Whitaker.pdf) that as psychiatric medication use exploded, disability rates for mental illness didn't go down -- they went UP. From 1 in 468 Americans on disability for mental illness in 1955 to 1 in 76 today. More meds, more sickness. Something is deeply, fundamentally wrong.
+Robert Whitaker documented in [_Anatomy of an Epidemic_](https://power2u.org/wp-content/uploads/2017/01/AnatomyofanEpidemic-SummaryofFindings-Whitaker.pdf) that as psychiatric medication use exploded, disability rates for mental illness didn't go down. They went UP. From 1 in 468 Americans on disability for mental illness in 1955 to 1 in 76 today. More meds, more sickness. Something is deeply, fundamentally wrong.
 
-The deeper problem is that people don't understand their emotions. They experience sadness or anxiety and immediately pathologize it. _"Something must be wrong with me."_ But negative emotions are **signals** -- they're telling you something needs attention. And when a person shows up to a psychiatrist with a pile of unprocessed emotions and no language for what they're feeling, the psychiatrist -- who earns more from a 15-minute med check than an hour of therapy -- writes a prescription that _numbs those emotions instead_.
+The deeper problem is that people don't understand their emotions. They feel sad or anxious and immediately assume they're sick. _"Something must be wrong with me."_ But negative emotions are **signals**. They're telling you something needs attention. So a person shows up to a psychiatrist with a pile of unprocessed emotions and no words for what they're feeling. And the psychiatrist, who earns more from a 15-minute med check than an hour of therapy, writes a prescription that _numbs those emotions instead_.
 
-What's actually driving all that emotional overwhelm? I'll get to that in the [IQ section](#everyone-says-were-getting-dumber). But first -- there's another industry targeting people who are already emotionally vulnerable, and it's found the perfect demographic.
+What's actually driving all that emotional overwhelm? I'll get to that in the [IQ section](#everyone-says-were-getting-dumber). But first, there's another industry targeting people who are already emotionally vulnerable, and it's found the perfect demographic.
 
 ---
 
@@ -327,8 +344,8 @@ Shame, anger, fear -- running on a loop, and every one of them exploited by an i
 
 ### The Numbers Are Brutal
 
-- [**10% of men aged 18-30**](https://www.fdu.edu/news/fdu-poll-finds-online-betting-leads-to-problems-for-young-men/) meet criteria for gambling addiction (with [STAT News](https://www.statnews.com/2025/11/11/sports-betting-apps-public-health-crisis/) calling it a public health crisis)
-- [**45% of men under 30**](https://www.fdu.edu/news/fdu-poll-finds-online-betting-leads-to-problems-for-young-men/) reported at least one gambling problem behavior
+- [**10% of men aged 18-30**](https://www.fdu.edu/news/fdu-poll-finds-online-betting-leads-to-problems-for-young-men/) scored in the problem-gambling range on a screening survey (with [STAT News](https://www.statnews.com/2025/11/11/sports-betting-apps-public-health-crisis/) calling it a public health crisis)
+- [**45% of men aged 18-30**](https://www.fdu.edu/news/fdu-poll-finds-online-betting-leads-to-problems-for-young-men/) reported at least one gambling problem behavior
 - [**1 in 4 sports bettors**](https://casinobeats.com/2025/07/24/sports-betting-debt-survey-2025/) have missed bill payments to gamble
 - Survey data suggests [**96% of sports bettors lose money**](https://magazine.publichealth.jhu.edu/2025/online-betting-surges-so-does-risk-addiction)
 - Problem gamblers have [**dramatically elevated suicide mortality**](https://pmc.ncbi.nlm.nih.gov/articles/PMC9645554/) -- one Swedish cohort found rates roughly 15 times higher than the general population
@@ -355,7 +372,9 @@ There are biological contributors -- lead exposure, microplastics, phthalates --
 
 ### The Information Overload Theory
 
-But I think something else is going on. We live in a hyper-connected world. By 2007 -- _before smartphones_ -- the average person was [receiving the equivalent of 174 newspapers worth of information per day](https://annenberg.usc.edu/news/published/phd-student-calculates-how-much-information-world), several times what they got two decades earlier. By 2008, the average American was consuming 34 gigabytes and roughly 100,500 words of information daily. Human brains are processing more information in a single day than our grandparents encountered in a month. No brain in history was built for this.
+But I think something else is going on. My dad repeatedly told me that constantly listening to the news makes you dumber. He was right about that, and I think it goes way past the news.
+
+We live in a hyper-connected world. By 2007 -- _before smartphones_ -- the average person was [receiving the equivalent of 174 newspapers worth of information per day](https://annenberg.usc.edu/news/published/phd-student-calculates-how-much-information-world), several times what they got two decades earlier. By 2008, the average American was consuming 34 gigabytes and roughly 100,500 words of information daily. Human brains are processing more information in a single day than our grandparents encountered in a month. No brain in history was built for this.
 
 And look what's happening with ADHD. Diagnoses among US children rose sharply -- [from 6.1% in 1997 to 10.2% in 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC6324288/). Everyone treats this as a crisis. But a [2024 paper in _Evolutionary Psychological Science_](https://link.springer.com/article/10.1007/s40806-024-00400-8) reframes it: what we call ADHD distractibility is actually **"high trait curiosity"** -- an evolutionary adaptation that becomes a mismatch in environments that demand sustained monotonous focus, but _thrives_ in environments with high stimulation and novelty. When engagement is high, it drives hyperfocus and exceptional productivity. Sound like the internet to anyone? A [study of Kenyan Ariaal tribesmen](https://link.springer.com/article/10.1186/1471-2148-8-173) found that men carrying the ADHD-linked gene were _better nourished_ when living as nomads -- but worse off when settled. The trait isn't broken. It's context-dependent. And [over 27% of entrepreneurs self-report ADHD](https://pmc.ncbi.nlm.nih.gov/articles/PMC8023171/) -- roughly six times the general population rate. The "disorder" appears to be an advantage in the right arena.
 
@@ -385,11 +404,11 @@ In May 2026, the New York Times published [an investigation](https://politicalwi
 
 Sean Reardon, the Stanford researcher behind the project, was blunt about the timing: this is a "[learning recession](https://news.stanford.edu/stories/2026/05/student-achievement-test-scores-covid-recovery-schools-research)" that started around 2013 -- years before COVID. From 2017 to 2019, students lost as much ground in reading as they did during the entire pandemic. The virus didn't cause the slide. It accelerated one that was already underway.
 
-2013 isn't a random year. That's roughly when US smartphone penetration crossed 50%, when Instagram passed 100 million users, when Snapchat exploded, when YouTube became default kid TV. The cognitive decline tracks the attention crash almost beat for beat.
+2013 isn't a random year. That's roughly when US smartphone penetration crossed 50%, when Instagram passed 100 million users, when Snapchat exploded, when YouTube became default kid TV. The decline lines up with the smartphone takeover closely enough that I can't ignore it, though timing alone doesn't prove cause.
 
 #### Phone Bans Don't Fix It Because the Phone Isn't the Whole Story
 
-If the Jonathan Haidt _Anxious Generation_ playbook were sufficient, phone bans would have moved the numbers. They haven't. The [largest study of school cellphone bans to date](https://www.nbcnews.com/tech/tech-news/largest-ever-study-school-cell-phone-bans-finds-mixed-results-rcna343761) found mostly null effects on academic achievement. Phones came out of pockets. Math and reading didn't budge.
+If the Jonathan Haidt _Anxious Generation_ playbook were sufficient, phone bans would have moved the numbers. They haven't. The [largest study of school cellphone bans to date](https://www.nbcnews.com/tech/tech-news/largest-ever-study-school-cell-phone-bans-finds-mixed-results-rcna343761) found mixed results, with test-score effects close to zero for the first three years. Phones came out of pockets. Math and reading didn't budge.
 
 The deeper problem is that we built an entire school system on the assumption that learning should happen on a screen.
 
@@ -419,7 +438,7 @@ If you think the Chromebook era is bad, watch what's coming. Israel just unveile
 
 Here's what an AI tutor does for a ten-year-old who can't sit still long enough to read a chapter. It does the reading _for_ them. It does the writing for them. It produces a competent-sounding paragraph the kid "edits" by hitting accept. The cognitive atrophy that hit college students with ChatGPT will now hit nine-year-olds with school-issued AI -- earlier, before they ever build the muscle in the first place.
 
-The Stanford data is the warning. Four cohorts into the screen-based-schooling experiment, every demographic is reading worse than the cohort before. Pouring more powerful tools onto younger kids will not fix what the tools created.
+The Stanford data is the warning. Four cohorts into the screen-based-schooling experiment, every demographic is reading worse than the cohort before. I'm skeptical that pouring more powerful tools onto younger kids will fix what the tools created.
 
 ### Young People Know -- And They're Laughing About It
 
@@ -477,7 +496,7 @@ People who can't name their emotions can't regulate them. People who can't regul
 
 ## The Fix
 
-These three problems feed each other -- screen addiction delivers the gambling apps, SSRIs numb the warning signals that would make you stop scrolling or stop betting, and the cognitive decline makes people more susceptible to all of it. The people profiting are insulated from the damage. Tech executives [famously limit their own children's screen time](https://jonathanhaidt.com/social-media/) while designing addictive products for everyone else's kids.
+I think these three problems feed each other -- screen addiction delivers the gambling apps, SSRIs numb the warning signals that would make you stop scrolling or stop betting, and the cognitive decline makes people more susceptible to all of it. The people profiting are insulated from the damage. Tech executives [famously limit their own children's screen time](https://jonathanhaidt.com/social-media/) while designing addictive products for everyone else's kids.
 
 But I don't want to end on pure doom. Every person who raised the alarm also pointed toward a solution.
 
@@ -564,14 +583,20 @@ A note on sourcing: the strongest claims in this piece come from peer-reviewed j
 ### SSRIs and psychiatry
 
 - Henssler, J. et al. (2024). [Incidence of antidepressant discontinuation symptoms](https://www.thelancet.com/journals/lanpsy/article/PIIS2215-0366%2824%2900133-0/fulltext). _Lancet Psychiatry_.
+- Kalfas, M. et al. (2025). [Incidence and Nature of Antidepressant Discontinuation Symptoms](https://jamanetwork.com/journals/jamapsychiatry/article-abstract/2836262). _JAMA Psychiatry_.
+- Davies, J. & Read, J. (2019). [A systematic review into the incidence, severity and duration of antidepressant withdrawal effects](https://pubmed.ncbi.nlm.nih.gov/30292574/). _Addictive Behaviors_.
+- Moncrieff, J. et al. (2025). [Evidence on antidepressant withdrawal: an appraisal and reanalysis of a recent systematic review](https://pubmed.ncbi.nlm.nih.gov/40692314/). _Psychological Medicine_.
 - Lewis, G. et al. (2021). [Maintenance or Discontinuation of Antidepressants in Primary Care](https://www.nejm.org/doi/full/10.1056/NEJMoa2106356). _NEJM_.
 - Moncrieff, J. et al. (2022). [The serotonin theory of depression: a systematic umbrella review of the evidence](https://www.nature.com/articles/s41380-022-01661-0). _Molecular Psychiatry_.
 - Kirsch, I. et al. (2008). [Initial severity and antidepressant benefits: a meta-analysis of data submitted to the FDA](https://journals.plos.org/plosmedicine/article?id=10.1371/journal.pmed.0050045). _PLoS Medicine_.
+- Cipriani, A. et al. (2018). [Comparative efficacy and acceptability of 21 antidepressant drugs for the acute treatment of adults with major depressive disorder](https://pubmed.ncbi.nlm.nih.gov/29477251/). _The Lancet_.
 - DeRubeis, R. et al. (2005). [Cognitive therapy vs medications in the treatment of moderate to severe depression](https://pubmed.ncbi.nlm.nih.gov/15809408/). _Archives of General Psychiatry_.
 - Hollon, S. et al. (2005). [Prevention of relapse following cognitive therapy vs medications in moderate to severe depression](https://pubmed.ncbi.nlm.nih.gov/15809409/). _Archives of General Psychiatry_.
 - Cuijpers, P. et al. (2023). [Cognitive Behavior Therapy vs Control Conditions, Other Psychotherapies, Pharmacotherapies and Combined Treatment for Depression: 409 trials, 52,702 patients](https://pmc.ncbi.nlm.nih.gov/articles/PMC9840507/). _World Psychiatry_.
 - Mojtabai, R. & Olfson, M. (2011). [Proportion of antidepressants prescribed without a psychiatric diagnosis is growing](https://www.healthaffairs.org/doi/10.1377/hlthaff.2010.1024). _Health Affairs_.
 - Centers for Disease Control and Prevention. (2024). [Antidepressant Use Among Adults: United States, 2023](https://www.cdc.gov/nchs/products/databriefs/db528.htm). _NCHS Data Brief 528_.
+- Centers for Disease Control and Prevention. (2017). [Antidepressant Use Among Persons Aged 12 and Over: United States, 2011-2014](https://www.cdc.gov/nchs/products/databriefs/db283.htm). _NCHS Data Brief 283_.
+- NHS. [Antidepressants](https://www.nhs.uk/medicines/antidepressants/).
 - Cosgrove, L. et al. (2012). [DSM-5 Task Force Members and Industry](https://pmc.ncbi.nlm.nih.gov/articles/PMC3302834/). _PLoS Medicine_.
 - Whitaker, R. (2010). [_Anatomy of an Epidemic: Magic Bullets, Psychiatric Drugs, and the Astonishing Rise of Mental Illness in America_](https://power2u.org/wp-content/uploads/2017/01/AnatomyofanEpidemic-SummaryofFindings-Whitaker.pdf). Crown.
 

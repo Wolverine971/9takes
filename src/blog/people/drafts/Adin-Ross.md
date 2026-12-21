@@ -1,8 +1,8 @@
 ---
 title: "Adin Ross: The Type 3 Psychology Behind Streaming's Most Controversial Empire"
-meta_title: "Why Adin Ross Still Needs to Look Like He's Winning"
+meta_title: "Adin Ross’s Personality and the Case for Enneagram 3"
 persona_title: "Streaming's Chaos Agent"
-description: "Adin Ross built a streaming empire on status hunger, controversy, celebrity proximity, and a need to keep proving he's still winning."
+description: "Why does winning matter so much on Adin Ross’s streams? We look at celebrity guests, status and competition through the lens of Enneagram Type 3."
 author: 'DJ Wayne'
 date: '2025-04-08'
 loc: 'https://9takes.com/personality-analysis/adin-ross'

@@ -5,7 +5,7 @@ description: 'The Office Enneagram types, decoded: Michael Scott as a Type 2 exp
 author: 'DJ Wayne'
 date: '2026-05-07'
 loc: 'https://9takes.com/pop-culture/the-office-enneagram-types'
-lastmod: '2026-05-07'
+lastmod: '2026-10-07'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

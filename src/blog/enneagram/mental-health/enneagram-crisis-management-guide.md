@@ -1,10 +1,10 @@
 ---
-title: 'Crisis Management by Enneagram Type: A Mental Health Toolkit'
-description: 'Learn immediate interventions for each Enneagram type in crisis, including suicide prevention strategies, emergency coping tools, and how to help others.'
+title: 'Mental Health Crisis Support and the Enneagram'
+description: 'Get help now, ask about suicide and support someone in crisis. Nine type-based guides to how distress hides, plus a safety plan and what to do after.'
 author: 'DJ Wayne'
 date: '2025-08-25'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-crisis-management-guide'
-lastmod: '2025-12-04'
+lastmod: '2026-12-21'
 changefreq: 'monthly'
 priority: '0.9'
 published: true
@@ -29,1318 +29,615 @@ NOTES:
 - Building a crisis plan for your type
 - Include crisis hotlines prominently
 - Be very careful and responsible with this content
+- Safe-messaging rules for any future edit: no method or means detail, no "Type X is most at risk",
+  no framing suicide as an expression of a type, no secrecy advice, composites labeled as composites.
 -->
-
-<script>
-  import PopCard from "$lib/components/atoms/PopCard.svelte";
-  import MarqueeHorizontal from "$lib/components/atoms/MarqueeHorizontal.svelte";
-  import QuickAnswer from "$lib/components/blog/callouts/QuickAnswer.svelte";
-  import TypeQuotes from "$lib/components/blog/callouts/TypeQuotes.svelte";
-</script>
-
-<div class="crisis-banner">
-  <h2>If you're in immediate danger, please contact:</h2>
-  <ul>
-    <li><strong>988 Suicide &amp; Crisis Lifeline</strong>: call or text 988</li>
-    <li><strong>Crisis Text Line</strong>: Text HOME to 741741</li>
-    <li><strong>Emergency Services</strong>: 911</li>
-  </ul>
-  <p>This guide is for educational purposes and does not replace professional crisis intervention.</p>
-</div>
-
-<QuickAnswer question="What should you do in a mental health crisis?">
-Call or text 988 (the 988 Suicide & Crisis Lifeline) or 911 if in immediate danger. For non-emergency crises, identify your Enneagram type's specific crisis pattern: Body types (8, 9, 1) need physical outlets and grounding; Heart types (2, 3, 4) need emotional validation and connection; Head types (5, 6, 7) need reduced demands and safety. Each type has distinct triggers, warning signs, and recovery strategies. This guide provides immediate interventions for every Enneagram type.
-</QuickAnswer>
-
-<p class="firstLetter">The Type 4 sits alone at 3 AM, convinced that this pain proves something is fundamentally broken inside them. The Type 1 replays a mistake from work, each repetition adding another layer of self-condemnation until sleep becomes impossible. The Type 7 hasn't stopped moving in three days, another drink, another plan, anything to outrun the grief they refuse to feel.</p>
-
-**Crisis doesn't look the same for everyone.** What sends one person into freefall might barely register for another. The Type 8 who weathered a corporate betrayal without flinching collapses when their child says "I don't trust you anymore." The Type 9 who absorbed decades of family conflict finally shatters when asked "What do YOU want?"
-
-This guide maps the specific crisis patterns, triggers, and interventions for each Enneagram type, because generic advice fails when you're in the dark. Understanding your type's particular vulnerabilities and recovery pathways isn't just intellectual knowledge; it's survival equipment.
-
-**What you'll find here:**
-
-- How crisis uniquely manifests in your type
-- The specific triggers that push you toward the edge
-- Immediate interventions that actually work for your wiring
-- How to help someone else based on their type
-- Building a personalized crisis prevention plan
 
 ## Understanding Crisis Through the Enneagram
 
-### Crisis Triggers at a Glance
+A mental health crisis is the point where someone's usual ways of coping stop working. It can mean thoughts of suicide, panic that won't come down, being unable to keep yourself safe, losing touch with what's real, or a loss or shock that knocks out the ground under you.
 
-| Type Center         | Core Trigger              | Crisis Looks Like               | First Intervention               |
-| ------------------- | ------------------------- | ------------------------------- | -------------------------------- |
-| **Body (8, 9, 1)**  | Loss of control, betrayal | Rage, shutdown, rigidity        | Physical release, grounding      |
-| **Heart (2, 3, 4)** | Rejection, abandonment    | Desperation, collapse, hysteria | Emotional validation, connection |
-| **Head (5, 6, 7)**  | Overwhelm, trapped        | Withdrawal, panic, mania        | Reduced demands, safety          |
+### When the life of the party says "I feel hopeless"
 
-❓ **Check Yourself:** Which center do you fall into? Your crisis pattern follows this blueprint.
+Here's an illustration (a made-up example, not a real person). A friend who always makes you laugh, the one who turns every bad day into a story, goes quiet one night and tells you, "I feel hopeless." A minute later they're cracking jokes again.
+
+<figure class="shift-figure">
+  <div class="shift-frame">
+    <img loading="lazy" src="/blogs/crisis-shift-type-7.webp" width="1200" height="800" alt="The same marble statue twice: on the left he laughs with his hand up mid-joke; on the right he looks down with his head bowed and a hand at his chest." />
+    <span class="shift-arrow" aria-hidden="true">→</span>
+  </div>
+  <figcaption>
+    <span><strong>Usually:</strong> "Wait, it gets better..."</span>
+    <span><strong>Tonight:</strong> "I feel hopeless."</span>
+  </figcaption>
+</figure>
+
+Take what they said seriously, even after the conversation moves on. Then ask the better question: why would the person who's usually the life of the party suddenly say that?
+
+An Enneagram number can't tell you how much danger someone is in. There's no sound basis for ranking Type 4, or any other type, by risk of suicide, and nobody should have to fit a description before you offer help. What the Enneagram can do is help explain _why_ someone changes the way they do, and that helps you catch it earlier.
+
+Take that friend. The life of the party is often an Enneagram 7. Sevens keep moving and keep things fun partly to stay ahead of pain. When a Seven feels trapped, with no good option left, the fear can become all-consuming, and they shut down. They stop putting themselves out there. The jokes stop, or they start to sound forced.
+
+Under stress, Sevens also tend to take on the worst of Type 1. They turn hypercritical, of other people or of themselves, and start sorting the world into good people and bad people. That's an early warning sign: the fun one has become the critic, and they may be putting themselves in the "bad" pile.
+
+This is what the Enneagram calls the stress arrow. Under heavy stress, each type tends to take on the unhealthy side of one other type, its [stress number](/enneagram-corner/enneagram-stress-number). It's why someone can seem like a different person when things go wrong, and why that change is often the first thing you can see.
+
+### What each type can look like under heavy stress
+
+These are patterns people often report, not predictions. Anyone can show any of them, and none of them tells you how much danger a person is in. For the full picture, see [Enneagram types in stress](/enneagram-corner/enneagram-types-in-stress).
+
+<div class="scroll-table">
+
+| Type | Usually                                          | Under heavy stress                                                                               |
+| ---- | ------------------------------------------------ | ------------------------------------------------------------------------------------------------ |
+| 1    | Principled, organized, holds a high standard     | **Goes to 4.** Moody and withdrawn, feels misunderstood, decides they are the problem.           |
+| 2    | Warm, giving, tuned in to everyone else          | **Goes to 8.** Resentful and blunt. Keeps score: "after everything I've done for you."           |
+| 3    | Driven, polished, always on                      | **Goes to 9.** Numb and checked out. Stops caring about goals and just goes through the motions. |
+| 4    | Expressive, deep, emotionally honest             | **Goes to 2.** Clingy and people-pleasing. Needs constant proof that they matter.                |
+| 5    | Curious, independent, calm on the surface        | **Goes to 7.** Scattered and restless. Grabs at distractions and can't settle.                   |
+| 6    | Loyal, prepared, asks "what could go wrong?"     | **Goes to 3.** Overworks and puts on a confident front. The fear hides behind busyness.          |
+| 7    | The life of the party, upbeat, full of plans     | **Goes to 1.** Hypercritical of others or themselves. Sees people as good or bad.                |
+| 8    | Direct, commanding, says exactly what they think | **Goes to 5.** Goes quiet. Stops trusting you, looks for an escape hatch.                        |
+| 9    | Easygoing, steady, keeps the peace               | **Goes to 6.** Anxious and suspicious. Worst-case thinking, doubts everyone.                     |
+
+</div>
+
+The Eight is the one people miss most, because the change runs opposite to what you'd expect. An Eight is usually direct, commanding and willing to confront. They say what they're thinking. An Eight in crisis goes to 5, and that often means they stop saying anything. They go quiet because they're thinking, "I can't trust this person." They're looking for an escape hatch, and they may look at you like you might be the one who betrays them. You can often see it in the body too: arms crossed, short answers and a lot of watching.
+
+<figure class="shift-figure">
+  <div class="shift-frame">
+    <img loading="lazy" src="/blogs/crisis-shift-type-8.webp" width="1200" height="800" alt="The same bearded marble statue twice: on the left he points forward mid-sentence; on the right he has his arms crossed and watches warily out of the corner of his eye." />
+    <span class="shift-arrow" aria-hidden="true">→</span>
+  </div>
+  <figcaption>
+    <span><strong>Usually:</strong> "Here's what we're going to do."</span>
+    <span><strong>In crisis:</strong> silence, and watching you.</span>
+  </figcaption>
+</figure>
 
 ### Universal Crisis Warning Signs
 
-Watch for these red flags, in yourself or others:
+The stress shifts above usually show up early. The signs below come later, and they're the ones that mean act now. Take them seriously, especially if someone talks about wanting to die, feeling trapped or being a burden. The [National Institute of Mental Health (NIMH)](https://www.nimh.nih.gov/health/publications/warning-signs-of-suicide) lists warning signs in three groups.
 
-- Sudden behavior changes
-- Sleep disruption (too much or too little)
-- Appetite changes
-- Isolation or withdrawal
-- Substance use increase
-- Hopelessness expressions
-- Giving away possessions
-- Saying goodbye
+**What someone talks about:** wanting to die, great guilt or shame, being a burden to others.
 
-⚠️ **Warning Sign:** If you're reading this list and thinking "that's me right now," stop reading and call 988.
+**What someone feels:** empty, hopeless, trapped or having no reason to live; extremely sad, more anxious, agitated or full of rage; unbearable emotional or physical pain.
 
-## Type 1: The Perfectionist in Crisis
+**What someone does:**
 
-### What Triggers Crisis for Type 1s
+- Makes a plan or looks up ways to end their life
+- Withdraws from friends, says goodbye, gives away important things or makes a will
+- Takes dangerous risks, like driving extremely fast
+- Has extreme mood swings
+- Eats or sleeps much more or much less
+- Uses drugs or alcohol more often
 
-The Type 1 can absorb tremendous pressure: they're built for self-discipline and doing the right thing. But certain events bypass their defenses entirely:
+NIMH says to get help as soon as possible when these signs show up, particularly if the behavior is new or has increased recently. You can reach out even if you are unsure. Being wrong about a check-in costs you an awkward conversation. Missing it can cost far more.
 
-- **Moral failure they can't rationalize**: Not a small mistake, but something that violates their core principles. The affair. The lie that hurt someone. The moment they became what they despise.
-- **Loss of control in areas that matter**: Their health fails. Their child makes destructive choices. Their organization becomes corrupt and they can't fix it.
-- **Being publicly exposed as wrong**: The lawsuit proves they were mistaken. The investigation reveals their error. Their judgment, which defines their identity, is shown to be faulty.
-- **Injustice they're powerless to correct**: Watching abuse happen and being unable to stop it. Systemic corruption they can't reform. Evil winning.
-- **Physical breakdown**: Their body refusing to perform, forcing them to acknowledge they're not the perfectly functioning machine they demand of themselves.
+## Before you say anything: anger, fear or shame?
 
-### How Crisis Manifests in Type 1s
+When someone is in a dark place, you're trying to work out how they got there, one step at a time. Underneath almost every spiral is one of three emotions: anger, fear or shame. So before you say anything, ask yourself which one you're seeing. Is this person feeling extreme anger? Extreme shame? Extreme fear? The answer tells you a lot about where they are and what they can hear.
 
-**Early Warning Signs** (weeks before crisis):
+### What makes it worse
 
-The internal critic, always present, becomes a prosecuting attorney. Every thought loops back to what they did wrong. Sleep comes in fragments, interrupted by 3 AM replays of failures. Their body carries the tension: jaw clenched, shoulders locked, stomach churning. They snap at loved ones, then hate themselves for snapping. Rules multiply. Flexibility disappears. Everything must be controlled because everything feels out of control.
+- **Telling them they're wrong.** If they don't think they're wrong, it scares them or makes them angry. If they already think they're wrong, it confirms the fear that they can never be right.
+- **Making them feel insecure.** Someone who's spiraling has very little footing. Don't take more of it away.
+- **Making them angry.** An argument gives the spiral something to push against.
 
-**Crisis Presentation** (the edge):
+### What helps
 
-The Type 1 in full crisis believes something has been proven: _they are fundamentally corrupt_. Not that they made a mistake. That they ARE a mistake. This creates a terrifying logic: if they're irredeemably bad, perhaps destruction is justice. Self-punishment escalates: refusing food, denying comfort, sabotaging relationships. In severe cases, suicidal thoughts frame death as the only honest response to their perceived corruption. Their body may shut down into illness: the psyche's emergency brake when the mind won't stop.
+**Affirm the parts that are true.** You usually don't know all the facts. They may be holding on to something that's partly true but isn't the full story. There's more they aren't considering, and when someone's in a really dark place, they can't consider it yet. Agreeing with the true part is what makes room for the rest.
 
-> "I kept thinking that if I just tried harder, hated myself more, I could fix what was wrong with me. But the harder I tried, the more broken I felt. Eventually I couldn't get out of bed. My body made the decision my mind wouldn't.": Type 1, after crisis recovery
+**Be with them first.** When my daughter is really struggling, this is what I tell her:
 
-Type 1s in crisis often benefit from [trauma-informed therapy approaches](/enneagram-corner/mental-health/enneagram-therapy-guide) that address the perfectionist patterns that often develop from childhood experiences of harsh criticism or impossible standards.
+- **Breathe.** Check in with your body. Breathe.
+- **Remember that you're loved.** I love you, and there are other people who love you, even if you just had a huge fight with someone or something crazy is happening. Even if you feel like the most hated person in the room right now, there are people who would be on your side if they knew what you were going through.
+- **You're connected to people.** You're not as alone as this feels.
+- **Try to say how you feel.** Help them find the words, gently. When someone goes inward, they often can't describe what they feel. They're caught in a loop of negative thoughts, and everything feels hopeless. Once they can put it into words, you have something to work with, and the conversation can start.
 
-### Immediate Interventions for Type 1s
+**Match the help to the emotion.** These are starting points, not rules:
 
-#### 1. Interrupt the Critic
+- **Heart types (2, 3, 4), usually shame.** Many of them can tell you exactly why they feel terrible. They're lost in the emotion itself. Help them reconnect with their body or their thinking: a cup of coffee, an apple, a walk. Remind them of the good they've done. Be careful with logic, though. If you point out what they're doing wrong or how negative their thinking is, it can backfire.
+- **Head types (5, 6, 7), usually fear.** Help them get out of their head and back into their body, and remind them of the people who love them.
+- **Gut types (8, 9, 1), usually anger.** Don't tell them they're wrong, and don't tell them their feelings don't matter. Try "What you're saying makes sense. I think there's more to the story." And when they're angry, just listen. You don't need to correct them. Listening gives them room to sort out their own stuff.
 
-- "What would you tell a friend?"
-- "Is this thought helpful or harmful?"
-- "Can we pause the judgment?"
+At a high level, handling a crisis well mostly comes down to being a good listener and not rushing to correct someone. It may seem obvious to you that whatever they believe can be fixed or stopped. It isn't obvious to them. Be gentle.
 
-#### 2. Physical Release
+If anything they say points to suicide or to their safety, don't wait for the right emotional read. [Ask directly](#how-to-ask-about-suicide).
 
-- Vigorous exercise
-- Screaming into pillows
-- Breaking safe objects
-- Cold water immersion
+## Nine ways to start a conversation
 
-#### 3. Perspective Shift
+With that framing in mind, the hardest part is often the first sentence. These sections show how distress can look from the outside for each type, and what tends to help someone hear you. They describe patterns people with each type often report. They are not predictions, and they say nothing about how much danger anyone is in.
 
-- List what IS working
-- Find gray areas
-- Remember past recoveries
-- "Progress not perfection"
+These are invented examples of ways to offer support. Use the words that fit what the person has said. A question about suicide or immediate safety takes priority over any of these prompts.
 
-#### 4. Professional Support
+If you don't know someone's type, skim all nine. The disguises overlap, and a Two can go quiet like a Nine. The lines to avoid are worth knowing for anyone.
 
-- Call therapist immediately
-- Consider medication evaluation
-- Group support for perspective
+<nav class="type-jump" aria-label="Jump to a type">
+  <span>Jump to a type:</span>
+  <a href="#type-1-the-perfectionist-in-crisis">1</a>
+  <a href="#type-2-the-helper-in-crisis">2</a>
+  <a href="#type-3-the-achiever-in-crisis">3</a>
+  <a href="#type-4-the-individualist-in-crisis">4</a>
+  <a href="#type-5-the-investigator-in-crisis">5</a>
+  <a href="#type-6-the-loyalist-in-crisis">6</a>
+  <a href="#type-7-the-enthusiast-in-crisis">7</a>
+  <a href="#type-8-the-challenger-in-crisis">8</a>
+  <a href="#type-9-the-peacemaker-in-crisis">9</a>
+</nav>
 
-### Building a Type 1 Crisis Plan
+<div class="triad triad-heart">
 
-**Prevention**:
+<p class="triad-label"><strong>Heart types: 2, 3, 4</strong> Usually shame. Help them reconnect with their body or their thinking, and go easy on logic.</p>
 
-- Daily self-compassion practice
-- Regular therapy
-- Anger outlets
-- Flexibility training
-- Support network
+<div class="type-card">
 
-**Crisis Kit**:
+### Type 2: The Helper in Crisis
 
-- Self-compassion phrases
-- Therapist contact
-- Trusted friend numbers
-- Grounding activities
-- Comfort items
+**How it can stay hidden.** The helping keeps going. They still show up with soup for someone else, still ask how your week was. Distress leaks out sideways: exhaustion, a flash of resentment, physical complaints, or a quiet line like "nobody would notice if I stopped." Feeling like a burden is one of the NIMH warning signs, and it means just as much coming from the person who usually carries everyone else.
 
-**Recovery**:
+**What helps in the first conversation.** Let them receive without having to manage you. Don't make them reassure you or comfort you about how upset you are. Handle a concrete piece of logistics so the worry about other people doesn't block them from getting help.
 
-- Gentle re-entry
-- Adjusted standards
-- Increased support
-- Self-forgiveness work
+A made-up example: **Everyone else comes first.** “I hear that you’re worried about who will pick up the kids. Can I help you arrange that while we get you some support?”
 
-### How to Help a Type 1 in Crisis
+Offer a specific task you can do today.
 
-**Do**:
+**A line that tends to land:** "You don't have to take care of me in this conversation. I'm here for you."
 
-- Acknowledge their pain
-- Avoid judging their judgment
-- Offer practical support
-- Stay calm and grounded
-- Remind them of their goodness
+**A line to skip:** "You're always there for everyone, so you'll be fine." It tells them their worth is the giving, and it closes the door they just opened.
 
-**Don't**:
-
-- Criticize their criticism
-- Minimize their concerns
-- Add more rules
-- Enable self-punishment
-- Leave them alone
-
-**Say**:
-
-- "You are inherently good"
-- "Mistakes don't define you"
-- "I'm here without judgment"
-- "Your standards show you care"
-- "Let's get through this together"
-
-## Type 2: The Helper in Crisis
-
-### What Triggers Crisis for Type 2s
-
-The Type 2 can endure extraordinary emotional labor, carrying everyone else's pain while neglecting their own. But certain events shatter their defenses:
-
-- **The person they sacrificed everything for leaves**: Not just leaves, leaves for someone who gave less. The proof that love was never about the giving.
-- **Being called "selfish" or "manipulative"**: The one accusation they cannot bear. The wound that says everything they did was for themselves.
-- **Complete depletion with no acknowledgment**: Years of caregiving that end with "you're too much" or worse, silence. No thank you. No recognition.
-- **Health crisis that prevents helping**: A body that refuses to continue the self-abandonment, forcing them to receive instead of give.
-- **Discovering the relationship was transactional**: Realizing they were needed, not loved. Useful, not cherished.
-
-💡 **The Moment of Recognition:** Type 2s often don't realize they're in crisis because they're still functioning, still helping others, while internally hemorrhaging.
-
-### How Crisis Manifests in Type 2s
-
-**The Childhood Download:**
-
-Love came with conditions. Worth was earned through service. They learned early: _be indispensable or be abandoned_. Anger was forbidden. Needs were shameful. The only safe position was the one who gives.
-
-**Early Warning Signs** (weeks before collapse):
-
-Helping becomes frantic, more favors, longer hours, deeper sacrifices. But underneath, resentment builds. They start keeping score. Small manipulations creep in: guilt trips, martyrdom, strategic vulnerability. Their body screams through illness: migraines, autoimmune flares, unexplained exhaustion. They oscillate between desperate connection-seeking and wounded withdrawal.
-
-**Crisis Presentation** (the breaking point):
-
-The Type 2 in full crisis experiences the core terror they've spent their life avoiding: _Nobody loves the real me. They only love what I do for them._ This realization is annihilating. Hysteria may emerge, dramatic emotional expressions that look like manipulation but are actually drowning. Self-harm sometimes serves dual purposes: relief from unbearable pain and proof that their suffering is real. Complete withdrawal replaces the constant giving, a test to see if anyone will come for them when they stop performing.
-
-> "I gave until I had nothing left, and when I finally asked for help, everyone disappeared. That's when I understood: I was the help. I was never the person.": Type 2, post-crisis
-
-The Helper's crisis often stems from deep [trauma patterns around abandonment](/enneagram-corner/mental-health/enneagram-trauma-response-guide), making attachment-based therapy essential for crisis intervention.
-
-### Immediate Interventions for Type 2s
-
-#### 1. Validate Their Worth
-
-- "You matter for who you are"
-- "Your needs are important"
-- "You deserve love and care"
-
-#### 2. Gentle Boundaries
-
-- Limit helping others
-- Schedule self-care
-- Say no to requests
-- Put oxygen mask on first
-
-#### 3. Emotional Expression
-
-- Cry without fixing
-- Journal feelings
-- Express anger safely
-- Voice needs directly
-
-#### 4. Connection Without Giving
-
-- Receive support
-- Let others help
-- Join support group
-- Therapy for attachment
-
-### Building a Type 2 Crisis Plan
-
-**Prevention**:
-
-- Regular self-care routine
-- Boundary practice
-- Therapy for codependency
-- Build identity beyond helping
-- Multiple support sources
-
-**Crisis Kit**:
-
-- Self-love affirmations
-- Photos of being loved
-- Comfort activities
-- Support network list
-- Receiving practice
-
-**Recovery**:
-
-- Gradual re-engagement
-- Maintained boundaries
-- Continued therapy
-- Self-worth building
-
-### How to Help a Type 2 in Crisis
-
-**Do**:
-
-- Express unconditional love
-- Offer practical help
-- Listen without fixing
-- Encourage self-care
-- Check in regularly
-
-**Don't**:
-
-- Let them help you
-- Criticize their emotions
-- Enable martyrdom
-- Withdraw affection
-- Judge their needs
-
-**Say**:
-
-- "I love you for you"
-- "Your needs matter to me"
-- "Let me help you"
-- "You're not selfish"
-- "You deserve care too"
-
-## Type 3: The Achiever in Crisis
-
-### What Triggers Crisis for Type 3s
-
-The Type 3 can perform under pressure that would break other types: they're wired for success, adaptation, and recovery. But certain events strike at their foundation:
-
-- **Public, undeniable failure**: Not a setback they can spin, a failure everyone witnessed. The deal that collapsed. The firing that made the news. The scandal they can't rebrand.
-- **Complete identity collapse**: Job loss, divorce, health crisis, anything that strips away the roles they've used to define themselves. When they look in the mirror and can't say who they are without a title.
-- **Impostor exposure**: Someone pulls back the curtain and reveals the gap between their projected image and their actual self. The shame is existential.
-- **Success that feels empty**: Achieving the goal they sacrificed everything for. And feeling nothing. The corner office that can't fill the void. The award that doesn't matter.
-- **Losing a relationship because of work**: The partner who leaves. The child who says "I don't know you." The proof that they traded the wrong things.
-
-### How Crisis Manifests in Type 3s
-
-**The Childhood Download:**
-
-Somewhere early, they learned that love followed achievement. A's got attention. Trophies got affection. The message was clear: _you are what you accomplish_. The authentic self was abandoned for the performing self. Feelings became inefficient. Rest became failure.
-
-**Early Warning Signs** (often invisible to outsiders):
-
-Productivity goes manic. They're not just working: they're fleeing. Sleep drops to four hours. Stimulants increase. Image becomes obsession: appearance, perception, reputation. Relationships are sacrificed on the altar of the next milestone. Emotions flatten. Not [depression](/enneagram-corner/depression-patterns-by-enneagram-type) yet, but a growing numbness. They can't remember the last time they felt anything that wasn't related to winning or losing.
-
-💡 **The Moment of Recognition:** Type 3s in early crisis often look like they're thriving. The collapse happens behind closed doors.
-
-**Crisis Presentation** (the identity collapse):
-
-When a Type 3 fully breaks, they confront the terror they've been running from: _Without achievement, I'm nothing._ This isn't low self-esteem. It's identity annihilation. They literally don't know who they are. Severe depression emerges, often the first real feelings they've had in years. Suicidal ideation may follow the logic: _If I can't be successful, I shouldn't exist._ Substance abuse frequently enters as an attempt to either numb the pain or chemically generate the feelings of success they've lost.
-
-> "I got everything I wanted and felt nothing. Then I lost everything and wanted to die. In therapy I realized I'd never asked who I was without the winning.": Type 3, two years post-crisis
-
-Type 3 crises are often triggered by [workplace failures or burnout](/enneagram-corner/mental-health/enneagram-workplace-mental-health), and may be complicated by [addiction to stimulants or work itself](/enneagram-corner/mental-health/enneagram-addiction-recovery-guide).
-
-### Immediate Interventions for Type 3s
-
-#### 1. Separate Worth from Work
-
-- "You matter beyond achievements"
-- "Who are you at core?"
-- "What did you love as child?"
-
-#### 2. Feel Without Fixing
-
-- Sit with emotions
-- No productivity allowed
-- Mindfulness practice
-- Body sensation focus
-
-#### 3. Authentic Connection
-
-- Share real struggles
-- Drop the image
-- Vulnerable conversations
-- Support group attendance
-
-#### 4. Redefine Success
-
-- Values exploration
-- Being goals vs doing
-- Character development
-- Relationship priority
-
-### Building a Type 3 Crisis Plan
-
-**Prevention**:
-
-- Work-life balance
-- Regular feeling check-ins
-- Authentic relationships
-- Identity beyond achievement
-- Therapy for worth issues
-
-**Crisis Kit**:
-
-- Identity reminders
-- Photos of loved ones
-- Mindfulness tools
-- Therapist contact
-- Values list
-
-**Recovery**:
-
-- Slow return to work
-- Maintained balance
-- Continued authenticity
-- New success metrics
-
-### How to Help a Type 3 in Crisis
-
-**Do**:
-
-- Value them as person
-- Encourage rest
-- Share your struggles
-- Model authenticity
-- Stay present
-
-**Don't**:
-
-- Ask about work
-- Praise achievements
-- Enable workaholism
-- Judge their crisis
-- Offer quick fixes
-
-**Say**:
-
-- "You matter to me"
-- "I see the real you"
-- "Rest is productive"
-- "Failure is human"
-- "You are enough"
-
-<div class="scroll-fade">
-<MarqueeHorizontal displayList={[
-  { name: "Enneagram Addiction Recovery Guide", link: "/enneagram-corner/mental-health/enneagram-addiction-recovery-guide" },
-  { name: "Enneagram Therapy Guide", link: "/enneagram-corner/mental-health/enneagram-therapy-guide" },
-  { name: "Enneagram Trauma Response Guide", link: "/enneagram-corner/mental-health/enneagram-trauma-response-guide" },
-  { name: "Enneagram Workplace Mental Health", link: "/enneagram-corner/mental-health/enneagram-workplace-mental-health" }
-]} />
 </div>
 
-## Type 4: The Individualist in Crisis
+<div class="type-card">
 
-**Important note**: Type 4s have the highest rates of depression and suicidal ideation among [Enneagram types](/enneagram-corner/enneagram-tldr). This section requires particular care and attention.
+### Type 3: The Achiever in Crisis
 
-### What Triggers Crisis for Type 4s
+**How it can stay hidden.** They keep performing. Deadlines get met, the calendar stays full, and everything looks fine from the outside. The struggle happens in private: not sleeping, feeling numb, falling apart after everyone goes home. Shame about failing can keep them from telling anyone, especially after a public setback like a job loss.
 
-Type 4s live closer to their emotional depths than any other type, which means they're both more attuned to suffering and more vulnerable to being consumed by it.
+**What helps in the first conversation.** Give them privacy and some control over the story. Many Threes worry about how this will look, so practical help with what to tell work or family can remove a real obstacle. Make clear their standing with you isn't on the line.
 
-- **Abandonment that confirms their fears**: Not just rejection, but the kind that seems to prove what they've always suspected: they're too much, too broken, too different to be truly loved. A partner leaves. A parent dies without reconciliation. A friendship ends with "I can't handle you anymore."
-- **Identity collapse**: Something that defined who they are disappears. The creative work fails. The relationship that anchored their sense of self ends. They look in the mirror and don't know who's there.
-- **Prolonged ordinariness**: Extended periods without intensity, meaning, or emotional significance. Life flattening into routine. Feeling invisible, interchangeable, like anyone else.
-- **Devastating comparison**: Watching someone else receive what they desperately want, love, recognition, belonging. And believing this proves the universe has marked them as unworthy.
-- **Creative death**: The inability to express what's inside. The muse gone silent. Art that fails. The one thing that made suffering meaningful now unavailable.
+A made-up example: **Work has become impossible.** “I’m glad you told me. Do you want help writing a short message to work so you can make that call?”
 
-### How Crisis Manifests in Type 4s
+Ask what details they want kept private, and be honest that safety comes before privacy if they're in danger.
 
-**Early Warning Signs** (weeks before crisis):
+**A line that tends to land:** "You don't have to look okay with me. What's actually going on?"
 
-The melancholy that's always present deepens into something heavier. Music becomes impossible to listen to. It cuts too deep. They withdraw not for solitude but because being seen feels unbearable. Self-harm thoughts emerge as almost logical: finally, an emotion intense enough to break through the numbness, or pain visible enough to prove the inner agony is real. They rehearse their absence: imagining funerals, writing letters, testing whether anyone would notice if they disappeared.
+**A line to skip:** "You'll bounce back, you always do." It puts them right back on stage.
 
-**Crisis Presentation** (the edge):
+</div>
 
-The Type 4 in full crisis experiences a certainty that no other type fully understands: they don't belong here. Not just socially or relationally, existentially. The world wasn't made for people like them. This isn't teenage angst; it's a bone-deep conviction that has been building for years. Active suicidal ideation often carries a strange romanticized quality: death as the ultimate expression of their unique pain, the one act authentic enough to capture what words can't. Self-harm may escalate from thought to action. Dissociation provides escape when feeling becomes unbearable.
+<div class="type-card">
 
-> "I'd spent so long believing I was fatally flawed that suicide started to feel like the honest response. Not dramatic. Just true. It took years of therapy to understand that the flaw I was convinced of was a lie I'd been told as a child.": Type 4, five years post-crisis
+### Type 4: The Individualist in Crisis
 
-**Why Type 4s are at elevated risk**: Their capacity for emotional depth is both their gift and their danger. They feel everything more intensely, including despair. Their identity often forms around being wounded, making recovery feel like losing themselves. The romanticization of suffering in culture can validate their darkest thoughts.
+**How it can stay hidden.** Sometimes it doesn't hide at all, and that's the trap. If someone is known for strong feelings, the people around them may stop hearing alarm in what they say: "That's just how she is." Distress can sound like feeling fundamentally different from everyone, like there's no place for them, or like no one could understand. They may also withdraw because explaining feels pointless.
 
-### Immediate Interventions for Type 4s
+**What helps in the first conversation.** Take what they say literally and seriously. Reflect back what you heard before offering anything, and don't rush to cheer them up. Ask directly about suicide if you are concerned.
 
-#### 1. Validate Without Amplifying
+A made-up example: **Someone feels they don’t belong.** “I’m taking you seriously. I want to understand what you mean when you say you can’t see a place for yourself.”
 
-- "Your pain is real"
-- "You're not too much"
-- "I see your uniqueness"
+Avoid treating intense distress as just part of someone’s personality. Intense feelings and a real crisis can look alike from the outside, and asking is the only way to know which you're seeing.
 
-#### 2. Ground in Present
+**A line that tends to land:** "I'm not going to brush this off. Tell me more about what you mean."
 
-- 5-4-3-2-1 sensing
-- Body movement
-- Creative expression
-- Nature immersion
+**A line to skip:** "Everyone feels that way sometimes." It can feel like proof that nobody sees them.
 
-#### 3. Connection Practice
+</div>
 
-- Reach out to one person
-- Share authentically
-- Join support group
-- Pet interaction
+</div>
 
-#### 4. Meaning Making
+<div class="triad triad-head">
 
-- Journal insights
-- Create from pain
-- Help others similar
-- Find purpose
+<p class="triad-label"><strong>Head types: 5, 6, 7</strong> Usually fear. Help them get out of their head and remind them of the people who love them.</p>
 
-### Building a Type 4 Crisis Plan
+<div class="type-card">
 
-**Prevention**:
+### Type 5: The Investigator in Crisis
 
-- Regular therapy
-- Creative routine
-- Stable relationships
-- DBT skills practice
-- Meaning activities
+**How it can stay hidden.** They go quiet. Texts get shorter, then stop. Basic needs like eating and sleeping slide. When they do talk, they may describe despair in a calm, detached, almost analytical way, and a flat tone is easy to mistake for "they're handling it." It doesn't tell you how much pain is underneath.
 
-**Crisis Kit**:
+**What helps in the first conversation.** Keep demands low and clear. Texting may be easier than a phone call. Many Fives do better knowing exactly what will happen next, so it can help to explain what a crisis line call or text is like before suggesting one.
 
-- Grounding tools
-- Creative supplies
-- Support contacts
-- Comfort items
-- Hope reminders
+A made-up example: **Talking feels exhausting.** “Would it be easier to text a crisis counselor together? I can sit beside you.”
 
-**Recovery**:
+Give them time to answer. Silence alone cannot tell you whether they are safe. If you're worried and they've gone dark, show up in person or ask someone nearby to check.
 
-- Gentle re-entry
-- Maintained connections
-- Continued creativity
-- Stability building
+**A line that tends to land:** "You don't have to explain it well. Can I check on you tomorrow at 6?"
 
-### How to Help a Type 4 in Crisis
+**A line to skip:** "Why didn't you tell me sooner?" It turns their privacy into a failure and makes the next disclosure less likely.
 
-**Do**:
+</div>
 
-- Validate their uniqueness
-- Sit with their emotions
-- Encourage expression
-- Stay consistent
-- Show up regularly
+<div class="type-card">
 
-<a href="/enneagram-corner/mental-health/enneagram-therapy-guide" class="blog-link" style="display: flex; justify-content: center; margin: 1rem 0;">
-  <PopCard 
-      image="/blogs/greek-statues-who-are-stressed.webp"
-      displayText="Find Enneagram-Informed Therapy"
-      showIcon={false}
-      altText="Crisis support for Enneagram types"
-      subtext="Learn therapy approaches for crisis intervention"
-  />
-</a>
+### Type 6: The Loyalist in Crisis
 
-**Don't**:
+**How it can stay hidden.** When someone is anxious a lot of the time, the people around them can stop noticing when it gets worse. Distress may look like constant worst-case thinking, asking for reassurance over and over, doubting every option or pushing away the people they most need. Some Sixes distrust help itself and turn down an offer they badly want.
 
-- Minimize their pain
-- Compare to others
-- Rush them through
-- Abandon them
-- Match their intensity
+**What helps in the first conversation.** Be predictable. Say exactly what you'll do and when, then do it. Don't promise things you can't guarantee, because a broken promise costs trust you'll need later.
 
-**Say**:
+A made-up example: **The next step feels uncertain.** “I can stay for the call. Would you like me to help explain what happened?”
 
-- "Your feelings matter"
-- "You belong here"
-- "I'm not leaving"
-- "You're irreplaceable"
-- "This will shift"
+Say what you can do and when. A specific offer is easier to count on.
 
-## Type 5: The Investigator in Crisis
+**A line that tends to land:** "I'm staying right here while you make the call. After that, we'll figure out the next step together."
 
-### What Triggers Crisis for Type 5s
+**A line to skip:** "There's nothing to worry about." They know you can't promise that, so it reads as you not listening.
 
-The Type 5 survives through conservation, of energy, resources, knowledge, and self. They can endure isolation that would destroy others. But certain events overwhelm their defenses:
+</div>
 
-- **Demands exceeding capacity**: Not just busy, depleted. When obligations strip away the solitude and energy they need to function. The job that takes everything. The family crisis with no end.
-- **Incompetence exposure**: Public failure in their domain of expertise. The one thing they could count on: their mind, failing them when it mattered.
-- **Forced vulnerability without consent**: Someone breaking into their private world. Boundaries violated. Secrets exposed. The protective walls torn down.
-- **Complete resource depletion**: Financial ruin, health collapse, or losing the safe space they've built. When the bunker falls.
-- **Being needed beyond their capacity**: Others depending on them for things they can't provide, emotional support, presence, engagement. And the guilt of inadequacy.
+<div class="type-card">
 
-### How Crisis Manifests in Type 5s
+### Type 7: The Enthusiast in Crisis
 
-**The Childhood Download:**
+**How it can stay hidden.** Behind humor, plans and motion. A dark comment slips out and gets wrapped in a joke before anyone can react. Distress can show up as more going out, more drinking, more impulsive decisions or a schedule so packed there's no quiet minute left. They may be the one keeping everyone else's spirits up. Watch for the shift toward Type 1, too: a Seven who suddenly turns harsh and critical, of other people or of themselves, is often under more strain than they're letting on.
 
-The world felt invasive, demanding, draining. They learned early that resources were scarce, especially energy. And that people would take everything if allowed. Safety meant withdrawal. Knowledge meant control. Needs were weaknesses to eliminate, not satisfy.
+**What helps in the first conversation.** Gently bring the conversation back to the serious thing they said, and don't let the joke close the topic. You don't have to make them be solemn. You just have to stay on it.
 
-**Early Warning Signs** (easy to miss):
+A made-up example: **A joke follows a worrying comment.** “I want to come back to what you said a minute ago. I’m worried about you. How are you doing right now?”
 
-Withdrawal deepens into disappearance. Basic needs are neglected, eating becomes optional, hygiene secondary, sleep a variable. They stop engaging with even preferred activities. Thoughts may turn paranoid: everyone wants something, nothing is safe. Hoarding behaviors increase, information, supplies, anything that creates a buffer. Their inner world becomes the only world.
+A person can be funny and in distress at the same time.
 
-⚠️ **Warning Sign:** Type 5s in crisis rarely ask for help. Absence IS the signal.
+**A line that tends to land:** "You don't have to be okay with me. I can handle hearing how bad it is."
 
-**Crisis Presentation** (the shutdown):
+**A line to skip:** "Look on the bright side." It hands them the exit they've been using to avoid the pain.
 
-When a Type 5 fully decompensates, they may enter states that look almost catatonic, present but unreachable. The world becomes too much; responding to it becomes impossible. Suicidal ideation follows a cold logic: life requires more energy than they have, and death offers final protection from demands. In severe cases, psychotic features may emerge: the mind that was their refuge becoming another source of threat.
+</div>
 
-> "I stopped answering calls. Then stopped eating. Then stopped getting out of bed. I wasn't sad, I was offline. It took someone physically showing up at my door to remind me I had a body.": Type 5, after crisis
+</div>
 
-Type 5s in crisis may also struggle with [neurodivergent traits](/enneagram-corner/mental-health/enneagram-neurodivergence-guide) that compound their overwhelm, making specialized support essential for their recovery.
+<div class="triad triad-gut">
 
-### Immediate Interventions for Type 5s
+<p class="triad-label"><strong>Gut types: 8, 9, 1</strong> Usually anger. Listen first, and don't tell them they're wrong.</p>
 
-#### 1. Reduce All Demands
+<div class="type-card">
 
-- Clear schedule
-- No decisions needed
-- Quiet environment
-- Minimal interaction
+### Type 8: The Challenger in Crisis
 
-#### 2. Basic Needs First
+**How it can stay hidden.** Fear and grief can come out as anger. They pick fights, blow up at small things, take bigger risks or drink more, and anyone who asks gets "I'm fine, back off." Feeling vulnerable can feel more dangerous to them than feeling furious. Or the opposite happens: the person who always says what they think goes silent. Short answers, guarded looks and a sense that they're deciding whether you can be trusted. That quiet is often the more serious sign.
 
-- Gentle food reminders
-- Hydration focus
-- Sleep priority
-- Hygiene support
+**What helps in the first conversation.** Be direct and honest. Tiptoeing tends to read as weakness or manipulation. Don't take the bait if they get angry at you, and don't back off either. Give real choices about how help happens, while staying firm that it happens.
 
-#### 3. Gradual Re-engagement
+A made-up example: **Asking for help feels exposing.** “You can tell me what kind of help feels possible. Who would you like to have here?”
 
-- One small task
-- Brief check-ins
-- Written communication
-- Respect boundaries
+Offer choices when it is safe to do so. If anyone is in immediate danger, contact emergency services.
 
-#### 4. Resource Building
+**A line that tends to land:** "I'm not going anywhere, and I'm not going to pretend I'm not worried. What do you want to happen next?"
 
-- Energy inventory
-- Boundary setting
-- Support acceptance
-- Capacity honesty
+**A line to skip:** "Calm down." It invites a fight and tells them you're more interested in their volume than their pain.
 
-### Building a Type 5 Crisis Plan
+</div>
 
-**Prevention**:
+<div class="type-card">
 
-- Energy management
-- Regular solitude
-- Clear boundaries
-- Basic needs routine
-- Minimal commitments
+### Type 9: The Peacemaker in Crisis
 
-**Crisis Kit**:
+**How it can stay hidden.** They say they're fine. They go quiet, sleep more, sink into screens or routines and stop showing up to things, and they try hard not to cause a fuss. Distress can sound passive and low-key: "It doesn't really matter," "I just want to disappear for a while." Those quiet lines deserve the same direct question as louder ones.
 
-- Quiet space plan
-- Basic needs list
-- Trusted contact
-- Comfort books
-- Grounding items
+**What helps in the first conversation.** Start with a specific, gentle observation instead of a big question. Be patient with silence, and make it easy to say yes to help. Don't hand them a stack of decisions. Offer one clear next step.
 
-**Recovery**:
+A made-up example: **The answer is always “I’m fine”.** “I’ve noticed you’ve stopped coming to dinner. I’m here to listen if things have been hard.”
 
-- Very slow pace
-- Maintained boundaries
-- Gradual re-entry
-- Continued support
+Allow an honest answer without asking the person to reassure you.
 
-### How to Help a Type 5 in Crisis
+**A line that tends to land:** "You're not a bother. I'd rather hear the real answer than 'fine.'"
 
-**Do**:
+**A line to skip:** "Let me know if you need anything." It puts the work of asking on someone who rarely asks.
 
-- Respect their space
-- Offer practical help
-- Communicate briefly
-- Check basic needs
-- Stay available
+</div>
 
-**Don't**:
+<div class="type-card">
 
-- Overwhelm with presence
-- Force interaction
-- Make demands
-- Touch without asking
-- Expect quick recovery
+### Type 1: The Perfectionist in Crisis
 
-**Say**:
+**How it can stay hidden.** Distress often looks like more discipline. The house gets cleaner, the to-do list gets longer, and the rules get stricter. Underneath, the inner critic may have stopped saying "you made a mistake" and started saying "you are the mistake." Listen for self-judgment stated as plain fact: "I'm a bad person," "I deserve this," "I've ruined everything."
 
-- "No pressure to respond"
-- "I'm here when ready"
-- "Your needs matter"
-- "Take your time"
-- "You have enough"
+**What helps in the first conversation.** Don't argue the moral point. Telling them the mistake wasn't a big deal can sound like you don't understand what they value. Separate the person from the event, and give them a next step that feels right and responsible. For many Ones, getting support is easier to accept when it's framed as the correct thing to do.
 
-## Type 6: The Loyalist in Crisis
+A made-up example: **A mistake keeps coming up.** “You’ve said three times that you let everyone down. Can you tell me what that’s been like?”
 
-### What Triggers Crisis for Type 6s
+Offer to sit with them while they call for support. Fixing the mistake can wait.
 
-The Type 6 lives with more baseline anxiety than other types: they're always scanning for threats, always preparing for disaster. But certain events overwhelm their coping systems:
+**A line that tends to land:** "You don't have to fix this tonight. Getting help right now is the right next step."
 
-- **Betrayal by a trusted authority**: The boss who fires them unfairly. The mentor who lies. The institution that fails. When the thing they relied on for stability proves unreliable.
-- **Complete uncertainty with no resolution**: Not knowing what's going to happen. And no way to find out. Medical tests pending. Job on the line. Relationship in limbo.
-- **Safety threats to themselves or loved ones**: Real danger, not imagined. Violence, illness, disaster. The thing they've always feared actually happening.
-- **Loss of their support system**: The person who always answered the phone stops answering. The group that anchored them dissolves. Suddenly alone without backup.
-- **Authority conflict with no clear right answer**: When the rules contradict each other. When being loyal to one thing means betraying another. The impossible position.
+**A line to skip:** "Don't be so hard on yourself." It can land as one more thing they're doing wrong.
 
-### How Crisis Manifests in Type 6s
+</div>
 
-**The Childhood Download:**
+</div>
 
-The world felt dangerous, and the adults couldn't, or wouldn't, protect them. They learned that safety required vigilance. Trust was risk. The only way to survive was to anticipate every threat, test every alliance, and never fully relax.
+## How to ask about suicide
 
-**Early Warning Signs** (amplified normal):
+The [National Institute of Mental Health](https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain) recommends asking directly. Try “Are you thinking about suicide?” Asking does not increase suicidal thoughts.
 
-Anxiety spikes from their usual level to something unmanageable. Sleep becomes impossible: the mind won't stop running threat assessments. Testing behaviors increase: pushing people to see if they'll leave, creating crises to confirm loyalty. Catastrophizing spirals: every possibility becomes worst-case, every choice leads to disaster. They may oscillate between clinging to others and pushing everyone away.
+NIMH also notes that asking can open a conversation, and that talking openly may ease those thoughts. Its five steps, in plain terms:
 
-🎯 **Quick Win:** For Type 6s in early crisis, create ONE point of certainty. One predictable thing. One reliable person. Stability anywhere creates stability everywhere.
+**1. Ask.** Use the word. "Are you thinking about suicide?" or "Are you thinking about killing yourself?" Hinting ("You're not going to do anything silly, are you?") makes it easy for the person to say no and hard for them to say yes.
 
-**Crisis Presentation** (the collapse of safety):
+**2. Be there.** Listen more than you talk. You don't have to agree that things are hopeless, and you don't have to argue that they aren't. "That sounds unbearable. I'm glad you told me" does more than a list of reasons to feel better.
 
-When a Type 6 fully breaks, the anxiety becomes unbearable. Panic attacks may become constant or uncontrollable. Paranoid thoughts expand: everyone is suspect, nowhere is safe, something terrible is definitely coming. They may freeze into complete paralysis, unable to decide anything because every option seems dangerous. Or they may create the disaster they fear through frantic, self-destructive attempts to gain control.
+**3. Help keep them safe.** If they say yes, ask whether they've thought about how or when, and whether they feel they might act on it soon. The answer helps you decide between "call 911 now" and "call 988 together now." No clinical training needed. Then help put distance between them and anything they could use to hurt themselves, if you can do that safely.
 
-> "I was so afraid of being abandoned that I tested my husband until he left. Then I was so afraid of being alone that I couldn't function. The fear became the thing that made the fear real.": Type 6, in therapy
+**4. Help them connect.** Offer to call or text 988 with them, or to sit beside them while they do it. Help them reach a trusted person, a doctor or a therapist they already know.
 
-Type 6 crises often involve [medication management for severe anxiety](/enneagram-corner/mental-health/enneagram-medication-mental-health), and understanding their specific trauma responses helps in providing appropriate crisis support.
+**5. Follow up.** Text the next day. Call after their appointment. NIMH notes that staying in touch after a crisis, or after someone leaves care, can help prevent suicide.
 
-### Immediate Interventions for Type 6s
+Listen without debating how they should feel. If there is immediate danger, call emergency services now.
 
-#### 1. Create Immediate Safety
+If they say no, believe them enough to stay calm and keep the door open: "Okay. If that ever changes, I want you to tell me. I won't freak out." Then check in again later anyway.
 
-- Safe physical space
-- Predictable routine
-- Clear information
-- Trusted presence
+<section class="help-levels" aria-label="When to get help">
 
-#### 2. Reality Testing
+## When to get help right away, today or soon
 
-- Fact vs fear lists
-- Probability assessment
-- Past survival review
-- Grounding in present
+Not every hard week is an emergency, and not every emergency looks dramatic. Use this as a rough guide. When something sits between two levels, pick the more urgent one.
 
-#### 3. Anxiety Management
+<div class="level level-now">
 
-- Breathing exercises
-- Progressive relaxation
-- Movement/walking
-- Anxiety medication
+### Call 911 now (or your local emergency number)
 
-#### 4. Support Activation
+- Someone has taken something, hurt themselves or is injured
+- Someone says they are about to act on thoughts of suicide, or they can't keep themselves safe
+- Someone is a danger to another person
+- Someone can't be woken, can't be reached and you believe they're in danger
+- Someone is so confused or out of touch with reality that they can't stay safe
 
-- Call trusted people
-- Join support group
-- Therapist session
-- Community connection
+If it's safe for you, stay with them until help arrives. If it isn't safe, get yourself to safety first and then call.
 
-### Building a Type 6 Crisis Plan
+</div>
 
-**Prevention**:
+<div class="level level-988">
 
-- Anxiety management tools
-- Multiple support sources
-- Regular therapy
-- Trust building work
-- Structure/routine
+### Call or text 988 now (US)
 
-**Crisis Kit**:
+- Any thoughts of suicide, including quiet ones like "I wish I wouldn't wake up" or "everyone would be better off without me"
+- Urges to hurt yourself
+- Hopelessness, panic or despair that feels like too much to carry by yourself tonight
+- Seeing or hearing things other people don't, or feeling very frightened by your own thoughts
+- You're worried about someone else and want help figuring out what to do
 
-- Anxiety toolkit
-- Support network list
-- Calming activities
-- Medication if needed
-- Safety reminders
+Thoughts of suicide belong here or in the 911 list. They don't belong on a waitlist for next month's appointment. Outside the US, find a crisis line at [findahelpline.com](https://findahelpline.com).
 
-**Recovery**:
+</div>
 
-- Rebuilt routine
-- Trust repair work
-- Continued support
-- Anxiety processing
+<div class="level level-week">
 
-### How to Help a Type 6 in Crisis
+### Book an appointment this week
 
-**Do**:
+- Daily life is slipping: missing work or school, not eating, not showering
+- Sleep has been badly off for more than a few nights
+- Drinking or drug use is climbing
+- The people supporting you are worn out
+- Things have been getting steadily worse for weeks
 
-- Be consistently present
-- Provide clear information
-- Stay calm yourself
-- Honor their fears
-- Build trust slowly
+A family doctor, therapist or campus or workplace counseling service can all be a starting point. If anything on this list turns into something on the first two, move up.
 
-**Don't**:
+</div>
 
-- Dismiss anxiety
-- Be unpredictable
-- Break promises
-- Minimize threats
-- Push too fast
-
-**Say**:
-
-- "I'm here consistently"
-- "Let's look at facts"
-- "You've survived before"
-- "I understand your fear"
-- "We'll figure this out"
-
-## Type 7: The Enthusiast in Crisis
-
-**Critical pattern**: Type 7 crises are frequently missed because they present the opposite of what we expect depression to look like. They're the ones keeping everyone else's spirits up while secretly drowning.
-
-### What Triggers Crisis for Type 7s
-
-The Type 7 has spent their life outrunning pain. Their crisis comes when they finally get caught.
-
-- **Inescapable suffering**: A loss that can't be reframed. A diagnosis that won't improve. Grief that follows them everywhere. The death of someone they can't joke their way past.
-- **Trapped without options**: Imprisonment, disability, chronic illness, financial ruin, anything that removes the exits they've always counted on. When every door closes, the Type 7 doesn't become sad; they become desperate.
-- **Depression breaking through**: Decades of unfelt feelings finally overwhelming the defenses. The darkness they've been running from catches up, often in midlife when the distractions stop working.
-- **Forced emotional processing**: A therapist who won't let them change the subject. A partner who refuses to let them avoid. Intensive treatment that removes all escape routes.
-- **The collapse of meaning**: When the adventures stop feeling meaningful. When even the dopamine hits of new experiences can't generate joy. The existential crisis that asks: _What was all that running for?_
-
-### How Crisis Manifests in Type 7s
-
-**Early Warning Signs** (often invisible to others):
-
-This is what makes Type 7 crises dangerous: they look like everything's fine. Activity increases, more travel, more projects, more plans, but there's a manic edge to it now, a desperation underneath the enthusiasm. Substance use escalates, often multiple substances, always chasing a feeling that keeps receding. They sleep less, afraid of what quiet brings. Decisions become impulsive and risky: quitting jobs, ending relationships, buying things they can't afford. They're the life of every party while privately wondering if life is worth the effort.
-
-**Crisis Presentation** (the hidden collapse):
-
-The Type 7 in full crisis often experiences something like depression's evil twin: not the inability to feel, but the inability to stop feeling everything they've ever avoided. Decades of pain arrive simultaneously. The smile becomes a mask they're increasingly unable to maintain. Behind closed doors, they fall apart. Suicidal thoughts often arrive impulsively rather than through long planning, which makes them particularly dangerous. They may make sudden attempts during moments when the escape routes all close at once.
-
-> "Nobody knew I was suicidal because I never stopped laughing. Every joke was a wall. When I finally crashed, everyone was shocked except my therapist, who'd been waiting for years for me to stop running long enough to feel.": Type 7, in recovery
-
-**Why Type 7 crises are often missed**: They don't match our mental image of crisis. They keep functioning. They keep entertaining. The desperation reads as spontaneity. The substance abuse reads as partying. By the time anyone notices, they may already be in acute danger.
-
-Type 7s often have [multiple addiction patterns](/enneagram-corner/mental-health/enneagram-addiction-recovery-guide) that can complicate crisis intervention, requiring specialized approaches that balance containment with their need for stimulation.
-
-### Immediate Interventions for Type 7s
-
-#### 1. Contain Safely
-
-- Remove harmful options
-- Create safe boundaries
-- Monitor substances
-- Stay physically present
-
-#### 2. Process in Doses
-
-- Brief feeling moments
-- Then distraction
-- Gradual increase
-- Professional help
-
-#### 3. Healthy Stimulation
-
-- Safe adventures
-- Creative projects
-- Physical activity
-- Social connection
-
-#### 4. Hope Building
-
-- Future planning
-- Option generation
-- Meaning making
-- Growth focus
-
-### Building a Type 7 Crisis Plan
-
-**Prevention**:
-
-- Regular therapy
-- Emotional practice
-- Healthy coping list
-- Support network
-- Meaning activities
-
-**Crisis Kit**:
-
-- Safe activity list
-- Support contacts
-- Grounding tools
-- Hope reminders
-- Comfort items
-
-**Recovery**:
-
-- Maintained processing
-- Healthy stimulation
-- Continued support
-- Integrated pain
-
-### How to Help a Type 7 in Crisis
-
-**Do**:
-
-- Stay with them
-- Allow some distraction
-- Encourage small processing
-- Provide safe options
-- Maintain hope
-
-**Don't**:
-
-- Force deep processing
-- Remove all stimulation
-- Judge their avoidance
-- Leave them alone
-- Match their mania
-
-**Say**:
-
-- "We'll get through this"
-- "Pain is temporary"
-- "I'm here with you"
-- "There's still hope"
-- "You're stronger than you know"
-
-## Type 8: The Challenger in Crisis
-
-### What Triggers Crisis for Type 8s
-
-The Type 8 is built to withstand direct assault: they thrive on challenge, confrontation, even combat. But certain attacks bypass their armor:
-
-- **Betrayal by someone they protected**: Not an enemy's attack, a friend's knife. The person they made themselves vulnerable to using that vulnerability against them.
-- **Complete loss of control**: Serious illness, incarceration, financial ruin, anything that strips away their autonomy and agency. Powerlessness is annihilation.
-- **Being forced into weakness**: Public humiliation. Being overpowered. Showing vulnerability that was then exploited. The unforgivable exposure.
-- **Injustice they cannot fight**: Watching someone they love be harmed and being unable to stop it. Evil winning. The powerful crushing the weak while they stand helpless.
-- **Physical breakdown**: The body that was their weapon failing them. Illness that won't respond to willpower. Aging that can't be dominated.
-
-### How Crisis Manifests in Type 8s
-
-**The Childhood Download:**
-
-The world was dangerous, and no one would protect them. They learned early: be strong or be destroyed. Vulnerability was exploited. Softness was punished. The only safety lay in becoming the biggest, toughest presence in any room, so no one would ever hurt them again.
-
-**Early Warning Signs** (the escalation):
-
-Rage intensifies beyond their usual intensity. They become destructive, burning bridges, severing relationships, making enemies. Substance abuse increases as they try to numb something they refuse to feel. Reckless behavior escalates: physical risks, financial gambles, dangerous confrontations. Underneath the fury, they're withdrawing, pulling away from anyone who might see the wound.
-
-💡 **The Moment of Recognition:** Type 8s often don't realize they're in crisis because the rage feels like strength. The aggression masks the collapse.
-
-**Crisis Presentation** (the fortress burns):
-
-When a Type 8 fully breaks, one of two things happens. Some explode outward: violent thoughts, revenge obsession, plans to destroy those who hurt them. Others implode into a shutdown so complete it looks like depression, but it's actually the withdrawal of all energy from a world that proved too dangerous. Suicidal ideation, when it comes, often carries rage: _I'll show them. They'll be sorry._ Or it may be the final assertion of control over a life that's become uncontrollable.
-
-> "I spent forty years being invincible. When I finally cracked, I didn't know how to be weak without wanting to die. Vulnerability felt like death anyway, why not make it official?": Type 8, in recovery
-
-Type 8 crises often involve complex [trauma histories around betrayal and powerlessness](/enneagram-corner/mental-health/enneagram-trauma-response-guide), requiring crisis workers who can match their intensity while providing safety.
-
-### Immediate Interventions for Type 8s
-
-#### 1. Honor Their Strength
-
-- "You're still powerful"
-- "Vulnerability is strength"
-- "You've survived worse"
-
-#### 2. Physical Outlets
-
-- Intense exercise
-- Martial arts
-- Breaking things safely
-- Screaming space
-
-#### 3. Controlled Vulnerability
-
-- One trusted person
-- Small admissions
-- Tears as strength
-- Ask for one thing
-
-#### 4. Justice Channel
-
-- Protect others
-- Fight good fight
-- Channel rage positively
-- Leadership opportunities
-
-### Building a Type 8 Crisis Plan
-
-**Prevention**:
-
-- Trust building work
-- Vulnerability practice
-- Anger management
-- Physical outlets
-- Support network
-
-**Crisis Kit**:
-
-- Physical outlet plan
-- Trusted contact
-- Rage release tools
-- Comfort items
-- Strength reminders
-
-**Recovery**:
-
-- Slow trust rebuild
-- Maintained vulnerability
-- Continued support
-- Integrated softness
-
-### How to Help a Type 8 in Crisis
-
-**Do**:
-
-- Respect their walls
-- Stay strong yourself
-- Offer practical help
-- Honor their pain
-- Be trustworthy
-
-**Don't**:
-
-- Force vulnerability
-- Show pity
-- Betray trust
-- Control them
-- Match aggression
-
-**Say**:
-
-- "I respect your strength"
-- "I'm here when ready"
-- "You're not alone"
-- "Your pain is valid"
-- "I won't betray you"
-
-## Type 9: The Peacemaker in Crisis
-
-### What Triggers Crisis for Type 9s
-
-The Type 9 has survived by merging, adapting, disappearing. They can absorb conflict that would shatter others. But certain situations break through their protective numbness:
-
-- **Forced choice with no escape**: When they must pick a side, assert themselves, or make a decision that will upset someone. The impossible demand to be a self.
-- **Direct confrontation they cannot avoid**: Someone refusing to accept their withdrawal. Conflict forced into the open. No more hiding.
-- **Loss of their anchor person**: The partner or friend who helped them know who they were. When they lose that mirror, they lose themselves.
-- **Accumulated rage breaking through**: Decades of swallowed anger suddenly erupting, terrifying because they don't know this self.
-- **Being truly seen and demanded to show up**: The question "What do YOU want?" asked by someone who won't accept "I don't know."
-
-### How Crisis Manifests in Type 9s
-
-**The Childhood Download:**
-
-Conflict was dangerous. Their presence created waves. They learned early: disappear to survive. Their needs rocked the boat. Their opinions caused fighting. The safest position was no position at all.
-
-**Early Warning Signs** (the deeper disappearance):
-
-Dissociation increases: they're present but not there. Passivity becomes paralysis. They stop responding to emails, calls, invitations. Physical symptoms emerge: chronic fatigue, vague pain, heaviness. They merge deeper into routines, screens, sleep, anything that allows not-being. Procrastination extends to basic self-care.
-
-❓ **Check Yourself:** Type 9s, when was the last time you wanted something for yourself? If you can't remember, that's the signal.
-
-**Crisis Presentation** (the erasure):
-
-When a Type 9 fully breaks, they experience something closer to dissolution than depression. It's not that life feels painful. It's that life feels meaningless, and so do they. "Nothing matters" isn't nihilism; it's the honest report of someone who was never taught they mattered. Suicidal ideation is often passive: not wanting to die, but not wanting to exist. Not making plans, but hoping something will take the decision away. Complete shutdown looks like extreme depression but functions as the ultimate avoidance, withdrawing from existence itself.
-
-> "I didn't want to kill myself. I just wanted to stop being. There's a difference. I was so tired of pretending I was a person when I'd never felt like one.": Type 9, after intensive treatment
-
-### Immediate Interventions for Type 9s
-
-#### 1. Gentle Activation
-
-- Small movements
-- Simple choices
-- Brief interactions
-- Basic needs focus
-
-#### 2. Anger Permission
-
-- "It's okay to be angry"
-- Physical expression
-- Boundary setting
-- Needs stating
-
-#### 3. Identity Building
-
-- "What do YOU want?"
-- Preference practice
-- Opinion expression
-- Value exploration
-
-#### 4. Energy Building
-
-- Physical movement
-- Nature time
-- Creative expression
-- Social engagement
-
-### Building a Type 9 Crisis Plan
-
-**Prevention**:
-
-- Regular activation
-- Anger expression
-- Identity work
-- Energy monitoring
-- Conflict skills
-
-**Crisis Kit**:
-
-- Activation activities
-- Support contacts
-- Anger outlets
-- Identity reminders
-- Energy tools
-
-**Recovery**:
-
-- Maintained activation
-- Continued expression
-- Identity development
-- Energy protection
-
-### How to Help a Type 9 in Crisis
-
-**Do**:
-
-- Gently activate them
-- Ask their opinion
-- Encourage expression
-- Stay present
-- Notice them
-
-**Don't**:
-
-- Let them disappear
-- Decide for them
-- Avoid conflict
-- Enable passivity
-- Ignore their needs
-
-**Say**:
-
-- "You matter to me"
-- "What do you need?"
-- "Your voice counts"
-- "I see you"
-- "You belong here"
-
-## Universal Crisis Strategies
-
-### Creating Your Crisis Plan
-
-1. **Know Your Triggers**
-   - Type-specific vulnerabilities
-   - Personal history
-   - Warning signs
-
-2. **Build Your Toolkit**
-   - Coping strategies
-   - Support contacts
-   - Comfort items
-   - Professional resources
-
-3. **Practice When Calm**
-   - Regular skill building
-   - Support activation
-   - Plan reviewing
-
-4. **Share Your Plan**
-   - Trusted friends
-   - Family members
-   - Therapist
-   - Written copies
-
-### When to Seek Immediate Help
-
-**Call 988 or 911 if**:
-
-- Suicidal plan exists
-- Self-harm occurring
-- Danger to others
-- Psychosis symptoms
-- Cannot ensure safety
-
-**Schedule urgent care if**:
-
-- Suicidal thoughts present
-- Functioning impaired
-- Substances increasing
-- Support overwhelmed
-- Symptoms worsening
+</section>
 
 ## Supporting Others in Crisis
+
+You don't need to be a counselor to help. Your job is to stay steady, take it seriously and connect the person with people who do this for a living.
 
 ### Crisis Conversation Scripts
 
 **When you don't know what to say:**
 
-| Situation                            | What to Say                                            | What NOT to Say               |
-| ------------------------------------ | ------------------------------------------------------ | ----------------------------- |
-| They're shutting down                | "I'm here. You don't have to talk."                    | "Tell me what's wrong."       |
-| They're expressing suicidal thoughts | "I'm taking this seriously. Can we call 988 together?" | "You don't really mean that." |
-| They're spiraling                    | "Let's focus on right now. What's one thing you need?" | "Everything will be fine."    |
-| They're angry                        | "I hear you. That rage makes sense."                   | "Calm down."                  |
-| They're numb                         | "I see you. You're not invisible."                     | "Snap out of it."             |
+| Situation                            | What to Say                                                                            | What NOT to Say                  |
+| ------------------------------------ | -------------------------------------------------------------------------------------- | -------------------------------- |
+| They're shutting down                | "I'm here. You don't have to talk."                                                    | "Tell me what's wrong."          |
+| They're expressing suicidal thoughts | "I'm taking this seriously. Can we call 988 together?"                                 | "You don't really mean that."    |
+| They're spiraling in emotion         | "Let's focus on right now. What's one thing you need?"                                 | "Everything will be fine."       |
+| They're angry                        | "What you're saying makes sense. Tell me more."                                        | "Calm down." or "You're wrong."  |
+| They're numb                         | "I see you. You're not invisible."                                                     | "Snap out of it."                |
+| They ask you to keep it secret       | "I care about you too much to keep this to myself. Let's decide together who we tell." | "I promise I won't tell anyone." |
 
-**Type-specific openers:**
+### Do
 
-<TypeQuotes
-title="What to Say to Someone in Crisis"
-quotes={[
-{ type: 1, quote: "You're not your mistakes. Let's get through this together." },
-{ type: 2, quote: "I love you for you. Not what you do. Let me take care of you." },
-{ type: 3, quote: "Who you are matters more than what you achieve. I see you." },
-{ type: 4, quote: "Your pain is real. You belong here. I'm not leaving." },
-{ type: 5, quote: "No pressure. I'm here when you're ready. You have enough." },
-{ type: 6, quote: "I'm not going anywhere. We'll figure this out together." },
-{ type: 7, quote: "You don't have to be okay. I can handle your pain." },
-{ type: 8, quote: "You're still powerful. Asking for help isn't weakness." },
-{ type: 9, quote: "You matter. What do YOU need right now?" }
-]}
-/>
+- **Stay calm.** Your steadiness tells them this can be talked about.
+- **Ask directly** about suicide when you're worried.
+- **Listen more than you talk.** Let silences sit.
+- **Offer specific help.** "Can I drive you?" is easier to accept than "Let me know if you need anything."
+- **Stay with them**, or arrange for someone else to, if they might be in danger.
+- **Help put distance** between them and anything they could use to hurt themselves, if you can do it safely.
+- **Make the call together.** Sit beside them while they call or text 988.
+- **Follow up** in the days after.
 
-### Universal Do's
+### Don't
 
-- Stay calm yourself
-- Listen without fixing
-- Validate their pain
-- Offer specific help
-- Follow up consistently
+- **Don't promise secrecy** when someone's safety is at stake. The [988 Lifeline's guide to helping someone else](https://988lifeline.org/help-someone-else/) is blunt: never keep it a secret if a friend tells you about a plan to hurt themselves.
+- **Don't debate** whether suicide is right or wrong, or lecture about it.
+- **Don't rush to correct them.** Listen first. Most people can't hear a correction until they feel heard.
+- **Don't use guilt**, like "Think about what this would do to your mom." It adds weight to someone already buckling.
+- **Don't minimize or compare.** "Other people have it worse" shuts the conversation down.
+- **Don't leave them alone** if you think they're in immediate danger.
+- **Don't try to be their only support.** One person can't be a whole safety net, and trying is how helpers burn out.
 
-### Universal Don'ts
+### If they're somewhere else
 
-- Minimize their crisis
-- Give quick solutions
-- Break confidentiality
-- Leave them alone
-- Judge their struggle
+If you're texting or on the phone with someone far away and you believe they're in immediate danger, call 911 in the US (or the emergency number where they are) and give their address. If you're not sure how serious it is, call or text 988 yourself and talk it through with a counselor. According to the [988 Lifeline](https://988lifeline.org/help-someone-else/), your call goes to a local crisis center that can tell you what help is available in your area.
 
-### Getting Help
+## Build a safety plan while things are calm
 
-- Know crisis resources
-- Have numbers ready
-- Offer to call with them
-- Stay until safe
-- Follow up after
+A safety plan is a short, written list you can follow when your thinking narrows during a crisis. The [Stanley-Brown Safety Plan](https://suicidesafetyplan.com/) is a widely used version. It was designed to be filled in with a clinician, and that's the best way to do it. If you don't have one right now, starting it yourself or with someone you trust is better than having no plan. The site has [blank forms](https://suicidesafetyplan.com/forms/) you can use.
 
-## Recovery and Growth
+The steps, in plain language:
 
-### After the Crisis
+1. **Your warning signs.** The thoughts, feelings, situations or behaviors that tell you a crisis may be building. Be specific: "I stop answering texts," "I start replaying the same conversation at 2 a.m.," "I cancel plans three times in a row." The type sections above may help you spot warning signs that are easy to miss in yourself.
+2. **Things you can do on your own.** Small things that take the edge off for you, even a little. A walk around the block, a shower, a specific playlist, a show you've watched ten times.
+3. **People and places that take your mind off things.** A friend you can sit with without explaining, a coffee shop, a gym, a relative's kitchen.
+4. **People you can ask for help.** Names and numbers of people you'd actually call and tell the truth to.
+5. **Professionals and crisis lines.** Your therapist or doctor, a local urgent care or emergency room, 988 (US), the Crisis Text Line (text HOME to 741741, US) or your country's line from [findahelpline.com](https://findahelpline.com).
+6. **Making your surroundings safer.** Putting distance between yourself and anything you could use to hurt yourself, like asking someone to hold onto medications or storing firearms outside the home for a while. This one step is worth doing even if you skip the rest.
+7. **Your reasons for living** (optional). The people, pets, plans or small things that matter to you, written in your own words.
 
-1. **Immediate** (Days 1-7)
-   - Safety first
-   - Basic needs
-   - Professional help
-   - Minimal demands
+Keep the plan where you'll find it: a photo on your phone, a copy in your wallet. Give a copy to at least one person in step 4, and update it after any rough stretch, since you'll know more about what helped.
 
-2. **Short-term** (Weeks 1-4)
-   - Routine building
-   - Support activation
-   - Therapy intensive
-   - Gentle re-entry
+## After the crisis
 
-3. **Long-term** (Months 1-6)
-   - Skill building
-   - Trigger processing
-   - Life rebuilding
-   - Growth integration
+The days and weeks after a crisis matter. NIMH's [fifth action step](https://www.nimh.nih.gov/health/publications/5-action-steps-for-helping-someone-in-emotional-pain) is to follow up, especially after someone leaves care. Here's what that can look like.
 
-### Post-Crisis Growth
+**If you're supporting someone:**
 
-Each type can emerge stronger:
+- **In the first few days,** check in daily, even with a one-line text. Help with basics like meals, rides and keeping the next appointment. A specific offer gives the other person something to respond to. “I can drive you to your appointment on Tuesday. Would that help?” Follow through if they say yes.
+- **In the weeks after,** keep showing up even when they seem fine. People often look better before they feel better. Ask how the safety plan is working and whether anything needs changing.
+- **Over the longer stretch,** let them take back normal life at their own pace. Treating someone as fragile forever can feel as isolating as being ignored.
 
-- **Type 1**: Self-compassion developed
-- **Type 2**: Self-worth discovered
-- **Type 3**: Authenticity found
-- **Type 4**: Stability created
-- **Type 5**: Connection built
-- **Type 6**: Trust developed
-- **Type 7**: Depth accessed
-- **Type 8**: Vulnerability strength
-- **Type 9**: Voice found
+**If you're the one recovering:**
 
-## Conclusion: Hope in Crisis
+Expect uneven days. A bad day doesn't erase the progress you've made. Use your safety plan when the warning signs come back, and tell your support people what actually helped so they can do more of it. The first appointment after a crisis can feel pointless. Going anyway is how help starts working.
 
-Crisis is not the end. It's a painful doorway to growth. Your Enneagram type shows both your vulnerabilities and your path through darkness. With the right support, tools, and understanding, you can not only survive crisis but transform through it.
+**If you're the helper, take care of yourself too.** Supporting someone through a crisis is heavy. Talk to someone you trust, and know that you can call or text 988 (US) about how you're doing, not just about the other person.
 
-Remember:
-
-- Your type's crisis pattern isn't your destiny
-- Help is always available
-- Recovery is possible
-- Growth often comes through pain
-- You are not alone
-
-If you're reading this in crisis, please reach out for help. Your life matters, your pain is temporary, and your future holds possibilities you can't see right now.
-
-For ongoing support after crisis stabilization, explore [therapy options tailored to your type](/enneagram-corner/mental-health/enneagram-therapy-guide), understand how [trauma has shaped your patterns](/enneagram-corner/mental-health/enneagram-trauma-response-guide), or learn about [addiction recovery strategies](/enneagram-corner/mental-health/enneagram-addiction-recovery-guide) if substance use is part of your crisis pattern.
-
-**Crisis Resources**:
-
-- 988 Suicide & Crisis Lifeline: call or text 988 (US)
-- Crisis Text Line: Text HOME to 741741
-- SAMHSA National Helpline: 1-800-662-4357
-- Emergency Services: 911
-
-You deserve support. You deserve life. You deserve to discover who you can become on the other side of this crisis.
+If you're making a plan together, start with [questions for a therapist](/enneagram-corner/mental-health/enneagram-therapy-guide). You can also read about [support after trauma](/enneagram-corner/mental-health/enneagram-trauma-response-guide), [talking about depression](/enneagram-corner/depression-patterns-by-enneagram-type) and [the limits of personality descriptions](/enneagram-corner/enneagram-and-mental-illness).
 
 ## Frequently Asked Questions
 
-### How do I know if someone is in a mental health crisis?
+<div class="faq-list">
 
-Look for sudden behavior changes, expressions of hopelessness, giving away possessions, saying goodbye, sleep and appetite disruption, increased substance use, or isolation. Each Enneagram type shows crisis differently: Type 1s become extremely rigid and self-critical, Type 4s may express suicidal ideation, Type 6s show severe panic attacks, and Type 9s may completely shut down. Trust your instincts, if something feels wrong, reach out.
+<details class="faq-item">
+<summary>How do I know if someone is in a mental health crisis?</summary>
 
-### What's the difference between crisis intervention by personality type?
+Take talk of suicide or hopelessness seriously. Ask directly about safety and get professional support. A person can be in distress even if they seem calm. Watch for changes that are new or getting worse, like withdrawing, giving things away, saying goodbye, sleeping much more or less, or drinking more.
 
-Body types (8, 9, 1) respond best to physical interventions like exercise, grounding, and practical support. Heart types (2, 3, 4) need emotional validation, connection, and expressions of unconditional love. Head types (5, 6, 7) require reduced demands, clear information, and safe environments. Matching your approach to someone's type significantly improves crisis outcomes.
+</details>
 
-### Can knowing my Enneagram type prevent mental health crises?
+<details class="faq-item">
+<summary>What's the difference between crisis intervention by personality type?</summary>
 
-Yes. Understanding your type's specific triggers, warning signs, and needs allows you to build a personalized crisis prevention plan. Type 1s can practice self-compassion before crisis hits, Type 6s can develop anxiety management routines, and Type 7s can learn to process difficult emotions rather than escape them. Early intervention based on type-specific patterns often prevents full crisis.
+Safety and access to professional support come first for everyone. Ask about the person’s preferences instead of choosing an intervention by type. Type can help you notice distress that's easy to miss and choose words the person can hear, but the safety steps are the same.
 
-### When should I call 988 vs. going to the emergency room?
+</details>
 
-Call or text 988 (the 988 Suicide & Crisis Lifeline) for suicidal thoughts, emotional distress, or when you need immediate support but aren't in physical danger. Go to the ER or call 911 if there's active self-harm, a suicide plan in progress, danger to others, psychosis symptoms, or medical emergency related to substance use. When in doubt, call 988 first: they can help determine the appropriate level of care.
+<details class="faq-item">
+<summary>Can knowing my Enneagram type prevent mental health crises?</summary>
 
-### How do I support a friend in crisis without burning out myself?
+Knowing a type cannot predict or prevent a crisis. A professional can help you build a plan around your experiences, warning signs and available support.
 
-Set clear boundaries about what you can and can't provide. Stay calm and present without trying to fix everything. Encourage professional help rather than becoming their sole support. Take breaks when needed. Know crisis resources so you can connect them with appropriate help. Remember: you can be supportive without being responsible for their recovery.
+</details>
+
+<details class="faq-item">
+<summary>When should I call 988 vs. going to the emergency room?</summary>
+
+In the US, call 911 or go to the emergency room when someone is in immediate danger, has taken something, is injured or can't keep themselves safe. Call or text 988 to talk through a crisis, get guidance on next steps or get help when you're worried about someone. 988 can also tell you about local services in your area. If you're not sure and nobody is in immediate danger, start with 988.
+
+</details>
+
+<details class="faq-item">
+<summary>Does asking someone about suicide put the idea in their head?</summary>
+
+No. According to the National Institute of Mental Health, studies show that asking people if they are suicidal does not increase suicidal behavior or thoughts. Asking directly can open a conversation and make it easier to get help.
+
+</details>
+
+<details class="faq-item">
+<summary>What if someone asks me to keep their suicidal thoughts a secret?</summary>
+
+Don't promise that. Tell them you care too much to keep it to yourself, and decide together who to tell, like a crisis counselor, a family member or their doctor. If they're in immediate danger, call 911.
+
+</details>
+
+<details class="faq-item">
+<summary>How do I support a friend in crisis without burning out myself?</summary>
+
+Help connect them with a crisis service or health professional. Involve other trusted people and be clear about what you can provide. You can get support for yourself too.
+
+</details>
+
+</div>
+
+## If you're the one struggling right now
+
+You don't have to read this whole page. You don't have to fix your life tonight either. The only job right now is getting through the next stretch of time safely, and you don't have to do it alone.
+
+Feelings this heavy can make it seem like nothing will ever change. That sense of certainty is part of the crisis talking. Crises pass, even the ones that feel permanent from the inside, and talking to someone helps, even a stranger on a crisis line who has never met you.
+
+A few things you can do in the next ten minutes:
+
+- **Reach out.** Call or text 988 (US), text HOME to 741741 (US) or find a line in your country at [findahelpline.com](https://findahelpline.com). You don't need the right words. "I'm not okay and I don't know what to do" is enough.
+- **Put some distance between you and anything you could use to hurt yourself.** Hand it to someone, lock it away or leave the room it's in.
+- **Get near another person.** Go to a room where someone is, call a friend and just stay on the line, or sit somewhere public.
+- **Tell one person the truth.** Try "I'm having a really hard time and I need you to stay with me for a while."
+
+If you are in immediate danger, call 911 in the US or your local emergency number.
+
+If you read this far and you're still struggling, reach out now. You don't have to be sure it's "bad enough." The [988 Lifeline](https://988lifeline.org/get-help/) says you don't have to be suicidal to call, and people reach out about loneliness, relationships and substance use too.
+
+<div class="crisis-banner">
+  <h2>Crisis resources</h2>
+  <p><strong>In the US only:</strong></p>
+  <ul>
+    <li><strong>988 Suicide &amp; Crisis Lifeline:</strong> call or text 988, or <a href="https://988lifeline.org/">chat online</a>. Free and confidential, 24/7. For Spanish, press 2 or text AYUDA to 988. Veterans and service members, press 1. TTY users can dial 711, then 988.</li>
+    <li><strong>Crisis Text Line:</strong> text HOME to 741741.</li>
+    <li><strong>Emergency:</strong> call 911 for immediate danger.</li>
+    <li><strong>SAMHSA National Helpline:</strong> 1-800-662-4357, for finding mental health or substance use treatment. It's a referral line, not a crisis line.</li>
+  </ul>
+  <p><strong>Outside the US:</strong> call your local emergency number for immediate danger, and find a free crisis line in your country at <a href="https://findahelpline.com">findahelpline.com</a>.</p>
+</div>
 
 <svelte:head>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@graph": [
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "How do I know if someone is in a mental health crisis?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Look for sudden behavior changes, expressions of hopelessness, giving away possessions, saying goodbye, sleep and appetite disruption, increased substance use, or isolation. Each Enneagram type shows crisis differently: Type 1s become extremely rigid and self-critical, Type 4s may express suicidal ideation, Type 6s show severe panic attacks, and Type 9s may completely shut down."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What's the difference between crisis intervention by personality type?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Body types (8, 9, 1) respond best to physical interventions like exercise, grounding, and practical support. Heart types (2, 3, 4) need emotional validation, connection, and expressions of unconditional love. Head types (5, 6, 7) require reduced demands, clear information, and safe environments."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can knowing my Enneagram type prevent mental health crises?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes. Understanding your type's specific triggers, warning signs, and needs allows you to build a personalized crisis prevention plan. Type 1s can practice self-compassion before crisis hits, Type 6s can develop anxiety management routines, and Type 7s can learn to process difficult emotions rather than escape them."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "When should I call 988 vs. going to the emergency room?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Call or text 988 (the 988 Suicide & Crisis Lifeline) for suicidal thoughts, emotional distress, or when you need immediate support but aren't in physical danger. Go to the ER or call 911 if there's active self-harm, a suicide plan in progress, danger to others, psychosis symptoms, or medical emergency related to substance use."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How do I support a friend in crisis without burning out myself?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Set clear boundaries about what you can and can't provide. Stay calm and present without trying to fix everything. Encourage professional help rather than becoming their sole support. Take breaks when needed. Know crisis resources so you can connect them with appropriate help."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "How do I know if someone is in a mental health crisis?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Take talk of suicide or hopelessness seriously. Ask directly about safety and get professional support. A person can be in distress even if they seem calm. Watch for changes that are new or getting worse, like withdrawing, giving things away, saying goodbye, sleeping much more or less, or drinking more."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between crisis intervention by personality type?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Safety and access to professional support come first for everyone. Ask about the person’s preferences instead of choosing an intervention by type. Type can help you notice distress that's easy to miss and choose words the person can hear, but the safety steps are the same."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can knowing my Enneagram type prevent mental health crises?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Knowing a type cannot predict or prevent a crisis. A professional can help you build a plan around your experiences, warning signs and available support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "When should I call 988 vs. going to the emergency room?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "In the US, call 911 or go to the emergency room when someone is in immediate danger, has taken something, is injured or can't keep themselves safe. Call or text 988 to talk through a crisis, get guidance on next steps or get help when you're worried about someone. 988 can also tell you about local services in your area. If you're not sure and nobody is in immediate danger, start with 988."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Does asking someone about suicide put the idea in their head?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "No. According to the National Institute of Mental Health, studies show that asking people if they are suicidal does not increase suicidal behavior or thoughts. Asking directly can open a conversation and make it easier to get help."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What if someone asks me to keep their suicidal thoughts a secret?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Don't promise that. Tell them you care too much to keep it to yourself, and decide together who to tell, like a crisis counselor, a family member or their doctor. If they're in immediate danger, call 911."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How do I support a friend in crisis without burning out myself?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Help connect them with a crisis service or health professional. Involve other trusted people and be clear about what you can provide. You can get support for yourself too."
+      }
     }
   ]
 }
@@ -1350,25 +647,240 @@ Set clear boundaries about what you can and can't provide. Stay calm and present
 
 <style lang="scss">
   .crisis-banner {
-    background-color: #fee;
-    border: 2px solid #f66;
+    border: 2px solid currentColor;
     padding: 1.5rem;
     margin: 2rem 0;
     border-radius: 8px;
-    
-    h2 {
-      color: #d00;
-      margin-top: 0;
+  }
+
+  .crisis-banner h2 {
+    margin-top: 0;
+  }
+
+  .shift-figure {
+    margin: 2rem auto;
+    max-width: 46rem;
+  }
+
+  .shift-frame {
+    position: relative;
+  }
+
+  .shift-frame img {
+    display: block;
+    width: 100%;
+    height: auto;
+    border-radius: 10px;
+  }
+
+  .shift-arrow {
+    position: absolute;
+    top: 38%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: clamp(2rem, 6vw, 3.5rem);
+    font-weight: 700;
+    line-height: 1;
+    color: var(--highlight);
+    text-shadow: 0 0 18px rgba(1, 1, 13, 0.9);
+  }
+
+  .shift-figure figcaption {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 1rem;
+    margin-top: 0.6rem;
+    font-size: var(--font-size-sm, 0.95rem);
+    color: var(--text-muted);
+  }
+
+  .shift-figure figcaption span:last-child {
+    text-align: right;
+  }
+  .type-jump {
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    gap: 0.5rem;
+    margin: 1.5rem 0;
+    font-size: var(--font-size-sm, 0.95rem);
+    color: var(--text-muted);
+  }
+
+  .type-jump a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    min-width: 2.25rem;
+    height: 2.25rem;
+    border: 1px solid var(--rule);
+    border-radius: 999px;
+    color: var(--highlight);
+    text-decoration: none;
+    font-weight: 600;
+  }
+
+  .type-jump a:hover {
+    border-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 15%, transparent);
+  }
+
+  .triad {
+    margin: 2rem 0;
+    padding: 1.25rem;
+    border: 1px solid color-mix(in srgb, var(--accent) 45%, var(--rule));
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--accent) 5%, transparent);
+  }
+
+  .triad-label {
+    margin: 0 0 1rem;
+    color: var(--text-muted);
+  }
+
+  .triad-label strong {
+    display: block;
+    color: var(--highlight);
+    font-size: 0.8rem;
+    letter-spacing: 0.08em;
+    text-transform: uppercase;
+  }
+
+  .type-card {
+    padding: 0.25rem 1.25rem 1rem;
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+
+  .type-card + .type-card {
+    margin-top: 1rem;
+  }
+
+  .type-card :global(h3) {
+    margin-top: 1rem;
+    scroll-margin-top: 90px;
+  }
+
+  .help-levels {
+    margin: 2.5rem 0;
+    padding: 1.5rem;
+    border: 2px solid var(--rule);
+    border-radius: 14px;
+    background: var(--surface);
+  }
+
+  .help-levels :global(h2) {
+    margin-top: 0;
+  }
+
+  .level {
+    margin-top: 1rem;
+    padding: 0.25rem 1.25rem 0.75rem;
+    border-left: 4px solid var(--rule);
+    border-radius: 6px;
+    background: color-mix(in srgb, var(--text-faint) 6%, transparent);
+  }
+
+  .level :global(h3) {
+    margin-top: 0.75rem;
+  }
+
+  .level-now {
+    border-left-color: var(--error);
+    background: color-mix(in srgb, var(--error) 8%, transparent);
+  }
+
+  .level-988 {
+    border-left-color: var(--accent);
+    background: color-mix(in srgb, var(--accent) 10%, transparent);
+  }
+
+  .faq-list {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    margin: 1.5rem 0 2.5rem;
+  }
+
+  .faq-item {
+    padding: 0;
+    border: 1px solid var(--rule);
+    border-radius: 10px;
+    background: var(--surface);
+  }
+
+  .faq-item[open] {
+    border-color: color-mix(in srgb, var(--accent) 55%, var(--rule));
+  }
+
+  .faq-item summary {
+    padding: 1rem 1.25rem;
+    font-weight: 600;
+    color: var(--text);
+  }
+
+  .faq-item :global(p) {
+    margin: 0;
+    padding: 0 1.25rem 1.25rem;
+    color: var(--text-muted);
+  }
+
+  @media (max-width: 640px) {
+    .triad,
+    .help-levels {
+      padding: 1rem 0.85rem;
     }
-    
-    ul {
-      list-style: none;
-      padding: 0;
-      
-      li {
-        margin: 0.5rem 0;
-        font-size: 1.1rem;
-      }
+
+    .type-card,
+    .level {
+      padding-left: 0.9rem;
+      padding-right: 0.9rem;
     }
   }
 </style>
+
+<!--
+DJ REVIEW NOTES, 2026-12-21 (dictated, verbatim):
+
+Okay, here's the thing about the Enneagram Crisis Management Guide: we put so many warnings. We have:
+- the crisis resource at the very top
+- below it, "Important: This content is for educational purposes only"
+- the "Get Help Now in the U.S." (blah, blah, blah)
+- the quick answer: "What should you do in a mental health crisis?"
+- the starting part: "If you're the one struggling right now, blah, blah, blah"
+We put like six warnings about the same thing at the top before you actually get to the stuff. That is way overdoing it. Simplify this. We put like six different warnings going in different ways at the top. That is way overdone. We need to fix that part.
+
+I'm beginning with understanding the crisis through the Enneagram in this section, because this is where we get into the meat of it.
+When we get to "Here's an illustration: made-up example, not a real person," show visuals of what this looks like. I would love for you to generate a person who's usually happy, whatever, is now being serious, and they tell you, "I feel hopeless." Visually show that: a visual of a person who is always happy and jovial, like "I'm making a joke," versus pointing an arrow to another version of that person saying, "I feel hopeless." That's a visual that really hits this point home and illustrates what we're talking about, so I want a visual there.
+When we say, "An Enneagram number cannot tell you how much danger someone is in," that's true, but the whole point of this is: why would a person who's usually the life of the party suddenly say that they feel hopeless? The Enneagram can kind of describe that, and what I would typically point to is that an Enneagram 7 is usually the life of the party. When they feel trapped, they feel so much fear, and the fear is all-consuming, and they shut down. The Enneagram can kind of explain that, and we can kind of dive into how people present themselves when they're kind of shutting down, and there's more to it.
+I want to visually show what each type looks like when they are in crisis, and this has to do with the stress arrow. You could be visually showing this, like an 8 in crisis. An 8 is usually direct, commanding, confrontational, talking forward with what they're thinking, but an 8 in crisis goes to 5, and that means they're not saying anything. They're really quiet, and that's because they're thinking, "I can't trust this person." They're looking for an escape hatch, and they're looking at you like you might be betraying them. In an 8, there are probably visual tells as well.
+You could do that for each of the types. Describe each of the types in that way. It's very simple for the Enneagram 7: they're usually the life of the party. They're happy, jovial, but maybe now they're just not putting themselves out there. They are an Enneagram 7. When they go to stress, they become Enneagram 1, and they could be hypercritical of others or themselves. At the extremes, that leads to other things.
+An early warning sign is if they're hypercritical of themselves or others, or if they're thinking in terms of who's a good person and who's not a good person. This is what is typical of an Enneagram 1, but when you're in stress, you take on the negative aspects of the Enneagram type that's your stress number.
+Then we talk about the universal crisis warning signs. These are very clear: what these crises are, but what someone does. It says in the section where it says, "Well, we're talking about suicide, basically, here." I don't know if I want to get into suicide. That's the very end, but the leading steps: you're basically trying to reverse engineer, unravel how this person got to this point. We're talking about the end stages, but reverse engineering what the people are saying.
+Here are a few things:
+- You don't want to say that they're wrong.
+- You don't want them to feel wrong.
+- You don't want them to feel insecure.
+- You don't want to make them feel angry.
+Anger, fear, and shame. They would feel fear if they feel like you're trying to say that they're wrong, but they don't think they're wrong. Or maybe they do think they're wrong, and they just feel like they can never be right.
+If you're talking Enneagram speak, you can affirm the parts that are true. Oftentimes, you don't know all the facts, and they may be holding on to things that are partially true, but it's not the full story. There are additional things that they're not considering, and when someone's in a really dark place, they can't really consider other things.
+The first thing to do is to just be with them. What I tell my daughter when she's really losing it and she's not doing good is:
+- Breathe. Check in with your body. Breathe.
+- Remember how I love you. Remember that there are people that love you, because there are people that love them, even if they had a huge fight with someone or something crazy is happening. You got to remember that there are people that like you. Maybe even if you are the most hated person at the moment, there are probably people that would like you if they knew and understood what you're going through, that kind of thing.
+- You need to realize that you're connected to some people.
+- Try to gently say how they feel, because if they're going internal, they really can't even describe how they feel, because they're just in a spiral of negative thoughts and they feel hopeless. If they can just verbalize what they feel, you have something to work with and to reverse engineer, and the conversations get started.
+- Other people might have other problems. Other people might be able to verbalize and articulate why they feel terrible, why things are hopeless, and why things are just not good, and they're just lost in the spiral of stuff. The thing for them is to get connected with their thinking or their body, because they're caught up in the emotions of the negativity. Having a cup of coffee or eating an apple, reconnecting with their body, or going for a walk might help them get out of this emotional negative spiral. Or to think in terms of reminding them logically of the good they've done or the positives, not logical stuff, but logically: if you try to logically point out what people are doing wrong or their negative thought patterns, it might backfire. You got to be careful there.
+I think what I'm describing is I'm really talking about an Enneagram 4 when they're death spiraling, or an Enneagram type 2 or 3, because they're very emotional. I think for thinking people in the thinking triad, Enneagram 7, it's getting them in touch with their body and reminding them of the people that love them. For an Enneagram type 8 or anger triad, don't tell them they're wrong, or don't tell them that their feelings don't matter. Tell them what they're saying makes sense, but there's more to the story.
+I would say you just need to really listen to people in the anger triad when they're angry. When people are angry, you just need to listen to them. You don't need to correct them. You just need to listen to them so they can sort out their own stuff.
+That's my rant, kind of, because I want to map it more on the early warning signs as it goes to it, and then the crisis management part at a high level. It's being a good listener. Don't be quick to correct someone, and you got to understand: is this person feeling extreme anger? Is this person feeling extreme shame? Is this person feeling extreme fear? Those elements will help you understand where this person is and what they're going through.
+It may seem easy, and it may seem obvious to you that whatever they're believing, whatever this thing is, can be stopped, but it's not obvious to the person. You got to be gentle.
+Then we talk about nine ways to start a conversation. This is getting more into the details of it. I like this a little bit, but yeah, those are my initial thoughts.
+
+With that framing, you should be able to easily transition into the nine ways to start a conversation because this is kind of good. I think what I described is what happens in the section where we get into supporting others in crisis.
+I think the crisis conversation scripts are okay. I think this is kind of like typical advice. I think part of this can map more towards an Enneagram type.
+- Do stay calm, ask directly, listen more than you talk. That's good.
+- Don't promise secrecy.
+- Don't debate.
+These are good patterns to keep in mind. I think this is also good: building a safety plan while things are calm. This is also good.
+-->

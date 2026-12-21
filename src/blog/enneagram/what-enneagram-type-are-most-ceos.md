@@ -6,7 +6,7 @@ author: 'DJ Wayne'
 pic: 'what-enneagram-type-are-most-ceos'
 date: '2026-10-07'
 loc: 'https://9takes.com/enneagram-corner/what-enneagram-type-are-most-ceos'
-lastmod: '2026-10-07'
+lastmod: '2026-11-17'
 changefreq: 'monthly'
 priority: '0.7'
 published: true

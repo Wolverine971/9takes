@@ -1,11 +1,11 @@
 ---
 title: "Why Type 6 Isn't the Only Anxious Type (Every Type's Hidden Anxiety Pattern)"
 meta_title: 'Enneagram and Anxiety: Patterns Across All 9 Types'
-description: "Think anxiety is just a Type 6 thing? Wrong. Every Enneagram type has a unique anxiety pattern that sabotages them differently. Discover your type's hidden anxiety triggers and the exact coping strategies that actually work for your personality."
+description: 'What anxiety looks like for all nine Enneagram types: the worry, the body signs, a first move to try, each stress arrow, and when to get professional help.'
 author: 'DJ Wayne'
 date: '2025-08-25'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-anxiety-complete-guide'
-lastmod: '2026-08-01'
+lastmod: '2026-12-21'
 changefreq: 'monthly'
 priority: '0.8'
 published: true
@@ -24,7 +24,7 @@ path: src/blog/enneagram/mental-health/enneagram-anxiety-complete-guide.md
 </script>
 
 <QuickAnswer question="Why does anxiety feel different for everyone?">
-Because anxiety follows the shape of what you care about most. Your Enneagram type's core fear creates a specific anxiety signature, but the protective response can also create the outcome it fears. A One's perfectionism can produce paralysis; a Six's loyalty tests can exhaust allies; a Nine's conflict avoidance can hollow out connection. Naming that loop turns vague anxiety into a pattern you can interrupt.
+A missed deadline might leave one person replaying a mistake and another worrying about letting a friend down. Enneagram descriptions can help you put a worry into words. Your number cannot predict an anxiety disorder or tell you which treatment will help.
 </QuickAnswer>
 
 **Read time**: 18 minutes | **Key insight**: Your protective anxiety pattern can create the outcome it fears
@@ -45,33 +45,37 @@ That is the pattern beneath all nine types. Anxiety reaches for a protective str
 
 This is not a reason to blame yourself for feeling anxious. These strategies usually began as attempts to stay safe. The useful moment is recognizing when protection has become a feedback loop, because that is where you regain a choice.
 
-Type 6 is still the type most visibly associated with worry, but every type experiences anxiety. It simply wears a different mask. Type 1s become anxious about being wrong, Type 3s about failing in public, and Type 7s about being trapped in pain. Once you understand your pattern, you can stop fighting a faceless enemy and work on the specific loop that keeps feeding it.
+You might first notice worry when you start checking a decision for the fifth time or when you catch yourself filling every quiet hour. Read the examples that fit your experience, even if they appear under a different number.
 
 ## Quick Reference: Every Type's Anxiety Pattern
 
-| Type       | Anxiety Flavor        | Core Trigger     | Physical Tell             | First Move                               |
-| ---------- | --------------------- | ---------------- | ------------------------- | ---------------------------------------- |
-| **Type 1** | Perfectionist anxiety | Making mistakes  | Jaw clenching, tension    | Do something intentionally imperfect     |
-| **Type 2** | Rejection anxiety     | Being unneeded   | Heart palpitations        | Identify one of YOUR needs               |
-| **Type 3** | Failure anxiety       | Public failure   | Insomnia, chest tightness | Name a quality unrelated to achievement  |
-| **Type 4** | Identity anxiety      | Feeling ordinary | Fatigue, appetite changes | Name the emotion without a story         |
-| **Type 5** | Depletion anxiety     | Mental overwhelm | Tension, disconnection    | Move your body for 2 minutes             |
-| **Type 6** | Security anxiety      | Uncertainty      | Muscle tension, scanning  | Name one thing that is certain right now |
-| **Type 7** | Constraint anxiety    | Boredom, pain    | Restlessness              | Sit with one feeling for 60 seconds      |
-| **Type 8** | Vulnerability anxiety | Loss of control  | High blood pressure       | Clench everything, then release          |
-| **Type 9** | Conflict anxiety      | Confrontation    | Fatigue, numbness         | State one preference out loud            |
+These examples are prompts for reflection. The physical tells are common anxiety signs people describe, not a way to diagnose a type: any type can feel any of them. If you notice new or worrying physical symptoms, see a doctor rather than chalking them up to your type.
+
+| Type | What might be on your mind?      | Physical tell people describe | First move                               |
+| ---- | -------------------------------- | ----------------------------- | ---------------------------------------- |
+| 1    | What if I made a mistake?        | Jaw clenching, tension        | Do something intentionally imperfect     |
+| 2    | Am I letting someone down?       | Racing heart                  | Identify one of YOUR needs               |
+| 3    | Will everyone see that I failed? | Insomnia, chest tightness     | Name a quality unrelated to achievement  |
+| 4    | What if my work feels ordinary?  | Fatigue, appetite changes     | Name the emotion without a story         |
+| 5    | How much more can I take on?     | Tension, feeling disconnected | Move your body for 2 minutes             |
+| 6    | What if my plan falls apart?     | Muscle tension, scanning      | Name one thing that is certain right now |
+| 7    | What if I miss a better option?  | Restlessness                  | Sit with one feeling for 60 seconds      |
+| 8    | Who gets to decide?              | Set jaw, surge of heat        | Clench everything, then release          |
+| 9    | What if I start a fight?         | Fatigue, numbness             | State one preference out loud            |
 
 ## Where Your Anxiety Lives: The Three Centers
 
-Before diving into individual types, notice which center yours falls in. This shapes how anxiety shows up in your body before your mind even registers it.
+The Enneagram groups types 8, 9 and 1 in the body center, 2, 3 and 4 in the heart center and 5, 6 and 7 in the head center. You can use all three perspectives to describe one experience.
 
-**Body/Gut Center (Types 8, 9, 1)**: Anxiety manifests as physical tension, anger, or a heavy inertia you can't explain. Try box breathing first: 4 counts in, 4 hold, 4 out, 4 hold.
+Think of the last time the phone rang late at night. What did you notice first: something in your body, a feeling, or a story your mind started telling? That first signal is a decent clue to where your anxiety tends to land.
 
-**Heart Center (Types 2, 3, 4)**: Anxiety wraps around shame, image, and emotional flooding. Try heart coherence breathing: 5 counts in, 5 counts out, focusing on the center of your chest.
+**Body center (Types 8, 9, 1)**: Anxiety often shows up as physical tension, irritation, or a heavy inertia you can't explain. One option is box breathing: 4 counts in, 4 hold, 4 out, 4 hold.
 
-**Head Center (Types 5, 6, 7)**: Anxiety spins as mental loops, catastrophizing, and [fear-based thinking](/community/fear-triad-intellectual-fortress-or-prison). Try 4-7-8 breathing: inhale 4, hold 7, exhale 8.
+**Heart center (Types 2, 3, 4)**: Anxiety tends to wrap around shame, image, and emotional flooding. One option is slow, even breathing: 5 counts in, 5 counts out, with your attention on the center of your chest.
 
-These are your baselines. The type-specific strategies below build on them.
+**Head center (Types 5, 6, 7)**: Anxiety tends to spin as mental loops and worst-case stories, the kind of [fear-based thinking](/community/fear-triad-intellectual-fortress-or-prison) that keeps changing as you imagine new possibilities. One option is 4-7-8 breathing: inhale for 4, hold for 7, exhale for 8.
+
+These are general calming techniques, and anyone can use any of them. Pick the one that matches how anxiety hits you first, whatever your number. If a breathing exercise makes you lightheaded or more anxious, stop and breathe normally.
 
 <MarqueeHorizontal
 displayList={[
@@ -101,7 +105,9 @@ This one has real research behind it. Meta-analyses encompassing hundreds of stu
 
 **The "Perfect Imperfection" Practice**: Set a timer for 5 minutes. Do something intentionally imperfect: draw a crooked line, send an email with a minor typo (to yourself if needed), write with your non-dominant hand. Breathe through the discomfort. Notice you survived. This isn't about lowering your standards. It's about loosening the grip your standards have on your nervous system.
 
-Beyond the exercise: Acceptance and Commitment Therapy (ACT) approaches work particularly well for Ones because they don't ask you to abandon your values. They help you hold them without being strangled by them. Challenge all-or-nothing thinking. Practice the phrase "good enough." Try progressive muscle relaxation for the physical tension you're probably holding right now.
+Beyond the exercise: challenge all-or-nothing thinking. Practice the phrase "good enough." Try progressive muscle relaxation for the physical tension you're probably holding right now.
+
+If you are working with a therapist, consider bringing one example of a standard you value and a time when trying to meet it got in your way. Acceptance and Commitment Therapy (ACT) is one approach worth asking about. It doesn't ask you to abandon your values. It works on holding them without being strangled by them.
 
 ---
 
@@ -115,7 +121,7 @@ Then the resentment creeps in. Then the heart races. Then you're lying awake won
 
 Twos experience rejection anxiety, a deep fear of being unneeded or unwanted. This connects to [anxious attachment](/enneagram-corner/attachment-styles-and-enneagram-types), which research has well-documented. Individuals with anxious attachment chronically intensify emotions like fear and anxiety, hyperactivating their attachment system in response to perceived relational threats (Mikulincer & Shaver, 2007). Meta-analyses confirm a significant association between insecure attachment and social anxiety (Zhang et al., 2025).
 
-The triggers are relational: conflict, being seen as selfish, others becoming independent. The body speaks through heart palpitations, shortness of breath, and fatigue from overgiving. The mind ruminates on relationships, catastrophizing about rejection.
+A disagreement or a friend needing less help can bring up a worry about being wanted. If you notice yourself volunteering for more work, ask what you'd hoped to hear in return.
 
 ### What Actually Helps
 
@@ -127,7 +133,7 @@ This exercise is small but radical for a Two. Other strategies: practice saying 
 
 ## Type 3: The Achiever's Anxiety
 
-2am. Presentation is tomorrow. You've rehearsed it five times and it's solid — you know it's solid. But you run through it again anyway, because anything less than a standing ovation feels like exposure. Not failure, exactly. Something worse: people seeing that you're ordinary.
+2am. Presentation is tomorrow. You've rehearsed it five times and it's solid. You know it's solid. But you run through it again anyway, because anything less than a standing ovation feels like exposure. Not failure, exactly. Something worse: people seeing that you're ordinary.
 
 Type 3 anxiety lives in the gap between who you are and who you're performing. It shows up as imposter syndrome, workaholism, and a nervous energy that won't let you rest even when you've earned it.
 
@@ -147,7 +153,7 @@ Other strategies: practice present-moment awareness during tasks instead of ment
     showIcon={false}
     displayText="Find Your Therapy Match"
     altText="Enneagram therapy guide"
-    subtext="Discover therapy approaches that work for your type"
+    subtext="Prepare questions for a therapist"
   />
 </a>
 
@@ -175,7 +181,7 @@ The key for Fours: **presence without production.** You don't need to make meani
 
 ## Type 5: The Investigator's Anxiety
 
-You got invited to a dinner party. Six people you barely know, unstructured conversation, no escape plan. Your first thought isn't "that sounds fun" — it's mental math. How much energy will this cost? How long before you can leave? What if they ask personal questions?
+You got invited to a dinner party. Six people you barely know, unstructured conversation, no escape plan. Your first thought skips "that sounds fun" and goes straight to mental math. How much energy will this cost? How long before you can leave? What if they ask personal questions?
 
 Five anxiety is resource anxiety. Not money (though maybe that too), but time, energy, mental bandwidth. Fives fear depletion, intrusion, and being caught unprepared. The anxiety lives in the head, which is ironic because Fives already live there. The body barely gets consulted.
 
@@ -199,11 +205,11 @@ This works for Fives because it frames embodiment as investigation rather than v
 
 ## Type 6: The Loyalist's Anxiety
 
-Yes, Type 6 does have a special relationship with anxiety. Let's be honest about that.
+Think of a time you made a backup plan for a trip. Did the plan settle the worry, or did you immediately start looking for the next thing that could go wrong?
 
-But it's not that Sixes are more broken than other types. It's that Six anxiety is the most _visible_, the most recognizable as what culture calls "anxiety." The scanning for danger. The worst-case scenarios. The doubt spirals. The "but what if..." thinking that can turn a Tuesday afternoon into a mental thriller.
+Descriptions of Sixes often mention anticipating problems. Recognizing that habit can help you describe a difficult evening. It cannot tell you how common an anxiety disorder is in this group. See [what the Enneagram can tell us about mental health](/enneagram-corner/enneagram-and-mental-illness).
 
-This is where the research is strongest. Intolerance of uncertainty is one of the most robust psychological predictors of generalized anxiety, with meta-analytic research finding a strong correlation (r = .57) between IU and GAD symptoms across dozens of studies (Gentes & Ruscio, 2011). That maps directly onto the Six pattern: not fear of a specific thing, but fear of _not knowing what to fear._
+The research on uncertainty is still useful here. Intolerance of uncertainty is one of the most studied factors in generalized anxiety. A meta-analysis found a mean correlation of .57 between intolerance of uncertainty and generalized anxiety symptoms, and nearly as strong a link with depression and OCD symptoms (Gentes & Ruscio, 2011). Nobody has tested that against Enneagram type. But it reads a lot like the Six pattern described here: less fear of one specific thing, more fear of _not knowing what to fear._
 
 ### What's Different About Six Anxiety
 
@@ -239,7 +245,7 @@ The triggers tell the story: boredom, routine, emotional pain, grief, limitation
 ### The "Present Moment Pleasure" Practice
 
 1. Stop all activities
-2. Find one pleasurable sensation happening right now — warmth, a texture, a sound
+2. Find one pleasurable sensation happening right now: warmth, a texture, a sound
 3. Focus completely on it for 60 seconds
 4. Notice without adding to it or planning around it
 5. Let this moment be enough
@@ -254,7 +260,7 @@ You're in a meeting and someone makes a decision without consulting you. Not a b
 
 That's Eight anxiety. It doesn't call itself anxiety. It calls itself anger, or vigilance, or "not putting up with BS." But underneath the armor is a deep fear of vulnerability, betrayal, and powerlessness.
 
-A meta-analysis of 51 studies found a strong negative association between perceived control and anxiety. The less control people perceive, the more vulnerable they are to anxiety disorders (Gallagher et al., 2014). For Eights, whose identity is organized around maintaining control and avoiding vulnerability, situations that strip away agency can trigger intense physiological responses: muscle tension, elevated blood pressure, aggressive energy that has nowhere constructive to go.
+A meta-analysis of 51 studies found a strong negative association between perceived control and anxiety. The less control people perceive, the more vulnerable they are to anxiety disorders (Gallagher et al., 2014). For Eights, whose identity is organized around maintaining control and avoiding vulnerability, situations that strip away agency can trigger intense physical responses: muscle tension, a tight chest, aggressive energy that has nowhere constructive to go.
 
 ### The "Soft Power" Practice
 
@@ -288,37 +294,60 @@ The cruel irony: Nines avoid conflict to reduce anxiety, but the avoidance creat
 
 Other strategies: practice "I" statements daily. Track your energy. Nines often don't realize how much energy suppression costs until they stop doing it. Engage in healthy conflict on purpose (disagree with a friend about a movie). Take decisive action on one small thing each day. The goal isn't to become confrontational. It's to discover that your presence doesn't destroy the peace. It enriches it.
 
+---
+
+## Enneagram stress arrows: where each type goes under anxiety
+
+In Enneagram theory, each type has a stress arrow (also called the direction of disintegration). When pressure stays high for a while, you may start borrowing the less healthy habits of the type your arrow points to. Your core type stays the same. This is a model from Enneagram teaching, not a research finding, so treat it as a question to ask yourself rather than a prediction:
+
+- **Type 1 → 4**: The inner critic turns inward. You become moody, withdrawn, and dramatic instead of controlled and principled.
+- **Type 2 → 8**: The helper gets aggressive. You become demanding and controlling about getting your needs met after suppressing them too long.
+- **Type 3 → 9**: The achiever shuts down. You disengage, numb out, and lose motivation instead of pushing harder.
+- **Type 4 → 2**: The individualist becomes clingy. You over-attach to others and people-please to avoid abandonment.
+- **Type 5 → 7**: The investigator scatters. You leap from topic to topic, overstimulate yourself, and avoid going deep on anything.
+- **Type 6 → 3**: The loyalist performs. You become image-focused, competitive, and mask your fear with false confidence.
+- **Type 7 → 1**: The enthusiast gets rigid. You become critical, perfectionistic, and frustrated when things don't go right.
+- **Type 8 → 5**: The challenger withdraws. You isolate, hoard resources, and retreat into your head instead of engaging.
+- **Type 9 → 6**: The peacemaker gets jumpy. You become reactive, suspicious, and on edge, the opposite of your usual calm.
+
+**If you're a Six:** the 6 → 3 move often looks like getting very busy. Instead of voicing the worry, you take on more, polish how things look, and project a confidence you don't feel. The same model points Sixes toward Nine in growth: steadier, more trusting, less braced for the next problem.
+
+These are stress responses, not type changes. Recognizing yours can help you catch what's happening before you spiral. For the warning signs of each shift, see [where each Enneagram type goes in stress](/enneagram-corner/enneagram-types-in-stress).
+
 <a href="/enneagram-corner/mental-health/enneagram-crisis-management-guide" class="blog-link" style="display: flex; justify-content: center; margin: 1rem 0;">
   <PopCard
     image="/blogs/greek-statues-who-are-stressed.webp"
     showIcon={false}
     displayText="Crisis Support Guide"
     altText="Crisis management by Enneagram type"
-    subtext="Emergency strategies tailored to your personality"
+    subtext="How to get help for yourself or a friend"
   />
 </a>
 
 ## When Anxiety Becomes More Than a Pattern
 
-Everything in this article describes personality-level anxiety patterns, the kind most people live with and manage. But there's a line between "my type's anxiety pattern" and an anxiety disorder, and it matters.
+Everything above describes personality-level patterns, the kind most people live with and manage. But there's a line between "my type's anxiety pattern" and an anxiety disorder, and it matters.
 
-**Signs you've crossed that line:**
+**Signs it's time to talk to a professional:**
 
-- Your anxiety consumes more than an hour daily
-- It prevents you from doing things you want or need to do
-- Physical symptoms (chest pain, chronic insomnia, panic attacks) are escalating
+- The worry is hard to control, and it has stuck around for weeks or months
+- It gets in the way of work, school, relationships, or things you want or need to do
+- Physical symptoms (chest pain, chronic insomnia, panic attacks) are escalating. Get chest pain checked by a doctor first.
 - You're using substances, overwork, or withdrawal to cope
 - You've stopped doing things you used to enjoy
 
-If this describes you, the type-specific strategies above are supplements, not replacements, for professional help. A therapist who understands personality dynamics can work with your patterns instead of against them. Learn [how to find therapy that fits your Enneagram type](/enneagram-corner/mental-health/enneagram-therapy-guide).
+There is no Enneagram score or number of minutes you need to reach first. The [National Institute of Mental Health](https://www.nimh.nih.gov/health/topics/anxiety-disorders) describes the main anxiety disorders and how they can affect work, school and relationships.
 
-It's also worth knowing that anxiety and depression frequently travel together. If your anxiety pattern has started pulling you into sustained low mood, withdrawal, or hopelessness, read our guide on [how depression shows up differently by type](/enneagram-corner/depression-patterns-by-enneagram-type) — the overlap is real and understanding both patterns gives you a fuller picture.
+If this describes you, the type-specific strategies above are supplements to professional help, not replacements for it. A therapist who understands personality dynamics can work with your patterns instead of against them. Learn [how to find therapy that fits your Enneagram type](/enneagram-corner/mental-health/enneagram-therapy-guide).
 
-### Crisis Resources
+It's also worth knowing that anxiety and depression frequently travel together. If your anxiety pattern has started pulling you into sustained low mood, withdrawal, or hopelessness, read our guide on [how depression shows up differently by type](/enneagram-corner/depression-patterns-by-enneagram-type). The overlap is real, and understanding both patterns gives you a fuller picture.
+
+### US crisis and support lines
 
 - **988 Suicide & Crisis Lifeline**: Call or text 988
 - **Crisis Text Line**: Text HOME to 741741
-- **SAMHSA National Helpline**: 1-800-662-4357
+- **SAMHSA National Helpline**: 1-800-662-4357 (free, confidential, 24/7, in English and Spanish). It isn't a crisis line, but it can point you to local treatment and support groups for mental health or substance use.
+- **Immediate danger:** Call 911 in the US. Elsewhere, use your local emergency number.
 
 ## What Now?
 
@@ -331,88 +360,74 @@ Pick one strategy from your type's section. Try it for a week. See what shifts. 
 ## FAQs About Enneagram and Anxiety
 
 **Which Enneagram type has the most anxiety?**
-Type 6 is most associated with anxiety because their pattern (intolerance of uncertainty, worst-case thinking, reassurance-seeking) maps closely onto what clinicians diagnose as generalized anxiety disorder. But "most anxiety" is misleading. Type 1s, 2s, and 4s show comparable anxiety levels when measured by different criteria. Every type has a high-anxiety version. Sixes are just the ones whose anxiety looks most like what we culturally label "anxiety."
+
+We don't have reliable evidence to rank the types by anxiety. Type 6 descriptions often mention uncertainty and planning for trouble. Those themes can resonate with people of any type who experience worry.
 
 **Can your Enneagram type change when you're anxious?**
-Your core type doesn't change, but you may show traits of your stress direction — a predictable shift that happens under sustained anxiety. Here's every type's stress arrow:
 
-- **Type 1 → 4**: The inner critic turns inward. You become moody, withdrawn, and dramatic instead of controlled and principled.
-- **Type 2 → 8**: The helper gets aggressive. You become demanding and controlling about getting your needs met after suppressing them too long.
-- **Type 3 → 9**: The achiever shuts down. You disengage, numb out, and lose motivation instead of pushing harder.
-- **Type 4 → 2**: The individualist becomes clingy. You over-attach to others and people-please to avoid abandonment.
-- **Type 5 → 7**: The investigator scatters. You leap from topic to topic, overstimulate yourself, and avoid going deep on anything.
-- **Type 6 → 3**: The loyalist performs. You become image-focused, competitive, and mask your fear with false confidence.
-- **Type 7 → 1**: The enthusiast gets rigid. You become critical, perfectionistic, and frustrated when things don't go right.
-- **Type 8 → 5**: The challenger withdraws. You isolate, hoard resources, and retreat into your head instead of engaging.
-- **Type 9 → 6**: The peacemaker panics. You become reactive, paranoid, and hyper-anxious — the opposite of your usual calm.
-
-These aren't type changes; they're stress responses. Recognizing yours can help you catch what's happening before you spiral.
+Your core type doesn't change. In Enneagram theory, sustained stress can pull you toward the less healthy habits of another type, called your stress arrow: a Six toward Three, a Nine toward Six, and so on. It's a model, not a prediction of how you will respond. The stress arrows section above lists all nine.
 
 **What's the difference between normal anxiety and an anxiety disorder?**
-Normal anxiety is temporary and proportional to a stressor: nervousness before a speech, worry about a deadline. An anxiety disorder involves persistent, excessive worry that interferes with daily life. The one-hour rule is a rough guide: if your type-specific patterns (perfectionism for 1s, rejection fear for 2s, etc.) consume more than an hour daily, cause significant distress, or prevent you from functioning, it's worth a professional evaluation.
+
+Normal anxiety is temporary and proportional to a stressor: nerves before a speech, worry about a deadline. An anxiety disorder involves worry that is hard to control, sticks around for weeks or months, and interferes with daily life. If that sounds familiar, a health professional can assess what is happening and discuss support.
 
 **How can I help someone with anxiety based on their Enneagram type?**
-Match your approach to their center. For Body types (8, 9, 1): offer physical grounding. Walk together, provide space for anger, don't rush them. For Heart types (2, 3, 4): validate their emotions without trying to fix anything, remind them of their worth beyond performance or relationships. For Head types (5, 6, 7): give them information and time, don't dismiss their concerns as irrational, and help them return to present-moment reality.
+
+Start by asking what would help right now, and follow their answer over their type. If they don't know, the three centers give you a place to start. Body types (8, 9, 1) often welcome physical grounding: walk together, give them room to be angry, don't rush them. Heart types (2, 3, 4) often want their feelings heard without being fixed, plus a reminder that they matter beyond what they do for others. Head types (5, 6, 7) often want information and time, their concerns taken seriously, and help coming back to what is actually happening right now.
 
 **Should I consider medication for anxiety? Does Enneagram type matter?**
-Anxiety medications work on neurochemistry, not personality type. There's no evidence that medication effectiveness varies by Enneagram type. However, your type may shape the concerns and questions you bring to that conversation. Fives may want to understand the mechanism before starting. Sixes may need extra reassurance about side effects. Sevens may resist anything that feels limiting. These are legitimate concerns to bring to a psychiatrist, not reasons to avoid treatment. The Enneagram is a self-awareness tool, not a clinical framework, so let your doctor guide medical decisions.
+
+Medication works on brain chemistry, not personality type, and there's no evidence that your Enneagram type predicts how you will respond to a medicine. Your type might shape the questions you bring: a Five may want to understand how it works, a Six may want to talk through side effects, a Seven may worry it will feel limiting. Those are good questions for a prescriber, such as a psychiatrist or your primary care doctor, who can walk you through benefits, risks and alternatives. Let them guide the medical decision.
 
 <svelte:head>
 
 <script type="application/ld+json">
 {
   "@context": "https://schema.org",
-  "@graph": [
+  "@type": "FAQPage",
+  "mainEntity": [
     {
-      "@type": "FAQPage",
-      "mainEntity": [
-        {
-          "@type": "Question",
-          "name": "Which Enneagram type has the most anxiety?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Type 6 is most associated with anxiety because their pattern maps closely onto generalized anxiety disorder. But every type has a high-anxiety version. Type 1s, 2s, and 4s show comparable anxiety levels when measured by different criteria."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can your Enneagram type change when you're anxious?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Your core type doesn't change, but you may exhibit traits of your stress direction. Under anxiety, Type 1s can look like unhealthy 4s, Type 6s like unhealthy 3s, and Type 9s like unhealthy 6s. These are predictable stress responses, not type changes."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "What's the difference between normal anxiety and an anxiety disorder?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Normal anxiety is temporary and proportional to a stressor. An anxiety disorder involves persistent, excessive worry that interferes with daily life. If your type-specific anxiety patterns consume more than an hour daily, cause significant distress, or prevent you from functioning, consider professional evaluation."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "How can I help someone with anxiety based on their Enneagram type?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For Body types (8, 9, 1): Offer physical grounding. For Heart types (2, 3, 4): Validate emotions without fixing, remind them of their worth beyond performance. For Head types (5, 6, 7): Give information and time, don't dismiss concerns, help them return to present reality."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Should I consider medication for anxiety? Does Enneagram type matter?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Anxiety medications work on neurochemistry, not personality type. However, your type may shape the concerns you bring to that conversation. The Enneagram is a self-awareness tool, not a clinical framework, so let your doctor guide medical decisions."
-          }
-        }
-      ]
+      "@type": "Question",
+      "name": "Which Enneagram type has the most anxiety?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "We don't have reliable evidence to rank the types by anxiety. Type 6 descriptions often mention uncertainty and planning for trouble. Those themes can resonate with people of any type who experience worry."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Can your Enneagram type change when you're anxious?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Your core type doesn't change. In Enneagram theory, sustained stress can pull you toward the less healthy habits of another type, called your stress arrow: a Six toward Three, a Nine toward Six, and so on. It's a model, not a prediction of how you will respond. The stress arrows section above lists all nine."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "What's the difference between normal anxiety and an anxiety disorder?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Normal anxiety is temporary and proportional to a stressor: nerves before a speech, worry about a deadline. An anxiety disorder involves worry that is hard to control, sticks around for weeks or months, and interferes with daily life. If that sounds familiar, a health professional can assess what is happening and discuss support."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "How can I help someone with anxiety based on their Enneagram type?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Start by asking what would help right now, and follow their answer over their type. If they don't know, the three centers give you a place to start. Body types (8, 9, 1) often welcome physical grounding: walk together, give them room to be angry, don't rush them. Heart types (2, 3, 4) often want their feelings heard without being fixed, plus a reminder that they matter beyond what they do for others. Head types (5, 6, 7) often want information and time, their concerns taken seriously, and help coming back to what is actually happening right now."
+      }
+    },
+    {
+      "@type": "Question",
+      "name": "Should I consider medication for anxiety? Does Enneagram type matter?",
+      "acceptedAnswer": {
+        "@type": "Answer",
+        "text": "Medication works on brain chemistry, not personality type, and there's no evidence that your Enneagram type predicts how you will respond to a medicine. Your type might shape the questions you bring: a Five may want to understand how it works, a Six may want to talk through side effects, a Seven may worry it will feel limiting. Those are good questions for a prescriber, such as a psychiatrist or your primary care doctor, who can walk you through benefits, risks and alternatives. Let them guide the medical decision."
+      }
     }
   ]
 }
 </script>
 
 </svelte:head>
-
-<style lang="scss">
-</style>

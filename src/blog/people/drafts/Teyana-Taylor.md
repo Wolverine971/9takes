@@ -1,8 +1,8 @@
 ---
 title: 'Teyana Taylor: An Enneagram Type 3 Analysis of Harlems Restless Performer'
-meta_title: "Why Teyana Taylor Can't Stop Even When Her Body Begs Her To"
+meta_title: "Teyana Taylor’s Personality and the Case for Type 3"
 persona_title: "Harlem's Insatiable Performer"
-description: "Teyana Taylor's Enneagram Type 3 wiring explains the polyp surgery, the bathroom birth, the retirement threat, and why she keeps performing through every shutdown."
+description: "What connects Teyana Taylor’s work as a performer, director and actor? An Enneagram Type 3 reading of her ambition and decision to step back from music."
 author: 'DJ Wayne'
 date: '2026-06-01'
 loc: 'https://9takes.com/personality-analysis/teyana-taylor'

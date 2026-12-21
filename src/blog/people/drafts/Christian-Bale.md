@@ -1,9 +1,9 @@
 ---
 title: "Christian Bale: An Enneagram Type 5 Analysis of Hollywood's Shape-Shifter"
-meta_title: 'Why Christian Bale Transforms His Body for Roles'
+meta_title: "Christian Bale’s Personality and the Case for Enneagram 5w4"
 head_term_exception: 'T-36 preserves the existing title strategy'
 persona_title: "Cinema's Vanishing Method Man"
-description: "Christian Bale's privacy, research, anger, collaborations, transformations, and foster-care work complicate and test an Enneagram Type 5 reading."
+description: "Does Enneagram 5w4 fit Christian Bale? His research, privacy and work with directors offer clues beyond the physical transformations."
 author: 'DJ Wayne'
 date: '2026-04-21'
 loc: 'https://9takes.com/personality-analysis/christian-bale'

@@ -1,10 +1,10 @@
 ---
 title: 'Shadow Work by Enneagram Type: Your Dark Side Has a Pattern'
-description: 'Your shadow is shaped by your Enneagram type. Discover type-specific shadow patterns, triggers, and integration practices that actually work for your personality.'
+description: 'Try a two-minute shadow work exercise for each Enneagram type. Start with one disagreement and explore what you left out of the conversation.'
 author: 'DJ Wayne'
 date: '2025-08-25'
 loc: 'https://9takes.com/enneagram-corner/shadow-work-by-enneagram-type'
-lastmod: '2026-01-18'
+lastmod: '2026-12-21'
 changefreq: 'monthly'
 priority: '0.9'
 published: true
@@ -30,6 +30,24 @@ quality_safety_gate: 'n/a'
 <QuickAnswer question="What is shadow work by Enneagram type?">
 Your shadow isn't random—it's shaped by your Enneagram type's core fears and repressed qualities. A Type 1's shadow (explosive rage behind perfectionism) looks completely different from a Type 7's shadow (avoidance and superficiality). Same goal: self-protection. Different expression.
 </QuickAnswer>
+
+## A two-minute exercise for each type
+
+Pick one small disagreement from this week. Write down the exact sentence you said. Use the question that fits best, then write a second sentence you could have said out loud. Skip any prompt that feels too personal.
+
+| Type | What did you leave out?                                   |
+| ---- | --------------------------------------------------------- |
+| 1    | What did I want when I said what was right?               |
+| 2    | What did I hope someone would offer me in return?         |
+| 3    | What would I have admitted if nobody could see me fail?   |
+| 4    | What did I envy about the other person?                   |
+| 5    | What did I need more time to understand?                  |
+| 6    | What reassurance was I trying to get by asking for proof? |
+| 7    | Which part of the conversation did I rush past?           |
+| 8    | What hurt before I raised my voice?                       |
+| 9    | What was my first choice before I said either was fine?   |
+
+For example, “Whatever you want for dinner” might become “I was hoping to stay home tonight. Could we order in?” That second sentence is something you can actually try.
 
 <!--
 Keyword Strategy:

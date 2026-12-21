@@ -1,10 +1,10 @@
 ---
-title: "Enneagram Concepts: The Personality Box You're Living In"
-description: "Nine types. Nine automatic patterns that feel like 'just who I am' — until you see they're optional. Here are the core Enneagram concepts (types, wings, instincts, connecting lines) explained without the mystic fog."
+title: 'Enneagram Concepts: Types, Wings, Instincts and Arrows'
+description: 'Start with the nine types, then see how wings, instincts, centers and arrows fit together. Compare three ways of grouping the types into triads.'
 author: 'DJ Wayne'
 date: '2024-08-10'
 loc: 'https://9takes.com/enneagram-corner/enneagram-concepts'
-lastmod: '2025-12-05'
+lastmod: '2026-04-16'
 changefreq: 'monthly'
 priority: '0.6'
 published: true
@@ -32,6 +32,8 @@ it is
 your motivation
 your deep fears
 and your coping mechanizems/ baggage -->
+
+Start with [the nine types](#the-nine-enneagram-types-at-a-glance) to explore motivation. [Wings](#enneagram-wings-the-type-next-door) describe the influence of neighboring types. [Instincts](#instinctual-subtypes-self-preservation-social-and-sexual) describe what catches your attention. [Arrows](#stress-and-growth-arrows-where-your-type-goes-under-pressure) describe how your habits may shift under pressure.
 
 <div class="iframe-container">
 <iframe width="560" height="315" src="https://www.youtube.com/embed/L_wKhSdhO78?si=u5Eo_00OWWfVASci&amp;start=191" title="Enneagram types explained" frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share" referrerpolicy="strict-origin-when-cross-origin" allowfullscreen></iframe>
@@ -230,7 +232,7 @@ A Type 1 grows by softening. A Type 9 grows by speaking up. Same system — oppo
 
 ### Enneagram in Relationships
 
-When a Type 4 reads Type 8 answers, they stop mistaking anger for cruelty. That's the whole unlock.
+To look up two types together, use the [Enneagram compatibility matrix](/enneagram-corner/enneagram-compatibility-matrix). To work through a recurring disagreement, try the [conversation and repair scripts for each type](/enneagram-corner/enneagram-types-in-relationships).
 
 [Learn how to communicate better with different types.](/enneagram-corner/relationship-communication-guide)
 
@@ -238,7 +240,7 @@ When a Type 4 reads Type 8 answers, they stop mistaking anger for cruelty. That'
 
 Type 3s burn out from chasing the next win. Type 5s burn out from being interrupted. Same open office. Different escape plans.
 
-[Explore how different types function in the workplace.](/enneagram-corner/enneagram-workplace-team-building)
+Look up [your type as a boss, peer or direct report](/enneagram-corner/enneagram-types-working-in-teams), compare [workplace conflicts between pairs of types](/enneagram-corner/enneagram-team-dynamics) or [plan a team exercise](/enneagram-corner/enneagram-workplace-team-building).
 
 ### Enneagram and Spirituality
 

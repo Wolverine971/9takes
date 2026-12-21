@@ -5,7 +5,7 @@ description: 'Across {{corpus.domain.music.total}} musician profiles, Type 4 is 
 author: 'DJ Wayne'
 date: '2026-07-06'
 loc: 'https://9takes.com/pop-culture/what-enneagram-type-are-most-musicians'
-lastmod: '2026-07-06'
+lastmod: '2026-11-20'
 changefreq: 'monthly'
 priority: '0.7'
 published: true
@@ -91,11 +91,13 @@ path: src/blog/pop-culture/what-enneagram-type-are-most-musicians.md
 </script>
 
 <QuickAnswer question="What Enneagram type are most musicians?">
-Among the public figures 9takes has profiled, musicians are most often Type 4, the Individualist. Of {{corpus.domain.music.total}} musician profiles, {{corpus.domain.music.type.4.count}} are Type 4. That is {{corpus.domain.music.type.4.share}}, running {{corpus.domain.music.type.4.delta}} percentage points above Type 4's sitewide share of {{corpus.type.4.share}}. No other field comes close to that lean. Music is the one place these emotionally intense, identity-driven types concentrate.
+Among the public figures 9takes has profiled, musicians are most often Type 4, the Individualist. Of {{corpus.domain.music.total}} musician profiles, {{corpus.domain.music.type.4.count}} are Type 4. That is {{corpus.domain.music.type.4.share}}, running {{corpus.domain.music.type.4.delta}} percentage points above Type 4's sitewide share of {{corpus.type.4.share}}. These counts reflect who we chose to profile and how we interpreted their public work. They cannot tell us the most common type among all musicians.
 <!-- corpus-assert: domain.music.top.type = 4 -->
 <!-- corpus-assert: domain.music.rank.1.type = 4 -->
 <!-- corpus-assert: type.4.top-domain = music -->
 </QuickAnswer>
+
+See [all nine types in the music sample](#the-9takes-music-corpus-by-enneagram-type) or start with [Hozier](/personality-analysis/hozier) and [Adele](/personality-analysis/adele) to compare two different Type 4 readings.
 
 <p class="firstLetter">Sort every musician 9takes has profiled by Enneagram type and the same answer keeps surfacing. Type 4, the Individualist, claims {{corpus.domain.music.type.4.count}} of {{corpus.domain.music.total}} profiles. Look at any other category on the site and Type 4 stays within a few points of its average, and in comedy ({{corpus.domain.comedy.type.4.share}}), tech ({{corpus.domain.technology.type.4.share}}) and politics ({{corpus.domain.politics-public.type.4.share}}) it falls well below it. Music is the only place it spikes.</p>
 

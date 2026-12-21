@@ -5,7 +5,7 @@ description: 'Where each Enneagram type goes in stress (1→4, 2→8, 3→9 and 
 author: 'DJ Wayne'
 date: '2023-04-14'
 loc: 'https://9takes.com/enneagram-corner/enneagram-types-in-stress'
-lastmod: '2026-07-22'
+lastmod: '2026-10-04'
 changefreq: 'monthly'
 priority: '0.7'
 published: true

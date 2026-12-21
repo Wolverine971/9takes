@@ -5,7 +5,7 @@ description: "Explore each Enneagram type's mental health risks and shadow side 
 author: 'DJ Wayne'
 date: '2023-12-08'
 loc: 'https://9takes.com/enneagram-corner/enneagram-and-mental-illness'
-lastmod: '2026-10-23'
+lastmod: '2026-12-21'
 changefreq: 'monthly'
 priority: '0.6'
 published: true
@@ -69,7 +69,7 @@ I hope these suggestions are helpful!
 </script>
 
 <QuickAnswer question="Can your Enneagram type predict mental health risks?">
-Yes, each Enneagram type shows specific vulnerabilities to certain mental health conditions. Type 1s commonly struggle with OCD and perfectionism, Type 4s have higher rates of depression, Type 6s frequently experience anxiety disorders. These are predispositions, not certainties - your type indicates tendencies and vulnerabilities rather than diagnoses.
+Not as a diagnosis, and no study shows any type has higher rates of a mental illness. What the Enneagram offers is a map of how each type tends to break down under stress. In Riso and Hudson's model, Type 1s slide toward obsessive perfectionism, Type 4s toward depression and identity struggles, and Type 6s toward anxiety. Treat these as patterns to watch for, not risks to predict.
 </QuickAnswer>
 
 **Read time**: 18 minutes | **Important**: This is informational only - not medical advice
@@ -109,6 +109,8 @@ We address these topics with **sensitivity and inclusivity** and use non-stigmat
 
 ## Mental Health Risk Overview by Type
 
+This table follows Riso and Hudson's description of how each type looks at its unhealthiest. It's a theory-based map, not prevalence data: no study has shown that any type is more likely to develop these conditions. The named people in each section below (Alex, Maria and the rest) are composites written to illustrate a pattern, not real clients.
+
 | Type       | Primary Vulnerabilities                          | Core Pattern                     | Warning Signs                                                                         | When to Seek Help                                |
 | ---------- | ------------------------------------------------ | -------------------------------- | ------------------------------------------------------------------------------------- | ------------------------------------------------ |
 | **Type 1** | OCD, Depression, Eating Disorders                | Perfectionism becomes paralyzing | Can't complete tasks due to perfectionism, extreme self-punishment, social withdrawal | When standards prevent basic functioning         |
@@ -121,7 +123,7 @@ We address these topics with **sensitivity and inclusivity** and use non-stigmat
 | **Type 8** | Antisocial Traits, Rage, Violence                | Control becomes domination       | Frequent explosive anger, intimidation tactics, legal issues                          | When anger threatens others' safety              |
 | **Type 9** | Dissociation, Depression, Self-Neglect           | Peace becomes numbness           | Complete emotional disconnection, severe self-neglect, passive suicidality            | When numbness leads to self-harm through neglect |
 
-**Remember**: These are predispositions, not diagnoses. Anyone experiencing these warning signs should consult a mental health professional immediately.
+**Remember**: These are patterns, not diagnoses. Anyone experiencing these warning signs should consult a mental health professional immediately.
 
 ---
 
@@ -129,7 +131,7 @@ We address these topics with **sensitivity and inclusivity** and use non-stigmat
 
 ## Type 1: Perfectionism and Obsessive-Compulsive Tendencies
 
-Type 1s are susceptible to a range of mental health challenges, including:
+In Riso and Hudson's model, an unhealthy Type 1 can slide toward patterns like:
 
 - Obsessive-Compulsive Disorder (OCD)
 - Depressive Personality Disorder
@@ -157,7 +159,7 @@ Type 1s are susceptible to a range of mental health challenges, including:
 - Extreme self-punishment for perceived failures
 - Complete withdrawal from social interactions due to fear of imperfection
 
-### Unhealthy Spirals: Real-Life Examples of Perfectionism's Impact
+### Unhealthy Spirals: Illustrative Examples of Perfectionism's Impact
 
 1. **Alex, a dedicated teacher, develops obsessive-compulsive tendencies**
    - Spending excessive hours revising materials
@@ -188,7 +190,7 @@ Type 1s are susceptible to a range of mental health challenges, including:
 
 ## Type 2: Codependency and Emotional Manipulation
 
-Type 2s are susceptible to:
+In Riso and Hudson's model, an unhealthy Type 2 can slide toward patterns like:
 
 - Histrionic Personality Disorder
 - Hypochondriasis
@@ -248,7 +250,7 @@ Type 2s are susceptible to:
 
 ## Type 3: Narcissistic Traits and Imposter Syndrome
 
-Type 3s are susceptible to:
+In Riso and Hudson's model, an unhealthy Type 3 can slide toward patterns like:
 
 - [Narcissistic Personality Disorder](/enneagram-corner/which-enneagram-type-is-most-likely-to-be-a-narcissist)
 - Hypertension
@@ -307,7 +309,7 @@ Type 3s are susceptible to:
 
 ## Type 4: Chronic Depression and Identity Issues
 
-Type 4s are susceptible to:
+In Riso and Hudson's model, an unhealthy Type 4 can slide toward patterns like:
 
 - Severe depression ([how depression looks different in each type](/enneagram-corner/depression-patterns-by-enneagram-type))
 - Narcissistic Personality Disorder
@@ -377,7 +379,7 @@ Type 4s are susceptible to:
 
 ## Type 5: Social Isolation and Schizoid Tendencies
 
-Type 5s are susceptible to:
+In Riso and Hudson's model, an unhealthy Type 5 can slide toward patterns like:
 
 - Schizoid Personality Disorder
 - Schizotypal Personality Disorder
@@ -437,7 +439,7 @@ Type 5s are susceptible to:
 
 ## Type 6: Anxiety Disorders and Paranoid Thinking
 
-Type 6s are susceptible to:
+In Riso and Hudson's model, an unhealthy Type 6 can slide toward patterns like:
 
 - Paranoid Personality Disorder
 - Dependent Personality Disorder
@@ -445,7 +447,7 @@ Type 6s are susceptible to:
 - Intense anxiety attacks
 - Chronic fear and suspicion
 
-Research shows Type 6 has the highest correlation with anxiety, at 72% in one major study. For a deeper dive into [how anxiety manifests differently for Type 6 versus other types](/enneagram-corner/mental-health/enneagram-anxiety-complete-guide#type-6-the-loyalists-anxiety), and practical strategies that actually work, see our anxiety guide.
+Type 6 is the type Enneagram writers most often tie to anxiety, though no study has shown that Sixes actually have more anxiety disorders. For a deeper dive into [how anxiety manifests differently for Type 6 versus other types](/enneagram-corner/mental-health/enneagram-anxiety-complete-guide#type-6-the-loyalists-anxiety), and practical strategies that actually work, see our anxiety guide.
 
 ### Unhealthy Behaviors - The Spectrum of Anxiety and Paranoia
 
@@ -499,7 +501,7 @@ Research shows Type 6 has the highest correlation with anxiety, at 72% in one ma
 
 ## Type 7: Manic Behavior and Addiction Struggles
 
-Type 7s are susceptible to:
+In Riso and Hudson's model, an unhealthy Type 7 can slide toward patterns like:
 
 - Manic-Depressive Disorders (Bipolar)
 - Histrionic Personality Disorder
@@ -557,7 +559,7 @@ Type 7s are susceptible to:
 
 ## Type 8: Anger Management Issues and Antisocial Behavior
 
-Type 8s are susceptible to:
+In Riso and Hudson's model, an unhealthy Type 8 can slide toward patterns like:
 
 - Antisocial Personality Disorder
 - Sadistic behavior
@@ -614,7 +616,7 @@ Type 8s are susceptible to:
 
 ## Type 9: Dissociation and Chronic Avoidance
 
-Type 9s are susceptible to:
+In Riso and Hudson's model, an unhealthy Type 9 can slide toward patterns like:
 
 - Dissociative Disorders
 - Dependent Personality Disorder
@@ -691,6 +693,20 @@ Use the Enneagram as a pattern map, then check it against professional advice an
 
 A type describes what you fear and what you protect. A diagnosis describes symptoms a clinician can assess. Keep those two apart and both of these questions get easier.
 
+### Which Enneagram type is most prone to depression?
+
+No study has shown that one type gets depressed more often than the others. Type 4 is the usual answer because melancholy is built into how the type is described, which is exactly why that can't count as evidence. What differs is how depression tends to show up: 1s through perfectionist burnout, 3s through achievement exhaustion, 7s by staying in constant motion, 9s by quietly erasing themselves. If low mood, lost interest, or changes in sleep last longer than two weeks, talk to a professional, whatever your type.
+
+### Which Enneagram type is most likely to have HPD?
+
+No type predicts histrionic personality disorder (HPD), and no study ties the diagnosis to one type. HPD is a long-running pattern of attention-seeking and rapidly shifting, dramatic emotion. A clinician diagnoses it when at least five of eight DSM-5 criteria fit, such as feeling uncomfortable when you're not the center of attention or treating relationships as more intimate than they are.
+
+The type people usually guess is 2, and Riso and Hudson place histrionic traits at the unhealthy end of Type 2: a Two who feels unappreciated can turn up the drama to stay needed. Sevens and Threes get guessed too, because charm and performance can read as attention-seeking. Those overlaps describe a type under strain. HPD shows up across relationships and settings for years, and only a clinician can tell the difference.
+
+### Which Enneagram type is most likely to be a narcissist?
+
+No type predicts narcissistic personality disorder, and Enneagram teachers don't even agree on which type to point at. Riso and Hudson tie narcissistic traits to unhealthy Type 3, where image becomes everything, which is why this guide lists them there. Claudio Naranjo linked the narcissistic character to Type 7 instead. Eights get guessed for their dominance. Narcissistic personality disorder is a persistent pattern of grandiosity, a need for admiration, and a lack of empathy, and it can hide behind any type.
+
 ### Which Enneagram type is most likely to be a psychopath?
 
 None of them. Psychopathy is a pattern of callousness: little remorse, little empathy, and a habit of using people as tools. No validated research ties it to any of the nine types. It isn't a DSM-5 diagnosis either. Clinicians assess it with tools like Robert Hare's Psychopathy Checklist (PCL-R), and the closest formal diagnosis is antisocial personality disorder.
@@ -745,7 +761,7 @@ Use these guides to examine specific mental health topics by Enneagram type:
           "name": "Can your Enneagram type predict mental health risks?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Yes, each Enneagram type shows specific vulnerabilities to certain mental health conditions. Type 1s commonly struggle with OCD and perfectionism, Type 4s have higher rates of depression, Type 6s frequently experience anxiety disorders. These are predispositions, not certainties - your type indicates tendencies and vulnerabilities rather than diagnoses."
+            "text": "Not as a diagnosis, and no study shows any type has higher rates of a mental illness. What the Enneagram offers is a map of how each type tends to break down under stress. In Riso and Hudson's model, Type 1s slide toward obsessive perfectionism, Type 4s toward depression and identity struggles, and Type 6s toward anxiety. Treat these as patterns to watch for, not risks to predict."
           }
         },
         {
@@ -753,31 +769,23 @@ Use these guides to examine specific mental health topics by Enneagram type:
           "name": "Which Enneagram type is most prone to depression?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Type 4 shows the highest correlation with depression, as they experience emotions more intensely and identify with melancholy as part of their identity. However, Type 1s experience depression from perfectionist burnout, Type 9s from self-erasure, and Type 3s from achievement exhaustion. Each type has different depression patterns."
+            "text": "No study has shown that one type gets depressed more often than the others. Type 4 is the usual answer because melancholy is built into how the type is described, which is exactly why that can't count as evidence. What differs is how depression tends to show up: 1s through perfectionist burnout, 3s through achievement exhaustion, 7s by staying in constant motion, 9s by quietly erasing themselves. If low mood, lost interest, or changes in sleep last longer than two weeks, talk to a professional, whatever your type."
           }
         },
         {
           "@type": "Question",
-          "name": "Is Type 1 OCD or just perfectionist?",
+          "name": "Which Enneagram type is most likely to have HPD?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Type 1s show OCD-like tendencies but being Type 1 doesn't mean having clinical OCD. Type 1s experience obsessive thinking about mistakes, compulsive checking behaviors, and rigid standards. These patterns can develop into OCD in unhealthy Type 1s, but many Type 1s are simply perfectionistic without meeting OCD diagnostic criteria."
+            "text": "No type predicts histrionic personality disorder (HPD), and no study ties the diagnosis to one type. HPD is a long-running pattern of attention-seeking and rapidly shifting, dramatic emotion. A clinician diagnoses it when at least five of eight DSM-5 criteria fit, such as feeling uncomfortable when you're not the center of attention or treating relationships as more intimate than they are. The type people usually guess is 2, and Riso and Hudson place histrionic traits at the unhealthy end of Type 2: a Two who feels unappreciated can turn up the drama to stay needed. Sevens and Threes get guessed too, because charm and performance can read as attention-seeking. Those overlaps describe a type under strain. HPD shows up across relationships and settings for years, and only a clinician can tell the difference."
           }
         },
         {
           "@type": "Question",
-          "name": "Which Enneagram types struggle most with anxiety?",
+          "name": "Which Enneagram type is most likely to be a narcissist?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "While Type 6 is traditionally the 'anxiety type,' research shows Type 1 (moral anxiety), Type 2 (relationship anxiety), and Type 7 (anticipatory anxiety) also experience significant anxiety. Type 6s have generalized anxiety, Type 1s have perfectionist anxiety, and Type 3s have performance anxiety. All types experience anxiety differently based on their core fears."
-          }
-        },
-        {
-          "@type": "Question",
-          "name": "Can knowing my Enneagram type help with therapy?",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Yes, understanding your Enneagram type helps identify specific patterns and vulnerabilities in therapy. It provides a framework for understanding your defense mechanisms, core wounds, and growth paths. Many therapists use the Enneagram as a supplementary tool to customize treatment approaches based on your type's specific needs and patterns."
+            "text": "No type predicts narcissistic personality disorder, and Enneagram teachers don't even agree on which type to point at. Riso and Hudson tie narcissistic traits to unhealthy Type 3, where image becomes everything, which is why this guide lists them there. Claudio Naranjo linked the narcissistic character to Type 7 instead. Eights get guessed for their dominance. Narcissistic personality disorder is a persistent pattern of grandiosity, a need for admiration, and a lack of empathy, and it can hide behind any type."
           }
         },
         {

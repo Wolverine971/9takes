@@ -4,7 +4,7 @@ description: 'My wife and I were newlyweds having the same fight on repeat. She 
 author: 'DJ Wayne'
 date: '2023-06-17'
 loc: 'https://9takes.com/community/inspiration-for-9takes'
-lastmod: '2026-03-12'
+lastmod: '2026-06-11'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

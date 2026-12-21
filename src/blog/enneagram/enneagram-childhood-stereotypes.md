@@ -4,7 +4,7 @@ description: 'The perfectionist, the caretaker, the bookworm: what each Enneagra
 author: 'DJ Wayne'
 date: '2023-12-16'
 loc: 'https://9takes.com/enneagram-corner/enneagram-childhood-stereotypes'
-lastmod: '2026-04-01'
+lastmod: '2026-04-15'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

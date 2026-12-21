@@ -5,7 +5,7 @@ description: 'Enneagram strengths and weaknesses for all 9 types: how coping wit
 author: 'DJ Wayne'
 date: '2023-05-10'
 loc: 'https://9takes.com/enneagram-corner/enneagram-strengths-and-weaknesses'
-lastmod: '2025-12-20'
+lastmod: '2026-10-15'
 changefreq: 'monthly'
 priority: '0.7'
 published: true

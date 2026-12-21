@@ -13,6 +13,7 @@
 	import { afterNavigate, beforeNavigate, invalidateAll } from '$app/navigation';
 	import { deserialize } from '$app/forms';
 	import { page } from '$app/state';
+	import { resolve } from '$app/paths';
 	import QuestionDisplay from '$lib/components/questions/QuestionDisplay.svelte';
 	import Interact, { COMPOSER_COLLAPSE_MS } from '$lib/components/molecules/Interact.svelte';
 	import QuestionContent from '$lib/components/questions/QuestionContent.svelte';
@@ -36,6 +37,7 @@
 	import { buildQuestionCategoryPath } from '$lib/utils/questionCategorySlug';
 	import { buildBreadcrumbSchemaForGraph, type BreadcrumbItem } from '$lib/utils/schema';
 	import type { PageData } from './$types';
+	import { questionReading } from './questionReading';
 	import type { QuestionPageData, Comment, QuestionTag } from '$lib/types/questions';
 	import { PUBLIC_SUPABASE_URL } from '$env/static/public';
 	import {
@@ -275,6 +277,7 @@
 		normalizeText(data.question.question_formatted || data.question.question)
 	);
 	let url = $derived(`https://9takes.com/questions/${data.question.url}`);
+	let reading = $derived(data.demo_time ? undefined : questionReading(data.question.url));
 	let hasUserProvidedContext = $derived(hasUserProvidedQuestionContext(data.question.data));
 	let questionContext = $derived(
 		hasUserProvidedContext
@@ -1082,6 +1085,16 @@
 				</div>
 			{/if}
 
+			{#if reading}
+				<aside class="q-context" aria-labelledby="reading-prompt">
+					<p class="q-context__label" id="reading-prompt">A prompt from 9takes</p>
+					<p class="q-context__body">{reading.prompt}</p>
+					<a href={resolve('/enneagram-corner/[slug]', { slug: reading.articleSlug })}>
+						{reading.linkText}
+					</a>
+				</aside>
+			{/if}
+
 			<!-- ===================================================================
 			  Author-only category management. Non-authors already see the
 			  categories at the top of the page, so we don't repeat them here.
@@ -1387,6 +1400,12 @@
 		color: var(--text-muted);
 		font-size: var(--font-size-base);
 		line-height: 1.6;
+	}
+
+	.q-context a {
+		display: inline-block;
+		margin-top: 8px;
+		text-decoration: underline;
 	}
 
 	.invite-arrival {

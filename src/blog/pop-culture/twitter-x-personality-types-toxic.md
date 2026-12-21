@@ -5,7 +5,7 @@ description: 'Why X feels so toxic: engagement incentives, context collapse, ide
 author: 'DJ Wayne'
 date: '2026-03-23'
 loc: 'https://9takes.com/pop-culture/twitter-x-personality-types-toxic'
-lastmod: '2026-03-23'
+lastmod: '2026-08-13'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

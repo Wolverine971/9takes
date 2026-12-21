@@ -1,6 +1,6 @@
 ---
-title: 'Enneagram Social Styles: The Hornevian Triads, Decoded'
-description: "Three social styles. Three core wants. Nine types. Read the field guide that turns Karen Horney's framework into a tool you can actually use."
+title: 'Hornevian Triads: Assertive, Compliant and Withdrawn Types'
+description: 'Compare the three Enneagram social styles in one chart. See which types move toward, against or away from people and how each reacts in a tense meeting.'
 author: 'DJ Wayne'
 date: '2026-05-04'
 loc: 'https://9takes.com/enneagram-corner/enneagram-social-styles'
@@ -48,9 +48,11 @@ In 1945, psychoanalyst Karen Horney published _Our Inner Conflicts_. She argued 
 
 The Enneagram tradition borrowed Horney's three moves and mapped them onto the nine types. The result is the **Hornevian Triads**, also called the **Social Styles**:
 
-- **Assertive** style — Types **3, 7, 8** — moves against
-- **Compliant** style — Types **1, 2, 6** — moves toward
-- **Withdrawn** style — Types **4, 5, 9** — moves away
+| Social style | Enneagram types | First move in a tense meeting                        |
+| ------------ | --------------- | ---------------------------------------------------- |
+| Assertive    | 3, 7, 8         | Move against the resistance and push for a decision. |
+| Compliant    | 1, 2, 6         | Move toward others and check what the group needs.   |
+| Withdrawn    | 4, 5, 9         | Move away to make room to think or feel.             |
 
 That's the famous part. Here's the part most articles bury.
 
@@ -87,7 +89,7 @@ That's why the Assertive types can look fearless. The fear is real. They're just
 
 **Type 3 — the Assertive who wants attention.** The Three performs the version of themselves the room is rewarding. When the room shifts, the performance updates. They're not lying. They're optimizing. The Three pushes by _being whatever is winning right now_.
 
-**Type 7 — the Assertive who wants security.** Sevens buy safety with options. If this thing fails, three more are queued up. They push not by overpowering but by _outrunning_ — staying so far ahead of pain that pain can't catch up. Their assertion is forward motion.
+**[Type 7](/enneagram-corner/why-the-next-thing-wont-fix-it-type-7) — the Assertive who wants security.** Sevens buy safety with options. If this thing fails, three more are queued up. They push not by overpowering but by _outrunning_ — staying so far ahead of pain that pain can't catch up. Their assertion is forward motion.
 
 **Type 8 — the Assertive who wants autonomy.** Eights push back against any structure that tries to manage them. Where the Three asks "am I winning?" and the Seven asks "what's next?", the Eight asks "who put you in charge?" Their assertion is direct, physical, and territorial.
 
@@ -181,7 +183,7 @@ That's why the Withdrawn types can feel rich and remote at the same time. The ri
 
 **Type 5 — the Withdrawn who wants security.** Fives pursue security by _knowing_. If I understand the system, I won't be caught off guard by it. They withdraw from action into observation. Under stress, the 5 retreats further into the mind and starts living in their model of the world rather than the world itself.
 
-**Type 9 — the Withdrawn who wants autonomy.** Nines pursue autonomy by _not taking up space_. If I don't push, no one will push back. Their autonomy is preserved by becoming hard to land a grip on. Under stress, the 9 hangs onto idealized peace harder than reality, and the real relationship slowly drifts away from the one they're imagining.
+**[Type 9](/enneagram-corner/enneagram-type-9) — the Withdrawn who wants autonomy.** Nines pursue autonomy by _not taking up space_. If I don't push, no one will push back. Their autonomy is preserved by becoming hard to land a grip on. Under stress, the 9 hangs onto idealized peace harder than reality, and the real relationship slowly drifts away from the one they're imagining.
 
 ### How to spot it
 

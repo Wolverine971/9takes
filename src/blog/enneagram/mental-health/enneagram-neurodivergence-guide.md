@@ -4,7 +4,7 @@ description: "Which Enneagram type is most likely autistic? None is known to be.
 author: 'DJ Wayne'
 date: '2025-08-25'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-neurodivergence-guide'
-lastmod: '2026-03-10'
+lastmod: '2026-10-04'
 changefreq: 'monthly'
 priority: '0.8'
 published: true

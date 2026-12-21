@@ -1,11 +1,11 @@
 ---
-title: 'What Enneagram Type Is Your Zodiac Sign? The Complete Correlation Chart'
-meta_title: 'What Enneagram Type Is Your Zodiac Sign? Full Chart'
-description: 'See all 12 zodiac signs mapped to likely Enneagram types in one chart, plus the honest caveat: no substantiated correlation connects the two systems.'
+title: 'Enneagram and Astrology: Zodiac Sign Comparison Chart'
+meta_title: 'Enneagram and Astrology: Zodiac Sign Comparison Chart'
+description: 'Look up all 12 zodiac signs by Enneagram type or start with your sign. The chart compares shared themes. Your birthday cannot tell you your type.'
 author: 'DJ Wayne'
 date: '2024-08-23'
 loc: 'https://9takes.com/enneagram-corner/astrology-and-the-enneagram'
-lastmod: '2026-03-20'
+lastmod: '2026-07-31'
 changefreq: 'monthly'
 priority: '0.6'
 published: true
@@ -28,11 +28,11 @@ No zodiac sign determines your Enneagram type. For a pattern-based lookup, commo
 
 <p class="firstLetter">You've typed yourself twice. Once by the stars. Once by your fears.</p>
 
-The chart gives you the fast answer. The rest of the article shows where the similarities come from, where they break, and how to use the comparison without pretending your birth date determines your core motivation.
+Start with [your Enneagram type](#enneagram-types-and-zodiac-signs-the-complete-correlation-chart) or [your zodiac sign](#what-enneagram-type-is-your-zodiac-sign). The descriptions can point in different directions. The interesting part is figuring out why.
 
 ## Enneagram Types and Zodiac Signs: The Complete Correlation Chart
 
-Which zodiac signs tend to show up with which Enneagram types? Here's the pattern:
+Read each row as an analogy. The primary sign is the closest match in this interpretation. No survey of birthdays went into the pairings.
 
 | Enneagram Type             | Primary Zodiac | Zodiac Ruler | Alternative Signs | Core Connection                 | Key Overlap                                              |
 | -------------------------- | -------------- | ------------ | ----------------- | ------------------------------- | -------------------------------------------------------- |

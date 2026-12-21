@@ -5,7 +5,7 @@ description: "Can't quiet the 'what if' spiral even when everything's fine? That
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-6'
-lastmod: '2025-01-29'
+lastmod: '2026-10-03'
 changefreq: 'weekly'
 priority: '0.6'
 published: true

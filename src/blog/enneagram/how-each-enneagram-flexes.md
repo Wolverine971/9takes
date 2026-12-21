@@ -4,7 +4,7 @@ description: 'Discover the unique ways each Enneagram type shows off their stren
 author: 'DJ Wayne'
 date: '2023-08-09'
 loc: 'https://9takes.com/enneagram-corner/how-each-enneagram-flexes'
-lastmod: '2026-01-27'
+lastmod: '2026-01-29'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

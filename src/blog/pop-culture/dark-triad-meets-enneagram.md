@@ -5,7 +5,7 @@ description: 'Dark triad celebrity lists are guesses. See what a study of 200 ce
 author: 'DJ Wayne'
 date: '2025-09-07'
 loc: 'https://9takes.com/pop-culture/dark-triad-meets-enneagram'
-lastmod: '2026-07-19'
+lastmod: '2026-10-04'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

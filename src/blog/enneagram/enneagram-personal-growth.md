@@ -5,7 +5,7 @@ description: 'Growth advice is written by one type for one type. Find the feelin
 author: 'DJ Wayne'
 date: '2023-03-10'
 loc: 'https://9takes.com/enneagram-corner/enneagram-personal-growth'
-lastmod: '2025-07-18'
+lastmod: '2026-09-19'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

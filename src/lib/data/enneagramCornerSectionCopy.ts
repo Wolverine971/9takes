@@ -190,13 +190,13 @@ export const CORNER_SECTION_COPY: Record<string, CornerSectionCopy> = {
 		titleQuiet: 'decoded by type.',
 		seoTitle: 'Enneagram and Mental Health Hub | 9takes',
 		description:
-			'Each Enneagram type breaks differently: 7s mask depression with motion, 8s with anger, 9s with shutdown. Guides to anxiety, trauma, and burnout by type.',
-		lede: "Anxiety, depression, burnout, and addiction don't show up the same way in everyone. Type 7s outrun depression. Type 8s convert it to anger. Type 9s vanish into it. Knowing the type tells you what you're actually looking at, and what's likely to help.",
+			'Each Enneagram type breaks down differently: 7s mask depression with motion, 8s with anger, 9s with shutdown. Guides to anxiety, trauma, and burnout.',
+		lede: "Anxiety, depression, burnout, and addiction don't show up the same way in everyone. Type 7s often outrun depression. Type 8s convert it to anger. Type 9s vanish into it. Knowing the type helps you see what you're actually looking at, and what to name when you ask for help.",
 		pic: null,
 		conclusion: {
-			title: 'Match the work to the wiring.',
+			title: "Spot the spiral before you're in it.",
 			body: [
-				"Generic mental health advice doesn't account for how your type breaks. These guides do. Pick the angle that fits your pattern."
+				"Generic mental health advice doesn't account for how your type breaks down under stress. These guides do. Pick the pattern that sounds like you, then take what you notice to someone qualified to help."
 			]
 		},
 		faqTitle: 'Mental Health & Enneagram FAQs',
@@ -204,32 +204,32 @@ export const CORNER_SECTION_COPY: Record<string, CornerSectionCopy> = {
 			{
 				question: 'How does the Enneagram relate to mental health?',
 				answer:
-					'Each Enneagram type has distinct mental health vulnerabilities and coping patterns. Type 1s tend toward anxiety and perfectionism. Type 4s are more prone to depression. Type 6s often struggle with generalized anxiety. Understanding your type helps identify your specific risk factors and tailor treatment approaches.'
+					"The Enneagram can't diagnose anything, and no study shows any type has higher rates of a mental illness. What it maps is how each type tends to break down under stress. In Riso and Hudson's model, Type 1s slide toward obsessive perfectionism, Type 4s toward depression and identity struggles, and Type 6s toward anxiety. Treat these as patterns to watch for, not risks to predict."
 			},
 			{
 				question: 'Can the Enneagram be used in therapy?',
 				answer:
-					'Many therapists integrate the Enneagram as a tool for self-understanding. It helps clients identify defense mechanisms, relationship patterns, and growth edges. However, it complements rather than replaces clinical diagnosis. Find a therapist trained in both clinical methods and Enneagram applications.'
+					"Some therapists use the Enneagram as a tool for self-understanding. It can help clients name defense mechanisms, relationship patterns, and growth edges. It sits alongside a clinical assessment, never in place of one. If the framework helps you, bring your type's pattern to your therapist, or look for a licensed clinician who already knows it."
 			},
 			{
 				question: 'Why do different types experience anxiety differently?',
 				answer:
-					"Anxiety manifests through each type's core fear. Type 6s fear uncertainty and seek reassurance. Type 1s fear making mistakes. Type 3s fear failure and judgment. Type 5s fear being overwhelmed. Understanding your type's anxiety pattern helps you address the root cause, not just symptoms."
+					"Anxiety tends to latch onto each type's core fear. Type 6s fear uncertainty and look for reassurance. Type 1s fear making mistakes. Type 3s fear failure and judgment. Type 5s fear being overwhelmed. Knowing which fear sits under the worry tells you what you're actually looking at, and gives you words for it when you talk to someone."
 			},
 			{
 				question: 'How does trauma affect Enneagram types?',
 				answer:
-					"Trauma can intensify type patterns or push people toward their stress point. Type 9s may dissociate more. Type 8s may become more controlling. Type 2s may over-give to feel safe. Trauma-informed Enneagram work helps identify how your type's coping mechanisms developed and when they no longer serve you."
+					"Trauma can harden a type's habits or push someone toward their stress point. A Nine may go numb and drift out of their own life. An Eight may clamp down on control. A Two may give more to feel safe. A type can't tell you what happened to someone or how they'll respond, but it can help you see where a coping habit came from and whether it still helps."
 			},
 			{
 				question: 'Can knowing my type prevent mental health issues?',
 				answer:
-					"Self-awareness is protective. Knowing your type's vulnerabilities lets you recognize early warning signs and intervene sooner. Type 7s can watch for avoidance patterns that mask depression. Type 1s can notice when self-criticism becomes destructive. Prevention comes from understanding, not from the label itself."
+					"No. Your type can't predict or prevent an illness. What it can do is help you spot your own early warning signs. A Type 7 can notice when staying busy starts covering a low mood. A Type 1 can notice when self-criticism stops being about the work. Catching the change early gives you something concrete to bring to a professional."
 			},
 			{
 				question: 'What mental health strengths does each type have?',
 				answer:
-					"Every type brings unique healing assets. Type 2s build strong support networks. Type 3s set and achieve recovery goals. Type 5s research their conditions thoroughly. Type 9s maintain steady, sustainable progress. Leveraging your type's strengths accelerates healing."
+					"Every type brings something to the work of getting better. Type 2s often have a support network already built. Type 3s can treat recovery goals like any other goal. Type 5s research what they're dealing with. Type 9s keep a steady pace long after the burst of motivation fades. Use the strength you already have to stay with the plan you make with a professional."
 			}
 		]
 	},

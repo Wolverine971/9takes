@@ -1,6 +1,6 @@
 ---
 title: "Why You Can't Stop Overthinking (Your Enneagram Type Explains It)"
-description: "It's 3 AM and your brain won't stop. Generic advice doesn't work because different types overthink differently. Discover your specific thought loop and how to interrupt it."
+description: 'What keeps a thought loop going? Compare nine examples of overthinking and try questions that can help you decide what to do next.'
 author: 'DJ Wayne'
 date: '2025-12-04'
 loc: 'https://9takes.com/enneagram-corner/why-you-cant-stop-overthinking-enneagram'
@@ -304,7 +304,7 @@ Competence equals safety. More knowledge equals more protection. Acting without 
 
 **The Thought Pattern:** "What if this goes wrong? What if they can't be trusted? What am I not seeing?"
 
-Your brain runs threat-detection constantly. Every situation gets stress-tested for potential disasters. You prepare for the worst. And the preparation never ends. This chronic vigilance is the core of [Type 6's unique anxiety signature](/enneagram-corner/mental-health/enneagram-anxiety-complete-guide#type-6-the-loyalists-anxiety)—and research shows 6s have the highest correlation with anxiety disorders.
+Thinking through what could go wrong can help you prepare. When the planning never seems to end, ask what it costs you. This is one way people describe [worry and Type 6](/enneagram-corner/mental-health/enneagram-anxiety-complete-guide#type-6-the-loyalists-anxiety). A tendency to plan ahead cannot tell us how common anxiety disorders are among Sixes.
 
 > _Rachel (Type 6) accepted a new job offer. Before her start date, she'd already imagined getting fired in month three, planned how she'd explain the gap on her resume, researched unemployment benefits, and worried whether her boss's "looking forward to it" email was genuinely enthusiastic or just polite. The job turned out great._
 
@@ -610,7 +610,7 @@ Overthinking is human. But sometimes it crosses into territory that requires pro
 
 Your Enneagram type can help a therapist understand your patterns faster, but it doesn't replace professional care.
 
-For more on the connection between personality and mental health, see our guide on [Enneagram and mental illness](/enneagram-corner/enneagram-and-mental-illness). If anxiety is your primary struggle, explore [why your anxiety is different based on your type](/enneagram-corner/mental-health/enneagram-anxiety-complete-guide)—each type has a unique anxiety signature that requires specific strategies.
+Read about [what the Enneagram can tell you about mental health](/enneagram-corner/enneagram-and-mental-illness) or explore [examples of how worry can show up](/enneagram-corner/mental-health/enneagram-anxiety-complete-guide).
 
 If you've been in therapy but nothing seems to change, consider that [therapy doesn't work the same for every personality type](/enneagram-corner/why-therapy-doesnt-work-the-same-for-every-type). The modality might be wrong for how your brain processes emotions.
 
@@ -685,6 +685,6 @@ The off switch exists. Now you know where to find it.
 **Want to explore more about how personality affects your challenges?**
 
 - [How Each Enneagram Type Self-Sabotages Success](/enneagram-corner/how-each-enneagram-type-self-sabotages-success)
-- [Enneagram and ADHD: Which Types Struggle Most](/enneagram-corner/enneagram-and-adhd-which-types-struggle-most)
+- [Enneagram and ADHD: What Can Your Type Tell You?](/enneagram-corner/enneagram-and-adhd-which-types-struggle-most)
 - [Enneagram Types in Stress](/enneagram-corner/enneagram-types-in-stress)
 - [Toxic Traits of Each Enneagram Type](/enneagram-corner/toxic-traits-of-each-enneagram-type)

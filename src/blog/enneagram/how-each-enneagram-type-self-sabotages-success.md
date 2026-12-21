@@ -4,7 +4,7 @@ description: "You can see the pattern happening and still can't stop it. Each En
 author: 'DJ Wayne'
 date: '2025-12-04'
 loc: 'https://9takes.com/enneagram-corner/how-each-enneagram-type-self-sabotages-success'
-lastmod: '2025-12-31'
+lastmod: '2026-04-01'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

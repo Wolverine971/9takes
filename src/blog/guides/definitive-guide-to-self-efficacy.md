@@ -4,7 +4,7 @@ description: "Two people with identical skills, different outcomes — one acts,
 author: 'DJ Wayne'
 date: '2023-08-31'
 loc: 'https://9takes.com/how-to-guides/definitive-guide-to-self-efficacy'
-lastmod: '2025-12-04'
+lastmod: '2026-04-15'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

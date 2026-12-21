@@ -4,7 +4,7 @@ description: 'A source-checked review of Enneagram science: test reliability, ni
 author: 'DJ Wayne'
 date: '2025-08-25'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-science-mental-health'
-lastmod: '2025-12-04'
+lastmod: '2026-07-15'
 changefreq: 'monthly'
 priority: '0.8'
 published: true

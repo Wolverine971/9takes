@@ -5,7 +5,7 @@ description: 'No Enneagram type is the worst, but every type has a worst version
 author: 'DJ Wayne'
 date: '2024-07-12'
 loc: 'https://9takes.com/enneagram-corner/toxic-traits-of-each-enneagram-type'
-lastmod: '2026-01-18'
+lastmod: '2026-10-04'
 changefreq: 'monthly'
 priority: '0.6'
 published: true
