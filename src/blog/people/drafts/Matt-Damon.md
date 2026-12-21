@@ -298,7 +298,7 @@ That's what Matt Damon would put on a billboard if he could say one thing to the
 
 "We are losing, as a society, our ability to patiently wait," he's said. "We are such a 'now' culture and things are happening so fast."
 
-It takes extraordinary discipline to remain ordinary in a world designed to make you extraordinary. At fifty-five, he's still walking his kids to school. Still showing up for Ben. Still building water systems in countries most Americans can't find on a map. Still married to the bartender.
+It takes extraordinary discipline to remain ordinary in a world designed to make you extraordinary. In his fifties, he's still walking his kids to school. Still showing up for Ben. Still building water systems in countries most Americans can't find on a map. Still married to the bartender.
 
 The question Matt Damon has been answering his whole life isn't whether he's talented enough. It's whether he's good enough. And the answer is always the same: not yet. Keep going.
 

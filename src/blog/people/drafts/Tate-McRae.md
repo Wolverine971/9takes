@@ -8,7 +8,7 @@ description: >-
 author: DJ Wayne
 date: '2026-08-27'
 loc: 'https://9takes.com/personality-analysis/Tate-McRae'
-lastmod: '2026-08-27'
+lastmod: '2026-12-01'
 changefreq: monthly
 priority: '0.6'
 published: true

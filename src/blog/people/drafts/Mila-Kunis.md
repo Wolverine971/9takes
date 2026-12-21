@@ -6,7 +6,7 @@ description: 'The "chillest woman in Hollywood" arrived in LA with $250 at age s
 author: 'DJ Wayne'
 date: '2026-07-29'
 loc: 'https://9takes.com/personality-analysis/mila-kunis'
-lastmod: '2026-07-29'
+lastmod: '2026-11-08'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

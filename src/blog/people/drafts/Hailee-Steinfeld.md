@@ -271,7 +271,7 @@ The strongest alternate case is Type 1. The relentless preparation, the circling
 
 ## The Prodigy Who Never Arrives
 
-She is twenty-nine, married, a mother, with an Oscar nomination two decades behind her and the best reviews of her career in front of her. By any external measure, she got there a long time ago.
+She is married, a mother, with an Oscar nomination from when she was fourteen and the best reviews of her career in front of her. By any external measure, she got there a long time ago.
 
 She still says she walks onto every set feeling like she has no idea what she's doing, and she says she loves that feeling. That is not modesty and it is not a pose. It is the engine, idling, waiting for the next thing to prove. Somewhere there is a thirteen-year-old in a skirt her mother sewed the night before, certain that the only safe way into the room is to arrive already having earned it.
 

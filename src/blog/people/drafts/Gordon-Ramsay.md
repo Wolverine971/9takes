@@ -301,7 +301,7 @@ He built it. He built it so thoroughly that his daughter walks down an aisle in 
 
 His father died of a heart attack at 53. Gordon was already famous by then. The man he'd spent his whole life escaping was gone, and there was nothing left to escape from.
 
-In his Netflix documentary, Ramsay sits in the building at 22 Bishopsgate — one of London's tallest towers — overseeing five new culinary experiences simultaneously. He's 59 years old. He says he's "more excited than he's ever been." Less uptight. More able to enjoy success without indulging in it.
+In his Netflix documentary, Ramsay sits in the building at 22 Bishopsgate — one of London's tallest towers — overseeing five new culinary experiences simultaneously. He was in his late fifties. He says he's "more excited than he's ever been." Less uptight. More able to enjoy success without indulging in it.
 
 "If I relaxed, if I took my foot off the gas, I would probably die."
 

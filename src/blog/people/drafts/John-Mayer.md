@@ -277,7 +277,7 @@ That ease — with the Dead, with the internet, with being misunderstood — is 
 
 "The biggest mistake I made," John Mayer said, "and what cost me a lot of enjoyment in my life, was assuming that everybody cared."
 
-He's forty-eight now. Single — deliberately, it seems. The man who once cycled through high-profile relationships told the Call Her Daddy podcast that dating is "no longer a codified activity for me. It's not patterned anymore." But he isn't running from it: "I would not date someone if it didn't have the upward mobility of becoming a marriage. Every girlfriend would be a potential wife at this point." The cycle didn't slow down. It stopped.
+He turned forty-nine in October 2026. Single — deliberately, it seems. The man who once cycled through high-profile relationships told the Call Her Daddy podcast that dating is "no longer a codified activity for me. It's not patterned anymore." But he isn't running from it: "I would not date someone if it didn't have the upward mobility of becoming a marriage. Every girlfriend would be a potential wife at this point." The cycle didn't slow down. It stopped.
 
 His days are quieter than you'd expect. He runs a year-round SiriusXM channel organized not by genre but by time of day — "my autobiography," he calls it. "My audio-biography." He hosts _How's Life_, an interview series where he sits with musicians like Billy Joel and Shawn Mendes and asks the question the show is named for.
 

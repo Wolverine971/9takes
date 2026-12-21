@@ -312,7 +312,7 @@ Then credited her look to sobriety and skincare. End of conversation.
 
 "When I started out [in this industry] as a child, I was warned that my career would fall off a cliff at the age of 35."
 
-She's 43. And 2026 is the biggest year of her career: _The Devil Wears Prada 2_, _The Odyssey_ with Nolan, _Mother Mary_ — the film that cracked her open — and two more. Five films in a single year. She's never done that before.
+She turned 44 in 2026, the biggest year of her career: _The Devil Wears Prada 2_, _The Odyssey_ with Nolan, _Mother Mary_ — the film that cracked her open — and two more. Five films in a single year. She's never done that before.
 
 Director David Frankel, who directed both _Prada_ films: "She's in every scene of this movie, so she really had to show up day after day, and she was tireless and uncomplaining and enthusiastic."
 

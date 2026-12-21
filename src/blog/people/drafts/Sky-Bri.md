@@ -6,7 +6,7 @@ description: 'Sky Bri built an internet persona around access and desire, then d
 author: 'DJ Wayne'
 date: '2026-04-09'
 loc: 'https://9takes.com/personality-analysis/sky-bri'
-lastmod: '2026-04-09'
+lastmod: '2026-12-01'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

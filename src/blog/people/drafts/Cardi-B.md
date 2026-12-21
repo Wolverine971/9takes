@@ -115,7 +115,7 @@ Everything people love about Cardi B — the mouth that never closes, the fights
 
 That is the engine. Not ambition, not talent, not charisma — although she has all three in volumes that shouldn't exist in one person. The engine is a decision she made as a child, and it is still running.
 
-The contradiction is that the decision worked too well. Cardi B became the loudest woman in American pop culture by saying whatever crossed her mind, at full volume, in a Bronx accent she refuses to thin out. And now, at 33, with four kids and a divorce and a seven-year gap between her first and second albums, she is running into the one thing her armor cannot solve: being actually known. Not watched. Known.
+The contradiction is that the decision worked too well. Cardi B became the loudest woman in American pop culture by saying whatever crossed her mind, at full volume, in a Bronx accent she refuses to thin out. And now, in her thirties, with four kids and a divorce and a seven-year gap between her first and second albums, she is running into the one thing her armor cannot solve: being actually known. Not watched. Known.
 
 That gap — between the woman who says everything and the woman who is afraid of being seen — is what makes Cardi B one of the most psychologically interesting pop stars of her generation.
 
@@ -343,7 +343,7 @@ That is the growth edge. Not more honesty. _Selective_ honesty. The discovery, w
 
 Her children are the test case. "I want you to be smarter than me." "Not perfect… but a 100 times better version than me." A Type 8 who has spent a lifetime making sure nobody could get close enough to hurt her is now raising four small people who can only be raised close.
 
-She is 33. Two Grammys, two number-one albums, a divorce still being litigated, a Bronx accent she will not soften. She has said, out loud, that she is afraid to be vulnerable because the world will call it weakness. That sentence is the entire blog. Everything else is evidence.
+A Grammy, two number-one albums, a divorce still being litigated, a Bronx accent she will not soften. She has said, out loud, that she is afraid to be vulnerable because the world will call it weakness. That sentence is the entire blog. Everything else is evidence.
 
 She doesn't know the answer yet. She might not know it for a decade. But for the first time in her public life she is asking — which, for a Type 8, is the whole fight.
 

@@ -5,7 +5,7 @@ description: "Bill Gates's greatest fear isn't losing his fortune. It's his brai
 author: 'DJ Wayne'
 date: '2024-07-09'
 loc: 'https://9takes.com/personality-analysis/bill-gates'
-lastmod: '2026-04-29'
+lastmod: '2026-05-20'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

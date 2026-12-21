@@ -403,7 +403,7 @@ Billie Eilish has been performing since she was thirteen. Performing pain. Perfo
 
 "People decided who I was for a long time," she said, "and that made me feel insane."
 
-She is twenty-four now. Ten Grammys. Two Oscars. A 3D concert film co-directed with James Cameron. Spotify's most-streamed song of 2024. She is learning to produce music alone, in a room without her brother, hearing her own voice come back at her without someone else shaping it.
+She turned twenty-five in December 2026. Ten Grammys. Two Oscars. A 3D concert film co-directed with James Cameron. Spotify's most-streamed song of 2024. She is learning to produce music alone, in a room without her brother, hearing her own voice come back at her without someone else shaping it.
 
 She said the new album felt like "coming back to the girl that I was." She said she'd been "grieving her." She said the girl "got drowned by the world and the media."
 

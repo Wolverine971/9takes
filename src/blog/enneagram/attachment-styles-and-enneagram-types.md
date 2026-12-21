@@ -31,6 +31,8 @@ quality_safety_gate: 'n/a'
 No Enneagram type comes with a fixed attachment style, but some pairings show up again and again. Anxious attachment is most often described in Types 2, 4, and 6. Avoidant patterns show up most in Types 3, 5, 7, and 9. Many 8s run a fearful-avoidant push-pull, and Type 1 often mixes anxious and avoidant. Any type can be secure. These pairings are commonly observed, not measured. The useful part is the difference: an anxious 2 chases reassurance by giving, an anxious 6 by testing, and the repair that settles one backfires on the other.
 </QuickAnswer>
 
+**Looking for the Enneagram's attachment types?** That usually means Types 3, 6, and 9, one of three groups in [object relations](/enneagram-corner/enneagram-object-relations). This page covers attachment styles: anxious, avoidant, disorganized, and secure.
+
 **Read time**: 14 minutes | **Key insight**: One attachment style, nine different ways of running it
 
 <p class="firstLetter">You know your attachment style: anxious, avoidant, secure, disorganized. You've read the articles. You've nodded at the descriptions. You've thought, "That's me."</p>

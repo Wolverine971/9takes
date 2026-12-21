@@ -6,7 +6,7 @@ persona_title: The Servant President
 author: DJ Wayne
 date: '2023-03-09'
 loc: 'https://9takes.com/personality-analysis/jimmy-carter'
-lastmod: '2025-12-09'
+lastmod: '2026-07-02'
 changefreq: monthly
 priority: '0.6'
 published: true

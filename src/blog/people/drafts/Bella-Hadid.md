@@ -6,7 +6,7 @@ description: "Bella Hadid altered the nose her Palestinian father's family left 
 author: 'DJ Wayne'
 date: '2025-06-25'
 loc: 'https://9takes.com/personality-analysis/bella-hadid'
-lastmod: '2026-04-30'
+lastmod: '2026-05-05'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

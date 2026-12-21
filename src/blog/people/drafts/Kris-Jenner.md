@@ -345,7 +345,7 @@ In her $20 million Hidden Hills mansion, there is a walk-in room dedicated entir
 
 The Christmas Eve parties she has hosted since 1978 followed the same trajectory as everything else in her life. What started as a dinner for two became a $500,000 production for three hundred guests, with DJs, live performances, and gift bags containing Dolce & Gabbana appliances. The family splits the cost equally. The party doubles as content.
 
-She has done this for decades. She is not slowing down. At seventy, approaching the age her father never reached, she is still negotiating, still managing, still the first person awake in any house she occupies.
+She has done this for decades. She is not slowing down. In her seventies, decades past the age her father reached, she is still negotiating, still managing, still the first person awake in any house she occupies.
 
 "When you can't control something, who cares?" she said recently. "It's not going to change anything."
 

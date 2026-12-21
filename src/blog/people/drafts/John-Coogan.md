@@ -7,7 +7,7 @@ description: 'John Coogan is the TBPN co-host who helped build Soylent and Lucy.
 author: 'DJ Wayne'
 date: '2026-07-14'
 loc: 'https://9takes.com/personality-analysis/john-coogan'
-lastmod: '2026-07-14'
+lastmod: '2026-08-12'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

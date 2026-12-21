@@ -236,7 +236,7 @@ Achievers run on two fears: failing and not mattering. Adin says both in his own
 
 That's the Achiever trap: redefine the finish line the moment you cross it, so the race never ends and satisfaction never arrives.
 
-He's now 25. Net worth estimates range from **$24 million to $40 million**. He claims to own 30% of Kick, runs Risk Clothing merchandise, co-founded Breath Death breath mints with <a href="/personality-analysis/logan-paul">Logan Paul</a>, launched the Brand Risk boxing series, and owns rental properties in Los Angeles.
+He turned 26 in October 2026. Net worth estimates range from **$24 million to $40 million**. He claims to own 30% of Kick, runs Risk Clothing merchandise, co-founded Breath Death breath mints with <a href="/personality-analysis/logan-paul">Logan Paul</a>, launched the Brand Risk boxing series, and owns rental properties in Los Angeles.
 
 The goalposts keep moving.
 

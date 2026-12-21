@@ -1,6 +1,6 @@
 ---
 title: 'Enneagram and Neurodivergence: ADHD, Autism, and Motivation'
-description: "Which Enneagram type is most likely autistic? None is known to be. Why quizzes may score autistic masking as 5, 9, or 1, and what your type can't tell you."
+description: "No Enneagram type is known to be more likely autistic. Why quizzes may score autistic masking as 5, 9, or 1, and what your type can't tell you."
 author: 'DJ Wayne'
 date: '2025-08-25'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-neurodivergence-guide'
@@ -13,7 +13,7 @@ subtopics: ['neurodivergence']
 blog: true
 previewHtml: ''
 pic: 'greek-statue-playing-with-toys'
-meta_title: "Autism, ADHD, and Your Enneagram Type: What It Can't Tell You"
+meta_title: 'Which Enneagram Type Is Most Likely Autistic? Why Tests May Say 5, 9 or 1'
 path: src/blog/enneagram/mental-health/enneagram-neurodivergence-guide.md
 quality_grade: 'D'
 quality_score: 6.9

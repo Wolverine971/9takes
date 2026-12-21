@@ -6,7 +6,7 @@ persona_title: 'The Challenger Who Thinks in Centuries'
 author: 'DJ Wayne'
 date: '2025-02-25'
 loc: 'https://9takes.com/personality-analysis/jeff-bezos'
-lastmod: '2026-01-18'
+lastmod: '2026-12-21'
 changefreq: 'monthly'
 priority: '0.6'
 published: true
@@ -240,7 +240,7 @@ In January 2026 he donated $1 million to the Trump inauguration fund. Amazon pai
 
 And on January 14, 2026, FBI agents executed a search warrant on the home of _Post_ national-security reporter Hannah Natanson — the first time the Justice Department has ever raided a reporter's home in a national-security leak case. They took her phone, two laptops, a Garmin watch, a portable hard drive, and a recording device. The warrant was tied to a Maryland contractor case; Attorney General Pam Bondi told Fox News the devices "contain classified material regarding our foreign adversaries." Executive editor Matt Murray condemned the search. One staffer called Bezos's silence "nauseating and irresponsible." Comments on the _Post_'s coverage were briefly disabled before being restored.
 
-Bezos said nothing publicly. He has significant exposure: AWS holds billions in federal contracts, Blue Origin competes for NASA and national-security missions, and the FTC's antitrust trial against Amazon is scheduled to begin October 13, 2026. The bill for confronting the administration is denominated in dollars he doesn't want to lose. So he doesn't.
+Bezos said nothing publicly. He has significant exposure: AWS holds billions in federal contracts, Blue Origin competes for NASA and national-security missions, and the FTC's antitrust trial against Amazon is set for March 29, 2027. The bill for confronting the administration is denominated in dollars he doesn't want to lose. So he doesn't.
 
 ### The Khan critique and the labor critique: the same silence
 
@@ -248,7 +248,7 @@ The deepest critique of Amazon never came from a tabloid or a hostile podcast. I
 
 In 2017, Lina Khan published "Amazon's Antitrust Paradox" in the _Yale Law Journal_. Her argument: a century of antitrust law focused on whether consumer prices stayed low had failed to see what Amazon was actually doing. The company sold below cost for years, used third-party seller data to clone bestsellers, vertically integrated into logistics and cloud, and built infrastructure that competitors had to rent from Amazon to operate at all. Cheap shipping wasn't the win. It was the lever.
 
-Khan, at 28, became the country's most cited antitrust scholar. In 2021 Joe Biden appointed her chair of the FTC. In September 2023, the FTC and 17 state attorneys general filed _FTC v. Amazon_. Trial begins October 13, 2026. A verdict against Amazon could compel structural breakup. Amazon has moved to dismiss and disputes the case on the merits.
+Khan, at 28, became the country's most cited antitrust scholar. In 2021 Joe Biden appointed her chair of the FTC. In September 2023, the FTC and 17 state attorneys general filed _FTC v. Amazon_. In 2024 the judge threw out a few state claims and let the rest go forward. Trial was first set for October 2026 and is now set for March 29, 2027. A verdict against Amazon could compel structural breakup. Amazon disputes the case on the merits.
 
 The labor critique runs alongside it. The Strategic Organizing Center's 2024 analysis found Amazon's serious-injury rate roughly double that of non-Amazon warehouses, and that Amazon's pledge to halve its overall injury rate by 2025 missed by 80%. Drivers have reported urinating in bottles to hit Flex quotas. Amazon disputes the methodology and points to its $18 minimum starting wage, comprehensive benefits, and the Climate Pledge. Workers at the Staten Island JFK8 warehouse voted to unionize in 2022; Amazon has refused to bargain a contract more than three years later.
 
@@ -302,7 +302,7 @@ He calls Blue Origin his most important work even though Amazon is the cash engi
 
 **November 2025:** Blue Origin launched its first interplanetary mission — the New Glenn rocket carrying NASA's ESCAPADE probes to Mars. The marine landing platform is named _Jacklyn_, after his mother who passed away in August 2025.
 
-**Early 2026:** Blue Origin's MK1 lunar lander is scheduled to touch down near the Shackleton crater at the Moon's south pole, potentially beating SpaceX to a lunar landing. The company also announced New Glenn 9x4, a "super-heavy" variant capable of lofting 77 tons to low Earth orbit. Plans call for 8 to 24 launches in 2026. Tory Bruno, who led United Launch Alliance for 11 years, joined as president of Blue Origin's new national-security group.
+**2026:** Blue Origin had planned to land its MK1 near the Shackleton crater at the Moon's south pole early in the year, ahead of SpaceX. Then, on May 28, a New Glenn rocket exploded during an engine test and wrecked the company's only working launch pad. No one was hurt. The Moon mission slipped to 2027 at the earliest. The company also announced New Glenn 9x4, a "super-heavy" variant capable of lofting 77 tons to low Earth orbit. Tory Bruno, who led United Launch Alliance for 11 years, joined as president of Blue Origin's new national-security group.
 
 The 10,000-year clock being built inside a Texas mountain captures the deepest layer of this. It wasn't Bezos's idea — Danny Hillis conceived it in 1989, and Stewart Brand and Brian Eno helped found the Long Now Foundation around it in 1996. The bells of the monument-scale clock pealed for the first time in 2022. Bezos funded the build (around $42 million through Bezos Expeditions) and donated the land inside the Sierra Diablo mountains in West Texas. The intellectual lineage matters: he didn't dream up long-term thinking. He found people who had, and built them the largest piece of physical infrastructure long-term thinking has ever had.
 
@@ -330,7 +330,7 @@ But Bezos hasn't disappeared. He still chairs the board. He still publicly state
 
 **January 2026:** Announced as lead Met Gala sponsors. FBI raids _Washington Post_ reporter Hannah Natanson; Bezos stays silent. Amazon's $40M Melania documentary premieres.
 
-**Early 2026:** MK1 lunar lander scheduled to touch down on the Moon, potentially before SpaceX.
+**May 28, 2026:** A New Glenn rocket exploded during an engine test, pushing the MK1 Moon landing to 2027 at the earliest.
 
 Joy, grief, power plays, and achievement, all at once. Type 8 resilience doesn't look like "processing." It looks like not stopping.
 

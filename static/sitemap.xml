@@ -3,11 +3,9 @@
   xmlns:image="http://www.google.com/schemas/sitemap-image/1.1">
   <url>
     <loc>https://9takes.com</loc>
-    <lastmod>2026-12-14</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/about</loc>
-    <lastmod>2026-11-06</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/blog</loc>
@@ -15,7 +13,6 @@
   </url>
   <url>
     <loc>https://9takes.com/book-session</loc>
-    <lastmod>2026-11-20</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/community</loc>
@@ -146,7 +143,6 @@
   </url>
   <url>
     <loc>https://9takes.com/corpus-stats</loc>
-    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/enneagram-corner</loc>
@@ -399,7 +395,7 @@
   </url>
   <url>
     <loc>https://9takes.com/enneagram-corner/enneagram-test-comparison-2026</loc>
-    <lastmod>2026-10-29</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://9takes.com/blogs/greek-statue-comparing-enneagram-tests.webp</image:loc>
     </image:image>
@@ -771,19 +767,19 @@
   </url>
   <url>
     <loc>https://9takes.com/enneagram-corner/subtopic/nine-types</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-10-03</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/enneagram-corner/subtopic/overview</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/enneagram-corner/subtopic/relationships</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-10-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/enneagram-corner/subtopic/resources</loc>
-    <lastmod>2026-11-06</lastmod>
+    <lastmod>2026-02-10</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/enneagram-corner/subtopic/situational</loc>
@@ -858,7 +854,6 @@
   </url>
   <url>
     <loc>https://9takes.com/enneagram-test</loc>
-    <lastmod>2026-11-15</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/how-to-guides</loc>
@@ -943,7 +938,6 @@
   </url>
   <url>
     <loc>https://9takes.com/manifesto</loc>
-    <lastmod>2026-11-06</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis</loc>
@@ -1238,7 +1232,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/asmongold</loc>
-    <lastmod>2026-05-08</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/5s/Asmongold.webp</image:loc>
     </image:image>
@@ -1273,7 +1267,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/bella-hadid</loc>
-    <lastmod>2026-04-30</lastmod>
+    <lastmod>2026-05-05</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/4s/Bella-Hadid.webp</image:loc>
     </image:image>
@@ -1371,7 +1365,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/bill-gates</loc>
-    <lastmod>2026-04-29</lastmod>
+    <lastmod>2026-05-20</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/5s/Bill-Gates.webp</image:loc>
     </image:image>
@@ -1533,23 +1527,23 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/business</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/comedy</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-10-26</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/creator-media</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/faith-spirituality</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-06-22</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/fashion</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-11-17</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/film-tv</loc>
@@ -1557,7 +1551,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/hosts-media</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-08-28</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/music</loc>
@@ -1565,27 +1559,27 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/politics-public</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-11-22</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/royals-reality</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-11-29</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/self-help</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-10-27</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/sports</loc>
-    <lastmod>2026-12-14</lastmod>
+    <lastmod>2026-09-08</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/tech-business</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/technology</loc>
-    <lastmod>2026-12-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/cathie-wood</loc>
@@ -1676,13 +1670,6 @@
     <lastmod>2026-04-03</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/5s/Cillian-Murphy.webp</image:loc>
-    </image:image>
-  </url>
-  <url>
-    <loc>https://9takes.com/personality-analysis/clavicular</loc>
-    <lastmod>2026-05-13</lastmod>
-    <image:image>
-      <image:loc>https://9takes.com/types/4s/Clavicular.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2443,7 +2430,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/jeff-bezos</loc>
-    <lastmod>2026-01-18</lastmod>
+    <lastmod>2026-12-21</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/8s/Jeff-Bezos.webp</image:loc>
     </image:image>
@@ -2499,7 +2486,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/jimmy-carter</loc>
-    <lastmod>2025-12-09</lastmod>
+    <lastmod>2026-07-02</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/2s/Jimmy-Carter.webp</image:loc>
     </image:image>
@@ -2555,7 +2542,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/john-coogan</loc>
-    <lastmod>2026-07-14</lastmod>
+    <lastmod>2026-08-12</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/7s/John-Coogan.webp</image:loc>
     </image:image>
@@ -3206,7 +3193,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/mila-kunis</loc>
-    <lastmod>2026-07-29</lastmod>
+    <lastmod>2026-11-08</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/6s/Mila-Kunis.webp</image:loc>
     </image:image>
@@ -4095,7 +4082,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/tate-mcrae</loc>
-    <lastmod>2026-08-27</lastmod>
+    <lastmod>2026-12-01</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/3s/Tate-McRae.webp</image:loc>
     </image:image>
@@ -4312,11 +4299,11 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/1</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-11-18</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/2</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-08-25</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/3</loc>
@@ -4328,7 +4315,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/5</loc>
-    <lastmod>2026-11-19</lastmod>
+    <lastmod>2026-12-01</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/6</loc>
@@ -4340,7 +4327,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/8</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/9</loc>
@@ -4706,7 +4693,6 @@
   </url>
   <url>
     <loc>https://9takes.com/posting-and-privacy</loc>
-    <lastmod>2026-11-03</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/questions</loc>
@@ -4726,7 +4712,7 @@
   </url>
   <url>
     <loc>https://9takes.com/questions/categories</loc>
-    <lastmod>2026-12-01</lastmod>
+    <lastmod>2026-12-21</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/questions/change-something-yourself-change</loc>
@@ -4885,10 +4871,6 @@
     <lastmod>2026-11-18</lastmod>
   </url>
   <url>
-    <loc>https://9takes.com/questions/what-do-you-do-with-your-phone-when-a-friend-2</loc>
-    <lastmod>2026-12-17</lastmod>
-  </url>
-  <url>
     <loc>https://9takes.com/questions/what-do-you-provide-so-that-you-never-have-to-ask</loc>
     <lastmod>2026-08-28</lastmod>
   </url>
@@ -4938,10 +4920,6 @@
   </url>
   <url>
     <loc>https://9takes.com/questions/what-s-your-go-to-line-when-someone-asks-what</loc>
-    <lastmod>2026-11-29</lastmod>
-  </url>
-  <url>
-    <loc>https://9takes.com/questions/what-s-your-move-when-a-friend-leaves-you-on</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
   <url>
@@ -5009,6 +4987,10 @@
     <lastmod>2024-05-05</lastmod>
   </url>
   <url>
+    <loc>https://9takes.com/questions/where-do-you-look-while-everyone-sings-happy-birthday-to</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://9takes.com/questions/which-apology-have-you-received-that-sounded-fine-on-paper</loc>
     <lastmod>2026-11-29</lastmod>
   </url>
@@ -5025,11 +5007,14 @@
     <lastmod>2026-08-28</lastmod>
   </url>
   <url>
+    <loc>https://9takes.com/questions/whose-birthday-message-do-you-secretly-look-for-first-every</loc>
+    <lastmod>2026-12-21</lastmod>
+  </url>
+  <url>
     <loc>https://9takes.com/questions/why-people-2-phones-trying-find-answer-without-assuming-bf-anything-negative-people</loc>
     <lastmod>2024-05-06</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/what-would-you-do</loc>
-    <lastmod>2026-11-30</lastmod>
   </url>
 </urlset>

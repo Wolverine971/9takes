@@ -6,7 +6,7 @@ description: 'Asmongold lived like an animal for 13 years while becoming one of 
 author: 'DJ Wayne'
 date: '2026-05-08'
 loc: 'https://9takes.com/personality-analysis/asmongold'
-lastmod: '2026-05-08'
+lastmod: '2026-12-01'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

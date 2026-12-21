@@ -355,7 +355,7 @@ The original construction had a clear purpose. His father would have better care
 
 The pace never adjusted to the promise being kept.
 
-He is now forty-seven, and the life contains nearly every form of proof the young salesman could have imagined. The public story still runs on the urgency of a family one emergency away from helplessness. That urgency built companies and gave millions of people a compelling model of American ambition. It may also be the thing that makes rest feel dangerous.
+He is in his late forties, and the life contains nearly every form of proof the young salesman could have imagined. The public story still runs on the urgency of a family one emergency away from helplessness. That urgency built companies and gave millions of people a compelling model of American ambition. It may also be the thing that makes rest feel dangerous.
 
 Somewhere inside the media empire is still the ten-year-old at a German swimming pool, collecting one bottle at a time, counting each deposit, certain that enough of them will finally buy safety.
 

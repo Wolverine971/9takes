@@ -1,5 +1,4 @@
 // scripts/generate-sitemap.js
-import { execFileSync } from 'child_process';
 import { writeGeneratedFile } from './lib/writeGeneratedFile.js';
 import { existsSync } from 'fs';
 import fs from 'fs/promises';
@@ -59,7 +58,6 @@ dotenv.config();
  *   lastmod?: string | null
  * }} QuestionCategoryNode
  * @typedef {{ entries: SitemapEntry[], latestLastmod: string | null }} QuestionCategoryPages
- * @typedef {{ contentDates?: DateInput[], routePaths?: string[], fallbackLastmod?: DateInput, siteFallbackLastmod?: DateInput }} StaticLastmodOptions
  * @typedef {{ posts: ContentPost[], peoplePosts: ContentPost[], questions: QuestionRow[] }} StaticPageOptions
  * @typedef {ReturnType<typeof createClient>} SupabaseClient
  */
@@ -94,90 +92,6 @@ const PERSONALITY_CATEGORY_DEFINITIONS = [
 ];
 // Mirrors MIN_CATEGORY_PEOPLE: thinner pages are noindex, so they stay out of the sitemap.
 const MIN_CATEGORY_PEOPLE = 3;
-
-const ROUTE_FILES = {
-	home: ['src/routes/+page.svelte', 'src/routes/+page.server.ts', 'src/routes/+page.ts'],
-	blog: [
-		'src/routes/blog/+page.svelte',
-		'src/routes/blog/+page.server.ts',
-		'src/routes/blog/+layout.svelte'
-	],
-	about: ['src/routes/about/+page.svelte', 'src/routes/about/+page.server.ts'],
-	postingAndPrivacy: ['src/routes/posting-and-privacy/+page.svelte'],
-	manifesto: [
-		'src/routes/manifesto/+page.svelte',
-		'src/routes/manifesto/+page.server.ts',
-		'src/routes/manifesto/+page.ts',
-		'docs/brand/9takes-manifesto.md'
-	],
-	bookSession: [
-		'src/routes/book-session/+page.svelte',
-		'src/routes/book-session/+page.server.ts',
-		'src/routes/book-session/+page.ts'
-	],
-	community: ['src/routes/community/+page.svelte', 'src/routes/community/+page.server.ts'],
-	popCulture: ['src/routes/pop-culture/+page.svelte', 'src/routes/pop-culture/+page.server.ts'],
-	enneagramCorner: [
-		'src/routes/enneagram-corner/+page.svelte',
-		'src/routes/enneagram-corner/+page.server.ts'
-	],
-	enneagramMentalHealth: [
-		'src/routes/enneagram-corner/mental-health/+page.svelte',
-		'src/routes/enneagram-corner/mental-health/+page.server.ts'
-	],
-	enneagramSubtopic: [
-		'src/routes/enneagram-corner/subtopic/[slug]/+page.svelte',
-		'src/routes/enneagram-corner/subtopic/[slug]/+page.server.ts'
-	],
-	enneagramTest: ['src/routes/enneagram-test/+page.svelte'],
-	whatWouldYouDo: [
-		'src/routes/what-would-you-do/+page.svelte',
-		'src/lib/data/scenarioQuestions.json'
-	],
-	enneagramRankings: [
-		'src/routes/enneagram-corner/enneagram-type-rankings/+page.svelte',
-		'src/routes/enneagram-corner/enneagram-type-rankings/+page.server.ts',
-		'src/lib/data/superlativeRankings.js'
-	],
-	howToGuides: [
-		'src/routes/how-to-guides/+page.svelte',
-		'src/routes/how-to-guides/+page.server.ts'
-	],
-	personalityAnalysis: [
-		'src/routes/personality-analysis/+page.svelte',
-		'src/routes/personality-analysis/+page.server.ts'
-	],
-	personalityCategories: [
-		'src/routes/personality-analysis/categories/+page.svelte',
-		'src/routes/personality-analysis/categories/+page.server.ts'
-	],
-	personalityCategory: [
-		'src/routes/personality-analysis/categories/[slug]/+page.svelte',
-		'src/routes/personality-analysis/categories/[slug]/+page.server.ts'
-	],
-	personalityType: [
-		'src/routes/personality-analysis/type/[slug]/+page.svelte',
-		'src/routes/personality-analysis/type/[slug]/+page.server.ts'
-	],
-	questions: [
-		'src/routes/questions/+page.svelte',
-		'src/routes/questions/+page.server.ts',
-		'src/routes/questions/+page.ts'
-	],
-	questionCategory: [
-		'src/routes/questions/categories/[slug]/+page.svelte',
-		'src/routes/questions/categories/[slug]/+page.server.ts'
-	],
-	corpusStats: [
-		'src/routes/corpus-stats/+page.svelte',
-		'src/routes/corpus-stats/+page.server.ts',
-		'src/routes/corpus-stats/+page.ts',
-		'src/lib/data/corpus-stats.json'
-	]
-};
-
-/** @type {Map<string, string | null>} */
-const gitDateCache = new Map();
 
 /**
  * @returns {SupabaseClient}
@@ -349,34 +263,6 @@ function getLatestItemDate(items, selector) {
 }
 
 /**
- * @param {string[]} paths
- * @returns {string | null}
- */
-function getLatestGitDate(paths) {
-	const validPaths = paths.filter(Boolean);
-	if (validPaths.length === 0) return null;
-
-	const cacheKey = validPaths.join('|');
-	if (gitDateCache.has(cacheKey)) {
-		return gitDateCache.get(cacheKey) ?? null;
-	}
-
-	try {
-		const output = execFileSync('git', ['log', '-1', '--format=%cs', '--', ...validPaths], {
-			cwd: SITE_ROOT,
-			encoding: 'utf-8',
-			stdio: ['ignore', 'pipe', 'ignore']
-		}).trim();
-		const lastmod = formatLastmod(output);
-		gitDateCache.set(cacheKey, lastmod);
-		return lastmod;
-	} catch {
-		gitDateCache.set(cacheKey, null);
-		return null;
-	}
-}
-
-/**
  * @param {ContentPost} post
  * @returns {boolean}
  */
@@ -418,27 +304,16 @@ function isPersonalityCategoryPost(person, categorySlug) {
 }
 
 /**
- * @param {StaticLastmodOptions} options
- * @returns {string | null}
- */
-function resolveStaticLastmod({
-	contentDates = [],
-	routePaths = [],
-	fallbackLastmod = null,
-	siteFallbackLastmod = null
-}) {
-	return (
-		maxLastmod(contentDates, getLatestGitDate(routePaths), fallbackLastmod) ??
-		formatLastmod(siteFallbackLastmod)
-	);
-}
-
-/**
+ * Pages that list posts, people or questions take the date of the newest item they
+ * list. Pages with no such date (home, about, the test...) get `lastmod: null` and
+ * the tag is left out, which Google recommends over a guess. Don't fall back to git
+ * dates or a site-wide date: Vercel builds can't read git history, so until
+ * 2026-12-21 every publish told Google that /about and /manifesto had changed too.
+ *
  * @param {StaticPageOptions} options
  * @returns {SitemapEntry[]}
  */
 export function buildStaticPages({ posts, peoplePosts, questions }) {
-	const latestAllPosts = getLatestItemDate(posts, (post) => post.lastmod ?? post.date);
 	const latestBlogContent = getLatestItemDate(posts, (post) =>
 		post.sourceCategory === 'community' ||
 		post.sourceCategory === 'guides' ||
@@ -464,162 +339,90 @@ export function buildStaticPages({ posts, peoplePosts, questions }) {
 	const latestMentalHealth = getLatestItemDate(posts, (post) =>
 		isMentalHealthPost(post) ? (post.lastmod ?? post.date) : null
 	);
-	const siteFallbackLastmod = maxLastmod(
-		latestAllPosts,
-		latestPeople,
-		latestQuestions,
-		getLatestGitDate(['src/routes'])
-	);
 
 	return [
 		{
 			loc: `${SITE_URL}`,
-			lastmod: resolveStaticLastmod({
-				routePaths: ROUTE_FILES.home,
-				siteFallbackLastmod
-			})
+			lastmod: null
 		},
 		{
 			loc: `${SITE_URL}/blog`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [latestBlogContent, latestPeople],
-				routePaths: ROUTE_FILES.blog,
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(latestBlogContent, latestPeople)
 		},
 		{
 			loc: `${SITE_URL}/about`,
-			lastmod: resolveStaticLastmod({
-				routePaths: ROUTE_FILES.about,
-				siteFallbackLastmod
-			})
+			lastmod: null
 		},
 		{
 			loc: `${SITE_URL}/posting-and-privacy`,
-			lastmod: resolveStaticLastmod({
-				routePaths: ROUTE_FILES.postingAndPrivacy,
-				siteFallbackLastmod
-			})
+			lastmod: null
 		},
 		{
 			loc: `${SITE_URL}/manifesto`,
-			lastmod: resolveStaticLastmod({
-				routePaths: ROUTE_FILES.manifesto,
-				siteFallbackLastmod
-			})
+			lastmod: null
 		},
 		{
 			loc: `${SITE_URL}/book-session`,
-			lastmod: resolveStaticLastmod({
-				routePaths: ROUTE_FILES.bookSession,
-				fallbackLastmod: '2025-05-22',
-				siteFallbackLastmod
-			})
+			lastmod: null
 		},
 		{
 			loc: `${SITE_URL}/corpus-stats`,
-			lastmod: resolveStaticLastmod({
-				routePaths: ROUTE_FILES.corpusStats,
-				siteFallbackLastmod
-			})
+			lastmod: null
 		},
 		{
 			loc: `${SITE_URL}/community`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [latestCommunity],
-				routePaths: ROUTE_FILES.community,
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(latestCommunity)
 		},
 		{
 			loc: `${SITE_URL}/pop-culture`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [latestPopCulture],
-				routePaths: ROUTE_FILES.popCulture,
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(latestPopCulture)
 		},
 		{
 			loc: `${SITE_URL}/enneagram-corner`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [latestEnneagram],
-				routePaths: ROUTE_FILES.enneagramCorner,
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(latestEnneagram)
 		},
 		{
 			loc: `${SITE_URL}/enneagram-corner/mental-health`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [latestMentalHealth],
-				routePaths: ROUTE_FILES.enneagramMentalHealth,
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(latestMentalHealth)
 		},
 		...ENNEAGRAM_SUBTOPIC_SLUGS.map((slug) => ({
 			loc: `${SITE_URL}/enneagram-corner/subtopic/${slug}`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [
-					getLatestItemDate(posts, (post) =>
-						normalizeTypeKey(getPrimaryPostType(post.type)) === normalizeTypeKey(slug)
-							? (post.lastmod ?? post.date)
-							: null
-					)
-				],
-				routePaths: ROUTE_FILES.enneagramSubtopic,
-				fallbackLastmod: '2024-05-04',
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(
+				getLatestItemDate(posts, (post) =>
+					normalizeTypeKey(getPrimaryPostType(post.type)) === normalizeTypeKey(slug)
+						? (post.lastmod ?? post.date)
+						: null
+				)
+			)
 		})),
 		{
 			loc: `${SITE_URL}/enneagram-test`,
-			lastmod: resolveStaticLastmod({
-				routePaths: ROUTE_FILES.enneagramTest,
-				siteFallbackLastmod
-			})
+			lastmod: null
 		},
 		{
 			loc: `${SITE_URL}/what-would-you-do`,
-			lastmod: resolveStaticLastmod({
-				routePaths: ROUTE_FILES.whatWouldYouDo,
-				siteFallbackLastmod
-			})
+			lastmod: null
 		},
 		// The rankings hub is noindex until enough of its posts are live (same rule as the page).
 		...(countLiveRankingRows(posts) >= MIN_LIVE_ROWS_FOR_INDEX
 			? [
 					{
 						loc: `${SITE_URL}/enneagram-corner/enneagram-type-rankings`,
-						lastmod: resolveStaticLastmod({
-							contentDates: [latestEnneagram],
-							routePaths: ROUTE_FILES.enneagramRankings,
-							siteFallbackLastmod
-						})
+						lastmod: maxLastmod(latestEnneagram)
 					}
 				]
 			: []),
 		{
 			loc: `${SITE_URL}/how-to-guides`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [latestGuides],
-				routePaths: ROUTE_FILES.howToGuides,
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(latestGuides)
 		},
 		{
 			loc: `${SITE_URL}/personality-analysis`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [latestPeople],
-				routePaths: ROUTE_FILES.personalityAnalysis,
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(latestPeople)
 		},
 		{
 			loc: `${SITE_URL}/personality-analysis/categories`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [latestPeople],
-				routePaths: ROUTE_FILES.personalityCategories,
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(latestPeople)
 		},
 		...PERSONALITY_CATEGORY_DEFINITIONS.filter(
 			(category) =>
@@ -627,40 +430,25 @@ export function buildStaticPages({ posts, peoplePosts, questions }) {
 				MIN_CATEGORY_PEOPLE
 		).map((category) => ({
 			loc: `${SITE_URL}/personality-analysis/categories/${category.slug}`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [
-					getLatestItemDate(peoplePosts, (person) =>
-						isPersonalityCategoryPost(person, category.slug)
-							? (person.lastmod ?? person.date)
-							: null
-					)
-				],
-				routePaths: ROUTE_FILES.personalityCategory,
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(
+				getLatestItemDate(peoplePosts, (person) =>
+					isPersonalityCategoryPost(person, category.slug) ? (person.lastmod ?? person.date) : null
+				)
+			)
 		})),
 		{
 			loc: `${SITE_URL}/questions`,
-			lastmod: resolveStaticLastmod({
-				contentDates: [latestQuestions],
-				routePaths: ROUTE_FILES.questions,
-				siteFallbackLastmod
-			})
+			lastmod: maxLastmod(latestQuestions)
 		},
 		...Array.from({ length: 9 }, (_, index) => {
 			const enneagram = index + 1;
 			return {
 				loc: `${SITE_URL}/personality-analysis/type/${enneagram}`,
-				lastmod: resolveStaticLastmod({
-					contentDates: [
-						getLatestItemDate(peoplePosts, (person) =>
-							isPersonalityTypePost(person, enneagram) ? (person.lastmod ?? person.date) : null
-						)
-					],
-					routePaths: ROUTE_FILES.personalityType,
-					fallbackLastmod: '2024-08-29',
-					siteFallbackLastmod
-				})
+				lastmod: maxLastmod(
+					getLatestItemDate(peoplePosts, (person) =>
+						isPersonalityTypePost(person, enneagram) ? (person.lastmod ?? person.date) : null
+					)
+				)
 			};
 		})
 	];
@@ -670,7 +458,7 @@ export function buildStaticPages({ posts, peoplePosts, questions }) {
  * @param {SitemapEntry} entry
  * @returns {string}
  */
-function renderUrlEntry(entry) {
+export function renderUrlEntry(entry) {
 	const imageBlock = entry.imageLoc
 		? `
     <image:image>
@@ -678,9 +466,10 @@ function renderUrlEntry(entry) {
     </image:image>`
 		: '';
 
+	const lastmodBlock = entry.lastmod ? `\n    <lastmod>${entry.lastmod}</lastmod>` : '';
+
 	return `  <url>
-    <loc>${entry.loc}</loc>
-    <lastmod>${entry.lastmod}</lastmod>${imageBlock}
+    <loc>${entry.loc}</loc>${lastmodBlock}${imageBlock}
   </url>`;
 }
 
@@ -692,7 +481,7 @@ function dedupeEntries(entries) {
 	const byLoc = new Map();
 
 	for (const entry of entries) {
-		if (!entry.loc || !entry.lastmod) continue;
+		if (!entry.loc) continue;
 		byLoc.set(entry.loc, entry);
 	}
 

@@ -74,7 +74,7 @@ faqs:
     answer: "She revealed in November 2025 that she uses a private TikTok account to argue in comment sections about reality television, the Kardashians, and the British royal family. It is not proof of an Enneagram type, but it does complicate her post-fame retreat: she limited public exposure without losing her appetite for debate."
     anchor: 'the-secret-tiktok-account'
   - question: 'What is Jennifer Lawrence working on in 2026?'
-    answer: "As of October 2026, Lawrence has finished filming Martin Scorsese's What Happens at Night as both star and producer and is attached to star in and produce Apple's romantic comedy One Month Mark. She is expected to return as Katniss Everdeen in The Hunger Games: Sunrise on the Reaping, which opens November 20, 2026, and will lead Zach Cregger's sci-fi thriller The Flood, set for August 2028. She is also developing a comedy she has said she would like to direct."
+    answer: "As of October 2026, Lawrence has finished filming Martin Scorsese's What Happens at Night as both star and producer and is attached to star in and produce Apple's romantic comedy One Month Mark. She will also lead Zach Cregger's sci-fi thriller The Flood, set for August 2028. She is also developing a comedy she has said she would like to direct. She appears briefly as Katniss Everdeen in The Hunger Games: Sunrise on the Reaping, released November 20, 2026."
     anchor: 'jennifer-lawrence-in-2026-control-not-disappearance'
 content_quality:
   hook: 9
@@ -296,7 +296,7 @@ By October 2026, the “retreat” ending no longer fits. Apple announced in Mar
 
 In June, Apple also won _One Month Mark_, a romantic comedy Lawrence will produce through Excellent Cadaver and star in, according to [_The Hollywood Reporter_](https://es.hollywoodreporter.com/jennifer-lawrence-protagonizara-la-comedia-romantica-one-month-mark-para-apple/). In late September, Warner Bros. cast her as the lead in Zach Cregger's sci-fi thriller _The Flood_, set for release on August 11, 2028, [_Variety_ reported](https://variety.com/2026/film/news/jennifer-lawrence-zach-creggers-the-flood-1236878570/).
 
-Then there is the franchise she once seemed finished with. Lawrence and Josh Hutcherson are [expected to return](https://au.variety.com/2025/film/news/jennifer-lawrence-josh-hutcherson-hunger-games-prequel-sunrise-on-the-reaping-30973/) as Katniss and Peeta in _The Hunger Games: Sunrise on the Reaping_, scheduled for November 20, 2026. The nature of their appearance has not been officially detailed, so it is better understood as a reported return than a new Katniss-led film.
+Then there is the franchise she once seemed finished with. Lawrence and Josh Hutcherson [returned](https://en.wikipedia.org/wiki/The_Hunger_Games:_Sunrise_on_the_Reaping) as Katniss and Peeta in _The Hunger Games: Sunrise on the Reaping_, released November 20, 2026. They appear briefly at the end. The film belongs to a young Haymitch, played by Joseph Zada.
 
 In January, she told Amy Poehler that she had also written a comedy she [wanted to direct and star in](https://au.variety.com/2026/film/global/jennifer-lawrence-white-men-women-directors-32137/).
 

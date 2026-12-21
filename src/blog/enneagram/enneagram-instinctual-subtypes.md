@@ -1,6 +1,6 @@
 ---
 title: "Enneagram Instinctual Subtypes: Why You Don't Fully Match Your Type"
-meta_title: 'Enneagram Instinctual Variants: SP, SO, SX and Your Blind Spot'
+meta_title: 'SP Blind, SO Blind or SX Blind? Enneagram Instincts Explained'
 description: 'Self-preservation, social, or one-to-one? Find your dominant instinct, what your blind spot looks like, and how all 27 Enneagram subtypes differ.'
 author: 'DJ Wayne'
 date: '2023-02-28'

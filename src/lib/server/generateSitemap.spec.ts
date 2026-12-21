@@ -1,150 +1,75 @@
 // src/lib/server/generateSitemap.spec.ts
-import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { describe, expect, it } from 'vitest';
+import {
+	buildQuestionCategoryEntries,
+	buildStaticPages,
+	getQuestions,
+	renderUrlEntry
+} from '../../../scripts/generate-sitemap.js';
 
-vi.mock('child_process', () => ({
-	execFileSync: vi.fn()
-}));
-
-async function loadModuleWithGitDates(gitDates: Record<string, string>) {
-	vi.resetModules();
-
-	const childProcess = await import('child_process');
-	const execFileSyncMock = vi.mocked(childProcess.execFileSync);
-	execFileSyncMock.mockReset();
-	execFileSyncMock.mockImplementation((command, args) => {
-		if (command !== 'git' || !Array.isArray(args)) {
-			throw new Error(`Unexpected command: ${String(command)}`);
-		}
-
-		const pathArgs = args.slice(4).filter((value): value is string => typeof value === 'string');
-		const key = pathArgs.join('|');
-		const date = gitDates[key];
-
-		if (!date) {
-			throw new Error(`Missing mock git date for ${key}`);
-		}
-
-		return `${date}\n`;
-	});
-
-	return import('../../../scripts/generate-sitemap.js');
-}
+const SITE = 'https://9takes.com';
 
 describe('buildStaticPages', () => {
-	beforeEach(() => {
-		vi.clearAllMocks();
+	const pages = buildStaticPages({
+		posts: [
+			{
+				loc: `${SITE}/community/a-post`,
+				sourceCategory: 'community',
+				lastmod: '2026-03-01',
+				date: '2026-01-01'
+			}
+		],
+		peoplePosts: [{ lastmod: '2026-04-06', date: '2026-04-06', enneagram: 3 }],
+		questions: [{ updated_at: '2026-04-05' }]
+	});
+	const lastmodOf = (path: string) => pages.find((page) => page.loc === `${SITE}${path}`)?.lastmod;
+
+	it('never dates a standalone page from activity elsewhere on the site', () => {
+		for (const path of [
+			'',
+			'/about',
+			'/manifesto',
+			'/posting-and-privacy',
+			'/book-session',
+			'/corpus-stats',
+			'/enneagram-test',
+			'/what-would-you-do'
+		]) {
+			expect(lastmodOf(path), path || '/').toBeNull();
+		}
 	});
 
-	it('keeps the homepage lastmod tied to homepage route changes', async () => {
-		const { buildStaticPages } = await loadModuleWithGitDates({
-			'src/routes/+page.svelte|src/routes/+page.server.ts|src/routes/+page.ts': '2025-01-02',
-			'src/routes/blog/+page.svelte|src/routes/blog/+page.server.ts|src/routes/blog/+layout.svelte':
-				'2025-01-01',
-			'src/routes/about/+page.svelte|src/routes/about/+page.server.ts': '2025-01-01',
-			'src/routes/book-session/+page.svelte|src/routes/book-session/+page.server.ts|src/routes/book-session/+page.ts':
-				'2025-01-01',
-			'src/routes/community/+page.svelte|src/routes/community/+page.server.ts': '2025-01-01',
-			'src/routes/enneagram-corner/+page.svelte|src/routes/enneagram-corner/+page.server.ts':
-				'2025-01-01',
-			'src/routes/enneagram-corner/mental-health/+page.svelte|src/routes/enneagram-corner/mental-health/+page.server.ts':
-				'2025-01-01',
-			'src/routes/enneagram-corner/subtopic/[slug]/+page.svelte|src/routes/enneagram-corner/subtopic/[slug]/+page.server.ts':
-				'2025-01-01',
-			'src/routes/how-to-guides/+page.svelte|src/routes/how-to-guides/+page.server.ts':
-				'2025-01-01',
-			'src/routes/personality-analysis/+page.svelte|src/routes/personality-analysis/+page.server.ts':
-				'2025-01-01',
-			'src/routes/personality-analysis/categories/+page.svelte|src/routes/personality-analysis/categories/+page.server.ts':
-				'2025-01-01',
-			'src/routes/personality-analysis/categories/[slug]/+page.svelte|src/routes/personality-analysis/categories/[slug]/+page.server.ts':
-				'2025-01-01',
-			'src/routes/questions/+page.svelte|src/routes/questions/+page.server.ts|src/routes/questions/+page.ts':
-				'2025-01-01',
-			'src/routes/personality-analysis/type/[slug]/+page.svelte|src/routes/personality-analysis/type/[slug]/+page.server.ts':
-				'2025-01-01',
-			'src/routes': '2024-12-31'
-		});
-
-		const pages = buildStaticPages({
-			posts: [],
-			peoplePosts: [{ lastmod: '2026-04-06', date: '2026-04-06' }],
-			questions: [{ updated_at: '2026-04-05' }]
-		});
-
-		const homePage = pages.find((page) => page.loc === 'https://9takes.com');
-		expect(homePage?.lastmod).toBe('2025-01-02');
+	it('dates listing pages from the newest item they list', () => {
+		expect(lastmodOf('/community')).toBe('2026-03-01');
+		expect(lastmodOf('/personality-analysis')).toBe('2026-04-06');
+		expect(lastmodOf('/personality-analysis/type/3')).toBe('2026-04-06');
+		expect(lastmodOf('/questions')).toBe('2026-04-05');
+		expect(lastmodOf('/blog')).toBe('2026-04-06');
 	});
 
-	it('still uses content freshness for the personality analysis index', async () => {
-		const { buildStaticPages } = await loadModuleWithGitDates({
-			'src/routes/+page.svelte|src/routes/+page.server.ts|src/routes/+page.ts': '2025-01-02',
-			'src/routes/blog/+page.svelte|src/routes/blog/+page.server.ts|src/routes/blog/+layout.svelte':
-				'2025-01-01',
-			'src/routes/about/+page.svelte|src/routes/about/+page.server.ts': '2025-01-01',
-			'src/routes/book-session/+page.svelte|src/routes/book-session/+page.server.ts|src/routes/book-session/+page.ts':
-				'2025-01-01',
-			'src/routes/community/+page.svelte|src/routes/community/+page.server.ts': '2025-01-01',
-			'src/routes/enneagram-corner/+page.svelte|src/routes/enneagram-corner/+page.server.ts':
-				'2025-01-01',
-			'src/routes/enneagram-corner/mental-health/+page.svelte|src/routes/enneagram-corner/mental-health/+page.server.ts':
-				'2025-01-01',
-			'src/routes/enneagram-corner/subtopic/[slug]/+page.svelte|src/routes/enneagram-corner/subtopic/[slug]/+page.server.ts':
-				'2025-01-01',
-			'src/routes/how-to-guides/+page.svelte|src/routes/how-to-guides/+page.server.ts':
-				'2025-01-01',
-			'src/routes/personality-analysis/+page.svelte|src/routes/personality-analysis/+page.server.ts':
-				'2025-01-01',
-			'src/routes/personality-analysis/categories/+page.svelte|src/routes/personality-analysis/categories/+page.server.ts':
-				'2025-01-01',
-			'src/routes/personality-analysis/categories/[slug]/+page.svelte|src/routes/personality-analysis/categories/[slug]/+page.server.ts':
-				'2025-01-01',
-			'src/routes/questions/+page.svelte|src/routes/questions/+page.server.ts|src/routes/questions/+page.ts':
-				'2025-01-01',
-			'src/routes/personality-analysis/type/[slug]/+page.svelte|src/routes/personality-analysis/type/[slug]/+page.server.ts':
-				'2025-01-01',
-			'src/routes': '2024-12-31'
-		});
+	it('leaves a listing page undated when nothing it lists has a date', () => {
+		expect(lastmodOf('/pop-culture')).toBeNull();
+		expect(lastmodOf('/personality-analysis/type/4')).toBeNull();
+	});
 
-		const pages = buildStaticPages({
-			posts: [],
-			peoplePosts: [{ lastmod: '2026-04-06', date: '2026-04-06' }],
-			questions: []
-		});
+	it('keeps the browse-only question category index out of the static pages', () => {
+		expect(lastmodOf('/questions/categories')).toBeUndefined();
+	});
+});
 
-		const personalityIndex = pages.find(
-			(page) => page.loc === 'https://9takes.com/personality-analysis'
+describe('renderUrlEntry', () => {
+	it('omits the lastmod tag when the date is unknown', () => {
+		expect(renderUrlEntry({ loc: `${SITE}/about`, lastmod: null })).toBe(
+			`  <url>\n    <loc>${SITE}/about</loc>\n  </url>`
 		);
-		expect(personalityIndex?.lastmod).toBe('2026-04-06');
-	});
-
-	it('keeps the browse-only question category index out of the sitemap', async () => {
-		const { buildStaticPages } = await loadModuleWithGitDates({});
-		const pages = buildStaticPages({
-			posts: [],
-			peoplePosts: [],
-			questions: []
-		});
-
-		expect(
-			pages.find((page) => page.loc === 'https://9takes.com/questions/categories')
-		).toBeUndefined();
-	});
-
-	it('includes posting and privacy with its own content date', async () => {
-		const { buildStaticPages } = await loadModuleWithGitDates({
-			'src/routes/posting-and-privacy/+page.svelte': '2026-11-01'
-		});
-		const pages = buildStaticPages({ posts: [], peoplePosts: [], questions: [] });
-		expect(pages.find((page) => page.loc === 'https://9takes.com/posting-and-privacy')).toEqual({
-			loc: 'https://9takes.com/posting-and-privacy',
-			lastmod: '2026-11-01'
-		});
+		expect(renderUrlEntry({ loc: `${SITE}/blog`, lastmod: '2026-04-06' })).toContain(
+			'<lastmod>2026-04-06</lastmod>'
+		);
 	});
 });
 
 describe('getQuestions', () => {
 	it('includes uncategorized public questions and excludes moderated questions', async () => {
-		const { getQuestions } = await loadModuleWithGitDates({});
 		const rows = [
 			{ id: 1, tagged: true, flagged: false, removed: false },
 			{ id: 572, tagged: false, flagged: false, removed: false },
@@ -167,7 +92,6 @@ describe('getQuestions', () => {
 
 describe('buildQuestionCategoryEntries', () => {
 	it('excludes thin categories while retaining indexable descendants and category freshness', async () => {
-		const { buildQuestionCategoryEntries } = await loadModuleWithGitDates({});
 		const result = buildQuestionCategoryEntries(
 			[
 				{
