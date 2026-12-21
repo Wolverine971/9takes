@@ -302,7 +302,7 @@ In a culture that has learned to spot performance—that can smell inauthenticit
 
 Type 6s assess risk. They don't leap—they calculate.
 
-Chalamet's career choices reflect this. _Call Me by Your Name_ was risky (indie, queer romance, unknown lead). But it was directed by Luca Guadagnino, based on an acclaimed novel, and the kind of prestige project that could launch a career if it worked and be forgiven if it didn't. _Dune_ was a massive franchise bet—but with Denis Villeneuve directing. _Wonka_ was a commercial play—but one that let him show range without taking a real creative risk.
+Chalamet's career choices reflect this. _Call Me by Your Name_ was risky (indie, queer romance, unknown lead). But it was directed by Luca Guadagnino, based on an acclaimed novel, and the kind of prestige project that could launch a career if it worked and be forgiven if it didn't. _Dune_ was a massive franchise bet—but with [Denis Villeneuve](/personality-analysis/denis-villeneuve) directing. _Wonka_ was a commercial play—but one that let him show range without taking a real creative risk.
 
 Every choice hedged. Every leap calculated. This is the 6 operating at high function: bold enough to seize opportunities, careful enough to never bet the whole stack on one hand.
 

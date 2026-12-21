@@ -33,7 +33,6 @@ import { waitUntil } from '@vercel/functions';
 import { smartQuotesText } from '$lib/utils/smartQuotes';
 import { resolveCorpusFaqs, resolveCorpusText } from '$lib/server/corpusTokens';
 import { buildPersonTypeAnswer } from '$lib/server/personTypeAnswer';
-import { MBTI_TEST_READS } from '$lib/data/mbtiTestReads';
 
 type FamousPersonRow = Database['public']['Tables']['blogs_famous_people']['Row'];
 type ServerSupabaseClient = SupabaseClient<Database>;
@@ -225,8 +224,6 @@ export const load: PageServerLoad = async (event) => {
 	const typeAnswer = typeAnswerCore
 		? {
 				...typeAnswerCore,
-				// Only the 20 MBTI-test pages carry this (see mbtiTestReads.ts).
-				mbti: MBTI_TEST_READS[canonicalSlug] ?? null,
 				peers: [
 					...relatedPosts.sameNichePosts.filter(
 						(post) => parseEnneagramNumber(post.enneagram) === typeAnswerCore.typeNum

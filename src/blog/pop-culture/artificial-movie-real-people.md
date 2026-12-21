@@ -55,7 +55,7 @@ path: src/blog/pop-culture/artificial-movie-real-people.md
           "name": "Who plays Sam Altman in Artificial?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Andrew Garfield plays Sam Altman. Yura Borisov plays Ilya Sutskever, Monica Barbaro plays Mira Murati, Cooper Hoffman plays Greg Brockman, Ike Barinholtz plays Elon Musk, and Mark Rylance plays Geoffrey Hinton. Dario Amodei also appears as a character."
+            "text": "Andrew Garfield plays Sam Altman. Yura Borisov plays Ilya Sutskever, Monica Barbaro plays Mira Murati, Cooper Hoffman plays Greg Brockman, Ike Barinholtz plays Elon Musk, Mark Rylance plays Geoffrey Hinton, and Will Angus plays Dario Amodei."
           }
         },
         {
@@ -71,7 +71,7 @@ path: src/blog/pop-culture/artificial-movie-real-people.md
           "name": "When does Artificial come out?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Artificial premiered at the New York Film Festival on October 5, 2026, screens at the BFI London Film Festival on October 11, and opens in U.S. theaters through Neon on December 25, 2026."
+            "text": "Artificial opens in select U.S. theaters on December 25, 2026, and expands nationwide on January 8, 2027. It premiered at the New York Film Festival on October 5, 2026, and screened at the BFI London Film Festival on October 11."
           }
         },
         {
@@ -79,7 +79,7 @@ path: src/blog/pop-culture/artificial-movie-real-people.md
           "name": "What Enneagram types are the real people in Artificial?",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "9takes reads Sam Altman as a Type 4, Mira Murati as a Type 9, Elon Musk as a Type 5, and Dario Amodei as a Type 6. Its Ilya Sutskever profile favors Type 5 at medium confidence, with Type 6 as the strongest alternative. Those typings come from each person's own words and documented actions, never from an actor's performance. 9takes has not published analyses of Greg Brockman or Geoffrey Hinton."
+            "text": "9takes reads Sam Altman as a Type 4, Mira Murati as a Type 9, Elon Musk as a Type 5, Dario Amodei as a Type 6, and <a href='https://9takes.com/personality-analysis/geoffrey-hinton'>Geoffrey Hinton as a Type 1</a>. Its Ilya Sutskever profile favors Type 5 at medium confidence, with Type 6 as the strongest alternative. Those typings come from each person's own words and documented actions, never from an actor's performance. 9takes has not published an analysis of Greg Brockman."
           }
         }
       ]
@@ -96,7 +96,7 @@ path: src/blog/pop-culture/artificial-movie-real-people.md
 </script>
 
 <QuickAnswer question="Is Artificial a true story?">
-Yes. <em>Artificial</em> dramatizes real events: OpenAI's board fired CEO Sam Altman on November 17, 2023, and within five days it had agreed to bring him back. Luca Guadagnino directed it from Simon Rich's screenplay, with Andrew Garfield as Altman and Yura Borisov as chief scientist Ilya Sutskever. Early reviews say it follows the real timeline, starting in 2003, but changes the motives, so treat its scenes and dialogue as the filmmakers' version. It premiered at the New York Film Festival on October 5, 2026, and Neon opens it in U.S. theaters on December 25.
+Yes. <em>Artificial</em> dramatizes real events: OpenAI's board fired CEO Sam Altman on November 17, 2023, and within five days it had agreed to bring him back. Luca Guadagnino directed it from Simon Rich's screenplay, with Andrew Garfield as Altman and Yura Borisov as chief scientist Ilya Sutskever. Early reviews say it follows the real timeline, starting in 2003, but changes the motives, so treat its scenes and dialogue as the filmmakers' version. The film opens in select U.S. theaters on December 25, 2026, and expands nationwide on January 8, 2027.
 </QuickAnswer>
 
 <p class="firstLetter">On a Friday in November 2023, Sam Altman was in Las Vegas for the Formula 1 Grand Prix when he joined a Google Meet call. Minutes later, the board of the company he ran had removed him. Its statement said he had not been "consistently candid in his communications."</p>
@@ -118,18 +118,18 @@ The film builds its story around those two men. Here is everyone involved, and w
 | Monica Barbaro                                           | Mira Murati, CTO and interim CEO that weekend                                  | [Type 9](/personality-analysis/mira-murati)                       |
 | Cooper Hoffman                                           | Greg Brockman, president and board chair, who quit                             | Not yet typed                                                     |
 | Ike Barinholtz                                           | Elon Musk, co-founder and early funder                                         | [Type 5](/personality-analysis/elon-musk)                         |
-| Mark Rylance                                             | Geoffrey Hinton, Sutskever's doctoral advisor                                  | Not yet typed                                                     |
-| Not yet listed                                           | Dario Amodei, who left OpenAI in 2020 and founded Anthropic                    | [Type 6](/personality-analysis/dario-amodei)                      |
+| Mark Rylance                                             | Geoffrey Hinton, Sutskever's doctoral advisor                                  | [Type 1](/personality-analysis/geoffrey-hinton)                   |
+| Will Angus                                               | Dario Amodei, who left OpenAI in 2020 and co-founded Anthropic                 | [Type 6](/personality-analysis/dario-amodei)                      |
 
-The cast also includes Jason Schwartzman, Chris O'Dowd, Fedor Fedotov, Cooper Koch, Billie Lourd, Zosia Mamet, Angus Imrie, Nicholas Hamilton, Thaddea Graham, Will Angus, and Will Price. Public listings haven't matched most of them to characters.
+The cast also includes Jason Schwartzman, Chris O'Dowd, Fedor Fedotov, Cooper Koch, Billie Lourd, Zosia Mamet, Angus Imrie, Nicholas Hamilton, Thaddea Graham, and Will Price. Public listings haven't matched most of them to characters.
 
-Simon Rich wrote the screenplay. Filming began July 30, 2025, in San Francisco and continued in Turin, and Damon Albarn wrote the music. Amazon MGM Studios developed the film and dropped it in June 2026. IndieWire noted the drop came shortly after Amazon struck a $50 billion deal with OpenAI. Neon picked up worldwide rights that month. It also screens at the BFI London Film Festival on October 11.
+Simon Rich wrote the screenplay. Filming began July 30, 2025, in San Francisco and continued in Turin, and Damon Albarn wrote the music. Amazon MGM Studios developed the film and dropped it in June 2026. IndieWire noted the drop came shortly after Amazon struck a $50 billion deal with OpenAI. NEON picked up worldwide rights that month. The film screened at the [BFI London Film Festival](https://whatson.bfi.org.uk/lff/online/default.asp?BOparam%3A%3AWScontent%3A%3AloadArticle%3A%3Apermalink=artificial-lff26) on October 11.
 
 Altman has seen the trailer. "I mean, looks like an awful movie," he said at OpenAI's DevDay on September 29. Then he added: "But I appreciate people's creativity, and I really do support that."
 
 ## How accurate is Artificial?
 
-Most people can't see it until December, so for now the best evidence is the premiere reviews. They describe a film that follows the real timeline but changes why people did what they did.
+The premiere reviews describe a film that follows the real timeline but changes why people did what they did.
 
 The table keeps three things apart. The first column is what the film shows, according to critics who have seen it. The second is the official record: public statements, sworn testimony, and the one outside review. The third is the 9takes read, our interpretation of the emotion underneath, and it is labeled as interpretation.
 
@@ -168,7 +168,7 @@ Put the two together. A frightened scientist hears a CEO's smoothing as lying ab
 
 ### Who voted: four directors, and the one vote that made a majority
 
-The reviews skip three of the four directors who voted. None we read mentions D'Angelo, McCauley, or Toner, and in their telling the firing reads as Sutskever's act. Most of the cast is still unmatched to roles, so check this one in December.
+The reviews skip three of the four directors who voted. None we read mentions D'Angelo, McCauley, or Toner, and in their telling the firing reads as Sutskever's act.
 
 The official record: OpenAI's board had six members. Altman and Brockman were two of them, and they were left out of the decision. The other four voted together: Sutskever, Adam D'Angelo, Tasha McCauley, and Helen Toner. The film's version has a true part. Sutskever wrote the memo and read Altman the news on the call, and without his vote the three outside directors had no majority. But the other three had reasons of their own. Toner later explained hers publicly, and The New Yorker reported that she and McCauley took Sutskever's memos as confirmation of what they already believed.
 
@@ -286,6 +286,20 @@ In November 2023 the winning take was simple: a clumsy board ambushed a beloved 
 By the reviews' account, _Artificial_ turns the first version over: Altman is the villain and Sutskever is the conscience. Both versions need a villain, and a story built around one villain has little room for Murati's weekend, Nadella's two doors, or Brockman's fast exit and faster return.
 
 [The trial analysis](/pop-culture/musk-vs-altman-trial-personality-dynamics) argues that two things can be true: the board may have had serious reasons to distrust Altman, and it may have handled them so badly that he came back stronger. Whether the board was right about his candor is still open. Stop mistaking someone else's alarm for a defect, and Murati's memo and Sutskever's Monday signature start to make sense.
+
+## Frequently asked questions
+
+**When does _Artificial_ come out?**
+
+_Artificial_ opens in select U.S. theaters on December 25, 2026, and expands nationwide on January 8, 2027, according to [NEON's official trailer](https://www.youtube.com/watch?v=ufeJbTNq-BI). It premiered at the New York Film Festival on October 5, 2026, and screened at the BFI London Film Festival on October 11.
+
+**Who plays Sam Altman in _Artificial_?**
+
+Andrew Garfield plays Sam Altman opposite Yura Borisov as Ilya Sutskever. Will Angus plays Dario Amodei. [Casting director Jessica Ronane](https://www.castingnetworks.com/news/elsinore-casting-director-jessica-ronane-audition-advice/) remembered Angus from his audition for _After the Hunt_.
+
+**What Enneagram types are the real people in _Artificial_?**
+
+9takes reads Sam Altman as a Type 4, Mira Murati as a Type 9, Elon Musk as a Type 5, Dario Amodei as a Type 6, and [Geoffrey Hinton as a Type 1](/personality-analysis/geoffrey-hinton). For Ilya Sutskever, we favor Type 5 at medium confidence, with Type 6 as the strongest alternative. We base these interpretations on each person's own words and actions.
 
 ## Answer before the crowd, and before the movie
 

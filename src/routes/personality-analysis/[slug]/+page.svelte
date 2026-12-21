@@ -558,7 +558,6 @@
 				wing={data.typeAnswer.wing}
 				tell={data.typeAnswer.tell}
 				peers={data.typeAnswer.peers}
-				mbti={data.typeAnswer.mbti}
 			/>
 		</div>
 	{/if}

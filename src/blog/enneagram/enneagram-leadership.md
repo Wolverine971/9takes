@@ -333,7 +333,7 @@ Conflict avoidance. Delayed difficult decisions. Passive-aggressive responses. L
 
 ### Type 7: The Shiny Object Syndrome
 
-**The Pattern:** You chase new opportunities before completing current initiatives, exhausting your team.<br>
+**The Pattern:** You [chase new opportunities](/enneagram-corner/why-the-next-thing-wont-fix-it-type-7) before completing current initiatives, exhausting your team.<br>
 **The Fix:** Enforce a "one thing complete before next thing starts" rule.
 
 ### Type 8: The Scorched Earth Policy

@@ -308,7 +308,7 @@ And if they cast him young anyway? "I'd have to get so tortured in the first few
 
 Even then, the only Bond he could picture playing was a damaged one.
 
-Fourteen years later he has the baggage. On November 16, 2026, [Amazon MGM Studios named him the seventh James Bond](https://www.007.com/robert-pattinson-is-the-new-james-bond), in a film Denis Villeneuve will direct from a Steven Knight script. His statement called the role "the honour of a lifetime" and "a dream come true." It may be the most conventional thing he has ever said in public. The gremlin stayed home.
+Fourteen years later he has the baggage. On November 16, 2026, [Amazon MGM Studios named him the seventh James Bond](https://www.007.com/robert-pattinson-is-the-new-james-bond), in a film [Denis Villeneuve](/personality-analysis/denis-villeneuve) will direct from a Steven Knight script. His statement called the role "the honour of a lifetime" and "a dream come true." It may be the most conventional thing he has ever said in public. The gremlin stayed home.
 
 The producers' announcement praised "his ability to continually reinvent himself." That June, in GQ, Pattinson had sounded finished with it:
 

@@ -62,7 +62,7 @@ These are commonly observed patterns that many therapists and clients report. Un
 
 **Heart Types (2, 3, 4):** You may perform even in therapy. Approaches that bypass image management and access authentic feeling can be particularly valuable.
 
-**Head Types (5, 6, 7):** You may intellectualize if given the opportunity. Modalities that include embodiment or experiential elements can complement cognitive approaches.
+**Head Types (5, 6, 7):** You may [intellectualize if given the opportunity](/community/fear-triad-intellectual-fortress-or-prison). Modalities that include embodiment or experiential elements can complement cognitive approaches.
 
 ## Therapy Modalities Worth Understanding
 

@@ -68,7 +68,7 @@ The Enneagram was never designed as a scientific measuring tool like a blood pre
 
 Most meaningful human experiences resist simple measurement. How do you quantify love? Measure wisdom? Calculate courage?
 
-The Big 5 personality assessment, though widely accepted in academia, emerged from statistical analysis rather than theory. It measures what's easy to observe and quantify - potentially missing deeper truths about human nature that resist neat measurement.
+The Big 5 personality assessment, though widely accepted in academia, emerged from statistical analysis rather than theory. It measures what's easy to observe and quantify - potentially missing [deeper truths about human nature](/community/consensus-on-human-nature) that resist neat measurement.
 
 The Enneagram operates at the intersection of psychology and philosophy. It integrates theoretical understanding with observational data, creating a framework that explores both measurable behavior and the less tangible dimensions of human experience.
 

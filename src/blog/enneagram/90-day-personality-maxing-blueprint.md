@@ -794,7 +794,7 @@ The protocols above work for everyone. But each Enneagram type has specific patt
 
 - Before planning fun, sit with whatever emotion is present for 5 minutes
 - Ask: "What am I avoiding feeling today?"
-- Commit to one thing fully rather than keeping options open
+- Commit to one thing fully rather than [keeping options open](/enneagram-corner/why-the-next-thing-wont-fix-it-type-7)
 
 **Stress Response Protocol (When moving to unhealthy 1):**
 

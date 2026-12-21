@@ -14,8 +14,7 @@
 		typeName,
 		wing = null,
 		tell = null,
-		peers = [],
-		mbti = null
+		peers = []
 	}: {
 		name: string;
 		typeNum: number;
@@ -23,8 +22,6 @@
 		wing?: string | null;
 		tell?: string | null;
 		peers?: string[];
-		/** MBTI-line test pages only (src/lib/data/mbtiTestReads.ts). */
-		mbti?: string | null;
 	} = $props();
 
 	const typeLabel = $derived(wing ?? `Type ${typeNum}`);
@@ -46,13 +43,6 @@
 	</h2>
 	{#if tell}
 		<p class="tell"><span class="label">The tell:</span> {tell}</p>
-	{/if}
-	{#if mbti}
-		<p class="tell">
-			<span class="label">Looking for MBTI?</span> The most common read online is {mbti}. We use the
-			Enneagram because it shows why someone acts, not just how.
-			<a href="/enneagram-corner/enneagram-vs-meyers-briggs">The difference</a>
-		</p>
 	{/if}
 	<p class="peers">
 		{#if peerLinks.length}

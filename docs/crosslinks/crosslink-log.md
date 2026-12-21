@@ -611,3 +611,26 @@ DJ approved linking people pages to each other ("link the pages that need links 
   - Seventh week: `toxic-traits-of-each-enneagram-type` L71 says "no peer-reviewed study linking any type to Dark Triad traits like narcissism"; the narcissist post cites two small studies where Types 3 and 8 stood out. "No large or replicated study" would reconcile them and unblock the queue's top link (2,675 impressions).
   - Tenth week: `enneagram-leadership` types Jobs as 4 (page: 1), Bezos as 3 (page: 8), Nadella as 9 (page: 5). The file has 54 uncommitted line changes from someone else right now, so this run did not touch it; check whether that edit fixes the types.
   - Still stale: `artificial-movie-real-people` L121 cast table says Hinton is "Not yet typed" (page: Type 1); L119 Brockman likewise if a page has since shipped.
+
+### 2026-12-17 (9 links added, gate debt 0 → 0)
+
+- Preflight: GSC data was 37 days old, refreshed (90 days to 2026-12-15). No posts in `src/blog` were open by anyone else. Gate passed before starting.
+- Added: `community/software-and-hardware-of-the-mind` → `/enneagram-corner/enneagram-vs-personality-frameworks-comparison` ("trait-based models", L122; the 2-link L114 paragraph the queue suggested was left alone)
+- Added: `enneagram/mental-health/enneagram-therapy-guide` → `/community/fear-triad-intellectual-fortress-or-prison` ("intellectualize if given the opportunity", L65 Head Types line; the queue's L32 suggestion was inside the QuickAnswer)
+- Added: `enneagram/mental-health/enneagram-parenting-mental-health` → `/enneagram-corner/enneagram-and-adhd-which-types-struggle-most` ("Signs of ADHD", L358, Type 7 child section; the target says 7 is the biggest ADHD overlap)
+- Added: `pop-culture/tech-titans-leadership-styles` → `/pop-culture/tech-titans-platform-emperors` ("human connection could be engineered as infrastructure", L197, the Zuckerberg sentence; the queue's L317 roster line was a bare name list)
+- Added: `enneagram/enneagram-criticisms` → `/community/consensus-on-human-nature` ("deeper truths about human nature", L71)
+- Added: `enneagram/enneagram-leadership` → `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` ("chase new opportunities", L336, Type 7 Pattern line)
+- Added: `enneagram/90-day-personality-maxing-blueprint` → `/enneagram-corner/why-the-next-thing-wont-fix-it-type-7` ("keeping options open", L797, Type 7 list)
+- Added: `pop-culture/hollywood-heartthrobs-enneagram-analysis` → `/personality-analysis/denis-villeneuve` ("Denis Villeneuve", L305)
+- Added (people, synced): `/personality-analysis/robert-pattinson` → `/personality-analysis/denis-villeneuve` ("Denis Villeneuve", L311, first prose mention; the earlier one is FAQ frontmatter). `Verified update: robert-pattinson; lastmod=2026-11-29`; live href confirmed.
+- Bridging sentences: none.
+- Rejected: 15 into `skipped.json`, all word matches or wrong context that previous runs had been holding: "percentage points" ×3 → how-common (corpus share, not population frequency), "artificial/cast" ×3 → _Artificial_ movie, "Holmes"/"Elizabeth" ×2 → fallen founders, "Hook" ×3 → science post, "disorder" → mental-illness, "careers" → career choices, breaking-points "type pairing" (media duo) → compatibility matrix, andrew-callaghan → Hunter Biden (Epstein claim paragraph).
+- Held, not skipped: toxic-traits → narcissist (contradiction below), `enneagram-leadership` → Jobs/Bezos/Nadella (type mismatch below), 2-link paragraphs (societal → ADHD/Greta/Parr/Puri, astrology → next-thing, olive-branch → introducing-9takes, frameworks → fear triad, podcaster L62 → Alex Cooper, Garfield callout, wings 5w6 → Bill Gates, Breaking Points → Saagar Enjeti), headings or callouts (type-2 MarqueeHorizontal prop, team-building and team-dynamics bold labels, dating-for-men apps callout, tldr list item), psychoanalyze → consensus-on-human-nature (Greek gods, weak), CEOs roster → platform-emperors.
+- People-draft drift, unchanged (skipped, not fixed): `steve-jobs` (`type`), `meghan-markle` (`lastmod`), `sombr` (`type`), `dhar-mann` (`type`). This blocks Jobs → Wozniak, Meghan → Kate Middleton, sombr → Quenlin Blackwell, Dhar Mann → Codie Sanchez.
+- Phrases: no changes (every bad match came from Search Console terms, not curated phrases; "type pairing" made only 1 bad match).
+- Gate: below-bar posts 0 → 0, grandfathered 0 → 0, broken links 0. Queue 186 → 164 opportunities; top blog 34 → 19; people → people 6 → 4.
+- Noticed:
+  - Eighth week: `toxic-traits-of-each-enneagram-type` L71 says "no peer-reviewed study linking any type to Dark Triad traits like narcissism"; the narcissist post's QuickAnswer cites two small studies where Types 3 and 8 stood out. Changing it to "no large or replicated study" would reconcile them and unblock the queue's top link (3,615 impressions, position 7.3).
+  - Eleventh week: `enneagram-leadership` still puts Jobs under Type 4 (page: 1), Bezos under Type 3 (page: 8), Nadella under Type 9 (page: 5). The file is no longer being edited by anyone else (last commit 2026-12-14), so this is now just waiting on DJ's call.
+  - The four drifted people drafts above hold 4 of the 6 people → people links. A deliberate `type`/`lastmod` reconcile on those drafts would free them up.

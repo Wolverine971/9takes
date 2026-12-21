@@ -194,7 +194,7 @@ But not all 5s lead the same way. The variation within this single type is more 
 
 When Nadella says "our industry does not respect tradition, it only respects innovation," that's a 5 cutting through emotional attachment to focus on what the system actually requires. No nostalgia. No politics. Just analysis.
 
-This is why 5s build empires. A 5's willingness to subordinate everything (relationships, comfort, public image) to understanding the system means they can see moves that emotionally attached leaders miss. Gates saw that controlling the operating system was more valuable than building the best hardware. Zuckerberg saw that human connection could be engineered as infrastructure. Musk saw that rockets didn't need to be disposable. In each case, the insight was available to everyone. But only a 5 would pursue it single-mindedly enough to build a company around it.
+This is why 5s build empires. A 5's willingness to subordinate everything (relationships, comfort, public image) to understanding the system means they can see moves that emotionally attached leaders miss. Gates saw that controlling the operating system was more valuable than building the best hardware. Zuckerberg saw that [human connection could be engineered as infrastructure](/pop-culture/tech-titans-platform-emperors). Musk saw that rockets didn't need to be disposable. In each case, the insight was available to everyone. But only a 5 would pursue it single-mindedly enough to build a company around it.
 
 ### The 5's Blind Spot: Emotional Detachment
 

@@ -38,6 +38,7 @@ const PERSONALITY_DISPLAY_NAME_OVERRIDES: Record<string, string> = {
 	'patrick-bet-david': 'Patrick Bet-David',
 	'penelope-cruz': 'Penélope Cruz',
 	'rachel-mcadams': 'Rachel McAdams',
+	rosalia: 'Rosalía',
 	'sam-bankman-fried': 'Sam Bankman-Fried',
 	'samuel-l-jackson': 'Samuel L. Jackson',
 	'stephen-a-smith': 'Stephen A. Smith',

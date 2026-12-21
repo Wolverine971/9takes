@@ -355,7 +355,7 @@ Watch for:
 
 - Complete inability to sit with difficult emotions
 - Risk-taking that escalates (physical, social, sexual)
-- Signs of ADHD that interfere with functioning
+- [Signs of ADHD](/enneagram-corner/enneagram-and-adhd-which-types-struggle-most) that interfere with functioning
 - Substance experimentation to maintain highs
 - Manic-like episodes of unsustainable energy
 

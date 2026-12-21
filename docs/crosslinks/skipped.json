@@ -1970,6 +1970,81 @@
 			"id": "/personality-analysis/robert-greene -> /personality-analysis/rick-rubin",
 			"reason": "first mention is inside a transcript link; later mention is not first",
 			"date": "2026-12-10"
+		},
+		{
+			"id": "/how-to-guides/definitive-guide-to-self-efficacy -> /enneagram-corner/how-common-is-each-enneagram-type",
+			"reason": "word match: 'percentage points' is a corpus-share stat about profiled people, not population type frequency",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/pop-culture/what-enneagram-type-are-most-musicians -> /enneagram-corner/how-common-is-each-enneagram-type",
+			"reason": "word match: 'percentage points' compares Type 4's share of profiled musicians to the corpus, not population frequency",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/how-to-guides/ultimate-guide-to-active-listening -> /enneagram-corner/how-common-is-each-enneagram-type",
+			"reason": "word match: 'percentage points' is a corpus-share stat, not population type frequency",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/enneagram-corner/mental-health/enneagram-addiction-recovery-guide -> /pop-culture/artificial-movie-real-people",
+			"reason": "word match: 'artificially' fulfilling a core desire, nothing to do with the Artificial movie",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-mental-health-flags -> /pop-culture/artificial-movie-real-people",
+			"reason": "word match: 'artificial stimulation' in a recovery checklist, not the movie",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-type-1 -> /pop-culture/artificial-movie-real-people",
+			"reason": "word match: 'casts shadows', not the movie's cast",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/enneagram-corner/toxic-traits-relationships-warning-signs -> /pop-culture/fallen-founders-enneagram-analysis",
+			"reason": "word match: psychologist John Holmes, not Elizabeth Holmes",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-books-websites-podcasts -> /pop-culture/fallen-founders-enneagram-analysis",
+			"reason": "word match: author Elizabeth Wagele, not Elizabeth Holmes",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/pop-culture/breaking-points-enneagram-analysis -> /enneagram-corner/enneagram-compatibility-matrix",
+			"reason": "'type pairing' refers to co-host media duos, not romantic compatibility",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/pop-culture/what-enneagram-type-are-most-musicians -> /enneagram-corner/enneagram-types-and-career-choices",
+			"reason": "word match: 'build careers on being welcome' is about specific musicians, not career choice by type",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/enneagram-corner/which-enneagram-type-is-most-likely-to-be-a-narcissist -> /enneagram-corner/mental-health/enneagram-science-mental-health",
+			"reason": "word match: 'Hook' is an author name in a references list",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/how-to-guides/using-the-enneagram-for-self-development -> /enneagram-corner/mental-health/enneagram-science-mental-health",
+			"reason": "word match: sentence is about Joshua Hook's growth levels, not the science-of-mental-health post",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/enneagram-corner/neurodiversity-vs-personality -> /enneagram-corner/mental-health/enneagram-science-mental-health",
+			"reason": "word match: 'Hook et al.' citation, already linked to the review itself",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/enneagram-corner/mental-health/enneagram-anxiety-complete-guide -> /enneagram-corner/enneagram-and-mental-illness",
+			"reason": "word match: 'disorder categories' in a research citation, not the mental-illness post",
+			"date": "2026-12-17"
+		},
+		{
+			"id": "/personality-analysis/andrew-callaghan -> /personality-analysis/hunter-biden",
+			"reason": "only mention is Hunter Biden repeating an Epstein claim about Melania Trump; legal-accusation context",
+			"date": "2026-12-17"
 		}
 	]
 }

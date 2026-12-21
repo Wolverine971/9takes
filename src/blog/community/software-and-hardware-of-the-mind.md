@@ -119,7 +119,7 @@ Take neuroticism. The Big Five says you score high. But _why_ matters enormously
 
 Same Big Five score. Three completely different emotional architectures. Three completely different paths forward.
 
-This is where the Enneagram comes in. And it's why it goes deeper than trait-based models.
+This is where the Enneagram comes in. And it's why it goes deeper than [trait-based models](/enneagram-corner/enneagram-vs-personality-frameworks-comparison).
 
 ### Why the Enneagram Goes Deeper: Emotions, Not Just Traits
 
