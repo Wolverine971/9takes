@@ -741,6 +741,21 @@
         "/types/4s/s-slayyyter.webp",
         "/variants/types/640/4s/slayyyter.avif"
       ]
+    },
+    {
+      "person": "austin-abrams",
+      "name": "Austin Abrams",
+      "author": "Harald Krichel",
+      "source": "https://commons.wikimedia.org/wiki/File:Austin_Abrams-60123.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "Background removal, crop, resize, grayscale and contrast correction, alpha-edge cleanup, and purple eye-mark overlay.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/9s/Austin-Abrams.webp",
+        "/types/9s/s-Austin-Abrams.webp",
+        "/variants/types/640/9s/Austin-Abrams.avif"
+      ]
     }
   ]
 }

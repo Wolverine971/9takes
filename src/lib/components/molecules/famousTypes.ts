@@ -459,6 +459,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'adam-sandler', link: true, hasImage: true, lastmod: '2026-06-23', personaTitle: 'Comedy\'s Gentle Fortress', contentGrade: 8.6, types: ['comedian', 'movieStar', 'screen-icon', 'sketch-comic'], field: 'screen' },
 		{ name: 'alexis-bledel', link: true, hasImage: true, lastmod: '2026-02-18', personaTitle: 'Television\'s Deliberate Ghost', contentGrade: 9, types: ['celebrity', 'screen-icon'], field: 'screen' },
 		{ name: 'alix-earle', link: true, hasImage: true, lastmod: '2026-05-14', personaTitle: 'The Room Became the Show', contentGrade: 8.6, types: ['influencer', 'creator', 'lifestyle-builder'], field: 'creators' },
+		{ name: 'austin-abrams', link: true, hasImage: true, lastmod: '2026-12-22', personaTitle: 'The Private Actor His Director Had to Rein In', contentGrade: 8.1, types: ['movieStar', 'celebrity', 'rising-star'], field: 'screen' },
 		{ name: 'austin-butler', link: true, hasImage: true, lastmod: '2026-05-28', personaTitle: 'Hollywood\'s Borrowed Voice', contentGrade: 8.9, types: ['movieStar', 'screen-icon'], field: 'screen' },
 		{ name: 'barack-obama', link: true, hasImage: true, lastmod: '2026-03-27', personaTitle: 'America\'s Composed Colossus', contentGrade: 8.9, types: ['politician', 'modern-leader'], field: 'politics' },
 		{ name: 'bella-poarch', link: true, hasImage: true, lastmod: '2026-01-18', personaTitle: 'TikTok\'s Silent Survivor', contentGrade: 8.9, types: ['creator', 'tiktoker', 'lifestyle-builder'], field: 'creators' },

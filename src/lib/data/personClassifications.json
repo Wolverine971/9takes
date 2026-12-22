@@ -543,6 +543,18 @@
 		"why": "Actress of Parks and Recreation, Ingrid Goes West, and The White Lotus.",
 		"source": "agent-draft"
 	},
+	"austin-abrams": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"austin-butler": {
 		"home": ["screen", "actors"],
 		"also": [],
