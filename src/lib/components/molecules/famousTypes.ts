@@ -222,6 +222,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'saoirse-ronan', link: true, hasImage: true, lastmod: '2026-03-28', personaTitle: 'Cinema\'s Tender Exile', contentGrade: 8.8, types: ['movieStar', 'screen-icon'], field: 'screen' },
 		{ name: 'sarah-j-maas', link: true, hasImage: true, lastmod: '2026-03-04', personaTitle: 'Fantasy\'s Emotional Architect', contentGrade: 9.1, types: ['author', 'novelist'], field: 'ideas' },
 		{ name: 'scott-galloway', link: true, hasImage: true, lastmod: '2026-03-24', personaTitle: 'The Professor Who Feels Everything', contentGrade: 8.9, types: ['techie', 'author', 'tech-interpreter', 'business-interpreter'], field: 'business' },
+		{ name: 'slayyyter', link: true, hasImage: true, lastmod: '2026-12-22', personaTitle: 'The Outsider Who Refused to Be Edited', contentGrade: 8.2, types: ['musician', 'pop-star', 'celebrity'], field: 'music' },
 		{ name: 'sza', link: true, hasImage: true, lastmod: '2026-07-04', personaTitle: 'R&B\'s Unfinished Wound (Enneagram Type 4)', contentGrade: 8.5, types: ['musician', 'singer-songwriter'], field: 'music' },
 		{ name: 'tim-robinson', link: true, hasImage: true, lastmod: '2026-03-14', personaTitle: 'Comedy\'s Cringe Cartographer', contentGrade: 8.8, types: ['comedian', 'sketch-comic'], field: 'comedy' },
 		{ name: 'trisha-paytas', link: true, hasImage: true, lastmod: '2026-03-28', personaTitle: 'Internet\'s Unfinished Portrait', contentGrade: 8.8, types: ['creator', 'celebrity', 'celebrity-image', 'viral-entertainer'], field: 'creators' },

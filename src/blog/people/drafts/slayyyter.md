@@ -6,12 +6,12 @@ description: >-
   Slayyyter chased pop stardom for a decade, then made the album she thought
   would be her last. Why the St. Louis singer is an Enneagram Type 4.
 author: DJ Wayne
-date: '2026-12-10'
+date: '2026-12-22'
 loc: 'https://9takes.com/personality-analysis/slayyyter'
-lastmod: '2026-12-10'
+lastmod: '2026-12-22'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '4'
 type:
   - musician
@@ -128,10 +128,10 @@ faqs:
       November 16, 2026, she received four Grammy nominations, including Best
       New Artist.
 production_pretext:
-  status: draft
-  handoff_from: blog_draft_people_v3
-  reviewed: false
-  ready_for_production: false
+  status: ready
+  handoff_from: blog_pipeline_v3
+  reviewed: true
+  ready_for_production: true
   sync_mode: full
   requires:
     - db_sync
@@ -141,7 +141,7 @@ production_pretext:
   blockers: []
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-12-10_07-00-05-199_slayyyter
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-22_21-46-49-433_slayyyter
 content_quality:
   evidence: 8.3
   enneagram: 7.9
@@ -153,9 +153,9 @@ content_quality:
   overall: 8.2
   letter: B
   rubric_version: 3
-  graded_at: '2026-12-10'
+  graded_at: '2026-12-22'
   caps_applied: []
-  needs_review: true
+  needs_review: false
   content_sha256: 11bd96c53566f98ed685f22c9367dfa28fa51bf0c3112d6998572dc5d2584d4c
 path: src/blog/people/drafts/slayyyter.md
 ---

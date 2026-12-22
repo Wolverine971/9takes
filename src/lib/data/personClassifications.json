@@ -5281,6 +5281,18 @@
 		"why": "Adult content creator and OnlyFans model.",
 		"source": "agent-draft"
 	},
+	"slayyyter": {
+		"home": ["music", "pop"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"snoop-dogg": {
 		"home": ["music", "hip-hop"],
 		"also": [
