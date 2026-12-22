@@ -19,6 +19,7 @@ import {
 	renderQuestionCategoryIntroMarkdown
 } from '$lib/server/questionCategoryIntro';
 import legacyCategoryRedirects from '$lib/data/questionCategoryRedirects.json';
+import { readAllQuestionCategoryTags } from '$lib/utils/questionCategoryTags.js';
 
 type ActiveQuestionRow = { id: number };
 
@@ -71,7 +72,7 @@ export const load: PageServerLoad = async (event) => {
 		{ data: activeQuestions, error: activeQuestionsError },
 		{ data: recentQuestions, error: recentQuestionsError }
 	] = await Promise.all([
-		supabase.from('question_category_tags').select('question_id, tag_id'),
+		readAllQuestionCategoryTags(supabase),
 		supabase.from(questionTable).select('id').eq('removed', false).not('flagged', 'is', true),
 		recentQuestionsPromise
 	]);

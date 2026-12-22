@@ -18,6 +18,7 @@ import { BETA_CARD_EXPERIMENT, BETA_CARD_VARIANTS } from '$lib/utils/betaCardCop
 import { NAV_OFFER, NAV_OFFER_EXPERIMENT } from '$lib/utils/navOffer';
 import { TALK_SITUATIONS_EXPERIMENT } from '$lib/utils/talkSituations';
 import { HOME_EXPERIMENT } from '$lib/data/homeExperiment';
+import { TEST_START_CARD } from '$lib/data/testStartCard';
 
 const BROWSER_UA =
 	'Mozilla/5.0 (iPhone; CPU iPhone OS 18_0 like Mac OS X) AppleWebKit/605.1.15 (KHTML, like Gecko) Mobile/15E148';
@@ -53,6 +54,22 @@ describe('POST /api/cta-event', () => {
 		expect(recordCtaExperimentEventMock).toHaveBeenCalledWith(
 			expect.objectContaining({ event: 'viewed', fingerprint: 'fp-9', surface: 'celebrity' })
 		);
+	});
+
+	it('records the celebrity test card, and refuses to store which answer was tapped', async () => {
+		const card = {
+			...TEST_START_CARD,
+			event: 'opened',
+			surface: 'celebrity',
+			placement: 'inline',
+			sourcePath: '/personality-analysis/druski'
+		};
+
+		expect((await call(card)).status).toBe(204);
+		expect(recordCtaExperimentEventMock).toHaveBeenCalledWith(
+			expect.objectContaining({ ...TEST_START_CARD, event: 'opened', surface: 'celebrity' })
+		);
+		expect((await call({ ...card, variant: 'fear' })).status).toBe(400);
 	});
 
 	it('records a tap on a /book-session situation door', async () => {

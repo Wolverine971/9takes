@@ -26,6 +26,7 @@ import type { PageServerLoad } from './$types';
 import { checkDemoTime } from '../../utils/api';
 import { mapDemoValues } from '../../utils/demo';
 import { replaceQuestionTags } from '../../utils/server/openai';
+import { readAllQuestionCategoryTags } from '$lib/utils/questionCategoryTags.js';
 
 type ActiveQuestionRow = { id: number };
 type QuestionCategoryPathCrumb = {
@@ -448,7 +449,7 @@ async function loadQuestionCategoryContext(
 						.from('question_category_tags')
 						.select('question_id, tag_id')
 						.in('question_id', questionIds)
-				: supabase.from('question_category_tags').select('question_id, tag_id');
+				: readAllQuestionCategoryTags(supabase);
 
 	const activeQuestionsPromise = options.includeTree
 		? supabase.from(questionTable).select('id').eq('removed', false)

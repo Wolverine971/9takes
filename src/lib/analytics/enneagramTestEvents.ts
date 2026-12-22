@@ -15,7 +15,10 @@ export type TestStep = 'groundwork' | 'emotion' | 'strength' | 'ways' | 'types' 
 export type TestExit = 'question' | 'type_page' | 'famous_people' | 'friend';
 export type FriendShareMethod = 'share' | 'copy' | 'text' | 'email';
 
-export function captureTestStarted(source: 'direct' | 'friend_link' = 'direct'): Promise<void> {
+/** `article_card`: the first question was answered inside an article (TestStartCard). */
+export type TestSource = 'direct' | 'friend_link' | 'article_card';
+
+export function captureTestStarted(source: TestSource = 'direct'): Promise<void> {
 	return capture('test_started', { surface: 'enneagram_test', source });
 }
 

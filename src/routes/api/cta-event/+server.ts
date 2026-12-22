@@ -13,6 +13,8 @@
 // first screen was seen and that typing started; the version comes from the
 // visitor's own 9t_home cookie, never from the request body. Takes, signups and
 // clicks are read from their own tables by fingerprint in the readout.
+// Fifth: the test card inside celebrity articles (testStartCard.ts), views and
+// taps. Which emotion someone tapped is never sent.
 import { z } from 'zod';
 import type { RequestHandler } from './$types';
 import { recordCtaExperimentEvent } from '$lib/server/ctaExperiments';
@@ -24,6 +26,7 @@ import { isNavOfferVariantId, NAV_OFFER_EXPERIMENT } from '$lib/utils/navOffer';
 import { isTalkSituationId, TALK_SITUATIONS_EXPERIMENT } from '$lib/utils/talkSituations';
 import { readVisitorFingerprint } from '$lib/server/visitorFingerprint';
 import { HOME_EXPERIMENT, HOME_VARIANT_COOKIE } from '$lib/data/homeExperiment';
+import { TEST_START_CARD, TEST_START_CARD_SURFACES } from '$lib/data/testStartCard';
 import { readHomeVariantCookie } from '$lib/server/homeExperiment';
 
 const sourcePath = z
@@ -65,10 +68,18 @@ const requestSchema = z.discriminatedUnion('experiment', [
 		surface: z.literal('homepage'),
 		placement: z.enum(['first_screen', 'typing']),
 		sourcePath
+	}),
+	z.object({
+		experiment: z.literal(TEST_START_CARD.experiment),
+		variant: z.literal(TEST_START_CARD.variant),
+		event: z.enum(['viewed', 'opened']),
+		surface: z.enum(TEST_START_CARD_SURFACES),
+		placement: z.literal('inline'),
+		sourcePath
 	})
 ]);
 
-/** DJ and other admins browse the homepage too; their visits are not test data. */
+/** DJ and other admins browse the site too; their visits are not test data. */
 async function isAdminVisitor(locals: App.Locals): Promise<boolean> {
 	const userId = locals?.session?.user?.id;
 	if (!userId) return false;
@@ -102,6 +113,9 @@ export const POST: RequestHandler = async ({ request, cookies, locals }) => {
 		if (!dealt || (await isAdminVisitor(locals))) return noContent();
 		variant = dealt;
 	} else {
+		if (parsed.data.experiment === TEST_START_CARD.experiment && (await isAdminVisitor(locals))) {
+			return noContent();
+		}
 		variant = parsed.data.variant;
 	}
 

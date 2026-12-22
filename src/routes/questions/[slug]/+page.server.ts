@@ -15,6 +15,7 @@ import { getQuestionInviteContext, inviteViewerFromEvent } from '$lib/server/que
 import { getNextScenario, isScenarioQuestion } from '$lib/server/scenarioQuestions';
 import type { QuestionInviteContext } from '$lib/types/questionInvites';
 import type { SealedTakes } from '$lib/components/questions/sealedTakes';
+import { isQuestionSearchable } from '$lib/utils/questionSearchVisibility.js';
 
 import type { Actions, PageServerLoad, RequestEvent } from './$types';
 import { error, fail } from '@sveltejs/kit';
@@ -215,6 +216,8 @@ export const load: PageServerLoad = async (event) => {
 			replyFocus: null as ReplyFocusThread | null,
 			invite,
 			sealedTakes,
+			// The raw count: null means the read failed, which must not hide the page.
+			searchable: isQuestionSearchable(commentCount),
 			answeredTypes: null as number[] | null,
 			answerSummary: lockedGist.answerSummary,
 			answerSummaryAvailable: lockedGist.answerSummaryAvailable
@@ -286,6 +289,7 @@ export const load: PageServerLoad = async (event) => {
 		replyFocus,
 		invite,
 		sealedTakes: null as SealedTakes | null,
+		searchable: isQuestionSearchable(comments.count),
 		answeredTypes,
 		pinnedCommentIds: curation.pinnedCommentIds,
 		ownComments: 'ownComments' in comments ? comments.ownComments : [],

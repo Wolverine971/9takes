@@ -19,7 +19,11 @@
 // Every question is checked against every question already on the site, and a near repeat is
 // rejected (scripts/lib/questionRepeats.mjs). --allow-repeat skips that check for exact
 // human-reviewed copy only.
-//   CHORUS_QUESTION_MODEL=anthropic/claude-sonnet-5.5 node scripts/generate-chorus.mjs
+//
+// Every AI call runs on DJ's Claude plan through the Claude CLI (scripts/lib/claudePlan.mjs), not
+// OpenRouter, so a run costs nothing extra. If the plan is signed out or at its limit, the run
+// stops; it never falls back to a paid route.
+//   CHORUS_QUESTION_MODEL=claude-sonnet-5-5 node scripts/generate-chorus.mjs
 
 import { readFileSync } from 'fs';
 import dotenv from 'dotenv';
@@ -37,6 +41,7 @@ import {
 	findWordingRepeat,
 	readRepeatVerdicts
 } from './lib/questionRepeats.mjs';
+import { ClaudePlanUnavailable, askClaudePlan, assertPlanModel } from './lib/claudePlan.mjs';
 import { DEFAULT_HOST_USER_ID } from '../src/lib/hostUserId.js';
 
 dotenv.config({ path: '.env.local' });
@@ -44,13 +49,12 @@ dotenv.config();
 
 const SUPABASE_URL = process.env.SUPABASE_URL || process.env.PUBLIC_SUPABASE_URL;
 const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_KEY;
-const OPENROUTER_KEY = process.env.PRIVATE_OPENROUTER_API_KEY;
-const QUESTION_MODEL = process.env.CHORUS_QUESTION_MODEL || 'anthropic/claude-sonnet-5.5';
+const QUESTION_MODEL = process.env.CHORUS_QUESTION_MODEL || 'claude-sonnet-5-5';
 const REVIEW_MODEL = process.env.CHORUS_REVIEW_MODEL || QUESTION_MODEL;
-const TAKES_MODEL = process.env.CHORUS_MODEL || 'google/gemini-3.5-flash-lite';
+const TAKES_MODEL = process.env.CHORUS_MODEL || QUESTION_MODEL;
+for (const model of [QUESTION_MODEL, REVIEW_MODEL, TAKES_MODEL]) assertPlanModel(model);
 
 if (!SUPABASE_URL || !SUPABASE_SERVICE_KEY) throw new Error('Supabase env not set');
-if (!OPENROUTER_KEY) throw new Error('PRIVATE_OPENROUTER_API_KEY not set');
 
 const supabase = createClient(SUPABASE_URL, SUPABASE_SERVICE_KEY, {
 	auth: { autoRefreshToken: false, persistSession: false }
@@ -245,36 +249,8 @@ function parseJson(content) {
 	return JSON.parse(text);
 }
 
-async function callOpenRouter(
-	systemPrompt,
-	userPrompt,
-	{ temperature, maxTokens, model = QUESTION_MODEL }
-) {
-	const res = await fetch('https://openrouter.ai/api/v1/chat/completions', {
-		method: 'POST',
-		headers: {
-			Authorization: `Bearer ${OPENROUTER_KEY}`,
-			'Content-Type': 'application/json',
-			'HTTP-Referer': 'https://9takes.com',
-			'X-Title': '9takes Chorus Pregen'
-		},
-		body: JSON.stringify({
-			model,
-			temperature,
-			max_tokens: maxTokens,
-			response_format: { type: 'json_object' },
-			messages: [
-				{ role: 'system', content: systemPrompt },
-				{ role: 'user', content: userPrompt }
-			]
-		}),
-		signal: AbortSignal.timeout(120000)
-	});
-
-	if (!res.ok) throw new Error(`OpenRouter ${res.status}: ${(await res.text()).slice(0, 200)}`);
-	const data = await res.json();
-	const content = data?.choices?.[0]?.message?.content;
-	return parseJson(content);
+async function askForJson(systemPrompt, userPrompt, model) {
+	return parseJson(await askClaudePlan(systemPrompt, userPrompt, { model }));
 }
 
 // Retry transient failures (rate limits, network) with exponential backoff.
@@ -286,6 +262,7 @@ async function withRetries(operation) {
 		try {
 			return await operation();
 		} catch (e) {
+			if (e instanceof ClaudePlanUnavailable) throw e;
 			lastErr = e;
 		}
 	}
@@ -294,11 +271,11 @@ async function withRetries(operation) {
 
 async function reviewQuestionCandidates(candidates) {
 	const parsed = await withRetries(() =>
-		callOpenRouter(buildQuestionReviewSystemPrompt(), buildQuestionReviewUserPrompt(candidates), {
-			temperature: 0.15,
-			maxTokens: 2600,
-			model: REVIEW_MODEL
-		})
+		askForJson(
+			buildQuestionReviewSystemPrompt(),
+			buildQuestionReviewUserPrompt(candidates),
+			REVIEW_MODEL
+		)
 	);
 	const reviews = (parsed.reviews || []).map((review) => ({
 		sceneNumber: Number(review.scene_number) || 0,
@@ -330,10 +307,10 @@ async function checkForRepeats(candidates, usedQuestions) {
 	}));
 	return withRetries(async () =>
 		readRepeatVerdicts(
-			await callOpenRouter(
+			await askForJson(
 				buildRepeatSystemPrompt(),
 				buildRepeatUserPrompt(numbered, usedQuestions),
-				{ temperature: 0, maxTokens: 1600, model: REVIEW_MODEL }
+				REVIEW_MODEL
 			),
 			numbered,
 			usedQuestions
@@ -343,10 +320,10 @@ async function checkForRepeats(candidates, usedQuestions) {
 
 async function draftCandidates(areas, usedQuestions, rejected) {
 	const parsed = await withRetries(() =>
-		callOpenRouter(
+		askForJson(
 			buildQuestionSystemPrompt(),
 			buildQuestionUserPrompt(areas, usedQuestions, rejected),
-			{ temperature: 0.7, maxTokens: 4200, model: QUESTION_MODEL }
+			QUESTION_MODEL
 		)
 	);
 	const clean = (value) =>
@@ -435,6 +412,7 @@ async function generateQuestion(person, usedQuestions) {
 					.map((candidate) => candidate.question)
 			);
 		} catch (error) {
+			if (error instanceof ClaudePlanUnavailable) throw error;
 			lastError = error;
 			console.warn(`  ${person.person}: slate ${slate} failed: ${error.message}`);
 		}
@@ -462,11 +440,7 @@ async function assertNotRepeat(question, person, usedQuestions) {
 
 async function generateTakes(question) {
 	const parsed = await withRetries(() =>
-		callOpenRouter(buildTakesSystemPrompt(), buildTakesUserPrompt(question), {
-			temperature: 0.75,
-			maxTokens: 1800,
-			model: TAKES_MODEL
-		})
+		askForJson(buildTakesSystemPrompt(), buildTakesUserPrompt(question), TAKES_MODEL)
 	);
 
 	const byType = new Map();
@@ -775,6 +749,8 @@ async function main() {
 		} catch (e) {
 			failed++;
 			console.error(`  ✗ ${person.person}: ${e.message}`);
+			// The next person would hit the same wall.
+			if (e instanceof ClaudePlanUnavailable) break;
 		}
 	}
 

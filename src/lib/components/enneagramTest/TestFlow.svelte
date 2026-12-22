@@ -8,7 +8,7 @@
 -->
 <script lang="ts">
 	import { onMount, tick } from 'svelte';
-	import { goto } from '$app/navigation';
+	import { goto, replaceState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { Button } from '$lib/components/atoms';
 	import ChoiceCard from './ChoiceCard.svelte';
@@ -26,6 +26,7 @@
 		type Emotion
 	} from '$lib/enneagramTest/content';
 	import {
+		emotionFromStartHash,
 		groupsInPlay,
 		initialTestState,
 		reduce,
@@ -41,6 +42,7 @@
 		captureTestResultShown,
 		captureTestStarted,
 		captureTestStepCompleted,
+		type TestSource,
 		type TestStep
 	} from '$lib/analytics/enneagramTestEvents';
 
@@ -67,7 +69,7 @@
 	let resumed = $state(false);
 	let saving = $state(false);
 	let saveError = $state<string | null>(null);
-	let source: 'direct' | 'friend_link' = 'direct';
+	let source: TestSource = 'direct';
 	let root: HTMLElement | undefined = $state();
 
 	const step = $derived(stepIndex(test.screen));
@@ -81,6 +83,15 @@
 		if (page.url.searchParams.get('from') === 'read') {
 			source = 'friend_link';
 			void captureFriendStartedOwnTest();
+		}
+		const firstAnswer = emotionFromStartHash(page.url.hash);
+		if (firstAnswer) {
+			// They just answered the first question on another page: that beats any
+			// older progress. Dropping the hash keeps a refresh from starting over.
+			source = 'article_card';
+			dispatch({ type: 'startWith', emotion: firstAnswer });
+			setTimeout(() => replaceState(page.url.pathname + page.url.search, page.state));
+			return;
 		}
 		try {
 			const raw = localStorage.getItem(STORAGE_KEY);
@@ -105,6 +116,10 @@
 
 	function track(prev: TestState, next: TestState, action: TestAction) {
 		if (action.type === 'start') void captureTestStarted(source);
+		if (action.type === 'startWith') {
+			void captureTestStarted(source);
+			void captureTestStepCompleted('emotion');
+		}
 		if (action.type === 'toggleAlt' && !prev.path.altPrompt)
 			void captureTestBranch('emotion_alt_used');
 		if (action.type === 'showBoth') void captureTestBranch('strength_mismatch_both');

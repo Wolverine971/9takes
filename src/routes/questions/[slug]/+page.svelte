@@ -854,6 +854,8 @@
 	twitterImage={imgUrl}
 	{twitterImageAlt}
 	jsonLd={questionStructuredData}
+	noindex={!data.searchable}
+	nofollow={false}
 />
 
 <article class="question-page">

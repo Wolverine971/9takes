@@ -12,10 +12,15 @@
 //
 // Pure and DOM-free: the page runs it during SSR and again on hydration, and
 // both runs must cut at the same byte.
+//
+// The same rules place the test card (TestStartCard) at the break nearest 15%:
+// past the opening, about 600 words in and 1,000 words before the Chorus on a
+// typical page (measured on all 489 live pages, 2026-12-22), so more readers
+// reach it and the two never share a screen.
 import { ENNEAGRAM_TYPE_DOSSIER_SLOT_MARKER } from './articleSlots';
 
 export type ArticleFlowSegment =
-	{ kind: 'prose'; html: string } | { kind: 'dossier' } | { kind: 'chorus' };
+	{ kind: 'prose'; html: string } | { kind: 'dossier' } | { kind: 'chorus' } | { kind: 'test' };
 
 export type ArticleFlow = {
 	segments: ArticleFlowSegment[];
@@ -41,6 +46,14 @@ export const CHORUS_SLOT_DEFAULTS: Required<ChorusSlotOptions> = {
 	maxRatio: 0.6,
 	minWords: 700,
 	minCharsFromDossier: 400
+};
+
+/** Where the test card goes. Same boundary rules as the Chorus, earlier target. */
+export const TEST_CARD_SLOT_DEFAULTS: Required<ChorusSlotOptions> = {
+	...CHORUS_SLOT_DEFAULTS,
+	targetRatio: 0.15,
+	minRatio: 0.05,
+	maxRatio: 0.3
 };
 
 const VOID_ELEMENTS = new Set([
@@ -205,22 +218,25 @@ export function findChorusSlotIndex(html: string, options: ChorusSlotOptions = {
 
 /**
  * The article as an ordered list of prose runs and the blocks that interrupt
- * them: the author-placed dossier slot and the mid-article Chorus, in whichever
- * order they fall. The first segment is always prose (possibly empty); later
+ * them: the author-placed dossier slot, the test card and the mid-article
+ * Chorus, in whichever order they fall. The test card always comes before the
+ * Chorus; if that leaves it no break of its own, it is dropped. The first segment is always prose (possibly empty); later
  * empty prose runs are dropped. Concatenating the prose runs gives back the
  * original HTML minus the dossier marker.
  */
 export function buildArticleFlow(
 	html: string,
-	options: ChorusSlotOptions & { withChorus?: boolean } = {}
+	options: ChorusSlotOptions & { withChorus?: boolean; withTestCard?: boolean } = {}
 ): ArticleFlow {
-	const { withChorus = false, ...slotOptions } = options;
+	const { withChorus = false, withTestCard = false, ...slotOptions } = options;
 	const content = html ?? '';
 
 	const dossierIndex = content.indexOf(ENNEAGRAM_TYPE_DOSSIER_SLOT_MARKER);
 	const chorusIndex = withChorus ? findChorusSlotIndex(content, slotOptions) : null;
 
-	const cuts: Array<{ index: number; length: number; block: 'dossier' | 'chorus' }> = [];
+	const testIndex = withTestCard ? findChorusSlotIndex(content, TEST_CARD_SLOT_DEFAULTS) : null;
+
+	const cuts: Array<{ index: number; length: number; block: 'dossier' | 'chorus' | 'test' }> = [];
 	if (dossierIndex !== -1) {
 		cuts.push({
 			index: dossierIndex,
@@ -229,6 +245,9 @@ export function buildArticleFlow(
 		});
 	}
 	if (chorusIndex !== null) cuts.push({ index: chorusIndex, length: 0, block: 'chorus' });
+	if (testIndex !== null && (chorusIndex === null || testIndex < chorusIndex)) {
+		cuts.push({ index: testIndex, length: 0, block: 'test' });
+	}
 	cuts.sort((a, b) => a.index - b.index);
 
 	const segments: ArticleFlowSegment[] = [];

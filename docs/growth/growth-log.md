@@ -10,6 +10,13 @@ Use this file as the persistent memory for growth work across audits, research p
 
 ## Experiment Log
 
+### 2026-12-22 - Test card on celebrity pages built (12-21 bet 2, celebrity pages only); waits for DJ's push
+
+- **What:** the test's own first question (anger, shame or fear) sits inside every celebrity article, about 15% in, roughly 1,000 words before the q573 card. A tap opens `/enneagram-test` with that answer already in. The one-line link at the top and q573 are unchanged.
+- **Measure:** `cta_experiment_events`, experiment `test_start_card_2026_12`, `viewed` and `opened` by `fingerprint` (bots and admins skipped; the tapped emotion is never stored). PostHog `test_started` has `source: article_card`.
+- **Success (from the bet):** 40 or more engaged test-page visitors a week over 2 weeks (17 in the week of 12-14). **Guardrail:** test-result answer card to take stays at 15% or more. These people skip the test's intro and groundwork screens, so also watch their finish rate.
+- **Same push:** questions with fewer than 3 takes (51 of 78) get noindex and leave the sitemap. About 4 people came from search to those 51 in the last 90 days.
+
 ### 2026-12-21 - Weekly growth audit: the homepage test and the blog answer card went live; human visitors rose 389 -> 535 and takes 8 -> 11 (8 people, #3 of 25 weeks); one test-taker left an email for the first time since October, but the reply that would bring them back is a pending draft; returning contributors 0 for a thirteenth week
 
 Headline source **`admin_engagement_trends_weekly_v2(26)`** via `scripts/db-query.sh`, run 12-21 ([snapshot](audits/2026-12-21-v2-snapshot.csv)). "This week" = **12-14..12-20** (complete; visitor data runs through 12-20). The 12-21 row is partial and ignored. One restatement: 12-07 human visitors 387 -> 389 (the 12-hour visitor lag).

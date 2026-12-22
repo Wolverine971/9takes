@@ -12,6 +12,7 @@ import {
 	type QuestionCategoryTagRow
 } from '$lib/server/questionCategoryTree';
 import { generateQuestionCategoryIntro } from '$lib/server/questionCategoryIntro';
+import { readAllQuestionCategoryTags } from '$lib/utils/questionCategoryTags.js';
 
 type ActiveQuestionRow = { id: number };
 const MAX_BATCH_SIZE = 4;
@@ -49,7 +50,7 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 					'id, category_name, parent_id, level, intro_status, intro_source, intro_generated_at, intro_reviewed_at, intro_updated_at'
 				)
 				.order('id', { ascending: true }),
-			supabase.from('question_category_tags').select('question_id, tag_id'),
+			readAllQuestionCategoryTags(supabase),
 			supabase.from('questions').select('id').eq('removed', false)
 		]);
 

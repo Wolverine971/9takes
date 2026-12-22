@@ -23,6 +23,9 @@ import {
 	SUPERLATIVE_TRAITS
 } from '../src/lib/data/superlativeRankings.js';
 import { hasSubstantiveQuestionCategoryIntro } from '../src/lib/utils/questionCategorySeo.js';
+import { readAllQuestionCategoryTags } from '../src/lib/utils/questionCategoryTags.js';
+import { isQuestionSearchable } from '../src/lib/utils/questionSearchVisibility.js';
+import { readAllRows } from '../src/lib/utils/readAllRows.js';
 
 const { glob } = pkg;
 
@@ -656,7 +659,7 @@ async function getQuestionCategoryPages(questions) {
 			.from('question_categories')
 			.select('id, category_name, slug, parent_id, intro_markdown, intro_updated_at')
 			.order('id', { ascending: true }),
-		supabase.from('question_category_tags').select('question_id, tag_id')
+		readAllQuestionCategoryTags(supabase)
 	]);
 
 	if (categoriesError || categoryTagsError) {
@@ -750,6 +753,43 @@ export async function getQuestions(supabase = getSupabase()) {
 }
 
 /**
+ * Public takes per question, or null when they can't be read (then every question
+ * stays in the sitemap, and the page's own robots tag decides).
+ * @returns {Promise<Map<string | number, number> | null>}
+ */
+export async function getTakeCounts(supabase = getSupabase()) {
+	const { data, error } = await readAllRows(() =>
+		supabase
+			.from('comments')
+			.select('id, parent_id')
+			.eq('parent_type', 'question')
+			.eq('removed', false)
+			.order('id')
+	);
+	if (error || !data) {
+		console.warn('Error counting takes:', error?.message);
+		return null;
+	}
+
+	/** @type {Map<string | number, number>} */
+	const counts = new Map();
+	for (const { parent_id: questionId } of data) {
+		counts.set(questionId, (counts.get(questionId) ?? 0) + 1);
+	}
+	return counts;
+}
+
+/**
+ * Questions with enough takes to belong in Google.
+ * @param {QuestionRow[]} questions
+ * @param {Map<string | number, number> | null} takeCounts
+ */
+export function getSearchableQuestions(questions, takeCounts) {
+	if (!takeCounts) return questions;
+	return questions.filter(({ id }) => isQuestionSearchable(takeCounts.get(id ?? '') ?? 0));
+}
+
+/**
  * @returns {Promise<ContentPost[]>}
  */
 async function getFamousPeople() {
@@ -825,10 +865,11 @@ function buildPostEntry(post) {
 async function generateSitemap() {
 	console.log('Generating sitemap...');
 
-	const [posts, peoplePosts, questions] = await Promise.all([
+	const [posts, peoplePosts, questions, takeCounts] = await Promise.all([
 		getAllPosts(),
 		getFamousPeople(),
-		getQuestions()
+		getQuestions(),
+		getTakeCounts()
 	]);
 	const questionCategoryPages = await getQuestionCategoryPages(questions);
 	const staticPages = buildStaticPages({
@@ -841,7 +882,7 @@ async function generateSitemap() {
 	const dynamicEntries = [
 		...posts.map(buildPostEntry),
 		...peoplePosts.map(buildPostEntry),
-		...questions.map(buildQuestionEntry),
+		...getSearchableQuestions(questions, takeCounts).map(buildQuestionEntry),
 		...questionCategoryPages.entries,
 		// The categories hub is indexable and self-canonical; list it alongside its children.
 		questionCategoryPages.latestLastmod

@@ -16,6 +16,7 @@ import {
 	type QuestionCategoryTreeNode
 } from '$lib/server/questionCategoryTree';
 import { SmartLLMService } from '../../utils/server/smart-llm-service';
+import { readAllQuestionCategoryTags } from '$lib/utils/questionCategoryTags.js';
 
 type QuestionTable = 'questions' | 'questions_demo';
 type CategoryRow = Database['public']['Tables']['question_categories']['Row'];
@@ -131,7 +132,7 @@ export async function buildQuestionCategoryIntroContext(
 				'id, category_name, slug, parent_id, level, intro_markdown, intro_description, intro_status, intro_source, intro_prompt_version, intro_generated_at, intro_updated_at, intro_updated_by, intro_reviewed_at, intro_context'
 			)
 			.order('id', { ascending: true }),
-		supabase.from('question_category_tags').select('question_id, tag_id'),
+		readAllQuestionCategoryTags(supabase),
 		supabase
 			.from(questionTable)
 			.select('id, question, question_formatted, created_at')

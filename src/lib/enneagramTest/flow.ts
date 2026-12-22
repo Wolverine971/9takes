@@ -50,6 +50,8 @@ export type TestState = {
 
 export type TestAction =
 	| { type: 'start' }
+	/** The first question was answered on another page (TestStartCard). */
+	| { type: 'startWith'; emotion: Emotion }
 	| { type: 'groundworkDone' }
 	| { type: 'toggleAlt' }
 	| { type: 'pickEmotion'; emotion: Emotion }
@@ -109,6 +111,23 @@ export function initialTestState(): TestState {
 	};
 }
 
+const START_HASH_PREFIX = '#start-';
+
+/**
+ * The part of a test link that carries a first answer. It lives after the `#`
+ * so search engines see one test page, not three copies of it.
+ */
+export function startHash(emotion: Emotion): string {
+	return `${START_HASH_PREFIX}${emotion}`;
+}
+
+/** The answer a link carried in, or null for an ordinary visit. */
+export function emotionFromStartHash(hash: string): Emotion | null {
+	if (!hash.startsWith(START_HASH_PREFIX)) return null;
+	const value = hash.slice(START_HASH_PREFIX.length);
+	return isEmotion(value) ? value : null;
+}
+
 /** Emotion groups whose type cards are on screen. */
 export function groupsInPlay(state: TestState): Emotion[] {
 	if (state.allNine) return [...EMOTION_ORDER];
@@ -155,6 +174,8 @@ export function reduce(state: TestState, action: TestAction): TestState {
 	switch (action.type) {
 		case 'start':
 			return go(state, 'groundwork');
+		case 'startWith':
+			return reduce(initialTestState(), { type: 'pickEmotion', emotion: action.emotion });
 		case 'groundworkDone':
 			return go(state, 'emotion');
 		case 'toggleAlt':

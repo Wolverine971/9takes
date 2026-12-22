@@ -8,6 +8,7 @@ import {
 	type QuestionCategoryRow,
 	type QuestionCategoryTagRow
 } from '$lib/server/questionCategoryTree';
+import { readAllQuestionCategoryTags } from '$lib/utils/questionCategoryTags.js';
 
 type ActiveQuestionRow = { id: number };
 
@@ -26,7 +27,7 @@ export const load: PageServerLoad = async (event) => {
 				.from('question_categories')
 				.select('id, category_name, slug, parent_id, level')
 				.order('id', { ascending: true }),
-			supabase.from('question_category_tags').select('question_id, tag_id'),
+			readAllQuestionCategoryTags(supabase),
 			supabase.from(questionTable).select('id').eq('removed', false)
 		]);
 

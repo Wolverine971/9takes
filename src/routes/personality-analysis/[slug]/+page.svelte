@@ -35,6 +35,7 @@
 	import EnneagramTypeDossier from '$lib/components/blog/EnneagramTypeDossier.svelte';
 	import NineChorus from '$lib/components/blog/NineChorus.svelte';
 	import TestNudge from '$lib/components/blog/TestNudge.svelte';
+	import TestStartCard from '$lib/components/blog/TestStartCard.svelte';
 	import PersonTypeAnswer from './PersonTypeAnswer.svelte';
 	import { enneagramTypeProfiles } from '$lib/data/enneagramTypeProfiles';
 
@@ -216,8 +217,11 @@
 	// The Chorus goes at the section break nearest 40% of the article (about 42%
 	// of engaged readers reach the middle, 19% the bottom); articles too short
 	// for a clean break keep it at the bottom. Either block may come first.
-	const articleFlow = $derived(buildArticleFlow(post.content, { withChorus: Boolean(chorus) }));
-	// Each segment keyed by its role in the flow: the dossier and the Chorus
+	// The test card takes an earlier break, about 15% in.
+	const articleFlow = $derived(
+		buildArticleFlow(post.content, { withChorus: Boolean(chorus), withTestCard: true })
+	);
+	// Each segment keyed by its role in the flow: the dossier, test card and Chorus
 	// appear at most once, prose runs by their order (prose-1 is the run the TOC reads).
 	const flowSegments = $derived.by(() => {
 		let proseRun = 0;
@@ -619,6 +623,10 @@
 							ctaLabel={`Read the full Type ${typeNum} breakdown`}
 						/>
 					{/if}
+				{:else if segment.kind === 'test'}
+					{#key post.slug}
+						<TestStartCard surface="celebrity" personName={postDisplayName} />
+					{/key}
 				{:else}
 					{@render chorusBlock()}
 				{/if}

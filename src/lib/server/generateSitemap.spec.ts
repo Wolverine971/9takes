@@ -4,6 +4,8 @@ import {
 	buildQuestionCategoryEntries,
 	buildStaticPages,
 	getQuestions,
+	getSearchableQuestions,
+	getTakeCounts,
 	renderUrlEntry
 } from '../../../scripts/generate-sitemap.js';
 
@@ -87,6 +89,39 @@ describe('getQuestions', () => {
 		};
 		const db = { from: () => query } as unknown as Parameters<typeof getQuestions>[0];
 		expect((await getQuestions(db)).map((question) => question.id)).toEqual([1, 572]);
+	});
+});
+
+describe('questions in the sitemap', () => {
+	function commentsDb(rows: Array<{ id: number; parent_id: number }>, error: unknown = null) {
+		const query = {
+			select: () => query,
+			eq: () => query,
+			order: () => query,
+			range: async (from: number, to: number) => ({
+				data: error ? null : rows.slice(from, to + 1),
+				error
+			})
+		};
+		return { from: () => query } as unknown as Parameters<typeof getTakeCounts>[0];
+	}
+
+	it('lists a question only once it has three takes', async () => {
+		const takes = [7, 7, 7, 8, 8].map((parent_id, id) => ({ id, parent_id }));
+		const counts = await getTakeCounts(commentsDb(takes));
+		const questions = [{ id: 7 }, { id: 8 }, { id: 9 }];
+		expect(getSearchableQuestions(questions, counts).map(({ id }) => id)).toEqual([7]);
+	});
+
+	it('counts takes past the 1,000-row limit', async () => {
+		const takes = Array.from({ length: 1002 }, (_, id) => ({ id, parent_id: id < 999 ? 1 : 2 }));
+		expect((await getTakeCounts(commentsDb(takes)))?.get(2)).toBe(3);
+	});
+
+	it('keeps every question when the takes cannot be counted', async () => {
+		const counts = await getTakeCounts(commentsDb([], { message: 'down' }));
+		expect(counts).toBeNull();
+		expect(getSearchableQuestions([{ id: 8 }], counts)).toHaveLength(1);
 	});
 });
 

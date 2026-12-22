@@ -9,7 +9,7 @@ persona_title: The Kid Keeping Score
 author: DJ Wayne
 date: '2025-03-26'
 loc: 'https://9takes.com/personality-analysis/druski'
-lastmod: '2026-04-29'
+lastmod: '2026-12-21'
 changefreq: monthly
 priority: '0.6'
 published: true

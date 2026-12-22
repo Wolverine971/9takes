@@ -224,3 +224,28 @@ describe('buildArticleFlow', () => {
 		).toEqual(['prose', 'dossier', 'prose']);
 	});
 });
+
+describe('the test card slot', () => {
+	it('takes the break nearest 15%, before the Chorus', () => {
+		const flow = buildArticleFlow(tenSections(), { withChorus: true, withTestCard: true });
+
+		expect(kinds(flow.segments)).toEqual(['prose', 'test', 'prose', 'chorus', 'prose']);
+		// Breaks sit at 10% and 20%; the earlier one wins the tie.
+		expect(flow.segments[0]).toMatchObject({ html: section('s0', 100) });
+		expect(proseOf(flow.segments)).toBe(tenSections());
+	});
+
+	it('is dropped when the Chorus needs the only early break', () => {
+		// One break inside both windows (28%): the Chorus keeps it.
+		const html = section('a', 280) + section('b', 720);
+		const flow = buildArticleFlow(html, { withChorus: true, withTestCard: true });
+
+		expect(kinds(flow.segments)).toEqual(['prose', 'chorus', 'prose']);
+	});
+
+	it('stays out of short articles and off by default', () => {
+		const short = section('a', 60) + section('b', 60) + section('c', 60);
+		expect(kinds(buildArticleFlow(short, { withTestCard: true }).segments)).toEqual(['prose']);
+		expect(kinds(buildArticleFlow(tenSections()).segments)).toEqual(['prose']);
+	});
+});

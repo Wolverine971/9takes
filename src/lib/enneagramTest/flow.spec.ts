@@ -3,9 +3,11 @@ import { describe, expect, it } from 'vitest';
 
 import { EMOTIONS, TEST_TYPES, typesForEmotion, withArticle } from './content';
 import {
+	emotionFromStartHash,
 	initialTestState,
 	reduce,
 	restoreTestState,
+	startHash,
 	stepIndex,
 	typesInPlay,
 	type TestAction,
@@ -23,6 +25,30 @@ const toTypes: TestAction[] = [
 	{ type: 'confirmStrength' },
 	{ type: 'meetTypes' }
 ];
+
+describe('starting from a card on another page', () => {
+	it('lands on the strength check with the first answer in, like picking it here', () => {
+		const picked = run(
+			{ type: 'start' },
+			{ type: 'groundworkDone' },
+			{ type: 'pickEmotion', emotion: 'shame' }
+		);
+		expect(run({ type: 'startWith', emotion: 'shame' })).toEqual(picked);
+	});
+
+	it('drops older progress and can still step back to change the answer', () => {
+		const state = run(...toTypes, { type: 'startWith', emotion: 'anger' });
+		expect(state).toMatchObject({ screen: 'strength', emotion: 'anger', groups: ['anger'] });
+		expect(reduce(state, { type: 'back' }).screen).toBe('emotion');
+	});
+
+	it('reads only its own links', () => {
+		expect(emotionFromStartHash(startHash('fear'))).toBe('fear');
+		for (const hash of ['', '#fear', '#start-', '#start-joy', '#et-title']) {
+			expect(emotionFromStartHash(hash)).toBeNull();
+		}
+	});
+});
 
 describe('content', () => {
 	it('keeps DJ’s triad map: uses 8/4/6, pushes down 1/2/7, unaware 9/3/5', () => {
