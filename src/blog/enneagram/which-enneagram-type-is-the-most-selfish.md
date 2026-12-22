@@ -25,7 +25,7 @@ type" without a pick; TV Tropes and Scribd/Docs uploads fill the rest. Our edge:
 Overlap check: toxic-traits-of-each-enneagram-type.md labels the unhealthy Seven "Selfish Escapism" in its table but never
 asks or answers the selfish pick. This page agrees with that label and links back.
 
-People examples: Alex Cooper, Scott Galloway (8), Cillian Murphy (5), Joaquin Phoenix, Kendrick Lamar (4),
+People examples: Alex Cooper, Cillian Murphy (5), Joaquin Phoenix, Kendrick Lamar, Scott Galloway (4),
 Pete Davidson (9), Tim Cook + Steve Jobs (1), Logan Paul (3), Jennifer Lawrence, Howard Stern (6). Every quote below is from the live 9takes profile
 (drafts in src/blog/people/drafts/), checked 2026-11-21.
 
@@ -101,7 +101,7 @@ grey stone with no warm light. Restrained expressions. No neon, glossy CGI, floa
 <strong>Our pick is Type 7.</strong> The Seven's core fear is being trapped in pain, so its first move is to protect its own options, and the people around it feel that when plans change or the hard conversation gets dropped. <strong>Type 4 is the runner-up</strong>, because a Four's attention keeps circling back to its own feelings. <strong>Type 9 is the least selfish</strong>, because its whole strategy is setting its own wants aside. Every type has a selfish move. These three are about whose default strategy runs closest to the word.
 </QuickAnswer>
 
-<p class="firstLetter">A podcaster says she wants "to be selfish a little longer" before having kids. A rapper calls one of his own songs a catalog of "my insecurities and selfishness." A business professor looks back at the man who asked for a divorce and calls him "So. F\*\*\*ing. Selfish." [Alex Cooper](/personality-analysis/alex-cooper) is a Seven, [Kendrick Lamar](/personality-analysis/kendrick-lamar) a Four and [Scott Galloway](/personality-analysis/scott-galloway) an Eight. Three types, one word.</p>
+<p class="firstLetter">A podcaster says she wants "to be selfish a little longer" before having kids. A rapper calls one of his own songs a catalog of "my insecurities and selfishness." A business professor looks back at the man who asked for a divorce and calls him "So. F\*\*\*ing. Selfish." [Alex Cooper](/personality-analysis/alex-cooper) is a Seven. [Kendrick Lamar](/personality-analysis/kendrick-lamar) and [Scott Galloway](/personality-analysis/scott-galloway) are both Fours.</p>
 
 Search "which Enneagram type is the most selfish" and the top pages decline to pick. They list nine flaws and stop. The quotes above come from three different numbers on the Enneagram, and the selfishness in each one has a different engine. Two of those engines sit much closer to the word than the rest.
 
@@ -179,6 +179,8 @@ The Three's selfishness is about attention and time: the goal crowds everything 
 
 The Four's own feeling arrives louder than anyone else's, and the Four experiences saying so as honesty. On _To Pimp a Butterfly_, [Kendrick Lamar](/personality-analysis/kendrick-lamar) wrote "u," a song that screams every charge he has filed against himself, including the family he wasn't there for while he chased a rap career. He called it "one of the hardest songs I had to write": "All my insecurities and selfishness and let-downs." Nine tracks later, "i" makes the case that he deserves to love himself anyway. That's the Four's arc in two songs: the self-indictment first, then the search for an identity that survives it.
 
+[Scott Galloway](/personality-analysis/scott-galloway), another Four on our site, told the Rational Reminder podcast that years of working until 10 or 11 at night "cost me my first marriage." He asked for the divorce, and later called his early-thirties self "So. F\*\*\*ing. Selfish." The work was his choice and the cost landed on someone else.
+
 ### Type 5: Time and energy, rationed
 
 **The alarm:** being drained or overwhelmed.
@@ -201,7 +203,7 @@ Covered above. The tell is timing: Sevens are most selfish at the exact moment s
 
 **The alarm:** being controlled or vulnerable.
 
-The Eight's selfishness is appetite plus control. [Scott Galloway](/personality-analysis/scott-galloway), an Eight on our site, told the Rational Reminder podcast that years of working until 10 or 11 at night "cost me my first marriage." He asked for the divorce, and later called his early-thirties self "So. F\*\*\*ing. Selfish." The work was his choice and the cost landed on someone else. That's the Eight's version: they choose the terms.
+The Eight's selfishness is appetite plus control. They pick the restaurant, set the departure time and decide the trip is worth the money, then act surprised that anyone wanted a say. The plan may even be a good one. You just weren't asked. That's the Eight's version: they choose the terms.
 
 ### Type 9: Peace for me, at your cost
 

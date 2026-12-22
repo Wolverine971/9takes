@@ -306,7 +306,7 @@ Committing first is the rule behind every question on 9takes: [answer before the
 
 ## The full roster
 
-Data pulled October 7, 2026, from the 451 published profiles on 9takes. Dario Amodei, retyped from 5 to 6 in November 2026, is counted as a Six. The business category was every profile tagged tech, entrepreneur or business, the rule our [corpus stats](/corpus-stats) used at the time, which gave 80 people. Corpus stats now group people by field (Tech, and Business & Money), so the live numbers there won't match this snapshot.
+Data pulled October 7, 2026, from the 451 published profiles on 9takes. Dario Amodei, retyped from 5 to 6 in November 2026, is counted as a Six. Scott Galloway, retyped from 8 to 4 in December 2026, is listed as a Four; the sitewide percentages are from the original pull. The business category was every profile tagged tech, entrepreneur or business, the rule our [corpus stats](/corpus-stats) used at the time, which gave 80 people. Corpus stats now group people by field (Tech, and Business & Money), so the live numbers there won't match this snapshot.
 
 **Founder-CEOs (31)**
 
@@ -346,10 +346,10 @@ Data pulled October 7, 2026, from the 451 published profiles on 9takes. Dario Am
 - Type 1: [Anna Wintour](/personality-analysis/anna-wintour), [Ryan Holiday](/personality-analysis/ryan-holiday)
 - Type 2: Simon Sinek
 - Type 3: [David Beckham](/personality-analysis/david-beckham), Jared Kushner, Kris Jenner, Taylor Swift, Tony Robbins, Tyler Perry, Vivek Ramaswamy
-- Type 4: [Emma Chamberlain](/personality-analysis/emma-chamberlain)
+- Type 4: [Emma Chamberlain](/personality-analysis/emma-chamberlain), [Scott Galloway](/personality-analysis/scott-galloway)
 - Type 5: [Lex Fridman](/personality-analysis/lex-fridman), [Tyler Cowen](/personality-analysis/tyler-cowen)
 - Type 7: [Kate Hudson](/personality-analysis/kate-hudson), [Kyle Forgeard](/personality-analysis/kyle-forgeard), Ryan Reynolds
-- Type 8: [Kara Swisher](/personality-analysis/kara-swisher), [Scott Galloway](/personality-analysis/scott-galloway)
+- Type 8: [Kara Swisher](/personality-analysis/kara-swisher)
 - Type 9: Nate Bargatze
 
 ---

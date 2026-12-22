@@ -270,6 +270,36 @@
 			"permanent": true
 		},
 		{
+			"source": "/types/8s/Scott-Galloway.webp",
+			"destination": "/types/4s/Scott-Galloway.webp",
+			"permanent": true
+		},
+		{
+			"source": "/types/8s/s-Scott-Galloway.webp",
+			"destination": "/types/4s/s-Scott-Galloway.webp",
+			"permanent": true
+		},
+		{
+			"source": "/variants/types/640/8s/Scott-Galloway.avif",
+			"destination": "/variants/types/640/4s/Scott-Galloway.avif",
+			"permanent": true
+		},
+		{
+			"source": "/types/8s/Druski.webp",
+			"destination": "/types/3s/Druski.webp",
+			"permanent": true
+		},
+		{
+			"source": "/types/8s/s-Druski.webp",
+			"destination": "/types/3s/s-Druski.webp",
+			"permanent": true
+		},
+		{
+			"source": "/variants/types/640/8s/Druski.avif",
+			"destination": "/variants/types/640/3s/Druski.avif",
+			"permanent": true
+		},
+		{
 			"source": "/types/3s/John-Coogan.webp",
 			"destination": "/types/7s/John-Coogan.webp",
 			"permanent": true
