@@ -15,3 +15,5 @@ What cuts against it: "rich and awesome", "addicted to money and the affirmation
 years, and "I'm. A. Fraud." all fit a Three at least as well. Said plainly in the Rabbit Hole.
 
 Sources moved: his essays now live at profgmedia.com/p/<slug> (the old profgalloway.com links are dead).
+
+Published 2026-12-21 after DJ read and approved the page. Portraits moved from 8s to 4s, with forwards from the old addresses.
