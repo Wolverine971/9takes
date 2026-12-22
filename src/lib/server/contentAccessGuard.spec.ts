@@ -85,7 +85,6 @@ describe('contentAccessGuard', () => {
 			'ClaudeBot/1.0',
 			'anthropic-ai/1.0',
 			'CCBot/2.0',
-			'Google-Extended/1.0',
 			'Applebot-Extended/1.0',
 			'meta-externalagent/1.1',
 			'Mozilla/5.0 AppleWebKit/537.36 (KHTML, like Gecko; compatible; Reflectionbot/1.0; +https://reflection.ai/bot) Chrome/151.0.0.0 Safari/537.36',

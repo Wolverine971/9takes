@@ -1,7 +1,7 @@
 # Link Opportunities
 
 _Generated: 2026-12-21 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
-_Search data: GSC 2026-09-16 → 2026-12-15. 69 candidate links found (+118 weaker ones offered only for gate debt); 409 suppressed in `docs/crosslinks/skipped.json`._
+_Search data: GSC 2026-09-16 → 2026-12-15. 70 candidate links found (+118 weaker ones offered only for gate debt); 409 suppressed in `docs/crosslinks/skipped.json`._
 
 Each row is a sentence in a live post that already talks about another page without linking to it.
 Score = target's search demand × link deficit × mention strength × source visibility (cross-section links get a bonus).
@@ -17,6 +17,7 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 |---|---|---|---|---|
 | 5.85 | `/enneagram-corner/toxic-traits-of-each-enneagram-type` (L71) | `/enneagram-corner/which-enneagram-type-is-most-likely-to-be-a-narcissist` | "narcissism" | …one. We found no peer-reviewed study linking any type to Dark Triad traits like narcissism or psychopathy. Here's [what we can actually sa… |
 | 4.52 | `/enneagram-corner/toxic-traits-of-each-enneagram-type` (L361) | `/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner` | "Difficult conversations" | - The procrastinator who lets problems fester. Bills pile up unopened. Difficult conversations get postponed for months while the problem g… |
+| 4.38 | `/enneagram-corner/enneagram-test-comparison-2026` (L73) | `/enneagram-corner/what-is-a-love-language` | "want different" | …o took the test on its site in January 2026. It explains how the 105 questions measure 21 traits, shows how consistently each trait's ques… |
 | 4.37 | `/enneagram-corner/enneagram-types-in-relationships` (L409) | `/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner` | "difficult conversations" | - **[Enneagram Communication Styles](/enneagram-corner/relationship-communication-guide)**: How each type tends to process difficult conver… |
 | 4.14 | `/enneagram-corner/enneagram-type-9` (L283) | `/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner` | "difficult conversations" | …lenge: you might struggle to set firm boundaries, enforce consequences, or have difficult conversations. Keeping the peace can mean avoidi… |
 | 4.02 | `/enneagram-corner/enneagram-type-2` (L373) | `/enneagram-corner/what-is-a-love-language` | "Love Languages" | displayText="Love Languages & Enneagram" |

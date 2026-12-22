@@ -46,7 +46,6 @@ export type TrainingCrawlerName =
 	| 'ClaudeBot'
 	| 'anthropic-ai'
 	| 'CCBot'
-	| 'Google-Extended'
 	| 'Applebot-Extended'
 	| 'Meta-ExternalAgent'
 	| 'Reflectionbot'
@@ -155,14 +154,15 @@ const USER_FETCH_BOTS: BotDefinition<UserFetchBotName>[] = [
 ];
 
 // Mirrors the training group in static/robots.txt; publicDelivery.spec.ts fails
-// when the two drift. Robots-only tokens (Google-Extended, Webzio-Extended) never
-// appear in a user agent but stay listed so the two lists can be compared.
+// when the two drift. Webzio-Extended is a robots-only token that never
+// appears in a user agent but stays listed so the two lists can be compared.
+// Google-Extended is left out on purpose (DJ, 2026-12-21): it also controls whether
+// the Gemini app may cite 9takes.
 const TRAINING_CRAWLERS: BotDefinition<TrainingCrawlerName>[] = [
 	{ name: 'GPTBot', pattern: /gptbot/i },
 	{ name: 'ClaudeBot', pattern: /claudebot/i },
 	{ name: 'anthropic-ai', pattern: /anthropic-ai/i },
 	{ name: 'CCBot', pattern: /\bccbot\b/i },
-	{ name: 'Google-Extended', pattern: /google-extended/i },
 	{ name: 'Applebot-Extended', pattern: /applebot-extended/i },
 	{ name: 'Meta-ExternalAgent', pattern: /meta-externalagent/i },
 	// Undocumented crawler from Reflection, an AI model lab; no stated search use.

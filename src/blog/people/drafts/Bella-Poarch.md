@@ -297,7 +297,7 @@ She graced the cover of Vogue Philippines in October 2025.
 
 ### The Debut Album
 
-At the 2024 Gold Gala, she revealed her debut album is 70% complete.
+At the 2024 Gold Gala, she revealed her debut album was 70% complete.
 
 **"This type of Bella is definitely going to be different from the Dolls EP Bella and the 'F\* OFF' Bella. She's gonna be more raw and authentic... more emotional and stripped down."**
 
@@ -307,7 +307,7 @@ For a Type 9 learning to use her voice, this is the work of integration. The sil
 
 **"Music is therapy to me. I have really bad anxiety and I'm very anxious around people, but singing calms me down."**
 
-The album is expected in 2025. It will be her first full-length project. A complete statement from someone who spent most of her life making none.
+The album, _Picnic at the Cemetery_, [came out on September 18, 2026](https://femmusic.com/2026/09/18/bella-poarch-picnic-at-the-cemetery/). It was her first full-length project. A complete statement from someone who spent most of her life making none.
 
 ## The Girl Who Never Needed Words
 

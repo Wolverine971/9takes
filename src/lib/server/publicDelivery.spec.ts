@@ -15,6 +15,7 @@ const PRIVATE_ROUTES = [
 	'/users'
 ];
 const SEARCH_AND_USER_CRAWLERS = [
+	'Google-Extended',
 	'OAI-SearchBot',
 	'Claude-SearchBot',
 	'PerplexityBot',

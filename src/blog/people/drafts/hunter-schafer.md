@@ -141,12 +141,12 @@ faqs:
       played Tigris in The Hunger Games: The Ballad of Songbirds & Snakes
       (2023), led the horror film Cuckoo (2024), appeared in Kinds of Kindness
       (2024) and Mother Mary (2026), and stars opposite Michelle Yeoh in Blade
-      Runner 2099, scheduled for Prime Video in November 2026.
+      Runner 2099, which premiered on Prime Video on November 25, 2026.
     anchor: who-is-hunter-schafer
   - question: How old is Hunter Schafer?
     answer: >-
-      Hunter Schafer was born on December 31, 1998, so she is 27 as of October
-      2026 and turns 28 on December 31, 2026. The date rests on a 2020 Vogue
+      Hunter Schafer was born on December 31, 1998, so her 28th birthday falls
+      on December 31, 2026. The date rests on a 2020 Vogue
       birthday item as cited by Wikipedia; no birth record was checked for this
       page.
     anchor: how-old-is-hunter-schafer
@@ -330,7 +330,7 @@ She conceded that harsh critiques from high-profile strangers can be a bit unset
 
 "Most of the time when I watch myself, I have to watch through my hands," she told [Variety](https://variety.com/2024/film/global/hunter-schafer-cuckoo-berlin-film-festival-euphoria-1235909251/) in February 2024. Cuckoo, the first film she shot and her first lead, was the exception: "I didn't have to do that with this movie."
 
-Producers approached her in spring 2024 for the lead in Blade Runner 2099 and she turned it down; she did not want more television. They came back in June, after more than a month of trying to cast the part, and showed her what they wanted to build. "I was like, 'I am willing to devote half a year of my life to this because I really believe in it,'" she told Rolling Stone. The series was scheduled to premiere on Prime Video in November 2026.
+Producers approached her in spring 2024 for the lead in Blade Runner 2099 and she turned it down; she did not want more television. They came back in June, after more than a month of trying to cast the part, and showed her what they wanted to build. "I was like, 'I am willing to devote half a year of my life to this because I really believe in it,'" she told Rolling Stone. All eight episodes came out on Prime Video on November 25, 2026. ([TheWrap](https://www.thewrap.com/creative-content/reviews/blade-runner-2099-review-amazon-michelle-yeoh-hunter-schafer/))
 
 And still the doubt. "I always kind of get into the spiral of, Am I meant to be doing this?" she told GQ in 2024. In 2020 it was "just riding the wave that life is handing me and trying to be okay and keep my shit together." Rolling Stone's 2024 profile ends on her answer to all of that. "At the end of the day, it's about what my heart feels is right," she said, and finished: "Because all the answers are right there."
 

@@ -12,6 +12,18 @@ import {
 import { mapDemoValues } from '../../../utils/demo';
 import { getQuestionTakes, isCommentRankingEnabled } from '$lib/server/questionTakes';
 import { rankTakes, takeRankingMetrics } from '$lib/components/questions/commentRanking';
+import {
+	parseQuestionSource,
+	summarizeQuestionSources,
+	type QuestionSourceRow
+} from '$lib/components/questions/questionSource';
+import {
+	countAiTakes,
+	readQuestionAudience,
+	readQuestionSourceRows,
+	readQuestionVisitors
+} from '$lib/server/adminQuestionDetails';
+import { getScenarioBoard } from '$lib/server/scenarioQuestions';
 import type { Database } from '../../../../database.types';
 
 // Helper functions to reduce repetition
@@ -43,6 +55,28 @@ function unwrapSettled<T>(result: PromiseSettledResult<T>): T {
 	return result.value;
 }
 
+/**
+ * An extra the page can live without. It waits for the admin check, so a signed-out request
+ * never runs it, and a failure is logged and leaves that part of the page empty.
+ */
+async function optional<T>(
+	label: string,
+	adminCheck: Promise<unknown>,
+	read: () => Promise<T>
+): Promise<T | null> {
+	try {
+		await adminCheck;
+	} catch {
+		return null;
+	}
+	try {
+		return await read();
+	} catch (readError) {
+		console.error(`Admin questions: could not load ${label}`, readError);
+		return null;
+	}
+}
+
 /** @type {import('./$types').PageLoad} */
 export const load: PageServerLoad = async (event) => {
 	try {
@@ -54,38 +88,70 @@ export const load: PageServerLoad = async (event) => {
 		const requestedPage = Number.parseInt(event.url.searchParams.get('page') ?? '1', 10);
 		const page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
 		const offset = (page - 1) * QUESTION_PAGE_SIZE;
+		// Demo rows carry no source, so the source panel and its filter are live-only.
+		const source = isDemo ? null : parseQuestionSource(event.url.searchParams.get('source'));
 
 		// Live questions carry the curation columns and an FK to question_keywords,
 		// so both ride along in the main select. Demo rows have neither.
 		const questionColumns = isDemo
 			? `${QUESTION_COLUMNS}, profiles_demo ( external_id, email, enneagram )`
-			: `${QUESTION_COLUMNS}, profiles ( external_id, email, enneagram ), starter_rank, pinned_comment_ids, question_keywords ( question_id, keywords )`;
+			: `${QUESTION_COLUMNS}, profiles ( external_id, email, enneagram, first_name, username, admin, created_at, first_acquisition_source ), starter_rank, pinned_comment_ids, question_keywords ( question_id, keywords )`;
+
+		// Demo mode picks the data tables only; admin rights always come from `profiles`.
+		const adminCheck = requireAdmin(event.locals);
+		// Started on first use and shared. Starting it here would leave a rejected promise with
+		// no handler when a signed-out request fails the admin check, which kills the process.
+		let sourceRowsRead: Promise<QuestionSourceRow[]> | undefined;
+		const readSourceRows = () =>
+			(sourceRowsRead ??= adminCheck.then(() => readQuestionSourceRows(db)));
+		const selectQuestions = () =>
+			db
+				.from(isDemo ? 'questions_demo' : 'questions')
+				.select(questionColumns, { count: 'exact' })
+				.order('created_at', { ascending: false });
+		// A source filter pages through the same classified rows the panel counts,
+		// so the list can never disagree with the totals above it.
+		const readQuestions = async () => {
+			if (!source) return selectQuestions().range(offset, offset + QUESTION_PAGE_SIZE - 1);
+			const matching = (await readSourceRows()).filter((row) => row.source === source);
+			const pageIds = matching.slice(offset, offset + QUESTION_PAGE_SIZE).map((row) => row.id);
+			if (pageIds.length === 0) return { data: [], error: null, count: matching.length };
+			const result = await selectQuestions().in('id', pageIds);
+			return { ...result, count: matching.length };
+		};
 
 		// The layout guard (parent) and the admin check run alongside the queries.
 		// Results unwrap in the old sequential order, so a non-admin still gets the
 		// same redirect and the fetched rows are discarded.
-		const [parentResult, adminResult, questionsResult, categoriesResult] = await Promise.allSettled(
-			[
-				event.parent(),
-				// Demo mode picks the data tables only; admin rights always come from `profiles`.
-				requireAdmin(event.locals),
-				db
-					.from(isDemo ? 'questions_demo' : 'questions')
-					.select(questionColumns, { count: 'exact' })
-					.order('created_at', { ascending: false })
-					.range(offset, offset + QUESTION_PAGE_SIZE - 1),
-				// The current topic directory below its seven headings, so manual admin
-				// edits pick from the same topics Jev files questions under.
-				supabase
-					.from('question_categories')
-					.select('id, category_name')
-					.not('topic_key', 'is', null)
-					.not('parent_id', 'is', null)
-					.order('category_name', { ascending: true })
-			]
-		);
+		const [
+			parentResult,
+			adminResult,
+			questionsResult,
+			categoriesResult,
+			sourceRowsResult,
+			visitorsResult,
+			scenarioResult
+		] = await Promise.allSettled([
+			event.parent(),
+			adminCheck,
+			readQuestions(),
+			// The current topic directory below its seven headings, so manual admin
+			// edits pick from the same topics Jev files questions under.
+			supabase
+				.from('question_categories')
+				.select('id, category_name')
+				.not('topic_key', 'is', null)
+				.not('parent_id', 'is', null)
+				.order('category_name', { ascending: true }),
+			isDemo ? null : optional('question sources', adminCheck, readSourceRows),
+			isDemo ? null : optional('visitors', adminCheck, () => readQuestionVisitors(db)),
+			isDemo ? null : optional('the scenario schedule', adminCheck, () => getScenarioBoard(db))
+		]);
 		unwrapSettled(parentResult);
 		const { profile } = unwrapSettled(adminResult);
+		const sourceRows = unwrapSettled(sourceRowsResult);
+		const visitors = unwrapSettled(visitorsResult);
+		const scenarioBoard = unwrapSettled(scenarioResult);
 
 		// Get questions with related data
 		const {
@@ -149,12 +215,24 @@ export const load: PageServerLoad = async (event) => {
 			{}
 		);
 
+		const aiTakeCounts = isDemo
+			? null
+			: await optional('AI take counts', adminCheck, () =>
+					countAiTakes(
+						db,
+						((questions ?? []) as Array<{ id: number }>).map((question) => question.id)
+					)
+				);
+
 		const questionsWithKeywords = (questions ?? []).map((row: any) => {
 			// The embedded keyword rows are folded into `keywords` below, not returned.
 			const { question_keywords, ...question } = row;
 			const keywordRow = questionKeywordsMap[question.id];
 			const decorated = {
 				...question,
+				// Null means "not known", which the page shows differently from zero.
+				ai_take_count: aiTakeCounts ? (aiTakeCounts[question.id] ?? 0) : null,
+				visitors_30d: visitors ? (visitors[question.url] ?? 0) : null,
 				starter_rank: normalizeStarterRank(question.starter_rank),
 				pinned_comment_ids: normalizePinnedCommentIds(question.pinned_comment_ids)
 			};
@@ -172,6 +250,11 @@ export const load: PageServerLoad = async (event) => {
 			questions: mapDemoValues(questionsWithKeywords),
 			demoTime: isDemo,
 			tags,
+			source,
+			sourceSummary: sourceRows ? summarizeQuestionSources(sourceRows) : null,
+			scenarioSchedule: scenarioBoard
+				? { upcoming: scenarioBoard.upcoming, nextReleaseAt: scenarioBoard.nextReleaseAt }
+				: null,
 			pagination: {
 				page,
 				limit: QUESTION_PAGE_SIZE,
@@ -232,6 +315,19 @@ export const actions: Actions = guardAdminActions({
 		);
 		if (resetError) return fail(500, { resetViews: { error: 'Could not reset views' } });
 		return { resetViews: { questionId: parsed.data.questionId, count: data } };
+	},
+	/** How many people were shown one question, answered it, or passed it on. */
+	questionAudience: async ({ request }) => {
+		const parsed = listAnswersSchema.safeParse(Object.fromEntries(await request.formData()));
+		if (!parsed.success) return fail(400, { audience: { error: 'Invalid question id' } });
+		try {
+			return {
+				audience: await readQuestionAudience(getSupabaseAdminClient(), parsed.data.questionId)
+			};
+		} catch (audienceError) {
+			console.error('Could not load question audience', audienceError);
+			return fail(500, { audience: { error: 'Could not load the audience numbers' } });
+		}
 	},
 	/** Save starter_rank + pinned_comment_ids through the service-role RPC. */
 	curate: async ({ request }) => {

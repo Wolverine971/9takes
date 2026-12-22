@@ -2,9 +2,9 @@
 <script lang="ts">
 	import { deserialize } from '$app/forms';
 	import { notifications } from '$lib/components/molecules/notifications';
-	import MasterCommentIcon from '$lib/components/icons/masterCommentIcon.svelte';
 	import XmarkIcon from '$lib/components/icons/xmarkIcon.svelte';
 	import QuestionCurationPanel from './QuestionCurationPanel.svelte';
+	import QuestionOriginPanel from './QuestionOriginPanel.svelte';
 	import { untrack } from 'svelte';
 
 	interface Props {
@@ -65,7 +65,6 @@
 		return () => stopTaggingPoll();
 	});
 
-	let formattedDate = $derived(formatDate(questionData?.created_at));
 	let availableTags = $derived(
 		selectedTags.length >= MAX_TAGS
 			? []
@@ -85,11 +84,6 @@
 		}
 
 		return state as { jobId: string; status: string; error?: string };
-	}
-
-	function formatDate(dateString: string): string {
-		const date = new Date(dateString);
-		return date.toLocaleDateString();
 	}
 
 	function startEditing() {
@@ -566,56 +560,14 @@
 			</section>
 
 			<aside class="question-detail-modal__panel question-detail-modal__panel--side">
-				<div class="question-detail-modal__summary-list">
-					<div class="question-detail-modal__summary-item">
-						<span class="question-detail-modal__label">Created</span>
-						<strong class="question-detail-modal__summary-value">{formattedDate}</strong>
-					</div>
+				<QuestionOriginPanel question={questionData} />
 
-					<div class="question-detail-modal__summary-item">
-						<span class="question-detail-modal__label">Comments</span>
-						<strong
-							class="question-detail-modal__summary-value question-detail-modal__summary-value--inline"
-						>
-							<MasterCommentIcon
-								height="0.9rem"
-								fill="currentColor"
-								type={questionData.comment_count ? 'multiple' : 'empty'}
-							/>
-							{questionData.comment_count || '0'}
-						</strong>
-					</div>
-
-					<div class="question-detail-modal__summary-item">
-						<span class="question-detail-modal__label">Slug</span>
-						<strong
-							class="question-detail-modal__summary-value question-detail-modal__summary-value--wrap"
-							>/questions/{questionData.url}</strong
-						>
-					</div>
-
-					{#if questionData.profiles?.external_id || questionData.profiles?.email || questionData.profiles?.enneagram}
-						<div class="question-detail-modal__summary-item">
-							<span class="question-detail-modal__label">Author</span>
-							<div class="question-detail-modal__author">
-								<strong
-									class="question-detail-modal__summary-value question-detail-modal__summary-value--wrap"
-								>
-									{questionData.profiles?.external_id || 'Unknown user'}
-								</strong>
-								{#if questionData.profiles?.email}
-									<span class="question-detail-modal__author-email"
-										>{questionData.profiles.email}</span
-									>
-								{/if}
-								{#if questionData.profiles?.enneagram}
-									<span class="question-detail-modal__author-meta"
-										>Type {questionData.profiles.enneagram}</span
-									>
-								{/if}
-							</div>
-						</div>
-					{/if}
+				<div class="question-detail-modal__section">
+					<span class="question-detail-modal__label">Page address</span>
+					<strong
+						class="question-detail-modal__summary-value question-detail-modal__summary-value--wrap"
+						>/questions/{questionData.url}</strong
+					>
 				</div>
 			</aside>
 		</div>
@@ -969,47 +921,12 @@
 		line-height: 1.5;
 	}
 
-	.question-detail-modal__summary-list {
-		display: grid;
-		gap: 12px;
-	}
-
-	.question-detail-modal__summary-item {
-		display: flex;
-		flex-direction: column;
-		gap: 8px;
-		padding: 14px 16px;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 8%, var(--stone-edge));
-		border-radius: 16px;
-		background: color-mix(in srgb, var(--stone-warm) 70%, var(--night-deep));
-	}
-
 	.question-detail-modal__summary-value {
 		font-size: 0.95rem;
 		color: var(--ink-bright);
 	}
 
-	.question-detail-modal__summary-value--inline {
-		display: inline-flex;
-		align-items: center;
-		gap: 8px;
-	}
-
 	.question-detail-modal__summary-value--wrap {
-		word-break: break-word;
-	}
-
-	.question-detail-modal__author {
-		display: flex;
-		flex-direction: column;
-		gap: 6px;
-	}
-
-	.question-detail-modal__author-email,
-	.question-detail-modal__author-meta {
-		color: var(--ink-mid);
-		font-size: 0.82rem;
-		line-height: 1.4;
 		word-break: break-word;
 	}
 

@@ -23,6 +23,9 @@ pnpm submit:indexnow                    # submit everything changed in the last 
 pnpm submit:indexnow --days=30          # widen the window
 pnpm submit:indexnow --dry-run          # print what it would send, send nothing
 pnpm submit:indexnow --force            # ignore the state file and resubmit the window
+pnpm submit:indexnow --live             # read the deployed sitemap instead of the local file
+pnpm submit:indexnow --live --url=/x    # send one page even if its lastmod did not move
+pnpm submit:indexnow --strict           # exit 1 when a submission fails (the daily job uses this)
 ```
 
 ## One-time setup (DJ)
@@ -75,17 +78,19 @@ ping. A build-time ping fires before the new content is serving, so Bing would r
 page and we would have spent the submission for nothing. That is why this is deliberately **not**
 wired into `build:vercel`.
 
-Options, cheapest first:
+It runs itself: the OpenClaw job **"9takes IndexNow Ping"** calls `scripts/indexnow-cron.sh` every day
+at 20:00 ET. That script reads the **live** sitemap (`--live`), so it only announces pages that are
+already deployed, whoever published them and however. It looks back 45 days and the state file skips
+anything already sent, so a few days with the Mac off lose nothing. Days with no changes send nothing.
 
-- **Manual, after a content push.** Run `pnpm submit:indexnow` once the deploy finishes.
-- **OpenClaw cron (recommended).** All 9takes automation runs through OpenClaw (`openclaw cron`), and
-  this fits the same pattern the other jobs use: a plain command payload, never an `agentTurn`
-  wrapper. A daily run is plenty — the state file means a day with no changes sends nothing at all.
-  Schedule it a little after `scripts/nightly-blog-cron.sh` so the deploy that chain triggers is
-  already live by the time the ping goes out.
+A failure sends a Telegram alert. Success is silent. (From 2026-11-15 to 2026-12-21 this was a manual
+command that nobody ran, and 103 changed pages went unannounced.)
 
-The sitemap has to be current for any of this to matter — run `pnpm gen:sitemap` (or let
-`build:vercel` do it) before submitting, otherwise the script pings whatever the last build wrote.
+By hand:
+
+- `pnpm submit:indexnow --live` sends whatever is waiting now.
+- `pnpm submit:indexnow --live --url=/personality-analysis/zendaya` sends one page even though its
+  `lastmod` did not move. Use it for small corrections, since `lastmod` is DJ's to change.
 
 ## State file
 

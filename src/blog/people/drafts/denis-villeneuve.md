@@ -347,7 +347,7 @@ On November 16, 2026, [Amazon announced](https://www.aboutamazon.com/news/entert
 
 The type doesn't neatly explain why he said yes. After saying he wouldn't step into someone else's universe again, he took on one of the longest-running ones and promised to "honor the tradition." He framed it, like _Dune_, as a childhood attachment he shared with his father. Whether that is the whole reason he hasn't said, so the question stays open here.
 
-_Dune: Part Three_ is a free adaptation of _Dune Messiah_, Herbert's second _Dune_ novel, and he told TIME in 2024 that it should be his last _Dune_ film. As of December 1, 2026, it was set to premiere on December 2 and open in US theaters on December 18, the same day as _Avengers: Doomsday_.
+_Dune: Part Three_ is a free adaptation of _Dune Messiah_, Herbert's second _Dune_ novel, and he told TIME in 2024 that it should be his last _Dune_ film. It opened in US theaters on December 18, 2026, the same day as _Avengers: Doomsday_.
 
 Speaking to TIME again, as [relayed by Variety](https://variety.com/2026/film/news/denis-villeneuve-dune-3-book-adaptation-1236960403/), he said he was "deeply disappointed" by the clash, and added, "I hope we will survive." He refused to give the film the novel's title: "It's such a free adaptation that I felt it would have been dishonest to call the movie 'Dune Messiah.'"
 

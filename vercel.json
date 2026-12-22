@@ -353,6 +353,56 @@
 			"source": "/sitemap.txt",
 			"destination": "/sitemap.xml",
 			"permanent": true
+		},
+		{
+			"source": "/questions/what-did-your-face-do-when-a-coworker-said-your",
+			"destination": "/questions/what-did-your-face-do-when-a-coworker-repeated-your",
+			"permanent": true
+		},
+		{
+			"source": "/questions/what-s-your-move-when-a-friend-leaves-you-on",
+			"destination": "/questions/what-do-you-do-with-your-phone-when-a-friend",
+			"permanent": true
+		},
+		{
+			"source": "/questions/what-s-the-first-thing-you-do-with-your-face",
+			"destination": "/questions/what-did-your-face-do-the-last-time-a-friend",
+			"permanent": true
+		},
+		{
+			"source": "/questions/what-s-the-first-thing-you-do-when-a-friend",
+			"destination": "/questions/what-do-you-do-with-your-phone-when-a-friend",
+			"permanent": true
+		},
+		{
+			"source": "/questions/what-s-the-most-honest-thing-you-ever-accidentally-put",
+			"destination": "/questions/what-s-a-text-you-sent-that-said-more-than",
+			"permanent": true
+		},
+		{
+			"source": "/questions/what-did-you-do-right-after-sending-a-text-that",
+			"destination": "/questions/what-s-a-text-you-sent-that-said-more-than",
+			"permanent": true
+		},
+		{
+			"source": "/questions/what-do-you-do-with-your-phone-when-a-friend-2",
+			"destination": "/questions/what-do-you-do-with-your-phone-when-a-friend",
+			"permanent": true
+		},
+		{
+			"source": "/questions/what-do-you-do-with-your-phone-after-seeing-read",
+			"destination": "/questions/what-do-you-do-with-your-phone-when-a-friend",
+			"permanent": true
+		},
+		{
+			"source": "/questions/what-s-a-joke-at-your-expense-that-you-laughed",
+			"destination": "/questions/what-did-your-face-do-the-last-time-a-friend",
+			"permanent": true
+		},
+		{
+			"source": "/questions/what-was-your-first-thought-when-you-found-out-you",
+			"destination": "/questions/what-was-your-first-move-after-finding-out-everyone-else",
+			"permanent": true
 		}
 	]
 }

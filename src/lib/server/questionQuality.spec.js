@@ -1,10 +1,6 @@
 // src/lib/server/questionQuality.spec.js
 import { describe, expect, it } from 'vitest';
-import {
-	inspectQuestion,
-	sceneSeedFor,
-	sceneSeedsFor
-} from '../../../scripts/question-quality.mjs';
+import { inspectQuestion, lifeAreaFor, lifeAreasFor } from '../../../scripts/question-quality.mjs';
 
 describe('question quality gate', () => {
 	it('accepts questions with an immediate answer shape and no prescribed interpretation', () => {
@@ -28,9 +24,9 @@ describe('question quality gate', () => {
 		for (const question of questions) expect(inspectQuestion(question).passed).toBe(false);
 	});
 
-	it('chooses stable scene seeds without exposing the source personality to the model', () => {
-		expect(sceneSeedFor('will-smith')).toBe(sceneSeedFor('will-smith'));
-		expect(sceneSeedFor('will-smith')).not.toBe('will-smith');
-		expect(new Set(sceneSeedsFor('will-smith')).size).toBe(8);
+	it('chooses stable life areas without exposing the source personality to the model', () => {
+		expect(lifeAreaFor('will-smith')).toBe(lifeAreaFor('will-smith'));
+		expect(lifeAreaFor('will-smith')).not.toBe('will-smith');
+		expect(new Set(lifeAreasFor('will-smith')).size).toBe(8);
 	});
 });

@@ -27,7 +27,7 @@ Link ideas to act on: [`docs/crosslinks/link-opportunities.md`](crosslinks/link-
 | Broken internal links (live post → non-live page) | 0 |
 | Links that go through a 301 | 1 |
 | Broken/redirected links on people pages (draft mirror) | 0 |
-| Body links: blog → blog / blog → people | 1,700 / 412 |
+| Body links: blog → blog / blog → people | 1,701 / 412 |
 
 ### Links through a 301 (point them at the final URL)
 
@@ -43,7 +43,7 @@ Where body links go. Rows = linking section, columns = linked section.
 
 | From \ To | enneagram-corner | community | how-to-guides | pop-culture | people | Stays in section | Posts | Median in |
 |---|---|---|---|---|---|---|---|---|
-| enneagram-corner | 1,203 | 27 | 16 | 27 | 163 | 84% | 96 | 8 |
+| enneagram-corner | 1,204 | 27 | 16 | 27 | 163 | 84% | 96 | 8 |
 | community | 62 | 51 | 1 | 6 | 3 | 41% | 18 | 4 |
 | how-to-guides | 59 | 3 | 22 | 0 | 1 | 26% | 11 | 3 |
 | pop-culture | 111 | 4 | 0 | 108 | 245 | 23% | 34 | 4 |
@@ -70,14 +70,14 @@ relative to demand. These are where an internal link is most likely to move a ra
 | `/enneagram-corner/toxic-traits-of-each-enneagram-type` | 5,131 | 53 | 8.8 | 20 | 19 |
 | `/enneagram-corner/enneagram-test-comparison-2026` | 1,816 | 6 | 13.3 | 7 | 4 |
 | `/enneagram-corner/love-languages-and-enneagram-types` | 2,670 | 8 | 8.5 | 12 | 17 |
-| `/enneagram-corner/attachment-styles-and-enneagram-types` | 4,266 | 49 | 7.2 | 21 | 16 |
+| `/enneagram-corner/attachment-styles-and-enneagram-types` | 4,266 | 49 | 7.2 | 21 | 17 |
 | `/enneagram-corner/biggest-compliments-to-give-each-enneagram-type` | 1,058 | 14 | 6.7 | 5 | 15 |
 | `/enneagram-corner/enneagram-types-and-career-choices` | 1,761 | 22 | 14.7 | 9 | 13 |
 | `/enneagram-corner/depression-patterns-by-enneagram-type` | 4,239 | 70 | 6.9 | 26 | 3 |
 | `/enneagram-corner/how-each-enneagram-type-manipulates` | 3,053 | 16 | 7.1 | 21 | 21 |
 | `/enneagram-corner/mental-health/enneagram-addiction-recovery-guide` | 1,413 | 22 | 8.0 | 10 | 15 |
 | `/enneagram-corner/enneagram-types-in-relationships` | 3,107 | 6 | 21.4 | 32 | 17 |
-| `/enneagram-corner/enneagram-instinctual-subtypes` | 15,059 | 80 | 10.1 | 171 | 16 |
+| `/enneagram-corner/enneagram-instinctual-subtypes` | 15,059 | 80 | 10.1 | 170 | 16 |
 | `/enneagram-corner/how-to-apologize-like-a-pro` | 1,035 | 17 | 7.0 | 11 | 6 |
 | `/enneagram-corner/mental-health/enneagram-science-mental-health` | 1,522 | 6 | 10.5 | 18 | 6 |
 | `/enneagram-corner/enneagram-types-being-ghosted` | 1,239 | 30 | 6.7 | 26 | 17 |
@@ -174,17 +174,17 @@ Unlinked mentions on other people pages are queued in `link-opportunities.md` §
 
 | In | Out | Impressions | Page |
 |---|---|---|---|
-| 215 | 17 | 1,730 | `/enneagram-corner/enneagram-types-in-stress` |
+| 214 | 17 | 1,730 | `/enneagram-corner/enneagram-types-in-stress` |
 | 194 | 41 | 5,785 | `/enneagram-corner/enneagram-wings-complete-guide` |
 | 172 | 15 | 1,465 | `/enneagram-corner/enneagram-type-3` |
-| 171 | 16 | 15,059 | `/enneagram-corner/enneagram-instinctual-subtypes` |
+| 170 | 16 | 15,059 | `/enneagram-corner/enneagram-instinctual-subtypes` |
 | 161 | 28 | 1,016 | `/enneagram-corner/enneagram-type-6` |
 | 152 | 14 | 369 | `/enneagram-corner/enneagram-type-7` |
-| 147 | 16 | 1,787 | `/enneagram-corner/enneagram-type-4` |
+| 148 | 16 | 1,787 | `/enneagram-corner/enneagram-type-4` |
 | 141 | 18 | 1,402 | `/enneagram-corner/enneagram-type-9` |
 | 131 | 14 | 1,358 | `/enneagram-corner/enneagram-type-5` |
 | 129 | 15 | 657 | `/enneagram-corner/enneagram-type-8` |
-| 114 | 14 | 307 | `/enneagram-corner/enneagram-type-1` |
+| 115 | 14 | 307 | `/enneagram-corner/enneagram-type-1` |
 | 111 | 17 | 557 | `/enneagram-corner/enneagram-type-2` |
 | 63 | 25 | 1,224 | `/enneagram-corner/relationship-communication-guide` |
 | 56 | 14 | 189 | `/enneagram-corner/enneagram-connecting-lines` |
@@ -275,14 +275,14 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 
 | Impr. | Pos. | In (blog/people) | Out (blog/people) | Title | Page |
 |---|---|---|---|---|---|
-| 15,059 | 10.1 | 171 (28/143) | 16 (16/0) | Enneagram Instinctual Subtypes: Why You Don't Fully Match Your Type | `/enneagram-corner/enneagram-instinctual-subtypes` |
+| 15,059 | 10.1 | 170 (28/142) | 16 (16/0) | Enneagram Instinctual Subtypes: Why You Don't Fully Match Your Type | `/enneagram-corner/enneagram-instinctual-subtypes` |
 | 9,848 | 6.5 | 9 (9/0) | 16 (16/0) | Enneagram and Astrology: Zodiac Sign Comparison Chart | `/enneagram-corner/astrology-and-the-enneagram` |
 | 8,965 | 7.3 | 29 (26/3) | 22 (22/0) | The Enneagram and Mental Illness: Understand Each Type's Predispositi… | `/enneagram-corner/enneagram-and-mental-illness` |
 | 8,836 | 10.0 | 22 (22/0) | 9 (9/0) | The Complete Enneagram Compatibility Matrix: All 45 Type Pairings Dec… | `/enneagram-corner/enneagram-compatibility-matrix` |
 | 8,017 | 8.3 | 4 (4/0) | 9 (9/0) | How Common Is Each Enneagram Type? (Rarest to Most Common, and Why th… | `/enneagram-corner/how-common-is-each-enneagram-type` |
 | 5,785 | 8.7 | 194 (15/179) | 41 (7/34) | Enneagram Wings: Compare All 18 Combinations and Find Your Pattern | `/enneagram-corner/enneagram-wings-complete-guide` |
 | 5,131 | 8.8 | 20 (20/0) | 19 (19/0) | Toxic Traits of Each Enneagram Type (and Which One Is the Worst) | `/enneagram-corner/toxic-traits-of-each-enneagram-type` |
-| 4,266 | 7.2 | 21 (13/8) | 16 (16/0) | Attachment Styles and Enneagram Types: A Map | `/enneagram-corner/attachment-styles-and-enneagram-types` |
+| 4,266 | 7.2 | 21 (13/8) | 17 (17/0) | Attachment Styles and Enneagram Types: A Map | `/enneagram-corner/attachment-styles-and-enneagram-types` |
 | 4,239 | 6.9 | 26 (14/12) | 3 (3/0) | Depression Patterns by Enneagram Type | `/enneagram-corner/depression-patterns-by-enneagram-type` |
 | 3,894 | 30.9 | 23 (23/0) | 40 (40/0) | What's My Enneagram Type? (The 5-Minute Answer You Actually Need) | `/enneagram-corner/enneagram-tldr` |
 | 3,798 | 7.7 | 3 (3/0) | 17 (9/8) | The Kardashian Family Enneagram: How Each Type Built a Billion Dollar… | `/pop-culture/kardashian-family-enneagram-analysis` |
@@ -294,10 +294,10 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | 3,053 | 7.1 | 21 (21/0) | 21 (21/0) | How Each Enneagram Type Manipulates (And How to Spot It) | `/enneagram-corner/how-each-enneagram-type-manipulates` |
 | 2,670 | 8.5 | 12 (12/0) | 17 (17/0) | Love Languages & Enneagram Types: The 45-Combination Compatibility Gu… | `/enneagram-corner/love-languages-and-enneagram-types` |
 | 2,209 | 7.3 | 5 (5/0) | 20 (20/0) | Your Enneagram Guide to Toxic Traits in a Relationship (and the Early… | `/enneagram-corner/toxic-traits-relationships-warning-signs` |
-| 1,816 | 13.3 | 7 (7/0) | 4 (4/0) | Best Free Enneagram Tests (2026): An Honest Comparison | `/enneagram-corner/enneagram-test-comparison-2026` |
-| 1,787 | 38.5 | 147 (51/96) | 16 (16/0) | Enneagram Type 4: Individualist - The Missing Piece | `/enneagram-corner/enneagram-type-4` |
+| 1,816 | 13.3 | 7 (7/0) | 4 (4/0) | Best Free Enneagram Tests (2027): An Honest Comparison | `/enneagram-corner/enneagram-test-comparison-2026` |
+| 1,787 | 38.5 | 148 (51/97) | 16 (16/0) | Enneagram Type 4: Individualist - The Missing Piece | `/enneagram-corner/enneagram-type-4` |
 | 1,761 | 14.7 | 9 (8/1) | 13 (13/0) | Enneagram Careers: Find the Working Conditions That Fit You | `/enneagram-corner/enneagram-types-and-career-choices` |
-| 1,730 | 11.0 | 215 (75/140) | 17 (17/0) | Enneagram Types in Stress: Stress Points, Arrows, and the Loop Undern… | `/enneagram-corner/enneagram-types-in-stress` |
+| 1,730 | 11.0 | 214 (75/139) | 17 (17/0) | Enneagram Types in Stress: Stress Points, Arrows, and the Loop Undern… | `/enneagram-corner/enneagram-types-in-stress` |
 | 1,522 | 10.5 | 18 (18/0) | 6 (6/0) | Is the Enneagram Scientifically Valid? What Research Says | `/enneagram-corner/mental-health/enneagram-science-mental-health` |
 | 1,465 | 25.0 | 172 (56/116) | 15 (15/0) | Enneagram Type 3: Achiever - Success Becomes Identity | `/enneagram-corner/enneagram-type-3` |
 | 1,413 | 8.0 | 10 (5/5) | 15 (15/0) | Enneagram and Addiction: Why Each Type Self-Medicates Differently | `/enneagram-corner/mental-health/enneagram-addiction-recovery-guide` |
@@ -345,7 +345,7 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | 315 | 48.2 | 6 (4/2) | 12 (10/2) | Enneagram Leadership: Why Your Approach Keeps Backfiring | `/enneagram-corner/enneagram-leadership` |
 | 315 | 10.3 | 3 (3/0) | 10 (5/5) | Alex Cooper vs Alix Earle: Why the Mentor-Protegee Pipeline Always Ex… | `/pop-culture/alex-cooper-alix-earle-beef-enneagram-analysis` |
 | 308 | 20.7 | 8 (8/0) | 16 (16/0) | Enneagram vs Myers-Briggs: Which Actually Explains You Better? | `/enneagram-corner/enneagram-vs-meyers-briggs` |
-| 307 | 14.1 | 114 (50/64) | 14 (14/0) | Enneagram Type 1: Perfectionist - The Inner Courtroom | `/enneagram-corner/enneagram-type-1` |
+| 307 | 14.1 | 115 (50/65) | 14 (14/0) | Enneagram Type 1: Perfectionist - The Inner Courtroom | `/enneagram-corner/enneagram-type-1` |
 | 288 | 12.6 | 3 (3/0) | 10 (7/3) | The Psychology of Jeffrey Epstein: Understanding the Dark Helper (Par… | `/pop-culture/epstein-psychology-part-1` |
 | 287 | 9.6 | 8 (8/0) | 17 (9/8) | The AI Wars: Why Personality Types Determine Who Gets to Build God | `/pop-culture/tech-titans-ai-wars` |
 | 285 | 9.8 | 27 (27/0) | 21 (21/0) | The Party Test: What Your Social Style Reveals About Your Type | `/enneagram-corner/enneagram-types-at-party` |
@@ -410,6 +410,7 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | — | — | 4 (4/0) | 6 (6/0) | What Was The Inspiration For 9takes? | `/community/inspiration-for-9takes` |
 | — | — | 4 (4/0) | 5 (5/0) | What Winning Online Arguments Looks Like | `/community/what-winning-online-arguments-looks-like` |
 | — | — | 4 (4/0) | 9 (7/2) | The 90-Day Personality Maxing Blueprint | `/enneagram-corner/90-day-personality-maxing-blueprint` |
+| — | — | 4 (4/0) | 13 (13/0) | Attachment, Frustration, Rejection: Object Relations by Type | `/enneagram-corner/enneagram-object-relations` |
 | — | — | 4 (4/0) | 17 (17/0) | Enneagram Team Building: A Five-Step Workshop for Managers | `/enneagram-corner/enneagram-workplace-team-building` |
 | — | — | 4 (4/0) | 8 (8/0) | Why Your Arguments Keep Repeating (And the Exercises That Actually Fi… | `/how-to-guides/definitive-guide-to-relationship-conflict-part-2` |
 | — | — | 4 (4/0) | 14 (5/9) | Podcast Bros: Inside the Movement That Replaced Mainstream Media | `/pop-culture/podcast-bros-enneagram-analysis` |
@@ -422,7 +423,6 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | — | — | 3 (3/0) | 8 (6/2) | The Hardware and Software of the Mind | `/community/software-and-hardware-of-the-mind` |
 | — | — | 3 (3/0) | 4 (4/0) | Why the Greek vibe? | `/community/why-the-greek-vibe` |
 | — | — | 3 (3/0) | 11 (11/0) | Why Your Enneagram Clients Aren't Changing (And the Homework That Act… | `/enneagram-corner/enneagram-coach-toolkit` |
-| — | — | 3 (3/0) | 13 (13/0) | Attachment, Frustration, Rejection: Object Relations by Type | `/enneagram-corner/enneagram-object-relations` |
 | — | — | 3 (3/0) | 6 (6/0) | Online Dating, Decoded: A Guide for Real Connection | `/enneagram-corner/enneagram-online-dating-guide` |
 | — | — | 3 (3/0) | 5 (5/0) | The Voice in Your Head: Self-Talk by Enneagram Type | `/enneagram-corner/enneagram-positive-self-talk` |
 | — | — | 3 (2/1) | 16 (16/0) | Why People Overshare: Shame, Boundaries, and Safe Spaces | `/enneagram-corner/oversharing-psychology-shame-boundaries` |

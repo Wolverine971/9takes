@@ -310,7 +310,7 @@ She met Jeremy Dufrene in March 2019. He runs Arthur's Airboat Tours in Lafitte,
 
 They married on September 26, 2024.
 
-"Isn't my husband so cute?" she said at Paris Fashion Week, showing him off to photographers. She called him "an honest partner." She's working on a country album — _Stove_ — expected in early 2026. She's been spending time in Nashville with country producer Luke Laird and longtime collaborator Jack Antonoff. The album is more autobiographical than she planned. That's the only reason it's late.
+"Isn't my husband so cute?" she said at Paris Fashion Week, showing him off to photographers. She called him "an honest partner." She's been making a country album, _Stove_, spending time in Nashville with country producer Luke Laird and longtime collaborator Jack Antonoff. It was due in early 2026. By that December it still wasn't out. The songs had turned out [more autobiographical than she expected](https://www.nme.com/news/music/lana-del-rey-has-changed-her-new-album-name-to-stove-and-shared-new-release-date-plans-3887732), she said, and that took more time.
 
 The woman who studied metaphysics to understand why everything ends is now living in a state where the swamps absorb the sky and time moves differently. She is not performing sadness. She seems, by most accounts, at peace.
 

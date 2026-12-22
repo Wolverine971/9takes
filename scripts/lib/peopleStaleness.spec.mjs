@@ -92,6 +92,49 @@ describe('findTimeIssues', () => {
 		expect(issues).toMatchObject([{ kind: 'past_event_in_future_tense', severity: 'high' }]);
 	});
 
+	// Every line below was live on 2026-12-21 and slipped past the scanner.
+	it.each([
+		'Two Tom Holland movies release in July 2026, two weeks apart.',
+		"She's working on a country album, Stove, expected in early 2026.",
+		'The album is expected in 2025.',
+		'She stars opposite Michelle Yeoh in Blade Runner 2099, scheduled for Prime Video in November 2026.',
+		'His next book, F*ck Failure, is scheduled for September 15, 2026 (Simon & Schuster).',
+		'She was in Mother Mary (2026) and stars in Blade Runner 2099, scheduled for Prime Video in November 2026.',
+		'Netflix set Earle Meets World to premiere on September 4, 2026.',
+		'Earle Meets World is an unscripted Netflix series set to premiere September 4, 2026.',
+		'He wears the name on the cover of the album scheduled for release in August 2026.'
+	])('flags a dated announcement: %s', (sentence) => {
+		expect(findTimeIssues(sentence, { asOf: '2026-12-21', writtenOn: '2026-07-01' })).toMatchObject(
+			[{ kind: 'past_event_in_future_tense', severity: 'high' }]
+		);
+	});
+
+	it('ignores description and history that only look like announcements', () => {
+		for (const sentence of [
+			'His Oscar-winning short, The Long Goodbye (2022), opens on a family at a wedding.',
+			'She said in that 2025 interview, and her explanation arrives in the same shape.',
+			'In October 2026 he had two releases in one week.',
+			'She made her Broadway debut in April 2024 and earned a Tony nomination.',
+			'They wore matching outfits at the premiere in December 2025.',
+			'The bill for the founding came due in November 2024.',
+			'The series was set to premiere in November 2026.',
+			'After a 2024 debut, the sequel is set to premiere in March 2027.',
+			'The trial was scheduled for October 13, 2026 and has since moved.',
+			'In August 2023, he launched a campaign to promote their then-upcoming match.'
+		]) {
+			expect(findTimeIssues(sentence, { asOf: '2026-12-21' }), sentence).toEqual([]);
+		}
+	});
+
+	it('ranks a sentence whose date belongs to a past event as low', () => {
+		expect(
+			findTimeIssues(
+				'On November 16, 2026, Amazon named him Bond, in a film Villeneuve will direct.',
+				{ asOf: '2026-12-21' }
+			)
+		).toMatchObject([{ severity: 'low' }]);
+	});
+
 	it('leaves future tense about a future date alone', () => {
 		expect(findTimeIssues('The film will premiere in December 2026.', ctx)).toEqual([]);
 	});

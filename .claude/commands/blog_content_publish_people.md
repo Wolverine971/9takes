@@ -153,6 +153,10 @@ node scripts/generate-chorus.mjs --slug=[person-slug] \
   --question="[exact approved copy]" --publish
 ```
 
+Both commands compare the question with every question already on the site. If it stops with
+`already asked: "..."`, reword it around a different situation. Add `--allow-repeat` only when DJ
+says to publish the repeat anyway.
+
 Then confirm the row actually carries it:
 
 ```bash

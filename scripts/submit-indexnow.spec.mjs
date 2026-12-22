@@ -2,11 +2,13 @@
 import { describe, expect, it, vi } from 'vitest';
 import {
 	buildPayload,
+	fetchLiveSitemap,
 	mergeState,
 	parseArgs,
 	parseSitemap,
 	planSubmission,
-	runIndexNow
+	runIndexNow,
+	toPageUrl
 } from './submit-indexnow.mjs';
 
 const DAY = 24 * 60 * 60 * 1000;
@@ -350,19 +352,88 @@ describe('runIndexNow', () => {
 
 describe('parseArgs', () => {
 	it('defaults to a 7 day window and a real submission', () => {
-		expect(parseArgs([])).toEqual({ days: 7, dryRun: false, force: false });
+		expect(parseArgs([])).toEqual({
+			days: 7,
+			dryRun: false,
+			force: false,
+			live: false,
+			strict: false,
+			urls: []
+		});
 	});
 
 	it('reads --days, --dry-run and --force', () => {
-		expect(parseArgs(['--days=30', '--dry-run', '--force'])).toEqual({
+		expect(parseArgs(['--days=30', '--dry-run', '--force'])).toMatchObject({
 			days: 30,
 			dryRun: true,
 			force: true
 		});
 	});
 
+	it('reads --live, --strict and repeated --url, dropping duplicates and other hosts', () => {
+		expect(
+			parseArgs([
+				'--live',
+				'--strict',
+				'--url=/personality-analysis/zendaya',
+				'--url=https://9takes.com/personality-analysis/zendaya/',
+				'--url=https://example.com/x',
+				'--url='
+			])
+		).toMatchObject({
+			live: true,
+			strict: true,
+			urls: ['https://9takes.com/personality-analysis/zendaya']
+		});
+	});
+
 	it('ignores a nonsense --days rather than submitting nothing', () => {
 		expect(parseArgs(['--days=banana']).days).toBe(7);
 		expect(parseArgs(['--days=0']).days).toBe(7);
+	});
+});
+
+describe('toPageUrl', () => {
+	it('matches the form the sitemap uses, home page included', () => {
+		expect(toPageUrl('/')).toBe('https://9takes.com');
+		expect(toPageUrl('enneagram-test')).toBe('https://9takes.com/enneagram-test');
+		expect(toPageUrl('https://www.9takes.com/a')).toBeNull();
+	});
+});
+
+describe('planSubmission: named pages', () => {
+	it('sends a named page even when its lastmod is old and already submitted', () => {
+		const loc = 'https://9takes.com/personality-analysis/tom-holland';
+		const plan = planSubmission({
+			entries: [
+				{ loc, lastmod: '2026-03-01' },
+				{ loc: 'https://9takes.com/other', lastmod: '2026-09-20' }
+			],
+			state: { lastRunAt: null, urls: { [loc]: '2026-03-01' } },
+			now: NOW,
+			only: [loc, 'https://9takes.com/not-in-sitemap']
+		});
+
+		expect(plan.urls).toEqual([loc]);
+		expect(plan.lastmodByUrl).toEqual({ [loc]: '2026-03-01' });
+	});
+});
+
+describe('fetchLiveSitemap', () => {
+	it('returns the deployed sitemap', async () => {
+		const xml = sitemap([['https://9takes.com/a', '2026-09-19']]);
+		const fetchImpl = vi.fn(async () => new Response(xml));
+
+		await expect(fetchLiveSitemap(fetchImpl)).resolves.toBe(xml);
+		expect(fetchImpl.mock.calls[0][0]).toBe('https://9takes.com/sitemap.xml');
+	});
+
+	it('throws on an error status or a page that is not a sitemap', async () => {
+		await expect(
+			fetchLiveSitemap(vi.fn(async () => new Response('no', { status: 503 })))
+		).rejects.toThrow('HTTP 503');
+		await expect(
+			fetchLiveSitemap(vi.fn(async () => new Response('<html>oops</html>')))
+		).rejects.toThrow('no URLs');
 	});
 });

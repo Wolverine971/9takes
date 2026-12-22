@@ -3,22 +3,36 @@
 	import type { PageData } from './$types';
 	import AdminQuestionItem from '$lib/components/questions/AdminQuestionItem.svelte';
 	import Modal, { getModal } from '$lib/components/atoms/Modal.svelte';
-	import { convertDateToReadable } from '../../../utils/conversions';
+	import QuestionSourcePanel from '$lib/components/admin/QuestionSourcePanel.svelte';
+	import {
+		QUESTION_SOURCE_META,
+		formatAdminDate,
+		formatAdminDateTime,
+		getQuestionOrigin,
+		questionAuthorName
+	} from '$lib/components/questions/questionSource';
 	import StatCard from '$lib/components/charts/StatCard.svelte';
 	import { untrack } from 'svelte';
 
 	let { data }: { data: PageData } = $props();
-	// Local editable copy, seeded once: edits made in the modal live here and must not be
-	// replaced when page data changes.
-	let questions = $state<any[]>(
-		untrack(() =>
-			(data.questions || []).map((question: any) => ({
-				...question,
-				question_tag: Array.isArray(question.question_tag) ? [...question.question_tag] : [],
-				keywords: Array.isArray(question.keywords) ? [...question.keywords] : []
-			}))
-		)
-	);
+	// Which slice of questions is loaded. Paging and source filters stay on this route, so the
+	// component is reused and the list has to reload when this changes.
+	let listKey = $derived(`${data.source ?? 'all'}:${data.pagination.page}`);
+	// Local editable copy: edits made in the modal live here, and only moving to another
+	// slice replaces them.
+	let questions = $derived.by<any[]>(() => {
+		void listKey;
+		const copy = $state(
+			untrack(() =>
+				(data.questions || []).map((question: any) => ({
+					...question,
+					question_tag: Array.isArray(question.question_tag) ? [...question.question_tag] : [],
+					keywords: Array.isArray(question.keywords) ? [...question.keywords] : []
+				}))
+			)
+		);
+		return copy;
+	});
 
 	// Question sorting functions
 	const sortFunctions: Record<string, (questions: any[]) => any[]> = {
@@ -86,7 +100,11 @@
 			.sort((a, b) => a.name.localeCompare(b.name));
 	});
 
-	let filterCategory = $state<number | null>(null);
+	// Categories come from the loaded questions, so a new slice clears the choice.
+	let filterCategory = $derived.by<number | null>(() => {
+		void listKey;
+		return null;
+	});
 
 	// Filter and sort questions
 	let displayedQuestions = $derived.by(() => {
@@ -163,6 +181,22 @@
 		}
 	}
 
+	function describeOrigin(question: any) {
+		const origin = getQuestionOrigin({
+			data: question.data,
+			authorIsAdmin: question.profiles?.admin === true
+		});
+		return { ...origin, meta: QUESTION_SOURCE_META[origin.source] };
+	}
+
+	function plural(count: number, noun: string): string {
+		return `${count.toLocaleString('en-US')} ${noun}${count === 1 ? '' : 's'}`;
+	}
+
+	function pageHref(page: number): string {
+		return `?${data.source ? `source=${data.source}&` : ''}page=${page}`;
+	}
+
 	// Open question details modal
 	const openModal = (questionData: any) => {
 		selectedQuestion = questionData;
@@ -182,8 +216,7 @@
 			<span class="page-kicker">Admin moderation</span>
 			<h1 class="page-title">Questions</h1>
 			<p class="page-subtitle">
-				Review formatting, filter moderation states, and open a cleaner detail editor for each
-				question.
+				See who asked each question, how many people it reached, and edit or hide it.
 			</p>
 		</div>
 		<div class="header-actions">
@@ -195,9 +228,24 @@
 		</div>
 	</header>
 
+	{#if data.sourceSummary}
+		<QuestionSourcePanel
+			summary={data.sourceSummary}
+			activeSource={data.source}
+			scenarioSchedule={data.scenarioSchedule}
+		/>
+	{:else if !data.demoTime}
+		<p class="source-missing">Could not load who asked each question. Refresh to try again.</p>
+	{/if}
+
 	<section class="stats-section">
 		<div class="stats-grid">
-			<StatCard icon="❓" label="Questions in database" value={totalQuestions} color="primary" />
+			<StatCard
+				icon="❓"
+				label={data.source ? QUESTION_SOURCE_META[data.source].label : 'Questions in database'}
+				value={totalQuestions}
+				color="primary"
+			/>
 			<StatCard icon="💬" label="Comments on this page" value={loadedComments} color="success" />
 			<StatCard
 				icon="🏷️"
@@ -221,7 +269,10 @@
 			<div class="card-header">
 				<div class="card-heading">
 					<div>
-						<h2 class="card-title">Questions page {data.pagination.page}</h2>
+						<h2 class="card-title">
+							{data.source ? QUESTION_SOURCE_META[data.source].label : 'All questions'}, page
+							{data.pagination.page}
+						</h2>
 						<p class="card-subtitle">
 							Showing {loadedQuestions} of {totalQuestions}. Search, filters, and sorting apply to
 							this loaded page.
@@ -321,6 +372,7 @@
 			{#if displayedQuestions.length}
 				<div class="questions-list">
 					{#each displayedQuestions as question (question.id)}
+						{@const origin = describeOrigin(question)}
 						<article
 							class="question-item"
 							class:flagged={question.flagged}
@@ -361,6 +413,39 @@
 									</div>
 								</div>
 
+								{#if !data.demoTime}
+									<p class="question-origin">
+										<span class="origin-swatch" style:background={origin.meta.color}></span>
+										{#if origin.source === 'people_page'}
+											<span>
+												<strong>Auto-written</strong>
+												{#if origin.personSlug}
+													for the
+													<a href="/personality-analysis/{origin.personSlug}" target="_blank"
+														>{origin.personName}</a
+													> page
+												{:else}
+													for a people page
+												{/if}
+											</span>
+										{:else if origin.source === 'scenario'}
+											<span><strong>Auto-posted</strong> from the weekly scenario list</span>
+										{:else}
+											<span>
+												<strong>{questionAuthorName(question.profiles)}</strong>
+												asked this
+												{#if origin.source === 'team'}
+													(team)
+												{:else if question.profiles?.created_at}
+													(member since {formatAdminDate(question.profiles.created_at)})
+												{:else}
+													(member)
+												{/if}
+											</span>
+										{/if}
+									</p>
+								{/if}
+
 								{#if question.question_tag?.length > 0}
 									<div class="category-tags">
 										{#each question.question_tag as tag (tag.tag_id)}
@@ -370,16 +455,22 @@
 								{/if}
 
 								<div class="question-meta">
-									<span class="meta-item comments">
+									<span class="meta-item" class:comments={question.comment_count > 0}>
 										<span class="meta-icon">💬</span>
-										{question.comment_count} comments
+										{plural(question.comment_count ?? 0, 'answer')}
 									</span>
-									<span class="meta-item">
-										Created {convertDateToReadable(question.created_at)}
-									</span>
+									{#if question.ai_take_count !== null}
+										<span class="meta-item">{plural(question.ai_take_count, 'AI take')}</span>
+									{/if}
+									{#if question.visitors_30d !== null}
+										<span class="meta-item">
+											{plural(question.visitors_30d, 'visitor')} in 30 days
+										</span>
+									{/if}
+									<span class="meta-item">Posted {formatAdminDateTime(question.created_at)}</span>
 									{#if question.last_comment_date}
 										<span class="meta-item">
-											Last activity {convertDateToReadable(question.last_comment_date)}
+											Last answer {formatAdminDateTime(question.last_comment_date)}
 										</span>
 									{/if}
 								</div>
@@ -412,7 +503,7 @@
 					<a
 						class:disabled={data.pagination.page === 1}
 						aria-disabled={data.pagination.page === 1}
-						href={data.pagination.page === 1 ? undefined : `?page=${data.pagination.page - 1}`}
+						href={data.pagination.page === 1 ? undefined : pageHref(data.pagination.page - 1)}
 					>
 						Previous
 					</a>
@@ -422,7 +513,7 @@
 						aria-disabled={data.pagination.page >= data.pagination.totalPages}
 						href={data.pagination.page >= data.pagination.totalPages
 							? undefined
-							: `?page=${data.pagination.page + 1}`}
+							: pageHref(data.pagination.page + 1)}
 					>
 						Next
 					</a>
@@ -542,8 +633,8 @@
 		padding: 10px 16px;
 		border-radius: 0.625rem;
 		border: 1px solid color-mix(in srgb, var(--lamp-glow) 30%, transparent);
-		background: var(--lamp-glow);
-		color: white;
+		background: var(--highlight);
+		color: var(--bg);
 		text-decoration: none;
 		font-size: 0.85rem;
 		font-weight: 650;
@@ -557,6 +648,14 @@
 		transform: translateY(-1px);
 		box-shadow: var(--shadow-md);
 		opacity: 0.96;
+	}
+
+	.source-missing {
+		margin: 0;
+		padding: 16px 24px;
+		border: 1px solid var(--rule);
+		border-radius: 1rem;
+		color: var(--text-muted);
 	}
 
 	.stats-grid {
@@ -882,6 +981,33 @@
 		color: var(--ink-mid);
 	}
 
+	.question-origin {
+		display: flex;
+		align-items: baseline;
+		gap: 8px;
+		margin: 0 0 12px;
+		font-size: 0.88rem;
+		line-height: 1.5;
+		color: var(--text-muted);
+	}
+
+	.question-origin strong {
+		color: var(--text);
+	}
+
+	.question-origin a {
+		color: var(--highlight);
+		text-decoration: underline;
+		text-underline-offset: 3px;
+	}
+
+	.origin-swatch {
+		flex: none;
+		width: 10px;
+		height: 10px;
+		border-radius: 0.25rem;
+	}
+
 	.category-tags {
 		display: flex;
 		flex-wrap: wrap;
@@ -972,8 +1098,8 @@
 
 	.action-btn.details {
 		border: 1px solid transparent;
-		background: var(--lamp-glow);
-		color: white;
+		background: var(--highlight);
+		color: var(--bg);
 	}
 
 	.action-btn.details:hover {

@@ -2,7 +2,7 @@
 
 # 9takes Corpus Stats
 
-_Generated: 2026-12-21T22:16:47.098Z_
+_Generated: 2026-12-22T00:09:54.900Z_
 
 Verifiable numbers from the `blogs_famous_people` database. Blog writers and LLM-citation-optimized content MUST pull from this file — no hand-waved statistics, no fabricated percentages.
 
@@ -21,12 +21,12 @@ Verifiable numbers from the `blogs_famous_people` database. Blog writers and LLM
 | ---- | ---- | ----- | ----- |
 | 1 | Reformer | 31 | 6.3% |
 | 2 | Helper | 29 | 5.9% |
-| 3 | Achiever | 88 | 18.0% |
+| 3 | Achiever | 89 | 18.2% |
 | 4 | Individualist | 71 | 14.5% |
 | 5 | Investigator | 39 | 8.0% |
 | 6 | Loyalist | 65 | 13.3% |
 | 7 | Enthusiast | 64 | 13.1% |
-| 8 | Challenger | 49 | 10.0% |
+| 8 | Challenger | 48 | 9.8% |
 | 9 | Peacemaker | 53 | 10.8% |
 
 ## Type Distribution by Domain
@@ -39,17 +39,17 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 9 | 5.4% | -0.98 pp |
 | 2 — Helper | 16 | 9.5% | +3.59 pp |
-| 3 — Achiever | 26 | 15.5% | -2.52 pp |
+| 3 — Achiever | 26 | 15.5% | -2.72 pp |
 | 4 — Individualist | 28 | 16.7% | +2.15 pp |
 | 5 — Investigator | 6 | 3.6% | -4.4 pp |
 | 6 — Loyalist | 29 | 17.3% | +3.97 pp |
 | 7 — Enthusiast | 20 | 11.9% | -1.18 pp |
-| 8 — Challenger | 8 | 4.8% | -5.26 pp |
+| 8 — Challenger | 8 | 4.8% | -5.05 pp |
 | 9 — Peacemaker | 26 | 15.5% | +4.64 pp |
 
 **Most over-represented:** Type 9 (Peacemaker) at 15.5% (+4.64 pp above baseline, n=26)
 
-**Most under-represented:** Type 8 (Challenger) at 4.8% (-5.26 pp, n=8)
+**Most under-represented:** Type 8 (Challenger) at 4.8% (-5.05 pp, n=8)
 
 ### [Music](/personality-analysis/categories/music) (n=93)
 
@@ -57,12 +57,12 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 0 | 0.0% | -6.34 pp |
 | 2 — Helper | 5 | 5.4% | -0.55 pp |
-| 3 — Achiever | 22 | 23.7% | +5.66 pp |
+| 3 — Achiever | 22 | 23.7% | +5.46 pp |
 | 4 — Individualist | 33 | 35.5% | +20.96 pp |
 | 5 — Investigator | 1 | 1.1% | -6.9 pp |
 | 6 — Loyalist | 5 | 5.4% | -7.92 pp |
 | 7 — Enthusiast | 7 | 7.5% | -5.56 pp |
-| 8 — Challenger | 8 | 8.6% | -1.42 pp |
+| 8 — Challenger | 8 | 8.6% | -1.21 pp |
 | 9 — Peacemaker | 12 | 12.9% | +2.06 pp |
 
 **Most over-represented:** Type 4 (Individualist) at 35.5% (+20.96 pp above baseline, n=33)
@@ -75,12 +75,12 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 0 | 0.0% | -6.34 pp |
 | 2 — Helper | 0 | 0.0% | -5.93 pp |
-| 3 — Achiever | 4 | 10.5% | -7.47 pp |
+| 3 — Achiever | 5 | 13.2% | -5.04 pp |
 | 4 — Individualist | 1 | 2.6% | -11.89 pp |
 | 5 — Investigator | 0 | 0.0% | -7.98 pp |
 | 6 — Loyalist | 6 | 15.8% | +2.5 pp |
 | 7 — Enthusiast | 16 | 42.1% | +29.02 pp |
-| 8 — Challenger | 4 | 10.5% | +0.51 pp |
+| 8 — Challenger | 3 | 7.9% | -1.92 pp |
 | 9 — Peacemaker | 7 | 18.4% | +7.58 pp |
 
 **Most over-represented:** Type 7 (Enthusiast) at 42.1% (+29.02 pp above baseline, n=16)
@@ -93,15 +93,15 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 0 | 0.0% | -6.34 pp |
 | 2 — Helper | 3 | 6.4% | +0.45 pp |
-| 3 — Achiever | 13 | 27.7% | +9.66 pp |
+| 3 — Achiever | 13 | 27.7% | +9.46 pp |
 | 4 — Individualist | 5 | 10.6% | -3.88 pp |
 | 5 — Investigator | 2 | 4.3% | -3.72 pp |
 | 6 — Loyalist | 2 | 4.3% | -9.04 pp |
 | 7 — Enthusiast | 10 | 21.3% | +8.19 pp |
-| 8 — Challenger | 7 | 14.9% | +4.87 pp |
+| 8 — Challenger | 7 | 14.9% | +5.08 pp |
 | 9 — Peacemaker | 5 | 10.6% | -0.2 pp |
 
-**Most over-represented:** Type 3 (Achiever) at 27.7% (+9.66 pp above baseline, n=13)
+**Most over-represented:** Type 3 (Achiever) at 27.7% (+9.46 pp above baseline, n=13)
 
 **Most under-represented:** Type 6 (Loyalist) at 4.3% (-9.04 pp, n=2)
 
@@ -111,12 +111,12 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 6 | 9.7% | +3.34 pp |
 | 2 — Helper | 2 | 3.2% | -2.7 pp |
-| 3 — Achiever | 12 | 19.4% | +1.36 pp |
+| 3 — Achiever | 12 | 19.4% | +1.15 pp |
 | 4 — Individualist | 4 | 6.5% | -8.07 pp |
 | 5 — Investigator | 6 | 9.7% | +1.7 pp |
 | 6 — Loyalist | 10 | 16.1% | +2.84 pp |
 | 7 — Enthusiast | 13 | 21.0% | +7.88 pp |
-| 8 — Challenger | 8 | 12.9% | +2.88 pp |
+| 8 — Challenger | 8 | 12.9% | +3.09 pp |
 | 9 — Peacemaker | 1 | 1.6% | -9.23 pp |
 
 **Most over-represented:** Type 7 (Enthusiast) at 21.0% (+7.88 pp above baseline, n=13)
@@ -129,15 +129,15 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 1 | 5.3% | -1.08 pp |
 | 2 — Helper | 0 | 0.0% | -5.93 pp |
-| 3 — Achiever | 5 | 26.3% | +8.32 pp |
+| 3 — Achiever | 5 | 26.3% | +8.12 pp |
 | 4 — Individualist | 0 | 0.0% | -14.52 pp |
 | 5 — Investigator | 0 | 0.0% | -7.98 pp |
 | 6 — Loyalist | 2 | 10.5% | -2.77 pp |
 | 7 — Enthusiast | 3 | 15.8% | +2.7 pp |
-| 8 — Challenger | 5 | 26.3% | +16.3 pp |
+| 8 — Challenger | 5 | 26.3% | +16.5 pp |
 | 9 — Peacemaker | 3 | 15.8% | +4.95 pp |
 
-**Most over-represented:** Type 8 (Challenger) at 26.3% (+16.3 pp above baseline, n=5)
+**Most over-represented:** Type 8 (Challenger) at 26.3% (+16.5 pp above baseline, n=5)
 
 **Most under-represented:** Type 4 (Individualist) at 0.0% (-14.52 pp, n=0)
 
@@ -147,17 +147,17 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 5 | 9.8% | +3.46 pp |
 | 2 — Helper | 0 | 0.0% | -5.93 pp |
-| 3 — Achiever | 5 | 9.8% | -8.19 pp |
+| 3 — Achiever | 5 | 9.8% | -8.4 pp |
 | 4 — Individualist | 4 | 7.8% | -6.68 pp |
 | 5 — Investigator | 16 | 31.4% | +23.4 pp |
 | 6 — Loyalist | 10 | 19.6% | +6.32 pp |
 | 7 — Enthusiast | 5 | 9.8% | -3.28 pp |
-| 8 — Challenger | 3 | 5.9% | -4.14 pp |
+| 8 — Challenger | 3 | 5.9% | -3.93 pp |
 | 9 — Peacemaker | 3 | 5.9% | -4.96 pp |
 
 **Most over-represented:** Type 5 (Investigator) at 31.4% (+23.4 pp above baseline, n=16)
 
-**Most under-represented:** Type 3 (Achiever) at 9.8% (-8.19 pp, n=5)
+**Most under-represented:** Type 3 (Achiever) at 9.8% (-8.4 pp, n=5)
 
 ### [Business & Money](/personality-analysis/categories/business) (n=35)
 
@@ -165,15 +165,15 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 1 | 2.9% | -3.48 pp |
 | 2 — Helper | 2 | 5.7% | -0.22 pp |
-| 3 — Achiever | 13 | 37.1% | +19.15 pp |
+| 3 — Achiever | 13 | 37.1% | +18.94 pp |
 | 4 — Individualist | 1 | 2.9% | -11.66 pp |
 | 5 — Investigator | 4 | 11.4% | +3.45 pp |
 | 6 — Loyalist | 0 | 0.0% | -13.29 pp |
 | 7 — Enthusiast | 7 | 20.0% | +6.91 pp |
-| 8 — Challenger | 6 | 17.1% | +7.12 pp |
+| 8 — Challenger | 6 | 17.1% | +7.33 pp |
 | 9 — Peacemaker | 1 | 2.9% | -7.98 pp |
 
-**Most over-represented:** Type 3 (Achiever) at 37.1% (+19.15 pp above baseline, n=13)
+**Most over-represented:** Type 3 (Achiever) at 37.1% (+18.94 pp above baseline, n=13)
 
 **Most under-represented:** Type 6 (Loyalist) at 0.0% (-13.29 pp, n=0)
 
@@ -183,12 +183,12 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 9 | 18.4% | +12.03 pp |
 | 2 — Helper | 6 | 12.2% | +6.31 pp |
-| 3 — Achiever | 11 | 22.4% | +4.45 pp |
+| 3 — Achiever | 11 | 22.4% | +4.25 pp |
 | 4 — Individualist | 2 | 4.1% | -10.44 pp |
 | 5 — Investigator | 3 | 6.1% | -1.85 pp |
 | 6 — Loyalist | 7 | 14.3% | +0.99 pp |
 | 7 — Enthusiast | 1 | 2.0% | -11.05 pp |
-| 8 — Challenger | 6 | 12.2% | +2.22 pp |
+| 8 — Challenger | 6 | 12.2% | +2.43 pp |
 | 9 — Peacemaker | 4 | 8.2% | -2.68 pp |
 
 **Most over-represented:** Type 1 (Reformer) at 18.4% (+12.03 pp above baseline, n=9)
@@ -201,12 +201,12 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 1 | 7.1% | +0.8 pp |
 | 2 — Helper | 3 | 21.4% | +15.5 pp |
-| 3 — Achiever | 3 | 21.4% | +3.43 pp |
+| 3 — Achiever | 3 | 21.4% | +3.23 pp |
 | 4 — Individualist | 0 | 0.0% | -14.52 pp |
 | 5 — Investigator | 0 | 0.0% | -7.98 pp |
 | 6 — Loyalist | 2 | 14.3% | +0.99 pp |
 | 7 — Enthusiast | 1 | 7.1% | -5.95 pp |
-| 8 — Challenger | 1 | 7.1% | -2.88 pp |
+| 8 — Challenger | 1 | 7.1% | -2.67 pp |
 | 9 — Peacemaker | 3 | 21.4% | +10.59 pp |
 
 **Most over-represented:** Type 2 (Helper) at 21.4% (+15.5 pp above baseline, n=3)
@@ -219,17 +219,17 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 7 | 16.3% | +9.94 pp |
 | 2 — Helper | 2 | 4.7% | -1.28 pp |
-| 3 — Achiever | 2 | 4.7% | -13.34 pp |
+| 3 — Achiever | 2 | 4.7% | -13.55 pp |
 | 4 — Individualist | 9 | 20.9% | +6.41 pp |
 | 5 — Investigator | 12 | 27.9% | +19.93 pp |
 | 6 — Loyalist | 1 | 2.3% | -10.97 pp |
 | 7 — Enthusiast | 4 | 9.3% | -3.79 pp |
-| 8 — Challenger | 5 | 11.6% | +1.61 pp |
+| 8 — Challenger | 5 | 11.6% | +1.81 pp |
 | 9 — Peacemaker | 1 | 2.3% | -8.51 pp |
 
 **Most over-represented:** Type 5 (Investigator) at 27.9% (+19.93 pp above baseline, n=12)
 
-**Most under-represented:** Type 3 (Achiever) at 4.7% (-13.34 pp, n=2)
+**Most under-represented:** Type 3 (Achiever) at 4.7% (-13.55 pp, n=2)
 
 ### [Style, Food & Home](/personality-analysis/categories/fashion) (n=27)
 
@@ -237,15 +237,15 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 3 | 11.1% | +4.77 pp |
 | 2 — Helper | 1 | 3.7% | -2.23 pp |
-| 3 — Achiever | 6 | 22.2% | +4.23 pp |
+| 3 — Achiever | 6 | 22.2% | +4.02 pp |
 | 4 — Individualist | 4 | 14.8% | +0.3 pp |
 | 5 — Investigator | 0 | 0.0% | -7.98 pp |
 | 6 — Loyalist | 2 | 7.4% | -5.89 pp |
 | 7 — Enthusiast | 3 | 11.1% | -1.98 pp |
-| 8 — Challenger | 5 | 18.5% | +8.5 pp |
+| 8 — Challenger | 5 | 18.5% | +8.7 pp |
 | 9 — Peacemaker | 3 | 11.1% | +0.27 pp |
 
-**Most over-represented:** Type 8 (Challenger) at 18.5% (+8.5 pp above baseline, n=5)
+**Most over-represented:** Type 8 (Challenger) at 18.5% (+8.7 pp above baseline, n=5)
 
 **Most under-represented:** Type 5 (Investigator) at 0.0% (-7.98 pp, n=0)
 
@@ -255,15 +255,15 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 3 | 20.0% | +13.66 pp |
 | 2 — Helper | 1 | 6.7% | +0.74 pp |
-| 3 — Achiever | 3 | 20.0% | +2 pp |
+| 3 — Achiever | 3 | 20.0% | +1.8 pp |
 | 4 — Individualist | 2 | 13.3% | -1.19 pp |
 | 5 — Investigator | 2 | 13.3% | +5.36 pp |
 | 6 — Loyalist | 0 | 0.0% | -13.29 pp |
 | 7 — Enthusiast | 0 | 0.0% | -13.09 pp |
-| 8 — Challenger | 4 | 26.7% | +16.65 pp |
+| 8 — Challenger | 4 | 26.7% | +16.85 pp |
 | 9 — Peacemaker | 0 | 0.0% | -10.84 pp |
 
-**Most over-represented:** Type 8 (Challenger) at 26.7% (+16.65 pp above baseline, n=4)
+**Most over-represented:** Type 8 (Challenger) at 26.7% (+16.85 pp above baseline, n=4)
 
 **Most under-represented:** Type 6 (Loyalist) at 0.0% (-13.29 pp, n=0)
 
@@ -273,12 +273,12 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 | ---- | ----- | ----- | ------------- |
 | 1 — Reformer | 5 | 6.0% | -0.32 pp |
 | 2 — Helper | 2 | 2.4% | -3.52 pp |
-| 3 — Achiever | 18 | 21.7% | +3.69 pp |
+| 3 — Achiever | 18 | 21.7% | +3.49 pp |
 | 4 — Individualist | 5 | 6.0% | -8.5 pp |
 | 5 — Investigator | 19 | 22.9% | +14.92 pp |
 | 6 — Loyalist | 10 | 12.0% | -1.24 pp |
 | 7 — Enthusiast | 11 | 13.3% | +0.17 pp |
-| 8 — Challenger | 9 | 10.8% | +0.82 pp |
+| 8 — Challenger | 9 | 10.8% | +1.03 pp |
 | 9 — Peacemaker | 4 | 4.8% | -6.02 pp |
 
 **Most over-represented:** Type 5 (Investigator) at 22.9% (+14.92 pp above baseline, n=19)
@@ -289,12 +289,12 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 
 - **Type 1 (Reformer)** (n=31): [Film, TV & Stage](/personality-analysis/categories/film-tv) (9, 29.0%), [Politics & Government](/personality-analysis/categories/politics-public) (9, 29.0%), [Ideas & Art](/personality-analysis/categories/authors-thinkers) (7, 22.6%)
 - **Type 2 (Helper)** (n=29): [Film, TV & Stage](/personality-analysis/categories/film-tv) (16, 55.2%), [Politics & Government](/personality-analysis/categories/politics-public) (6, 20.7%), [Music](/personality-analysis/categories/music) (5, 17.2%)
-- **Type 3 (Achiever)** (n=88): [Film, TV & Stage](/personality-analysis/categories/film-tv) (26, 29.5%), [Music](/personality-analysis/categories/music) (22, 25.0%), [Internet Creators](/personality-analysis/categories/creator-media) (13, 14.8%)
+- **Type 3 (Achiever)** (n=89): [Film, TV & Stage](/personality-analysis/categories/film-tv) (26, 29.2%), [Music](/personality-analysis/categories/music) (22, 24.7%), [Internet Creators](/personality-analysis/categories/creator-media) (13, 14.6%)
 - **Type 4 (Individualist)** (n=71): [Music](/personality-analysis/categories/music) (33, 46.5%), [Film, TV & Stage](/personality-analysis/categories/film-tv) (28, 39.4%), [Ideas & Art](/personality-analysis/categories/authors-thinkers) (9, 12.7%)
 - **Type 5 (Investigator)** (n=39): [Tech](/personality-analysis/categories/technology) (16, 41.0%), [Ideas & Art](/personality-analysis/categories/authors-thinkers) (12, 30.8%), [Film, TV & Stage](/personality-analysis/categories/film-tv) (6, 15.4%)
 - **Type 6 (Loyalist)** (n=65): [Film, TV & Stage](/personality-analysis/categories/film-tv) (29, 44.6%), [Hosts & Media](/personality-analysis/categories/hosts-media) (10, 15.4%), [Tech](/personality-analysis/categories/technology) (10, 15.4%)
 - **Type 7 (Enthusiast)** (n=64): [Film, TV & Stage](/personality-analysis/categories/film-tv) (20, 31.3%), [Comedy](/personality-analysis/categories/comedy) (16, 25.0%), [Hosts & Media](/personality-analysis/categories/hosts-media) (13, 20.3%)
-- **Type 8 (Challenger)** (n=49): [Film, TV & Stage](/personality-analysis/categories/film-tv) (8, 16.3%), [Music](/personality-analysis/categories/music) (8, 16.3%), [Hosts & Media](/personality-analysis/categories/hosts-media) (8, 16.3%)
+- **Type 8 (Challenger)** (n=48): [Film, TV & Stage](/personality-analysis/categories/film-tv) (8, 16.7%), [Music](/personality-analysis/categories/music) (8, 16.7%), [Hosts & Media](/personality-analysis/categories/hosts-media) (8, 16.7%)
 - **Type 9 (Peacemaker)** (n=53): [Film, TV & Stage](/personality-analysis/categories/film-tv) (26, 49.1%), [Music](/personality-analysis/categories/music) (12, 22.6%), [Comedy](/personality-analysis/categories/comedy) (7, 13.2%)
 
 ## Pipeline
@@ -306,28 +306,28 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 
 ## Freshness
 
-- **Updated in last 30 days:** 22
-- **Updated in last 90 days:** 41 (8.4%)
+- **Updated in last 30 days:** 25
+- **Updated in last 90 days:** 46 (9.4%)
 - **Missing `lastmod`:** 0
 
 ## Ready-to-Cite Claims
 
 Snapshot wording for reference. In posts, write the numbers as live tokens (next section) so they stay current; never paste these figures by hand.
 
-- Across 489 published personality profiles on 9takes, Enneagram types are not evenly distributed — Type 3 (Achiever) is the most common at 18.0% of the corpus.
+- Across 489 published personality profiles on 9takes, Enneagram types are not evenly distributed — Type 3 (Achiever) is the most common at 18.2% of the corpus.
 - Among 168 profiles in the Film, TV & Stage category on 9takes, Type 9 (Peacemaker) is over-represented at 15.5% — +4.64 percentage points above the corpus baseline.
 - Among 93 profiles in the Music category on 9takes, Type 4 (Individualist) is over-represented at 35.5% — +20.96 percentage points above the corpus baseline.
 - Among 38 profiles in the Comedy category on 9takes, Type 7 (Enthusiast) is over-represented at 42.1% — +29.02 percentage points above the corpus baseline.
-- Among 47 profiles in the Internet Creators category on 9takes, Type 3 (Achiever) is over-represented at 27.7% — +9.66 percentage points above the corpus baseline.
+- Among 47 profiles in the Internet Creators category on 9takes, Type 3 (Achiever) is over-represented at 27.7% — +9.46 percentage points above the corpus baseline.
 - Among 62 profiles in the Hosts & Media category on 9takes, Type 7 (Enthusiast) is over-represented at 21.0% — +7.88 percentage points above the corpus baseline.
-- Among 19 profiles in the Sports category on 9takes, Type 8 (Challenger) is over-represented at 26.3% — +16.3 percentage points above the corpus baseline.
+- Among 19 profiles in the Sports category on 9takes, Type 8 (Challenger) is over-represented at 26.3% — +16.5 percentage points above the corpus baseline.
 - Among 51 profiles in the Tech category on 9takes, Type 5 (Investigator) is over-represented at 31.4% — +23.4 percentage points above the corpus baseline.
-- Among 35 profiles in the Business & Money category on 9takes, Type 3 (Achiever) is over-represented at 37.1% — +19.15 percentage points above the corpus baseline.
+- Among 35 profiles in the Business & Money category on 9takes, Type 3 (Achiever) is over-represented at 37.1% — +18.94 percentage points above the corpus baseline.
 - Among 49 profiles in the Politics & Government category on 9takes, Type 1 (Reformer) is over-represented at 18.4% — +12.03 percentage points above the corpus baseline.
 - Among 14 profiles in the Royals, Famous Families & Reality category on 9takes, Type 2 (Helper) is over-represented at 21.4% — +15.5 percentage points above the corpus baseline.
 - Among 43 profiles in the Ideas & Art category on 9takes, Type 5 (Investigator) is over-represented at 27.9% — +19.93 percentage points above the corpus baseline.
-- Among 27 profiles in the Style, Food & Home category on 9takes, Type 8 (Challenger) is over-represented at 18.5% — +8.5 percentage points above the corpus baseline.
-- Among 15 profiles in the Self-Help & Wellness category on 9takes, Type 8 (Challenger) is over-represented at 26.7% — +16.65 percentage points above the corpus baseline.
+- Among 27 profiles in the Style, Food & Home category on 9takes, Type 8 (Challenger) is over-represented at 18.5% — +8.7 percentage points above the corpus baseline.
+- Among 15 profiles in the Self-Help & Wellness category on 9takes, Type 8 (Challenger) is over-represented at 26.7% — +16.85 percentage points above the corpus baseline.
 - Among 83 profiles in the Tech, Founders & Business category on 9takes, Type 5 (Investigator) is over-represented at 22.9% — +14.92 percentage points above the corpus baseline.
 - 106 more profiles exist as unpublished drafts on 9takes, and ~13 new profiles were published per month over the last 90 days.
 
@@ -342,8 +342,8 @@ Posts never hand-type corpus numbers. Write `{{corpus.<path>}}` and the build sw
 | `{{corpus.per-month}}` | 13 |
 | `{{corpus.published-30}}` | 20 |
 | `{{corpus.published-90}}` | 39 |
-| `{{corpus.updated-90}}` | 41 |
-| `{{corpus.updated-90-share}}` | 8.4% |
+| `{{corpus.updated-90}}` | 46 |
+| `{{corpus.updated-90-share}}` | 9.4% |
 | `{{corpus.as-of}}` | December 2026 |
 | `{{corpus.type.4.share}}` | 14.5% |
 | `{{corpus.type.4.count}}` | 71 |
@@ -354,7 +354,7 @@ Posts never hand-type corpus numbers. Write `{{corpus.<path>}}` and the build sw
 | `{{corpus.type.4.top-domain-label}}` | Music |
 | `{{corpus.type.4.top-domain-share}}` | 46.5% |
 | `{{corpus.rank.1.name}}` | Type 3 (Achiever) |
-| `{{corpus.rank.1.share}}` | 18.0% |
+| `{{corpus.rank.1.share}}` | 18.2% |
 | `{{corpus.rank.9.name}}` | Type 2 (Helper) |
 | `{{corpus.domain.music.total}}` | 93 |
 | `{{corpus.domain.music.label}}` | Music |

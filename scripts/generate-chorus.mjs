@@ -15,6 +15,10 @@
 //     --publish
 //       # Publish exact human-reviewed copy and generate its nine takes.
 //   node scripts/generate-chorus.mjs --limit=20       # dry-run candidate batch
+//
+// Every question is checked against every question already on the site, and a near repeat is
+// rejected (scripts/lib/questionRepeats.mjs). --allow-repeat skips that check for exact
+// human-reviewed copy only.
 //   CHORUS_QUESTION_MODEL=anthropic/claude-sonnet-5.5 node scripts/generate-chorus.mjs
 
 import { readFileSync } from 'fs';
@@ -25,8 +29,15 @@ import {
 	RESPONSE_PROVEN_EXAMPLES,
 	assertQuestionQuality,
 	inspectQuestion,
-	sceneSeedsFor
+	lifeAreasFor
 } from './question-quality.mjs';
+import {
+	buildRepeatSystemPrompt,
+	buildRepeatUserPrompt,
+	findWordingRepeat,
+	readRepeatVerdicts
+} from './lib/questionRepeats.mjs';
+import { DEFAULT_HOST_USER_ID } from '../src/lib/hostUserId.js';
 
 dotenv.config({ path: '.env.local' });
 dotenv.config();
@@ -66,7 +77,9 @@ const ONLY = (args.find((a) => a.startsWith('--only='))?.slice('--only='.length)
 // Extra questions the model must not reproduce, one per line. Used to carry
 // already-chosen copy from a previous partial run into this one's avoid-list.
 const AVOID_FILE = args.find((a) => a.startsWith('--avoid-file='))?.slice('--avoid-file='.length);
-const CONCURRENCY = Number(process.env.CHORUS_CONCURRENCY) || 3;
+const ALLOW_REPEAT = args.includes('--allow-repeat');
+// Fresh sets of eight candidates to try before giving up on a person.
+const MAX_SLATES = 5;
 
 if (PUBLISH && (!SLUG || (!REVIEWED_QUESTION?.trim() && !AUTO_APPROVE))) {
 	throw new Error(
@@ -77,6 +90,8 @@ if (AUTO_APPROVE && (!PUBLISH || !SLUG || REVIEWED_QUESTION))
 	throw new Error('--auto-approve requires --publish and one --slug, without --question');
 if (INCLUDE_UNPUBLISHED && !SLUG)
 	throw new Error('--include-unpublished requires one explicit --slug');
+if (ALLOW_REPEAT && !REVIEWED_QUESTION)
+	throw new Error('--allow-repeat only applies to approved --question copy');
 if (REVIEWED_QUESTION && !SLUG) {
 	throw new Error('--question requires exactly one --slug');
 }
@@ -108,7 +123,7 @@ Type 9 (The Peacemaker): wants peace and harmony; fears conflict and loss of con
 function buildQuestionSystemPrompt() {
 	return `You are the senior question editor for 9takes: "one question, nine perspectives."
 
-Write questions that make people remember a real moment before they start explaining themselves. You will receive eight ordinary social scenes. Write exactly one candidate per scene; do not make eight paraphrases of one idea.
+Write questions that make people remember a real moment before they start explaining themselves. You will receive eight areas of ordinary life and every question 9takes has already asked. For each area, invent one small, specific situation that none of the existing questions touch, then write exactly one candidate about it. Do not make eight paraphrases of one idea.
 
 A publishable 9takes question:
 - creates an instant answer: the reader can begin with a specific thing, person, memory, first thought, or action within three seconds;
@@ -128,40 +143,37 @@ Reject candidates that:
 - mention a celebrity, personality system, Enneagram type, or archetype;
 - have one obviously admirable answer.
 
+A candidate is rejected as a repeat if the same true story would answer both it and an existing question. Swapping friend for coworker, or asking about a face instead of a phone, does not make an old situation new.
+
 For each candidate, write three short sample answers that are genuinely different from one another. If the samples collapse into the same moral or personality stereotype, reject that candidate. Name one specific risk or weakness; "none" is not an acceptable self-critique. Score each surviving candidate from 1 to 5 on instant_answer, specificity, perspective_spread, and natural_voice. The winner must score at least 4 in every category.
 
 Generate eight substantially different candidates, then choose the strongest. Return strict JSON only:
-{"candidates":[{"scene_number":number,"question":string,"sample_answers":[string,string,string],"scores":{"instant_answer":number,"specificity":number,"perspective_spread":number,"natural_voice":number},"risk":string}],"question":string}
+{"candidates":[{"scene_number":number,"scene":string,"question":string,"sample_answers":[string,string,string],"scores":{"instant_answer":number,"specificity":number,"perspective_spread":number,"natural_voice":number},"risk":string}],"question":string}
 
 Response-proven examples and what they teach (learn the shape; do not reuse the wording):
 ${RESPONSE_PROVEN_EXAMPLES.map((example) => `- "${example.question}" — ${example.lesson}`).join('\n')}
 
 Failed examples (do not imitate or lightly paraphrase them):
-${FAILED_PATTERN_EXAMPLES.map((example) => `- "${example.question}" — ${example.reason}`).join('\n')}`;
+${FAILED_PATTERN_EXAMPLES.map((example) => `- "${example.question}" — ${example.reason}`).join('\n')}
+
+"scene_number" is the area's number and "scene" is the situation you invented, in one plain sentence.`;
 }
 
-function buildQuestionUserPrompt(person, avoidQuestions = []) {
-	// The model never sees the profile name, biography, occupation, persona title,
-	// or Enneagram type. The old generator leaked those signals into the premise.
-	const sceneDeck = sceneSeedsFor(person.person)
-		.map((scene, index) => `${index + 1}. ${scene}`)
-		.join('\n');
-	// The model never sees who the subject is, and the scene deck is drawn from a
-	// fixed pool, so without this list separate runs converge on the same wording.
-	// A 2026-09-01 batch of 87 returned 22 word-for-word duplicates and put 23 of
-	// 87 behind the same "What do you..." opening. These questions are the only
-	// call to action on their pages and readers meet them serially, so repeats
-	// read as a canned mechanic.
-	const avoidBlock = avoidQuestions.length
-		? `\n\nAlready in use on other pages. Do NOT reproduce any of these, and do not
-open with the same first four words as any of them. Vary the opening verb and the
-grammatical shape, not just the noun:\n${avoidQuestions.map((q) => `- ${q}`).join('\n')}`
+// The model never sees the profile name, biography, occupation, persona title, or Enneagram
+// type (the old generator leaked those signals into the premise), so without the full list of
+// used questions separate runs converge on the same few moments.
+function buildQuestionUserPrompt(areas, usedQuestions, rejected) {
+	const rejectedBlock = rejected.length
+		? `\n\nJust rejected as repeats. Stay well away from these situations too:\n${rejected.map((question) => `- ${question}`).join('\n')}`
 		: '';
 
-	return `Ordinary scene seeds:
-${sceneDeck}
+	return `Already asked on 9takes (${usedQuestions.length}). Every one of these situations is taken:
+${usedQuestions.map((entry) => `- ${entry.question}`).join('\n')}${rejectedBlock}
 
-Write exactly one candidate for each numbered scene. Each question may zoom in on one detail or adjacent behavior, but it must remain ordinary, specific, and open. JSON only.${avoidBlock}`;
+Areas of life:
+${areas.map((area, index) => `${index + 1}. ${area}`).join('\n')}
+
+Write exactly one candidate for each numbered area. Vary the opening words and the shape of the sentence across all eight. Keep each one ordinary, specific, and open. JSON only.`;
 }
 
 function buildQuestionReviewSystemPrompt() {
@@ -189,11 +201,11 @@ Return strict JSON only:
 {"reviews":[{"scene_number":number,"pass":boolean,"reason":string,"scores":{"instant_answer":number,"specificity":number,"perspective_spread":number,"natural_voice":number}}],"winner_scene_number":number|null}`;
 }
 
-function buildQuestionReviewUserPrompt(candidates, scenes) {
+function buildQuestionReviewUserPrompt(candidates) {
 	return JSON.stringify({
-		scenes: scenes.map((scene, index) => ({ scene_number: index + 1, scene })),
 		candidates: candidates.map((candidate) => ({
 			scene_number: candidate.sceneNumber,
+			scene: candidate.scene,
 			question: candidate.question,
 			sample_answers: candidate.sampleAnswers,
 			claimed_risk: candidate.risk
@@ -280,17 +292,13 @@ async function withRetries(operation) {
 	throw lastErr;
 }
 
-async function reviewQuestionCandidates(candidates, scenes) {
+async function reviewQuestionCandidates(candidates) {
 	const parsed = await withRetries(() =>
-		callOpenRouter(
-			buildQuestionReviewSystemPrompt(),
-			buildQuestionReviewUserPrompt(candidates, scenes),
-			{
-				temperature: 0.15,
-				maxTokens: 2600,
-				model: REVIEW_MODEL
-			}
-		)
+		callOpenRouter(buildQuestionReviewSystemPrompt(), buildQuestionReviewUserPrompt(candidates), {
+			temperature: 0.15,
+			maxTokens: 2600,
+			model: REVIEW_MODEL
+		})
 	);
 	const reviews = (parsed.reviews || []).map((review) => ({
 		sceneNumber: Number(review.scene_number) || 0,
@@ -304,12 +312,8 @@ async function reviewQuestionCandidates(candidates, scenes) {
 		}
 	}));
 	const reviewSceneNumbers = new Set(reviews.map((review) => review.sceneNumber));
-	if (
-		reviews.length !== 8 ||
-		reviewSceneNumbers.size !== 8 ||
-		[...reviewSceneNumbers].some((number) => number < 1 || number > 8)
-	) {
-		throw new Error('veto editor must review exactly one candidate for each of eight scenes');
+	if (candidates.some((candidate) => !reviewSceneNumbers.has(candidate.sceneNumber))) {
+		throw new Error('veto editor must review every candidate it was given');
 	}
 
 	return {
@@ -318,76 +322,142 @@ async function reviewQuestionCandidates(candidates, scenes) {
 	};
 }
 
-async function generateQuestion(person, avoidQuestions = []) {
-	const scenes = sceneSeedsFor(person.person);
-	const parsed = await withRetries(() =>
-		callOpenRouter(buildQuestionSystemPrompt(), buildQuestionUserPrompt(person, avoidQuestions), {
-			temperature: 0.7,
-			maxTokens: 3600,
-			model: QUESTION_MODEL
-		})
+/** AI pass over every question on the site. Returns the verdict per candidate number. */
+async function checkForRepeats(candidates, usedQuestions) {
+	const numbered = candidates.map((candidate) => ({
+		number: candidate.sceneNumber,
+		question: candidate.question
+	}));
+	return withRetries(async () =>
+		readRepeatVerdicts(
+			await callOpenRouter(
+				buildRepeatSystemPrompt(),
+				buildRepeatUserPrompt(numbered, usedQuestions),
+				{ temperature: 0, maxTokens: 1600, model: REVIEW_MODEL }
+			),
+			numbered,
+			usedQuestions
+		)
 	);
-	const candidates = (parsed.candidates || []).map((candidate) => {
-		const question = (candidate.question || '').toString().replace(/\s+/g, ' ').trim();
-		const sampleAnswers = (candidate.sample_answers || [])
-			.map((answer) =>
-				String(answer || '')
-					.replace(/\s+/g, ' ')
-					.trim()
-			)
-			.filter(Boolean)
-			.slice(0, 3);
-		const scores = {
-			instant_answer: Number(candidate.scores?.instant_answer) || 0,
-			specificity: Number(candidate.scores?.specificity) || 0,
-			perspective_spread: Number(candidate.scores?.perspective_spread) || 0,
-			natural_voice: Number(candidate.scores?.natural_voice) || 0
-		};
+}
 
+async function draftCandidates(areas, usedQuestions, rejected) {
+	const parsed = await withRetries(() =>
+		callOpenRouter(
+			buildQuestionSystemPrompt(),
+			buildQuestionUserPrompt(areas, usedQuestions, rejected),
+			{ temperature: 0.7, maxTokens: 4200, model: QUESTION_MODEL }
+		)
+	);
+	const clean = (value) =>
+		String(value || '')
+			.replace(/\s+/g, ' ')
+			.trim();
+	const candidates = (parsed.candidates || []).map((candidate) => {
+		const question = clean(candidate.question);
 		return {
 			sceneNumber: Number(candidate.scene_number) || 0,
+			scene: clean(candidate.scene),
 			question,
-			sampleAnswers,
-			scores,
-			risk: String(candidate.risk || '').trim(),
-			quality: inspectQuestion(question)
+			sampleAnswers: (candidate.sample_answers || []).map(clean).filter(Boolean).slice(0, 3),
+			risk: clean(candidate.risk),
+			quality: inspectQuestion(question),
+			repeatOf: findWordingRepeat(question, usedQuestions)?.match.question ?? null,
+			editorialReview: null
 		};
 	});
-	const sceneNumbers = new Set(candidates.map((candidate) => candidate.sceneNumber));
-	if (
-		candidates.length !== 8 ||
-		sceneNumbers.size !== 8 ||
-		[...sceneNumbers].some((number) => number < 1 || number > 8)
-	) {
-		throw new Error('candidate slate must contain exactly one question for each of eight scenes');
-	}
-	const { reviewsByScene, winnerSceneNumber } = await reviewQuestionCandidates(candidates, scenes);
-	for (const candidate of candidates) {
-		candidate.editorialReview = reviewsByScene.get(candidate.sceneNumber);
+	// The model sometimes skips or doubles an area. Keep the usable ones: every candidate still
+	// has to pass the same checks, so a short slate only means fewer chances.
+	const usable = candidates.filter(
+		(candidate, index) =>
+			candidate.question &&
+			candidate.sceneNumber >= 1 &&
+			candidate.sceneNumber <= areas.length &&
+			candidates.findIndex((other) => other.sceneNumber === candidate.sceneNumber) === index
+	);
+	if (!usable.length) throw new Error('the writer returned no usable candidates');
+	return usable;
+}
+
+function passesFreeChecks(candidate) {
+	return (
+		candidate.quality.passed &&
+		!candidate.repeatOf &&
+		candidate.sampleAnswers.length === 3 &&
+		new Set(candidate.sampleAnswers.map((answer) => answer.toLowerCase())).size === 3 &&
+		candidate.risk &&
+		!/^no(?:ne| specific risk)?\.?$/i.test(candidate.risk)
+	);
+}
+
+const reviewTotal = (candidate) =>
+	Object.values(candidate.editorialReview.scores).reduce((sum, score) => sum + score, 0);
+
+function passesReview(candidate) {
+	return (
+		!candidate.repeatOf &&
+		candidate.editorialReview.passed &&
+		Object.values(candidate.editorialReview.scores).every((score) => score >= 4 && score <= 5)
+	);
+}
+
+async function generateQuestion(person, usedQuestions) {
+	const rejected = [];
+	const slates = [];
+	let lastError = null;
+
+	for (let slate = 1; slate <= MAX_SLATES; slate += 1) {
+		const areas = lifeAreasFor(slate === 1 ? person.person : `${person.person}#${slate}`);
+		try {
+			const candidates = await draftCandidates(areas, usedQuestions, rejected);
+			slates.push(candidates);
+			const survivors = candidates.filter(passesFreeChecks);
+			if (survivors.length) {
+				const [{ reviewsByScene, winnerSceneNumber }, repeats] = await Promise.all([
+					reviewQuestionCandidates(survivors),
+					checkForRepeats(survivors, usedQuestions)
+				]);
+				for (const candidate of survivors) {
+					candidate.editorialReview = reviewsByScene.get(candidate.sceneNumber);
+					const verdict = repeats.get(candidate.sceneNumber);
+					if (verdict.repeat) candidate.repeatOf = verdict.closest?.question ?? verdict.reason;
+				}
+				const eligible = survivors
+					.filter(passesReview)
+					.sort((a, b) => reviewTotal(b) - reviewTotal(a));
+				const winner =
+					eligible.find((candidate) => candidate.sceneNumber === winnerSceneNumber) || eligible[0];
+				if (winner) return { question: winner.question, slates };
+			}
+			rejected.push(
+				...candidates
+					.filter((candidate) => candidate.repeatOf)
+					.map((candidate) => candidate.question)
+			);
+		} catch (error) {
+			lastError = error;
+			console.warn(`  ${person.person}: slate ${slate} failed: ${error.message}`);
+		}
 	}
 
-	const eligible = candidates
-		.filter(
-			(candidate) =>
-				candidate.quality.passed &&
-				candidate.sampleAnswers.length === 3 &&
-				new Set(candidate.sampleAnswers.map((answer) => answer.toLowerCase())).size === 3 &&
-				candidate.risk &&
-				!/^no(?:ne| specific risk)?\.?$/i.test(candidate.risk) &&
-				candidate.editorialReview?.passed &&
-				Object.values(candidate.editorialReview.scores).every((score) => score >= 4 && score <= 5)
-		)
-		.sort(
-			(a, b) =>
-				Object.values(b.editorialReview.scores).reduce((sum, score) => sum + score, 0) -
-				Object.values(a.editorialReview.scores).reduce((sum, score) => sum + score, 0)
+	throw new Error(
+		`no candidate was both new and good enough after ${MAX_SLATES} slates${lastError ? ` (last error: ${lastError.message})` : ''}`
+	);
+}
+
+/** Human-reviewed copy gets the same repeat check, minus the question it is replacing. */
+async function assertNotRepeat(question, person, usedQuestions) {
+	const others = usedQuestions.filter((entry) => entry.url !== person.chorus_question_url);
+	const wording = findWordingRepeat(question, others)?.match.question;
+	const verdict = wording
+		? null
+		: (await checkForRepeats([{ sceneNumber: 1, question }], others)).get(1);
+	const repeatOf =
+		wording ?? (verdict?.repeat ? (verdict.closest?.question ?? verdict.reason) : null);
+	if (repeatOf)
+		throw new Error(
+			`already asked: "${repeatOf}". Change the question, or add --allow-repeat to publish it anyway`
 		);
-
-	if (!eligible.length) throw new Error('no candidate passed the response-first quality gate');
-
-	const winner =
-		eligible.find((candidate) => candidate.sceneNumber === winnerSceneNumber) || eligible[0];
-	return { question: winner.question, candidates, scenes };
 }
 
 async function generateTakes(question) {
@@ -415,18 +485,17 @@ async function generateTakes(question) {
 	return takes;
 }
 
-async function generate(person, reviewedQuestion = null, avoidQuestions = []) {
+async function generate(person, reviewedQuestion, usedQuestions) {
 	if (!reviewedQuestion) {
-		const result = await generateQuestion(person, avoidQuestions);
-		if (avoidQuestions.some((q) => q.toLowerCase().trim() === result.question.toLowerCase().trim()))
-			throw new Error('question duplicates an existing published question');
+		const result = await generateQuestion(person, usedQuestions);
 		return { ...result, takes: AUTO_APPROVE ? await generateTakes(result.question) : null };
 	}
 
 	const question = reviewedQuestion.trim();
 	assertQuestionQuality(question);
+	if (!ALLOW_REPEAT) await assertNotRepeat(question, person, usedQuestions);
 	const takes = await generateTakes(question);
-	return { question, takes, candidates: null, scenes: null };
+	return { question, takes, slates: [] };
 }
 
 function slugify(text) {
@@ -452,6 +521,17 @@ async function ensureUniqueSlug(base) {
 	return `${base.slice(0, 72)}-${Date.now().toString(36)}`;
 }
 
+/** Counts removed answers too: they can be restored, and were written for the old wording. */
+async function hasAnswers(questionId) {
+	const { count, error } = await supabase
+		.from('comments')
+		.select('id', { count: 'exact', head: true })
+		.eq('parent_type', 'question')
+		.eq('parent_id', questionId);
+	if (error) throw new Error(`answer count: ${error.message}`);
+	return (count ?? 0) > 0;
+}
+
 // Create (or reuse) the real `questions` row backing this chorus; return its slug.
 async function ensureQuestion(person, questionText, authorId) {
 	const payloadData = {
@@ -472,27 +552,41 @@ async function ensureQuestion(person, questionText, authorId) {
 	};
 
 	if (person.chorus_question_url) {
-		const { data: existing } = await supabase
+		const { data: existing, error: existingError } = await supabase
 			.from('questions')
-			.select('id, url, data')
+			.select('id, url, question, question_formatted, data')
 			.eq('url', person.chorus_question_url)
 			.maybeSingle();
+		if (existingError) throw new Error(`question lookup: ${existingError.message}`);
 		if (existing) {
-			if (PUBLISH && (REVIEWED_QUESTION || AUTO_APPROVE)) {
+			if (!PUBLISH || !(REVIEWED_QUESTION || AUTO_APPROVE))
+				return { id: existing.id, url: existing.url };
+
+			const sameText = (existing.question_formatted || existing.question) === questionText;
+			// People answered the old wording, so it keeps its page and the new one gets its own.
+			if (sameText || !(await hasAnswers(existing.id))) {
+				const changes = {
+					question: questionText,
+					question_formatted: questionText,
+					author_id: authorId,
+					data: { ...(existing.data || {}), ...payloadData },
+					flagged: false,
+					removed: false,
+					updated_at: new Date().toISOString()
+				};
+				if (!sameText) {
+					// The address, share image and search title all spell out the old question.
+					changes.url = await ensureUniqueSlug(slugify(questionText));
+					changes.img_url = null;
+					changes.data = payloadData;
+				}
 				const { error: updateError } = await supabase
 					.from('questions')
-					.update({
-						question: questionText,
-						question_formatted: questionText,
-						data: { ...(existing.data || {}), ...payloadData },
-						flagged: false,
-						removed: false,
-						updated_at: new Date().toISOString()
-					})
+					.update(changes)
 					.eq('id', existing.id);
 				if (updateError) throw new Error(`question update: ${updateError.message}`);
+				return { id: existing.id, url: changes.url ?? existing.url };
 			}
-			return { id: existing.id, url: existing.url };
 		}
 	}
 
@@ -561,15 +655,52 @@ async function persist(person, questionText, takes, authorId) {
 	return url;
 }
 
-async function getAuthorId() {
-	if (process.env.CHORUS_AUTHOR_ID) return process.env.CHORUS_AUTHOR_ID;
-	const { data } = await supabase
-		.from('profiles')
-		.select('id')
-		.eq('admin', true)
-		.limit(1)
-		.maybeSingle();
-	return data?.id ?? null;
+// The same account the site posts scenarios under. This used to take whichever admin the
+// database returned first, which put 383 questions under someone else's name.
+const AUTHOR_ID = process.env.PRIVATE_HOST_USER_ID?.trim() || DEFAULT_HOST_USER_ID;
+
+/** Every question on the site, oldest first: people pages, scenarios, team and members. */
+async function loadUsedQuestions() {
+	const PAGE = 1000;
+	const used = [];
+	for (let from = 0; ; from += PAGE) {
+		const { data, error } = await supabase
+			.from('questions')
+			.select('id, url, question, question_formatted')
+			.not('removed', 'is', true)
+			.order('id', { ascending: true })
+			.range(from, from + PAGE - 1);
+		if (error) throw new Error(`load used questions: ${error.message}`);
+		for (const row of data) {
+			const question = String(row.question_formatted || row.question || '')
+				.replace(/\s+/g, ' ')
+				.trim();
+			if (question) used.push({ id: row.id, url: row.url, question });
+		}
+		if (data.length < PAGE) return used;
+	}
+}
+
+function printCandidates(person, slates) {
+	for (const [index, candidates] of slates.entries()) {
+		console.log(`  SLATE ${index + 1} ${person.person}`);
+		for (const candidate of candidates) {
+			const review = candidate.editorialReview;
+			const status = candidate.repeatOf
+				? 'REPEAT'
+				: !candidate.quality.passed
+					? 'REJECT'
+					: !review
+						? 'INCOMPLETE'
+						: `${passesReview(candidate) ? 'EDITOR PASS' : 'REJECT'} ${reviewTotal(candidate)}/20`;
+			console.log(`     ${candidate.sceneNumber}. [${status}] ${candidate.question}`);
+			if (candidate.repeatOf) console.log(`        = ${candidate.repeatOf}`);
+			for (const answer of candidate.sampleAnswers) console.log(`        - ${answer}`);
+			for (const issue of candidate.quality.errors) console.log(`        ! ${issue.message}`);
+			if (review) console.log(`        Editor: ${review.reason}`);
+			if (candidate.risk) console.log(`        Risk: ${candidate.risk}`);
+		}
+	}
 }
 
 async function main() {
@@ -595,38 +726,21 @@ async function main() {
 	}
 	people = people.slice(0, LIMIT);
 
-	const authorId = await getAuthorId();
-
-	// Seed the avoid-list with every question already in use, then accumulate the
-	// ones chosen during this run so later people in the batch cannot repeat
-	// earlier ones. Capped because the prompt has to stay readable; the most
-	// recent are the ones most likely to collide with the current scene pool.
-	const { data: liveQuestions } = await supabase
-		.from('blogs_famous_people')
-		.select('chorus_question')
-		.eq('published', true)
-		.not('chorus_question', 'is', null);
-	const avoidQuestions = (liveQuestions || [])
-		.map((row) => String(row.chorus_question || '').trim())
-		.filter(Boolean);
+	const usedQuestions = await loadUsedQuestions();
 	if (AVOID_FILE) {
 		const extra = readFileSync(AVOID_FILE, 'utf8')
 			.split('\n')
 			.map((line) => line.trim())
 			.filter(Boolean);
-		avoidQuestions.push(...extra);
-		console.log(`Avoid-list extended with ${extra.length} question(s) from ${AVOID_FILE}.`);
+		usedQuestions.push(...extra.map((question) => ({ id: 0, url: null, question })));
+		console.log(`Added ${extra.length} question(s) from ${AVOID_FILE}.`);
 	}
-	const AVOID_PROMPT_CAP = Number(process.env.CHORUS_AVOID_CAP) || 60;
-	const recentAvoid = () => avoidQuestions.slice(-AVOID_PROMPT_CAP);
-	console.log(`Avoid-list seeded with ${avoidQuestions.length} question(s) already in use.`);
 
 	console.log(
-		`Chorus editorial generation — ${people.length} person(s)` +
+		`Chorus editorial generation: ${people.length} person(s), checked against ${usedQuestions.length} existing questions` +
 			` [question: ${QUESTION_MODEL}; review: ${REVIEW_MODEL}; takes: ${TAKES_MODEL}]` +
 			(FORCE ? ' [force]' : '') +
-			(PUBLISH ? ' [publishing reviewed copy]' : ' [dry run; no database writes]') +
-			(authorId ? '' : ' [no author profile found; questions would be authorless]')
+			(PUBLISH ? ' [publishing reviewed copy]' : ' [dry run; no database writes]')
 	);
 	if (!people.length) {
 		if (SLUG) throw new Error(`No eligible profile found for ${SLUG}`);
@@ -635,137 +749,32 @@ async function main() {
 
 	let ok = 0;
 	let failed = 0;
-	/** @type {Map<string, string>} person slug -> chosen question, dry runs only */
-	const chosen = new Map();
-	for (let i = 0; i < people.length; i += CONCURRENCY) {
-		const batch = people.slice(i, i + CONCURRENCY);
-		await Promise.all(
-			batch.map(async (person) => {
-				try {
-					const reviewedQuestion = SLUG === person.person ? REVIEWED_QUESTION : null;
-					const needGen =
-						Boolean(reviewedQuestion) || FORCE || Boolean(SLUG) || !person.chorus_question;
-					let questionText = reviewedQuestion?.trim() || person.chorus_question;
-					let takes = null;
-					let candidates = null;
-					let scenes = null;
-					if (needGen) {
-						const chorus = await generate(person, reviewedQuestion, recentAvoid());
-						questionText = chorus.question;
-						if (chorus.question) avoidQuestions.push(chorus.question);
-						takes = chorus.takes;
-						candidates = chorus.candidates;
-						scenes = chorus.scenes;
-					}
-					if (!PUBLISH) {
-						ok++;
-						if (candidates) {
-							console.log(`  SCENE DECK ${person.person}`);
-							for (const [index, scene] of scenes.entries())
-								console.log(`     ${index + 1}. ${scene}`);
-							for (const [index, candidate] of candidates.entries()) {
-								const score = Object.values(candidate.editorialReview.scores).reduce(
-									(sum, value) => sum + value,
-									0
-								);
-								const passed = candidate.quality.passed && candidate.editorialReview.passed;
-								const status = passed ? `EDITOR PASS ${score}/20` : `REJECT ${score}/20`;
-								console.log(
-									`     C${index + 1}/S${candidate.sceneNumber}. [${status}] ${candidate.question}`
-								);
-								for (const answer of candidate.sampleAnswers) console.log(`        - ${answer}`);
-								for (const issue of candidate.quality.errors)
-									console.log(`        ! ${issue.message}`);
-								console.log(`        Editor: ${candidate.editorialReview.reason}`);
-								if (candidate.risk) console.log(`        Risk: ${candidate.risk}`);
-							}
-						}
-						chosen.set(person.person, questionText);
-						console.log(`  REVIEW ${person.person}\n     Q: ${questionText}`);
-						return;
-					}
-					const url = await persist(person, questionText, takes, authorId);
-					ok++;
-					console.log(`  ✓ ${person.person}  →  /questions/${url}\n     Q: ${questionText}`);
-				} catch (e) {
-					failed++;
-					console.error(`  ✗ ${person.person}: ${e.message}`);
-				}
-			})
-		);
-	}
-
-	// Concurrency means everyone in a wave sees the same avoid-list snapshot, so
-	// same-wave collisions survive the prompt-level guard. Sweep them up here:
-	// regenerate one at a time, with the full accumulated list, until the batch is
-	// distinct. Dry runs only — a --publish run handles one reviewed slug.
-	if (!PUBLISH && chosen.size > 1) {
-		// Two checks, because they catch different failures. Matching openings make
-		// the corpus feel templated even when the questions differ. Matching content
-		// words mean two pages are literally asking the same thing, which happens
-		// when both subjects drew the same scene seed — the reworded result passes
-		// an opening check while still being the same question.
-		const STOPWORDS = new Set(
-			'a an the you your yours do does did doing done what when where who whom how why is are was were be been being to of in on at for with about after before that this it its as and or but if then so from they them their there here just really actually first thing things something someone else out up down off over under again more most some any not no yes i me my we us our'.split(
-				' '
-			)
-		);
-		const tokensOf = (q) =>
-			String(q || '')
-				.toLowerCase()
-				.replace(/[^a-z ]/g, '')
-				.split(' ')
-				.filter((w) => w && !STOPWORDS.has(w));
-		const openingOf = (q) =>
-			String(q || '')
-				.toLowerCase()
-				.replace(/[^a-z ]/g, '')
-				.split(' ')
-				.filter(Boolean)
-				.slice(0, 4)
-				.join(' ');
-		const jaccard = (a, b) => {
-			const setA = new Set(a);
-			const setB = new Set(b);
-			if (!setA.size || !setB.size) return 0;
-			let shared = 0;
-			for (const token of setA) if (setB.has(token)) shared += 1;
-			return shared / (setA.size + setB.size - shared);
-		};
-		const NEAR_DUPLICATE = Number(process.env.CHORUS_NEAR_DUPLICATE) || 0.6;
-
-		for (let round = 1; round <= 3; round += 1) {
-			const seen = new Map();
-			const keptTokens = [];
-			const collided = [];
-			for (const [slug, question] of chosen) {
-				const key = openingOf(question);
-				const tokens = tokensOf(question);
-				const nearDuplicate = keptTokens.some((prior) => jaccard(prior, tokens) >= NEAR_DUPLICATE);
-				if (seen.has(key) || nearDuplicate) {
-					collided.push(slug);
-				} else {
-					seen.set(key, slug);
-					keptTokens.push(tokens);
-				}
+	// One at a time, so each person's question is checked against the ones just picked.
+	for (const person of people) {
+		try {
+			const reviewedQuestion = SLUG === person.person ? REVIEWED_QUESTION : null;
+			const needGen =
+				Boolean(reviewedQuestion) || FORCE || Boolean(SLUG) || !person.chorus_question;
+			let questionText = person.chorus_question;
+			let takes = null;
+			let slates = [];
+			if (needGen) {
+				const chorus = await generate(person, reviewedQuestion, usedQuestions);
+				({ question: questionText, takes, slates } = chorus);
+				usedQuestions.push({ id: 0, url: null, question: questionText });
 			}
-			if (!collided.length) break;
-			console.log(
-				`\nDedupe round ${round}: ${collided.length} question(s) share an opening with another in this batch. Regenerating.`
-			);
-			for (const slug of collided) {
-				const person = people.find((p) => p.person === slug);
-				if (!person) continue;
-				try {
-					const regenerated = await generate(person, null, avoidQuestions.slice(-AVOID_PROMPT_CAP));
-					if (!regenerated.question) continue;
-					chosen.set(slug, regenerated.question);
-					avoidQuestions.push(regenerated.question);
-					console.log(`  REVIEW ${slug}\n     Q: ${regenerated.question}`);
-				} catch (e) {
-					console.error(`  ✗ dedupe ${slug}: ${e.message}`);
-				}
+			if (!PUBLISH) {
+				ok++;
+				printCandidates(person, slates);
+				console.log(`  REVIEW ${person.person}\n     Q: ${questionText}`);
+				continue;
 			}
+			const url = await persist(person, questionText, takes, AUTHOR_ID);
+			ok++;
+			console.log(`  ✓ ${person.person}  →  /questions/${url}\n     Q: ${questionText}`);
+		} catch (e) {
+			failed++;
+			console.error(`  ✗ ${person.person}: ${e.message}`);
 		}
 	}
 

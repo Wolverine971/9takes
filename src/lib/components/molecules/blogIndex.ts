@@ -547,7 +547,7 @@ export const blogDomains: { [key: string]: BlogDomain } = {
 			},
 			{
 				slug: 'enneagram-test-comparison-2026',
-				title: 'Best Free Enneagram Tests (2026)',
+				title: 'Best Free Enneagram Tests (2027)',
 				description: 'Honest comparison of tests that work',
 				lastmod: '2026-08-01',
 				tags: ['resources', 'tests', 'comparison', 'review']

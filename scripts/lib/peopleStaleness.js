@@ -92,9 +92,34 @@ const YEAR = /\b(1[89]\d\d|20\d\d)\b/g;
 // Case-sensitive on purpose: "Will" is usually a name (Will Smith) or a title
 // word ("Love Will Remember"); an announcement uses lowercase "will" + a verb.
 const FUTURE_MARKER =
-	/\b(?:will|won['’]t)\s+(?:also\s+|finally\s+|soon\s+)?(?:be\s+(?:released|out|back|returning|starring|playing|hosting|touring)|premiere|open|debut|star|return|hit\s+(?:theaters|screens|shelves)|arrive|launch|air|release|headline|direct|co-star|appear|compete|host|perform|tour|publish|come\s+out|drop|marry|wed|take\s+over|step\s+down|run\s+for)\b|\b(?:is|are)\s+(?:set|slated|scheduled|due|expected|poised)\s+to\b|\b(?:premieres|debuts|opens|arrives|hits\s+theaters|comes\s+out|drops|releases)\s+(?:in|on|this|next)\b|\b(?:is|are)\s+(?:currently\s+)?(?:filming|shooting|in\s+production|in\s+post-production)\b|\b[Cc]oming\s+soon\b|\bset\s+for\s+(?:release|a\s+\w+\s+release)\b/;
+	/\b(?:will|won['’]t)\s+(?:also\s+|finally\s+|soon\s+)?(?:be\s+(?:released|out|back|returning|starring|playing|hosting|touring)|premiere|open|debut|star|return|hit\s+(?:theaters|screens|shelves)|arrive|launch|air|release|headline|direct|co-star|appear|compete|host|perform|tour|publish|come\s+out|drop|marry|wed|take\s+over|step\s+down|run\s+for)\b|\b(?:is|are)\s+(?:set|slated|scheduled|due|expected|poised)\s+to\b|\b(?:is|are)\s+(?:currently\s+)?(?:filming|shooting|in\s+production|in\s+post-production)\b|\b[Cc]oming\s+soon\b|\bset\s+for\s+(?:release|a\s+\w+\s+release)\b/;
+// Verbs that only announce something when a date follows: "two movies release in July
+// 2026", "expected in early 2026". Without the date, "opens on a family at a wedding"
+// and "arrives in the same shape" are plain description.
+const DATE_AHEAD = `(?=(?:${MONTH_PATTERN}\\s+(?:\\d{1,2}(?:st|nd|rd|th)?,?\\s+)?|(?:spring|summer|fall|autumn|winter|early|mid|late)[-\\s](?:of\\s+)?)?20\\d\\d\\b)`;
+// "Its release in 2022", "her Broadway debut in 2024" and "the bill came due in 2024"
+// are nouns or history, so bare verbs need a plural subject shape and no such lead-in.
+const DATED_FUTURE_MARKER = new RegExp(
+	`\\b(?:premieres|debuts|opens|arrives|hits\\s+theaters|comes\\s+out|drops|releases)\\s+(?:in|on)\\s+${DATE_AHEAD}|(?<=\\b(?:movies|films|albums|books|shows|series|seasons|singles|games)\\s)(?:release|premiere|debut|open|arrive|drop|come\\s+out|hit\\s+theaters)\\s+(?:in|on)\\s+${DATE_AHEAD}|(?<!\\b(?:was|were|been|came|come|comes|originally)\\s)\\b(?:expected|due)\\s+(?:out\\s+)?(?:in|on)\\s+${DATE_AHEAD}`,
+	'i'
+);
+// "a series set to premiere September 4, 2026", "Netflix set the show to premiere on
+// September 4, 2026". "It was set to premiere" is already history.
+const SET_TO_PREMIERE =
+	/(?<!\b(?:was|were|been|originally|first|initially|once)\s)\bset\s+(?:[^.;:]{1,40}\s)?to\s+(?:premiere|debut|air|open|launch|arrive|release|hit\s+theaters|come\s+out)\b/i;
+// "scheduled for Prime Video in November 2026". "Was scheduled for" is already history.
+const SCHEDULED_FOR =
+	/(?<!\b(?:was|were|been|originally|first|initially|once)\s)\b(?:scheduled|slated)\s+for\b/i;
+// "On November 16, 2026, Amazon named him Bond, in a film X will direct": the date
+// belongs to the past event that opens the sentence, not to the future one.
+const PAST_ANCHOR = new RegExp(
+	`^(?:on|in|by|during)\\s+(?:(?:early|mid|late)[-\\s])?(?:${MONTH_PATTERN}\\s+)?(?:\\d{1,2},?\\s+)?20\\d\\d,?\\s`,
+	'i'
+);
+const NARRATIVE_PAST =
+	/\b(?:\w{3,}ed|had|was|were|took|made|said|told|got|won|began|gave|went|became|signed)\b/i;
 // Weaker: often narrative past ("to promote their upcoming match" in 2023).
-const SOFT_FUTURE_MARKER = /\b(upcoming|forthcoming|slated for|due out)\b/i;
+const SOFT_FUTURE_MARKER = /(?<!then-)\b(upcoming|forthcoming|due out)\b/i;
 // "The next year they divorced" is narrative; only bare relative time is stale-prone.
 const RELATIVE_FUTURE =
 	/(?<!\bthe\s)\b(next year|later this year|this fall|this autumn|this summer|this spring|this winter|next month|later this month|next season)\b/i;
@@ -292,6 +317,15 @@ export function findDates(sentence) {
 			index: match.index
 		});
 	}
+	// "early 2026" is over by May; without this it read as December 31, 2026.
+	const PART_END_MONTH = { early: 3, mid: 7, late: 11 };
+	for (const match of sentence.matchAll(/\b(early|mid|late)[-\s](20\d\d)\b/gi)) {
+		dates.push({
+			text: match[0],
+			end: endOfMonth(Number(match[2]), PART_END_MONTH[match[1].toLowerCase()]),
+			index: match.index
+		});
+	}
 	const covered = (index) =>
 		dates.some((date) => index >= date.index && index < date.index + date.text.length);
 	for (const match of sentence.matchAll(/\b(20\d\d)\b/g)) {
@@ -310,18 +344,38 @@ export function findTimeIssues(sentence, { asOf, writtenOn }) {
 	const issues = [];
 	const now = toDate(asOf);
 	const written = toDate(writtenOn);
-	const dates = findDates(sentence);
-	const passed = dates.filter((date) => date.end < now);
-	const allPassed = passed.length > 0 && passed.length === dates.length;
-	const strong = sentence.match(FUTURE_MARKER);
+	// A year decades out is a title (Blade Runner 2099), not a date in the claim.
+	const dates = findDates(sentence).filter(
+		(date) => date.end.getUTCFullYear() <= now.getUTCFullYear() + 20
+	);
+	const strong =
+		sentence.match(FUTURE_MARKER) ??
+		sentence.match(DATED_FUTURE_MARKER) ??
+		sentence.match(SCHEDULED_FOR) ??
+		sentence.match(SET_TO_PREMIERE);
 	const soft = strong ? null : sentence.match(SOFT_FUTURE_MARKER);
 	const marker = strong ?? soft;
+	// The date right after the announcement is the one that counts: "Mother Mary (2026),
+	// and stars in a series scheduled for Prime Video in November 2026". With no date
+	// close behind the marker, every date in the sentence has to have passed.
+	const announced = strong
+		? dates
+				.filter((date) => date.index >= strong.index && date.index - strong.index < 80)
+				.sort((a, b) => a.index - b.index)[0]
+		: undefined;
+	const judged = announced ? [announced] : dates;
+	const passed = judged.filter((date) => date.end < now);
+	const allPassed = passed.length > 0 && passed.length === judged.length;
 
 	// Quoted speech is history: "I will never forget 2025" was true when said.
 	if (marker && allPassed && !isInsideQuote(sentence, marker.index)) {
+		const anchoredInPast =
+			dates.length === 1 &&
+			PAST_ANCHOR.test(sentence) &&
+			NARRATIVE_PAST.test(sentence.slice(0, marker.index));
 		issues.push({
 			kind: 'past_event_in_future_tense',
-			severity: strong ? 'high' : 'medium',
+			severity: anchoredInPast ? 'low' : strong ? 'high' : 'medium',
 			phrase: marker[0],
 			detail: `future tense ("${marker[0]}") about ${passed.map((date) => date.text).join(', ')}, which has passed`
 		});

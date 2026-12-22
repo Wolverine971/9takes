@@ -1,27 +1,62 @@
 // scripts/question-quality.mjs
 /** @typedef {{ code: string, message: string }} QuestionIssue */
 
-export const QUESTION_SCENE_SEEDS = [
-	'A friend reads your text, does not reply, and keeps posting online.',
-	'Plans get canceled after you already rearranged your day.',
-	'Someone gives you advice when you only wanted them to listen.',
-	'A coworker repeats your idea and gets the credit for it.',
-	'You find out you were the last person invited.',
-	'Someone compliments you, but you do not quite believe them.',
-	'You need help with something you usually handle alone.',
-	'A friend makes a joke about you in front of other people.',
-	'Someone apologizes, but you do not feel any better.',
-	'You share good news and the other person changes the subject.',
-	'You say yes to a favor and regret it almost immediately.',
-	'Someone close to you forgets a detail that mattered to you.',
-	'You notice tension in a room before anyone says anything.',
-	'You send a text that feels more honest than you intended.',
-	'Someone offers to take over something you normally do yourself.',
-	'A person you trust remembers the same argument very differently.',
-	'Everyone praises what you did. Later, someone tells you what went wrong.',
-	'A group makes a decision that affects you without asking you.',
-	'You realize you have been doing a chore no one notices.',
-	'Someone asks why you are upset before you are ready to explain it.'
+// Each deck hands the writer eight of these, and the writer invents the situation. This used to
+// be a list of 20 finished situations, so once 20 pages had published, repeats were certain.
+export const QUESTION_LIFE_AREAS = [
+	'eating with family',
+	'sharing a home',
+	'money between friends',
+	'giving or getting a gift',
+	'cooking for someone',
+	'being a passenger in a car',
+	'a group chat',
+	'old photos',
+	'a holiday visit',
+	'your birthday',
+	"someone else's wedding",
+	'a brother or sister',
+	'a parent getting older',
+	'being around small kids',
+	'a neighbor',
+	'a stranger in public',
+	'being sick at home',
+	'trying to fall asleep',
+	'waiting in a line',
+	'lending or borrowing something',
+	'a work meeting',
+	'the first day somewhere new',
+	'quitting something',
+	'a phone call you did not expect',
+	'running late',
+	'planning a trip',
+	'moving house',
+	'returning something to a store',
+	'getting dressed to go out',
+	'the gym or a sport',
+	'a pet',
+	'music in the car',
+	'a board game or video game',
+	'a hobby you dropped',
+	'an ex',
+	'a first date',
+	'dancing in front of people',
+	'an empty weekend',
+	'a small lie',
+	'splitting the bill',
+	'a haircut',
+	"a doctor's appointment",
+	'something from school',
+	'running into an old friend',
+	'forgetting a name',
+	'overhearing something',
+	'crying in front of someone',
+	'laughing at the wrong moment',
+	'a compliment to a stranger',
+	'asking for directions or help in a store',
+	'a house guest',
+	'something you broke',
+	'a scar or a story you retell'
 ];
 
 export const RESPONSE_PROVEN_EXAMPLES = [
@@ -125,11 +160,11 @@ const HARD_FAILURES = [
  * @param {unknown} key
  * @returns {string}
  */
-export function sceneSeedFor(key) {
+export function lifeAreaFor(key) {
 	const value = String(key || 'question');
 	let hash = 0;
 	for (const character of value) hash = (hash * 31 + character.charCodeAt(0)) >>> 0;
-	return QUESTION_SCENE_SEEDS[hash % QUESTION_SCENE_SEEDS.length];
+	return QUESTION_LIFE_AREAS[hash % QUESTION_LIFE_AREAS.length];
 }
 
 /**
@@ -137,19 +172,13 @@ export function sceneSeedFor(key) {
  * @param {number} [count]
  * @returns {string[]}
  */
-export function sceneSeedsFor(key, count = 8) {
-	const total = QUESTION_SCENE_SEEDS.length;
+export function lifeAreasFor(key, count = 8) {
+	const total = QUESTION_LIFE_AREAS.length;
 	const limit = Math.min(Math.max(Number(count) || 1, 1), total);
-	const first = QUESTION_SCENE_SEEDS.indexOf(sceneSeedFor(key));
+	const first = QUESTION_LIFE_AREAS.indexOf(lifeAreaFor(key));
 
-	// This used to take `count` CONSECUTIVE seeds from the hashed offset, which
-	// gave only `total` distinct decks — 20. Across 87 people that put roughly
-	// four subjects on an identical deck, and because the model deliberately
-	// never sees who the subject is, identical decks produced word-for-word
-	// identical questions: a 2026-09-01 batch of 87 came back with 22 exact
-	// duplicates. Walking the ring by a coprime stride turns the deck into a
-	// combination rather than a window, so distinct decks scale with
-	// total × (number of valid strides) instead of total.
+	// Walking the ring by a coprime stride makes each deck a combination rather than a
+	// window, so two people rarely draw the same eight areas.
 	const value = String(key || 'question');
 	let strideHash = 7;
 	for (const character of value) strideHash = (strideHash * 131 + character.charCodeAt(0)) >>> 0;
@@ -162,7 +191,7 @@ export function sceneSeedsFor(key, count = 8) {
 
 	return Array.from(
 		{ length: limit },
-		(_, index) => QUESTION_SCENE_SEEDS[(first + index * stride) % total]
+		(_, index) => QUESTION_LIFE_AREAS[(first + index * stride) % total]
 	);
 }
 

@@ -20,7 +20,7 @@
 //   { host, key, keyLocation, urlList }   — max 10,000 URLs per request
 //
 // Fail-open by design: a missing key, an unreachable endpoint or a 4xx all log
-// and exit 0. A skipped ping costs us a few days of indexing latency; a failed
+// and exit 0 (unless --strict). A skipped ping costs us a few days of indexing latency; a failed
 // build or a failed cron costs us the deploy.
 //
 // Usage:
@@ -28,6 +28,15 @@
 //   node scripts/submit-indexnow.mjs --days=30    # widen the window
 //   node scripts/submit-indexnow.mjs --dry-run    # print, send nothing
 //   node scripts/submit-indexnow.mjs --force      # ignore the state file
+//   node scripts/submit-indexnow.mjs --live       # read https://9takes.com/sitemap.xml
+//   node scripts/submit-indexnow.mjs --url=/personality-analysis/zendaya
+//                                                 # send this page even if its lastmod
+//                                                 # did not move (repeatable)
+//   node scripts/submit-indexnow.mjs --strict     # exit 1 when a submission fails
+//
+// The daily job (scripts/indexnow-cron.sh) uses --live, so it can only ever
+// announce pages that are already deployed, and --strict, so a failure reaches
+// Telegram instead of a log nobody reads.
 //
 // Run it AFTER a deploy is live, never during the build: IndexNow fetches the
 // URL soon after the ping, and a build-time ping would hand Bing the old page.
@@ -88,16 +97,47 @@ To turn this on (one-time, ~3 minutes):
  */
 
 /**
+ * Accepts a path or a full URL and returns the canonical 9takes.com URL, or null
+ * for anything on another host (IndexNow answers those with a 422 for the lot).
+ *
+ * @param {string} value
+ * @returns {string | null}
+ */
+export function toPageUrl(value) {
+	if (!value.trim()) return null;
+	try {
+		const url = new URL(value.trim(), SITE_URL);
+		if (url.host !== SITE_HOST) return null;
+		return `${SITE_URL}${url.pathname.replace(/\/+$/, '')}`;
+	} catch {
+		return null;
+	}
+}
+
+/**
  * @param {string[]} argv
- * @returns {{ days: number, dryRun: boolean, force: boolean }}
+ * @returns {{ days: number, dryRun: boolean, force: boolean, live: boolean, strict: boolean, urls: string[] }}
  */
 export function parseArgs(argv) {
-	const args = { days: DEFAULT_DAYS, dryRun: false, force: false };
+	/** @type {{ days: number, dryRun: boolean, force: boolean, live: boolean, strict: boolean, urls: string[] }} */
+	const args = {
+		days: DEFAULT_DAYS,
+		dryRun: false,
+		force: false,
+		live: false,
+		strict: false,
+		urls: []
+	};
 
 	for (const arg of argv) {
 		if (arg === '--dry-run') args.dryRun = true;
 		else if (arg === '--force') args.force = true;
-		else if (arg.startsWith('--days=')) {
+		else if (arg === '--live') args.live = true;
+		else if (arg === '--strict') args.strict = true;
+		else if (arg.startsWith('--url=')) {
+			const url = toPageUrl(arg.slice('--url='.length));
+			if (url && !args.urls.includes(url)) args.urls.push(url);
+		} else if (arg.startsWith('--days=')) {
 			const parsed = Number(arg.slice('--days='.length));
 			if (Number.isFinite(parsed) && parsed > 0) args.days = parsed;
 		}
@@ -168,12 +208,17 @@ export function normalizeState(raw) {
  *   3. the result is capped at the spec's 10,000-per-request limit; the oldest
  *      entries are dropped first so the freshest changes always go out.
  *
+ * `only` skips all of that: it sends exactly the named pages, as long as the
+ * sitemap lists them. It exists for corrections that leave lastmod alone, which
+ * filter 1 or 2 would otherwise hide from Bing forever.
+ *
  * @param {{
  *   entries: SitemapEntry[],
  *   state?: SubmissionState,
  *   now?: number,
  *   days?: number,
  *   force?: boolean,
+ *   only?: string[],
  *   maxUrls?: number
  * }} options
  * @returns {SubmissionPlan}
@@ -184,8 +229,26 @@ export function planSubmission({
 	now = Date.now(),
 	days = DEFAULT_DAYS,
 	force = false,
+	only = [],
 	maxUrls = MAX_URLS_PER_REQUEST
 }) {
+	if (only.length > 0) {
+		const wanted = new Set(only);
+		const matched = entries.filter((entry) => wanted.has(entry.loc)).slice(0, maxUrls);
+		/** @type {Record<string, string>} */
+		const lastmodByUrl = {};
+		for (const entry of matched) if (entry.lastmod) lastmodByUrl[entry.loc] = entry.lastmod;
+
+		return {
+			urls: matched.map((entry) => entry.loc),
+			eligible: matched.length,
+			skippedUnchanged: 0,
+			skippedStale: entries.length - matched.length,
+			overCap: 0,
+			lastmodByUrl
+		};
+	}
+
 	const cutoff = Math.floor(now / DAY_MS) * DAY_MS - days * DAY_MS;
 	const submitted = state?.urls ?? {};
 
@@ -277,6 +340,7 @@ export function mergeState({ state, submitted, knownUrls, submittedAt }) {
  *   days?: number,
  *   dryRun?: boolean,
  *   force?: boolean,
+ *   only?: string[],
  *   maxUrls?: number,
  *   fetchImpl?: typeof fetch
  * }} options
@@ -290,11 +354,12 @@ export async function runIndexNow({
 	days = DEFAULT_DAYS,
 	dryRun = false,
 	force = false,
+	only = [],
 	maxUrls = MAX_URLS_PER_REQUEST,
 	fetchImpl = fetch
 }) {
 	const entries = parseSitemap(sitemapXml);
-	const plan = planSubmission({ entries, state, now, days, force, maxUrls });
+	const plan = planSubmission({ entries, state, now, days, force, only, maxUrls });
 
 	// A missing key is a setup gap, not an error. Say so and stop — but in a
 	// dry run there is nothing to authenticate, so still show the selection.
@@ -383,14 +448,34 @@ async function writeState(filePath, state) {
 /**
  * @param {SubmissionPlan} plan
  * @param {number} days
+ * @param {string[]} [only]
  */
-function describePlan(plan, days) {
+function describePlan(plan, days, only = []) {
+	if (only.length > 0) return `${plan.urls.length} named URL(s)`;
 	return (
 		`${plan.urls.length} URL(s) changed in the last ${days} day(s)` +
 		` (${plan.skippedUnchanged} already submitted at that lastmod,` +
 		` ${plan.skippedStale} outside the window` +
 		`${plan.overCap > 0 ? `, ${plan.overCap} over the ${MAX_URLS_PER_REQUEST} cap` : ''})`
 	);
+}
+
+/**
+ * The deployed sitemap. An HTML error page would parse to zero URLs and look like
+ * a quiet day, so anything that is not a sitemap throws.
+ *
+ * @param {typeof fetch} [fetchImpl]
+ * @returns {Promise<string>}
+ */
+export async function fetchLiveSitemap(fetchImpl = fetch) {
+	const response = await fetchImpl(`${SITE_URL}/sitemap.xml`, {
+		signal: AbortSignal.timeout(REQUEST_TIMEOUT_MS)
+	});
+	if (!response.ok) throw new Error(`HTTP ${response.status}`);
+
+	const xml = await response.text();
+	if (parseSitemap(xml).length === 0) throw new Error('no URLs in the response');
+	return xml;
 }
 
 async function main() {
@@ -401,14 +486,20 @@ async function main() {
 
 	const args = parseArgs(process.argv.slice(2));
 
+	const fail = () => {
+		if (args.strict) process.exitCode = 1;
+	};
+
 	let sitemapXml;
 	try {
-		sitemapXml = await readFile(SITEMAP_PATH, 'utf-8');
-	} catch {
+		sitemapXml = args.live ? await fetchLiveSitemap() : await readFile(SITEMAP_PATH, 'utf-8');
+	} catch (error) {
 		console.warn(
-			`[indexnow] No sitemap at static/sitemap.xml — run \`pnpm gen:sitemap\` first. Nothing submitted.`
+			args.live
+				? `[indexnow] Could not read ${SITE_URL}/sitemap.xml (${error instanceof Error ? error.message : error}). Nothing submitted.`
+				: `[indexnow] No sitemap at static/sitemap.xml: run \`pnpm gen:sitemap\` first. Nothing submitted.`
 		);
-		return;
+		return fail();
 	}
 
 	const state = await readState(STATE_PATH);
@@ -422,26 +513,35 @@ async function main() {
 		state,
 		days: args.days,
 		dryRun: args.dryRun,
-		force: args.force
+		force: args.force,
+		only: args.urls
 	});
+
+	const missing = args.urls.filter((url) => !result.plan.urls.includes(url));
+	if (missing.length > 0) {
+		console.warn(`[indexnow] Not in the sitemap, so not sent: ${missing.join(', ')}`);
+		fail();
+	}
 
 	const { plan } = result;
 
 	switch (result.outcome) {
 		case 'missing-key':
-			console.log(`[indexnow] ${describePlan(plan, args.days)}.`);
+			console.log(`[indexnow] ${describePlan(plan, args.days, args.urls)}.`);
 			console.log(SETUP_INSTRUCTIONS);
-			return;
+			return fail();
 
 		case 'nothing-to-submit':
 			console.log(
-				`[indexnow] Nothing to submit: ${describePlan(plan, args.days)}.` +
+				`[indexnow] Nothing to submit: ${describePlan(plan, args.days, args.urls)}.` +
 					` Last run: ${state.lastRunAt ?? 'never'}.`
 			);
 			return;
 
 		case 'dry-run': {
-			console.log(`[indexnow] DRY RUN — ${describePlan(plan, args.days)}. Nothing sent.`);
+			console.log(
+				`[indexnow] DRY RUN — ${describePlan(plan, args.days, args.urls)}. Nothing sent.`
+			);
 			console.log(`[indexnow] POST ${ENDPOINT}`);
 			console.log(
 				`[indexnow] payload: ${JSON.stringify({
@@ -451,7 +551,9 @@ async function main() {
 					urlList: `[${plan.urls.length} URLs]`
 				})}`
 			);
-			for (const url of plan.urls) console.log(`  ${url}  (${plan.lastmodByUrl[url]})`);
+			for (const url of plan.urls) {
+				console.log(`  ${url}  (${plan.lastmodByUrl[url] ?? 'no lastmod'})`);
+			}
 			if (result.missingKey) console.log(`\n${SETUP_INSTRUCTIONS}`);
 			return;
 		}
@@ -461,7 +563,7 @@ async function main() {
 				`[indexnow] Submission failed (network): ${result.error}. ` +
 					`${plan.urls.length} URL(s) left unsubmitted; they will be retried next run.`
 			);
-			return;
+			return fail();
 
 		case 'http-error':
 			console.warn(
@@ -472,14 +574,14 @@ async function main() {
 						? ` A 403 means the key file is missing or wrong — check ${SITE_URL}/<key>.txt.`
 						: '')
 			);
-			return;
+			return fail();
 
 		case 'submitted':
 		default:
 			await writeState(STATE_PATH, /** @type {SubmissionState} */ (result.nextState));
 			console.log(
 				`[indexnow] Submitted ${plan.urls.length} URL(s) — HTTP ${result.httpStatus}. ` +
-					`${describePlan(plan, args.days)}.`
+					`${describePlan(plan, args.days, args.urls)}.`
 			);
 			console.log(
 				`[indexnow] State written to docs/data/indexnow/last-submitted.json` +
@@ -495,5 +597,6 @@ if (invokedDirectly) {
 	main().catch((error) => {
 		// Never let an IndexNow ping break a deploy or a cron chain.
 		console.warn(`[indexnow] skipped: ${error?.message ?? error}`);
+		if (process.argv.includes('--strict')) process.exitCode = 1;
 	});
 }

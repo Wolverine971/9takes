@@ -240,7 +240,7 @@ The man who couldn't keep Spider-Man's secrets finally revealed one of his own. 
 
 "Why?" he asked himself. "Why am I enslaved to this drink? Why am I so obsessed by the idea of having this drink?"
 
-He's now been sober for over three years. The drinking had been straining everything: his sleep, his patience, his ability to be present with the people closest to him. After quitting, his relationship with Zendaya got better. His work got sharper. His capacity for stillness — the thing a Seven fears most — began to expand.
+He's been sober since January 2022. The drinking had been straining everything: his sleep, his patience, his ability to be present with the people closest to him. After quitting, his relationship with Zendaya got better. His work got sharper. His capacity for stillness — the thing a Seven fears most — began to expand.
 
 Then came the real test.
 
@@ -318,7 +318,7 @@ The man who can't keep any secret kept the biggest one.
 
 ## What He's Building Now
 
-Two Tom Holland movies release in July 2026, two weeks apart. Christopher Nolan's _The Odyssey_ (July 17), where he plays Telemachus, Odysseus's son, alongside Matt Damon, Zendaya, and [Anne Hathaway](/personality-analysis/anne-hathaway). Then _Spider-Man: Brand New Day_ (July 31), his fourth turn in the suit. Sony moved the release date specifically so he wouldn't compete with himself for IMAX screens.
+Two Tom Holland movies came out in July 2026, two weeks apart. First Christopher Nolan's _The Odyssey_ (July 17), where he played Telemachus, Odysseus's son, alongside Matt Damon, Zendaya, and [Anne Hathaway](/personality-analysis/anne-hathaway). Then _Spider-Man: Brand New Day_ (July 31), his fourth turn in the suit. Both finished among [the highest-grossing films of 2026](https://en.wikipedia.org/wiki/The_Odyssey_%282026_film%29). Sony had moved the Spider-Man date specifically so he wouldn't compete with himself for IMAX screens.
 
 "The script is the best script I've ever read," he said about _The Odyssey_. "The job of a lifetime, without a doubt."
 
@@ -332,7 +332,7 @@ _Disappear._
 
 Not slow down. Not step back. Disappear. As if the boy called Sick Note can only imagine two modes: proving he's not weak, or vanishing entirely.
 
-But look at what he's actually doing. The sobriety is three years and counting. The breaks between projects are getting longer. The phone goes off on the golf course. The furniture gets built by hand, slowly, one piece at a time. He's not disappearing. He's arriving — learning to occupy the space between performance and absence that he's never known how to inhabit.
+But look at what he's actually doing. The sobriety goes back to January 2022. The breaks between projects are getting longer. The phone goes off on the golf course. The furniture gets built by hand, slowly, one piece at a time. He's not disappearing. He's arriving — learning to occupy the space between performance and absence that he's never known how to inhabit.
 
 "I think it's really disappointing," he told Rich Roll, "that a young person in my position who's lucky enough to have the power to say 'I'm going to take some time off for myself' gets painted as something negative." He's not defending a break. He's defending the right to exist without performing his existence.
 

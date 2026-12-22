@@ -1,11 +1,11 @@
 ---
-title: 'Best Free Enneagram Tests (2026): An Honest Comparison'
-meta_title: 'Best Free Enneagram Tests (2026): An Honest Comparison'
+title: 'Best Free Enneagram Tests (2027): An Honest Comparison'
+meta_title: 'Best Free Enneagram Tests (2027): An Honest Comparison'
 description: 'Compare free Enneagram tests by result access, method, time, and cost. See what Truity, Eclectic Energies, Cloverleaf, RHETI, and iEQ9 provide today.'
 author: 'DJ Wayne'
 date: '2026-08-01'
 loc: 'https://9takes.com/enneagram-corner/enneagram-test-comparison-2026'
-lastmod: '2026-10-29'
+lastmod: '2026-12-21'
 changefreq: 'monthly'
 priority: '0.9'
 published: true
@@ -33,7 +33,7 @@ Keyword Strategy:
 <strong>Truity is the clearest free starting point</strong> if you want scores for all nine types and a provider that publishes technical documentation. Choose <strong>Eclectic Energies</strong> if you specifically want a free wing result or an instinctual-variant option. Choose <strong>Cloverleaf</strong> if you want workplace-oriented results. We found no independent head-to-head study proving that one of these is the most accurate, so treat any result as a hypothesis to investigate rather than a verdict.
 </QuickAnswer>
 
-**Verified:** August 1, 2026. Prices and access can change, so the links below go directly to each provider.
+**Verified:** December 21, 2026. Prices and access can change, so the links below go directly to each provider.
 
 **Want to try ours?** [Take the free 9takes Enneagram test](/enneagram-test). Your result appears on screen, with no email required. Use it as a starting point for reflection.
 
@@ -43,12 +43,12 @@ Keyword Strategy:
 | --------------------- | -------------------------------------------------------------------------------------- | --------------------------------------------------------------------------------- | ----------------------------------------------------------------------- | --------------------------------------------- |
 | **Truity**            | Free basic results; optional paid report, with no price stated on the public test page | About 105 questions; 10–15 minutes                                                | Scores across all nine types                                            | Best documented free starting point           |
 | **Eclectic Energies** | Free                                                                                   | Classical test: 78–126 adaptive questions; a second, faster test covers instincts | Core type and wing; instinctual subtype on the second test              | Free wing or instinct exploration             |
-| **Cloverleaf**        | Provider says the individual test is 100% free                                         | About 12 minutes; public page does not state an item count                        | Type, wings, triads, arrows, and workplace insights                     | Applying type at work                         |
+| **Cloverleaf**        | Provider says the individual test is 100% free                                         | 10 to 12 minutes; public page does not state an item count                        | Type, wings, triads, arrows, and workplace insights                     | Applying type at work                         |
 | **RHETI 2.5**         | $20 for one test code and report                                                       | 144 paired statements; about 40 minutes                                           | Scores for all nine types and expanded descriptions for the top three   | Established Riso-Hudson instrument            |
-| **iEQ9**              | $60 standard report; $120 professional report                                          | 175 adaptive questions; roughly 20–35 minutes                                     | Type, subtype, wings, centers, integration, and stress measures         | Coaching or professional development          |
+| **iEQ9**              | $60 Personal report; $120 Professional report                                          | 175 adaptive questions; about 30 minutes                                          | Type, subtype, wings, centers, integration, and stress measures         | Coaching or professional development          |
 | **9takes** (ours)     | Free; result on screen, no email                                                       | 5 choices plus an optional tiebreak; about 5–10 minutes                           | One or two likely types you pick yourself, plus a link a friend answers | Checking your type with someone who knows you |
 
-This is deliberately **not an accuracy ranking**. The previous version of this article assigned stars and labels such as “fair,” “good,” and “excellent” without a common dataset or a disclosed scoring method. Those labels looked precise but were not evidence.
+This is deliberately **not an accuracy ranking**. No public dataset runs these tests against each other, so a star rating would look precise without being evidence.
 
 ## How this comparison was made
 
@@ -70,13 +70,13 @@ There is a second reason for caution. A peer-reviewed [systematic review of 104 
 
 Truity says its test has approximately 105 questions and takes 10–15 minutes. The basic result is free and shows how you scored across all nine types. A more detailed report is optional and paid, but the public test page does not state the current price before you begin.
 
-The strongest reason to start here is transparency. Truity publishes an eight-page [technical document](https://www.truity.com/sites/default/files/uploads/EnneagramTechnicalDocument.pdf) based on anonymous data from more than 2.3 million users. It reports internal-consistency statistics for its underlying constructs and tests whether scores predict several relationship-preference variables above chance.
+The strongest reason to start here is transparency. Truity publishes a 2026 [technical report](https://www.truity.com/sites/default/files/uploads/EnneagramTechnicalDocument.pdf) based on 23,033 people who took the test on its site in January 2026. It explains how the 105 questions measure 21 traits, shows how consistently each trait's questions hold together, and checks whether the types want different things from work.
 
 That document is useful, but it has limits:
 
 - It is provider-produced rather than an independent peer-reviewed comparison.
-- Its constructs are anonymized by letter because the implementation is proprietary.
-- Predicting relationship responses is not the same as proving the top-scoring Enneagram type is correct.
+- It names only a few of the 21 traits because the scoring is proprietary.
+- The links it found between type and work values are small, and they don't prove that your top-scoring type is the right one.
 
 **Choose Truity if:** you want a polished free result, want to see all nine scores, and care about having some methodology to inspect.
 
@@ -100,7 +100,7 @@ The tradeoff is presentation. The interface is dated, and the two tests use diff
 
 [Take the Cloverleaf Enneagram test](https://cloverleaf.me/assessments/enneagram/)
 
-Cloverleaf's current assessment page says the individual test is 100% free, takes about 12 minutes, and provides instant results covering type, wings, triads, growth and stress arrows, and workplace guidance.
+Cloverleaf's current assessment page says the individual test is 100% free, takes 10 to 12 minutes, and provides instant results covering type, wings, triads, growth and stress arrows, and workplace guidance.
 
 This makes Cloverleaf useful for a different question from the other free options. It is designed to turn a result into communication and teamwork advice. If your goal is preparing for a difficult meeting or understanding a team pattern, that emphasis may be more useful than a long personal-growth report.
 
@@ -116,9 +116,9 @@ Cloverleaf says its test is built on the RHETI model and describes it as validat
 
 The Riso-Hudson Enneagram Type Indicator version 2.5 uses 144 forced-choice pairs and takes about 40 minutes. As of this review, one test code costs $20 and includes a report. The Enneagram Institute says the report contains scores for all nine types and expanded descriptions for the top three.
 
-Two corrections matter:
+Two details about the price:
 
-- The RHETI is not $12 for an individual test today. The $12 figure on the old page was stale volume pricing.
+- One test costs $20. Lower per-test prices you may see quoted elsewhere are volume discounts.
 - The $20 RHETI does not include the Instinctual Variant Questionnaire. The IVQ is a separate $20 test; the provider sells the pair for $36.
 
 The Enneagram Institute describes the RHETI as independently validated. The broader peer-reviewed systematic review found mixed evidence for RHETI reliability and validity across versions and studies, so “established” is more defensible than declaring it the undisputed gold standard.
@@ -131,11 +131,11 @@ The Enneagram Institute describes the RHETI as independently validated. The broa
 
 [View iEQ9 individual reports](https://www.integrative9.com/GetYourType/)
 
-The iEQ9 is a dynamically adaptive 175-question assessment. Its provider estimates 20–35 minutes and sells a 22-page standard report for $60 or a 44-page professional report for $120. The reports cover more dimensions than the other options here, including subtype, wing influence, centers, integration, and stress.
+The iEQ9 is an adaptive test that picks 175 questions for you from a pool of more than 2,000. Its provider estimates about 30 minutes and sells a 23-page Personal report for $60 or a 42-page Professional report for $120. The reports cover more dimensions than the other options here, including subtype, wing influence, centers, integration, and stress.
 
-Integrative Enneagram Solutions publishes a [2019 reliability and validity summary](https://www.integrative9.com/media/articles/35/testing-the-ieq9-reliability-and-validity) based on a 5,910-person sample and reports acceptable-to-strong internal consistency across its nine scales. The company commissioned the analysis and distributes the full statistical manual itself.
+Integrative Enneagram Solutions publishes a [2019 reliability and validity summary](https://www.integrative9.com/media/articles/35/testing-the-ieq9-reliability-and-validity) based on a 5,910-person sample and reports acceptable-to-strong internal consistency across its nine scales. The company commissioned that analysis. Its site now also says the test has been validated on 63,944 people across five languages.
 
-Its marketing pages also use a 95% figure while referring variously to accuracy, validity, and a confidence interval. Those are not interchangeable statistical concepts, so we do not use “95% accurate” as a head-to-head comparison number.
+Its test page also claims an accuracy of “more than 95%” without saying what was counted as a correct result. We don't use that number to compare it with the other tests.
 
 **Choose iEQ9 if:** a coach or organization will use the detailed report and the extra dimensions justify the price.
 
@@ -232,11 +232,11 @@ We found no independent head-to-head study proving that one current commercial t
 
 ### Is the Cloverleaf Enneagram test actually free?
 
-As of August 1, 2026, Cloverleaf's public page says its individual Enneagram test is 100% free and includes instant results for type, wings, triads, arrows, and workplace insights.
+As of December 21, 2026, Cloverleaf's public page says its individual Enneagram test is 100% free and includes instant results for type, wings, triads, arrows, and workplace insights.
 
 ### How much does the RHETI Enneagram test cost?
 
-As of August 1, 2026, one RHETI test code costs $20. The separate Instinctual Variant Questionnaire also costs $20, or both can be purchased together for $36.
+As of December 21, 2026, one RHETI test code costs $20. The separate Instinctual Variant Questionnaire also costs $20, or both can be purchased together for $36.
 
 ### Is the Truity Enneagram test free?
 
@@ -248,7 +248,7 @@ Tests use different items, response formats, and scoring rules. Your mood, self-
 
 ## Sources checked for this update
 
-- [Truity test page](https://www.truity.com/test/enneagram-personality-test) and [technical documentation](https://www.truity.com/sites/default/files/uploads/EnneagramTechnicalDocument.pdf)
+- [Truity test page](https://www.truity.com/test/enneagram-personality-test) and [2026 technical report](https://www.truity.com/sites/default/files/uploads/EnneagramTechnicalDocument.pdf)
 - [Eclectic Energies tests](https://www.eclecticenergies.com/enneagram/test) and [methodology explanation](https://www.eclecticenergies.com/enneagram/about)
 - [Cloverleaf Enneagram assessment](https://cloverleaf.me/assessments/enneagram/)
 - [Enneagram Institute RHETI description](https://www.enneagraminstitute.com/rheti/) and [testing-center pricing](https://tests.enneagraminstitute.com/orders/create)
@@ -281,7 +281,7 @@ Tests use different items, response formats, and scoring rules. Your mood, self-
       "name": "Is the Cloverleaf Enneagram test actually free?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As of August 1, 2026, Cloverleaf's public page says its individual Enneagram test is 100% free and includes instant results for type, wings, triads, arrows, and workplace insights."
+        "text": "As of December 21, 2026, Cloverleaf's public page says its individual Enneagram test is 100% free and includes instant results for type, wings, triads, arrows, and workplace insights."
       }
     },
     {
@@ -289,7 +289,7 @@ Tests use different items, response formats, and scoring rules. Your mood, self-
       "name": "How much does the RHETI Enneagram test cost?",
       "acceptedAnswer": {
         "@type": "Answer",
-        "text": "As of August 1, 2026, one RHETI test code costs $20. The separate Instinctual Variant Questionnaire also costs $20, or both can be purchased together for $36."
+        "text": "As of December 21, 2026, one RHETI test code costs $20. The separate Instinctual Variant Questionnaire also costs $20, or both can be purchased together for $36."
       }
     },
     {

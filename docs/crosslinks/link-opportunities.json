@@ -13,9 +13,9 @@
 		"minOut": 3
 	},
 	"counts": {
-		"candidates": 187,
+		"candidates": 188,
 		"gateDebt": 0,
-		"topBlog": 30,
+		"topBlog": 31,
 		"peopleBridge": 11,
 		"peopleToPeople": 8,
 		"skipped": 409
@@ -75,6 +75,33 @@
 			"phraseKind": "title",
 			"mentionScore": 2,
 			"excerpt": "- The procrastinator who lets problems fester. Bills pile up unopened. Difficult conversations get postponed for months while the problem grows."
+		},
+		{
+			"id": "/enneagram-corner/enneagram-test-comparison-2026 -> /enneagram-corner/what-is-a-love-language",
+			"score": 4.38,
+			"target": {
+				"url": "/enneagram-corner/what-is-a-love-language",
+				"title": "What Is a Love Language in a Relationship? (And Why Two People With the Same One Want Different Things)",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 3121,
+				"clicks": 6,
+				"position": 18.6,
+				"inbound": 3
+			},
+			"source": {
+				"url": "/enneagram-corner/enneagram-test-comparison-2026",
+				"file": "src/blog/enneagram/enneagram-test-comparison-2026.md",
+				"section": "enneagram-corner",
+				"impressions": 1816,
+				"outCount": 4
+			},
+			"line": 73,
+			"anchor": "want different",
+			"phrase": "want different",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "…o took the test on its site in January 2026. It explains how the 105 questions measure 21 traits, shows how consistently each trait's questions hold together, and checks whether the types want different things from work."
 		},
 		{
 			"id": "/enneagram-corner/enneagram-types-in-relationships -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",

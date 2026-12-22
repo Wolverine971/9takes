@@ -38,6 +38,19 @@ Disallow: /resetPassword
 Disallow: /users
 Allow: /
 
+# Google-Extended decides whether the Gemini app can look up and link to 9takes, so it
+# stays open. Google also ties AI training to this token and offers no way to split the
+# two. 9takes content is still not licensed for training: see /ai-use-policy.txt.
+User-agent: Google-Extended
+Disallow: /account
+Disallow: /admin
+Disallow: /forgotPassword
+Disallow: /login
+Disallow: /register
+Disallow: /resetPassword
+Disallow: /users
+Allow: /
+
 # Model-training and bulk-corpus crawlers: no automated access.
 # Keep in sync with TRAINING_CRAWLERS in src/lib/server/contentAccessGuard.ts
 # (publicDelivery.spec.ts fails when the two lists differ).
@@ -45,7 +58,6 @@ User-agent: GPTBot
 User-agent: ClaudeBot
 User-agent: anthropic-ai
 User-agent: CCBot
-User-agent: Google-Extended
 User-agent: Applebot-Extended
 User-agent: meta-externalagent
 User-agent: Reflectionbot
