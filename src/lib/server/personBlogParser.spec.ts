@@ -286,6 +286,13 @@ Body`;
 		).toBe('2026-04-01T12:00:00.000Z');
 	});
 
+	it('keeps legacy release dates but ignores the creation date of a draft', () => {
+		const now = '2026-12-22T01:00:00.000Z';
+		const date = '2025-01-01';
+		expect(resolveFirstPublishedAt({ published: true, date }, now)).toBe(date);
+		expect(resolveFirstPublishedAt({ published: false, date }, now)).toBe(now);
+	});
+
 	it('classifies new publish events separately from republishes', () => {
 		expect(
 			resolveReleaseEventType({

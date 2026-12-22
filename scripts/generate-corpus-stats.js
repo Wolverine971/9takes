@@ -19,6 +19,7 @@ import peopleTaxonomy from '../src/lib/data/peopleTaxonomy.json' with { type: 'j
 import personClassifications from '../src/lib/data/personClassifications.json' with { type: 'json' };
 import { normalizePersonalitySlug } from './lib/personalitySeo.js';
 import { buildCorpusTokenTable } from '../src/lib/corpusTokens.js';
+import { corpusModifiedAt } from './lib/corpusModification.js';
 
 dotenv.config();
 
@@ -644,6 +645,14 @@ async function main() {
 		min_domain_size: MIN_DOMAIN_SIZE
 	};
 	stats.citable_claims = buildCitableClaims(stats);
+	const previous = fs.existsSync(JSON_OUT)
+		? JSON.parse(await fsp.readFile(JSON_OUT, 'utf-8'))
+		: null;
+	stats.modified_at = corpusModifiedAt(
+		previous,
+		stats,
+		Boolean(process.env.VERCEL || process.env.CI)
+	);
 
 	await fsp.mkdir(JSON_OUT_DIR, { recursive: true });
 	await fsp.mkdir(MD_OUT_DIR, { recursive: true });

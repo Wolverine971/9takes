@@ -48,6 +48,7 @@ interface PerTypeDomain {
 /** The slice of corpus-stats.json this module reads. */
 export interface CorpusStatsInput {
 	generated_at: string;
+	modified_at?: string;
 	totals: { published: number };
 	enneagram_distribution: { counts: Record<string, number>; shares: Record<string, number> };
 	domains: Record<string, DomainStat>;
@@ -86,8 +87,8 @@ export type TypeCorpusInsight = {
 	typeRankPhrase: string;
 	/** Most common domain(s) for this type by raw count: "Film & TV (27 of 81)". */
 	mostCommonDomainText: string | null;
-	/** Generated-at ISO timestamp from the corpus file. */
-	generatedAt: string;
+	/** Last known dataset change, independent of build time. */
+	modifiedAt?: string;
 };
 
 const formatPct = (share: number) => `${(share * 100).toFixed(1)}%`;
@@ -145,7 +146,6 @@ export function buildTypeCorpusInsight(
 	if (!typeNames) return null;
 
 	const corpusPublished = stats.totals.published;
-	const generatedAt = stats.generated_at;
 	const counts = stats.enneagram_distribution.counts;
 	const typeCount = counts[typeKey] ?? 0;
 	const typeShare = stats.enneagram_distribution.shares[typeKey] ?? 0;
@@ -158,7 +158,7 @@ export function buildTypeCorpusInsight(
 		typeRank,
 		typeRankPhrase: describeTypeRank(counts, typeKey),
 		mostCommonDomainText: formatMostCommonDomain(perType),
-		generatedAt
+		modifiedAt: stats.modified_at
 	};
 
 	const overRepDomain = pickDomainOverrep(stats, typeKey);

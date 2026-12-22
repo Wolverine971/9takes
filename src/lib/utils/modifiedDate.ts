@@ -28,3 +28,15 @@ export function resolveModifiedAt(
 	if (!modifiedDay || !publishedDay) return lastmod;
 	return modifiedDay < publishedDay ? publishedAt : lastmod;
 }
+
+/** A republish is a release event. The byline keeps the original publication. */
+export function resolveProfileDates(row: {
+	first_published_at?: string | null;
+	published_at?: string | null;
+	date?: string | null;
+	created_at?: string | null;
+	lastmod?: string | null;
+}) {
+	const date = row.first_published_at ?? row.published_at ?? row.date ?? row.created_at ?? null;
+	return { date, lastmod: resolveModifiedAt(row.lastmod, date) };
+}

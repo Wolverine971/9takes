@@ -4,6 +4,7 @@
 	import { tick } from 'svelte';
 	import MarkdownEditor from '../../MarkdownEditor.svelte';
 	import MetadataSidebar from '../../MetadataSidebar.svelte';
+	import { editProfileField, profileEdits } from '../../profileEdits';
 	import { notifications } from '$lib/components/molecules/notifications';
 	import { Button } from '$lib/components/atoms';
 	import Modal, { getModal } from '$lib/components/atoms/Modal.svelte';
@@ -60,20 +61,16 @@
 	);
 	let blogId = $derived(blogData.id);
 
-	// Track dirty state
-	let isDirty = $derived.by(() => {
-		if (Object.keys(originalData).length === 0) return false;
-		return JSON.stringify(blogData) !== JSON.stringify(originalData);
-	});
+	let { changes, canMarkRevision, isDirty } = $derived(profileEdits(originalData, blogData));
 
 	// Handle content change from editor
 	function handleContentChange(newContent: string) {
-		blogData = { ...blogData, content: newContent };
+		handleFieldChange({ field: 'content', value: newContent });
 	}
 
 	// Handle metadata field change
 	function handleFieldChange(change: { field: string; value: any }) {
-		blogData = { ...blogData, [change.field]: change.value };
+		blogData = editProfileField(originalData, blogData, change.field, change.value);
 	}
 
 	// Handle stage change
@@ -83,6 +80,7 @@
 
 	// Save content
 	async function save(): Promise<boolean> {
+		if (saving) return false;
 		if (!isDirty || !blogId) return true;
 
 		saving = true;
@@ -90,7 +88,7 @@
 			const response = await fetch(`/api/admin/content/${blogId}`, {
 				method: 'PUT',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify(blogData)
+				body: JSON.stringify(changes)
 			});
 
 			if (!response.ok) {
@@ -254,6 +252,7 @@
 		<div class="metadata-panel" class:mobile-hidden={mobileTab !== 'metadata'}>
 			<MetadataSidebar
 				data={blogData}
+				{canMarkRevision}
 				{history}
 				{stageName}
 				readonly={false}

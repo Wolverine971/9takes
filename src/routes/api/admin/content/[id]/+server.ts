@@ -2,6 +2,7 @@
 import { error, json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
 import { normalizePersonalitySlug } from '$lib/utils/personalityAnalysis';
+import { hasProfileRevision } from '$lib/utils/profileRevision';
 import { requireAdmin } from '$lib/server/adminAuth';
 import { revalidatePersonalityPage } from '$lib/server/personalityRevalidate';
 import { runBestEffortTelemetry } from '$lib/server/bestEffortTelemetry';
@@ -129,30 +130,45 @@ export const PUT: RequestHandler = async (event) => {
 		safeUpdates[key] = value;
 	}
 
-	// Auto-update lastmod
-	safeUpdates.lastmod = new Date().toISOString().split('T')[0];
+	if (Object.keys(safeUpdates).length === 0) {
+		throw error(400, 'No editable fields supplied');
+	}
 
 	const { data: existingContent, error: existingContentError } = await supabase
 		.from('blogs_famous_people')
-		.select('id, person, title, published, published_at, first_published_at')
+		.select(
+			'id, person, title, published, date, published_at, first_published_at, content, enneagram, faqs, citations'
+		)
 		.eq('id', contentId)
 		.single();
 
-	if (existingContentError) {
+	if (existingContentError || !existingContent) {
 		console.error('Error fetching existing content:', existingContentError);
 		throw error(404, 'Content not found');
 	}
 
-	const isPublishingNow =
-		Object.prototype.hasOwnProperty.call(safeUpdates, 'published') &&
-		safeUpdates.published === true &&
-		existingContent?.published !== true;
+	const isPublishingNow = safeUpdates.published === true && existingContent.published !== true;
+	const priorPublication = existingContent.first_published_at || existingContent.published_at;
 	const publishedAt = isPublishingNow ? new Date().toISOString() : null;
 
-	if (isPublishingNow && publishedAt) {
+	if (publishedAt) {
 		safeUpdates.published_at = publishedAt;
-		safeUpdates.first_published_at =
-			existingContent.first_published_at || existingContent.published_at || publishedAt;
+		safeUpdates.first_published_at = priorPublication || publishedAt;
+		if (!priorPublication) safeUpdates.lastmod = publishedAt.slice(0, 10);
+	} else if (
+		safeUpdates.published === false &&
+		existingContent.published &&
+		!priorPublication &&
+		existingContent.date
+	) {
+		// Legacy profiles can predate release tracking. Keep the original byline
+		// so restoring such a profile won't be mistaken for its first publication.
+		safeUpdates.first_published_at = existingContent.date;
+	} else if (
+		updates.markSubstantialRevision === true &&
+		hasProfileRevision(existingContent, safeUpdates)
+	) {
+		safeUpdates.lastmod = new Date().toISOString().slice(0, 10);
 	}
 
 	const { data, error: updateError } = await supabase
@@ -173,7 +189,7 @@ export const PUT: RequestHandler = async (event) => {
 		const { error: eventError } = await supabaseAny.rpc('record_content_release_event', {
 			p_content_type: 'people',
 			p_content_slug: contentSlug,
-			p_event_type: 'published',
+			p_event_type: priorPublication ? 'republished' : 'published',
 			p_event_at: publishedAt,
 			p_source: 'admin-content-api',
 			p_path: `/personality-analysis/${contentSlug}`,

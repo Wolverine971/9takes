@@ -263,7 +263,6 @@
 							description: corpusStats.headlineClaim,
 							url: `${corpusStats.datasetUrl}#domain-${data.category.slug}`,
 							isBasedOn: { '@id': 'https://9takes.com/corpus-stats#dataset' },
-							dateModified: corpusStats.generatedAt,
 							license: CORPUS_DATASET_LICENSE,
 							isAccessibleForFree: true,
 							variableMeasured: [

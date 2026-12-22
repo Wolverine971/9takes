@@ -768,19 +768,6 @@ export async function getPublishImageStatus(entry) {
 }
 
 /**
- * @param {string} [timeZone]
- * @returns {string}
- */
-function getTodayInLocalTime(timeZone = process.env.TZ || 'America/New_York') {
-	return new Intl.DateTimeFormat('en-CA', {
-		timeZone,
-		year: 'numeric',
-		month: '2-digit',
-		day: '2-digit'
-	}).format(new Date());
-}
-
-/**
  * Recursively finds all markdown files in a directory
  * @param {string} dir - Directory to search
  * @param {string[]} [fileList=[]] - Accumulator for found files
@@ -1479,18 +1466,17 @@ async function updateDraftFrontmatterForPublish(filePath, publishDate) {
 }
 
 /**
- * @param {{ published?: boolean | null; published_at?: string | null; first_published_at?: string | null } | null | undefined} existing
+ * @param {{ published?: boolean | null; date?: string | null; published_at?: string | null; first_published_at?: string | null } | null | undefined} existing
  * @param {string} publishedAt
  * @returns {string}
  */
 export function resolveFirstPublishedAt(existing, publishedAt) {
-	const hasPriorPublication = Boolean(
-		existing?.first_published_at || existing?.published_at || existing?.published === true
+	return (
+		existing?.first_published_at ||
+		existing?.published_at ||
+		(existing?.published && existing.date) ||
+		publishedAt
 	);
-
-	return hasPriorPublication
-		? existing?.first_published_at || existing?.published_at || publishedAt
-		: publishedAt;
 }
 
 /**
@@ -1508,14 +1494,14 @@ export function resolveReleaseEventType(existing) {
 /**
  * @param {ReturnType<typeof createSupabaseServiceClient>} supabase
  * @param {PersonBlogEntry} entry
- * @param {string} publishDate
+ * @param {string} publishedAt
  * @returns {Promise<Record<string, unknown>>}
  */
-async function publishSupabaseEntry(supabase, entry, publishDate) {
-	const publishedAt = new Date().toISOString();
+async function publishSupabaseEntry(supabase, entry, publishedAt) {
+	const publishDate = publishedAt.slice(0, 10);
 	const { data: existing, error: lookupError } = await supabase
 		.from('blogs_famous_people')
-		.select('id,person,published,created_at,published_at,first_published_at')
+		.select('id,person,published,date,published_at,first_published_at')
 		.ilike('person', entry.person)
 		.maybeSingle();
 
@@ -1630,7 +1616,9 @@ async function publishPersonBlog(options) {
 		);
 	}
 
-	const publishDate = getTodayInLocalTime();
+	// Frontmatter, the public byline and the release event share one UTC day.
+	const publishedAt = new Date().toISOString();
+	const publishDate = publishedAt.slice(0, 10);
 	console.log(`Selected for publish: ${selected.entry.person} (${selected.filePath})`);
 	console.log(`Content grade: ${selected.qualityOverall}`);
 	console.log(`Word count: ${selected.wordCount}`);
@@ -1648,7 +1636,7 @@ async function publishPersonBlog(options) {
 		throw new Error(`Content sync failed before publish:\n${syncResult.errors.join('\n')}`);
 	}
 
-	const verifiedRow = await publishSupabaseEntry(supabase, updatedEntry, publishDate);
+	const verifiedRow = await publishSupabaseEntry(supabase, updatedEntry, publishedAt);
 	runGenAll({ skipGenAll: options.skipGenAll });
 
 	console.log('\nPublish complete.');
@@ -2079,7 +2067,9 @@ async function syncEntryForPublish(supabase, entry, result) {
 	if (existingError) throw new Error(existingError.message);
 
 	if (existing) {
-		const { published: _published, ...updateRecord } = record;
+		// Keep the previous dates available until the release step can preserve
+		// the first byline on legacy profiles with no publication timestamps.
+		const { published: _published, date: _date, lastmod: _lastmod, ...updateRecord } = record;
 		const { error } = await supabase
 			.from('blogs_famous_people')
 			.update(updateRecord)

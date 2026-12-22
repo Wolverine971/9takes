@@ -18,6 +18,7 @@ import {
 } from './lib/personalitySeo.js';
 import { buildQuestionCategorySlug } from '../src/lib/utils/questionCategorySlug.js';
 import { isNoindexPerson } from '../src/lib/data/noindexPeople.js';
+import { resolveProfileDates } from '../src/lib/utils/modifiedDate.ts';
 import {
 	MIN_LIVE_ROWS_FOR_INDEX,
 	SUPERLATIVE_TRAITS
@@ -790,13 +791,15 @@ export function getSearchableQuestions(questions, takeCounts) {
 }
 
 /**
+ * @param {SupabaseClient} [supabase]
  * @returns {Promise<ContentPost[]>}
  */
-async function getFamousPeople() {
-	const supabase = getSupabase();
+export async function getFamousPeople(supabase = getSupabase()) {
 	const { data, error } = await supabase
 		.from('blogs_famous_people')
-		.select('person, loc, lastmod, date, enneagram, type')
+		.select(
+			'person, loc, lastmod, date, first_published_at, published_at, created_at, enneagram, type'
+		)
 		.eq('published', true)
 		.order('lastmod')
 		.order('person');
@@ -817,6 +820,7 @@ async function getFamousPeople() {
 				const row = /** @type {ContentPost} */ (person);
 				return {
 					...row,
+					...resolveProfileDates(person),
 					slug: normalizePersonalitySlug(row.person),
 					type:
 						/** @type {Record<string, string[]>} */ (reviewedTypes)[

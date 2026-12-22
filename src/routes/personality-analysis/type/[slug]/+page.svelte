@@ -891,7 +891,7 @@
 							domainTotal={corpusInsight.sampleSize}
 							sharePct={corpusInsight.sharePct}
 							deltaPpFormatted={corpusInsight.deltaPpFormatted}
-							generatedAt={corpusInsight.generatedAt}
+							modifiedAt={corpusInsight.modifiedAt}
 						/>
 					{/if}
 

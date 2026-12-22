@@ -4,6 +4,7 @@
 	import { Check, Save, X } from '@lucide/svelte';
 	import MarkdownEditor from './MarkdownEditor.svelte';
 	import MetadataSidebar from './MetadataSidebar.svelte';
+	import { editProfileField, profileEdits } from './profileEdits';
 	import { notifications } from '$lib/components/molecules/notifications';
 	import { Button, Spinner } from '$lib/components/atoms';
 	import Modal, { getModal } from '$lib/components/atoms/Modal.svelte';
@@ -51,11 +52,7 @@
 	let isEditable = $derived(contentType === 'people' && blogId !== null);
 	let displayTitle = $derived(data.person?.replace(/-/g, ' ') || data.title || 'Content Editor');
 
-	// Track dirty state
-	let isDirty = $derived.by(() => {
-		if (Object.keys(originalData).length === 0) return false;
-		return JSON.stringify(data) !== JSON.stringify(originalData);
-	});
+	let { changes, canMarkRevision, isDirty } = $derived(profileEdits(originalData, data));
 
 	// Track previous state to detect changes. Plain bookkeeping read only inside the effect
 	// below, so writing it must not schedule another run.
@@ -173,12 +170,12 @@
 
 	// Handle content change from editor
 	function handleContentChange(newContent: string) {
-		data = { ...data, content: newContent };
+		handleFieldChange({ field: 'content', value: newContent });
 	}
 
 	// Handle metadata field change
 	function handleFieldChange(change: { field: string; value: any }) {
-		data = { ...data, [change.field]: change.value };
+		data = editProfileField(originalData, data, change.field, change.value);
 	}
 
 	// Handle stage change
@@ -188,6 +185,7 @@
 
 	// Save content
 	async function save(): Promise<boolean> {
+		if (saving) return false;
 		if (!isEditable || !isDirty) return true;
 
 		saving = true;
@@ -195,7 +193,7 @@
 			const response = await fetch(`/api/admin/content/${blogId}`, {
 				method: 'PUT',
 				headers: { 'Content-Type': 'application/json' },
-				body: JSON.stringify(data)
+				body: JSON.stringify(changes)
 			});
 
 			if (!response.ok) {
@@ -375,6 +373,7 @@
 				<div class="metadata-panel" class:mobile-hidden={mobileTab !== 'metadata'}>
 					<MetadataSidebar
 						{data}
+						{canMarkRevision}
 						{history}
 						{stageName}
 						readonly={!isEditable}

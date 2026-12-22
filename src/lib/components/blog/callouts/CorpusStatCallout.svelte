@@ -39,8 +39,8 @@
 		sharePct: string;
 		/** Signed pp delta (e.g. "+21.24"). Optional — omitted for type-share variant. */
 		deltaPpFormatted?: string | null;
-		/** ISO timestamp the corpus file was generated at. */
-		generatedAt: string;
+		/** ISO timestamp of the last known dataset change. */
+		modifiedAt?: string;
 		/** Whether to embed Quotation JSON-LD inline. Default true. */
 		emitJsonLd?: boolean;
 	};
@@ -54,7 +54,7 @@
 		domainTotal,
 		sharePct,
 		deltaPpFormatted = null,
-		generatedAt,
+		modifiedAt,
 		emitJsonLd = true
 	}: Props = $props();
 
@@ -74,7 +74,7 @@
 			'@type': 'Thing',
 			name: `Enneagram type distribution among ${domainLabel}`
 		},
-		isBasedOn: buildCorpusDatasetReference(generatedAt),
+		isBasedOn: buildCorpusDatasetReference(modifiedAt),
 		creator: NINE_TAKES_ORGANIZATION,
 		citation: datasetAbsoluteAnchor
 	});

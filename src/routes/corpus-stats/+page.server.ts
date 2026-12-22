@@ -74,7 +74,8 @@ const typeLabels = (types: string[]) => joinList(types.map(typeLabel));
 
 export const load: PageServerLoad = async () => {
 	const stats = corpusStats as unknown as {
-		generated_at?: string;
+		generated_at: string;
+		modified_at?: string;
 		totals: { published: number; unpublished_drafts: number | null };
 		enneagram_distribution: { shares: Record<string, number>; counts: Record<string, number> };
 		domains: Record<
@@ -94,7 +95,8 @@ export const load: PageServerLoad = async () => {
 	const external = externalStats as unknown as External;
 
 	const published = stats.totals.published;
-	const generatedAt = stats.generated_at ?? new Date().toISOString();
+	const generatedAt = stats.generated_at;
+	const modifiedAt = stats.modified_at;
 	const externalSampleTotal = external.sources.reduce((sum, s) => sum + s.sample_size, 0);
 
 	// Most common and rarest types, tie-aware (Types 1 and 2 can share the bottom).
@@ -244,7 +246,7 @@ export const load: PageServerLoad = async () => {
 		creator: NINE_TAKES_ORGANIZATION,
 		publisher: NINE_TAKES_ORGANIZATION,
 		datePublished: PAGE_FIRST_PUBLISHED,
-		dateModified: generatedAt,
+		...(modifiedAt ? { dateModified: modifiedAt } : {}),
 		license: CORPUS_DATASET_LICENSE,
 		isAccessibleForFree: true,
 		inLanguage: 'en',
@@ -315,7 +317,7 @@ export const load: PageServerLoad = async () => {
 		mainEntity: { '@id': DATASET_ID },
 		breadcrumb: { '@id': `${PAGE_URL}#breadcrumbs` },
 		datePublished: PAGE_FIRST_PUBLISHED,
-		dateModified: generatedAt,
+		...(modifiedAt ? { dateModified: modifiedAt } : {}),
 		// Voice / AI assistants: prioritize the headline summary + citable claims.
 		speakable: {
 			'@type': 'SpeakableSpecification',
@@ -354,7 +356,7 @@ export const load: PageServerLoad = async () => {
 			title,
 			description,
 			headline,
-			generatedAt,
+			modifiedAt,
 			datePublished: PAGE_FIRST_PUBLISHED,
 			externalSampleTotal,
 			faqs

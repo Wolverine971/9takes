@@ -1,6 +1,6 @@
 // src/routes/personality-analysis/[slug]/+page.server.ts
 import { getReviewedPersonTypes } from '$lib/reviewedPersonTypes';
-import { resolveModifiedAt } from '$lib/utils/modifiedDate';
+import { resolveProfileDates } from '$lib/utils/modifiedDate';
 import type { PageServerLoad } from './$types';
 import { dev } from '$app/environment';
 import { error, redirect } from '@sveltejs/kit';
@@ -237,9 +237,6 @@ export const load: PageServerLoad = async (event) => {
 		: null;
 
 	const wordCount = countRenderableWords(content);
-	const publishedAt = personData.published_at ?? personData.date ?? personData.created_at;
-	// An evening publish is the next day in UTC; never show "updated" before "published".
-	const modifiedAt = resolveModifiedAt(personData.lastmod, publishedAt);
 
 	return {
 		post: {
@@ -260,9 +257,8 @@ export const load: PageServerLoad = async (event) => {
 				? smartQuotesText(personData.persona_title)
 				: personData.persona_title,
 			faqs: smartQuoteFaqs(personData.faqs),
-			date: publishedAt,
+			...resolveProfileDates(personData),
 			loc: buildPersonalityAnalysisUrl(canonicalSlug),
-			lastmod: modifiedAt,
 			changefreq: personData.changefreq ?? 'weekly',
 			priority: personData.priority ?? '0.6',
 			published: personData.published ?? false,

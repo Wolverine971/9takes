@@ -2,6 +2,7 @@
 import type { PageServerLoad } from './$types';
 import type { Database } from '../../../database.types';
 import { normalizePersonalitySlug } from '$lib/utils/personalityAnalysis';
+import { resolveProfileDates } from '$lib/utils/modifiedDate';
 import { roundedCorpusCount } from '$lib/utils/talkSituations';
 import corpusStats from '$lib/data/corpus-stats.json';
 import personalityFame from '$lib/generated/personalityFame.json';
@@ -152,7 +153,9 @@ export const load: PageServerLoad = async ({ locals }) => {
 		const result = await withTimeout(
 			supabase
 				.from('blogs_famous_people')
-				.select('person,enneagram,persona_title,lastmod,date')
+				.select(
+					'person,enneagram,persona_title,lastmod,date,first_published_at,published_at,created_at'
+				)
 				.eq('published', true),
 			INDEX_QUERY_TIMEOUT_MS,
 			'personality-analysis index query'
@@ -162,7 +165,7 @@ export const load: PageServerLoad = async ({ locals }) => {
 			throw result.error;
 		}
 
-		personData = result.data ?? [];
+		personData = (result.data ?? []).map((row) => ({ ...row, ...resolveProfileDates(row) }));
 	} catch (err) {
 		console.warn('[personality-analysis] using fallback index data', err);
 	}

@@ -74,6 +74,7 @@
 			return new Date(iso).toLocaleDateString('en-US', {
 				year: 'numeric',
 				month: 'long',
+				timeZone: 'UTC',
 				day: 'numeric'
 			});
 		} catch {
@@ -132,7 +133,7 @@
 	jsonLd={data.jsonLd}
 	additionalMeta={[
 		{ property: 'article:published_time', content: seo.datePublished },
-		{ property: 'article:modified_time', content: seo.generatedAt },
+		...(seo.modifiedAt ? [{ property: 'article:modified_time', content: seo.modifiedAt }] : []),
 		{ property: 'article:section', content: 'Data' },
 		{ property: 'article:tag', content: 'Enneagram' },
 		{ property: 'article:tag', content: 'Personality Type Distribution' },
@@ -168,7 +169,10 @@
 				from the 9takes celebrity database and regenerated on every deploy.
 			</p>
 			<p class="hero-meta">
-				Last generated: <time datetime={stats.generated_at}>{fmtDate(stats.generated_at)}</time>
+				{#if seo.modifiedAt}
+					Data updated <time datetime={seo.modifiedAt}>{fmtDate(seo.modifiedAt)}</time> ·
+				{/if}
+				Last generated <time datetime={stats.generated_at}>{fmtDate(stats.generated_at)}</time>
 				· <a href="/corpus-stats.json">Download raw JSON</a>
 			</p>
 		</header>

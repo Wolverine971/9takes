@@ -17,8 +17,10 @@ describe('/personality-analysis page server load', () => {
 				person: 'Yang Zhilin',
 				enneagram: '5',
 				persona_title: "China's Patient Model Builder",
-				lastmod: '2026-08-23',
-				date: '2026-08-23'
+				lastmod: '2026-09-01',
+				date: '2026-09-01',
+				published_at: '2026-09-01T12:00:00Z',
+				first_published_at: '2026-08-23T12:00:00Z'
 			}
 		];
 		const eq = vi.fn().mockResolvedValue({ data: rows, error: null });
@@ -29,8 +31,11 @@ describe('/personality-analysis page server load', () => {
 		if (!result) throw new Error('Expected personality-analysis page data');
 
 		expect(from).toHaveBeenCalledWith('blogs_famous_people');
-		expect(select).toHaveBeenCalledWith('person,enneagram,persona_title,lastmod,date');
+		expect(select).toHaveBeenCalledWith(
+			'person,enneagram,persona_title,lastmod,date,first_published_at,published_at,created_at'
+		);
 		expect(eq).toHaveBeenCalledWith('published', true);
+		expect(result.justAdded[1].addedAt).toBe('2026-08-23T12:00:00Z');
 		expect(result.justAdded.map((person: JustAddedPerson) => person.personaTitle)).toEqual([
 			"AI's Quiet Systems Architect",
 			"China's Patient Model Builder"

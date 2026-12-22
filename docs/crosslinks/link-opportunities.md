@@ -1,6 +1,6 @@
 # Link Opportunities
 
-_Generated: 2026-12-21 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
+_Generated: 2026-12-22 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
 _Search data: GSC 2026-09-16 → 2026-12-15. 70 candidate links found (+118 weaker ones offered only for gate debt); 409 suppressed in `docs/crosslinks/skipped.json`._
 
 Each row is a sentence in a live post that already talks about another page without linking to it.
@@ -68,7 +68,7 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-9 unlinked mentions found; top 8 after caps.
+10 unlinked mentions found; top 9 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
@@ -78,5 +78,6 @@ These pages live in the database: edit the draft, then sync (see `/crosslink-que
 | `/personality-analysis/rosalia` (0, 0) | `src/blog/people/drafts/hunter-schafer.md` (L339) | "Rosalía" | By 2021 she had not lived more than three or four years in one city since Raleigh, and she described the result to Bazaar as "these little … |
 | `/personality-analysis/rosalia` (0, 0) | `src/blog/people/drafts/Anya-Taylor-Joy.md` (L251) | "Rosalía" | The pandemic had kept her away. The displacement that started at six years old hadn't healed so much as transformed. She still speaks fluen… |
 | `/personality-analysis/jared-kushner` (1, 572) | `src/blog/people/drafts/jack-clark.md` (L264) | "Jared Kushner" | In 2018, a week after the killing of the journalist Jamal Khashoggi, Altman joined the advisory board of Neom, Saudi Arabia's planned city.… |
+| `/personality-analysis/leonardo-da-vinci` (1, 149) | `src/blog/people/drafts/austin-abrams.md` (L237) | "Leonardo da Vinci" | His ideals point the same way. He admired Leonardo da Vinci because "He just seems to be himself." (Coup de Main) In 2024 he urged actors t… |
 | `/personality-analysis/kate-middleton` (1, 26) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |
 | `/personality-analysis/rick-rubin` (2, 0) | `src/blog/people/drafts/rosalia.md` (L299) | "Rick Rubin" | Producer Rick Rubin told [Dazed in 2023](https://www.dazeddigital.com/music/article/60766/1/rosalia-dazed-magazine-cover-rafael-pavarotti-i… |

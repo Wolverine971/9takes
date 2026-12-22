@@ -10,11 +10,14 @@ import {
 } from '$lib/personalityCategories';
 import { FIELD_BY_KEY, getPersonClassification, nicheOf, subOf } from '$lib/peopleTaxonomy';
 import { normalizePersonalitySlug } from '$lib/utils/personalityAnalysis';
+import { resolveProfileDates } from '$lib/utils/modifiedDate';
 import { getReviewedPersonTypes } from '$lib/reviewedPersonTypes';
 import { bucketByGeneration, generationLabel } from '$lib/peopleTimeline';
 
+type Profile = Database['public']['Tables']['blogs_famous_people']['Row'];
+
 export type PersonalityCategoryRow = Pick<
-	Database['public']['Tables']['blogs_famous_people']['Row'],
+	Profile,
 	| 'person'
 	| 'enneagram'
 	| 'title'
@@ -24,7 +27,8 @@ export type PersonalityCategoryRow = Pick<
 	| 'date'
 	| 'type'
 	| 'content_quality'
->;
+> &
+	Partial<Pick<Profile, 'first_published_at' | 'published_at' | 'created_at'>>;
 
 export interface PersonalityCategoryPerson {
 	slug: string;
@@ -130,8 +134,7 @@ export function mapPersonalityCategoryRow(
 		title: row.title,
 		description: row.description,
 		personaTitle: row.persona_title,
-		lastmod: row.lastmod,
-		date: row.date,
+		...resolveProfileDates(row),
 		types,
 		categorySlugs: getPersonalityCategorySlugs(normalizedSlug),
 		primaryCategorySlug: getPrimaryPersonalityCategorySlug(normalizedSlug),

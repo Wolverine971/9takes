@@ -22,7 +22,7 @@ export const load: PageServerLoad = async ({ locals }) => {
 	const { data, error: peopleError } = await supabase
 		.from('blogs_famous_people')
 		.select(
-			'person, enneagram, title, description, persona_title, lastmod, date, type, content_quality'
+			'person, enneagram, title, description, persona_title, lastmod, date, first_published_at, published_at, created_at, type, content_quality'
 		)
 		.eq('published', true);
 

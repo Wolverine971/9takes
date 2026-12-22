@@ -78,6 +78,72 @@ function buildSupabaseStub(
 }
 
 describe('/api/admin/content/[id]', () => {
+	async function saveProfile(changes: Record<string, unknown>, existing = {}) {
+		const captured: CapturedUpdate = { payload: null };
+		const supabase = buildSupabaseStub(captured, {
+			existing: { id: 42, published: true, content: 'Original', enneagram: '3', ...existing }
+		});
+		await PUT({
+			params: { id: '42' },
+			request: new Request('https://9takes.test/api/admin/content/42', {
+				method: 'PUT',
+				body: JSON.stringify(changes)
+			}),
+			locals: { session: { user: { id: 'admin-user' } }, supabase }
+		} as any);
+		return { payload: captured.payload, rpc: supabase.rpc };
+	}
+
+	it.each([
+		{ content: 'Typo fixed', lastmod: '2099-01-01' },
+		{ content: 'New body', markSubstantialRevision: 'false' },
+		{ content: ' Original ', markSubstantialRevision: true },
+		{ tags: ['music'], markSubstantialRevision: true },
+		{ content: 'New body', published: false, markSubstantialRevision: true }
+	])('keeps the editorial date on routine saves and unpublishing (%j)', async (changes) => {
+		const { payload } = await saveProfile(changes);
+		expect(payload).not.toHaveProperty('lastmod');
+		expect(payload).not.toHaveProperty('markSubstantialRevision');
+	});
+
+	it('does not date an unpublished draft', async () => {
+		const { payload } = await saveProfile(
+			{ content: 'Rewrite', markSubstantialRevision: true },
+			{ published: false }
+		);
+		expect(payload).not.toHaveProperty('lastmod');
+	});
+
+	it.each([
+		{ content: 'New body' },
+		{ enneagram: '8' },
+		{ faqs: [{ answer: 'New' }] },
+		{ citations: ['https://example.org'] }
+	])('dates an explicit live revision (%j)', async (changes) => {
+		const { payload } = await saveProfile({ ...changes, markSubstantialRevision: true });
+		expect(payload).toEqual({ ...changes, lastmod: new Date().toISOString().slice(0, 10) });
+	});
+
+	it('preserves the byline of a legacy profile before taking it offline', async () => {
+		const date = '2025-03-24';
+		const { payload } = await saveProfile({ published: false }, { date });
+		expect(payload).toEqual({ published: false, first_published_at: date });
+	});
+
+	it('keeps the first publication and editorial dates when restoring a page', async () => {
+		const first = '2025-10-01T12:00:00Z';
+		const { payload, rpc } = await saveProfile(
+			{ published: true },
+			{ published: false, published_at: first }
+		);
+		expect(payload?.first_published_at).toBe(first);
+		expect(payload).not.toHaveProperty('lastmod');
+		expect(rpc).toHaveBeenCalledWith(
+			'record_content_release_event',
+			expect.objectContaining({ p_event_type: 'republished' })
+		);
+	});
+
 	it('stamps publish metadata and records a release event when a draft is published', async () => {
 		let capturedUpdate: Record<string, unknown> | null = null;
 		const profileSingle = vi.fn().mockResolvedValue({
@@ -172,6 +238,7 @@ describe('/api/admin/content/[id]', () => {
 		const update = capturedUpdate as unknown as Record<string, unknown>;
 		expect(update.published_at).toEqual(expect.any(String));
 		expect(update.first_published_at).toBe(update.published_at);
+		expect(update.lastmod).toBe(String(update.published_at).slice(0, 10));
 		expect(rpc).toHaveBeenCalledWith('record_content_release_event', {
 			p_content_type: 'people',
 			p_content_slug: 'test-person',
@@ -219,7 +286,7 @@ describe('/api/admin/content/[id]', () => {
 
 		expect(response.status).toBe(200);
 		expect(captured.payload).toMatchObject(payload);
-		expect(captured.payload?.lastmod).toEqual(expect.any(String));
+		expect(captured.payload).not.toHaveProperty('lastmod');
 	});
 
 	it('rejects malformed wikidata_qid with a 400 before writing', async () => {

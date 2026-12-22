@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-21",
+	"generatedAt": "2026-12-22",
 	"gsc": {
 		"runDate": "2026-12-17",
 		"window": {
@@ -17,7 +17,7 @@
 		"gateDebt": 0,
 		"topBlog": 31,
 		"peopleBridge": 11,
-		"peopleToPeople": 8,
+		"peopleToPeople": 9,
 		"skipped": 409
 	},
 	"gateDebt": [],
@@ -1272,6 +1272,25 @@
 			"line": 264,
 			"anchor": "Jared Kushner",
 			"excerpt": "In 2018, a week after the killing of the journalist Jamal Khashoggi, Altman joined the advisory board of Neom, Saudi Arabia's planned city. Clark recalled telling him, \"Sam, you cannot be on this board.\" By Clark's account, Altman said Jared Kushner had assured him the Saudis \"didn't do this.\" Altman does not recall this, the magazine notes, and Kushner says they were not in contact at the time.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/austin-abrams -> /personality-analysis/leonardo-da-vinci",
+			"source": {
+				"url": "/personality-analysis/austin-abrams",
+				"file": "src/blog/people/drafts/austin-abrams.md",
+				"outCount": 7
+			},
+			"target": {
+				"url": "/personality-analysis/leonardo-da-vinci",
+				"name": "Leonardo da Vinci",
+				"inCount": 1,
+				"impressions": 149,
+				"position": 7.1
+			},
+			"line": 237,
+			"anchor": "Leonardo da Vinci",
+			"excerpt": "His ideals point the same way. He admired Leonardo da Vinci because \"He just seems to be himself.\" (Coup de Main) In 2024 he urged actors to \"be yourself and not whom you think other people want you to be,\" since \"everything is noise.\" (The Italian Rêve) Asked what challenges him most creatively, he said: \"Self-consciousness.\" ([Numéro Netherlands, September 19, 2024](https://www.numeronetherlands.com/in-conversation-with/in-conversation-with-austin-abrams)) He found Dash's \"very deep sadness\" compelling ([Schön!, November 27, 2020](https://schonmagazine.com/interview-austin-abrams/)), and Duffield recalled him crying while watching a Josh Brolin scene on _Whalefall_ that he was not even in (Screen Rant).",
 			"typeClaim": null
 		},
 		{

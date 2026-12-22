@@ -9,6 +9,7 @@ import {
 	normalizePersonalitySlug
 } from '$lib/utils/personalityAnalysis';
 import { getTypeCorpusInsight } from '$lib/server/typeCorpusStats';
+import { resolveProfileDates } from '$lib/utils/modifiedDate';
 import personalityFame from '$lib/generated/personalityFame.json';
 import { sortPeopleByFame, type FameViews } from './typeHubOrder';
 import { getTypeHubRoleLabels, groupPeopleByNiche } from './typeHubGroups';
@@ -34,7 +35,9 @@ export const load: PageServerLoad = async ({ params, locals }) => {
 
 	const { data: personData, error: personDataError } = await supabase
 		.from('blogs_famous_people')
-		.select('person,enneagram,title,date,lastmod,type,persona_title,description')
+		.select(
+			'person,enneagram,title,date,lastmod,first_published_at,published_at,created_at,type,persona_title,description'
+		)
 		.eq('published', true)
 		.eq('enneagram', slug);
 
@@ -43,12 +46,16 @@ export const load: PageServerLoad = async ({ params, locals }) => {
 
 		throw error(404, { message: 'Error getting posts' });
 	}
-	const posts: PersonPost[] = (personData ?? []).map(({ persona_title, description, ...entry }) => {
-		const slug = normalizePersonalitySlug(entry.person);
+	const posts: PersonPost[] = (personData ?? []).map((row) => {
+		const { persona_title, description, person, enneagram, title, type } = row;
+		const slug = normalizePersonalitySlug(person);
 		return {
-			...entry,
+			person,
+			enneagram,
+			title,
+			...resolveProfileDates(row),
 			slug,
-			type: getReviewedPersonTypes(slug, entry.type),
+			type: getReviewedPersonTypes(slug, type),
 			personaTitle: persona_title?.trim() || null,
 			hook: descriptionHook(description)
 		};

@@ -11,6 +11,7 @@
 
 	interface Props {
 		data?: Record<string, any>;
+		canMarkRevision: boolean;
 		history?: HistoryItem[];
 		stageName?: string | null;
 		readonly?: boolean;
@@ -20,6 +21,7 @@
 
 	let {
 		data = {},
+		canMarkRevision,
 		history = [],
 		stageName = null,
 		readonly = false,
@@ -71,7 +73,12 @@
 		if (!dateStr) return '—';
 		const date = new Date(dateStr);
 		if (isNaN(date.getTime())) return dateStr;
-		return date.toLocaleDateString('en-US', { month: 'short', day: 'numeric', year: 'numeric' });
+		return date.toLocaleDateString('en-US', {
+			month: 'short',
+			day: 'numeric',
+			year: 'numeric',
+			timeZone: 'UTC'
+		});
 	}
 
 	// Format relative time
@@ -160,7 +167,7 @@
 			<div class="section-content" transition:slide={{ duration: 150 }}>
 				<!-- Published Toggle -->
 				<div class="field">
-					<div class="field-label">Published</div>
+					<label class="field-label" for={fieldId('published')}>Published</label>
 					<label class="toggle">
 						<input
 							id={fieldId('published')}
@@ -172,6 +179,24 @@
 						<span class="toggle-slider"></span>
 					</label>
 				</div>
+
+				{#if !readonly && canMarkRevision}
+					<div class="field">
+						<label class="revision-label">
+							<input
+								type="checkbox"
+								checked={data.markSubstantialRevision === true}
+								aria-describedby={fieldId('revision-help')}
+								onchange={(e) => handleChange('markSubstantialRevision', e.currentTarget.checked)}
+							/>
+							Substantial revision
+						</label>
+						<p class="revision-help" id={fieldId('revision-help')}>
+							Check to set the public update date to today (UTC) when you save. Leave unchecked for
+							minor edits.
+						</p>
+					</div>
+				{/if}
 
 				<!-- Stage Dropdown -->
 				<div class="field">
@@ -610,6 +635,30 @@
 		font-weight: 500;
 		color: var(--ink-mid);
 		margin-bottom: 4px;
+	}
+
+	.revision-label {
+		display: flex;
+		align-items: center;
+		gap: 8px;
+		min-height: 36px;
+		font-size: 14px;
+		font-weight: 600;
+		color: var(--ink-bright);
+		cursor: pointer;
+
+		input {
+			width: 18px;
+			height: 18px;
+			accent-color: var(--lamp-glow);
+		}
+	}
+
+	.revision-help {
+		margin: 0;
+		font-size: 13px;
+		line-height: 1.5;
+		color: var(--ink-mid);
 	}
 
 	.char-count {

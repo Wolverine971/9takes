@@ -3,6 +3,7 @@ import { describe, expect, it } from 'vitest';
 import {
 	buildQuestionCategoryEntries,
 	buildStaticPages,
+	getFamousPeople,
 	getQuestions,
 	getSearchableQuestions,
 	getTakeCounts,
@@ -10,6 +11,37 @@ import {
 } from '../../../scripts/generate-sitemap.js';
 
 const SITE = 'https://9takes.com';
+
+it('uses the public profile date for both a late evening release and its hubs', async () => {
+	const publishedAt = '2026-11-29T00:28:36.952Z';
+	const data = [
+		{
+			person: 'kate-middleton',
+			enneagram: '3',
+			date: '2026-11-28',
+			lastmod: '2026-11-28',
+			published_at: publishedAt
+		}
+	];
+	const query = {
+		select: (fields: string) => {
+			expect(fields.split(', ')).toEqual(
+				expect.arrayContaining(['first_published_at', 'published_at', 'created_at'])
+			);
+			return query;
+		},
+		eq: () => query,
+		order: () => query,
+		data,
+		error: null
+	};
+	const peoplePosts = await getFamousPeople({ from: () => query } as never);
+	expect(peoplePosts[0].lastmod).toBe(publishedAt);
+	const pages = buildStaticPages({ posts: [], questions: [], peoplePosts });
+	for (const path of ['/blog', '/personality-analysis', '/personality-analysis/type/3']) {
+		expect(pages.find((page) => page.loc === SITE + path)?.lastmod).toBe('2026-11-29');
+	}
+});
 
 describe('buildStaticPages', () => {
 	const pages = buildStaticPages({
