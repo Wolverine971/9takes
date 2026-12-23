@@ -6,7 +6,7 @@ description: "Behind Hugh Jackman's warmth may lie a boy who came home to an emp
 author: 'DJ Wayne'
 date: '2026-04-01'
 loc: 'https://9takes.com/personality-analysis/hugh-jackman'
-lastmod: '2026-04-01'
+lastmod: '2026-12-01'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

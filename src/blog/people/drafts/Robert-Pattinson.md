@@ -6,7 +6,7 @@ description: 'Robert Pattinson spent two decades disappearing: car trunks, unrec
 author: 'DJ Wayne'
 date: '2025-03-24'
 loc: 'https://9takes.com/personality-analysis/robert-pattinson'
-lastmod: '2026-11-29'
+lastmod: '2026-12-01'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

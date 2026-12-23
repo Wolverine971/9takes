@@ -8,7 +8,7 @@ description: >-
 author: DJ Wayne
 date: '2025-06-25'
 loc: 'https://9takes.com/personality-analysis/doja-cat'
-lastmod: '2026-01-23'
+lastmod: '2026-12-02'
 changefreq: monthly
 priority: '0.6'
 published: true

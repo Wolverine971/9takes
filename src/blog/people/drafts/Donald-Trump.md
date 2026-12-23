@@ -6,7 +6,7 @@ description: "Trump's Type 3 personality decoded: the image obsession, the fear 
 author: 'DJ Wayne'
 date: '2025-01-20'
 loc: 'https://9takes.com/personality-analysis/donald-trump'
-lastmod: '2026-08-13'
+lastmod: '2026-10-03'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

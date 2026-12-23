@@ -8,7 +8,7 @@ persona_title: Streaming's Unstoppable Challenger
 author: DJ Wayne
 date: '2025-03-25'
 loc: 'https://9takes.com/personality-analysis/ishowspeed'
-lastmod: '2026-04-03'
+lastmod: '2026-12-02'
 changefreq: monthly
 priority: '0.6'
 published: true

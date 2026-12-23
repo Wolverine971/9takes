@@ -6,7 +6,7 @@ description: "Sam Parr built The Hustle, sold it to HubSpot and launched Hampton
 author: 'DJ Wayne'
 date: '2026-02-26'
 loc: 'https://9takes.com/personality-analysis/sam-parr'
-lastmod: '2026-03-27'
+lastmod: '2026-12-01'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

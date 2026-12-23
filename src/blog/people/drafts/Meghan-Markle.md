@@ -6,7 +6,7 @@ description: 'A sourced Meghan Markle psychological profile exploring her person
 author: 'DJ Wayne'
 date: '2023-03-09'
 loc: 'https://9takes.com/personality-analysis/meghan-markle'
-lastmod: '2026-08-13'
+lastmod: '2026-08-15'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

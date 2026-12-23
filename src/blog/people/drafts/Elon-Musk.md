@@ -7,7 +7,7 @@ persona_title: "Technology's Apocalyptic Engineer"
 author: 'DJ Wayne'
 date: '2023-09-03'
 loc: 'https://9takes.com/personality-analysis/elon-musk'
-lastmod: '2026-09-17'
+lastmod: '2026-11-23'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

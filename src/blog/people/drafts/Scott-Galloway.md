@@ -6,7 +6,7 @@ description: 'Scott Galloway set out to be rich and awesome. His own essays keep
 author: 'DJ Wayne'
 date: '2026-03-24'
 loc: 'https://9takes.com/personality-analysis/scott-galloway'
-lastmod: '2026-03-24'
+lastmod: '2026-12-22'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

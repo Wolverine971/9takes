@@ -6,7 +6,7 @@ description: 'Leonardo DiCaprio grew up staring at a painting of paradise and ru
 author: 'DJ Wayne'
 date: '2025-06-25'
 loc: 'https://9takes.com/personality-analysis/leonardo-dicaprio'
-lastmod: '2026-02-17'
+lastmod: '2026-11-18'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

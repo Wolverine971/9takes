@@ -5,7 +5,7 @@ description: "What makes Tucker Carlson question everything? Childhood abandonme
 author: 'DJ Wayne'
 date: '2025-06-25'
 loc: 'https://9takes.com/personality-analysis/tucker-carlson'
-lastmod: '2026-03-27'
+lastmod: '2026-11-08'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

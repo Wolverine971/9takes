@@ -6,7 +6,7 @@ persona_title: "Hollywood's Billion-Dollar Introvert"
 author: 'DJ Wayne'
 date: '2025-04-08'
 loc: 'https://9takes.com/personality-analysis/scarlett-johansson'
-lastmod: '2026-02-23'
+lastmod: '2026-11-08'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

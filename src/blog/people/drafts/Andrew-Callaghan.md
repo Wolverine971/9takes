@@ -6,7 +6,7 @@ description: "Why does Channel 5's Andrew Callaghan keep running toward riots, r
 author: 'DJ Wayne'
 date: '2026-01-20'
 loc: 'https://9takes.com/personality-analysis/andrew-callaghan'
-lastmod: '2026-07-25'
+lastmod: '2026-11-23'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

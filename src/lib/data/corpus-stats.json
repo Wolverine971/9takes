@@ -1,5 +1,5 @@
 {
-  "generated_at": "2026-12-22T23:42:39.766Z",
+  "generated_at": "2026-12-23T03:17:09.807Z",
   "totals": {
     "published": 491,
     "unpublished_drafts": 104
@@ -1031,9 +1031,9 @@
     "avg_new_per_month": 13.7
   },
   "freshness": {
-    "updated_last_30_days": 28,
-    "updated_last_90_days": 49,
-    "share_updated_last_90_days": 0.0998,
+    "updated_last_30_days": 41,
+    "updated_last_90_days": 69,
+    "share_updated_last_90_days": 0.1405,
     "missing_lastmod": 0
   },
   "min_domain_size": 10,
@@ -1055,5 +1055,5 @@
     "Among 83 profiles in the Tech, Founders & Business category on 9takes, Type 5 (Investigator) is over-represented at 22.9% — +14.95 percentage points above the corpus baseline.",
     "104 more profiles exist as unpublished drafts on 9takes, and ~13.7 new profiles were published per month over the last 90 days."
   ],
-  "modified_at": "2026-12-22T23:42:39.766Z"
+  "modified_at": "2026-12-23T02:34:41.380Z"
 }

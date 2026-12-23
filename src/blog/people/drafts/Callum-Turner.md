@@ -6,7 +6,7 @@ description: "Callum Turner says he 'lost four years' to weed before becoming Ho
 author: 'DJ Wayne'
 date: '2026-05-23'
 loc: 'https://9takes.com/personality-analysis/callum-turner'
-lastmod: '2026-05-23'
+lastmod: '2026-12-01'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

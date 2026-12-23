@@ -6,7 +6,7 @@ description: "Inside Kanye's mind: how a near-fatal car crash created an engine 
 author: 'DJ Wayne'
 date: '2023-06-17'
 loc: 'https://9takes.com/personality-analysis/kanye'
-lastmod: '2026-03-28'
+lastmod: '2026-11-08'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

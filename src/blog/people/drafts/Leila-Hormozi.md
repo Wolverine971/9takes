@@ -7,7 +7,7 @@ description: 'Leila Hormozi is the co-founder and chairwoman of Acquisition.com.
 author: 'DJ Wayne'
 date: '2025-01-06'
 loc: 'https://9takes.com/personality-analysis/leila-hormozi'
-lastmod: '2026-04-03'
+lastmod: '2026-12-01'
 changefreq: 'monthly'
 priority: '0.6'
 published: true

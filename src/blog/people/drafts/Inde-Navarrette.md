@@ -8,7 +8,7 @@ description: "What does Inde Navarrette’s approach to filming Obsession sugges
 author: DJ Wayne
 date: '2026-10-22'
 loc: 'https://9takes.com/personality-analysis/inde-navarrette'
-lastmod: '2026-10-22'
+lastmod: '2026-12-01'
 changefreq: monthly
 priority: '0.6'
 published: true
