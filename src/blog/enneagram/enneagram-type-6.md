@@ -87,7 +87,7 @@ For you, loyalty isn't a value. It's survival strategy.
 
 You invest deeply in your chosen people, creating bonds strong enough to withstand the earthquakes you're always expecting. When you commit, you mean it at a level most people never reach.
 
-But this loyalty costs you. You stay in relationships, jobs, and situations long after they've turned toxic, because leaving feels like betrayal. Of them. Of your investment. Of the future you planned together. You'd rather ride a sinking ship with trusted crew than jump to a safer vessel with strangers.
+But this loyalty costs you. You stay in relationships, jobs, and situations [long after they've turned toxic](/enneagram-corner/toxic-traits-relationships-warning-signs), because leaving feels like betrayal. Of them. Of your investment. Of the future you planned together. You'd rather ride a sinking ship with trusted crew than jump to a safer vessel with strangers.
 
 At least you know the people on this ship.
 

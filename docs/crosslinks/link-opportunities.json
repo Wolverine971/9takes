@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-22",
+	"generatedAt": "2026-12-24",
 	"gsc": {
 		"runDate": "2026-12-17",
 		"window": {
@@ -13,12 +13,12 @@
 		"minOut": 3
 	},
 	"counts": {
-		"candidates": 188,
+		"candidates": 170,
 		"gateDebt": 0,
-		"topBlog": 31,
+		"topBlog": 25,
 		"peopleBridge": 11,
-		"peopleToPeople": 9,
-		"skipped": 409
+		"peopleToPeople": 4,
+		"skipped": 428
 	},
 	"gateDebt": [],
 	"topBlog": [
@@ -50,114 +50,6 @@
 			"excerpt": "…one. We found no peer-reviewed study linking any type to Dark Triad traits like narcissism or psychopathy. Here's [what we can actually say about the Dark Triad and the Enneagram](/pop-culture/dark-triad-meets-enneagram)…"
 		},
 		{
-			"id": "/enneagram-corner/toxic-traits-of-each-enneagram-type -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-			"score": 4.52,
-			"target": {
-				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-				"title": "How to Have Difficult Conversations With Your Partner",
-				"kind": "blog",
-				"section": "how-to-guides",
-				"impressions": 482,
-				"clicks": 0,
-				"position": 9.9,
-				"inbound": 3
-			},
-			"source": {
-				"url": "/enneagram-corner/toxic-traits-of-each-enneagram-type",
-				"file": "src/blog/enneagram/toxic-traits-of-each-enneagram-type.md",
-				"section": "enneagram-corner",
-				"impressions": 5131,
-				"outCount": 19
-			},
-			"line": 361,
-			"anchor": "Difficult conversations",
-			"phrase": "difficult conversation",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "- The procrastinator who lets problems fester. Bills pile up unopened. Difficult conversations get postponed for months while the problem grows."
-		},
-		{
-			"id": "/enneagram-corner/enneagram-test-comparison-2026 -> /enneagram-corner/what-is-a-love-language",
-			"score": 4.38,
-			"target": {
-				"url": "/enneagram-corner/what-is-a-love-language",
-				"title": "What Is a Love Language in a Relationship? (And Why Two People With the Same One Want Different Things)",
-				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 3121,
-				"clicks": 6,
-				"position": 18.6,
-				"inbound": 3
-			},
-			"source": {
-				"url": "/enneagram-corner/enneagram-test-comparison-2026",
-				"file": "src/blog/enneagram/enneagram-test-comparison-2026.md",
-				"section": "enneagram-corner",
-				"impressions": 1816,
-				"outCount": 4
-			},
-			"line": 73,
-			"anchor": "want different",
-			"phrase": "want different",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "…o took the test on its site in January 2026. It explains how the 105 questions measure 21 traits, shows how consistently each trait's questions hold together, and checks whether the types want different things from work."
-		},
-		{
-			"id": "/enneagram-corner/enneagram-types-in-relationships -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-			"score": 4.37,
-			"target": {
-				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-				"title": "How to Have Difficult Conversations With Your Partner",
-				"kind": "blog",
-				"section": "how-to-guides",
-				"impressions": 482,
-				"clicks": 0,
-				"position": 9.9,
-				"inbound": 3
-			},
-			"source": {
-				"url": "/enneagram-corner/enneagram-types-in-relationships",
-				"file": "src/blog/enneagram/enneagram-types-in-relationships.md",
-				"section": "enneagram-corner",
-				"impressions": 3107,
-				"outCount": 17
-			},
-			"line": 409,
-			"anchor": "difficult conversations",
-			"phrase": "difficult conversation",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "- **[Enneagram Communication Styles](/enneagram-corner/relationship-communication-guide)**: How each type tends to process difficult conversations"
-		},
-		{
-			"id": "/enneagram-corner/enneagram-type-9 -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-			"score": 4.14,
-			"target": {
-				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-				"title": "How to Have Difficult Conversations With Your Partner",
-				"kind": "blog",
-				"section": "how-to-guides",
-				"impressions": 482,
-				"clicks": 0,
-				"position": 9.9,
-				"inbound": 3
-			},
-			"source": {
-				"url": "/enneagram-corner/enneagram-type-9",
-				"file": "src/blog/enneagram/enneagram-type-9.md",
-				"section": "enneagram-corner",
-				"impressions": 1402,
-				"outCount": 18
-			},
-			"line": 283,
-			"anchor": "difficult conversations",
-			"phrase": "difficult conversation",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "…lenge: you might struggle to set firm boundaries, enforce consequences, or have difficult conversations. Keeping the peace can mean avoiding necessary discipline. Your kids might learn that their needs matter more than y…"
-		},
-		{
 			"id": "/enneagram-corner/enneagram-type-2 -> /enneagram-corner/what-is-a-love-language",
 			"score": 4.02,
 			"target": {
@@ -185,31 +77,85 @@
 			"excerpt": "displayText=\"Love Languages & Enneagram\""
 		},
 		{
-			"id": "/enneagram-corner/enneagram-type-6 -> /pop-culture/artificial-movie-real-people",
-			"score": 2.34,
+			"id": "/enneagram-corner/toxic-traits-of-each-enneagram-type -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+			"score": 3.41,
 			"target": {
-				"url": "/pop-culture/artificial-movie-real-people",
-				"title": "Is Artificial a True Story? The Real People Behind Guadagnino's OpenAI Movie",
+				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+				"title": "How to Have Difficult Conversations With Your Partner",
 				"kind": "blog",
-				"section": "pop-culture",
-				"impressions": 784,
-				"clicks": 88,
-				"position": 6.7,
-				"inbound": 4
+				"section": "how-to-guides",
+				"impressions": 482,
+				"clicks": 0,
+				"position": 9.9,
+				"inbound": 6
 			},
 			"source": {
-				"url": "/enneagram-corner/enneagram-type-6",
-				"file": "src/blog/enneagram/enneagram-type-6.md",
+				"url": "/enneagram-corner/toxic-traits-of-each-enneagram-type",
+				"file": "src/blog/enneagram/toxic-traits-of-each-enneagram-type.md",
 				"section": "enneagram-corner",
-				"impressions": 1016,
-				"outCount": 28
+				"impressions": 5131,
+				"outCount": 19
 			},
-			"line": 110,
-			"anchor": "casts",
-			"phrase": "cast",
-			"phraseKind": "gsc",
-			"mentionScore": 1.5,
-			"excerpt": "But perpetual vigilance casts dark shadows. You know these:"
+			"line": 361,
+			"anchor": "Difficult conversations",
+			"phrase": "difficult conversation",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "- The procrastinator who lets problems fester. Bills pile up unopened. Difficult conversations get postponed for months while the problem grows."
+		},
+		{
+			"id": "/enneagram-corner/enneagram-type-9 -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+			"score": 3.13,
+			"target": {
+				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+				"title": "How to Have Difficult Conversations With Your Partner",
+				"kind": "blog",
+				"section": "how-to-guides",
+				"impressions": 482,
+				"clicks": 0,
+				"position": 9.9,
+				"inbound": 6
+			},
+			"source": {
+				"url": "/enneagram-corner/enneagram-type-9",
+				"file": "src/blog/enneagram/enneagram-type-9.md",
+				"section": "enneagram-corner",
+				"impressions": 1402,
+				"outCount": 18
+			},
+			"line": 283,
+			"anchor": "difficult conversations",
+			"phrase": "difficult conversation",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "…lenge: you might struggle to set firm boundaries, enforce consequences, or have difficult conversations. Keeping the peace can mean avoiding necessary discipline. Your kids might learn that their needs matter more than y…"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-leadership -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+			"score": 2.8,
+			"target": {
+				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+				"title": "How to Have Difficult Conversations With Your Partner",
+				"kind": "blog",
+				"section": "how-to-guides",
+				"impressions": 482,
+				"clicks": 0,
+				"position": 9.9,
+				"inbound": 6
+			},
+			"source": {
+				"url": "/enneagram-corner/enneagram-leadership",
+				"file": "src/blog/enneagram/enneagram-leadership.md",
+				"section": "enneagram-corner",
+				"impressions": 315,
+				"outCount": 12
+			},
+			"line": 228,
+			"anchor": "difficult conversations",
+			"phrase": "difficult conversation",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "Lack of follow-through. Avoiding difficult conversations. Too many priorities. Glossing over problems. Commitment issues."
 		},
 		{
 			"id": "/enneagram-corner/enneagram-tldr -> /enneagram-corner/what-is-a-love-language",
@@ -239,8 +185,8 @@
 			"excerpt": "- [**Love languages by type**](/enneagram-corner/love-languages-and-enneagram-types): Why your love language might not match your type"
 		},
 		{
-			"id": "/pop-culture/google-leadership-evolution -> /pop-culture/artificial-movie-real-people",
-			"score": 2.17,
+			"id": "/enneagram-corner/enneagram-object-relations -> /pop-culture/artificial-movie-real-people",
+			"score": 1.95,
 			"target": {
 				"url": "/pop-culture/artificial-movie-real-people",
 				"title": "Is Artificial a True Story? The Real People Behind Guadagnino's OpenAI Movie",
@@ -252,72 +198,18 @@
 				"inbound": 4
 			},
 			"source": {
-				"url": "/pop-culture/google-leadership-evolution",
-				"file": "src/blog/pop-culture/google-leadership-evolution.md",
-				"section": "pop-culture",
-				"impressions": 361,
-				"outCount": 16
+				"url": "/enneagram-corner/enneagram-object-relations",
+				"file": "src/blog/enneagram/enneagram-object-relations.md",
+				"section": "enneagram-corner",
+				"impressions": 0,
+				"outCount": 13
 			},
-			"line": 241,
-			"anchor": "Artificial",
-			"phrase": "artificial",
-			"phraseKind": "gsc",
-			"mentionScore": 1.5,
-			"excerpt": "AGI — Artificial General Intelligence — is the field's loaded term for a system that can do roughly any cognitive task a human can. There is no agreed definition, no agreed test, and no consensus on whether it's possible…"
-		},
-		{
-			"id": "/community/be-gentle-when-youre-right -> /pop-culture/artificial-movie-real-people",
-			"score": 2.04,
-			"target": {
-				"url": "/pop-culture/artificial-movie-real-people",
-				"title": "Is Artificial a True Story? The Real People Behind Guadagnino's OpenAI Movie",
-				"kind": "blog",
-				"section": "pop-culture",
-				"impressions": 784,
-				"clicks": 88,
-				"position": 6.7,
-				"inbound": 4
-			},
-			"source": {
-				"url": "/community/be-gentle-when-youre-right",
-				"file": "src/blog/community/be-gentle-when-youre-right.md",
-				"section": "community",
-				"impressions": 6,
-				"outCount": 8
-			},
-			"line": 244,
+			"line": 84,
 			"anchor": "cast",
 			"phrase": "cast",
 			"phraseKind": "gsc",
 			"mentionScore": 1.5,
-			"excerpt": "…avid quoted Jesus back at her, \"He that is without sin among you, let him first cast a stone,\" and pointed out that Megan's own mother had committed a sin Leviticus also counts as a capital crime: she'd had a child befor…"
-		},
-		{
-			"id": "/enneagram-corner/enneagram-type-3 -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
-			"score": 2,
-			"target": {
-				"url": "/enneagram-corner/mental-health/enneagram-crisis-management-guide",
-				"title": "Mental Health Crisis Support and the Enneagram",
-				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 360,
-				"clicks": 4,
-				"position": 8.5,
-				"inbound": 9
-			},
-			"source": {
-				"url": "/enneagram-corner/enneagram-type-3",
-				"file": "src/blog/enneagram/enneagram-type-3.md",
-				"section": "enneagram-corner",
-				"impressions": 1465,
-				"outCount": 15
-			},
-			"line": 196,
-			"anchor": "health crisis",
-			"phrase": "health crisi",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "**The emotional bypass.** Feelings that don't serve goals get filed away \"for later.\" That later never comes until your body forces a reckoning through burnout, health crisis, or breakdown."
+			"excerpt": "… Object Relations is the older, more interior cousin: it's about the **internal cast** the child built, not the behavioral output. They overlap. They're not the same lens. (We dig into the behavioral side in [Attachment …"
 		},
 		{
 			"id": "/enneagram-corner/enneagram-mental-health-flags -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
@@ -347,31 +239,58 @@
 			"excerpt": "**If you or someone you know is experiencing suicidal thoughts or severe mental health crisis:**"
 		},
 		{
-			"id": "/pop-culture/tech-titans-leadership-styles -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
-			"score": 1.88,
+			"id": "/pop-culture/trump-type-3-vs-biden-type-2 -> /pop-culture/artificial-movie-real-people",
+			"score": 1.85,
 			"target": {
-				"url": "/enneagram-corner/mental-health/enneagram-crisis-management-guide",
-				"title": "Mental Health Crisis Support and the Enneagram",
+				"url": "/pop-culture/artificial-movie-real-people",
+				"title": "Is Artificial a True Story? The Real People Behind Guadagnino's OpenAI Movie",
 				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 360,
-				"clicks": 4,
-				"position": 8.5,
-				"inbound": 9
+				"section": "pop-culture",
+				"impressions": 784,
+				"clicks": 88,
+				"position": 6.7,
+				"inbound": 4
 			},
 			"source": {
-				"url": "/pop-culture/tech-titans-leadership-styles",
-				"file": "src/blog/pop-culture/tech-titans-leadership-styles.md",
+				"url": "/pop-culture/trump-type-3-vs-biden-type-2",
+				"file": "src/blog/pop-culture/trump-type-3-vs-biden-type-2.md",
 				"section": "pop-culture",
-				"impressions": 600,
-				"outCount": 34
+				"impressions": 48,
+				"outCount": 14
 			},
-			"line": 329,
-			"anchor": "health crisis",
-			"phrase": "health crisi",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "… a soft question. It's the question that might have prevented Facebook's mental health crisis, Instagram's body image epidemic, and every algorithmic feed optimized for outrage over wellbeing. The closest the industry ha…"
+			"line": 104,
+			"anchor": "cast",
+			"phrase": "cast",
+			"phraseKind": "gsc",
+			"mentionScore": 1.5,
+			"excerpt": "Most Trump-vs-Biden takes cast them as opposites. In Enneagram terms they're neighbors: two image-driven types competing for the same audience with incompatible playbooks. That closeness is exactly why each finds the oth…"
+		},
+		{
+			"id": "/pop-culture/hollywood-heartthrobs-enneagram-analysis -> /pop-culture/artificial-movie-real-people",
+			"score": 1.79,
+			"target": {
+				"url": "/pop-culture/artificial-movie-real-people",
+				"title": "Is Artificial a True Story? The Real People Behind Guadagnino's OpenAI Movie",
+				"kind": "blog",
+				"section": "pop-culture",
+				"impressions": 784,
+				"clicks": 88,
+				"position": 6.7,
+				"inbound": 4
+			},
+			"source": {
+				"url": "/pop-culture/hollywood-heartthrobs-enneagram-analysis",
+				"file": "src/blog/pop-culture/hollywood-heartthrobs-enneagram-analysis.md",
+				"section": "pop-culture",
+				"impressions": 31,
+				"outCount": 13
+			},
+			"line": 160,
+			"anchor": "cast",
+			"phrase": "cast",
+			"phraseKind": "gsc",
+			"mentionScore": 1.5,
+			"excerpt": "…n away from waiting tables again. He was in his late 30s when _Game of Thrones_ cast him as Oberyn Martell in 2014. He was in his mid-40s when _The Mandalorian_ made him a household name. He was pushing 50 when _The Last…"
 		},
 		{
 			"id": "/community/societal-ticking-time-bombs -> /enneagram-corner/enneagram-and-adhd-which-types-struggle-most",
@@ -401,6 +320,33 @@
 			"excerpt": "And look what's happening with ADHD. Diagnoses among US children rose sharply -- [from 6.1% in 1997 to 10.2% in 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC6324288/). Everyone treats this as a crisis. But a [2024 pape…"
 		},
 		{
+			"id": "/enneagram-corner/enneagram-faqs -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
+			"score": 1.37,
+			"target": {
+				"url": "/enneagram-corner/mental-health/enneagram-crisis-management-guide",
+				"title": "Mental Health Crisis Support and the Enneagram",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 360,
+				"clicks": 4,
+				"position": 8.5,
+				"inbound": 9
+			},
+			"source": {
+				"url": "/enneagram-corner/enneagram-faqs",
+				"file": "src/blog/enneagram/enneagram-faqs.md",
+				"section": "enneagram-corner",
+				"impressions": 6,
+				"outCount": 17
+			},
+			"line": 329,
+			"anchor": "health crisis",
+			"phrase": "health crisi",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "- Are in acute mental health crisis (see a professional first)"
+		},
+		{
 			"id": "/enneagram-corner/enneagram-dating-guide-for-men -> /enneagram-corner/why-dating-apps-are-harder-for-certain-personality-types",
 			"score": 1.35,
 			"target": {
@@ -426,33 +372,6 @@
 			"phraseKind": "gsc",
 			"mentionScore": 1.5,
 			"excerpt": "> **Dating mostly on apps?** This guide's companion is built for that. The [Online Dating Companion Guide](/enneagram-corner/enneagram-online-dating-guide) covers profiles, photos, opening messages, and the first five mi…"
-		},
-		{
-			"id": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7 -> /enneagram-corner/enneagram-types-and-career-choices",
-			"score": 1.23,
-			"target": {
-				"url": "/enneagram-corner/enneagram-types-and-career-choices",
-				"title": "Enneagram Careers: Find the Working Conditions That Fit You",
-				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 1761,
-				"clicks": 22,
-				"position": 14.7,
-				"inbound": 9
-			},
-			"source": {
-				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-				"file": "src/blog/enneagram/why-the-next-thing-wont-fix-it-type-7.md",
-				"section": "enneagram-corner",
-				"impressions": 84,
-				"outCount": 25
-			},
-			"line": 56,
-			"anchor": "careers",
-			"phrase": "careers",
-			"phraseKind": "gsc",
-			"mentionScore": 1.5,
-			"excerpt": "…ve profiled as [Type 7 Enthusiasts](/enneagram-corner/enneagram-type-7). These are interpretations of public careers. We can see which projects someone stuck with. We can't know from the outside when they felt fulfilled."
 		},
 		{
 			"id": "/enneagram-corner/astrology-and-the-enneagram -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
@@ -509,60 +428,6 @@
 			"excerpt": "**How They Sabotage Team Dynamics**"
 		},
 		{
-			"id": "/enneagram-corner/mental-health/enneagram-anxiety-complete-guide -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-			"score": 0.96,
-			"target": {
-				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
-				"title": "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)",
-				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 84,
-				"clicks": 0,
-				"position": 17.4,
-				"inbound": 23
-			},
-			"source": {
-				"url": "/enneagram-corner/mental-health/enneagram-anxiety-complete-guide",
-				"file": "src/blog/enneagram/mental-health/enneagram-anxiety-complete-guide.md",
-				"section": "enneagram-corner",
-				"impressions": 926,
-				"outCount": 11
-			},
-			"line": 208,
-			"anchor": "next thing",
-			"phrase": "next thing",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "Think of a time you made a backup plan for a trip. Did the plan settle the worry, or did you immediately start looking for the next thing that could go wrong?"
-		},
-		{
-			"id": "/enneagram-corner/mental-health/enneagram-trauma-response-guide -> /enneagram-corner/mental-health/enneagram-science-mental-health",
-			"score": 0.88,
-			"target": {
-				"url": "/enneagram-corner/mental-health/enneagram-science-mental-health",
-				"title": "Is the Enneagram Scientifically Valid? What Research Says",
-				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 1522,
-				"clicks": 6,
-				"position": 10.5,
-				"inbound": 18
-			},
-			"source": {
-				"url": "/enneagram-corner/mental-health/enneagram-trauma-response-guide",
-				"file": "src/blog/enneagram/mental-health/enneagram-trauma-response-guide.md",
-				"section": "enneagram-corner",
-				"impressions": 0,
-				"outCount": 13
-			},
-			"line": 78,
-			"anchor": "hook",
-			"phrase": "hook",
-			"phraseKind": "gsc",
-			"mentionScore": 1.5,
-			"excerpt": "- Self-compassion that feels like letting yourself off the hook"
-		},
-		{
 			"id": "/enneagram-corner/enneagram-type-3 -> /enneagram-corner/enneagram-types-working-in-teams",
 			"score": 0.77,
 			"target": {
@@ -588,33 +453,6 @@
 			"phraseKind": "title",
 			"mentionScore": 2,
 			"excerpt": "…edit for team wins while distancing from losses. You hire people who make you look good rather than people who challenge you. Your direct reports become extensions of your personal brand rather than developing their own."
-		},
-		{
-			"id": "/pop-culture/tech-titans-leadership-styles -> /enneagram-corner/enneagram-types-working-in-teams",
-			"score": 0.73,
-			"target": {
-				"url": "/enneagram-corner/enneagram-types-working-in-teams",
-				"title": "Enneagram at Work: Each Type as Boss, Peer or Direct Report",
-				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 900,
-				"clicks": 5,
-				"position": 44,
-				"inbound": 7
-			},
-			"source": {
-				"url": "/pop-culture/tech-titans-leadership-styles",
-				"file": "src/blog/pop-culture/tech-titans-leadership-styles.md",
-				"section": "pop-culture",
-				"impressions": 600,
-				"outCount": 34
-			},
-			"line": 211,
-			"anchor": "direct reports",
-			"phrase": "direct report",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "… NVIDIA as perpetually close to failure. His flat information system, dozens of direct reports, and constant sampling of employee \"top five\" emails are designed to keep bad news from being filtered out before it reaches …"
 		},
 		{
 			"id": "/enneagram-corner/enneagram-object-relations -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
@@ -698,6 +536,33 @@
 			"excerpt": "5. **Compare perspectives**: [How do you figure out who is right for you?](/questions/how-do-you-figure-out-who-is-right)"
 		},
 		{
+			"id": "/enneagram-corner/enneagram-tldr -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
+			"score": 0.53,
+			"target": {
+				"url": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
+				"title": "Why the Next Thing Won't Fix It (How Type 7s Actually Find What They're Looking For)",
+				"kind": "blog",
+				"section": "enneagram-corner",
+				"impressions": 84,
+				"clicks": 0,
+				"position": 17.4,
+				"inbound": 23
+			},
+			"source": {
+				"url": "/enneagram-corner/enneagram-tldr",
+				"file": "src/blog/enneagram/enneagram-tldr.md",
+				"section": "enneagram-corner",
+				"impressions": 3894,
+				"outCount": 40
+			},
+			"line": 195,
+			"anchor": "next thing",
+			"phrase": "next thing",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "**How to spot them**: Notice who's always planning the next thing, reframes problems positively, or gets bored easily. They have 47 browser tabs open and three vacation ideas in progress. Commitment sounds like a trap."
+		},
+		{
 			"id": "/enneagram-corner/enneagram-vs-personality-frameworks-comparison -> /community/fear-triad-intellectual-fortress-or-prison",
 			"score": 0.43,
 			"target": {
@@ -777,33 +642,6 @@
 			"phraseKind": "curated",
 			"mentionScore": 3,
 			"excerpt": "- **Head types (5, 6, 7), usually fear.** Help them get out of their head and back into their body, and remind them of the people who love them."
-		},
-		{
-			"id": "/enneagram-corner/mental-health/enneagram-workplace-mental-health -> /enneagram-corner/enneagram-workplace-team-building",
-			"score": 0.33,
-			"target": {
-				"url": "/enneagram-corner/enneagram-workplace-team-building",
-				"title": "Enneagram Team Building: A Five-Step Workshop for Managers",
-				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 0,
-				"clicks": 0,
-				"position": null,
-				"inbound": 4
-			},
-			"source": {
-				"url": "/enneagram-corner/mental-health/enneagram-workplace-mental-health",
-				"file": "src/blog/enneagram/mental-health/enneagram-workplace-mental-health.md",
-				"section": "enneagram-corner",
-				"impressions": 198,
-				"outCount": 9
-			},
-			"line": 268,
-			"anchor": "team building",
-			"phrase": "team building",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "- Forced fun team building"
 		},
 		{
 			"id": "/how-to-guides/how-to-psychoanalyze-people -> /community/consensus-on-human-nature",
@@ -1218,82 +1056,6 @@
 			"typeClaim": null
 		},
 		{
-			"id": "/personality-analysis/hunter-schafer -> /personality-analysis/rosalia",
-			"source": {
-				"url": "/personality-analysis/hunter-schafer",
-				"file": "src/blog/people/drafts/hunter-schafer.md",
-				"outCount": 2
-			},
-			"target": {
-				"url": "/personality-analysis/rosalia",
-				"name": "Rosalía",
-				"inCount": 0,
-				"impressions": 0,
-				"position": null
-			},
-			"line": 339,
-			"anchor": "Rosalía",
-			"excerpt": "By 2021 she had not lived more than three or four years in one city since Raleigh, and she described the result to Bazaar as \"these little pockets of special, intense relationships.\" By March 2026 she said of Los Angeles, \"I technically live there, but I'm never there.\" No relationship of hers has lasted past two years, she told ELLE in 2026. In April 2024 she confirmed, with Rosalía's permission, that they had dated for about five months in late 2019; Rosalía is \"family no matter what.\"",
-			"typeClaim": null
-		},
-		{
-			"id": "/personality-analysis/anya-taylor-joy -> /personality-analysis/rosalia",
-			"source": {
-				"url": "/personality-analysis/anya-taylor-joy",
-				"file": "src/blog/people/drafts/Anya-Taylor-Joy.md",
-				"outCount": 7
-			},
-			"target": {
-				"url": "/personality-analysis/rosalia",
-				"name": "Rosalía",
-				"inCount": 0,
-				"impressions": 0,
-				"position": null
-			},
-			"line": 251,
-			"anchor": "Rosalía",
-			"excerpt": "The pandemic had kept her away. The displacement that started at six years old hadn't healed so much as transformed. She still speaks fluent Spanish — it was her first language. She did her SNL monologue partly in Spanish as a sign of pride for her community. At Paris Fashion Week, she was caught on camera introducing Malcolm to Rosalía and [Jenna Ortega](/personality-analysis/jenna-ortega) in Spanish.",
-			"typeClaim": null
-		},
-		{
-			"id": "/personality-analysis/jack-clark -> /personality-analysis/jared-kushner",
-			"source": {
-				"url": "/personality-analysis/jack-clark",
-				"file": "src/blog/people/drafts/jack-clark.md",
-				"outCount": 3
-			},
-			"target": {
-				"url": "/personality-analysis/jared-kushner",
-				"name": "Jared Kushner",
-				"inCount": 1,
-				"impressions": 572,
-				"position": 8.5
-			},
-			"line": 264,
-			"anchor": "Jared Kushner",
-			"excerpt": "In 2018, a week after the killing of the journalist Jamal Khashoggi, Altman joined the advisory board of Neom, Saudi Arabia's planned city. Clark recalled telling him, \"Sam, you cannot be on this board.\" By Clark's account, Altman said Jared Kushner had assured him the Saudis \"didn't do this.\" Altman does not recall this, the magazine notes, and Kushner says they were not in contact at the time.",
-			"typeClaim": null
-		},
-		{
-			"id": "/personality-analysis/austin-abrams -> /personality-analysis/leonardo-da-vinci",
-			"source": {
-				"url": "/personality-analysis/austin-abrams",
-				"file": "src/blog/people/drafts/austin-abrams.md",
-				"outCount": 7
-			},
-			"target": {
-				"url": "/personality-analysis/leonardo-da-vinci",
-				"name": "Leonardo da Vinci",
-				"inCount": 1,
-				"impressions": 149,
-				"position": 7.1
-			},
-			"line": 237,
-			"anchor": "Leonardo da Vinci",
-			"excerpt": "His ideals point the same way. He admired Leonardo da Vinci because \"He just seems to be himself.\" (Coup de Main) In 2024 he urged actors to \"be yourself and not whom you think other people want you to be,\" since \"everything is noise.\" (The Italian Rêve) Asked what challenges him most creatively, he said: \"Self-consciousness.\" ([Numéro Netherlands, September 19, 2024](https://www.numeronetherlands.com/in-conversation-with/in-conversation-with-austin-abrams)) He found Dash's \"very deep sadness\" compelling ([Schön!, November 27, 2020](https://schonmagazine.com/interview-austin-abrams/)), and Duffield recalled him crying while watching a Josh Brolin scene on _Whalefall_ that he was not even in (Screen Rant).",
-			"typeClaim": null
-		},
-		{
 			"id": "/personality-analysis/meghan-markle -> /personality-analysis/kate-middleton",
 			"source": {
 				"url": "/personality-analysis/meghan-markle",
@@ -1310,25 +1072,6 @@
 			"line": 223,
 			"anchor": "Kate Middleton",
 			"excerpt": "The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eating avocados. A 2021 [Bot Sentinel analysis of 114,000 tweets](https://botsentinel.com/reports/documents/duke-and-duchess-of-sussex/report-10-26-2021.pdf) identified 83 accounts as responsible for about 70 percent of the hateful content it studied and described their activity as coordinated. Meghan said the Palace did not defend her.",
-			"typeClaim": null
-		},
-		{
-			"id": "/personality-analysis/rosalia -> /personality-analysis/rick-rubin",
-			"source": {
-				"url": "/personality-analysis/rosalia",
-				"file": "src/blog/people/drafts/rosalia.md",
-				"outCount": 2
-			},
-			"target": {
-				"url": "/personality-analysis/rick-rubin",
-				"name": "Rick Rubin",
-				"inCount": 2,
-				"impressions": 0,
-				"position": null
-			},
-			"line": 299,
-			"anchor": "Rick Rubin",
-			"excerpt": "Producer Rick Rubin told [Dazed in 2023](https://www.dazeddigital.com/music/article/60766/1/rosalia-dazed-magazine-cover-rafael-pavarotti-ib-kamara) that her formula \"has been honest and true to herself.\"",
 			"typeClaim": null
 		}
 	]

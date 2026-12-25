@@ -243,7 +243,7 @@ In a world of overwhelming options, decision fatigue is epidemic. The Enneagram 
 
 By understanding your type's decision-making bias, you can consciously expand your process to include neglected perspectives.
 
-**Example:** A Type 3 considering a career change might naturally focus on status and achievement metrics. With Enneagram awareness, they can intentionally consider questions that don't come naturally: "What would feel authentically meaningful (Type 4)? What worst-case scenarios should I prepare for (Type 6)? What would bring genuine joy rather than just achievement (Type 7)?"
+**Example:** A Type 3 [considering a career change](/enneagram-corner/enneagram-types-and-career-choices) might naturally focus on status and achievement metrics. With Enneagram awareness, they can intentionally consider questions that don't come naturally: "What would feel authentically meaningful (Type 4)? What worst-case scenarios should I prepare for (Type 6)? What would bring genuine joy rather than just achievement (Type 7)?"
 
 ### How Does Knowing Your Type Improve Relationships?
 

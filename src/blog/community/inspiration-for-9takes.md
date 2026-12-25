@@ -44,7 +44,7 @@ Over time, we zeroed in on our differences by taking personality tests. Intellec
 
 The shortest version of years of fighting: I didn't fully understand her fear, and she didn't fully understand my anger.
 
-The Enneagram went from a test to an obsession. We were living in DC at the time, and a church small group was reading Ian Cron's _The Road Back to You_. We went chapter by chapter every week, and hearing how differently each person in that room reacted to the same pages hooked me for good.
+The Enneagram went from a test to an obsession. We were living in DC at the time, and a [church small group](/enneagram-corner/enneagram-and-religion) was reading Ian Cron's _The Road Back to You_. We went chapter by chapter every week, and hearing how differently each person in that room reacted to the same pages hooked me for good.
 
 As we started diving into all these personality layers, listening became the most important skill that we were developing.
 

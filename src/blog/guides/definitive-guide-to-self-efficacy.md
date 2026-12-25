@@ -120,7 +120,7 @@ Consider these impact areas:
 
 - **The Workplace**: Self-efficacy predicts work performance better than talent alone, it drives innovation, productivity, and problem-solving.
 
-- **Personal Relationships**: High self-efficacy means you address conflicts directly instead of avoiding the hard conversations.
+- **Personal Relationships**: High self-efficacy means you address conflicts directly instead of [avoiding the hard conversations](/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner).
 
 - **Mental Health**: It buffers against stress, anxiety, and depression by changing how you approach difficulty, not whether you face it.
 

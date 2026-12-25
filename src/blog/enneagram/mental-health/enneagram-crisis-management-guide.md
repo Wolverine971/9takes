@@ -60,7 +60,7 @@ Take that friend. The life of the party is often an Enneagram 7. Sevens keep mov
 
 Under stress, Sevens also tend to take on the worst of Type 1. They turn hypercritical, of other people or of themselves, and start sorting the world into good people and bad people. That's an early warning sign: the fun one has become the critic, and they may be putting themselves in the "bad" pile.
 
-This is what the Enneagram calls the stress arrow. Under heavy stress, each type tends to take on the unhealthy side of one other type, its [stress number](/enneagram-corner/enneagram-stress-number). It's why someone can seem like a different person when things go wrong, and why that change is often the first thing you can see.
+This is what the Enneagram calls the stress arrow. Under heavy stress, each type tends to take on the unhealthy side of one other type, its [stress number](/enneagram-corner/enneagram-types-in-stress). It's why someone can seem like a different person when things go wrong, and why that change is often the first thing you can see.
 
 ### What each type can look like under heavy stress
 

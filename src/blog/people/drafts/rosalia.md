@@ -296,7 +296,7 @@ Her output didn't stop after that album. She released "Despechá" in July 2022, 
 
 Then she followed the biggest album of her career with an orchestral record about saints. CBS asked if she thought about its commercial potential. "On one side, there's the responsibility of, okay, I have an office and there's people that I care about. But at the same time, I only can do what's honest for me," she said.
 
-Producer Rick Rubin told [Dazed in 2023](https://www.dazeddigital.com/music/article/60766/1/rosalia-dazed-magazine-cover-rafael-pavarotti-ib-kamara) that her formula "has been honest and true to herself."
+Producer [Rick Rubin](/personality-analysis/rick-rubin) told [Dazed in 2023](https://www.dazeddigital.com/music/article/60766/1/rosalia-dazed-magazine-cover-rafael-pavarotti-ib-kamara) that her formula "has been honest and true to herself."
 
 > "She is an artist, not a product."
 

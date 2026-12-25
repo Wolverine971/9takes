@@ -176,7 +176,7 @@ They produce the relationship. The date is impressive, the trip is planned, the 
 ### How Type 3s need to receive love:
 
 - **A gift that proves you were paying attention**—not the expensive one, the _accurate_ one (the specific coffee they mentioned once, the book by the author they haven't said out loud)
-- **Words that praise the person, not the performance**: "I love you" without "because you just…" attached
+- **Words that [praise the person, not the performance](/enneagram-corner/biggest-compliments-to-give-each-enneagram-type)**: "I love you" without "because you just…" attached
 - **Private affection that doesn't require a win first**
 
 ### The catch:
@@ -297,7 +297,7 @@ They bring you with them—to the concert, to the new restaurant, to the half-ba
 
 ### The catch:
 
-They'll dodge hard conversations by booking a flight. They interpret routine as suffocation. And partners can mistake their forward motion for being uncommitted when they're actually terrified of the stillness that comes with real intimacy.
+They'll [dodge hard conversations](/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner) by booking a flight. They interpret routine as suffocation. And partners can mistake their forward motion for being uncommitted when they're actually terrified of the stillness that comes with real intimacy.
 
 ### What actually lands:
 

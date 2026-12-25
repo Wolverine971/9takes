@@ -294,7 +294,7 @@ When they're performing or turning dates into achievement showcases:
 
 - **Show curiosity about the person behind the wins:** "That's impressive. How did it feel though?"
 - **Share your own imperfections freely.** Model that vulnerability is safe with you.
-- **Compliment character over accomplishments:** "I like how kind you were to that waiter" lands deeper than "Wow, big promotion."
+- **[Compliment character over accomplishments](/enneagram-corner/biggest-compliments-to-give-each-enneagram-type):** "I like how kind you were to that waiter" lands deeper than "Wow, big promotion."
 
 They need someone who sees them as enough WITHOUT the resume. Praise their being, not just their doing.
 

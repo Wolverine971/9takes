@@ -158,7 +158,7 @@ Grief, loss, disappointment: they have information for you, but only if you let 
 
 **The escape hatch problem.** When discomfort gets intense, you reach for something. Food, spending, substances, new projects, new people, new plans. Anything to shift the internal channel.
 
-This is the shadow side of your mental agility: compulsive avoidance dressed up as enthusiasm. Some Sevens chase experiences that started as fun and ended as addiction. Others accumulate credit card debt on experiences, operating on "I'll figure out the money later." The same optimistic reframe that serves you elsewhere becomes a financial trap when you want freedom (expensive) but resist commitment to jobs that pay well (limiting).
+This is the shadow side of your mental agility: compulsive avoidance dressed up as enthusiasm. Some Sevens chase experiences that started as fun and [ended as addiction](/enneagram-corner/mental-health/enneagram-addiction-recovery-guide). Others accumulate credit card debt on experiences, operating on "I'll figure out the money later." The same optimistic reframe that serves you elsewhere becomes a financial trap when you want freedom (expensive) but resist commitment to jobs that pay well (limiting).
 
 **The silence allergy.** When quiet arrives, restlessness follows. You might fill every gap with podcasts, plans, conversations, movement. Anything to avoid the specific discomfort of just... being. Without input. Without forward motion.
 

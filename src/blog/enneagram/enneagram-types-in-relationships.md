@@ -223,7 +223,7 @@ When discomfort feels trapping, Sevens may change the subject, reframe too quick
 
 **A two-minute practice:** When you want to pivot, stay with the current topic for two more minutes. Reflect what you heard before adding perspective: “You felt alone, and my joke made it worse.”
 
-**Contain the hard conversation:** “I want ten minutes to feel understood; I am not asking you to solve our entire future tonight.” Agree on what needs discussing before jumping to everything that might happen next.
+**Contain the [hard conversation](/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner):** “I want ten minutes to feel understood; I am not asking you to solve our entire future tonight.” Agree on what needs discussing before jumping to everything that might happen next.
 
 [See what keeps the Enthusiast moving →](/enneagram-corner/enneagram-type-7)
 

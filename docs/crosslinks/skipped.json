@@ -2045,6 +2045,101 @@
 			"id": "/personality-analysis/andrew-callaghan -> /personality-analysis/hunter-biden",
 			"reason": "only mention is Hunter Biden repeating an Epstein claim about Melania Trump; legal-accusation context",
 			"date": "2026-12-17"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-test-comparison-2026 -> /enneagram-corner/what-is-a-love-language",
+			"reason": "word match: 'types want different things from work' is about a test's validation data, not love languages",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-type-6 -> /pop-culture/artificial-movie-real-people",
+			"reason": "word match: 'vigilance casts dark shadows', nothing to do with a film cast",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/pop-culture/google-leadership-evolution -> /pop-culture/artificial-movie-real-people",
+			"reason": "word match: 'Artificial General Intelligence', not the movie Artificial",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/community/be-gentle-when-youre-right -> /pop-culture/artificial-movie-real-people",
+			"reason": "word match: 'first cast a stone' (Bible quote), not a film cast",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-type-3 -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
+			"reason": "word match: 'health crisis' here means burnout breaking the body down, not crisis support",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/pop-culture/tech-titans-leadership-styles -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
+			"reason": "word match: 'Facebook's mental health crisis' is social criticism, not helping someone in crisis",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/enneagram-corner/mental-health/enneagram-trauma-response-guide -> /enneagram-corner/mental-health/enneagram-science-mental-health",
+			"reason": "word match: 'letting yourself off the hook'",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/pop-culture/tech-titans-leadership-styles -> /enneagram-corner/enneagram-types-working-in-teams",
+			"reason": "word match: Jensen Huang's 'direct reports' describes one CEO's org chart, not types in teams",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/enneagram-corner/mental-health/enneagram-anxiety-complete-guide -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
+			"reason": "word match: 'the next thing that could go wrong' is Type 6 worry, not Type 7 chasing",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/enneagram-corner/why-the-next-thing-wont-fix-it-type-7 -> /enneagram-corner/enneagram-types-and-career-choices",
+			"reason": "word match: 'interpretations of public careers' is a caveat about typing celebrities, not career choice",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/enneagram-corner/mental-health/enneagram-workplace-mental-health -> /enneagram-corner/enneagram-workplace-team-building",
+			"reason": "'Forced fun team building' is on a list of things that drain a type; the link would send them to it",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/personality-analysis/jack-clark -> /personality-analysis/jared-kushner",
+			"reason": "only mention is a disputed claim about the Khashoggi killing; accusation context",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/personality-analysis/austin-abrams -> /personality-analysis/leonardo-da-vinci",
+			"reason": "first mention sits in a paragraph that already carries 2 source links; the later mention is not first",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/pop-culture/the-office-enneagram-types -> /pop-culture/artificial-movie-real-people",
+			"reason": "word match: 'the cast' is the cast of The Office",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/community/memetic-comments -> /pop-culture/artificial-movie-real-people",
+			"reason": "word match: 'one artificial upvote' in a study, not the movie Artificial",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/community/consensus-on-human-nature -> /pop-culture/artificial-movie-real-people",
+			"reason": "word match: 'supporting cast' figure of speech",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/community/societal-ticking-time-bombs -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
+			"reason": "word match: 'public health crisis' describes sports betting apps",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/pop-culture/psychology-of-public-shame -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
+			"reason": "the line is about Kanye's disputed mental health history, not how to support someone in crisis",
+			"date": "2026-12-24"
+		},
+		{
+			"id": "/pop-culture/dark-triad-meets-enneagram -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+			"reason": "safety advice about an exploitative person; an intimacy-building script is the wrong next step",
+			"date": "2026-12-24"
 		}
 	]
 }
