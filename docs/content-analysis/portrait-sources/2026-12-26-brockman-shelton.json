@@ -1,0 +1,146 @@
+{
+  "date": "2026-12-26",
+  "template": "scripts/assets/face-line-template.png",
+  "templateSha256": "74b6538bbdbf61cb61ce29a7c8e7a97041108f7fdc20851291c1cd388da09344",
+  "eyeLineY": 490,
+  "portraits": [
+    {
+      "slug": "greg-brockman",
+      "filename": "Greg-Brockman",
+      "name": "Greg Brockman",
+      "type": 3,
+      "approvedBy": "DJ",
+      "approvedOption": "A",
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_(48838377052).jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/e/e7/Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_%2848838377052%29.jpg",
+        "event": "Disrupt SF, 2019",
+        "author": "Steve Jennings / Getty Images for TechCrunch",
+        "license": "CC BY 2.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+        "publicationRightsPending": false,
+        "localOriginal": "output/portrait-sources/2026-12-26/greg-brockman.jpg",
+        "width": 5034,
+        "height": 3356,
+        "sha256": "8c1fe0954f5a1f8715ec8fe302462894aec0a42d3cd61a8ddc888390f411d2db"
+      },
+      "modifications": "We cropped the photograph, removed the background and headset microphone, leveled the eyes, adjusted grayscale and contrast, and applied the 9takes violet eye mark. The photographed face is unchanged.",
+      "composition": {
+        "segmentation": "Apple Vision with local alpha refinement",
+        "sourceRgbPreserved": true,
+        "crop": {
+          "left": 1498,
+          "top": 0,
+          "width": 3536,
+          "height": 3356
+        },
+        "rotation": 3.472209208377438,
+        "options": {
+          "height": 2240,
+          "anchorX": 1281.4503149166703,
+          "anchorY": 796.3789904162654,
+          "offsetX": 16,
+          "erode": 2,
+          "contrast": 1,
+          "brightness": 0.98
+        }
+      },
+      "masterSha256": "4f935a6c85b37e5371fefd648ca211c3a37af75e5eb4a4f58cb2b6054b1df58d",
+      "assets": [
+        {
+          "file": "static/types/3s/Greg-Brockman.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 124822,
+          "sha256": "f6f849dab413735ef0aaee2a90ba731a0daf86a75a37c5a6bc1e4dc90e1fa8df"
+        },
+        {
+          "file": "static/types/3s/s-Greg-Brockman.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 21616,
+          "sha256": "e8ab7d784fab1abf8fa0bd1bc4ad23a41cc2fe81a687f4630506364a99d74b77"
+        },
+        {
+          "file": "static/variants/types/640/3s/Greg-Brockman.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "bytes": 29424,
+          "sha256": "eb6797d103de52f86e2c02eec0ec6428a27655e0df4e99f472292d83b7d00a02"
+        }
+      ]
+    },
+    {
+      "slug": "ben-shelton",
+      "filename": "Ben-Shelton",
+      "name": "Ben Shelton",
+      "type": 3,
+      "approvedBy": "DJ",
+      "approvedOption": "D",
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Ben_Shelton_(Roland_Garros_2023)_02.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/f/fd/Ben_Shelton_%28Roland_Garros_2023%29_02.jpg",
+        "event": "Roland Garros, 2023",
+        "author": "Hameltion",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "publicationRightsPending": false,
+        "localOriginal": "output/portrait-sources/2026-12-26/ben-shelton.jpg",
+        "width": 5184,
+        "height": 3456,
+        "sha256": "c5aee9e6f12fd893238c0a9789f5ea2215d7f9ff628e2617ccce6b86355bad45"
+      },
+      "modifications": "We cropped the photograph, removed the background, leveled the eyes, adjusted grayscale and contrast, and applied the 9takes violet eye mark. The photographed face is unchanged.",
+      "composition": {
+        "segmentation": "Apple Vision with local alpha refinement",
+        "sourceRgbPreserved": true,
+        "crop": {
+          "left": 0,
+          "top": 0,
+          "width": 3456,
+          "height": 3908
+        },
+        "rotation": 6.054081745782834,
+        "options": {
+          "height": 1230,
+          "anchorX": 2148.3727791309357,
+          "anchorY": 1735.0528381332365,
+          "offsetX": 0,
+          "erode": 2,
+          "contrast": 0.92,
+          "brightness": 0.95
+        }
+      },
+      "masterSha256": "13b0a2c2756a9a9128b1e947fede40ab0c2f4807eea86e3976680db414eeb41f",
+      "assets": [
+        {
+          "file": "static/types/3s/Ben-Shelton.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 63790,
+          "sha256": "d3fa5a3944f6a96cfbd95468d5c0479e706780aac3a33ca740ecc570efdaaaf7"
+        },
+        {
+          "file": "static/types/3s/s-Ben-Shelton.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 16004,
+          "sha256": "ef086fa51111687cb29ea1c11e34f6a619eaa7528fc122ceffb4e06ac4f4c01c"
+        },
+        {
+          "file": "static/variants/types/640/3s/Ben-Shelton.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "bytes": 19162,
+          "sha256": "321cc5394a8007d7b264b285cf3aa3e0a6827153f0c1206823a59f440af669c6"
+        }
+      ]
+    }
+  ]
+}

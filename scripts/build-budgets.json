@@ -1,12 +1,12 @@
 {
 	"globalCssBytes": 307200,
 	"clientOutputHardLimitBytes": 268435456,
-	"runtimeAssetBytes": 167209440,
+	"runtimeAssetBytes": 167230690,
 	"runtimeAssetsOver1MiB": 15,
 	"runtimeAssetsOver5MiB": 1,
 	"largestRuntimeAssetBytes": 5400000,
-	"portraitAssetBytes": 74879518,
-	"portraitAssetFiles": 1318,
+	"portraitAssetBytes": 74900768,
+	"portraitAssetFiles": 1316,
 	"imageVariantBytes": 33554432,
 	"blogPngMastersInStatic": 0
 }

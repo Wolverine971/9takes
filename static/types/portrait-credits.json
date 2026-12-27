@@ -756,6 +756,34 @@
         "/types/9s/s-Austin-Abrams.webp",
         "/variants/types/640/9s/Austin-Abrams.avif"
       ]
+    },
+    {
+      "person": "greg-brockman",
+      "author": "Steve Jennings / Getty Images for TechCrunch",
+      "source": "https://commons.wikimedia.org/wiki/File:Disrupt_SF_TechCrunch_Disrupt_San_Francisco_2019_-_Day_2_(48838377052).jpg",
+      "license": "CC BY 2.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/2.0/",
+      "modifications": "We cropped the photograph, removed the background and headset microphone, leveled the eyes, adjusted grayscale and contrast, and applied the 9takes violet eye mark. The photographed face is unchanged.",
+      "adaptationLicense": "CC BY 2.0",
+      "images": [
+        "/types/3s/Greg-Brockman.webp",
+        "/types/3s/s-Greg-Brockman.webp",
+        "/variants/types/640/3s/Greg-Brockman.avif"
+      ]
+    },
+    {
+      "person": "ben-shelton",
+      "author": "Hameltion",
+      "source": "https://commons.wikimedia.org/wiki/File:Ben_Shelton_(Roland_Garros_2023)_02.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "We cropped the photograph, removed the background, leveled the eyes, adjusted grayscale and contrast, and applied the 9takes violet eye mark. The photographed face is unchanged.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/3s/Ben-Shelton.webp",
+        "/types/3s/s-Ben-Shelton.webp",
+        "/variants/types/640/3s/Ben-Shelton.avif"
+      ]
     }
   ]
 }
