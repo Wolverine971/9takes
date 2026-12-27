@@ -7,12 +7,12 @@ description: >-
   all in on roles like Nosferatu. Why that reads as Type 6, and where Type 4
   pushes back.
 author: DJ Wayne
-date: '2026-10-16'
+date: '2026-12-27'
 loc: 'https://9takes.com/personality-analysis/lily-rose-depp'
-lastmod: '2026-10-16'
+lastmod: '2026-12-27'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '6'
 type:
   - movieStar
@@ -122,10 +122,10 @@ faqs:
       Paris. She is the daughter of the actor Johnny Depp and the French singer
       and actor Vanessa Paradis, and she grew up between Los Angeles and France.
 production_pretext:
-  status: draft
-  handoff_from: blog_draft_people_v3
-  reviewed: false
-  ready_for_production: false
+  status: ready
+  handoff_from: blog_pipeline_v3
+  reviewed: true
+  ready_for_production: true
   sync_mode: full
   requires:
     - db_sync
@@ -135,7 +135,7 @@ production_pretext:
   blockers: []
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-10-16_18-51-02-001_Lily-Rose-Depp
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-27_16-06-51-818_Lily-Rose-Depp
 content_quality:
   evidence: 8.5
   enneagram: 7.5
@@ -147,10 +147,10 @@ content_quality:
   overall: 8.2
   letter: B
   rubric_version: 3
-  graded_at: '2026-10-16'
+  graded_at: '2026-12-27'
   caps_applied: []
-  needs_review: true
-  content_sha256: 4d59b32ae193ba57f2daf2c125a6c0013eb3d104e7062bd3b75f06e539ee4648
+  needs_review: false
+  content_sha256: 174854dbafb13b648b67bcaaa344a6ecf75d7bd15e7beb365a721c4e5a780a29
 path: src/blog/people/drafts/Lily-Rose-Depp.md
 ---
 

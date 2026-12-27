@@ -19,7 +19,7 @@ Link ideas to act on: [`docs/crosslinks/link-opportunities.md`](crosslinks/link-
 | Metric | Count |
 |---|---|
 | Live blog posts | 150 (+ 9 type pages) |
-| Published people pages | 493 |
+| Published people pages | 495 |
 | Completely isolated (0 in, 0 out) | 0 |
 | 0 incoming | 0 |
 | 0 outgoing | 0 |
@@ -98,7 +98,7 @@ Live posts with 3 or fewer outgoing links, sorted by impressions. Readers land h
 People pages by search impressions and how many **blog posts** link to them in prose
 (the FamousTypes block on type pages and the `/personality-analysis/categories/*` listings link
 nearly every person, but those are not contextual links).
-219 of 493 people pages have at least one blog link.
+219 of 495 people pages have at least one blog link.
 
 | Person | Impressions | Clicks | Position | Blog links in | People links in |
 |---|---|---|---|---|---|
@@ -131,7 +131,7 @@ nearly every person, but those are not contextual links).
 ## People pages that need links
 
 A people page "needs links" with 2 or fewer contextual links in (blog posts + other people pages).
-**225 of 493** people pages need links; 82 have none.
+**227 of 495** people pages need links; 83 have none.
 Unlinked mentions on other people pages are queued in `link-opportunities.md` §4.
 
 | Person | Impressions | Position | Blog links in | People links in |
@@ -170,15 +170,15 @@ Unlinked mentions on other people pages are queued in `link-opportunities.md` §
 |---|---|---|---|
 | 214 | 17 | 1,730 | `/enneagram-corner/enneagram-types-in-stress` |
 | 194 | 41 | 5,785 | `/enneagram-corner/enneagram-wings-complete-guide` |
-| 176 | 15 | 1,465 | `/enneagram-corner/enneagram-type-3` |
+| 178 | 15 | 1,465 | `/enneagram-corner/enneagram-type-3` |
 | 170 | 16 | 15,059 | `/enneagram-corner/enneagram-instinctual-subtypes` |
-| 164 | 29 | 1,016 | `/enneagram-corner/enneagram-type-6` |
+| 166 | 29 | 1,016 | `/enneagram-corner/enneagram-type-6` |
 | 154 | 15 | 369 | `/enneagram-corner/enneagram-type-7` |
-| 150 | 16 | 1,787 | `/enneagram-corner/enneagram-type-4` |
-| 143 | 18 | 1,402 | `/enneagram-corner/enneagram-type-9` |
+| 151 | 16 | 1,787 | `/enneagram-corner/enneagram-type-4` |
+| 145 | 18 | 1,402 | `/enneagram-corner/enneagram-type-9` |
 | 132 | 14 | 1,358 | `/enneagram-corner/enneagram-type-5` |
 | 130 | 15 | 657 | `/enneagram-corner/enneagram-type-8` |
-| 116 | 14 | 307 | `/enneagram-corner/enneagram-type-1` |
+| 117 | 14 | 307 | `/enneagram-corner/enneagram-type-1` |
 | 112 | 17 | 557 | `/enneagram-corner/enneagram-type-2` |
 | 63 | 25 | 1,224 | `/enneagram-corner/relationship-communication-guide` |
 | 56 | 14 | 189 | `/enneagram-corner/enneagram-connecting-lines` |
@@ -289,20 +289,20 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | 2,670 | 8.5 | 12 (12/0) | 19 (19/0) | Love Languages & Enneagram Types: The 45-Combination Compatibility Gu… | `/enneagram-corner/love-languages-and-enneagram-types` |
 | 2,209 | 7.3 | 6 (6/0) | 20 (20/0) | Your Enneagram Guide to Toxic Traits in a Relationship (and the Early… | `/enneagram-corner/toxic-traits-relationships-warning-signs` |
 | 1,816 | 13.3 | 7 (7/0) | 4 (4/0) | Best Free Enneagram Tests (2027): An Honest Comparison | `/enneagram-corner/enneagram-test-comparison-2026` |
-| 1,787 | 38.5 | 150 (51/99) | 16 (16/0) | Enneagram Type 4: Individualist - The Missing Piece | `/enneagram-corner/enneagram-type-4` |
+| 1,787 | 38.5 | 151 (51/100) | 16 (16/0) | Enneagram Type 4: Individualist - The Missing Piece | `/enneagram-corner/enneagram-type-4` |
 | 1,761 | 14.7 | 10 (9/1) | 13 (13/0) | Enneagram Careers: Find the Working Conditions That Fit You | `/enneagram-corner/enneagram-types-and-career-choices` |
 | 1,730 | 11.0 | 214 (75/139) | 17 (17/0) | Enneagram Types in Stress: Stress Points, Arrows, and the Loop Undern… | `/enneagram-corner/enneagram-types-in-stress` |
 | 1,522 | 10.5 | 18 (18/0) | 6 (6/0) | Is the Enneagram Scientifically Valid? What Research Says | `/enneagram-corner/mental-health/enneagram-science-mental-health` |
-| 1,465 | 25.0 | 176 (56/120) | 15 (15/0) | Enneagram Type 3: Achiever - Success Becomes Identity | `/enneagram-corner/enneagram-type-3` |
+| 1,465 | 25.0 | 178 (56/122) | 15 (15/0) | Enneagram Type 3: Achiever - Success Becomes Identity | `/enneagram-corner/enneagram-type-3` |
 | 1,413 | 8.0 | 11 (6/5) | 15 (15/0) | Enneagram and Addiction: Why Each Type Self-Medicates Differently | `/enneagram-corner/mental-health/enneagram-addiction-recovery-guide` |
-| 1,402 | 28.1 | 143 (57/86) | 18 (18/0) | Enneagram Type 9: Peacemaker - Finding Your Voice | `/enneagram-corner/enneagram-type-9` |
+| 1,402 | 28.1 | 145 (57/88) | 18 (18/0) | Enneagram Type 9: Peacemaker - Finding Your Voice | `/enneagram-corner/enneagram-type-9` |
 | 1,358 | 11.9 | 132 (56/76) | 14 (14/0) | Enneagram Type 5: Observer - Inside the Fortress Mind | `/enneagram-corner/enneagram-type-5` |
 | 1,239 | 6.7 | 26 (26/0) | 17 (17/0) | Why They Ghosted You (Based on Their Enneagram Type) | `/enneagram-corner/enneagram-types-being-ghosted` |
 | 1,224 | 16.2 | 63 (51/12) | 25 (25/0) | Relationship Communication Guide: The Enneagram Key | `/enneagram-corner/relationship-communication-guide` |
 | 1,058 | 6.7 | 7 (7/0) | 15 (15/0) | Best Compliments for Each Enneagram Type | `/enneagram-corner/biggest-compliments-to-give-each-enneagram-type` |
 | 1,035 | 7.0 | 11 (11/0) | 6 (6/0) | How to Apologize by Enneagram Type: The Nine Scripts Each Type Skips | `/enneagram-corner/how-to-apologize-like-a-pro` |
 | 1,023 | 7.9 | 24 (22/2) | 22 (19/3) | Enneagram Strengths and Weaknesses: Why Each Type's Superpower Is Als… | `/enneagram-corner/enneagram-strengths-and-weaknesses` |
-| 1,016 | 43.0 | 164 (53/111) | 29 (18/11) | Enneagram Type 6: Loyalist - Search for Solid Ground | `/enneagram-corner/enneagram-type-6` |
+| 1,016 | 43.0 | 166 (53/113) | 29 (18/11) | Enneagram Type 6: Loyalist - Search for Solid Ground | `/enneagram-corner/enneagram-type-6` |
 | 974 | 18.8 | 5 (5/0) | 3 (3/0) | Is the Enneagram Religious? (The Truth About Its Spiritual Origins) | `/enneagram-corner/enneagram-and-religion` |
 | 931 | 11.2 | 9 (8/1) | 5 (5/0) | 9 Childhood Stereotypes Based on the Enneagram | `/enneagram-corner/enneagram-childhood-stereotypes` |
 | 926 | 10.3 | 30 (15/15) | 11 (11/0) | Why Type 6 Isn't the Only Anxious Type (Every Type's Hidden Anxiety P… | `/enneagram-corner/mental-health/enneagram-anxiety-complete-guide` |
@@ -339,7 +339,7 @@ Sorted by impressions. In = blog + people pages linking in. Out = links to live 
 | 315 | 48.2 | 6 (4/2) | 12 (10/2) | Enneagram Leadership: Why Your Approach Keeps Backfiring | `/enneagram-corner/enneagram-leadership` |
 | 315 | 10.3 | 3 (3/0) | 10 (5/5) | Alex Cooper vs Alix Earle: Why the Mentor-Protegee Pipeline Always Ex… | `/pop-culture/alex-cooper-alix-earle-beef-enneagram-analysis` |
 | 308 | 20.7 | 8 (8/0) | 16 (16/0) | Enneagram vs Myers-Briggs: Which Actually Explains You Better? | `/enneagram-corner/enneagram-vs-meyers-briggs` |
-| 307 | 14.1 | 116 (50/66) | 14 (14/0) | Enneagram Type 1: Perfectionist - The Inner Courtroom | `/enneagram-corner/enneagram-type-1` |
+| 307 | 14.1 | 117 (50/67) | 14 (14/0) | Enneagram Type 1: Perfectionist - The Inner Courtroom | `/enneagram-corner/enneagram-type-1` |
 | 288 | 12.6 | 3 (3/0) | 10 (7/3) | The Psychology of Jeffrey Epstein: Understanding the Dark Helper (Par… | `/pop-culture/epstein-psychology-part-1` |
 | 287 | 9.6 | 8 (8/0) | 17 (9/8) | The AI Wars: Why Personality Types Determine Who Gets to Build God | `/pop-culture/tech-titans-ai-wars` |
 | 285 | 9.8 | 27 (27/0) | 21 (21/0) | The Party Test: What Your Social Style Reveals About Your Type | `/enneagram-corner/enneagram-types-at-party` |

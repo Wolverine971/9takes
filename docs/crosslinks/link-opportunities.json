@@ -17,7 +17,7 @@
 		"gateDebt": 0,
 		"topBlog": 25,
 		"peopleBridge": 13,
-		"peopleToPeople": 7,
+		"peopleToPeople": 8,
 		"skipped": 428
 	},
 	"gateDebt": [],
@@ -1164,6 +1164,25 @@
 			"line": 257,
 			"anchor": "Greg Brockman",
 			"excerpt": "And the moment the explosion came, she could not bear it. More than 700 of OpenAI's roughly 770 employees signed a letter threatening to walk. So the interim CEO of the company that had just fired Sam Altman went to work bringing Sam Altman back: Bloomberg reported she was negotiating to re-hire him and Greg Brockman within days. On Sunday night, with the board wavering, Altman texted her: \"can you indicate directionally good or bad? satya and others anxious.\" Her three-word reply, preserved in a November 19, 2023 text exchange and entered as a Musk v. OpenAI trial exhibit in May 2026, was \"Directionally very bad.\" Honest, precise, and delivered to the man her own words had helped depose.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/lily-rose-depp -> /personality-analysis/amber-heard",
+			"source": {
+				"url": "/personality-analysis/lily-rose-depp",
+				"file": "src/blog/people/drafts/Lily-Rose-Depp.md",
+				"outCount": 7
+			},
+			"target": {
+				"url": "/personality-analysis/amber-heard",
+				"name": "Amber Heard",
+				"inCount": 1,
+				"impressions": 308,
+				"position": 10.4
+			},
+			"line": 233,
+			"anchor": "Amber Heard",
+			"excerpt": "During her father's 2022 [defamation trial](https://en.wikipedia.org/wiki/Depp_v._Heard) against his ex-wife, Amber Heard, she said nothing in public, which frustrated some of his fans, [Jezebel](https://jezebel.com/lily-rose-depp-doesnt-want-to-be-defined-by-her-dad-1849790873) wrote. That November she told Elle why.",
 			"typeClaim": null
 		},
 		{

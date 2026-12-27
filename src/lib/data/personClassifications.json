@@ -469,6 +469,18 @@
 		"why": "Chef-turned-author whose Kitchen Confidential led to Parts Unknown.",
 		"source": "agent-draft"
 	},
+	"anthony-ippolito": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"anya-taylor-joy": {
 		"home": ["screen", "actors"],
 		"also": [],
@@ -3523,6 +3535,18 @@
 		"confidence": "medium",
 		"why": "Pop singer of Smile and The Fear.",
 		"source": "agent-draft"
+	},
+	"lily-rose-depp": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1999,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
 	},
 	"lionel-messi": {
 		"home": ["sports", "soccer"],

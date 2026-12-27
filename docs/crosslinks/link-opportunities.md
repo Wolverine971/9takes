@@ -64,7 +64,7 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-8 unlinked mentions found; top 7 after caps.
+9 unlinked mentions found; top 8 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
@@ -74,4 +74,5 @@ These pages live in the database: edit the draft, then sync (see `/crosslink-que
 | `/personality-analysis/greg-brockman` (0, 0) | `src/blog/people/drafts/jack-clark.md` (L222) | "Greg Brockman" | After interviewing OpenAI co-founder Greg Brockman, he turned off his dictaphone and asked, "How can I work for you?" In 2016 he quit Bloom… |
 | `/personality-analysis/greg-brockman` (0, 0) | `src/blog/people/drafts/Dario-Amodei.md` (L305) | "Greg Brockman" | The Times, citing people with knowledge of the company, adds an earlier test. After he and Daniela took over OpenAI's GPT project in 2018 a… |
 | `/personality-analysis/greg-brockman` (0, 0) | `src/blog/people/drafts/Mira-Murati.md` (L257) | "Greg Brockman" | And the moment the explosion came, she could not bear it. More than 700 of OpenAI's roughly 770 employees signed a letter threatening to wa… |
+| `/personality-analysis/amber-heard` (1, 308) | `src/blog/people/drafts/Lily-Rose-Depp.md` (L233) | "Amber Heard" | During her father's 2022 [defamation trial](https://en.wikipedia.org/wiki/Depp_v._Heard) against his ex-wife, Amber Heard, she said nothing… |
 | `/personality-analysis/kate-middleton` (1, 26) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |

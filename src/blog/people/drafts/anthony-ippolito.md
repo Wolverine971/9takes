@@ -6,12 +6,12 @@ description: >-
   Anthony Ippolito taped himself as Stallone before I Play Rocky began casting,
   then called the role intimidating. Leading read: Type 6, with Type 3 close.
 author: DJ Wayne
-date: '2026-10-28'
+date: '2026-12-27'
 loc: 'https://9takes.com/personality-analysis/anthony-ippolito'
-lastmod: '2026-10-28'
+lastmod: '2026-12-27'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '6'
 type:
   - movieStar
@@ -138,7 +138,7 @@ production_pretext:
   blockers: []
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-10-28_06-00-02-805_anthony-ippolito
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-27_16-06-51-854_anthony-ippolito
 content_quality:
   evidence: 8.5
   enneagram: 8
@@ -150,10 +150,10 @@ content_quality:
   overall: 8.3
   letter: B
   rubric_version: 3
-  graded_at: '2026-10-28'
+  graded_at: '2026-12-27'
   caps_applied: []
   needs_review: false
-  content_sha256: e28c6a0475c174c4583e508c29d3328d54187362719bc65299ea8842e7b670db
+  content_sha256: 6392179220a030bbf4e0a562dbe96fab8fd7f7d149c4d7abdd2fcada88befaa2
   profile_format: open_case
 path: src/blog/people/drafts/anthony-ippolito.md
 ---
