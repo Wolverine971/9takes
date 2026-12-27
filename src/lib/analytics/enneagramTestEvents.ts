@@ -2,7 +2,7 @@
 //
 // PostHog events for the Enneagram test (T-42). Funnel: test_started →
 // test_result_shown → test_exit_clicked, the result page's own actions
-// (test_result_emailed, test_take_started → test_take_posted,
+// (test_fit_answered, test_result_emailed, test_take_started → test_take_posted,
 // test_saved_to_profile), plus the friend loop:
 // friend_link_shared → friend_link_opened → friend_read_submitted →
 // friend_started_own_test.
@@ -100,6 +100,18 @@ export function captureTestChainNext(input: { split: boolean; step: number }): P
 		surface: 'enneagram_test',
 		split: input.split,
 		step: input.step
+	});
+}
+
+/** "Does this fit you?" on the result page. The answer, never the type it was about. */
+export function captureTestFitAnswered(input: {
+	fit: 'yes' | 'partly' | 'no';
+	split: boolean;
+}): Promise<void> {
+	return capture('test_fit_answered', {
+		surface: 'enneagram_test',
+		fit: input.fit,
+		split: input.split
 	});
 }
 

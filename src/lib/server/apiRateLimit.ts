@@ -29,6 +29,8 @@ export type RateLimitBucket =
 	| 'enneagram_test_result'
 	| 'enneagram_test_update'
 	| 'enneagram_test_read'
+	| 'enneagram_test_progress'
+	| 'enneagram_test_result_event'
 	| 'blog_comment'
 	| 'enneagram_test_email_recipient'
 	| 'enneagram_test_email_global'
@@ -64,6 +66,9 @@ export const RATE_LIMIT_RULES: Record<RateLimitBucket, RateLimitRule> = {
 	enneagram_test_result: { limit: 30, windowMs: 60 * 60 * 1000 },
 	enneagram_test_update: { limit: 40, windowMs: 60 * 60 * 1000 },
 	enneagram_test_read: { limit: 15, windowMs: 60 * 60 * 1000 },
+	// Tracking reports: one test run sends about 15, a result page a handful.
+	enneagram_test_progress: { limit: 600, windowMs: 60 * 60 * 1000 },
+	enneagram_test_result_event: { limit: 120, windowMs: 60 * 60 * 1000 },
 	// Same pace as question takes: 5 per minute.
 	blog_comment: { limit: 5, windowMs: 60 * 1000 },
 	// Test emails: per recipient address, and across the whole site, per day.

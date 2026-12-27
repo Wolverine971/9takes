@@ -15,6 +15,7 @@ import {
 	getResultIdentity,
 	loadChainView
 } from '$lib/server/enneagramTestChain';
+import { getResultFit } from '$lib/server/enneagramTestTracking';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import { logger } from '$lib/utils/logger';
 
@@ -55,13 +56,18 @@ export const load: PageServerLoad = async (event) => {
 		getResultIdentity(db, params.token).catch(() => null),
 		loadProfileType(locals)
 	]);
-	const follows = identity ? await getFollows(db, identity.id) : [];
+	const [follows, fit] = await Promise.all([
+		identity ? getFollows(db, identity.id) : [],
+		identity ? getResultFit(db, identity.id) : null
+	]);
 	const chain = await loadChainView(event, questions, follows);
 
 	return {
 		resultToken: params.token,
 		result,
 		chain,
+		/** Their earlier answer to "Does this fit you?", if any. */
+		fit,
 		viewer: { signedIn: Boolean(locals.session?.user?.id), profileType },
 		emailsStopped: url.searchParams.get('emails') === 'stopped'
 	};

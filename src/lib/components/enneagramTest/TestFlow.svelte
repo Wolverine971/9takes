@@ -8,7 +8,7 @@
 -->
 <script lang="ts">
 	import { onMount, tick } from 'svelte';
-	import { goto, replaceState } from '$app/navigation';
+	import { afterNavigate, goto, replaceState } from '$app/navigation';
 	import { page } from '$app/state';
 	import { Button } from '$lib/components/atoms';
 	import ChoiceCard from './ChoiceCard.svelte';
@@ -36,6 +36,12 @@
 		type TestAction,
 		type TestState
 	} from '$lib/enneagramTest/flow';
+	import {
+		createBrowserAttemptTracker,
+		currentCameFrom,
+		currentDevice
+	} from '$lib/enneagramTest/attemptReporting';
+	import type { AttemptTracker } from '$lib/enneagramTest/attemptTracker';
 	import {
 		captureFriendStartedOwnTest,
 		captureTestBranch,
@@ -70,6 +76,8 @@
 	let saving = $state(false);
 	let saveError = $state<string | null>(null);
 	let source: TestSource = 'direct';
+	// First-party record of this walk through the test (/admin/enneagram-test).
+	let tracker: AttemptTracker | null = null;
 	let root: HTMLElement | undefined = $state();
 
 	const step = $derived(stepIndex(test.screen));
@@ -102,6 +110,24 @@
 			}
 		} catch {
 			// Storage can be blocked or hold junk; the test just starts fresh.
+		}
+	});
+
+	// Runs once the page is up, after onMount has settled which screen to show.
+	afterNavigate((navigation) => {
+		if (tracker) return;
+		try {
+			tracker = createBrowserAttemptTracker();
+			tracker.open({
+				source,
+				cameFrom: currentCameFrom(navigation.from?.url.pathname ?? null),
+				device: currentDevice(),
+				screen: test.screen,
+				resumed,
+				visible: document.visibilityState === 'visible'
+			});
+		} catch {
+			tracker = null; // Tracking only; the test goes on without it.
 		}
 	});
 
@@ -148,6 +174,7 @@
 		test = next;
 		if (action.type === 'restart') resumed = false;
 		track(prev, next, action);
+		if (next.screen !== prev.screen) tracker?.move(next.screen, action.type);
 		persist(next);
 		if (next.screen !== prev.screen) void afterScreenChange();
 		if (next.screen === 'done' && prev.screen !== 'done') void save(next);
@@ -169,7 +196,8 @@
 					types: finished.result,
 					emotion: finished.emotion,
 					strength: finished.strengthEmotion ?? finished.emotion,
-					path: finished.path
+					path: finished.path,
+					attemptKey: tracker?.attemptKey ?? undefined
 				})
 			});
 			const body = (await response.json().catch(() => null)) as {
@@ -193,6 +221,13 @@
 		return EMOTIONS[emotion].name.toLowerCase();
 	}
 </script>
+
+<!-- A hidden tab stops the step clock, and may be the last we hear from this visitor. -->
+<svelte:document
+	onvisibilitychange={() =>
+		document.visibilityState === 'hidden' ? tracker?.hidden() : tracker?.visible()}
+/>
+<svelte:window onpagehide={() => tracker?.hidden()} />
 
 <div class="flow" class:has-foot={test.screen === 'types'} bind:this={root}>
 	{#if test.screen === 'intro'}

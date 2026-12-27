@@ -2688,6 +2688,78 @@ export type Database = {
         }
         Relationships: []
       }
+      enneagram_test_attempts: {
+        Row: {
+          attempt_key: string
+          backs: number
+          came_from: string | null
+          created_at: string
+          device: string | null
+          fingerprint: string | null
+          finished_at: string | null
+          id: number
+          last_screen: string
+          restarts: number
+          result_id: number | null
+          resumed: boolean
+          screen_ms: NonNullable<Json>
+          seq: number
+          signed_in: boolean
+          source: string
+          started_at: string | null
+          updated_at: string
+        }
+        ComputedFields: never
+        Insert: {
+          attempt_key: string
+          backs?: number
+          came_from?: string | null
+          created_at?: string
+          device?: string | null
+          fingerprint?: string | null
+          finished_at?: string | null
+          id?: never
+          last_screen?: string
+          restarts?: number
+          result_id?: number | null
+          resumed?: boolean
+          screen_ms?: NonNullable<Json>
+          seq?: number
+          signed_in?: boolean
+          source?: string
+          started_at?: string | null
+          updated_at?: string
+        }
+        Update: {
+          attempt_key?: string
+          backs?: number
+          came_from?: string | null
+          created_at?: string
+          device?: string | null
+          fingerprint?: string | null
+          finished_at?: string | null
+          id?: never
+          last_screen?: string
+          restarts?: number
+          result_id?: number | null
+          resumed?: boolean
+          screen_ms?: NonNullable<Json>
+          seq?: number
+          signed_in?: boolean
+          source?: string
+          started_at?: string | null
+          updated_at?: string
+        }
+        Relationships: [
+          {
+            foreignKeyName: "enneagram_test_attempts_result_id_fkey"
+            columns: ["result_id"]
+            isOneToOne: false
+            referencedRelation: "enneagram_test_results"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
       enneagram_test_follows: {
         Row: {
           comment_id: number | null
@@ -2781,6 +2853,39 @@ export type Database = {
         Relationships: [
           {
             foreignKeyName: "enneagram_test_reads_result_id_fkey"
+            columns: ["result_id"]
+            isOneToOne: false
+            referencedRelation: "enneagram_test_results"
+            referencedColumns: ["id"]
+          }
+        ]
+      }
+      enneagram_test_result_events: {
+        Row: {
+          created_at: string
+          detail: string | null
+          event: string
+          id: number
+          result_id: number
+        }
+        ComputedFields: never
+        Insert: {
+          created_at?: string
+          detail?: string | null
+          event: string
+          id?: never
+          result_id: number
+        }
+        Update: {
+          created_at?: string
+          detail?: string | null
+          event?: string
+          id?: never
+          result_id?: number
+        }
+        Relationships: [
+          {
+            foreignKeyName: "enneagram_test_result_events_result_id_fkey"
             columns: ["result_id"]
             isOneToOne: false
             referencedRelation: "enneagram_test_results"
@@ -6958,6 +7063,24 @@ export type Database = {
           p_source?: string
         }
         Returns: number
+      }
+      record_enneagram_test_progress: {
+        Args: {
+          p_attempt_key: string
+          p_backs: number
+          p_came_from: string
+          p_device: string
+          p_fingerprint: string
+          p_restarts: number
+          p_resumed: boolean
+          p_screen: string
+          p_screen_ms: Json
+          p_seq: number
+          p_signed_in: boolean
+          p_source: string
+          p_started: boolean
+        }
+        Returns: undefined
       }
       record_give_first_event: {
         Args: {

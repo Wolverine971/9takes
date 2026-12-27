@@ -13,6 +13,7 @@
 		captureFriendLinkShared,
 		type FriendShareMethod
 	} from '$lib/analytics/enneagramTestEvents';
+	import { reportResultEvent } from '$lib/enneagramTest/attemptReporting';
 
 	type Props = {
 		resultToken: string;
@@ -90,6 +91,7 @@
 	function shared(method: FriendShareMethod) {
 		void saveName();
 		void captureFriendLinkShared(method);
+		reportResultEvent(resultToken, { event: 'friend_link_shared', detail: method });
 	}
 
 	function selectLink() {

@@ -85,7 +85,13 @@ export const testResultInputSchema = z
 				noneFit: z.boolean(),
 				tiebreak: z.enum(['one', 'both']).nullable()
 			})
-			.strict()
+			.strict(),
+		/**
+		 * The browser's tracking key for this walk through the test (attemptTracker.ts).
+		 * Not saved on the result, and loosely typed on purpose: a malformed key must
+		 * never stop a result from saving. The endpoint checks it before using it.
+		 */
+		attemptKey: z.string().max(64).optional()
 	})
 	.strict();
 

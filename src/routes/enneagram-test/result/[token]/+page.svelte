@@ -17,6 +17,7 @@
   The result still shows with no email, as the test promises.
 -->
 <script lang="ts">
+	import { onMount } from 'svelte';
 	import { resolve } from '$app/paths';
 	import SEOHead from '$lib/components/SEOHead.svelte';
 	import { ogImageUrl } from '$lib/brand/brandCardPresets';
@@ -28,6 +29,7 @@
 	import { TEST_TYPES, typeListWithArticles, withArticle } from '$lib/enneagramTest/content';
 	import {
 		captureTestExitClicked,
+		captureTestFitAnswered,
 		captureTestNotifyOptIn,
 		captureTestResultEmailed,
 		captureTestSavedToProfile,
@@ -35,6 +37,8 @@
 		type TestNotifyPlacement
 	} from '$lib/analytics/enneagramTestEvents';
 	import { prepareEmailSignup } from '$lib/analytics/marketingEvents';
+	import { reportResultEvent } from '$lib/enneagramTest/attemptReporting';
+	import type { FitAnswer } from '$lib/enneagramTest/attemptTracker';
 	import type { PageData } from './$types';
 
 	// Reported to analytics instead of the page URL, which carries the private token.
@@ -64,8 +68,27 @@
 	let profileStatus = $state<'idle' | 'saving' | 'error'>('idle');
 	const canSaveToProfile = $derived(data.viewer.signedIn && !split && profileType !== types[0]);
 
+	// First-party record of what the result gets used for (/admin/enneagram-test).
+	onMount(() => reportResultEvent(data.resultToken, { event: 'viewed' }));
+
+	// "Does this fit you?": one tap, changeable. Seeded with an earlier answer.
+	const FIT_CHOICES: { id: FitAnswer; label: string }[] = [
+		{ id: 'yes', label: 'Yes' },
+		{ id: 'partly', label: 'Partly' },
+		{ id: 'no', label: 'No' }
+	];
+	let fit = $derived(data.fit ?? null);
+
+	function answerFit(answer: FitAnswer) {
+		if (fit === answer) return;
+		fit = answer;
+		void captureTestFitAnswered({ fit: answer, split });
+		reportResultEvent(data.resultToken, { event: 'fit', detail: answer });
+	}
+
 	function exitClicked(exit: TestExit) {
 		void captureTestExitClicked(exit, split);
+		reportResultEvent(data.resultToken, { event: 'exit', detail: exit });
 	}
 
 	async function patchResult(body: Record<string, unknown>) {
@@ -176,6 +199,7 @@
 			profileType = types[0];
 			profileStatus = 'idle';
 			void captureTestSavedToProfile();
+			reportResultEvent(data.resultToken, { event: 'saved_to_profile' });
 		} catch {
 			profileStatus = 'error';
 		}
@@ -422,6 +446,34 @@
 <div class="result-page">
 	<ResultSummary {types} />
 
+	<section class="fit" aria-labelledby="fit-title">
+		<div class="fit-ask">
+			<h2 id="fit-title">{split ? 'Does one of these fit you?' : 'Does this fit you?'}</h2>
+			<div class="fit-row" role="group" aria-labelledby="fit-title">
+				{#each FIT_CHOICES as choice (choice.id)}
+					<Button
+						variant={fit === choice.id ? 'primary' : 'secondary'}
+						aria-pressed={fit === choice.id}
+						onclick={() => answerFit(choice.id)}
+					>
+						{choice.label}
+					</Button>
+				{/each}
+			</div>
+		</div>
+		<p class={['muted small fit-note', fit && 'said']} role="status">
+			{#if fit === 'yes'}
+				Noted. Thanks.
+			{:else if fit === 'partly'}
+				Noted. The best check is someone who knows you.
+				<a class="inline-link" href="#ask">Ask for their read</a>.
+			{:else if fit === 'no'}
+				Noted. You can <a class="inline-link" href={resolve('/enneagram-test')}>retake the test</a>,
+				or <a class="inline-link" href="#ask">ask someone who knows you</a>.
+			{/if}
+		</p>
+	</section>
+
 	{#if data.emailsStopped}
 		<p class="notice" role="status">Done. You won’t get any more emails about this result.</p>
 	{/if}
@@ -493,6 +545,30 @@
 		border: 1px solid var(--highlight);
 		border-radius: 10px;
 		background: var(--accent-wash);
+	}
+
+	.fit-ask {
+		display: flex;
+		flex-wrap: wrap;
+		align-items: center;
+		gap: 0.6rem 1rem;
+	}
+
+	.fit h2 {
+		font-size: var(--font-size-lg);
+	}
+
+	.fit-row {
+		display: flex;
+		gap: 0.5rem;
+	}
+
+	.fit-note {
+		margin: 0;
+	}
+
+	.fit-note.said {
+		margin-top: 0.6rem;
 	}
 
 	.keep {

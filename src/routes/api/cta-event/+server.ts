@@ -17,6 +17,7 @@
 // taps. Which emotion someone tapped is never sent.
 import { z } from 'zod';
 import type { RequestHandler } from './$types';
+import { isAdminVisitor } from '$lib/server/adminVisitor';
 import { recordCtaExperimentEvent } from '$lib/server/ctaExperiments';
 import { isLikelyCrawlerUserAgent } from '$lib/server/giveFirstFunnel';
 import { looksLikeBotUserAgent } from '$lib/server/talkNotes';
@@ -78,22 +79,6 @@ const requestSchema = z.discriminatedUnion('experiment', [
 		sourcePath
 	})
 ]);
-
-/** DJ and other admins browse the site too; their visits are not test data. */
-async function isAdminVisitor(locals: App.Locals): Promise<boolean> {
-	const userId = locals?.session?.user?.id;
-	if (!userId) return false;
-	try {
-		const { data } = await locals.supabase
-			.from('profiles')
-			.select('admin')
-			.eq('id', userId)
-			.maybeSingle();
-		return Boolean(data?.admin);
-	} catch {
-		return true; // unknown: leave it out rather than count it
-	}
-}
 
 const noContent = () =>
 	new Response(null, { status: 204, headers: { 'Cache-Control': 'private, no-store' } });

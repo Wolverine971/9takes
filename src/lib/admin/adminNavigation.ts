@@ -2,6 +2,7 @@
 import type { RouteId } from '$app/types';
 import {
 	ChartNoAxesCombined,
+	ClipboardList,
 	FileCode2,
 	FileText,
 	FlaskConical,
@@ -53,6 +54,7 @@ export const adminNavGroups = [
 			{ href: '/admin', label: 'Dashboard', icon: LayoutDashboard, exact: true },
 			{ href: '/admin/analytics', label: 'Analytics', icon: ChartNoAxesCombined },
 			{ href: '/admin/home-test', label: 'Homepage test', icon: FlaskConical },
+			{ href: '/admin/enneagram-test', label: 'Enneagram test', icon: ClipboardList },
 			{ href: '/admin/search', label: 'Search', icon: Search }
 		]
 	},

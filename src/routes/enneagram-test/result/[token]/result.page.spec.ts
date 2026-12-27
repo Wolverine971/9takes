@@ -79,7 +79,7 @@ function stubResponse(status: number, body: unknown): Response {
 	} as unknown as Response;
 }
 
-function renderResult(chain: unknown, notifyOn = false) {
+function renderResult(chain: unknown, notifyOn = false, fit: string | null = null) {
 	return render(ResultPage, {
 		props: {
 			data: {
@@ -95,6 +95,7 @@ function renderResult(chain: unknown, notifyOn = false) {
 					createdAt: '2026-11-23T12:00:00Z'
 				},
 				chain,
+				fit,
 				viewer: { signedIn: false, profileType: null },
 				emailsStopped: false
 			} as never
@@ -223,5 +224,52 @@ describe('Enneagram test result answer chain', () => {
 		expect(screen.getByText('A 4 on 42')).toBeTruthy();
 		expect(screen.getByText('You’re on the list for these.')).toBeTruthy();
 		expect(screen.queryByRole('textbox', { name: /Your take/ })).toBeNull();
+	});
+});
+
+describe('Enneagram test result: "Does this fit you?"', () => {
+	const chain = { steps: [step(40, { live: liveFor(40) }), step(41), step(42)], current: 0 };
+	const reported = () =>
+		vi
+			.mocked(fetch)
+			.mock.calls.filter(([url]) => String(url) === `${API}/event`)
+			.map(([, init]) => JSON.parse(String(init?.body)));
+
+	it('saves one tap, shows it as chosen, and points a "partly" to the friend link', async () => {
+		renderResult(chain);
+		const group = screen.getByRole('group', { name: 'Does this fit you?' });
+		expect(within(group).getByRole('button', { name: 'Yes' }).getAttribute('aria-pressed')).toBe(
+			'false'
+		);
+
+		await fireEvent.click(within(group).getByRole('button', { name: 'Partly' }));
+
+		expect(within(group).getByRole('button', { name: 'Partly' }).getAttribute('aria-pressed')).toBe(
+			'true'
+		);
+		expect(reported()).toContainEqual({ event: 'fit', detail: 'partly' });
+		expect(captureMock).toHaveBeenCalledWith('test_fit_answered', {
+			surface: 'enneagram_test',
+			fit: 'partly',
+			split: false
+		});
+		expect(screen.getByRole('link', { name: 'Ask for their read' }).getAttribute('href')).toBe(
+			'#ask'
+		);
+
+		// The same answer again is not sent twice; a changed mind is.
+		await fireEvent.click(within(group).getByRole('button', { name: 'Partly' }));
+		await fireEvent.click(within(group).getByRole('button', { name: 'No' }));
+		expect(reported().filter((event) => event.event === 'fit')).toEqual([
+			{ event: 'fit', detail: 'partly' },
+			{ event: 'fit', detail: 'no' }
+		]);
+	});
+
+	it('shows an earlier answer when the result is opened again', () => {
+		renderResult(chain, false, 'yes');
+		expect(screen.getByRole('button', { name: 'Yes' }).getAttribute('aria-pressed')).toBe('true');
+		expect(screen.getByText('Noted. Thanks.')).toBeTruthy();
+		expect(reported().filter((event) => event.event === 'fit')).toEqual([]);
 	});
 });
