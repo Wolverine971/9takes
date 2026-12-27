@@ -2,7 +2,7 @@
 //
 // The Enneagram test result's answer chain (growth bet #1, 2026-11-23): up to
 // three questions in a row, each a real take behind the give-first gate, with an
-// email capture after the second take.
+// email ask under the first take ("Want to know when someone answers you?").
 //
 // - pickChainQuestions: which three questions a result gets. The first is the
 //   question the result page has always offered for the person's type, so the
@@ -10,10 +10,12 @@
 // - Follows (enneagram_test_follows): every take posted from a result page is
 //   followed by default. A follow unlocks that question on the result link from
 //   any device, and, once the result has an opt-in email, drives the daily
-//   "new takes on questions you answered" email.
-// - processTakeDigests: that email. It carries question titles, counts and the
-//   types people picked, never anyone's words, because the address was typed by
-//   whoever held the result link and nobody confirmed it.
+//   "replies and new takes on questions you answered" email.
+// - processTakeDigests: that email. It covers replies to the person's own take
+//   (the thing the result page's email ask promises) and takes posted after
+//   theirs. It carries question titles, counts and the types people picked,
+//   never anyone's words, because the address was typed by whoever held the
+//   result link and nobody confirmed it.
 
 import { isTestType, withArticle } from '$lib/enneagramTest/content';
 import type { TestType } from '$lib/enneagramTest/content';
@@ -308,21 +310,36 @@ export function describeDigestQuestion(item: DigestQuestion): string {
 	return parts.join(' ');
 }
 
+/** A reply leads the subject line: it is what the result page's email ask promises first. */
+function replySubject(item: DigestQuestion): string {
+	if (item.hostReplied) return `DJ replied to your take on “${item.title}”`;
+	return item.replies === 1
+		? `Someone replied to your take on “${item.title}”`
+		: `${item.replies} replies to your take on “${item.title}”`;
+}
+
 export function buildTakeDigestEmail(input: { resultToken: string; questions: DigestQuestion[] }) {
 	const resultUrl = `${testResultUrl(input.resultToken)}#answer-as`;
 	const stopUrl = `${BASE_URL}/api/enneagram-test/stop/${encodeURIComponent(input.resultToken)}`;
 	const first = input.questions[0];
-	const anyHost = input.questions.some((item) => item.hostReplied);
-	const subject =
-		input.questions.length === 1
-			? anyHost && first.newTakes === 0
-				? `DJ replied to your take on “${first.title}”`
-				: `New takes on “${first.title}”`
+	const replied =
+		input.questions.find((item) => item.hostReplied) ??
+		input.questions.find((item) => item.replies > 0);
+	const anyNewTakes = input.questions.some((item) => item.newTakes > 0);
+	const subject = replied
+		? replySubject(replied)
+		: input.questions.length === 1
+			? `New takes on “${first.title}”`
 			: `New takes on ${input.questions.length} questions you answered`;
 	const typed = [...new Set(input.questions.flatMap((item) => item.types))].sort((a, b) => a - b);
-	const preheader = typed.length
-		? `${listWithAnd(typed.map(withArticle))} answered after you.`
-		: 'More people answered after you.';
+	const preheader = !anyNewTakes
+		? 'Someone answered you.'
+		: typed.length
+			? `${listWithAnd(typed.map(withArticle))} answered after you.`
+			: 'More people answered after you.';
+	const intro = replied
+		? 'You answered before the crowd. Here’s what came back:'
+		: 'You answered before the crowd. Here’s who answered after you:';
 
 	const htmlItems = input.questions
 		.map(
@@ -330,13 +347,13 @@ export function buildTakeDigestEmail(input: { resultToken: string; questions: Di
 				`<li style="margin-bottom: 12px;"><strong>${escapeHtml(item.title)}</strong><br>${escapeHtml(describeDigestQuestion(item))}</li>`
 		)
 		.join('');
-	const htmlContent = `<p>You answered before the crowd. Here’s who answered after you:</p>
+	const htmlContent = `<p>${intro}</p>
 <ul style="padding-left: 18px;">${htmlItems}</ul>
 <p>Your result link has them unlocked, on any device.</p>
 <p><a class="button" href="${resultUrl}">See the takes</a></p>
 <p style="font-size: 13px; color: #69707a;">You’re getting this because you left your email on your 9takes test result. At most one of these a day. <a href="${stopUrl}">Stop these emails</a>.</p>`;
 
-	const plainTextContent = `You answered before the crowd. Here’s who answered after you:
+	const plainTextContent = `${intro}
 
 ${input.questions.map((item) => `- ${item.title}\n  ${describeDigestQuestion(item)}`).join('\n')}
 

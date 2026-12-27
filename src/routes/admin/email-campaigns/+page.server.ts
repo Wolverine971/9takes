@@ -7,6 +7,7 @@ import {
 	ENNEAGRAM_TYPE_PROMPT_KEY,
 	ENNEAGRAM_TYPE_PROMPT_VARIANTS
 } from '$lib/email/enneagram-type-prompt-content';
+import { ENNEAGRAM_TEST_ANNOUNCEMENT_KEY } from '$lib/email/enneagram-test-announcement-content';
 import { prepareSequenceSend, type SequenceSendRow } from '$lib/email/sequences';
 import { requireAdmin } from '$lib/server/adminAuth';
 import {
@@ -28,7 +29,8 @@ const CAMPAIGN_ORDER = [
 	'reactivation_cold',
 	'reactivation_dormant',
 	'reactivation_zombies',
-	ENNEAGRAM_TYPE_PROMPT_KEY
+	ENNEAGRAM_TYPE_PROMPT_KEY,
+	ENNEAGRAM_TEST_ANNOUNCEMENT_KEY
 ];
 
 const DETAIL_LINKS: Record<string, EmailCampaignDetailLink> = {
@@ -36,7 +38,8 @@ const DETAIL_LINKS: Record<string, EmailCampaignDetailLink> = {
 	reactivation_cold: '/admin/reactivation-sequence',
 	reactivation_dormant: '/admin/reactivation-sequence',
 	reactivation_zombies: '/admin/reactivation-sequence',
-	[ENNEAGRAM_TYPE_PROMPT_KEY]: '/admin/enneagram-campaign'
+	[ENNEAGRAM_TYPE_PROMPT_KEY]: '/admin/enneagram-campaign',
+	[ENNEAGRAM_TEST_ANNOUNCEMENT_KEY]: '/admin/test-announcement'
 };
 
 function emptyMetrics(): EmailCampaignMetrics {
@@ -95,7 +98,9 @@ function prepareStepPreview(sequence: any, step: any) {
 		recipient_source: 'profiles',
 		recipient_source_id: 'campaign-preview',
 		recipient_name: 'Alex',
-		enneagram: '8',
+		// Preview as someone who has not taken the test, so the welcome email's test invite shows.
+		enneagram: null,
+		has_enneagram_test_result: false,
 		enrolled_at: '2025-01-15T12:00:00.000Z',
 		recipient_created_at: '2025-01-15T12:00:00.000Z',
 		step_number: step.step_number,

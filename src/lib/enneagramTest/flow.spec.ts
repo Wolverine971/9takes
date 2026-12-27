@@ -19,8 +19,6 @@ function run(...actions: TestAction[]): TestState {
 }
 
 const toTypes: TestAction[] = [
-	{ type: 'start' },
-	{ type: 'groundworkDone' },
 	{ type: 'pickEmotion', emotion: 'fear' },
 	{ type: 'confirmStrength' },
 	{ type: 'meetTypes' }
@@ -28,11 +26,7 @@ const toTypes: TestAction[] = [
 
 describe('starting from a card on another page', () => {
 	it('lands on the strength check with the first answer in, like picking it here', () => {
-		const picked = run(
-			{ type: 'start' },
-			{ type: 'groundworkDone' },
-			{ type: 'pickEmotion', emotion: 'shame' }
-		);
+		const picked = run({ type: 'pickEmotion', emotion: 'shame' });
 		expect(run({ type: 'startWith', emotion: 'shame' })).toEqual(picked);
 	});
 
@@ -135,8 +129,6 @@ describe('test flow', () => {
 
 	it('opens both groups when emotion and strength disagree', () => {
 		const state = run(
-			{ type: 'start' },
-			{ type: 'groundworkDone' },
 			{ type: 'pickEmotion', emotion: 'fear' },
 			{ type: 'otherStrength' },
 			{ type: 'pickStrength', emotion: 'anger' }
@@ -153,8 +145,6 @@ describe('test flow', () => {
 
 	it('goes straight on when the "other" strength is their own emotion’s', () => {
 		const state = run(
-			{ type: 'start' },
-			{ type: 'groundworkDone' },
 			{ type: 'pickEmotion', emotion: 'shame' },
 			{ type: 'otherStrength' },
 			{ type: 'pickStrength', emotion: 'shame' }
@@ -165,8 +155,6 @@ describe('test flow', () => {
 
 	it('sends a re-pick back to the emotion step and records it', () => {
 		const state = run(
-			{ type: 'start' },
-			{ type: 'groundworkDone' },
 			{ type: 'pickEmotion', emotion: 'fear' },
 			{ type: 'otherStrength' },
 			{ type: 'pickStrength', emotion: 'anger' },
@@ -184,21 +172,26 @@ describe('test flow', () => {
 	});
 
 	it('records the alternate prompt even after toggling back', () => {
-		const state = run(
-			{ type: 'start' },
-			{ type: 'groundworkDone' },
-			{ type: 'toggleAlt' },
-			{ type: 'toggleAlt' }
-		);
+		const state = run({ type: 'toggleAlt' }, { type: 'toggleAlt' });
 		expect(state.altPrompt).toBe(false);
 		expect(state.path.altPrompt).toBe(true);
 	});
 
-	it('maps screens to the six progress steps', () => {
+	it('maps screens to the five progress steps', () => {
 		expect(stepIndex('intro')).toBeNull();
-		expect(stepIndex('mismatch')).toBe(2);
-		expect(stepIndex('tiebreak')).toBe(5);
+		expect(stepIndex('emotion')).toBe(0);
+		expect(stepIndex('mismatch')).toBe(1);
+		expect(stepIndex('tiebreak')).toBe(4);
 		expect(stepIndex('done')).toBeNull();
+	});
+
+	it('starts the test with the first tap on the opening page', () => {
+		const state = run({ type: 'pickEmotion', emotion: 'anger' });
+		expect(state).toMatchObject({ screen: 'strength', emotion: 'anger', groups: ['anger'] });
+		// Back shows the same question inside the flow; back again is the opening page.
+		const again = reduce(state, { type: 'back' });
+		expect(again.screen).toBe('emotion');
+		expect(reduce(again, { type: 'back' }).screen).toBe('intro');
 	});
 });
 
@@ -208,6 +201,11 @@ describe('restoreTestState', () => {
 		const restored = restoreTestState(JSON.parse(JSON.stringify(saved)));
 		expect(restored?.screen).toBe('types');
 		expect(restored?.picks).toEqual([6]);
+	});
+
+	it('starts fresh from progress saved on the retired reading step', () => {
+		expect(restoreTestState({ screen: 'groundwork' })).toBeNull();
+		expect(restoreTestState({ screen: 'emotion' })?.screen).toBe('emotion');
 	});
 
 	it('rejects tampered or finished states', () => {

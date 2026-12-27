@@ -7,7 +7,8 @@
 	import {
 		adminNavGroups,
 		getAdminRouteContext,
-		isAdminNavActive
+		isAdminNavActive,
+		type OneAdminRoute
 	} from '$lib/admin/adminNavigation';
 	import { setMobileAdminCommand } from '$lib/admin/mobileAdminCommand';
 	import { Button } from '$lib/components/atoms';
@@ -160,7 +161,7 @@
 								{#each group.items as item (item.href)}
 									{@const Icon = item.icon}
 									<a
-										href={resolve(item.href)}
+										href={resolve(item.href as OneAdminRoute)}
 										class={{ active: isAdminNavActive(item, page.url.pathname) }}
 										aria-current={isAdminNavActive(item, page.url.pathname) ? 'page' : undefined}
 										onclick={closeMobileMenu}

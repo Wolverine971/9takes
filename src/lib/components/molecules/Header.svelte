@@ -93,7 +93,7 @@
 		{
 			href: '/enneagram-test',
 			label: 'Enneagram Test',
-			description: 'Find your type in 5 to 10 minutes, no email'
+			description: 'Find your type in about 3 minutes, no email'
 		},
 		{
 			href: '/personality-analysis',

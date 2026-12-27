@@ -7,8 +7,10 @@ const {
 	recordAuthProtectionEventMock,
 	verifyRecaptchaMock,
 	consumeApiRateLimitMock,
+	claimResultForUserMock,
 	loggerMocks
 } = vi.hoisted(() => ({
+	claimResultForUserMock: vi.fn(),
 	getAuthProtectionStateMock: vi.fn(),
 	recordAuthProtectionEventMock: vi.fn(),
 	verifyRecaptchaMock: vi.fn(),
@@ -28,6 +30,10 @@ vi.mock('$lib/server/authProtection', () => ({
 vi.mock('$lib/server/apiRateLimit', () => ({
 	consumeApiRateLimit: consumeApiRateLimitMock,
 	resolveRateLimitSubject: ({ clientAddress }: { clientAddress: string }) => `ip:${clientAddress}`
+}));
+
+vi.mock('$lib/server/enneagramTestAccount', () => ({
+	claimResultForUser: claimResultForUserMock
 }));
 
 vi.mock('$lib/utils/recaptcha', () => ({
@@ -172,6 +178,55 @@ describe('login action', () => {
 				locals: { ...event.locals, user: { id: 'user-123' } }
 			} as any)
 		).rejects.toMatchObject({ status: 303, location: '/account' });
+	});
+
+	describe('arriving from an emailed sign-in link', () => {
+		const TOKEN_HASH_URL = 'http://localhost/login?token_hash=abc&type=email';
+		function linkEvent(verifyError: unknown = null) {
+			const event = buildEvent();
+			return {
+				...event,
+				url: new URL(TOKEN_HASH_URL),
+				locals: {
+					supabase: {
+						auth: {
+							...event.locals.supabase.auth,
+							verifyOtp: vi.fn(async () => ({ error: verifyError }))
+						}
+					},
+					user: null,
+					safeGetSession: async () => ({ user: verifyError ? null : { id: 'user-9' } })
+				}
+			};
+		}
+
+		it('sends someone who asked to save their test type back to their result', async () => {
+			claimResultForUserMock.mockResolvedValueOnce('/enneagram-test/result/tok#keep');
+			await expect(load(linkEvent() as any)).rejects.toMatchObject({
+				status: 303,
+				location: '/enneagram-test/result/tok#keep'
+			});
+		});
+
+		it('goes home as before when there is nothing to claim', async () => {
+			claimResultForUserMock.mockResolvedValueOnce(null);
+			await expect(load(linkEvent() as any)).rejects.toMatchObject({ status: 303, location: '/' });
+		});
+
+		it('does not look for a claim when the link fails, or on an ordinary visit', async () => {
+			await expect(load(linkEvent({ message: 'expired' }) as any)).resolves.toMatchObject({
+				confirmationError: true
+			});
+			const signedIn = buildEvent();
+			await expect(
+				load({
+					...signedIn,
+					url: new URL('http://localhost/login'),
+					locals: { ...signedIn.locals, user: { id: 'user-123' } }
+				} as any)
+			).rejects.toMatchObject({ status: 303, location: '/' });
+			expect(claimResultForUserMock).not.toHaveBeenCalled();
+		});
 	});
 
 	it('steps up to CAPTCHA after repeated failed logins', async () => {

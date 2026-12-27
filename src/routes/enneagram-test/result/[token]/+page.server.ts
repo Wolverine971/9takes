@@ -16,6 +16,7 @@ import {
 	loadChainView
 } from '$lib/server/enneagramTestChain';
 import { getResultFit } from '$lib/server/enneagramTestTracking';
+import { keepVariantFor } from '$lib/enneagramTest/keepVariant';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import { logger } from '$lib/utils/logger';
 
@@ -68,6 +69,8 @@ export const load: PageServerLoad = async (event) => {
 		chain,
 		/** Their earlier answer to "Does this fit you?", if any. */
 		fit,
+		/** Which top box this result is shown (a three-way test, keepVariant.ts). */
+		keepVariant: keepVariantFor(identity?.id),
 		viewer: { signedIn: Boolean(locals.session?.user?.id), profileType },
 		emailsStopped: url.searchParams.get('emails') === 'stopped'
 	};

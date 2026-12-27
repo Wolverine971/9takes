@@ -59,6 +59,8 @@ function createSupabaseMock(options?: {
 	completeError?: { message: string } | null;
 	exitEmailError?: { message: string } | null;
 	promptGuard?: Record<string, unknown>;
+	testResultEmails?: string[];
+	testResultError?: { message: string } | null;
 }) {
 	const claimedRows = options?.claimedRows ?? [];
 	const specificClaimedRows = options?.specificClaimedRows ?? [];
@@ -75,7 +77,17 @@ function createSupabaseMock(options?: {
 	const eqStatus = vi.fn().mockResolvedValue({ error: null });
 	const eqId = vi.fn().mockReturnValue({ eq: eqStatus });
 	const update = vi.fn().mockReturnValue({ eq: eqId });
-	const from = vi.fn().mockReturnValue({ update });
+	// enneagram_test_results lookup: .select('notify_email').in('notify_email', emails)
+	const selectIn = vi.fn(async (_column: string, emails: string[]) => ({
+		data: options?.testResultError
+			? null
+			: (options?.testResultEmails ?? [])
+					.filter((email) => emails.includes(email))
+					.map((email) => ({ notify_email: email })),
+		error: options?.testResultError ?? null
+	}));
+	const select = vi.fn().mockReturnValue({ in: selectIn });
+	const from = vi.fn().mockReturnValue({ update, select });
 
 	const rpc = vi.fn(async (fn: string) => {
 		switch (fn) {
@@ -101,7 +113,7 @@ function createSupabaseMock(options?: {
 	return {
 		rpc,
 		from,
-		_mocks: { update, eqId, eqStatus }
+		_mocks: { update, eqId, eqStatus, selectIn }
 	};
 }
 
@@ -208,6 +220,106 @@ describe('processPendingSequenceSends', () => {
 				next_send_at: '2026-08-17T12:00:00.000Z',
 				processing_started_at: null
 			})
+		);
+	});
+
+	it('tells the welcome email whether the recipient is on a test result', async () => {
+		const supabase = createSupabaseMock({
+			claimedRows: [
+				makeRow({ enrollment_id: 'enrollment-1', recipient_email: 'Alice@Example.com' }),
+				makeRow({ enrollment_id: 'enrollment-2', recipient_email: 'bob@example.com' })
+			],
+			testResultEmails: ['bob@example.com']
+		});
+		getSupabaseAdminClientMock.mockReturnValue(supabase);
+		sendEmailWithTrackingMock.mockResolvedValue({ success: true, emailSend: { id: 'send-1' } });
+
+		await processPendingSequenceSends(10);
+
+		expect(supabase.from).toHaveBeenCalledWith('enneagram_test_results');
+		expect(supabase._mocks.selectIn).toHaveBeenCalledWith('notify_email', [
+			'alice@example.com',
+			'bob@example.com'
+		]);
+		expect(prepareSequenceSendMock).toHaveBeenNthCalledWith(
+			1,
+			expect.objectContaining({ enrollment_id: 'enrollment-1', has_enneagram_test_result: false })
+		);
+		expect(prepareSequenceSendMock).toHaveBeenNthCalledWith(
+			2,
+			expect.objectContaining({ enrollment_id: 'enrollment-2', has_enneagram_test_result: true })
+		);
+	});
+
+	it('still sends the welcome email, marked unknown, when the test result lookup fails', async () => {
+		const supabase = createSupabaseMock({
+			claimedRows: [makeRow()],
+			testResultError: { message: 'lookup failed' }
+		});
+		getSupabaseAdminClientMock.mockReturnValue(supabase);
+		sendEmailWithTrackingMock.mockResolvedValue({ success: true, emailSend: { id: 'send-1' } });
+		const consoleError = vi.spyOn(console, 'error').mockImplementation(() => {});
+
+		const result = await processPendingSequenceSends(10);
+
+		expect(result).toEqual({ claimed: 1, sent: 1, skipped: 0, errors: 0 });
+		expect(prepareSequenceSendMock).toHaveBeenCalledWith(
+			expect.objectContaining({ has_enneagram_test_result: null })
+		);
+		consoleError.mockRestore();
+	});
+
+	it('skips the test announcement for someone who took the test while it was queued', async () => {
+		const supabase = createSupabaseMock({
+			claimedRows: [makeRow({ sequence_key: 'enneagram_test_announcement' })],
+			testResultEmails: ['alice@example.com']
+		});
+		getSupabaseAdminClientMock.mockReturnValue(supabase);
+
+		const result = await processPendingSequenceSends(10);
+
+		expect(result).toEqual({ claimed: 1, sent: 0, skipped: 1, errors: 0 });
+		expect(sendEmailWithTrackingMock).not.toHaveBeenCalled();
+		expect(supabase.rpc).toHaveBeenCalledWith('exit_email_from_sequence', {
+			p_email: 'alice@example.com',
+			p_sequence_key: 'enneagram_test_announcement',
+			p_reason: 'took_test'
+		});
+	});
+
+	it('holds the test announcement instead of sending when the test result lookup fails', async () => {
+		const supabase = createSupabaseMock({
+			claimedRows: [makeRow({ sequence_key: 'enneagram_test_announcement' })],
+			testResultError: { message: 'lookup failed' }
+		});
+		getSupabaseAdminClientMock.mockReturnValue(supabase);
+		const consoleError = vi.spyOn(console, 'error').mockImplementation(() => {});
+
+		const result = await processPendingSequenceSends(10);
+
+		expect(result).toEqual({ claimed: 1, sent: 0, skipped: 0, errors: 1 });
+		expect(sendEmailWithTrackingMock).not.toHaveBeenCalled();
+		expect(supabase.rpc).toHaveBeenCalledWith('retry_or_fail_sequence_send', {
+			p_enrollment_id: 'enrollment-1',
+			p_error: 'Could not check whether the recipient already took the test'
+		});
+		consoleError.mockRestore();
+	});
+
+	it('sends the test announcement to someone who is not on a test result', async () => {
+		const supabase = createSupabaseMock({
+			claimedRows: [makeRow({ sequence_key: 'enneagram_test_announcement' })],
+			testResultEmails: ['someone-else@example.com']
+		});
+		getSupabaseAdminClientMock.mockReturnValue(supabase);
+		sendEmailWithTrackingMock.mockResolvedValue({ success: true, emailSend: { id: 'send-1' } });
+
+		const result = await processPendingSequenceSends(10);
+
+		expect(result).toEqual({ claimed: 1, sent: 1, skipped: 0, errors: 0 });
+		expect(sendEmailWithTrackingMock).toHaveBeenCalledWith(
+			supabase,
+			expect.objectContaining({ emailKind: 'marketing', includeFooter: true })
 		);
 	});
 

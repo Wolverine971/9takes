@@ -9,7 +9,24 @@ import {
 import { generateEmailHtml } from './base-template';
 import { rewriteLinksForTracking, rewritePlainTextLinksForTracking } from './base-template';
 import { ENNEAGRAM_TYPE_PROMPT_KEY } from './enneagram-type-prompt-content';
-import { prepareSequenceSend, type SequenceSendRow, WELCOME_SEQUENCE_KEY } from './sequences';
+import {
+	ENNEAGRAM_TEST_ANNOUNCEMENT_ALTERNATE_SUBJECTS,
+	ENNEAGRAM_TEST_ANNOUNCEMENT_CONTENT,
+	ENNEAGRAM_TEST_ANNOUNCEMENT_KEY
+} from './enneagram-test-announcement-content';
+import {
+	prepareSequenceSend,
+	shouldInviteToEnneagramTest,
+	type SequenceSendRow,
+	WELCOME_SEQUENCE_KEY
+} from './sequences';
+import { WELCOME_SEQUENCE_CONTENT, WELCOME_TEST_INVITE } from './welcome-sequence-content';
+
+const TEST_EMAIL_URL = 'https://9takes.com/enneagram-test?from=email';
+
+function countOccurrences(text: string, needle: string): number {
+	return text.split(needle).length - 1;
+}
 
 function makeSequenceRow(overrides: Partial<SequenceSendRow> = {}): SequenceSendRow {
 	return {
@@ -105,6 +122,142 @@ describe('prepareSequenceSend', () => {
 			campaign: 'enneagram-type-prompt',
 			content: 'enneagram_type_prompt_step_1'
 		});
+	});
+
+	it('invites a welcome recipient with no type and no test result to the test', () => {
+		const prepared = prepareSequenceSend(
+			makeSequenceRow({
+				sequence_key: WELCOME_SEQUENCE_KEY,
+				step_number: 1,
+				enneagram: 'unknown',
+				has_enneagram_test_result: false
+			})
+		);
+
+		expect(prepared.htmlContent).toContain(WELCOME_TEST_INVITE.htmlContent);
+		expect(prepared.htmlContent).toContain(`<a href="${TEST_EMAIL_URL}">Take the test</a>`);
+		expect(prepared.htmlContent).toContain('about 3 minutes');
+		expect(prepared.plainText).toContain(`Take the test: ${TEST_EMAIL_URL}`);
+		// The invite sits after the P.S., and the first-answer button stays the main link.
+		expect(prepared.htmlContent.indexOf('P.P.S.')).toBeGreaterThan(
+			prepared.htmlContent.indexOf('P.S. Bonus question')
+		);
+		expect(countOccurrences(prepared.htmlContent, 'class="button"')).toBe(1);
+		expect(prepared.htmlContent).not.toContain('{{');
+		expect(prepared.plainText).not.toContain('{{');
+	});
+
+	it.each([
+		['a type saved on the profile', { enneagram: '4', has_enneagram_test_result: false }],
+		['a test result under the address', { enneagram: 'unknown', has_enneagram_test_result: true }],
+		['an unknown test history', { enneagram: null, has_enneagram_test_result: undefined }],
+		['a failed test result lookup', { enneagram: null, has_enneagram_test_result: null }]
+	])('leaves the test invite out of the welcome email for %s', (_label, overrides) => {
+		const prepared = prepareSequenceSend(
+			makeSequenceRow({ sequence_key: WELCOME_SEQUENCE_KEY, step_number: 1, ...overrides })
+		);
+
+		expect(prepared.htmlContent).not.toContain('P.P.S.');
+		expect(prepared.htmlContent).not.toContain('enneagram-test');
+		expect(prepared.plainText).not.toContain('P.P.S.');
+		expect(prepared.plainText).not.toContain('enneagram-test');
+		expect(prepared.htmlContent).not.toContain('{{');
+		expect(prepared.plainText).not.toContain('{{');
+		expect(prepared.htmlContent.trimEnd().endsWith('are you still doing that job?</p>')).toBe(true);
+		expect(prepared.plainText?.endsWith('are you still doing that job?')).toBe(true);
+	});
+
+	it('only treats 1-9 as a saved type when deciding who has not taken the test', () => {
+		const notOnResult = { has_enneagram_test_result: false };
+
+		expect(shouldInviteToEnneagramTest({ enneagram: null, ...notOnResult })).toBe(true);
+		expect(shouldInviteToEnneagramTest({ enneagram: 'unknown', ...notOnResult })).toBe(true);
+		expect(shouldInviteToEnneagramTest({ enneagram: ' ', ...notOnResult })).toBe(true);
+		expect(shouldInviteToEnneagramTest({ enneagram: ' 7 ', ...notOnResult })).toBe(false);
+		expect(shouldInviteToEnneagramTest({ enneagram: null })).toBe(false);
+	});
+
+	it('keeps the test invite out of every welcome step but the first', () => {
+		for (const step of WELCOME_SEQUENCE_CONTENT) {
+			const hasSlot = step.htmlContent.includes('{{enneagram_test_invite}}');
+			expect(hasSlot).toBe(step.stepNumber === 1);
+			expect(step.plainText.includes('{{enneagram_test_invite}}')).toBe(hasSlot);
+		}
+	});
+
+	it('writes the welcome emails and the test announcement without em dashes', () => {
+		const copy = [
+			...WELCOME_SEQUENCE_CONTENT.flatMap((step) => [
+				step.subject,
+				step.preheader,
+				step.htmlContent,
+				step.plainText
+			]),
+			WELCOME_TEST_INVITE.htmlContent,
+			WELCOME_TEST_INVITE.plainText,
+			ENNEAGRAM_TEST_ANNOUNCEMENT_CONTENT.subject,
+			ENNEAGRAM_TEST_ANNOUNCEMENT_CONTENT.preheader,
+			ENNEAGRAM_TEST_ANNOUNCEMENT_CONTENT.htmlContent,
+			ENNEAGRAM_TEST_ANNOUNCEMENT_CONTENT.plainText,
+			...ENNEAGRAM_TEST_ANNOUNCEMENT_ALTERNATE_SUBJECTS
+		].join('\n');
+
+		expect(copy).not.toMatch(/[\u2013\u2014]/);
+	});
+
+	it('prepares the test announcement from code with one link, to the test', () => {
+		const prepared = prepareSequenceSend(
+			makeSequenceRow({
+				sequence_key: ENNEAGRAM_TEST_ANNOUNCEMENT_KEY,
+				recipient_name: 'there',
+				enneagram: null,
+				subject: 'Database fallback subject',
+				html_content: '<p>Database fallback body</p>',
+				plain_text: 'Database fallback text'
+			})
+		);
+
+		expect(prepared.subject).toBe('We made our own Enneagram test');
+		expect(prepared.preheader).toBe(
+			"Free, about 3 minutes, no email needed. I'd like your feedback."
+		);
+		expect(prepared.htmlContent).not.toContain('Database fallback body');
+		expect(prepared.htmlContent).toContain(`class="button" href="${TEST_EMAIL_URL}"`);
+		expect(countOccurrences(prepared.htmlContent, '<a ')).toBe(1);
+		expect(countOccurrences(prepared.plainText ?? '', 'https://')).toBe(1);
+		expect(prepared.plainText).toContain(`Take the test: ${TEST_EMAIL_URL}`);
+		for (const body of [prepared.htmlContent, prepared.plainText ?? '']) {
+			expect(body).toContain('about 3 minutes');
+			expect(body).toContain('reply to this email');
+			expect(body).toContain('forward this to them');
+			expect(body).toContain('DJ');
+			expect(body).not.toContain('{{');
+		}
+		expect(prepared.linkAttribution).toEqual({
+			source: 'test-announcement',
+			medium: 'email',
+			campaign: 'enneagram-test-announcement',
+			content: 'enneagram_test_announcement_step_1'
+		});
+	});
+
+	it('keeps from=email on the test link after click tracking wraps it', () => {
+		const prepared = prepareSequenceSend(
+			makeSequenceRow({ sequence_key: ENNEAGRAM_TEST_ANNOUNCEMENT_KEY })
+		);
+		const trackedHtml = rewriteLinksForTracking(
+			prepared.htmlContent,
+			'550e8400-e29b-41d4-a716-446655440000',
+			'https://9takes.com',
+			prepared.linkAttribution
+		);
+		const encoded = trackedHtml.match(/\/api\/track\/click\/[^/"']+\/([^"']+)/)?.[1] ?? '';
+		const target = new URL(decodeURIComponent(Buffer.from(encoded, 'base64url').toString()));
+
+		expect(`${target.origin}${target.pathname}`).toBe('https://9takes.com/enneagram-test');
+		expect(target.searchParams.get('from')).toBe('email');
+		expect(target.searchParams.get('utm_source')).toBe('test-announcement');
+		expect(target.searchParams.get('utm_campaign')).toBe('enneagram-test-announcement');
 	});
 
 	it.each([1, 2, 3, 4])(

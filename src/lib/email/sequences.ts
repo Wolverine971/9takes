@@ -1,8 +1,10 @@
 // src/lib/email/sequences.ts
 import type { EmailRecipient } from '$lib/types/email';
 import {
+	ENNEAGRAM_TEST_INVITE_SLOT,
 	getManagedSequenceContent,
 	WELCOME_SEQUENCE_KEY,
+	WELCOME_TEST_INVITE,
 	type WelcomeSequenceContent
 } from './welcome-sequence-content';
 import { TRACKING_ID_PLACEHOLDER, type EmailLinkAttribution } from './base-template';
@@ -17,6 +19,11 @@ import {
 	getEnneagramTypePromptContent,
 	type EnneagramTypePromptContent
 } from './enneagram-type-prompt-content';
+import {
+	ENNEAGRAM_TEST_ANNOUNCEMENT_KEY,
+	getEnneagramTestAnnouncementContent,
+	type EnneagramTestAnnouncementContent
+} from './enneagram-test-announcement-content';
 
 export { WELCOME_SEQUENCE_KEY };
 export {
@@ -49,7 +56,42 @@ export type SequenceSendRow = {
 	subject: string;
 	html_content: string;
 	plain_text: string | null;
+	/**
+	 * Whether this address is on an Enneagram test result. The claim queries don't return
+	 * it; the sender looks it up and sets it before preparing the email. Unset means unknown.
+	 */
+	has_enneagram_test_result?: boolean | null;
 };
+
+type ManagedSequenceContent =
+	| WelcomeSequenceContent
+	| ReactivationSequenceContent
+	| EnneagramTypePromptContent
+	| EnneagramTestAnnouncementContent;
+
+const TEST_INVITE_SLOT_PATTERN = new RegExp(
+	`\\s*${ENNEAGRAM_TEST_INVITE_SLOT.replace(/[{}]/g, '\\$&')}`,
+	'g'
+);
+
+/**
+ * The test invite is only for people who have not taken the test: no type (1-9) on the
+ * profile and no test result under the address. An unknown answer counts as "has taken
+ * it", so nobody who already has a result is asked to take it again.
+ */
+export function shouldInviteToEnneagramTest(
+	row: Pick<SequenceSendRow, 'enneagram' | 'has_enneagram_test_result'>
+): boolean {
+	const hasProfileType = /^[1-9]$/.test(row.enneagram?.trim() ?? '');
+	return !hasProfileType && row.has_enneagram_test_result === false;
+}
+
+// Runs before token rendering so the slot never reaches a reader as literal text.
+function fillTestInviteSlot(template: string, invite: string | null): string {
+	return template.replace(TEST_INVITE_SLOT_PATTERN, (match) =>
+		invite ? match.replace(ENNEAGRAM_TEST_INVITE_SLOT, () => invite) : ''
+	);
+}
 
 function escapeHtml(value: string): string {
 	return value.replace(/[&<>"']/g, (char) => {
@@ -102,14 +144,15 @@ function stripLeadingFirstNameFromSubject(subject: string): string {
 function getEffectiveManagedSequenceContent(
 	sequenceKey: string,
 	stepNumber: number
-): WelcomeSequenceContent | ReactivationSequenceContent | EnneagramTypePromptContent | null {
+): ManagedSequenceContent | null {
 	if (isReactivationSequenceKey(sequenceKey)) {
 		return getReactivationStep(sequenceKey, stepNumber);
 	}
 
 	return (
 		getManagedSequenceContent(sequenceKey, stepNumber) ??
-		getEnneagramTypePromptContent(sequenceKey, stepNumber)
+		getEnneagramTypePromptContent(sequenceKey, stepNumber) ??
+		getEnneagramTestAnnouncementContent(sequenceKey, stepNumber)
 	);
 }
 
@@ -208,17 +251,26 @@ export function prepareSequenceSend(row: SequenceSendRow) {
 	const subjectTemplate = trimmedRecipientName
 		? rawSubjectTemplate
 		: stripLeadingFirstNameFromSubject(rawSubjectTemplate);
-	const htmlTemplate =
+	const showTestInvite = shouldInviteToEnneagramTest(row);
+	const htmlTemplate = fillTestInviteSlot(
 		isReactivation && reactivationOverrides.htmlContent
 			? row.html_content
-			: (managedContent?.htmlContent ?? row.html_content);
-	const plainTextTemplate = getPlainTextTemplate(
+			: (managedContent?.htmlContent ?? row.html_content),
+		showTestInvite ? WELCOME_TEST_INVITE.htmlContent : null
+	);
+	const rawPlainTextTemplate = getPlainTextTemplate(
 		managedContent,
 		row.plain_text,
 		isReactivation,
 		reactivationOverrides.htmlContent,
 		reactivationOverrides.plainText
 	);
+	const plainTextTemplate = rawPlainTextTemplate
+		? fillTestInviteSlot(
+				rawPlainTextTemplate,
+				showTestInvite ? WELCOME_TEST_INVITE.plainText : null
+			)
+		: rawPlainTextTemplate;
 	const linkAttribution: EmailLinkAttribution | undefined = isReactivation
 		? {
 				source: 'reactivation',
@@ -240,7 +292,14 @@ export function prepareSequenceSend(row: SequenceSendRow) {
 						campaign: 'enneagram-type-prompt',
 						content: `${ENNEAGRAM_TYPE_PROMPT_KEY}_step_${row.step_number}`
 					}
-				: undefined;
+				: row.sequence_key === ENNEAGRAM_TEST_ANNOUNCEMENT_KEY
+					? {
+							source: 'test-announcement',
+							medium: 'email',
+							campaign: 'enneagram-test-announcement',
+							content: `${ENNEAGRAM_TEST_ANNOUNCEMENT_KEY}_step_${row.step_number}`
+						}
+					: undefined;
 
 	return {
 		recipient: {
@@ -264,8 +323,7 @@ export function prepareSequenceSend(row: SequenceSendRow) {
 }
 
 function getPlainTextTemplate(
-	managedContent:
-		WelcomeSequenceContent | ReactivationSequenceContent | EnneagramTypePromptContent | null,
+	managedContent: ManagedSequenceContent | null,
 	dbPlainText: string | null,
 	isReactivation = false,
 	hasReactivationHtmlOverride = false,

@@ -23,7 +23,7 @@
 
 	let {
 		heading = "Don't know your type yet?",
-		body = 'Take the free 9takes Enneagram test. It starts with the emotion that runs you, takes 5 to 10 minutes, needs no email, and lets someone who knows you check your result.',
+		body = 'Take the free 9takes Enneagram test. It starts with the emotion that runs you, takes about 3 minutes, needs no email, and lets someone who knows you check your result.',
 		ctaLabel = 'Start the Enneagram test',
 		secondaryHref = null,
 		secondaryLabel = null,

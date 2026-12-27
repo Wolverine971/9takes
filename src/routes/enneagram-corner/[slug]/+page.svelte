@@ -16,6 +16,8 @@
 	import AuthorBio from '$lib/components/blog/AuthorBio.svelte';
 	import TestYourTypeCTA from '$lib/components/blog/TestYourTypeCTA.svelte';
 	import TestNudge from '$lib/components/blog/TestNudge.svelte';
+	import TestStartCard from '$lib/components/blog/TestStartCard.svelte';
+	import { placeMidArticle } from '$lib/attachments/placeMidArticle';
 	import KeepThisPageInvite from '$lib/components/blog/KeepThisPageInvite.svelte';
 	import ExperimentalTherapyInvite from '$lib/components/blog/ExperimentalTherapyInvite.svelte';
 	import { getAuthShell } from '$lib/authShell.svelte';
@@ -95,6 +97,21 @@
 
 	<div class="article-body">
 		<Article />
+	</div>
+
+	<!--
+	  The test's first question, shown early in the post (far more readers pass
+	  that point than reach the end). It is hidden until the page's script puts
+	  it in front of a section heading, clear of the two other in-article cards;
+	  short posts and readers without script keep the test links above and below.
+	-->
+	<div
+		class="test-card-slot"
+		hidden
+		data-beta-skip
+		{@attach placeMidArticle({ bodySelector: '.article-body', rerunOn: data.slug })}
+	>
+		<TestStartCard surface="corner" lead="Reading about the types? Find yours." />
 	</div>
 
 	{#if !hasStrategicQuestion}

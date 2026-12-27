@@ -4,12 +4,15 @@
   a question as your type, read your type page, ask someone who knows you) each
   happen on this page now instead of behind a link:
 
-  1. Keep this result: one optional email sends the private link, turns on the
-     friend-read notes, and subscribes them. Signed-in test-takers can also copy
-     the type onto their profile.
+  1. The top box, a three-way test (keepVariant.ts): "Keep this result" (one
+     optional email sends the private link, turns on the friend-read notes and
+     subscribes them), or send the test to someone, or send your result to
+     someone. Under it, "Save my type": a signed-out finisher with one type
+     gets an account from just an email (a sign-in link, no password).
+     Signed-in test-takers can copy the type onto their profile.
   2. Answer as your type: the answer chain (up to three questions) posts real
-     takes here and unlocks the other answers in place. After the second take
-     it asks for an email to hear when the other types answer.
+     takes here and unlocks the other answers in place. Under the first take
+     it asks for an email: "Want to know when someone answers you?"
   3. Go deeper: the type page and the people who share the type.
   4. Ask someone who knows you: the friend link and the reads that come back.
 
@@ -28,8 +31,10 @@
 	import TestAnswerChain from '$lib/components/enneagramTest/TestAnswerChain.svelte';
 	import { TEST_TYPES, typeListWithArticles, withArticle } from '$lib/enneagramTest/content';
 	import {
+		captureTestAccountLinkRequested,
 		captureTestExitClicked,
 		captureTestFitAnswered,
+		captureTestLinkShared,
 		captureTestNotifyOptIn,
 		captureTestResultEmailed,
 		captureTestSavedToProfile,
@@ -39,6 +44,8 @@
 	import { prepareEmailSignup } from '$lib/analytics/marketingEvents';
 	import { reportResultEvent } from '$lib/enneagramTest/attemptReporting';
 	import type { FitAnswer } from '$lib/enneagramTest/attemptTracker';
+	import { SHARED_TEST_PATH, shareMessageFor } from '$lib/enneagramTest/keepVariant';
+	import { page } from '$app/state';
 	import type { PageData } from './$types';
 
 	// Reported to analytics instead of the page URL, which carries the private token.
@@ -68,8 +75,85 @@
 	let profileStatus = $state<'idle' | 'saving' | 'error'>('idle');
 	const canSaveToProfile = $derived(data.viewer.signedIn && !split && profileType !== types[0]);
 
+	// The top box is a three-way test; which version is fixed per result.
+	const keepVariant = $derived(data.keepVariant);
+	const shareText = $derived(shareMessageFor(keepVariant, types));
+	const shareLink = $derived(`${page.url.origin}${SHARED_TEST_PATH}`);
+	let canShare = $state(false);
+	let shareCopied = $state(false);
+
+	// "Save my type": an account from just an email, for a signed-out finisher with one type.
+	const canMakeAccount = $derived(!data.viewer.signedIn && !split);
+	let accountEmail = $state('');
+	let accountTrap = $state('');
+	let accountStatus = $state<'idle' | 'saving' | 'sent' | 'error'>('idle');
+	let accountError = $state('');
+
 	// First-party record of what the result gets used for (/admin/enneagram-test).
-	onMount(() => reportResultEvent(data.resultToken, { event: 'viewed' }));
+	onMount(() => {
+		// Browser-only check, after hydration, so the server HTML and first client render match.
+		canShare = typeof navigator.share === 'function';
+		reportResultEvent(data.resultToken, { event: 'viewed', detail: keepVariant });
+	});
+
+	function sharedTest(method: 'share' | 'copy') {
+		if (keepVariant === 'email') return;
+		void captureTestLinkShared({ variant: keepVariant, method });
+		reportResultEvent(data.resultToken, { event: 'test_link_shared', detail: method });
+	}
+
+	async function shareTest() {
+		sharedTest('share');
+		try {
+			await navigator.share({ text: shareText ?? '', url: shareLink });
+		} catch {
+			// Closing the share sheet rejects; nothing to do.
+		}
+	}
+
+	async function copyTest() {
+		sharedTest('copy');
+		try {
+			await navigator.clipboard.writeText(`${shareText} ${shareLink}`);
+			shareCopied = true;
+			setTimeout(() => (shareCopied = false), 2500);
+		} catch {
+			// No clipboard access: the message and link are on the page to copy by hand.
+		}
+	}
+
+	async function requestAccount(event: SubmitEvent) {
+		event.preventDefault();
+		if (accountStatus === 'saving') return;
+		const address = accountEmail.trim().toLowerCase();
+		if (!EMAIL_SHAPE.test(address)) {
+			accountStatus = 'error';
+			accountError = EMAIL_HINT;
+			return;
+		}
+		accountStatus = 'saving';
+		accountError = '';
+		try {
+			const response = await fetch(`${updateUrl}/account`, {
+				method: 'POST',
+				headers: { 'content-type': 'application/json' },
+				body: JSON.stringify({ email: address, form_extra: accountTrap })
+			});
+			const payload = (await response.json().catch(() => null)) as {
+				ok?: boolean;
+				message?: string;
+			} | null;
+			if (!response.ok || !payload?.ok) {
+				throw new Error(payload?.message ?? 'We couldn’t send the link. Please try again.');
+			}
+			accountStatus = 'sent';
+			void captureTestAccountLinkRequested();
+		} catch (error) {
+			accountStatus = 'error';
+			accountError =
+				error instanceof Error ? error.message : 'We couldn’t send the link. Please try again.';
+		}
+	}
 
 	// "Does this fit you?": one tap, changeable. Seeded with an earlier answer.
 	const FIT_CHOICES: { id: FitAnswer; label: string }[] = [
@@ -123,7 +207,11 @@
 	const EMAIL_SHAPE = /^\S+@\S+\.\S+$/;
 	const EMAIL_HINT = 'Enter an email address like you@example.com.';
 
-	/** One opt-in for both boxes: saves the address, emails the private link, joins the list. */
+	/**
+	 * One opt-in for both boxes: saves the address and emails the private link. Only the
+	 * "Keep this result" box joins the 9takes list. The ask under a take promises replies
+	 * and new takes and nothing else, so it stays off the list.
+	 */
 	async function saveEmail(address: string, placement: TestNotifyPlacement) {
 		const saved = await patchResult({ notifyEmail: address, sendResult: true });
 		const sent = saved.resultEmail === 'sent';
@@ -131,7 +219,7 @@
 		justKept = sent ? 'sent' : 'saved';
 		void captureTestNotifyOptIn(placement);
 		void captureTestResultEmailed({ split, sent });
-		void subscribe(address);
+		if (placement === 'keep') void subscribe(address);
 	}
 
 	async function keepResult(event: SubmitEvent) {
@@ -216,60 +304,158 @@
 	noindex
 />
 
-{#snippet keepSection()}
-	<section class="keep block" id="keep" aria-labelledby="keep-title">
-		<h2 id="keep-title">Keep this result</h2>
-		{#if notifyOn}
-			<p class="muted" role="status">
-				{#if justKept === 'sent'}
-					Sent. Your private link is in your inbox.
-				{:else if justKept === 'saved'}
-					Saved. Bookmark this page too, in case the email is slow.
-				{:else}
-					Your email is saved with this result.
-				{/if}
-				We’ll also email you when someone answers your link, and when new takes land on questions you
-				answered here.
-				<button
-					type="button"
-					class="text-link"
-					disabled={keepStatus === 'saving'}
-					onclick={stopEmails}
-				>
-					Stop these emails
-				</button>
-			</p>
-			{#if keepStatus === 'error'}
-				<p class="form-error" role="alert">{keepError}</p>
+<!-- The email box: the whole top box in one version of the test, a fold-out in the other two. -->
+{#snippet emailBox()}
+	{#if notifyOn}
+		<p class="muted" role="status">
+			{#if justKept === 'sent'}
+				Sent. Your private link is in your inbox.
+			{:else if justKept === 'saved'}
+				Saved. Bookmark this page too, in case the email is slow.
+			{:else}
+				Your email is saved with this result.
 			{/if}
-		{:else}
-			<p class="muted">
-				This page is the only copy, and it isn’t tied to an account. Email yourself the private link
-				so you can come back to it.
+			We’ll also email you when someone answers your link, and when new takes land on questions you answered
+			here.
+			<button
+				type="button"
+				class="text-link"
+				disabled={keepStatus === 'saving'}
+				onclick={stopEmails}
+			>
+				Stop these emails
+			</button>
+		</p>
+		{#if keepStatus === 'error'}
+			<p class="form-error" role="alert">{keepError}</p>
+		{/if}
+	{:else}
+		<p class="muted">
+			This page is the only copy, and it isn’t tied to an account. Email yourself the private link
+			so you can come back to it.
+		</p>
+		<form class="keep-form" onsubmit={keepResult} novalidate>
+			<Field
+				for="et-keep-email"
+				label="Email"
+				optional
+				error={keepStatus === 'error' ? keepError : undefined}
+			>
+				<Input
+					id="et-keep-email"
+					type="email"
+					bind:value={email}
+					autocomplete="email"
+					placeholder="you@example.com"
+				/>
+			</Field>
+			<Button type="submit" variant="primary" loading={keepStatus === 'saving'}>
+				Email me my result
+			</Button>
+		</form>
+		<p class="muted small">
+			You’ll get your link now, a note when someone answers it or answers a question after you, and
+			an occasional email from 9takes. One click stops them.
+		</p>
+	{/if}
+{/snippet}
+
+<!-- "Save my type": an account from just an email. -->
+{#snippet accountBox()}
+	<div class="account">
+		{#if accountStatus === 'sent'}
+			<p role="status">
+				<strong id="account-title">Check your inbox.</strong>
+				If that address can get mail from us, a sign-in link is on its way. It works once. Open it and
+				Type {types[0]} is saved to your account.
 			</p>
-			<form class="keep-form" onsubmit={keepResult} novalidate>
+		{:else}
+			<h3 id="account-title">Save Type {types[0]} to a 9takes account</h3>
+			<p class="muted">Just your email. No password: we send a sign-in link.</p>
+			<form class="keep-form" aria-labelledby="account-title" onsubmit={requestAccount} novalidate>
 				<Field
-					for="et-keep-email"
+					for="et-account-email"
 					label="Email"
-					optional
-					error={keepStatus === 'error' ? keepError : undefined}
+					error={accountStatus === 'error' ? accountError : undefined}
 				>
 					<Input
-						id="et-keep-email"
+						id="et-account-email"
 						type="email"
-						bind:value={email}
+						bind:value={accountEmail}
 						autocomplete="email"
 						placeholder="you@example.com"
 					/>
 				</Field>
-				<Button type="submit" variant="primary" loading={keepStatus === 'saving'}>
-					Email me my result
+				<!-- Bots fill every field; people never see this one. -->
+				<div class="trap" aria-hidden="true">
+					<label for="et-account-extra">Leave this empty</label>
+					<input
+						id="et-account-extra"
+						type="text"
+						name="form_extra"
+						tabindex="-1"
+						autocomplete="off"
+						bind:value={accountTrap}
+					/>
+				</div>
+				<Button type="submit" variant="primary" loading={accountStatus === 'saving'}>
+					Email me a sign-in link
 				</Button>
 			</form>
 			<p class="muted small">
-				You’ll get your link now, a note when someone answers it or answers a question after you,
-				and an occasional email from 9takes. One click stops them.
+				Opening the link creates your account, or signs you in if you have one, and puts Type {types[0]}
+				on your profile. Takes you post after that show {withArticle(types[0])} next to them. You’ll also
+				get a few welcome emails. Every email has a stop link.
 			</p>
+		{/if}
+	</div>
+{/snippet}
+
+{#snippet keepSection()}
+	<section class="keep block" id="keep" aria-labelledby="keep-title">
+		{#if keepVariant === 'email'}
+			<h2 id="keep-title">Keep this result</h2>
+			{@render emailBox()}
+		{:else}
+			<h2 id="keep-title">
+				{keepVariant === 'send_test'
+					? 'Know someone who needs to know their type?'
+					: 'Send your result to someone'}
+			</h2>
+			<p class="muted">
+				{keepVariant === 'send_test'
+					? 'Send them the test. Then you can compare.'
+					: 'Tell them what you got and see what they get.'}
+				Your private result page is not in the link.
+			</p>
+			<p class="share-preview">{shareText} <span class="share-link">{shareLink}</span></p>
+			<div class="share-actions">
+				{#if canShare}
+					<Button variant="primary" onclick={shareTest}>
+						{keepVariant === 'send_test' ? 'Send the test' : 'Send my result'}
+					</Button>
+					<Button variant="secondary" onclick={copyTest}>
+						{shareCopied ? 'Copied' : 'Copy message and link'}
+					</Button>
+				{:else}
+					<Button variant="primary" onclick={copyTest}>
+						{shareCopied ? 'Copied' : 'Copy message and link'}
+					</Button>
+				{/if}
+			</div>
+			<p class="muted small" role="status">{shareCopied ? 'Copied. Paste it to them.' : ''}</p>
+			{#if notifyOn}
+				{@render emailBox()}
+			{:else}
+				<details class="keep-fold">
+					<summary>Keep this result: email yourself the link</summary>
+					<div class="keep-fold-body">{@render emailBox()}</div>
+				</details>
+			{/if}
+		{/if}
+
+		{#if canMakeAccount}
+			{@render accountBox()}
 		{/if}
 
 		{#if canSaveToProfile}
@@ -299,17 +485,15 @@
 	<div class="follow">
 		{#if notifyOn}
 			<p class="follow-on" role="status">
-				<strong id="follow-title">You’re on the list for these.</strong>
-				We’ll email you when the other types answer, at most once a day. Your result link has them unlocked
-				on any device.
+				<strong id="follow-title">You’ll hear when someone answers you.</strong>
+				Replies and new takes on questions you answered come in one email, at most once a day.
+				{#if justKept === 'sent'}
+					Your result link is in your inbox.
+				{/if}
 			</p>
 		{:else}
-			<h3 id="follow-title">Hear when the other types answer</h3>
-			<p class="muted small">
-				You answered before the crowd. Most of the nine haven’t answered these yet. Leave your email
-				and we’ll tell you when they do, at most once a day.
-			</p>
-			<form class="keep-form" onsubmit={followTakes} novalidate>
+			<h3 id="follow-title">Want to know when someone answers you?</h3>
+			<form class="keep-form" aria-labelledby="follow-title" onsubmit={followTakes} novalidate>
 				<Field
 					for="et-follow-email"
 					label="Email"
@@ -323,13 +507,11 @@
 						placeholder="you@example.com"
 					/>
 				</Field>
-				<Button type="submit" variant="primary" loading={followStatus === 'saving'}>
-					Email me when they answer
-				</Button>
+				<Button type="submit" variant="primary" loading={followStatus === 'saving'}>Tell me</Button>
 			</form>
 			<p class="muted small">
-				Comes with your private result link and an occasional email from 9takes. One click stops
-				them.
+				We’ll send your result link now. After that, we only email when someone answers you or adds
+				a take to a question you answered. Every email has a stop link.
 			</p>
 		{/if}
 	</div>
@@ -618,6 +800,66 @@
 
 	.follow-on strong {
 		color: var(--text);
+	}
+
+	.share-preview {
+		padding: 0.75rem 0.9rem;
+		border: 1px dashed var(--rule-solid);
+		border-radius: 10px;
+		background: var(--bg-alt);
+		color: var(--text);
+	}
+
+	.share-link {
+		font-family: var(--font-mono);
+		font-size: var(--font-size-sm);
+		color: var(--text-muted);
+		overflow-wrap: anywhere;
+	}
+
+	.share-actions {
+		display: flex;
+		flex-wrap: wrap;
+		gap: 0.6rem;
+	}
+
+	.keep-fold summary {
+		width: fit-content;
+		color: var(--highlight);
+		font-weight: 600;
+		cursor: pointer;
+	}
+
+	.keep-fold-body {
+		display: flex;
+		flex-direction: column;
+		gap: 0.9rem;
+		padding-top: 0.9rem;
+	}
+
+	.account {
+		display: flex;
+		flex-direction: column;
+		gap: 0.6rem;
+		padding: 1rem 1.1rem;
+		border: 1px solid var(--rule);
+		border-radius: 16px;
+		background: var(--surface);
+	}
+
+	.account h3 {
+		margin: 0;
+		font-size: var(--font-size-lg);
+		font-weight: 700;
+		color: var(--text);
+	}
+
+	.trap {
+		position: absolute;
+		left: -9999px;
+		width: 1px;
+		height: 1px;
+		overflow: hidden;
 	}
 
 	.profile-save {

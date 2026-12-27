@@ -5,6 +5,7 @@
 // its owner does. Everything here is fire-and-forget. Nothing waits on it and
 // a failure is silent, so the test works the same with tracking blocked.
 import { resolve } from '$app/paths';
+import type { KeepVariant } from '$lib/enneagramTest/keepVariant';
 import { getOrCreateVisitorId } from '$lib/analytics/visitorIdentity';
 import {
 	createAttemptTracker,
@@ -85,10 +86,12 @@ export function currentCameFrom(previousPath: string | null): string | null {
 }
 
 export type ResultPageEvent =
-	| { event: 'viewed' }
+	| { event: 'viewed'; detail?: KeepVariant }
 	| { event: 'exit'; detail: 'question' | 'type_page' | 'famous_people' | 'friend' }
 	| { event: 'friend_link_shared'; detail: 'share' | 'copy' | 'text' | 'email' }
 	| { event: 'saved_to_profile' }
+	| { event: 'account_link_requested' }
+	| { event: 'test_link_shared'; detail: 'share' | 'copy' }
 	| { event: 'fit'; detail: FitAnswer };
 
 /** The private result page reports what its owner does with the result. */

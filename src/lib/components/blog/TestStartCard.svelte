@@ -1,12 +1,19 @@
 <!-- src/lib/components/blog/TestStartCard.svelte -->
 <!--
-  The Enneagram test's real first question, inside a celebrity article. Tapping
+  The Enneagram test's real first question, inside an article. Tapping
   an answer opens /enneagram-test with that answer already in, so the reader is
   one step into the test instead of looking at a "take the test" pitch.
 
   Why (2026-12-22): celebrity pages bring the most readers, about 1% of them
   answer the question further down, and about a quarter of people who finish the
   test do. Only 3% of visitors were reaching the test.
+
+  Since 2026-12-27 it is also in Enneagram Corner posts, whose readers finish the
+  test more often than anyone (3 in 4) but mostly never opened it: the posts
+  only carried a text link. Pass `lead` there; celebrity pages pass `personName`.
+
+  The question is a paragraph with a heading role, not an <h3>, so a post's
+  table of contents (built from the article's h2/h3) never lists it.
 
   The three answers are plain links, so they work before the page's script loads.
   Never mint: mint is only for giving a take.
@@ -17,9 +24,17 @@
 	import { EMOTIONS, EMOTION_ORDER } from '$lib/enneagramTest/content';
 	import { startHash } from '$lib/enneagramTest/flow';
 
-	type Props = { surface: TestStartCardSurface; personName: string };
+	type Props = {
+		surface: TestStartCardSurface;
+		/** Celebrity pages: "That's {personName}. Now you." */
+		personName?: string;
+		/** The line above the question when there is no person to hand off from. */
+		lead?: string;
+	};
 
-	let { surface, personName }: Props = $props();
+	let { surface, personName, lead }: Props = $props();
+
+	const leadLine = $derived(lead ?? (personName ? `That’s ${personName}. Now you.` : ''));
 
 	const uid = $props.id();
 	let viewed = false;
@@ -58,13 +73,16 @@
 </script>
 
 <aside class="test-start" aria-labelledby="{uid}-question" {@attach trackView}>
-	<p class="lead">That’s {personName}. Now you.</p>
-	<h3 class="question" id="{uid}-question">Which one shows up for you most in a normal week?</h3>
+	{#if leadLine}<p class="lead">{leadLine}</p>{/if}
+	<p class="question" id="{uid}-question" role="heading" aria-level="3">
+		Which one shows up for you most in a normal week?
+	</p>
 	<ul class="answers">
 		{#each EMOTION_ORDER as emotion (emotion)}
 			<li>
+				<!-- `text-inherit` opts the link out of the blog's lavender, underlined prose links. -->
 				<a
-					class="answer"
+					class="answer text-inherit"
 					href={`${resolve('/enneagram-test')}${startHash(emotion)}`}
 					data-track="test-start-card"
 					onclick={() => report('opened')}
@@ -79,12 +97,15 @@
 		{/each}
 	</ul>
 	<p class="foot">
-		This is how our free Enneagram test starts. 5 to 10 minutes, no email, and your result shows on
+		This is how our free Enneagram test starts. About 3 minutes, no email, and your result shows on
 		screen.
 	</p>
 </aside>
 
 <style>
+	/* Every rule is nested under .test-start: in Enneagram Corner posts the card
+	   sits inside the article body, whose link, list and paragraph styles would
+	   otherwise underline the answers and indent the list. */
 	.test-start {
 		margin: 3rem auto;
 		max-width: 44rem;
@@ -96,7 +117,7 @@
 		font-family: var(--font-talk);
 	}
 
-	.lead {
+	.test-start .lead {
 		margin: 0;
 		font-family: var(--font-voice);
 		font-style: italic;
@@ -105,7 +126,7 @@
 		color: var(--highlight);
 	}
 
-	.question {
+	.test-start .question {
 		margin: 0.4rem 0 1.25rem;
 		padding: 0;
 		font-family: var(--font-talk);
@@ -115,7 +136,7 @@
 		color: var(--text);
 	}
 
-	.answers {
+	.test-start .answers {
 		display: grid;
 		grid-template-columns: repeat(3, minmax(0, 1fr));
 		gap: 0.75rem;
@@ -124,13 +145,14 @@
 		list-style: none;
 	}
 
-	.answers li {
+	.test-start .answers li {
 		display: flex;
 		margin: 0;
 		padding: 0;
+		list-style: none;
 	}
 
-	.answer {
+	.test-start .answer {
 		display: flex;
 		flex: 1;
 		flex-direction: column;
@@ -140,22 +162,23 @@
 		border-radius: 10px;
 		background: var(--surface-raised);
 		color: var(--text);
+		font-weight: inherit;
 		text-decoration: none;
 		transition:
 			border-color 0.15s ease,
 			background-color 0.15s ease;
 	}
 
-	.answer:hover {
+	.test-start .answer:hover {
 		border-color: var(--highlight);
 	}
 
-	.answer:focus-visible {
+	.test-start .answer:focus-visible {
 		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
-	.name {
+	.test-start .name {
 		display: flex;
 		align-items: center;
 		gap: 0.5rem;
@@ -163,20 +186,20 @@
 		font-weight: 600;
 	}
 
-	.dot {
+	.test-start .dot {
 		flex: none;
 		width: 0.65rem;
 		height: 0.65rem;
 		border-radius: 50%;
 	}
 
-	.words {
+	.test-start .words {
 		font-size: var(--font-size-sm);
 		line-height: 1.4;
 		color: var(--text-muted);
 	}
 
-	.foot {
+	.test-start .foot {
 		margin: 1rem 0 0;
 		font-size: var(--font-size-sm);
 		line-height: 1.45;
@@ -189,19 +212,19 @@
 			padding: 1.25rem;
 		}
 
-		.answers {
+		.test-start .answers {
 			grid-template-columns: 1fr;
 			gap: 0.6rem;
 		}
 
-		.answer {
+		.test-start .answer {
 			padding: 0.85rem 1rem;
 			gap: 0.15rem;
 		}
 	}
 
 	@media (prefers-reduced-motion: reduce) {
-		.answer {
+		.test-start .answer {
 			transition: none;
 		}
 	}

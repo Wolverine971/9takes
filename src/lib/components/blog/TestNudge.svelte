@@ -28,7 +28,7 @@
 	<a href={resolve('/enneagram-test')} data-track="test-nudge" data-placement={placement}
 		>{linkLabel}<span aria-hidden="true">&nbsp;&rarr;</span></a
 	>
-	<span class="detail">5 to 10 minutes, no email.</span>
+	<span class="detail">About 3 minutes, no email.</span>
 </p>
 
 <style>

@@ -52,7 +52,8 @@
 	let funnel = $derived(report?.funnel);
 	let hasAttempts = $derived((funnel?.opened ?? 0) > 0);
 
-	// The steps of the test itself (the opening page is the Start button, not a step).
+	// The steps after the first question. Everyone who never starts "leaves" at the
+	// opening page, so the headline looks for the worst leak past it.
 	let testSteps = $derived((report?.steps ?? []).filter((step) => step.id !== 'intro'));
 	let worstLeak = $derived.by(() => {
 		const leaks = testSteps.filter((step) => step.leftHere > 0);
@@ -85,7 +86,7 @@
 		];
 		if (worstLeak)
 			parts.push(
-				`Most people who quit, quit at "${worstLeak.label}" (${worstLeak.leftHere} of the ${worstLeak.saw} who saw it).`
+				`After the first question, most people who quit, quit at "${worstLeak.label}" (${worstLeak.leftHere} of the ${worstLeak.saw} who saw it).`
 			);
 		if (slowest)
 			parts.push(`The slowest step is "${slowest.label}" at ${clock(slowest.medianMs)}.`);
@@ -161,7 +162,7 @@
 					<div>
 						<dt>Typical time to finish</dt>
 						<dd>{clock(funnel.medianFinishMs)}</dd>
-						<small>The test page promises 5 to 10 minutes</small>
+						<small>The test page promises about 3 minutes</small>
 					</div>
 					<div>
 						<dt>Came back to a half-done test</dt>
@@ -297,7 +298,7 @@
 					>
 					The rest read their result and left.
 					{#if report.after.tracked < report.after.finished}
-						The last four rows only count results from {report.after.tracked > 0
+						Every row after the first three only counts results from {report.after.tracked > 0
 							? 'the days since click counting began'
 							: 'after click counting begins'}.
 					{/if}
@@ -319,6 +320,47 @@
 							</span>
 						</div>
 					{/each}
+				</div>
+			{/if}
+		</section>
+
+		<section aria-labelledby="et-keep">
+			<h2 id="et-keep">The top box on the result page: three versions</h2>
+			{#if report.keep.shown === 0}
+				<p class="sub">
+					No one has seen the three versions yet in the last {report.days} days. Each finisher gets one
+					of them, and it stays the same every time they open their result.
+				</p>
+			{:else}
+				<p class="sub">
+					Each finisher sees one version of the box under their result, and it never changes for
+					them. {report.keep.shown} finishers so far. With this few, treat a gap of a handful as noise.
+				</p>
+				<div class="et-wrap">
+					<table>
+						<thead>
+							<tr>
+								<th scope="col">What the box asked</th>
+								<th scope="col" class="num">Saw it</th>
+								<th scope="col" class="num">Left an email</th>
+								<th scope="col" class="num">Sent or copied the link</th>
+								<th scope="col" class="num">Asked to save their type</th>
+								<th scope="col" class="num">Posted a take</th>
+							</tr>
+						</thead>
+						<tbody>
+							{#each report.keep.rows as row (row.variant)}
+								<tr>
+									<th scope="row">{row.label}</th>
+									<td class="num">{row.shown}</td>
+									<td class="num">{row.leftEmail}</td>
+									<td class="num">{row.variant === 'email' ? 'n/a' : row.sent}</td>
+									<td class="num">{row.askedAccount}</td>
+									<td class="num">{row.tookTake}</td>
+								</tr>
+							{/each}
+						</tbody>
+					</table>
 				</div>
 			{/if}
 		</section>

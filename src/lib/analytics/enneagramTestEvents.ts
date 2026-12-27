@@ -15,8 +15,11 @@ export type TestStep = 'groundwork' | 'emotion' | 'strength' | 'ways' | 'types' 
 export type TestExit = 'question' | 'type_page' | 'famous_people' | 'friend';
 export type FriendShareMethod = 'share' | 'copy' | 'text' | 'email';
 
-/** `article_card`: the first question was answered inside an article (TestStartCard). */
-export type TestSource = 'direct' | 'friend_link' | 'article_card';
+/**
+ * `article_card`: the first question was answered inside an article (TestStartCard).
+ * `email`: a link in one of our emails. `share`: a link a finisher sent from their result.
+ */
+export type TestSource = 'direct' | 'friend_link' | 'article_card' | 'email' | 'share';
 
 export function captureTestStarted(source: TestSource = 'direct'): Promise<void> {
 	return capture('test_started', { surface: 'enneagram_test', source });
@@ -53,7 +56,7 @@ export function captureFriendLinkShared(method: FriendShareMethod): Promise<void
 	return capture('friend_link_shared', { surface: 'enneagram_test', method });
 }
 
-/** Where an email opt-in came from: the "Keep this result" box, or the capture after the chain's 2nd take. */
+/** Where an email opt-in came from: the "Keep this result" box, or the ask under the chain's first take. */
 export type TestNotifyPlacement = 'keep' | 'chain';
 
 export function captureTestNotifyOptIn(placement: TestNotifyPlacement = 'keep'): Promise<void> {
@@ -117,6 +120,19 @@ export function captureTestFitAnswered(input: {
 
 export function captureTestSavedToProfile(): Promise<void> {
 	return capture('test_saved_to_profile', { surface: 'enneagram_test' });
+}
+
+/** The top box on the result page: sent the test, or their result in words. */
+export function captureTestLinkShared(input: {
+	variant: 'send_test' | 'send_result';
+	method: 'share' | 'copy';
+}): Promise<void> {
+	return capture('test_link_shared', { surface: 'enneagram_test', ...input });
+}
+
+/** Asked for a "Save my type" sign-in link (an account with just an email). */
+export function captureTestAccountLinkRequested(): Promise<void> {
+	return capture('test_account_link_requested', { surface: 'enneagram_test' });
 }
 
 export function captureFriendLinkOpened(): Promise<void> {

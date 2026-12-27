@@ -155,8 +155,9 @@
 	</p>
 	{#if data.confirmationError}
 		<div class="confirm-error" role="alert">
-			That confirmation link is invalid or has expired. Try logging in, or sign up again to get a
-			new link.
+			That link has expired or was already used. Each link works once. If it came from your
+			Enneagram test result, ask for a new one there. Otherwise log in below, or reset your
+			password.
 		</div>
 	{/if}
 	<form

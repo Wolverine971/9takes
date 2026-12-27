@@ -11,7 +11,7 @@
 // Pure: time, storage and sending are passed in, so it runs in unit tests.
 import type { Screen, TestAction } from './flow';
 
-export const ATTEMPT_SOURCES = ['direct', 'friend_link', 'article_card'] as const;
+export const ATTEMPT_SOURCES = ['direct', 'friend_link', 'article_card', 'email', 'share'] as const;
 export type AttemptSource = (typeof ATTEMPT_SOURCES)[number];
 
 export const ATTEMPT_DEVICES = ['phone', 'computer'] as const;

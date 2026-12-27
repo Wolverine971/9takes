@@ -1,6 +1,6 @@
 // src/lib/data/testStartCard.ts
 //
-// Names for the test card inside celebrity articles (TestStartCard.svelte), as
+// Names for the test card inside articles (TestStartCard.svelte), as
 // they are stored in cta_experiment_events. Shared by the card and the endpoint.
 
 export const TEST_START_CARD = {
@@ -9,5 +9,6 @@ export const TEST_START_CARD = {
 	variant: 'first_question'
 } as const;
 
-export const TEST_START_CARD_SURFACES = ['celebrity'] as const;
+/** `celebrity`: personality-analysis pages. `corner`: Enneagram Corner posts (added 2026-12-27). */
+export const TEST_START_CARD_SURFACES = ['celebrity', 'corner'] as const;
 export type TestStartCardSurface = (typeof TEST_START_CARD_SURFACES)[number];

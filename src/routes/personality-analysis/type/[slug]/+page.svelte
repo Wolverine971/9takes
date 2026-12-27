@@ -878,7 +878,7 @@
 					<div class="cta-slot">
 						<TestYourTypeCTA
 							heading={`Are you a Type ${data.slug} too?`}
-							body="Take the free 9takes Enneagram test. It starts with the emotion that runs you, takes 5 to 10 minutes, needs no email, and lets someone who knows you check your result."
+							body="Take the free 9takes Enneagram test. It starts with the emotion that runs you, takes about 3 minutes, needs no email, and lets someone who knows you check your result."
 							compact
 						/>
 					</div>

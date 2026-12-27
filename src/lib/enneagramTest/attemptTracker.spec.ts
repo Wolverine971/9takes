@@ -68,9 +68,9 @@ describe('createAttemptTracker', () => {
 		const { tracker, wait, last } = setup();
 		tracker.open(OPEN);
 		wait(4000);
-		tracker.move('groundwork', 'start');
+		tracker.move('groundwork', 'pickEmotion');
 		wait(12_000);
-		tracker.move('emotion', 'groundworkDone');
+		tracker.move('emotion', 'confirmStrength');
 
 		expect(last()).toMatchObject({
 			seq: 3,
@@ -83,7 +83,7 @@ describe('createAttemptTracker', () => {
 	it('does not count time while the tab is hidden, and reports when it hides', () => {
 		const { tracker, wait, sent, last } = setup();
 		tracker.open(OPEN);
-		tracker.move('groundwork', 'start');
+		tracker.move('groundwork', 'pickEmotion');
 		wait(5000);
 		tracker.hidden();
 		expect(last()).toMatchObject({ screen: 'groundwork', screenMs: { groundwork: 5000 } });
@@ -93,7 +93,7 @@ describe('createAttemptTracker', () => {
 		const reports = sent.length;
 		tracker.visible();
 		wait(2000);
-		tracker.move('emotion', 'groundworkDone');
+		tracker.move('emotion', 'confirmStrength');
 
 		expect(sent).toHaveLength(reports + 1);
 		expect(last().screenMs.groundwork).toBe(7000);
@@ -111,8 +111,8 @@ describe('createAttemptTracker', () => {
 	it('counts going back and starting over', () => {
 		const { tracker, last } = setup();
 		tracker.open(OPEN);
-		tracker.move('groundwork', 'start');
-		tracker.move('emotion', 'groundworkDone');
+		tracker.move('groundwork', 'pickEmotion');
+		tracker.move('emotion', 'confirmStrength');
 		tracker.move('groundwork', 'back');
 		tracker.move('intro', 'restart');
 
@@ -131,9 +131,9 @@ describe('createAttemptTracker', () => {
 		const first = setup();
 		first.tracker.open(OPEN);
 		first.wait(3000);
-		first.tracker.move('groundwork', 'start');
+		first.tracker.move('groundwork', 'pickEmotion');
 		first.wait(9000);
-		first.tracker.move('emotion', 'groundworkDone');
+		first.tracker.move('emotion', 'confirmStrength');
 		const saved = first.data.get(ATTEMPT_STORAGE_KEY);
 		expect(saved).toBeTruthy();
 
@@ -153,7 +153,7 @@ describe('createAttemptTracker', () => {
 	it('starts a new attempt when the test itself did not resume', () => {
 		const first = setup();
 		first.tracker.open(OPEN);
-		first.tracker.move('groundwork', 'start');
+		first.tracker.move('groundwork', 'pickEmotion');
 		const saved = first.data.get(ATTEMPT_STORAGE_KEY) as string;
 
 		// A first answer carried in from an article beats any stored progress.
@@ -174,7 +174,7 @@ describe('createAttemptTracker', () => {
 	it('forgets the attempt once the test is finished', () => {
 		const { tracker, data } = setup();
 		tracker.open(OPEN);
-		tracker.move('groundwork', 'start');
+		tracker.move('groundwork', 'pickEmotion');
 		expect(data.has(ATTEMPT_STORAGE_KEY)).toBe(true);
 		tracker.move('done', 'continueTypes');
 

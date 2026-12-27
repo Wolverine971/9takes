@@ -96,6 +96,38 @@ describe('digest wording', () => {
 		expect(email.htmlContent).toContain('What makes &lt;you&gt; quit?');
 		expect(email.htmlContent).toContain(email.stopUrl);
 		expect(email.preheader).toBe('a 7 answered after you.');
+		expect(email.plainTextContent).toContain('Here’s who answered after you:');
+	});
+
+	it('leads with a reply when someone answered the person’s own take', () => {
+		const reply = { title: 'Q?', newTakes: 0, types: [], untyped: 0, hostReplied: false };
+		const one = buildTakeDigestEmail({
+			resultToken: 'r'.repeat(24),
+			questions: [{ ...reply, replies: 1 }]
+		});
+		expect(one.subject).toBe('Someone replied to your take on “Q?”');
+		expect(one.preheader).toBe('Someone answered you.');
+		expect(one.plainTextContent).toContain('Here’s what came back:');
+		expect(one.plainTextContent).toContain('1 reply to your take.');
+		expect(one.plainTextContent).not.toContain('answered after you');
+
+		const two = buildTakeDigestEmail({
+			resultToken: 'r'.repeat(24),
+			questions: [{ ...reply, replies: 2 }]
+		});
+		expect(two.subject).toBe('2 replies to your take on “Q?”');
+
+		// A reply outranks new takes on another question, and DJ's reply outranks both.
+		const mixed = buildTakeDigestEmail({
+			resultToken: 'r'.repeat(24),
+			questions: [
+				{ title: 'A?', newTakes: 2, types: [4], untyped: 1, replies: 0, hostReplied: false },
+				{ ...reply, title: 'B?', replies: 1 },
+				{ ...reply, title: 'C?', replies: 1, hostReplied: true }
+			]
+		});
+		expect(mixed.subject).toBe('DJ replied to your take on “C?”');
+		expect(mixed.preheader).toBe('a 4 answered after you.');
 	});
 });
 
@@ -213,6 +245,31 @@ describe('processTakeDigests', () => {
 				expect.objectContaining({
 					table: 'enneagram_test_follows',
 					values: expect.objectContaining({ last_seen_comment_id: 105 })
+				})
+			])
+		);
+	});
+
+	it('emails a reply to the person’s own take even when no new takes came in', async () => {
+		send.mockClear();
+		const { db, updates } = world([
+			// Someone else's reply to their take (comment 100), and their own reply to it.
+			{ id: 106, parent_type: 'comment', parent_id: 100, author_id: null, fingerprint: 'fp-x' },
+			{ id: 107, parent_type: 'comment', parent_id: 100, author_id: null, fingerprint: 'fp-me' },
+			// A reply to somebody else's take is not theirs to hear about.
+			{ id: 108, parent_type: 'comment', parent_id: 555, author_id: null, fingerprint: 'fp-x' }
+		]);
+
+		const summary = await processTakeDigests(db, dependencies);
+		expect(summary).toMatchObject({ results: 1, sent: 1 });
+		const message = send.mock.calls[0][0];
+		expect(message.subject).toBe('Someone replied to your take on “Question 40?”');
+		expect(message.plainTextContent).toContain('1 reply to your take.');
+		expect(updates).toEqual(
+			expect.arrayContaining([
+				expect.objectContaining({
+					table: 'enneagram_test_follows',
+					values: expect.objectContaining({ last_seen_comment_id: 106 })
 				})
 			])
 		);

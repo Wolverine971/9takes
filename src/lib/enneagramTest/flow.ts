@@ -4,8 +4,15 @@
 // (T-42). The component dispatches actions; everything that decides where a
 // person goes next lives here so it can be unit tested without a browser.
 //
-// Steps: intro → groundwork → emotion → strength (→ strengthOther → mismatch)
-//        → ways → types (→ tiebreak) → done
+// Steps: intro (the first question: pick an emotion) → strength
+//        (→ strengthOther → mismatch) → ways → types (→ tiebreak) → done
+//
+// The opening page IS the first question (2026-12-27): one tap and the test
+// has started. Before that it took a Start button and a reading screen
+// ("groundwork") to reach the first choice, and most people who quit, quit
+// there. `emotion` is the same question inside the flow, reached by Back or by
+// picking the emotion again. `groundwork` is retired: nothing leads to it, and
+// it stays in the type only because saved progress and old tracking rows name it.
 
 import { EMOTION_ORDER, isEmotion, isTestType, typesForEmotion } from './content';
 import type { Emotion, TestType } from './content';
@@ -49,10 +56,8 @@ export type TestState = {
 };
 
 export type TestAction =
-	| { type: 'start' }
 	/** The first question was answered on another page (TestStartCard). */
 	| { type: 'startWith'; emotion: Emotion }
-	| { type: 'groundworkDone' }
 	| { type: 'toggleAlt' }
 	| { type: 'pickEmotion'; emotion: Emotion }
 	| { type: 'confirmStrength' }
@@ -71,9 +76,8 @@ export type TestAction =
 
 export const MAX_PICKS = 2;
 
-/** The six numbered steps shown in the progress bar. */
+/** The numbered steps shown in the progress bar. */
 export const STEP_LABELS = [
-	'Groundwork',
 	'Your emotion',
 	'Strength check',
 	'Three ways to carry it',
@@ -82,14 +86,13 @@ export const STEP_LABELS = [
 ] as const;
 
 const STEP_INDEX: Partial<Record<Screen, number>> = {
-	groundwork: 0,
-	emotion: 1,
-	strength: 2,
-	strengthOther: 2,
-	mismatch: 2,
-	ways: 3,
-	types: 4,
-	tiebreak: 5
+	emotion: 0,
+	strength: 1,
+	strengthOther: 1,
+	mismatch: 1,
+	ways: 2,
+	types: 3,
+	tiebreak: 4
 };
 
 export function stepIndex(screen: Screen): number | null {
@@ -150,9 +153,8 @@ function sortTypes(types: TestType[]): TestType[] {
 function backTarget(state: TestState): Screen {
 	switch (state.screen) {
 		case 'groundwork':
-			return 'intro';
 		case 'emotion':
-			return 'groundwork';
+			return 'intro';
 		case 'strength':
 			return 'emotion';
 		case 'strengthOther':
@@ -172,12 +174,8 @@ function backTarget(state: TestState): Screen {
 
 export function reduce(state: TestState, action: TestAction): TestState {
 	switch (action.type) {
-		case 'start':
-			return go(state, 'groundwork');
 		case 'startWith':
 			return reduce(initialTestState(), { type: 'pickEmotion', emotion: action.emotion });
-		case 'groundworkDone':
-			return go(state, 'emotion');
 		case 'toggleAlt':
 			return {
 				...state,
@@ -274,7 +272,6 @@ export function restoreTestState(value: unknown): TestState | null {
 	if (!value || typeof value !== 'object') return null;
 	const raw = value as Partial<TestState>;
 	const screens: Screen[] = [
-		'groundwork',
 		'emotion',
 		'strength',
 		'strengthOther',
@@ -290,7 +287,7 @@ export function restoreTestState(value: unknown): TestState | null {
 	if (strengthEmotion !== null && !isEmotion(strengthEmotion)) return null;
 	const groups = Array.isArray(raw.groups) ? raw.groups.filter(isEmotion).slice(0, 2) : [];
 	const picks = Array.isArray(raw.picks) ? raw.picks.filter(isTestType).slice(0, MAX_PICKS) : [];
-	const needsEmotion = raw.screen !== 'groundwork' && raw.screen !== 'emotion';
+	const needsEmotion = raw.screen !== 'emotion';
 	if (needsEmotion && (!emotion || groups.length === 0)) return null;
 	if (raw.screen === 'mismatch' && !strengthEmotion) return null;
 	if (raw.screen === 'tiebreak' && picks.length !== 2) return null;

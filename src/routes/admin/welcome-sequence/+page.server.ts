@@ -6,7 +6,10 @@ import {
 	type AnalyticsSessionRow,
 	type ReturnVisitData
 } from '$lib/server/welcomeSequenceReturns';
-import { getManagedSequenceContent } from '$lib/email/welcome-sequence-content';
+import {
+	ENNEAGRAM_TEST_INVITE_SLOT,
+	getManagedSequenceContent
+} from '$lib/email/welcome-sequence-content';
 import { generateEmailHtml } from '$lib/email/base-template';
 import { prepareSequenceSend, type SequenceSendRow } from '$lib/email/sequences';
 import { sendEmail } from '$lib/email/sender';
@@ -28,6 +31,8 @@ type StepRow = {
 	preview_html?: string;
 	delay_days_after_previous: number;
 	code_managed?: boolean;
+	/** The step ends with the test invite, which only people who have not taken the test get. */
+	has_test_invite?: boolean;
 };
 
 type EnrollmentRow = {
@@ -301,7 +306,10 @@ function buildSequenceRow({
 		recipient_source: 'profiles',
 		recipient_source_id: userId,
 		recipient_name: name,
+		// Previews and test sends show the email a brand-new signup gets: no type saved and
+		// no test result, so the test invite is included.
 		enneagram: null,
+		has_enneagram_test_result: false,
 		step_number: step.step_number,
 		subject: step.subject,
 		html_content: step.html_content,
@@ -334,7 +342,8 @@ function buildEffectiveStep(sequenceKey: string, step: DbStepRow): StepRow {
 			includeFooter: true
 		}),
 		delay_days_after_previous: step.delay_days_after_previous,
-		code_managed: Boolean(managedContent)
+		code_managed: Boolean(managedContent),
+		has_test_invite: Boolean(managedContent?.htmlContent.includes(ENNEAGRAM_TEST_INVITE_SLOT))
 	};
 }
 

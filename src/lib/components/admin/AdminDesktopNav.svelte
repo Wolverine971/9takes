@@ -6,7 +6,8 @@
 	import {
 		adminNavGroups,
 		getAdminRouteContext,
-		hostDeskNavItem
+		hostDeskNavItem,
+		type OneAdminRoute
 	} from '$lib/admin/adminNavigation';
 
 	let { pathname, newTalkNotes = 0 }: { pathname: string; newTalkNotes?: number } = $props();
@@ -78,7 +79,7 @@
 								{@const current = routeContext.parentItem?.href === item.href}
 								<li>
 									<a
-										href={resolve(item.href)}
+										href={resolve(item.href as OneAdminRoute)}
 										class={['nav-link', { active: current }]}
 										aria-current={current ? 'page' : undefined}
 										onclick={() => (openGroup = null)}

@@ -14,6 +14,7 @@ import {
 	ENNEAGRAM_TYPE_PROMPT_EMAIL_BUFFER_DAYS,
 	ENNEAGRAM_TYPE_PROMPT_KEY
 } from '$lib/email/enneagram-type-prompt-content';
+import { ENNEAGRAM_TEST_ANNOUNCEMENT_KEY } from '$lib/email/enneagram-test-announcement-content';
 import { getSupabaseAdminClient } from './supabaseAdmin';
 import { loadReactivationCandidateSummary } from './reactivationCandidates';
 import { sqlNull, type Db } from '$lib/types/db';
@@ -119,6 +120,45 @@ async function loadEnneagramPromptSendGuard(
 	}
 
 	return guard as EnneagramPromptSendGuard;
+}
+
+// Sequences whose copy depends on whether the person has already taken the test.
+const TEST_AWARE_SEQUENCE_KEYS = new Set<string>([
+	WELCOME_SEQUENCE_KEY,
+	ENNEAGRAM_TEST_ANNOUNCEMENT_KEY
+]);
+
+/**
+ * Which of these addresses are on an Enneagram test result. That address is the only link
+ * between a test result and a person: results are otherwise anonymous. Returns null when
+ * the lookup fails, so callers can tell "not on a result" from "don't know".
+ */
+async function loadEnneagramTestResultEmails(
+	supabase: Db,
+	rows: SequenceSendRow[]
+): Promise<Set<string> | null> {
+	const emails = [
+		...new Set(
+			rows
+				.filter((row) => TEST_AWARE_SEQUENCE_KEYS.has(row.sequence_key))
+				.map((row) => normalizeEmail(row.recipient_email))
+				.filter(Boolean)
+		)
+	];
+	if (emails.length === 0) return new Set<string>();
+
+	try {
+		// notify_email is saved lowercased and trimmed, so an exact match is enough.
+		const { data, error } = await supabase
+			.from('enneagram_test_results')
+			.select('notify_email')
+			.in('notify_email', emails);
+		if (error) throw error;
+		return new Set((data ?? []).map((result) => normalizeEmail(result.notify_email)));
+	} catch (lookupError) {
+		console.error('Could not check which recipients already took the test', lookupError);
+		return null;
+	}
 }
 
 async function exitUserFromSequence(userId: string, sequenceKey: string, reason: string) {
@@ -258,6 +298,7 @@ async function processClaimedSequenceSends(
 		supabase,
 		claimed.map((row) => row.recipient_email)
 	);
+	const testResultEmails = await loadEnneagramTestResultEmails(supabase, claimed);
 	const summary: SequenceProcessingSummary = {
 		claimed: claimed.length,
 		sent: 0,
@@ -325,7 +366,44 @@ async function processClaimedSequenceSends(
 			}
 		}
 
-		const prepared = prepareSequenceSend(row);
+		// The announcement is only for people who have not taken the test, and it can sit
+		// in the queue for a few hours. Check again right before it goes out.
+		if (row.sequence_key === ENNEAGRAM_TEST_ANNOUNCEMENT_KEY) {
+			if (testResultEmails === null) {
+				await supabase.rpc('retry_or_fail_sequence_send', {
+					p_enrollment_id: row.enrollment_id,
+					p_error: 'Could not check whether the recipient already took the test'
+				});
+				summary.errors++;
+				continue;
+			}
+
+			if (testResultEmails.has(normalizedEmail)) {
+				try {
+					await exitEmailFromSequence(row.recipient_email, row.sequence_key, 'took_test');
+					summary.skipped++;
+				} catch (exitError) {
+					console.error('Failed to exit a test taker from the announcement', exitError);
+					await supabase.rpc('retry_or_fail_sequence_send', {
+						p_enrollment_id: row.enrollment_id,
+						p_error: 'Recipient took the test but could not be exited before send'
+					});
+					summary.errors++;
+				}
+				continue;
+			}
+		}
+
+		const prepared = prepareSequenceSend(
+			TEST_AWARE_SEQUENCE_KEYS.has(row.sequence_key)
+				? {
+						...row,
+						has_enneagram_test_result: testResultEmails
+							? testResultEmails.has(normalizedEmail)
+							: null
+					}
+				: row
+		);
 		let emailSent = false;
 
 		try {

@@ -2,15 +2,19 @@
 //
 // Shared shapes for the Enneagram test result's answer chain (growth bet #1,
 // 2026-11-23): up to three questions answered in a row on the result page, with
-// an email capture after the second take. Server side: $lib/server/enneagramTestChain.
+// an email ask ("Want to know when someone answers you?") under the first take.
+// Server side: $lib/server/enneagramTestChain.
 import type { LiveTake } from '$lib/data/homepageLiveTake';
 import type { LiveTakeTypes } from '$lib/data/homepageLiveTypes';
 import type { TestType } from './content';
 
 /** Questions in a result's answer chain. */
 export const CHAIN_LENGTH = 3;
-/** The email capture shows once this many chain questions are answered. */
-export const CHAIN_CAPTURE_AFTER = 2;
+/**
+ * The email ask shows once this many chain questions are answered. It was 2 until
+ * 2026-12-27: 17 people posted a first take and only 9 a second, so 8 never saw it.
+ */
+export const CHAIN_CAPTURE_AFTER = 1;
 
 export type ChainQuestion = {
 	id: number | null;

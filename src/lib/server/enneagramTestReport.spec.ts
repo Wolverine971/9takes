@@ -127,8 +127,9 @@ describe('buildTestReport: the funnel', () => {
 		const step = (id: string) => report.steps.find((row) => row.id === id);
 		expect(step('intro')).toMatchObject({ saw: 6, leftHere: 1 });
 		expect(step('types')).toMatchObject({ saw: 4, leftHere: 1, medianMs: 120_000 });
-		// Someone mid-test is not a quit yet.
-		expect(step('emotion')).toMatchObject({ saw: 5, leftHere: 0 });
+		// The first question is the opening page plus its in-flow twin. Someone
+		// still on it mid-test is not a quit yet, so only the non-starter left here.
+		expect(step('strength')).toMatchObject({ saw: 4, leftHere: 0 });
 		expect(report.recent.map((row) => row.status)).toContain('going');
 	});
 
@@ -163,10 +164,10 @@ describe('buildTestReport: the funnel', () => {
 				]
 			})
 		);
-		expect(report.steps.find((row) => row.id === 'groundwork')?.saw).toBe(0);
+		expect(report.steps.find((row) => row.id === 'intro')?.saw).toBe(0);
 		expect(report.steps.find((row) => row.id === 'strength')?.saw).toBe(1);
 		expect(report.breakdowns[0].rows[0]).toMatchObject({
-			label: 'Answered the first question inside a celebrity article',
+			label: 'Answered the first question inside an article',
 			opened: 1,
 			finished: 1
 		});
@@ -187,7 +188,11 @@ describe('buildTestReport: the funnel', () => {
 					attempt({}), // a bot: one report, no time on screen
 					attempt({ screen_ms: { intro: 1200 } }), // a misclick
 					attempt({ screen_ms: { intro: 9000 } }), // read the pitch, decided against it
-					attempt({ started_at: ago(599), last_screen: 'groundwork', screen_ms: { intro: 800 } })
+					attempt({
+						started_at: ago(599),
+						last_screen: 'ways',
+						screen_ms: { intro: 800, strength: 4000 }
+					})
 				]
 			})
 		);
@@ -201,7 +206,13 @@ describe('buildTestReport: the funnel', () => {
 		const report = buildTestReport(input({ trackingSince: null }));
 		expect(report.funnel).toMatchObject({ opened: 0, started: 0, finished: 0 });
 		expect(report.funnel.medianFinishMs).toBeNull();
-		expect(report.steps).toHaveLength(7);
+		expect(report.steps.map((row) => row.id)).toEqual([
+			'intro',
+			'strength',
+			'ways',
+			'types',
+			'tiebreak'
+		]);
 		expect(report.weekly).toHaveLength(12);
 		expect(report.recent).toEqual([]);
 	});
@@ -269,6 +280,57 @@ describe('buildTestReport: after the result', () => {
 	});
 });
 
+describe('buildTestReport: the three versions of the top box', () => {
+	it('counts each finisher under the version their page showed, and what they did', () => {
+		const report = buildTestReport(
+			input({
+				results: [
+					result(1, { notify_opted_in_at: ago(400) }),
+					result(2),
+					result(3),
+					result(4),
+					result(5) // finished before the test began: no version recorded
+				],
+				eventsSince: ago(1000),
+				events: [
+					{ result_id: 1, created_at: ago(499), event: 'viewed', detail: 'email' },
+					{ result_id: 2, created_at: ago(499), event: 'viewed', detail: 'send_test' },
+					{ result_id: 2, created_at: ago(498), event: 'test_link_shared', detail: 'copy' },
+					{ result_id: 2, created_at: ago(497), event: 'test_link_shared', detail: 'share' },
+					{ result_id: 3, created_at: ago(499), event: 'viewed', detail: 'send_result' },
+					{ result_id: 3, created_at: ago(496), event: 'account_link_requested', detail: null },
+					{ result_id: 4, created_at: ago(499), event: 'viewed', detail: 'send_result' },
+					{ result_id: 4, created_at: ago(300), event: 'viewed', detail: 'bogus' },
+					{ result_id: 5, created_at: ago(499), event: 'viewed', detail: null }
+				],
+				followResultIds: [4]
+			})
+		);
+
+		expect(report.keep.shown).toBe(4);
+		expect(report.keep.rows.map((row) => [row.variant, row.shown])).toEqual([
+			['email', 1],
+			['send_test', 1],
+			['send_result', 2]
+		]);
+		expect(report.keep.rows[0]).toMatchObject({ leftEmail: 1, sent: 0, askedAccount: 0 });
+		expect(report.keep.rows[1]).toMatchObject({ leftEmail: 0, sent: 1 });
+		expect(report.keep.rows[2]).toMatchObject({ askedAccount: 1, tookTake: 1 });
+
+		const count = (id: string) => report.after.items.find((item) => item.id === id);
+		expect(count('sent_test')).toMatchObject({ count: 1, of: 5 });
+		expect(count('account')).toMatchObject({ count: 1, of: 5 });
+		// Sending the test and asking to save the type both count as using the result.
+		expect(report.after.usedAny).toBe(4);
+	});
+
+	it('is empty before anyone has seen a version', () => {
+		const report = buildTestReport(input({ results: [result(1)] }));
+		expect(report.keep).toMatchObject({ shown: 0 });
+		expect(report.keep.rows).toHaveLength(3);
+	});
+});
+
 describe('buildTestReport: did the result fit', () => {
 	it('counts the last answer each finisher gave, by type and by how they got in', () => {
 		const report = buildTestReport(
@@ -300,7 +362,7 @@ describe('buildTestReport: did the result fit', () => {
 		]);
 		expect(report.fit.bySource).toEqual([
 			{ label: 'Opened the test page', yes: 0, partly: 1, no: 1 },
-			{ label: 'Answered the first question inside a celebrity article', yes: 1, partly: 0, no: 0 }
+			{ label: 'Answered the first question inside an article', yes: 1, partly: 0, no: 0 }
 		]);
 		// Answering the question is not, on its own, using the result.
 		expect(report.after.usedAny).toBe(0);

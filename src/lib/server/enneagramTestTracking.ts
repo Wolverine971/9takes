@@ -19,6 +19,7 @@ import {
 	MAX_SNAPSHOTS,
 	type FitAnswer
 } from '$lib/enneagramTest/attemptTracker';
+import { KEEP_VARIANTS } from '$lib/enneagramTest/keepVariant';
 import { isResultToken } from '$lib/server/enneagramTest';
 import { logger } from '$lib/utils/logger';
 import type { Db } from '$lib/types/db';
@@ -133,7 +134,10 @@ export async function markAttemptFinished(
 
 /** What the result page reports. Details are fixed words, never free text. */
 export const resultEventSchema = z.discriminatedUnion('event', [
-	z.object({ event: z.literal('viewed') }).strict(),
+	// `detail` is which top box they were shown (keepVariant.ts).
+	z.object({ event: z.literal('viewed'), detail: z.enum(KEEP_VARIANTS).optional() }).strict(),
+	// Sent the test, or their result in words, from the top box.
+	z.object({ event: z.literal('test_link_shared'), detail: z.enum(['share', 'copy']) }).strict(),
 	z
 		.object({
 			event: z.literal('exit'),
@@ -147,6 +151,8 @@ export const resultEventSchema = z.discriminatedUnion('event', [
 		})
 		.strict(),
 	z.object({ event: z.literal('saved_to_profile') }).strict(),
+	// Asked for a "Save my type" sign-in link (enneagramTestAccount.ts).
+	z.object({ event: z.literal('account_link_requested') }).strict(),
 	// "Does this fit you?" Tapping again saves a new row; the latest one counts.
 	z.object({ event: z.literal('fit'), detail: z.enum(FIT_ANSWERS) }).strict()
 ]);
@@ -172,7 +178,7 @@ export async function recordResultEvent(
 		const { error } = await db.from('enneagram_test_result_events').insert({
 			result_id: result.id,
 			event: input.event,
-			detail: 'detail' in input ? input.detail : null
+			detail: ('detail' in input ? input.detail : null) ?? null
 		});
 		if (error) throw error;
 		return true;

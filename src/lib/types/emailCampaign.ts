@@ -35,7 +35,8 @@ export type EmailCampaignDetailLink =
 	| '/admin/email-dashboard'
 	| '/admin/welcome-sequence'
 	| '/admin/reactivation-sequence'
-	| '/admin/enneagram-campaign';
+	| '/admin/enneagram-campaign'
+	| '/admin/test-announcement';
 
 export type EmailCampaignOverview = {
 	id: string;

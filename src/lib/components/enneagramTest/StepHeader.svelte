@@ -1,7 +1,7 @@
 <!-- src/lib/components/enneagramTest/StepHeader.svelte -->
 <!--
-  Progress bar + step label + Back for the Enneagram test. The six segments
-  are the real steps of DJ's flow (groundwork → tiebreak), so the numbering
+  Progress bar + step label + Back for the Enneagram test. The segments
+  are the real steps of DJ's flow (your emotion → tiebreak), so the numbering
   carries information.
 -->
 <script lang="ts">
@@ -13,7 +13,7 @@
 </script>
 
 <div class="step-head">
-	<div class="progress" aria-hidden="true">
+	<div class="progress" aria-hidden="true" style:--steps={STEP_LABELS.length}>
 		{#each STEP_LABELS as label, index (label)}
 			<span class="seg" class:on={index <= step}></span>
 		{/each}
@@ -35,7 +35,7 @@
 
 	.progress {
 		display: grid;
-		grid-template-columns: repeat(6, 1fr);
+		grid-template-columns: repeat(var(--steps), 1fr);
 		gap: 4px;
 	}
 

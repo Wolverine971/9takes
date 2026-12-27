@@ -12,6 +12,12 @@
 // call only after requireAdmin.
 import { REPORT_WINDOWS, type ReportWindow } from '$lib/data/enneagramTestReportWindows';
 import { FIT_ANSWERS, type FitAnswer } from '$lib/enneagramTest/attemptTracker';
+import {
+	KEEP_VARIANTS,
+	KEEP_VARIANT_LABELS,
+	isKeepVariant,
+	type KeepVariant
+} from '$lib/enneagramTest/keepVariant';
 import { STEP_LABELS, type Screen } from '$lib/enneagramTest/flow';
 import type { Db } from '$lib/types/db';
 
@@ -72,49 +78,39 @@ export type ResultEventRow = {
 	detail: string | null;
 };
 
-export type StepId =
-	'intro' | 'groundwork' | 'emotion' | 'strength' | 'ways' | 'types' | 'tiebreak';
+export type StepId = 'intro' | 'strength' | 'ways' | 'types' | 'tiebreak';
 
+// The opening page is the first question, so it is step 1. `emotion` is the
+// same question inside the flow (Back, or picking again); `groundwork` is the
+// retired reading step, kept here so older rows still land somewhere.
 const STEPS: { id: StepId; label: string; what: string; screens: Screen[] }[] = [
 	{
 		id: 'intro',
-		label: 'Opening page',
-		what: 'The pitch and the Start button',
-		screens: ['intro']
-	},
-	{
-		id: 'groundwork',
-		label: `1. ${STEP_LABELS[0]}`,
-		what: 'Reads about anger, shame and fear',
-		screens: ['groundwork']
-	},
-	{
-		id: 'emotion',
-		label: `2. ${STEP_LABELS[1]}`,
-		what: 'Picks the emotion that shows up most',
-		screens: ['emotion']
+		label: `1. ${STEP_LABELS[0]} (the opening page)`,
+		what: 'The first question: picks the emotion that shows up most',
+		screens: ['intro', 'emotion', 'groundwork']
 	},
 	{
 		id: 'strength',
-		label: `3. ${STEP_LABELS[2]}`,
+		label: `2. ${STEP_LABELS[1]}`,
 		what: 'Says whether the matching strength fits',
 		screens: ['strength', 'strengthOther', 'mismatch']
 	},
 	{
 		id: 'ways',
-		label: `4. ${STEP_LABELS[3]}`,
+		label: `3. ${STEP_LABELS[2]}`,
 		what: 'Reads how three types handle that emotion',
 		screens: ['ways']
 	},
 	{
 		id: 'types',
-		label: `5. ${STEP_LABELS[4]}`,
+		label: `4. ${STEP_LABELS[3]}`,
 		what: 'Reads the type cards and picks one or two',
 		screens: ['types']
 	},
 	{
 		id: 'tiebreak',
-		label: `6. ${STEP_LABELS[5]}`,
+		label: `5. ${STEP_LABELS[4]}`,
 		what: 'Only shown to people who picked two types',
 		screens: ['tiebreak']
 	}
@@ -146,6 +142,19 @@ export type AfterItem = {
 	count: number;
 	/** How many finished tests this could have happened on. */
 	of: number;
+};
+
+/** One version of the result page's top box (keepVariant.ts) and what its viewers did. */
+export type KeepRow = {
+	variant: KeepVariant;
+	label: string;
+	/** Finishers whose result page showed this version. */
+	shown: number;
+	leftEmail: number;
+	/** Sent or copied the test link (the two "send" versions only). */
+	sent: number;
+	askedAccount: number;
+	tookTake: number;
 };
 
 export type RecentAttempt = {
@@ -197,6 +206,8 @@ export type TestReport = {
 		usedAnyOf: number;
 		items: AfterItem[];
 	};
+	/** The three-way test of the result page's top box. Empty before any view is recorded. */
+	keep: { shown: number; rows: KeepRow[] };
 	/** "Does this fit you?" on the result page. The latest tap per result counts. */
 	fit: FitRow & {
 		/** Finished tests that were shown the question. */
@@ -219,8 +230,10 @@ export type TestReport = {
 
 const SOURCE_LABELS: Record<string, string> = {
 	direct: 'Opened the test page',
-	article_card: 'Answered the first question inside a celebrity article',
-	friend_link: 'Came from a friend’s link'
+	article_card: 'Answered the first question inside an article',
+	friend_link: 'Came from a friend’s link',
+	email: 'Came from one of our emails',
+	share: 'Came from a result someone sent them'
 };
 
 const SECTION_LABELS: Record<string, string> = {
@@ -397,8 +410,19 @@ export function buildTestReport(input: TestReportInput): TestReport {
 	const wentDeeper = new Set<number>();
 	const sharedLink = new Set<number>();
 	const savedToProfile = new Set<number>();
+	const sentTest = new Set<number>();
+	const askedAccount = new Set<number>();
+	const shownVariant = new Map<number, KeepVariant>();
 	for (const event of input.events) {
 		if (!trackedIds.has(event.result_id)) continue;
+		if (
+			event.event === 'viewed' &&
+			isKeepVariant(event.detail) &&
+			!shownVariant.has(event.result_id)
+		)
+			shownVariant.set(event.result_id, event.detail);
+		if (event.event === 'test_link_shared') sentTest.add(event.result_id);
+		if (event.event === 'account_link_requested') askedAccount.add(event.result_id);
 		const made = createdAt.get(event.result_id) ?? 0;
 		if (event.event === 'viewed' && Date.parse(event.created_at) - made >= CAME_BACK_AFTER_MS)
 			cameBack.add(event.result_id);
@@ -469,8 +493,26 @@ export function buildTestReport(input: TestReportInput): TestReport {
 			cameBack.has(id) ||
 			wentDeeper.has(id) ||
 			sharedLink.has(id) ||
-			savedToProfile.has(id)
+			savedToProfile.has(id) ||
+			sentTest.has(id) ||
+			askedAccount.has(id)
 	).length;
+
+	// The top box is a three-way test. Each finisher is counted under the version
+	// their page reported, so results from before the test began are left out.
+	const keepRows: KeepRow[] = KEEP_VARIANTS.map((variant) => {
+		const ids = [...shownVariant].filter(([, shown]) => shown === variant).map(([id]) => id);
+		const count = (set: Set<number>) => ids.filter((id) => set.has(id)).length;
+		return {
+			variant,
+			label: KEEP_VARIANT_LABELS[variant],
+			shown: ids.length,
+			leftEmail: count(leftEmail),
+			sent: count(sentTest),
+			askedAccount: count(askedAccount),
+			tookTake: count(tookTake)
+		};
+	});
 
 	const all = results.length;
 	const items: AfterItem[] = [
@@ -504,6 +546,18 @@ export function buildTestReport(input: TestReportInput): TestReport {
 			id: 'profile',
 			label: 'Saved the type to their profile',
 			count: savedToProfile.size,
+			of: tracked.length
+		},
+		{
+			id: 'sent_test',
+			label: 'Sent the test or their result to someone',
+			count: sentTest.size,
+			of: tracked.length
+		},
+		{
+			id: 'account',
+			label: 'Asked for a sign-in link to save their type',
+			count: askedAccount.size,
 			of: tracked.length
 		}
 	];
@@ -598,6 +652,7 @@ export function buildTestReport(input: TestReportInput): TestReport {
 			usedAnyOf: usedBase.length,
 			items
 		},
+		keep: { shown: shownVariant.size, rows: keepRows },
 		fit: {
 			...fitTotal,
 			of: tracked.length,

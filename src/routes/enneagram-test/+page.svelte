@@ -16,9 +16,9 @@
 
 	const siteUrl = 'https://9takes.com';
 	const pageUrl = `${siteUrl}/enneagram-test`;
-	const pageTitle = 'Free Enneagram Test (No Email, 5 to 10 Minutes) | 9takes';
+	const pageTitle = 'Free Enneagram Test (No Email, About 3 Minutes) | 9takes';
 	const pageDescription =
-		'Find your Enneagram type with a free, emotion-first test. Takes 5 to 10 minutes, no email needed. See your result, then invite a friend to check it.';
+		'Find your Enneagram type with a free, emotion-first test. Takes about 3 minutes, no email needed. See your result, then invite a friend to check it.';
 
 	const faqs = [
 		{
@@ -29,7 +29,7 @@
 		{
 			question: 'How long does the test take?',
 			answer:
-				'About 5 to 10 minutes. Most of that is reading. There are five choices to make, plus a tiebreak if two types sound like you.'
+				'About 3 minutes for most people. You make a handful of choices, plus a tiebreak if two types sound like you.'
 		},
 		{
 			question: 'How accurate is it?',

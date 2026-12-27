@@ -19,6 +19,7 @@ import {
 	PenLine,
 	RefreshCw,
 	Search,
+	Send,
 	Shapes,
 	Target,
 	Users,
@@ -26,6 +27,14 @@ import {
 } from '@lucide/svelte';
 
 type AdminNavHref = Exclude<Extract<RouteId, '/admin' | `/admin/${string}`>, `${string}[${string}`>;
+
+/**
+ * resolve() checks one route at a time, and TypeScript gives up matching a union of more
+ * than 25 routes against it. There are more admin pages than that, so nav links call
+ * `resolve(item.href as OneAdminRoute)`. Every AdminNavHref is a page with no parameters,
+ * so the cast changes nothing at runtime.
+ */
+export type OneAdminRoute = '/admin';
 
 export type AdminNavItem = {
 	href: AdminNavHref;
@@ -95,6 +104,7 @@ export const adminNavGroups = [
 			{ href: '/admin/email-campaigns', label: 'Email campaigns', icon: Target },
 			{ href: '/admin/welcome-sequence', label: 'Welcome sequence', icon: FileText },
 			{ href: '/admin/reactivation-sequence', label: 'Reactivation', icon: RefreshCw },
+			{ href: '/admin/test-announcement', label: 'Test announcement', icon: Send },
 			{ href: '/admin/marketing', label: 'Marketing', icon: Megaphone },
 			{ href: '/admin/brand', label: 'Brand kit', icon: Palette },
 			{ href: '/admin/transactional-emails', label: 'Email templates', icon: FileCode2 }

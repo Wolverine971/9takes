@@ -3,6 +3,7 @@
 //
 // Each step has one job:
 //   1 (day 0):  get the first answer - lowest-friction live question, direct link
+//               (plus a postscript pointing at the test for people who have not taken it)
 //   2 (day 2):  give a portable tool they can use off-platform
 //   3 (day 5):  show real divergence on one question - the Enneagram hook
 //   4 (day 10): ask for their question + honest unsubscribe close
@@ -16,7 +17,23 @@ export const WELCOME_SEQUENCE_KEY = 'welcome_sequence';
 const FAMILY_JOB_QUESTION_URL =
 	'https://9takes.com/questions/what-was-your-job-in-your-family-growing-up';
 const FEAR_QUESTION_URL = 'https://9takes.com/questions/whats-your-biggest-fear';
-const ENNEAGRAM_TEST_URL = 'https://9takes.com/enneagram-test';
+// Every email link to the test carries from=email so the test page can tell where the visit
+// came from. Click tracking adds its utm tags on top.
+export const ENNEAGRAM_TEST_EMAIL_URL = 'https://9takes.com/enneagram-test?from=email';
+
+/**
+ * Marks where the test invite goes in a step. prepareSequenceSend swaps it for
+ * WELCOME_TEST_INVITE when the person has no type on their profile and no test result
+ * under their address, and removes it for everyone else.
+ */
+export const ENNEAGRAM_TEST_INVITE_SLOT = '{{enneagram_test_invite}}';
+
+// Kept to a postscript so step 1 still has one job: the first answer.
+export const WELCOME_TEST_INVITE = {
+	htmlContent: `<p>P.P.S. Don't know your Enneagram type yet? We made our own free test. It takes about 3 minutes and you don't need an email to see your result. <a href="${ENNEAGRAM_TEST_EMAIL_URL}">Take the test</a>.</p>`,
+	plainText: `P.P.S. Don't know your Enneagram type yet? We made our own free test. It takes about 3 minutes and you don't need an email to see your result.
+Take the test: ${ENNEAGRAM_TEST_EMAIL_URL}`
+};
 
 export type WelcomeSequenceContent = {
 	stepNumber: number;
@@ -39,7 +56,8 @@ export const WELCOME_SEQUENCE_CONTENT: WelcomeSequenceContent[] = [
 <p><a class="button" href="${FAMILY_JOB_QUESTION_URL}">Name your job</a></p>
 <p>A few words is enough. The moment you answer, every other take unlocks.</p>
 <p>DJ<br />9takes.com</p>
-<p>P.S. Bonus question for after you answer: are you still doing that job?</p>`,
+<p>P.S. Bonus question for after you answer: are you still doing that job?</p>
+${ENNEAGRAM_TEST_INVITE_SLOT}`,
 		plainText: `Hi {{first_name}},
 
 Welcome to 9takes. One rule here: you answer first, then you see everyone else's takes. No lurking, no reading the room before you commit.
@@ -57,7 +75,9 @@ A few words is enough. The moment you answer, every other take unlocks.
 DJ
 9takes.com
 
-P.S. Bonus question for after you answer: are you still doing that job?`
+P.S. Bonus question for after you answer: are you still doing that job?
+
+${ENNEAGRAM_TEST_INVITE_SLOT}`
 	},
 	{
 		stepNumber: 2,
@@ -112,7 +132,7 @@ DJ
 <p>None of these people are wrong. They're just running different alarm systems. That's the Enneagram in one screenshot: nine types, nine different core fears, and you can usually spot yours in a list like this faster than in any quiz.</p>
 <p>Add yours first. Then see where it lands next to everyone else's.</p>
 <p><a class="button" href="${FEAR_QUESTION_URL}">Answer "What's your biggest fear?"</a></p>
-<p>Want to know which of the nine fears is driving you? <a href="${ENNEAGRAM_TEST_URL}">Take the test</a> after you answer. Your gut response to this question is half the typing work already.</p>
+<p>Want to know which of the nine fears is driving you? <a href="${ENNEAGRAM_TEST_EMAIL_URL}">Take the test</a> after you answer. Your gut response to this question is half the typing work already.</p>
 <p>DJ<br />9takes.com</p>`,
 		plainText: `Hi {{first_name}},
 
@@ -130,7 +150,7 @@ Add yours first. Then see where it lands next to everyone else's.
 
 Answer "What's your biggest fear?": ${FEAR_QUESTION_URL}
 
-Want to know which of the nine fears is driving you? Take the test after you answer: ${ENNEAGRAM_TEST_URL}
+Want to know which of the nine fears is driving you? Take the test after you answer: ${ENNEAGRAM_TEST_EMAIL_URL}
 Your gut response to this question is half the typing work already.
 
 DJ

@@ -567,6 +567,9 @@
 				<span
 					>{selectedPreviewStep.code_managed ? 'Copy managed in code' : 'Copy from database'}</span
 				>
+				{#if selectedPreviewStep.has_test_invite}
+					<span>The P.P.S. about the test only goes to people who have not taken it</span>
+				{/if}
 			</div>
 
 			<div class="email-preview-shell modal-preview-shell">

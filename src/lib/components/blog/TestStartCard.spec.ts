@@ -22,6 +22,21 @@ describe('TestStartCard', () => {
 		]);
 	});
 
+	it('hands off from the person on a celebrity page, and from the topic in a Corner post', () => {
+		const celebrity = render(TestStartCard, { surface: 'celebrity', personName: 'Druski' });
+		expect(celebrity.getByText('That’s Druski. Now you.')).toBeTruthy();
+		celebrity.unmount();
+
+		const corner = render(TestStartCard, {
+			surface: 'corner',
+			lead: 'Reading about the types? Find yours.'
+		});
+		expect(corner.getByText('Reading about the types? Find yours.')).toBeTruthy();
+		// Not a real <h3>: a post's table of contents is built from its h2 and h3.
+		expect(corner.container.querySelector('h2, h3')).toBeNull();
+		expect(corner.getByRole('heading', { level: 3 }).textContent).toContain('Which one shows up');
+	});
+
 	it('reports a tap without saying which answer it was', async () => {
 		const { getByRole } = render(TestStartCard, { surface: 'celebrity', personName: 'Druski' });
 		const link = getByRole('link', { name: /shame/i });

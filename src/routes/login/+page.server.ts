@@ -5,6 +5,7 @@ import { establishSessionFromAuthRedirect } from '$lib/server/authCallback';
 import { getAccountReturnTo } from '$lib/server/accountReturnTo';
 import { consumeApiRateLimit, resolveRateLimitSubject } from '$lib/server/apiRateLimit';
 import { getAuthProtectionState, recordAuthProtectionEvent } from '$lib/server/authProtection';
+import { claimResultForUser } from '$lib/server/enneagramTestAccount';
 import { logger } from '$lib/utils/logger';
 import { verifyRecaptcha } from '$lib/utils/recaptcha';
 import { z } from 'zod';
@@ -31,6 +32,14 @@ export const load: PageServerLoad = async (event) => {
 	if (!user && redirectResult.exchanged) {
 		const refreshed = await event.locals.safeGetSession();
 		user = refreshed.user;
+	}
+
+	// Someone who asked to save their Enneagram test type and just opened the
+	// emailed link goes back to their result, with the type on their profile.
+	const claimedResultPath =
+		user?.id && redirectResult.exchanged ? await claimResultForUser(event) : null;
+	if (claimedResultPath) {
+		throw redirect(303, claimedResultPath);
 	}
 
 	// redirect user if logged in (also covers a just-confirmed signup)

@@ -2895,6 +2895,10 @@ export type Database = {
       }
       enneagram_test_results: {
         Row: {
+          account_email: string | null
+          account_linked_at: string | null
+          account_requested_at: string | null
+          account_user_id: string | null
           created_at: string
           display_name: string | null
           emotion: string
@@ -2911,6 +2915,10 @@ export type Database = {
         }
         ComputedFields: never
         Insert: {
+          account_email?: string | null
+          account_linked_at?: string | null
+          account_requested_at?: string | null
+          account_user_id?: string | null
           created_at?: string
           display_name?: string | null
           emotion: string
@@ -2926,6 +2934,10 @@ export type Database = {
           updated_at?: string
         }
         Update: {
+          account_email?: string | null
+          account_linked_at?: string | null
+          account_requested_at?: string | null
+          account_user_id?: string | null
           created_at?: string
           display_name?: string | null
           emotion?: string

@@ -1,0 +1,1257 @@
+{
+  "schema_version": 3,
+  "subject": "Justin-Timberlake",
+  "profile_format": "standard",
+  "status": "ready",
+  "research_tasks": [
+    "Before publishing any series dialogue verbatim, replay the relevant episode against its captions. Use the scene locators and distinguish separate questions.",
+    "Recheck any current touring or alcohol statement, then run expanded review on the future draft. Do not treat the commentary as corroboration."
+  ],
+  "accuracy_checked_at": "2026-12-27",
+  "risks": {
+    "sensitive_allegations": true,
+    "contested_typing": true,
+    "historical_source_uncertainty": false,
+    "major_thesis_change": false
+  },
+  "sources": [
+    {
+      "id": "pop",
+      "url": "https://www.theguardian.com/music/2003/jan/31/artsfeatures.shopping",
+      "title": "'Pop? It's the most cutthroat business there is' | Music | The Guardian",
+      "speaker": "Simon Hattenstone with Justin Timberlake",
+      "date": "2003-01-31",
+      "locator": "School grades, forgiveness, then identity and Justified",
+      "excerpt": "I think this album has established my identity.",
+      "context": "At 22, connects work and identity and recognizes that perfection spills into relationships. He also says he made a record for himself.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "dazed",
+      "url": "https://www.dazeddigital.com/music/article/17406/1/booty-cool",
+      "title": "Booty Cool | Dazed",
+      "speaker": "Kevin Amato with Timberlake",
+      "date": "2006-09",
+      "locator": "Michael Jackson question, Justified sequel, car test near end",
+      "excerpt": "Always do the car test",
+      "context": "Interview from the 2006 issue, posted 2013-09-30. He and Trace audition rough mixes in the car. He wants to move people and try a new sound.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "gq11",
+      "url": "https://www.gq-magazine.co.uk/article/gq-music-justin-timberlake-interview",
+      "title": "Justin Timberlake interview - GQ Music | British GQ | British GQ",
+      "speaker": "Jonathan Heaf, Trace Ayala, Craig Brewer and Timberlake",
+      "date": "2012-03-29",
+      "locator": "Breakfast with Ayala, Grammy aftermath, Brewer on Black Snake Moan",
+      "excerpt": "Justin is ridiculously competitive.",
+      "context": "Archive from the 49th Grammys period in 2007, subsequently posted online. A longtime friend describes him, a director remembers him. Treat the star's numerical boasts as rhetoric.",
+      "kind": "testimony",
+      "access": "opened"
+    },
+    {
+      "id": "wait",
+      "url": "https://pitchfork.com/news/42848-timberlake-explains-absence-from-music/",
+      "title": "Timberlake Explains Absence From Music | Pitchfork",
+      "speaker": "Tom Breihan quoting Timberlake in Playboy",
+      "date": "2011-06-15",
+      "locator": "Second long quotation on touring and conviction",
+      "excerpt": "without that conviction",
+      "context": "He was willing to leave music on hold while acting. The interview is quoted in a separate publication.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "vf",
+      "url": "https://www.vanityfair.com/hollywood/2011/07/justin-timberlake-201107",
+      "title": "Justin Timberlake: A Free Man in L.A. | Vanity Fair",
+      "speaker": "Vanessa Grigoriadis with Timberlake, David Fincher and Cameron Diaz",
+      "date": "2011-07-01",
+      "locator": "Museum, motel TV and Disney cancellation, Janet and film discussion",
+      "excerpt": "I probably should have been more pro-artist",
+      "context": "Fincher wanted someone who commanded attention. Diaz retrospectively stresses belonging. Timberlake describes an earlier wish to please everyone. Diaz did not witness his Disney childhood.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "guardian",
+      "url": "https://www.theguardian.com/music/2011/sep/04/justin-timberlake-interview-friends-with-benefits",
+      "title": "Justin Timberlake interview: 'I can count my friends on one hand' | Justin Timberlake | The Guardian",
+      "speaker": "Rachel Cooke with Timberlake",
+      "date": "2011-09-03",
+      "locator": "Search for quick outs, then the final question about happiness",
+      "excerpt": "In my 20s, what I did was who I was. I don't feel that way any more.",
+      "context": "US date displayed, UK edition dated Sep 4. Retrospective account of reviewing shows immediately on the bus. He explicitly qualifies his old identification with work.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "gq13",
+      "url": "https://www.gq.com/story/justin-timberlake-men-of-the-year-hashtag",
+      "title": "Justin Timberlake - GQ Men of the Year 2013 - #Hashtag | GQ",
+      "speaker": "Amy Wallace with Timberlake, Ethan and Joel Coen",
+      "date": "2013-11-11",
+      "locator": "FedExForum opening through lights, Cannes, apology near end",
+      "excerpt": "I have the number one album this week",
+      "context": "Observed interview after reviews of Runner Runner and the second 20/20 installment. He also objects to the unfairness of being told to quit. He apologizes for the tangent.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "song",
+      "url": "https://www.vice.com/en/article/chris-stapleton-interview-2015/",
+      "title": "Country Superstar Chris Stapleton's Still Got the Blues",
+      "speaker": "Annalise Domenighini with Chris Stapleton",
+      "date": "2015-12-18",
+      "locator": "Last two questions about Timberlake",
+      "excerpt": "we still talk to each other",
+      "context": "Stapleton locates their friendship before their 2015 CMA performance. A separate voice from a collaborator during the period.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "demme",
+      "url": "https://www.thewrap.com/justin-timberlake-gets-the-jonathan-demme-treatment-in-toronto/",
+      "title": "Justin Timberlake Gets the Jonathan Demme Treatment in Toronto - TheWrap",
+      "speaker": "TheWrap reporting from Toronto with Timberlake",
+      "date": "2016-09-13",
+      "locator": "Premiere remarks and observations of concert film",
+      "excerpt": "I usually get to hide behind a character.",
+      "context": "The film critic sees deliberate presentation even in the friendly backstage footage. The premiere quote is about a concert movie.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "trolls",
+      "url": "https://www.abc.net.au/news/2016-11-21/timberlake-on-trolls,-embracing-failure-and-coming/8044294",
+      "title": "Timberlake on Trolls, embracing failure and coming to terms with his career - ABC News",
+      "speaker": "Leigh Sales with Timberlake",
+      "date": "2016-11-21",
+      "locator": "Last questions on failure, career ownership and writing music",
+      "excerpt": "That it belongs to everybody else.",
+      "context": "Describes the tension between ownership and public expectations and the pleasure of musical connection. Use the response to Sales, not a mislabeled question in the transcript.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "father",
+      "url": "https://www.etonline.com/news/209808_justin_timberlake_talks_childhood_trauma_growing_up_famous",
+      "title": "Justin Timberlake Talks 'Childhood Trauma' Growing Up Famous, Insecurities About Raising Son Silas | Entertainment Tonight",
+      "speaker": "Antoinette Bueno quoting Timberlake in The Hollywood Reporter",
+      "date": "2017-02-08",
+      "locator": "First eight months with Silas, just after the floodgates remark",
+      "excerpt": "At first, it broke me down",
+      "context": "A pre-series account of feeling overwhelmed as a new father. A report of a cover interview, not a new interview by ET.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "proud",
+      "url": "https://www.usmagazine.com/celebrity-news/news/justin-timberlake-adorably-says-hes-so-proud-of-jessica-biel-w504700/",
+      "title": "Justin Timberlake Adorably Says He's ‘So Proud’ of Jessica Biel | Us Weekly",
+      "speaker": "Stephanie Webber quoting Timberlake",
+      "date": "2017-09-21",
+      "locator": "Post about the finale of The Sinner",
+      "excerpt": "so proud of my wife",
+      "context": "A public expression of support. Gives no information about care arrangements.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "berk",
+      "url": "https://www.berklee.edu/news/justin-timberlake-talks-songwriting-secrets-cliches-and-earrings",
+      "title": "Justin Timberlake Talks Songwriting Secrets, Clichés, and Earrings | Berklee",
+      "speaker": "Bryan Parys reporting Timberlake's Berklee talk",
+      "date": "2019-05-17",
+      "locator": "Ear piercing, Max Martin and section on failure",
+      "excerpt": "dare to suck",
+      "context": "He describes family play, a demanding apprenticeship and permission to fail during composition. Teaching advice may be aspirational.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "jess",
+      "url": "https://www.backstage.com/magazine/article/jessica-biel-sinner-bombed-frozen-audition-career-needed-kick-962/",
+      "title": "Jessica Biel on ‘The Sinner,’ Her Bombed ‘Frozen’ Audition + Why Her Career Needed a ‘Kick in the Ass’",
+      "speaker": "Benjamin Lindsay with Jessica Biel",
+      "date": "2020-06-04",
+      "locator": "Her credits and the work of producing The Sinner",
+      "excerpt": "I just didn’t see myself in there",
+      "context": "Date is the page update. Biel wanted different parts and describes producing, casting and rewriting. Her professional story in her own voice.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "tim",
+      "url": "https://www.musicradar.com/news/timbaland-justin-timberlake-greatest-songs",
+      "title": "Timbaland chats to Justin Timberlake about how they produced some of their greatest songs: “He started humming and I’m like ‘Oh, this is it. He the one. Like Neo.’” | MusicRadar",
+      "speaker": "Ben Rogerson quoting Timbaland and Timberlake",
+      "date": "2023-02-23",
+      "locator": "Beatboxing on Cry Me a River and the vocal choice on My Love",
+      "excerpt": "He sang slow, which I wasn’t expecting.",
+      "context": "Two collaborators recall a joint session. Shared recollections, no claim of sole authorship.",
+      "kind": "testimony",
+      "access": "opened"
+    },
+    {
+      "id": "plea",
+      "url": "https://abc7ny.com/post/singer-justin-timberlake-expected-sag-harbor-village-court-take-plea-deal-dwi-case/15298318/",
+      "title": "Justin Timberlake arrest: Singer pleads guilty to lesser charge in Sag Harbor DWI case, speaks out against drunk driving - ABC7 New York",
+      "speaker": "Eyewitness News and Timberlake outside court",
+      "date": "2024-09-13",
+      "locator": "Sag Harbor disposition and public statement",
+      "excerpt": "driving while ability impaired",
+      "context": "Contemporaneous court reporting. Distinguish the initial DWI charge from the lesser plea and the required public statement.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "ns",
+      "url": "https://www.complex.com/music/a/alex-ocho/nsync-recall-animosity-justin-timberlake-solo-career",
+      "title": "NSYNC Recall Feeling ‘Animosity’ at Justin Timberlake’s Solo Career",
+      "speaker": "Alex Ocho quoting Lance Bass, Chris Kirkpatrick and Johnny Wright",
+      "date": "2024-11-13",
+      "locator": "Larger Than Life, hiatus and six-month expectation",
+      "excerpt": "But, tell us that.",
+      "context": "Earlier documentary, separate from the Apple series. Bandmates describe a communication gap, and the manager explains commercial pressures. Their label supplied the timeline.",
+      "kind": "testimony",
+      "access": "opened"
+    },
+    {
+      "id": "biel2",
+      "url": "https://tomandlorenzo.com/2025/05/the-better-sister-star-jessica-biel-covers-instyles-summer-issue/",
+      "title": "THE BETTER SISTER Star Jessica Biel Covers INSTYLE's Summer Issue - Tom + Lorenzo",
+      "speaker": "Jessica Biel, quoted from InStyle",
+      "date": "2025-05-19",
+      "locator": "Relationship and trading off work and childcare",
+      "excerpt": "we try to have one of us working full time",
+      "context": "A separate account before the series. She describes mutual understanding and exceptions. A 2025 statement made after filming The Better Sister.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "lyme",
+      "url": "https://pitchfork.com/news/justin-timberlake-opens-up-about-lyme-disease-diagnosis-as-world-tour-comes-to-an-end/",
+      "title": "Justin Timberlake Opens Up About Lyme Disease Diagnosis as World Tour Comes to an End | Pitchfork",
+      "speaker": "Matthew Strauss quoting Timberlake's statement",
+      "date": "2025-07-31",
+      "locator": "Tour-end post, decision to continue",
+      "excerpt": "the joy that performing brings me",
+      "context": "He reports illness and his decision to continue. His explanation of a choice, never a psychological explanation of symptoms.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "risk",
+      "url": "https://www.iheart.com/content/2026-11-06-justin-timberlake-recalls-being-told-one-of-his-biggest-hits-wasnt-going-to-work/",
+      "title": "Justin Timberlake Recalls Being Told One Of His Biggest Hits 'Wasn't Going To Work' | iHeart",
+      "speaker": "Sarah Tate quoting Timberlake on Complex Re-Rank",
+      "date": "2026-11-06",
+      "locator": "Ranking SexyBack, label objections",
+      "excerpt": "I didn't want them to know it was me.",
+      "context": "Retrospective account of deliberately changing the vocal sound. Compare the contemporary Dazed interview and the executive's recollection in episode 3.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "applepr",
+      "url": "https://www.apple.com/tv-pr/news/2026/11/apple-tv-announces-new-four-part-documentary-event-timberlake-directed-by-academy-award-winner-fisher-stevens/",
+      "title": "Apple TV announces four-part documentary event “TIMBERLAKE” - Apple TV Press",
+      "speaker": "Apple TV",
+      "date": "2026-11-23",
+      "locator": "Announcement, schedule and production credits",
+      "excerpt": "the finale on Wednesday, December 23, 2026",
+      "context": "Official four-part release schedule. The series is a Live Nation Studios presentation, with several people from his team involved. Promotional material.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "nineties",
+      "url": "https://www.thisjust-in.com/timberlake-episodes-1-2-recap/",
+      "title": "TIMBERLAKE Episodes 1 and 2 Recap: What the Docuseries Shows",
+      "speaker": "This Just-In, Timberlake and bandmates",
+      "date": "2026-12-11",
+      "locator": "Childhood footage, NSYNC and the VMAs, going solo",
+      "excerpt": "I’ve always felt guilt about my success outside of the group.",
+      "context": "Fan-oriented episode guide, updated after release. Use to locate the sequence. Test the account against Bass and Kirkpatrick in 2024.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "la",
+      "url": "https://www.latimes.com/entertainment-arts/story/2026-12-11/what-justin-timberlake-doc-says-about-britney-spears-janet-jackson",
+      "title": "What Justin Timberlake doc says about Britney Spears, Janet Jackson - Los Angeles Times",
+      "speaker": "Emily St. Martin with accounts from Timberlake and Jackson",
+      "date": "2026-12-11",
+      "locator": "Video impact, Hot 97, later success, and Grammys sections",
+      "excerpt": "I should have just never said anything.",
+      "context": "The interviewer raises two different questions about Spears. Includes archival Jackson testimony about unequal consequences and the onstage 2024 statement.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "jan",
+      "url": "https://abcnews.com/culture/story/janet-jackson-justin-timberlake-treated-unfairly-after-super/?id=138847634",
+      "title": "Janet Jackson says Justin Timberlake Super Bowl backlash was 'unfair' - ABC News",
+      "speaker": "Katie Kindelan quoting Janet Jackson and Timberlake",
+      "date": "2026-12-11",
+      "locator": "Media reaction and Grammy attendance",
+      "excerpt": "Neither did I",
+      "context": "Jackson calls treatment unfair to both. He considers the option of skipping the ceremony.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "spears",
+      "url": "https://www.thewrap.com/culture-lifestyle/culture/britney-spears-addresses-justin-timberlake-docuseries-aooketv/",
+      "title": "Britney Spears Addresses Justin Timberlake Doc With Telling Passage From Her Memoir",
+      "speaker": "Lawrence Yee quoting Britney Spears",
+      "date": "2026-12-11",
+      "locator": "Passage about the lookalike and news coverage",
+      "excerpt": "a woman who looks like me",
+      "context": "Memoir excerpt on how she experienced coverage, reported in connection with a social post. Do not infer the intent of a post.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "smart",
+      "url": "https://www.youtube.com/watch?v=Bn0XQxziAkQ",
+      "title": "Justin Timberlake | SmartLess",
+      "speaker": "Timberlake with Jason Bateman, Sean Hayes and Will Arnett",
+      "date": "2026-12-14",
+      "locator": "15:08, 21:50 to 22:50, 38:25 to 39:05, 47:17 to 53:50",
+      "excerpt": "finding my footing with my father",
+      "context": "Official upload captions. Church, introversion, reenacting sketches with his father, public persona and what speaking to Stevens cost him. Same release campaign, different interview.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "keke",
+      "url": "https://www.youtube.com/watch?v=v90-rPV8oJ8",
+      "title": "Justin Timberlake on Child Stardom, Public Mistakes & Accountability",
+      "speaker": "Keke Palmer and Timberlake",
+      "date": "2026-12-15",
+      "locator": "19:14, 29:04, 30:38, 47:48 to 53:33, 58:18 to 1:05:40, 1:26:10 to 1:34:30",
+      "excerpt": "Maybe my self-esteem, maybe my purpose, maybe my place in the world.",
+      "context": "Official upload captions. Palmer supplies the frame about safety, presses on impact and closes with her own analysis. Retain his uncertainty and distinguish her words from his. The 44-minute teaser repeats later material.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "ep3",
+      "url": "https://www.thisjust-in.com/timberlake-episode-3-recap/",
+      "title": "TIMBERLAKE Episode 3 Recap: FutureSex/LoveSounds to 20/20",
+      "speaker": "This Just-In quoting Biel and Timberlake",
+      "date": "2026-12-18",
+      "locator": "Blue Ocean Floor, Social Network and fatherhood sections",
+      "excerpt": "I didn't expect it at home.",
+      "context": "Scene index for chapter 3, including Barry Weiss and Randy Timberlake. Use as a locator. Confirm quotes elsewhere.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "safe",
+      "url": "https://capsulenz.com/do/television-and-movies/timberlake-episode-3/",
+      "title": "Timberlake Episode 3 Full recap: A Tragic Twist | Capsule NZ",
+      "speaker": "Alice Hampson quoting Timberlake",
+      "date": "2026-12-18",
+      "locator": "After the tour rehearsal montage, before Biel's summer dilemma",
+      "excerpt": "The more success that comes with it, the more I feel safe",
+      "context": "Reviewer quotes episode 3. The explanation she proposes is hers. Palmer separately asks him what he meant.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "scary",
+      "url": "https://www.usmagazine.com/celebrity-moms/news/justin-timberlake-jessica-biel-detail-scary-parenting-woes/",
+      "title": "Justin Timberlake, Jessica Biel Detail 'Scary' Parenting Woes",
+      "speaker": "Miranda Siwak quoting Timberlake and Biel",
+      "date": "2026-12-18",
+      "locator": "Episode 3, immediately after kids as a mirror",
+      "excerpt": "I can’t just work on this and get better at it.",
+      "context": "His sense of ineptitude and her memory of being left with the baby. Both retrospective. Do not use anonymous commentary below.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "ind",
+      "url": "https://www.independent.co.uk/life-style/jessica-biel-justin-timberlake-documentary-b3105367.html",
+      "title": "Jessica Biel ‘wanted to choke’ Justin Timberlake when he was ‘disappearing’ after birth of their first child | The Independent",
+      "speaker": "Caitlin Hornik quoting Biel and Timberlake",
+      "date": "2026-12-18",
+      "locator": "First child and drawing away",
+      "excerpt": "I’d never felt so inept.",
+      "context": "Same documentary scene, wording varies slightly. A second transcription, not another witness.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "biel",
+      "url": "https://www.usmagazine.com/entertainment/news/justin-timberlake-felt-abandoned-when-jessica-biel-skipped-tour/",
+      "title": "Justin Timberlake Felt ‘Abandoned’ When Jessica Biel Skipped Tour",
+      "speaker": "Yana Grebenyuk quoting Biel and Timberlake",
+      "date": "2026-12-18",
+      "locator": "Eight-episode offer through discussion of Europe",
+      "excerpt": "I didn’t just feel one thing, but I felt abandoned again.",
+      "context": "Both encouragement and hurt are in the scene. Use Apple for the official episode release date.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "var",
+      "url": "https://www.thewrap.com/creative-content/tv-shows/justin-timberlake-was-unhappy-with-parts-of-his-doc-but-had-no-final-cut/",
+      "title": "Justin Timberlake Documentary: He Had No Final Cut",
+      "speaker": "Brian Galindo quoting Fisher Stevens on Entertainment Tonight",
+      "date": "2026-12-19",
+      "locator": "First screening and edit requests",
+      "excerpt": "he would not have final cut",
+      "context": "A second appearance by the same director. No evidence that any particular marital exchange was a requested cut.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "inside",
+      "url": "https://au.variety.com/2026/music/global/timberlake-director-justin-trust-sexual-abuse-dui-43981/",
+      "title": "Inside 'Timberlake'",
+      "speaker": "Director Fisher Stevens interviewed by Variety",
+      "date": "2026-12-23",
+      "locator": "Palmer set, final cut, Britney outreach and Chicago interview",
+      "excerpt": "He knew everybody’s name.",
+      "context": "Stevens describes his prior relationship, Live Nation financing, the exception for the children, sensitive disclosure, and keeping the Chicago appointment. He also says he chose not to seek Spears' participation.",
+      "kind": "primary",
+      "access": "opened"
+    },
+    {
+      "id": "news",
+      "url": "https://www.washingtonpost.com/national/2026/12/23/justin-timberlake-documentary-key-moments/db965b10-fef3-11f1-80de-af242cb53285_story.html",
+      "title": "6 major revelations from Apple TV's Justin Timberlake docuseries - The Washington Post",
+      "speaker": "Maria Sherman",
+      "date": "2026-12-23",
+      "locator": "Tour, NSYNC absences, Spears and Jackson",
+      "excerpt": "This is my last world tour",
+      "context": "Reports the finale and omissions from the film. Describes differing accounts and professional consequences. Do not turn a stated intention into a settled future.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "mom",
+      "url": "https://www.theguardian.com/music/2026/dec/23/justin-timberlake-reflects-further-on-alleged-abuse-as-a-toddler-i-was-having-destructive-thoughts",
+      "title": "Justin Timberlake reflects further on alleged abuse as a toddler: ‘I was having destructive thoughts’ | Music | The Guardian",
+      "speaker": "Ben Beaumont-Thomas quoting Timberlake and his family",
+      "date": "2026-12-23",
+      "locator": "Daycare background, anger at father, phone call and tour invitation",
+      "excerpt": "I started trying to really put myself in",
+      "context": "Updated Dec 23. Keep abuse as his disclosure and evolving views as his account. The article distinguishes allegations from legal outcomes.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "finale",
+      "url": "https://www.washingtonpost.com/entertainment/tv/2026/12/23/timberlake-finale-addresses-controversies-leaves-unanswered-questions/",
+      "title": "The ‘Timberlake’ finale addresses controversies, but leaves unanswered questions - The Washington Post",
+      "speaker": "Emily Yahr",
+      "date": "2026-12-23",
+      "locator": "Opening on Spears' revised post and last half on the finale",
+      "excerpt": "I guess I thought talking about this would make me look weak",
+      "context": "Separates his statements about change from unanswered questions. Describes the sequence of edits to Spears' post.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "alcohol",
+      "url": "https://au.variety.com/2026/music/news/justin-timberlake-struggles-alcohol-cheating-dui-arrest-43972/",
+      "title": "Justin Timberlake Opens Up About How His Struggles With Alcohol Led to Cheating Allegations and DUI Arrest",
+      "speaker": "Variety quoting Biel, Timberlake and Stevens",
+      "date": "2026-12-23",
+      "locator": "New Orleans photographs and Chicago interview",
+      "excerpt": "The issue for me was the drinking",
+      "context": "All three accounts come from the same episode. The article headline uses DUI loosely. Use court reporting for the legal terms.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "race",
+      "url": "https://au.rollingstone.com/music/music-features/justin-timberlake-documentary-wasnt-meant-to-redeem",
+      "title": "Justin Timberlake’s Doc Wasn’t a Redemption Arc, But Maybe That Was the Point",
+      "speaker": "Larisha Paul",
+      "date": "2026-12-24",
+      "locator": "Kudelka's dance story, 2021 apology, Jackson's own documentary",
+      "excerpt": "dissecting everything that just happened to him",
+      "context": "A sympathetic critical reading. Includes a recollection from Janet Jackson's earlier documentary distinct from her new interview.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "rev",
+      "url": "https://au.variety.com/2026/music/global/timberlake-finale-review-justin-timberlake-apple-tv-44013/",
+      "title": "Why 'Timberlake' Didn't Rescue Justin Timberlake's Problematic Reputation",
+      "speaker": "Variety television critic",
+      "date": "2026-12-24",
+      "locator": "Chicago interview and last four paragraphs",
+      "excerpt": "he wouldn’t make the same decision today",
+      "context": "Skeptical reading of responses to criticism. Claims about bargaining leverage or intended redemption are critical conjecture.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "video",
+      "url": "https://www.youtube.com/watch?v=g6TZbat2gXQ",
+      "title": "Jessica Biel and The Cost of Being Justin Timberlake’s Wife (Documentary Deep Dive)",
+      "speaker": "Angela, narrator, intercut guests",
+      "date": "2026-12-25",
+      "locator": "00:00 to 20:55, especially 3:14, 5:49, 9:27, 13:03 and 18:12",
+      "excerpt": "inequality of ambition",
+      "context": "Requested commentary. The 654 public caption segments combine host, reenactments and inserted clips. Useful for reception and reporting leads only.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "last",
+      "url": "https://www.complex.com/music/a/treyalston/justin-timberlake-world-tour-forget-tomorrow",
+      "title": "Justin Timberlake Says He Won’t Do Another World Tour to Focus on Family",
+      "speaker": "Trey Alston quoting Timberlake",
+      "date": "2026-12-27",
+      "locator": "Announcement and touring pace",
+      "excerpt": "no longer interested in maintaining such a demanding touring schedule",
+      "context": "Another report of the finale. Do not use unsourced reunion speculation.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "photo",
+      "url": "https://abcnews.com/culture/story/justin-timberlake-breaks-silence-hand-holding-photo-costar/?id=67509011",
+      "title": "Justin Timberlake breaks silence on hand-holding photo with costar Alisha Wainwright - ABC News",
+      "speaker": "Megan Stone quoting Timberlake",
+      "date": "2019-12-04",
+      "locator": "Written response to the New Orleans photographs",
+      "excerpt": "strong lapse in judgment",
+      "context": "Acknowledges poor judgment and denies anything further. A public statement, not an independent account of private events.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "apol",
+      "url": "https://www.latimes.com/entertainment-arts/music/story/2021-02-12/justin-timberlake-apology-britney-spears-documentary",
+      "title": "Justin Timberlake apologizes to Britney Spears, Janet Jackson - Los Angeles Times",
+      "speaker": "Christi Carras quoting Timberlake",
+      "date": "2021-02-12",
+      "locator": "Statement after Framing Britney Spears",
+      "excerpt": "I know I failed",
+      "context": "He names Spears and Jackson and describes structural advantages for white men. Neither intent nor subsequent repair can be measured by a post.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "memoir",
+      "url": "https://time.com/6325780/britney-spears-justin-timberlake-relationship-timeline/",
+      "title": "Britney Spears and Justin Timberlake Relationship Timeline",
+      "speaker": "Cady Lang quoting Britney Spears",
+      "date": "2023-10-19",
+      "locator": "October 2023 section, memoir excerpt",
+      "excerpt": "If it had been left up to me alone, I never would have done it.",
+      "context": "Spears describes her own preference and how she understood his. A different record from his interviews. Avoid assigning coercion or motives.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "away",
+      "url": "https://www.usmagazine.com/entertainment/news/jessica-biel-gets-pissed-about-justin-timberlake-touring/",
+      "title": "Jessica Biel Gets 'Pissed' About Justin Timberlake Touring",
+      "speaker": "Meredith Nardino quoting Jessica Biel",
+      "date": "2026-12-11",
+      "locator": "Opening account of episode 1",
+      "excerpt": "Do they need their dad more?",
+      "context": "Question about their children, respect for his work and anger at the schedule. No conclusion about the children.",
+      "kind": "secondary",
+      "access": "opened"
+    },
+    {
+      "id": "act",
+      "url": "https://www.eonline.com/news/1438926/justin-timberlake-admits-jessica-biels-jealousy-was-challenging",
+      "title": "Justin Timberlake Admits Jessica Biel’s Jealousy Was \"Challenging\"",
+      "speaker": "Gibson Johns quoting Biel and Timberlake",
+      "date": "2026-12-18",
+      "locator": "Fincher casting, hard conversations and scheduling",
+      "excerpt": "I didn’t expect it at home",
+      "context": "Biel describes her ambitions, attempts to avoid overlapping big productions, and times the tour must come first. Use Apple's announced release day.",
+      "kind": "secondary",
+      "access": "opened"
+    }
+  ],
+  "claims": [
+    {
+      "id": "show",
+      "claim": "Fisher Stevens directed four Apple TV episodes. The first two premiered December 11, the third December 18 and the finale December 23, 2026.",
+      "passage": "",
+      "class": "observed",
+      "source_ids": [
+        "applepr"
+      ],
+      "inference": "The release makes the long record newly relevant.",
+      "alternative": "Some US coverage labels episode 3 December 17. Use Apple's announced dates.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "kid",
+      "claim": "He recalls wanting the auditions himself, losing on Star Search and seeing a Mickey Mouse Club audition notice on the trip back. Performing helped the shy child connect.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "vf",
+        "guardian",
+        "smart"
+      ],
+      "inference": "There was pleasure in the work before global fame.",
+      "alternative": "Family support, training and access also mattered. Do not invent a parent who demanded perfection.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "belong",
+      "claim": "Cameron Diaz later described the loss of belonging when the Disney show ended. He remembers hoping to make a duo with JC Chasez.",
+      "passage": "",
+      "class": "third_party",
+      "source_ids": [
+        "vf",
+        "nineties",
+        "news"
+      ],
+      "inference": "Early performance offered companionship and a place to fit.",
+      "alternative": "Diaz is interpreting a period before she knew him. Chasez appears in footage but gives no sit-down interview in the series.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "feedback",
+      "claim": "As the youngest member of *NSYNC he watched a recording immediately on the bus and made notes for bandmates and lighting staff.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "guardian"
+      ],
+      "inference": "Practice meant taking responsibility for the entire experience.",
+      "alternative": "He credits athletic training. This tells us about method, not a motive by itself.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "grade",
+      "claim": "He remembered a single school B and identified forgiveness as difficult when his artistic standards followed him home.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "pop"
+      ],
+      "inference": "He noticed the spillover himself at 22.",
+      "alternative": "The exchange is playful. A strict internal standard would fit Type 1 too.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "identity",
+      "claim": "He credited Justified with establishing his identity. In 2011 he described his twenties as a time when work and self were fused, and explicitly said that had changed.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "pop",
+        "guardian"
+      ],
+      "inference": "There is direct first-person support for a historical Type 3 pattern.",
+      "alternative": "He described his younger self, a public identity and a new sense of freedom. Preserve that change.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "peer",
+      "claim": "Childhood friend Trace Ayala remembered clashes with other friends who competed with Justin. Craig Brewer recalled a skeptical crew member being won over in one take.",
+      "passage": "",
+      "class": "third_party",
+      "source_ids": [
+        "gq11"
+      ],
+      "inference": "A competitive streak has witnesses outside the later film.",
+      "alternative": "Ayala was also a business partner. Neither witness can explain the whole personality.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "joy",
+      "claim": "He tested rough mixes by driving with Trace, describes learning from Max Martin and lets collaborators try embarrassing ideas.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "dazed",
+        "berk",
+        "smart"
+      ],
+      "inference": "The work itself offers discovery and friendship.",
+      "alternative": "Recollections and advice can idealize a work environment.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "ear",
+      "claim": "Timbaland heard a fast moving beat and was surprised by how slowly Timberlake sang over it on My Love.",
+      "passage": "",
+      "class": "third_party",
+      "source_ids": [
+        "tim"
+      ],
+      "inference": "A specific musical decision shows his gift for responding to another person.",
+      "alternative": "The record is a collaboration. Credit the beat and the particular vocal choice separately.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "risk",
+      "claim": "He resisted a repeat of Justified. He and executive Barry Weiss separately recall label doubts about SexyBack and his changed sound.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "dazed",
+        "risk",
+        "ep3"
+      ],
+      "inference": "He can risk recognition to make the sound he wants.",
+      "alternative": "A new image also sells records. Later success can tidy the story of a risky choice.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "pause",
+      "claim": "In 2011 he spoke of needing real conviction before repeating an album on tour and of taking time off. He even floated one more big tour.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "wait",
+        "vf",
+        "guardian"
+      ],
+      "inference": "He has slowed down and meant it at several different ages.",
+      "alternative": "He remained active in film. A pause in one field is not inactivity.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "friends",
+      "claim": "Chris Stapleton recalls a pre-CMA friendship. Timberlake remembers playing SNL characters with family as part of finding his footing with his father, and later treasured a silly Michael McDonald bit with Fallon.",
+      "passage": "",
+      "class": "third_party",
+      "source_ids": [
+        "song",
+        "gq13",
+        "smart"
+      ],
+      "inference": "Performance sometimes was the relationship itself.",
+      "alternative": "No reconstruction of a specific family holiday. This does not establish closeness through every year.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "band",
+      "claim": "Bass expected a return after a label discussion. Kirkpatrick remembered resentment. Timberlake later spoke about guilt at his success away from the group.",
+      "passage": "",
+      "class": "third_party",
+      "source_ids": [
+        "ns",
+        "nineties"
+      ],
+      "inference": "Good opportunities for one partner can leave others in uncertainty.",
+      "alternative": "Manager Johnny Wright describes business momentum. No evidence here of a calculated promise to deceive.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "critics",
+      "claim": "In Memphis after criticism of both a movie and an album, he pointed to his chart position, questioned critics’ authority and later apologized to Wallace for the detour.",
+      "passage": "",
+      "class": "observed",
+      "source_ids": [
+        "gq13"
+      ],
+      "inference": "A measurable win becomes an answer to a qualitative judgment. He also noticed how the interview had gone.",
+      "alternative": "Being told to quit the profession is more personal than an ordinary review. A chart position cannot decide artistic quality.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "public",
+      "claim": "He has described a part as cover at a film premiere, the feeling his career belonged to other people, and becoming a magazine character.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "demme",
+        "trolls",
+        "keke",
+        "smart"
+      ],
+      "inference": "He distinguishes being recognized from being understood.",
+      "alternative": "That distinction is familiar to many public figures, and projection by others is real.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "stage",
+      "claim": "In the series he says success makes him feel safer. Asked by Palmer, he tentatively mentions self-esteem, purpose and his place in the world.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "safe",
+        "ep3",
+        "keke"
+      ],
+      "inference": "His own explanation links safety and evaluation. Keep the hesitations.",
+      "alternative": "Palmer supplies the perfection framing. Security, enjoyment and deliberate practice remain live explanations.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "practice",
+      "claim": "He defines childhood results through the response of other people, which made him work harder, then says he prefers rehearsals to the show.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "keke",
+        "guardian"
+      ],
+      "inference": "An audience can teach someone what works even when practice is privately rewarding.",
+      "alternative": "Palmer offers a second reading about the safety of practice itself. He explicitly considers learned technique.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "momcall",
+      "claim": "He jokes that he sometimes avoids a call with his mother if he has only 15 minutes because there is too much to cover. She wonders why he does not call.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "keke"
+      ],
+      "inference": "A tiny possible example of how good intentions and availability can diverge.",
+      "alternative": "This could just be family humor or a long conversation. Never suggest he actually measured family calls or that his mother felt neglected.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "rep",
+      "claim": "Discussing the large and small versions of himself in album imagery, he wonders which one is the father making French toast.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "keke"
+      ],
+      "inference": "A self-authored question about identity can close the portrait.",
+      "alternative": "He is describing an image and an example, not letting a reporter into his kitchen.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "love",
+      "claim": "He connects Blue Ocean Floor to Biel and says she requested it for their wedding. He publicly praised The Sinner. Biel has described how well they understand one another's working hours.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "ep3",
+        "biel2",
+        "proud"
+      ],
+      "inference": "He expresses affection through work and can admire hers.",
+      "alternative": "Do not imply it was the processional, or use creative gestures as a measure of domestic fairness.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "career",
+      "claim": "Biel describes how his Social Network casting hurt when she was frustrated professionally. She later described making the roles she wanted as a producer on The Sinner.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "jess",
+        "act",
+        "vf"
+      ],
+      "inference": "Let her ambition stand on its own. Fincher also gives a specific reason for his casting.",
+      "alternative": "Nothing here shows that he took an opportunity away from her or caused her career difficulties.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "lane",
+      "claim": "He recalled expecting resistance from male actors and being surprised to encounter it at home.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "act",
+        "ep3"
+      ],
+      "inference": "He frames her disappointment in terms of industry competition, which may miss what was distinctive about her difficulty.",
+      "alternative": "A comparison can be an attempt to relate. The edit does not show an entire private conversation.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "schedule",
+      "claim": "Biel describes aiming to alternate major commitments. Tours can take precedence. She both respects his dedication and gets angry at prolonged absences.",
+      "passage": "",
+      "class": "third_party",
+      "source_ids": [
+        "biel2",
+        "away",
+        "act"
+      ],
+      "inference": "A formally shared goal can still place unequal demands on someone.",
+      "alternative": "This is not a universal husband-first rule. Concern about the children is not evidence of harm.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "summer",
+      "claim": "The Better Sister clashed with family plans for Europe on the 2024 tour. Biel recalls his encouragement. He describes several feelings including abandonment. She distinguishes the feeling from what the family was doing.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "biel",
+        "act",
+        "ep3"
+      ],
+      "inference": "Consent and hurt can coexist. Ask whose plans were assumed to be adjustable.",
+      "alternative": "The preexisting summer plan mattered. Disappointment is not proof of punishment, a veto or a tantrum.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "first",
+      "claim": "He described early parenthood as overwhelming in 2017. In episode 3 he said it frightened him that he could not first work to get better at it.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "father",
+        "scary",
+        "ind",
+        "smart"
+      ],
+      "inference": "The most revealing comparison with his usual method comes from him, across two interviews years apart.",
+      "alternative": "Ordinary new-parent fear, personal history and lack of sleep could all matter. Parenting can be learned over time.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "labor",
+      "claim": "Biel recalls being with the baby as he withdrew into work or golf and needing his help. She later described his fear with sympathy.",
+      "passage": "",
+      "class": "third_party",
+      "source_ids": [
+        "scary",
+        "ind"
+      ],
+      "inference": "Explain both the burden she reports and her later understanding.",
+      "alternative": "One period, two adults’ memories. No claim about their sons' experiences or his parenting today.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "disclosure",
+      "claim": "Timberlake disclosed childhood abuse. He and his mother connect the aftermath to family rupture. His father disputes that explanation of the divorce.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "mom",
+        "ep3",
+        "finale"
+      ],
+      "inference": "Acknowledge his disclosure briefly and respectfully on its own terms.",
+      "alternative": "Do not identify a perpetrator, claim a conviction, put the child at fault, or infer a personality type from abuse.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "dad",
+      "claim": "He recalls reassessing his father's situation once he had a son, reaching out, and later having his father join him on tour. He also remembers earlier connection through comedy.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "mom",
+        "smart"
+      ],
+      "inference": "A case of looking past his own hurt to reconsider someone else's position.",
+      "alternative": "Do not claim a first-ever phone call, a particular conversation's contents, complete healing or permanent estrangement.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "songvsfilm",
+      "claim": "He has described the song Cry Me a River in terms of rhythm and heartbreak. In 2003 he credited the director with bringing him the video concept. He now says he would make different choices.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "pop",
+        "tim",
+        "la",
+        "keke"
+      ],
+      "inference": "Separate the private use of writing from agreeing to put a lookalike on screen.",
+      "alternative": "A director's participation does not remove his agency. Lyrics cannot establish facts about a breakup.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "impact",
+      "claim": "Asked about public harm to Spears, he initially doubted it, then emphasized their private hurt and his intentions. Spears described having been cast as the villain in coverage.",
+      "passage": "",
+      "class": "observed",
+      "source_ids": [
+        "la",
+        "spears",
+        "race",
+        "keke"
+      ],
+      "inference": "A concrete mismatch between the question and the answer is more defensible than a character label.",
+      "alternative": "His rejection of the much bigger claim that he caused later mental health difficulties is a separate answer. Do not merge them.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "conflict",
+      "claim": "Spears says she would have continued the pregnancy if choosing alone. Timberlake describes a shared decision and says he would have supported her. She later said her account was not intended to shame him.",
+      "passage": "",
+      "class": "disputed",
+      "source_ids": [
+        "memoir",
+        "news",
+        "keke",
+        "finale"
+      ],
+      "inference": "Protect the distinction between an unequal preference and a joint discussion. They can coexist.",
+      "alternative": "Both accounts are first-person. Her later appeal for less hostility, edited then deleted, is not a retraction. No need to adjudicate this or the breakup.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "janet",
+      "claim": "After the 2004 halftime show, Jackson lost her Grammy appearance and Timberlake went and won. Jackson once described feeling left hanging, also recalled advising him to stay quiet, and in 2026 called the treatment unfair to both.",
+      "passage": "",
+      "class": "third_party",
+      "source_ids": [
+        "apol",
+        "jan",
+        "la",
+        "race",
+        "news"
+      ],
+      "inference": "Her generosity and unequal institutional consequences can coexist.",
+      "alternative": "Different statements answered different questions. Do not make either person responsible for every decision by broadcasters.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "response",
+      "claim": "In 2011 he wished he had backed the artist more. In 2021 he apologized to both women and acknowledged privilege. In 2026 he raised skipping the Grammys as an alternative and spoke of the scrutiny of Jackson.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "vf",
+        "apol",
+        "jan",
+        "keke"
+      ],
+      "inference": "There is movement toward naming something he could have done and the opportunity he kept.",
+      "alternative": "Words and counterfactuals do not document repair. Avoid assigning the ambiguous 2024 stage remark a target.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "music",
+      "claim": "He names Black musical influences and worked with the Neptunes and Timbaland. Palmer asks who gets crossover opportunities and who bears different consequences. The film also revisits reactions to Man of the Woods.",
+      "passage": "",
+      "class": "observed",
+      "source_ids": [
+        "pop",
+        "tim",
+        "nineties",
+        "race",
+        "keke"
+      ],
+      "inference": "Name the collaborators and the asymmetry in the business. A misjudged public image is not the whole story.",
+      "alternative": "A critic's reading of a 2018 visual or genre is not evidence of his politics or intent.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "photos",
+      "claim": "He acknowledged poor judgment after the 2019 New Orleans photographs and denied a romance. Biel later focused on his drinking.",
+      "passage": "",
+      "class": "disputed",
+      "source_ids": [
+        "photo",
+        "alcohol",
+        "news"
+      ],
+      "inference": "Her stated concern is more revealing than a speculative relationship timeline.",
+      "alternative": "Images and repeated claims do not establish an affair. No inference about what happened in private.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "court",
+      "claim": "Arrested on a DWI charge in June 2024, he pleaded guilty in September to the lesser offense of driving while ability impaired and made a public safety statement.",
+      "passage": "",
+      "class": "observed",
+      "source_ids": [
+        "plea",
+        "news"
+      ],
+      "inference": "Name the conduct precisely. Accountability here is independent of any personality argument.",
+      "alternative": "The statement was part of the disposition. Avoid judging entitlement from jokes or police clips.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "help",
+      "claim": "In Chicago shortly after the arrest he acknowledged needing help while questioning professional help. Later he described moving away from alcohol and worrying that disclosure would look weak.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "news",
+        "finale",
+        "alcohol",
+        "inside"
+      ],
+      "inference": "Preserve both the opening and the hesitation.",
+      "alternative": "No inference about a diagnosis, current abstinence, treatment or relapse.",
+      "durability": "time_sensitive",
+      "review_trigger": "Recheck dated first-person comments before making any present-tense claim."
+    },
+    {
+      "id": "edit",
+      "claim": "Stevens describes having final cut apart from protections for the children's depiction. He discussed special care over the abuse disclosure. Timberlake kept the Chicago interview, and he asked for unspecified edits at screening.",
+      "passage": "",
+      "class": "third_party",
+      "source_ids": [
+        "inside",
+        "var",
+        "applepr",
+        "smart"
+      ],
+      "inference": "His participation allowed uncomfortable material through. The director knew him and the project had industry backing.",
+      "alternative": "No claim of total independence, full transparency, or knowledge of which scenes he wanted removed.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "set",
+      "claim": "Stevens recalled a team player on Palmer who knew crew members' names.",
+      "passage": "",
+      "class": "third_party",
+      "source_ids": [
+        "inside"
+      ],
+      "inference": "Counterevidence to treating self-involvement as a constant personality trait.",
+      "alternative": "His director is a friendly witness and benefited from access.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "pace",
+      "claim": "He said the pleasure of performing informed his decision to keep touring through health problems. He called Forget Tomorrow his last world tour and told Palmer he had taken roughly a year for family.",
+      "passage": "",
+      "class": "self_report",
+      "source_ids": [
+        "lyme",
+        "last",
+        "news",
+        "keke",
+        "vf"
+      ],
+      "inference": "A choice to stop at this pace would matter. He has imagined a smaller touring future before.",
+      "alternative": "A statement about world tours does not mean retirement from performing. The family year is self-report, not an audited schedule.",
+      "durability": "time_sensitive",
+      "review_trigger": "Check official tour announcements and a fresh first-person interview immediately before publication."
+    },
+    {
+      "id": "debate",
+      "claim": "Larisha Paul questions the public demand for redemption. Variety’s review questions his willingness to reflect. Angela focuses on what Biel gives up.",
+      "passage": "",
+      "class": "observed",
+      "source_ids": [
+        "race",
+        "rev",
+        "video"
+      ],
+      "inference": "These are three ways of reading the same film, useful for orienting the reader.",
+      "alternative": "No polling here. Do not generalize the reaction to the audience as a whole.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "type",
+      "claim": "Type 3 best fits the sequence of uncertainty, work, a visible response that reassures him and a return to practice.",
+      "passage": "",
+      "class": "interpretation",
+      "source_ids": [
+        "guardian",
+        "pop",
+        "gq13",
+        "keke",
+        "scary"
+      ],
+      "inference": "A historical connection between output and identity plus his own account of what results meant makes this stronger than typing a successful singer by profession.",
+      "alternative": "Type 6 offers security through structure and trusted people. Type 7 offers movement away from pain. Entertainment training may account for much of the pattern.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "limit",
+      "claim": "He sometimes answers an account of another person's experience with what that situation meant for him. He can also reconsider his own view and support another person's choice.",
+      "passage": "",
+      "class": "interpretation",
+      "source_ids": [
+        "keke",
+        "biel",
+        "scary",
+        "act",
+        "la",
+        "mom"
+      ],
+      "inference": "Test the owner's impression of occasional self-absorption as a behavior with exceptions.",
+      "alternative": "A film about him selects his responses. This is not evidence of a lack of empathy, a diagnosis or a constant private habit.",
+      "durability": "stable",
+      "review_trigger": ""
+    },
+    {
+      "id": "gift",
+      "claim": "Performance can be a way he pays attention to someone, even in a family setting.",
+      "passage": "",
+      "class": "interpretation",
+      "source_ids": [
+        "smart",
+        "ep3",
+        "tim",
+        "berk"
+      ],
+      "inference": "Making music for Biel, doing comedy with his dad and listening closely to a beat complicate a simple public mask interpretation.",
+      "alternative": "A gesture of connection and practical help meet different needs. One cannot substitute for evidence of the other.",
+      "durability": "stable",
+      "review_trigger": ""
+    }
+  ],
+  "type_hypothesis": {
+    "type": 3,
+    "confidence": "medium",
+    "for_claim_ids": [
+      "identity",
+      "feedback",
+      "critics",
+      "stage",
+      "practice",
+      "first"
+    ],
+    "against": "He explicitly says work no longer defines him, prizes rehearsal, has taken breaks and risked rejection. He describes feeling safest onstage, discomfort with celebrity, and trust in particular people. Some answers reflect grief, genuine love of music or an entertainment career begun as a child.",
+    "alternative_type": 6,
+    "alternative_case": "A Six could build safety through preparation, depend on a close circle, fear the loss of a planned family summer and trust one director enough to disclose something painful. A Seven also fits bright energy and moving toward the next thing to escape distress.",
+    "discriminator": "When Palmer asks what safety protects, he tentatively names self-esteem, purpose and place. He calls results the reaction of people. Read alongside identity in 2003 and 2011, a chart rank offered to critics in 2013 and the fear of being unable to improve first as a new parent, proving an ability is a stronger through line than finding someone dependable. The tour separation by itself fits Six at least as well.",
+    "unexplained": "His music, specific attachment experiences, humor with his father, the circumstances of each interpersonal decision and what happens inside his home are not explained by this model. Lower confidence if choices away from performance reliably turn on reliability of allies, private correctness or escaping constraint regardless of recognition."
+  }
+}

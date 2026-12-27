@@ -2,8 +2,10 @@
 <!--
   The answer chain on an Enneagram test result (growth bet #1, 2026-11-23): up to three
   questions in a row, each a real take behind the give-first gate. Answer one, see how the
-  other types answered, then take the next. Once two are answered, the parent's `capture`
-  snippet (the "email me when the other types answer" box) renders under the card.
+  other types answered, then take the next. The parent's `capture` snippet (the "Want to
+  know when someone answers you?" email ask) renders under the first take posted in a visit.
+  It sits above "Next question" and never blocks it, and it does not come back under later
+  takes: moving on is a no.
 
   Answered questions collapse to a row that reopens their unlocked takes. A returning visitor
   (the result link, on any device) sees every answered question open, because that is what the
@@ -32,7 +34,7 @@
 		split: boolean;
 		/** Path reported to analytics instead of the private result URL. */
 		sourcePath: string;
-		/** Rendered under the card once CHAIN_CAPTURE_AFTER questions are answered. */
+		/** Rendered once per visit: under the first take posted, or after a finished chain. */
 		capture?: Snippet;
 		/** A take was posted (an exit from the result page into the Q&A). */
 		onposted?: () => void;
@@ -55,7 +57,10 @@
 
 	let answeredCount = $derived(steps.filter((step) => step.done).length);
 	let allDone = $derived(current >= steps.length);
-	let showCapture = $derived(Boolean(capture) && answeredCount >= CHAIN_CAPTURE_AFTER);
+	// The one step the email ask sits under this visit, so later takes never repeat it. Only a
+	// take posted here sets it: posting is what makes the server follow the question, and the
+	// ask promises emails about followed questions.
+	let captureAt = $state<number | null>(null);
 
 	function labelFor(step: ChainStep) {
 		return step.answeredAs ? `A question for ${withArticle(step.answeredAs)}` : 'Open question';
@@ -84,6 +89,7 @@
 					}
 				: null
 		});
+		if (captureAt === null && answeredCount >= CHAIN_CAPTURE_AFTER) captureAt = index;
 		void captureTestTakePosted({
 			split,
 			alreadyAnswered: result.alreadyAnswered,
@@ -160,9 +166,9 @@
 	{/if}
 {/snippet}
 
-{#snippet afterCard()}
-	{#if showCapture}
-		<div class="capture">{@render capture?.()}</div>
+{#snippet captureSlot()}
+	{#if capture}
+		<div class="capture">{@render capture()}</div>
 	{/if}
 {/snippet}
 
@@ -196,7 +202,9 @@
 			<div class="step" bind:this={cards[step.url]}>
 				{@render card(step, index)}
 				{#if step.done}
-					{@render afterCard()}
+					{#if captureAt === index}
+						{@render captureSlot()}
+					{/if}
 					{#if index < steps.length - 1}
 						<div class="next">
 							<button
@@ -248,7 +256,7 @@
 	{/each}
 
 	{#if allDone}
-		{@render afterCard()}
+		{@render captureSlot()}
 		<p class="finish">
 			You answered all {steps.length}. New takes land here as the other types answer.
 			<a href={resolve('/questions')}>More open questions</a>

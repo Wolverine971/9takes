@@ -32,6 +32,7 @@
 		reduce,
 		restoreTestState,
 		stepIndex,
+		STEP_LABELS,
 		type Screen,
 		type TestAction,
 		type TestState
@@ -61,7 +62,6 @@
 
 	const STORAGE_KEY = '9takes:enneagram-test:v1';
 	const STEP_FOR: Partial<Record<Screen, TestStep>> = {
-		groundwork: 'groundwork',
 		emotion: 'emotion',
 		strength: 'strength',
 		strengthOther: 'strength',
@@ -88,9 +88,13 @@
 	});
 
 	onMount(() => {
-		if (page.url.searchParams.get('from') === 'read') {
+		const from = page.url.searchParams.get('from');
+		if (from === 'read') {
 			source = 'friend_link';
 			void captureFriendStartedOwnTest();
+		} else if (from === 'email' || from === 'share') {
+			// A link in one of our emails, or one a finisher sent from their result.
+			source = from;
 		}
 		const firstAnswer = emotionFromStartHash(page.url.hash);
 		if (firstAnswer) {
@@ -141,8 +145,8 @@
 	}
 
 	function track(prev: TestState, next: TestState, action: TestAction) {
-		if (action.type === 'start') void captureTestStarted(source);
-		if (action.type === 'startWith') {
+		// The first tap on the opening page starts the test and answers step 1.
+		if (action.type === 'startWith' || (action.type === 'pickEmotion' && prev.screen === 'intro')) {
 			void captureTestStarted(source);
 			void captureTestStepCompleted('emotion');
 		}
@@ -153,7 +157,7 @@
 		if (action.type === 'noneFit' && !prev.allNine) void captureTestBranch('none_fit');
 
 		const from = stepIndex(prev.screen);
-		const to = next.screen === 'done' ? 6 : stepIndex(next.screen);
+		const to = next.screen === 'done' ? STEP_LABELS.length : stepIndex(next.screen);
 		const completed = STEP_FOR[prev.screen];
 		if (from !== null && to !== null && to > from && completed) {
 			void captureTestStepCompleted(completed);
@@ -222,6 +226,64 @@
 	}
 </script>
 
+<!--
+  The first question. It is the whole opening page (one tap starts the test)
+  and, inside the flow, the step people come back to when they change their
+  answer. The old reading step lives on as the "Why these three?" disclosure.
+-->
+{#snippet emotionQuestion(isStepHeading: boolean)}
+	{@const question = test.altPrompt
+		? 'Which person do you understand best without trying?'
+		: 'Which one shows up for you most in a normal week?'}
+	{#if isStepHeading}
+		<h2 data-step-heading tabindex="-1">{question}</h2>
+	{:else}
+		<h2>{question}</h2>
+	{/if}
+	<div class="stack">
+		{#each EMOTION_ORDER as emotion (emotion)}
+			<ChoiceCard onclick={() => dispatch({ type: 'pickEmotion', emotion })}>
+				{#if test.altPrompt}
+					<span class="choice-title">
+						<span class="dot" style:background={EMOTIONS[emotion].color}></span>
+						{EMOTIONS[emotion].empathy}
+					</span>
+					<span class="mono-tag">{EMOTIONS[emotion].name}</span>
+				{:else}
+					<span class="choice-title">
+						<span class="dot" style:background={EMOTIONS[emotion].color}></span>
+						{EMOTIONS[emotion].name}
+					</span>
+					<span class="chips">
+						{#each EMOTIONS[emotion].words as word (word)}
+							<span class="chip">{word}</span>
+						{/each}
+					</span>
+					<span class="hidden-line">{EMOTIONS[emotion].hiddenYou}</span>
+				{/if}
+			</ChoiceCard>
+		{/each}
+	</div>
+	<button type="button" class="text-link" onclick={() => dispatch({ type: 'toggleAlt' })}>
+		{test.altPrompt ? 'Back to the first question' : 'Hard to say? Try a different question'}
+	</button>
+	<details class="why">
+		<summary>Why these three?</summary>
+		<p>
+			When people talk about what shaped them, they usually point to something hard, not something
+			easy. The Enneagram starts there. There are three hard emotions: <strong
+				>anger, shame and fear.</strong
+			> You develop a complicated relationship with one of them, and your personality forms around handling
+			it.
+		</p>
+		<p>
+			Most other hard feelings are versions of these three.
+			<strong>Everyone feels all three. One of them shows up more than the others.</strong> That’s the
+			one we’re looking for.
+		</p>
+	</details>
+{/snippet}
+
 <!-- A hidden tab stops the step clock, and may be the last we hear from this visitor. -->
 <svelte:document
 	onvisibilitychange={() =>
@@ -235,11 +297,10 @@
 			<p class="kicker">9takes · Enneagram</p>
 			<h1 id="et-title" data-step-heading tabindex="-1">Free Enneagram Test</h1>
 			<p class="lede">
-				Start with the emotion, not the behavior. About 5 to 10 minutes. No email, and your result
-				shows on screen.
+				Your personality is built around one hard emotion. Start there, not with behavior. About 3
+				minutes. No email, and your result shows on screen.
 			</p>
-			<Button size="lg" fullWidth onclick={() => dispatch({ type: 'start' })}>Start the test</Button
-			>
+			{@render emotionQuestion(false)}
 			<ul class="facts" aria-label="About this test">
 				<li>Free</li>
 				<li>No email wall</li>
@@ -259,71 +320,8 @@
 			</p>
 		{/if}
 
-		{#if test.screen === 'groundwork'}
-			<h2 data-step-heading tabindex="-1">Your personality is built around an emotion.</h2>
-			<p>
-				When people talk about what shaped them, they usually point to something hard, not something
-				easy. The Enneagram starts there. There are three hard emotions: <strong
-					>anger, shame and fear.</strong
-				> You develop a complicated relationship with one of them, and your personality forms around handling
-				it.
-			</p>
-			<p class="muted">Most other hard feelings are versions of these three.</p>
-			<div class="panel-box">
-				{#each EMOTION_ORDER as emotion (emotion)}
-					<div class="emo-row">
-						<span class="emo-name">
-							<span class="dot" style:background={EMOTIONS[emotion].color}></span>
-							{EMOTIONS[emotion].name}
-						</span>
-						<span class="chips">
-							{#each EMOTIONS[emotion].words as word (word)}
-								<span class="chip">{word}</span>
-							{/each}
-						</span>
-					</div>
-				{/each}
-			</div>
-			<p>
-				<strong>Everyone feels all three. One of them shows up more than the others.</strong> That’s the
-				one we’re looking for.
-			</p>
-			<Button size="lg" fullWidth onclick={() => dispatch({ type: 'groundworkDone' })}
-				>Got it</Button
-			>
-		{:else if test.screen === 'emotion'}
-			<h2 data-step-heading tabindex="-1">
-				{test.altPrompt
-					? 'Which person do you understand best without trying?'
-					: 'Which one shows up for you most in a normal week?'}
-			</h2>
-			<div class="stack">
-				{#each EMOTION_ORDER as emotion (emotion)}
-					<ChoiceCard onclick={() => dispatch({ type: 'pickEmotion', emotion })}>
-						{#if test.altPrompt}
-							<span class="choice-title">
-								<span class="dot" style:background={EMOTIONS[emotion].color}></span>
-								{EMOTIONS[emotion].empathy}
-							</span>
-							<span class="mono-tag">{EMOTIONS[emotion].name}</span>
-						{:else}
-							<span class="choice-title">
-								<span class="dot" style:background={EMOTIONS[emotion].color}></span>
-								{EMOTIONS[emotion].name}
-							</span>
-							<span class="chips">
-								{#each EMOTIONS[emotion].words as word (word)}
-									<span class="chip">{word}</span>
-								{/each}
-							</span>
-							<span class="hidden-line">{EMOTIONS[emotion].hiddenYou}</span>
-						{/if}
-					</ChoiceCard>
-				{/each}
-			</div>
-			<button type="button" class="text-link" onclick={() => dispatch({ type: 'toggleAlt' })}>
-				{test.altPrompt ? 'Back to the first question' : 'Hard to say? Try a different question'}
-			</button>
+		{#if test.screen === 'emotion'}
+			{@render emotionQuestion(true)}
 		{:else if test.screen === 'strength' && test.emotion}
 			<h2 data-step-heading tabindex="-1">
 				Hard feelings build coping skills, and those skills become strengths.
@@ -629,19 +627,24 @@
 		border-radius: 16px;
 	}
 
-	.emo-row {
-		display: grid;
-		grid-template-columns: 5.5rem 1fr;
-		gap: 0.75rem;
-		align-items: start;
+	.why {
+		font-size: var(--font-size-sm);
+		color: var(--text-muted);
 	}
 
-	.emo-row + .emo-row {
-		padding-top: 0.75rem;
-		border-top: 1px solid var(--surface-raised);
+	.why summary {
+		width: fit-content;
+		padding: 0.25rem 0;
+		color: var(--highlight);
+		font-weight: 600;
+		cursor: pointer;
 	}
 
-	.emo-name,
+	.why p {
+		margin: 0.6rem 0 0;
+		max-width: 60ch;
+	}
+
 	.choice-title,
 	.group-label {
 		display: flex;
