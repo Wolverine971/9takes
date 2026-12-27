@@ -41,7 +41,7 @@ Rules:
 1. **Clean up their thoughts, don't rewrite** - Preserve their voice and point. Tighten, don't transform.
 2. **Natural and conversational** - Write like a person commenting, not a brand posting
 3. **One tweet max** - 280 characters unless they specify otherwise
-4. **No em dashes** - Use commas, periods, or conjunctions instead
+4. **No em dashes, and no "it's not X, it's Y"** - Use commas, periods, or conjunctions, and say the Y
 5. **Lowercase is fine** - "yeah but" and "nah" are valid reply starters
 6. **No structure** - No headers, bullets, line breaks for emphasis, or formatted sections
 
@@ -87,7 +87,7 @@ Keep iterating until they're happy. Don't over-explain options, just show the te
 
 ### Natural reply (right):
 
-> the enneagram doesn't put you in a box, it shows you the one you've been in since age 7. seeing it is how you leave it.
+> you've been in the box since age 7. the enneagram just shows you where the walls are, and seeing them is how you leave.
 
 ### Too structured (wrong):
 
@@ -108,7 +108,7 @@ Keep iterating until they're happy. Don't over-explain options, just show the te
 
 ### Natural reply (right):
 
-> fair but the enneagram isn't really about "what you are." it's asking why you keep doing the thing. the pattern underneath the behavior.
+> fair. the part i find useful is that it asks why you keep doing the thing, which most tests skip.
 
 ---
 
@@ -123,7 +123,7 @@ Keep iterating until they're happy. Don't over-explain options, just show the te
 
 - Normalize it through the type lens
 - Keep the edge soft here
-- "that's textbook type X. not broken, just running old code"
+- "that's old code still running. it made sense when you wrote it"
 
 **Someone asks about types:**
 

@@ -121,7 +121,7 @@ export const actions: Actions = {
 			const jsonResp = await resp.json();
 
 			const extraInfo = jsonResp.results[0].address_components;
-			const { data: address, error: addressError } = await (supabase as any)
+			const { data: address, error: addressError } = await supabase
 				.from('addresses')
 				.upsert(
 					{
@@ -146,8 +146,8 @@ export const actions: Actions = {
 						country: jsonResp.results[0].address_components.filter((item: any) =>
 							item.types.includes('country')
 						)[0].short_name,
-						latitude: lat,
-						longitude: lng,
+						latitude: Number(lat),
+						longitude: Number(lng),
 						name: jsonResp.results[0].formatted_address,
 						extra_details: extraInfo
 					},

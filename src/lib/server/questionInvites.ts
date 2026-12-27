@@ -32,9 +32,7 @@ import type {
 	QuestionInviteContext
 } from '$lib/types/questionInvites';
 import { logger } from '$lib/utils/logger';
-
-// The service-role client. Typed loosely: these tables are not in database.types.ts.
-type Db = any;
+import type { Db } from '$lib/types/db';
 
 const BASE_URL = 'https://9takes.com';
 

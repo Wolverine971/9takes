@@ -201,7 +201,7 @@ export const actions: Actions = {
 				const newUserId = signUpData.user?.id;
 				// Profile fields are only written for an account this request created.
 				if (newUserId && enneagramType && wasCreatedByThisRequest(signUpData.user?.created_at)) {
-					const admin = getSupabaseAdminClient() as any;
+					const admin = getSupabaseAdminClient();
 					const { error: profileTypeError } = await admin
 						.from('profiles')
 						.update({ enneagram: String(enneagramType) })

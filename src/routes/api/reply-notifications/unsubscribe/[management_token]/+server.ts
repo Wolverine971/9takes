@@ -65,7 +65,7 @@ export const POST: RequestHandler = async (event) => {
 	const { params, locals, request } = event;
 	if (!isUuid(params.management_token)) throw error(404, 'Subscription not found');
 
-	const { data, error: unsubscribeError } = await (locals.supabase as any).rpc(
+	const { data: result, error: unsubscribeError } = await locals.supabase.rpc(
 		'unsubscribe_comment_reply_subscription',
 		{ p_management_token: params.management_token }
 	);
@@ -73,6 +73,13 @@ export const POST: RequestHandler = async (event) => {
 		console.error('Failed to stop reply notification subscription', unsubscribeError);
 		throw error(500, 'Failed to stop reply emails');
 	}
+	const data = result as {
+		status?: string;
+		outbox_id?: number | null;
+		subscription_id?: number;
+		question_id?: number;
+		comment_id?: number;
+	} | null;
 	if (!data || data.status === 'invalid') throw error(404, 'Subscription not found');
 
 	if (data.outbox_id != null) {

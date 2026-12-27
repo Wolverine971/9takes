@@ -1,20 +1,11 @@
 <!-- src/routes/personality-analysis/[slug]/+page.svelte -->
 <!--
-  /personality-analysis/[slug] — Streetlamp Symposium V5.
-  Phase 5 page #2 of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md).
+  People profile page: a case-file header, then the long-form article.
 
-  Restyle, don't rewrite: long-form blog page wrapped in a V5 case-file
-  header. All imported blog components (ArticleSubTitle,
-  PeopleBlogPageHead, TableOfContents,
-  RelatedPosts, FAQSection, AuthorBio, BlogPurpose, QuickAnswer, BookSessionCTA, PopCard)
-  are preserved — only the layout chrome and scoped styles migrate.
+  The article is HTML from the database. An attachment on it feeds the table of contents, and an
+  effect re-mounts the placeholder components whenever that HTML changes.
 
-  Runes mode (2026-11-01 migration): derived page data, the TOC fed by an
-  article attachment, and placeholder components re-mounted by an effect that
-  follows the article HTML.
-
-  Cold Light (2026-11-06): page styles use the Cold Light tokens in
-  src/scss/index.scss. No per-type color paints the page; one tint, like the statues.
+  No per-type color paints the page; one tint, like the statues.
 -->
 <script lang="ts">
 	import { onMount, tick, untrack } from 'svelte';
@@ -195,7 +186,7 @@
 	const postPhoneImagePath = $derived(portraitPhoneSrc(postImagePath));
 
 	// ------------------------------------------------------------------
-	// V5 case-file header — derived data lines.
+	// Case-file header: derived data lines.
 	// blogs_famous_people does NOT carry core_fear / core_desire /
 	// stress_line / growth_line columns, so the dossier core line is
 	// built from type metadata (name + title) instead. If those columns
@@ -441,7 +432,7 @@
 
 <article class="dossier-page">
 	<!-- =====================================================================
-	  §01 CASE FILE — V5 dossier header (the brand moment)
+	  §01 CASE FILE: dossier header (the brand moment)
 	  ===================================================================== -->
 	<section class="case-file" aria-labelledby="case-file-name">
 		<div class="case-file-pool" aria-hidden="true"></div>

@@ -80,12 +80,10 @@ async function handleUnsubscribe(token: string | undefined) {
 	const userId = verifyEmailRepliesUnsubscribeToken(token);
 	if (!userId) return htmlResponse(INVALID, 400);
 
-	// TODO regen database.types.ts after applying 20260906120000; the RPC is
-	// not in the generated types yet.
-	const { error: rpcError } = await (getSupabaseAdminClient().rpc as any)(
-		'set_email_replies_preference',
-		{ p_user_id: userId, p_enabled: false }
-	);
+	const { error: rpcError } = await getSupabaseAdminClient().rpc('set_email_replies_preference', {
+		p_user_id: userId,
+		p_enabled: false
+	});
 	if (rpcError) {
 		console.error('Failed to turn off reply emails', rpcError);
 		return htmlResponse(

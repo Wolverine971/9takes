@@ -238,7 +238,7 @@ export const actions: Actions = guardAdminActions({
 				throw error(400, 'Invalid content type');
 			}
 			const contentTable = `content_${contentType}` as ContentTable;
-			const contentClient = (supabase as any).from(contentTable);
+			const contentClient = supabase.from(contentTable);
 
 			const title = body.title as string;
 			const description = body.description as string;

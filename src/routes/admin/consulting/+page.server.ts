@@ -17,10 +17,7 @@ type ClientIdentity = Pick<
 >;
 type StatusRow = Pick<Database['public']['Tables']['consulting_clients']['Row'], 'status'>;
 type TypeRow = Pick<Database['public']['Tables']['consulting_clients']['Row'], 'enneagram_type'>;
-// details_sent_at (migration 20261106120000) isn't in the generated types yet.
-type WaitlistRow = Database['public']['Tables']['coaching_waitlist']['Row'] & {
-	details_sent_at: string | null;
-};
+type WaitlistRow = Database['public']['Tables']['coaching_waitlist']['Row'];
 type QuarantinedSignup = Pick<WaitlistRow, 'id' | 'email' | 'created_at' | 'flagged_reason'>;
 type WaitlistMetadataRow = Database['public']['Tables']['coaching_waitlist_metadata']['Row'];
 type WaitlistWithMetadata = WaitlistRow & { metadata: WaitlistMetadataRow[] | null };
@@ -89,7 +86,7 @@ function normalizeTypeDistribution(value: unknown): Record<number, number> {
 async function loadConsultingDashboardSummary(
 	supabase: App.Locals['supabase']
 ): Promise<ConsultingDashboardSummary> {
-	const db = supabase as any;
+	const db = supabase;
 	const { data, error } = await db.rpc('get_admin_consulting_dashboard_summary');
 	const summary = Array.isArray(data) ? data[0] : data;
 
@@ -221,7 +218,7 @@ export const load: PageServerLoad = async ({ locals }) => {
 			.order('scheduled_at', { ascending: true })
 			.limit(5),
 		// Real waitlist entries. Bot-flagged rows load separately so they stay out of the way.
-		(supabase as any)
+		supabase
 			.from('coaching_waitlist')
 			.select(
 				'id, name, email, session_goal, enneagram_type, created_at, flagged_reason, details_sent_at, metadata:coaching_waitlist_metadata(source, utm_medium, utm_campaign, utm_content, ip_address, user_agent)',
@@ -455,7 +452,7 @@ export const actions: Actions = guardAdminActions({
 			return fail(400, { error: 'Waitlist ID required' });
 		}
 
-		const { data, error } = await (locals.supabase as any)
+		const { data, error } = await locals.supabase
 			.from('coaching_waitlist')
 			.update({ details_sent_at: sent ? new Date().toISOString() : null })
 			.eq('id', waitlistId)

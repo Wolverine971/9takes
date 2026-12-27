@@ -1,5 +1,6 @@
 // src/lib/server/emailSuppressionStatus.ts
 import { normalizeEmail } from '$lib/email/suppression';
+import type { Db } from '$lib/types/db';
 
 export type EmailSuppressionStatus = {
 	email: string;
@@ -36,7 +37,7 @@ function isLater(candidate: string | null, current: string | null): boolean {
 }
 
 export async function loadEmailSuppressionStatus(
-	supabase: any,
+	supabase: Db,
 	emails: Array<string | null | undefined>
 ): Promise<EmailSuppressionLookup> {
 	const normalizedEmails = [

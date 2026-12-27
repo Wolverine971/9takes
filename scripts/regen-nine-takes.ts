@@ -14,7 +14,7 @@
 //   pnpm regen:takes -- --id=123
 //   pnpm regen:takes -- --all --limit=25
 //   pnpm regen:takes -- --slug=<url> --dry        # print, write nothing
-//   TAKES_MODEL=anthropic/claude-sonnet-5.5 pnpm regen:takes -- --id=123
+//   TAKES_MODEL=anthropic/claude-haiku-4.5 pnpm regen:takes -- --id=123
 
 import dotenv from 'dotenv';
 import { createClient } from '@supabase/supabase-js';
@@ -26,7 +26,7 @@ dotenv.config();
 const SUPABASE_URL = process.env.SUPABASE_URL || process.env.PUBLIC_SUPABASE_URL;
 const SUPABASE_SERVICE_KEY = process.env.SUPABASE_SERVICE_KEY;
 const OPENROUTER_KEY = process.env.PRIVATE_OPENROUTER_API_KEY;
-const MODEL = process.env.TAKES_MODEL || 'google/gemini-2.5-flash';
+const MODEL = process.env.TAKES_MODEL || 'anthropic/claude-sonnet-5.5';
 
 if (!SUPABASE_URL || !SUPABASE_SERVICE_KEY) throw new Error('Supabase env not set');
 if (!OPENROUTER_KEY) throw new Error('PRIVATE_OPENROUTER_API_KEY not set');

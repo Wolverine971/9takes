@@ -18,7 +18,7 @@
 		}, 0);
 	}
 
-	let categories = $derived(data.categories as Category[]);
+	let categories = $derived((data.categories ?? []) as unknown as Category[]);
 	let totalCategories = $derived(countCategories(categories));
 	let topLevelCount = $derived(categories.length);
 </script>

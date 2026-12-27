@@ -25,6 +25,7 @@ import {
 } from '$lib/server/adminQuestionDetails';
 import { getScenarioBoard } from '$lib/server/scenarioQuestions';
 import type { Database } from '../../../../database.types';
+import { sqlNull } from '$lib/types/db';
 
 // Helper functions to reduce repetition
 type QuestionKeywordRow = Pick<
@@ -84,7 +85,7 @@ export const load: PageServerLoad = async (event) => {
 		// Same cached switch the admin layout reads; resolving it here lets the
 		// guard and every query below start together instead of after the layout.
 		const isDemo = (await loadRouteDemoTime(supabase)) === true;
-		const db = supabase as any;
+		const db = supabase;
 		const requestedPage = Number.parseInt(event.url.searchParams.get('page') ?? '1', 10);
 		const page = Number.isSafeInteger(requestedPage) && requestedPage > 0 ? requestedPage : 1;
 		const offset = (page - 1) * QUESTION_PAGE_SIZE;
@@ -306,11 +307,11 @@ export const actions: Actions = guardAdminActions({
 	resetViews: async ({ request, locals }) => {
 		const parsed = listAnswersSchema.safeParse(Object.fromEntries(await request.formData()));
 		if (!parsed.success) return fail(400, { resetViews: { error: 'Invalid question id' } });
-		const { data, error: resetError } = await (getSupabaseAdminClient().rpc as any)(
+		const { data, error: resetError } = await getSupabaseAdminClient().rpc(
 			'reset_question_comment_views',
 			{
 				p_question_id: parsed.data.questionId,
-				p_actor_id: locals.session?.user?.id
+				p_actor_id: locals.session!.user.id
 			}
 		);
 		if (resetError) return fail(500, { resetViews: { error: 'Could not reset views' } });
@@ -339,14 +340,11 @@ export const actions: Actions = guardAdminActions({
 		}
 
 		const { questionId, starterRank, pinnedCommentIds } = parsed.data;
-		const { data, error: rpcError } = await (getSupabaseAdminClient().rpc as any)(
-			'set_question_curation',
-			{
-				p_question_id: questionId,
-				p_starter_rank: starterRank,
-				p_pinned_comment_ids: pinnedCommentIds.slice(0, MAX_PINNED_COMMENTS)
-			}
-		);
+		const { data, error: rpcError } = await getSupabaseAdminClient().rpc('set_question_curation', {
+			p_question_id: questionId,
+			p_starter_rank: sqlNull(starterRank),
+			p_pinned_comment_ids: pinnedCommentIds.slice(0, MAX_PINNED_COMMENTS)
+		});
 
 		if (rpcError) {
 			console.error('set_question_curation failed', rpcError);
@@ -382,7 +380,7 @@ export const actions: Actions = guardAdminActions({
 		try {
 			const [page, curation] = await Promise.all([
 				getQuestionTakes(parsed.data.questionId),
-				(getSupabaseAdminClient() as any)
+				getSupabaseAdminClient()
 					.from('questions')
 					.select('pinned_comment_ids')
 					.eq('id', parsed.data.questionId)

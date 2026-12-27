@@ -36,7 +36,7 @@ export const load: PageServerLoad = async (event) => {
 	}
 
 	const profileTable = demo_time === true ? 'profiles_demo' : 'profiles';
-	const db = event.locals.supabase as any;
+	const db = event.locals.supabase;
 
 	const { data: profiles, error: profilesError } = (await db
 		.from(profileTable)
@@ -74,7 +74,7 @@ export const actions: Actions = guardAdminActions({
 
 		const demo_time = await checkDemoTime(locals.supabase);
 		const profileTable = demo_time === true ? 'profiles_demo' : 'profiles';
-		const db = locals.supabase as any;
+		const db = locals.supabase;
 
 		const { error: updateUserToAdminError } = await db
 			.from(profileTable)

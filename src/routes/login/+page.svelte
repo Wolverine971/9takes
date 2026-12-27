@@ -1,10 +1,4 @@
 <!-- src/routes/login/+page.svelte -->
-<!--
-  src/routes/login/+page.svelte
-  Phase 5 #8 of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md) — auth pages.
-  Streetlamp Symposium V5: warm-stone surface, sodium-amber primary, Inter.
-  Spec: docs/design-system.md §4–§6.
--->
 <script lang="ts">
 	import { applyAction, enhance } from '$app/forms';
 	import { browser } from '$app/environment';
@@ -212,7 +206,6 @@
 </div>
 
 <style lang="scss">
-	/* Streetlamp Symposium — Login form. */
 	.container {
 		max-width: 400px;
 		margin: 3rem auto;

@@ -160,7 +160,7 @@ export const POST: RequestHandler = async ({ request, cookies, getClientAddress 
 	const ipAddress = getClientAddress();
 	const fingerprint = readVisitorFingerprint(cookies);
 	const userAgent = request.headers.get('user-agent') || '';
-	const adminSupabase = getSupabaseAdminClient() as any;
+	const adminSupabase = getSupabaseAdminClient();
 
 	if (!normalizedEmail || !EMAIL_RE.test(normalizedEmail)) {
 		await recordSignupEvent(adminSupabase, 'invalid_email', {
@@ -334,7 +334,7 @@ export const POST: RequestHandler = async ({ request, cookies, getClientAddress 
 			userAgent,
 			details: { phase: 'insert' }
 		});
-		logger.error('Failed to insert signup', insertError, { email: normalizedEmail });
+		logger.error('Failed to insert signup', insertError ?? undefined, { email: normalizedEmail });
 		return json(
 			{ ok: false, code: 'server_error', message: 'Failed to save signup' },
 			{ status: 500 }

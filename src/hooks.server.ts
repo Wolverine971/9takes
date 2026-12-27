@@ -34,11 +34,6 @@ const SUPABASE_AUTH_COOKIE_NAME = getSupabaseAuthCookieName(PUBLIC_SUPABASE_URL)
 // log the exact version once per server instance to confirm a patch is live.
 if (!dev) console.info(`[runtime] node ${process.version}`);
 
-// import * as amp from '@sveltejs/amp';
-// import dropcss from 'dropcss';
-
-// import schedule from 'node-schedule';
-
 export const handle: Handle = async ({ event, resolve }) => {
 	const probeResponse = createSensitiveProbeResponse(event.url.pathname);
 	if (probeResponse) {
@@ -262,27 +257,6 @@ export const handle: Handle = async ({ event, resolve }) => {
 	applySecurityHeaders(response.headers);
 
 	return response;
-	// let buffer = '';
-
-	// return await resolve(event, {
-	// 	transformPageChunk: ({ html, done }) => {
-	// 		buffer += html;
-
-	// 		if (done) {
-	// 			let css = '';
-	// 			const markup = amp
-	// 				.transform(buffer)
-	// 				.replace('⚡', 'amp') // dropcss can't handle this character
-	// 				.replace(/<style amp-custom([^>]*?)>([^]+?)<\/style>/, (match, attributes, contents) => {
-	// 					css = contents;
-	// 					return `<style amp-custom${attributes}></style>`;
-	// 				});
-
-	// 			css = dropcss({ css, html: markup }).css;
-	// 			return markup.replace('</style>', `${css}</style>`);
-	// 		}
-	// 	}
-	// });
 };
 
 function getCanonicalSeoLocation(pathname: string): string | null {

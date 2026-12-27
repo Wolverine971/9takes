@@ -1,18 +1,5 @@
 <!-- src/routes/how-to-guides/+page.svelte -->
-<!--
-  /how-to-guides index — Cold Light (2026-11-06; was Streetlamp Symposium V5).
-  Phase 5 page #5c of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md).
-
-  Template: src/routes/enneagram-corner/+page.svelte (already migrated).
-  Spec: docs/design-system.md §4–§6, /design-preview/v5.
-
-  Server load (untouched): returns { posts, featured, recentlyUpdated }.
-  Cold Light tokens (--bg, --surface, --text*, --accent, --highlight) live in
-  src/scss/index.scss; this file references them via var(--…).
-
-  Note: most guide posts have no `type` frontmatter, so we drop topic-grouping
-  for this index and present a single "All Guides" sub-section under §04.
--->
+<!-- Most guide posts have no `type` frontmatter, so this index is one "All Guides" list, not topic groups. -->
 <script lang="ts">
 	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
 	import { hubQuestionCandidates } from '$lib/data/blogQuestions';
@@ -288,7 +275,7 @@
 	</section>
 
 	<!-- =====================================================================
-	  §06 CTA — quiet V5-styled outro
+	  §06 CTA: quiet outro
 	  ===================================================================== -->
 	<section class="cta">
 		<div class="cta-inner">

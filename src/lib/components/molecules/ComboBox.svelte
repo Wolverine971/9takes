@@ -464,7 +464,7 @@
 	$border-radius: 0.625rem;
 	$breakpoint-sm: 576px;
 
-	// V5 defaults. Route-specific consumers can still style option snippets.
+	// Defaults. Route-specific consumers can still style option snippets.
 	$text-color: var(--ink-bright);
 	$background-color: var(--stone-warm);
 	$border-color: var(--stone-edge);

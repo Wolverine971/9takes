@@ -28,7 +28,7 @@ function toLegacyRecipient(email: string, sourceId?: string, name?: string | nul
 
 export const actions: Actions = guardAdminActions({
 	emailTemplate: async ({ request, locals }) => {
-		const dbLocal = getSupabaseAdminClient() as any;
+		const dbLocal = getSupabaseAdminClient();
 		const body = Object.fromEntries(await request.formData());
 
 		let validatedData;
@@ -92,7 +92,7 @@ export const actions: Actions = guardAdminActions({
 	},
 
 	singleCustomEmail: async ({ request, locals }) => {
-		const dbLocal = getSupabaseAdminClient() as any;
+		const dbLocal = getSupabaseAdminClient();
 		const body = Object.fromEntries(await request.formData());
 		const email = body.email.toString();
 		const emailToSend = body.emailToSend.toString();
@@ -127,7 +127,7 @@ export const actions: Actions = guardAdminActions({
 	},
 
 	sendCustomEmailToEveryone: async ({ request, locals }) => {
-		const dbLocal = getSupabaseAdminClient() as any;
+		const dbLocal = getSupabaseAdminClient();
 		const body = Object.fromEntries(await request.formData());
 		const subject = body.subject ? body.subject.toString() : 'TEST EMAIL for 9takes';
 		const emailToSend = body.emailToSend.toString();

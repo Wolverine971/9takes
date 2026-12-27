@@ -19,11 +19,10 @@ export const GET: RequestHandler = async ({ locals, setHeaders }) => {
 		return json({ unread: 0 });
 	}
 
-	const { data, error } = await (locals.supabase.rpc as any)('get_unread_notification_count');
+	const { data, error } = await locals.supabase.rpc('get_unread_notification_count');
 
 	if (error) {
-		// Notifications migration not applied yet — a zero badge is the correct
-		// degraded state, not an error the header has to handle.
+		// A zero badge is the correct degraded state, not an error the header has to handle.
 		return json({ unread: 0, available: false });
 	}
 

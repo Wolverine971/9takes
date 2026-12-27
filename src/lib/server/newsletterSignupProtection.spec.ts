@@ -1,5 +1,6 @@
 // src/lib/server/newsletterSignupProtection.spec.ts
 import { describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 
 vi.mock('$lib/utils/logger', () => ({ logger: { error: vi.fn(), warn: vi.fn(), info: vi.fn() } }));
 
@@ -13,7 +14,7 @@ function fakeSupabase(answer: (query: CountQuery) => CountResult) {
 	const queries: CountQuery[] = [];
 	return {
 		queries,
-		client: {
+		client: asDb({
 			from(table: string) {
 				const query: CountQuery = { table, filters: [] };
 				queries.push(query);
@@ -28,7 +29,7 @@ function fakeSupabase(answer: (query: CountQuery) => CountResult) {
 				builder.then = (resolve: (value: CountResult) => unknown) => resolve(answer(query));
 				return builder;
 			}
-		}
+		})
 	};
 }
 

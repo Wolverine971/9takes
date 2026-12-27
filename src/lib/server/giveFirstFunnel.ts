@@ -6,6 +6,7 @@
 // Every write is fire-and-forget safe: failures are logged and swallowed so
 // instrumentation can never break a page load or a comment submission.
 import { getSupabaseAdminClient } from './supabaseAdmin';
+import { sqlNull } from '$lib/types/db';
 
 export type GiveFirstEventType = 'gate_shown' | 'contribution';
 
@@ -96,13 +97,13 @@ export async function recordGiveFirstEvent(input: GiveFirstEventInput): Promise<
 	}
 
 	try {
-		const supabaseAdmin = getSupabaseAdminClient() as any;
+		const supabaseAdmin = getSupabaseAdminClient();
 		const { error } = await supabaseAdmin.rpc('record_give_first_event', {
 			p_fingerprint: fingerprint,
 			p_event_type: eventType,
 			p_question_id: questionId,
-			p_path: path,
-			p_user_id: userId
+			p_path: sqlNull(path),
+			p_user_id: sqlNull(userId)
 		});
 
 		if (error) {
@@ -131,7 +132,7 @@ async function resolveQuestionIdByUrl(questionUrl: string): Promise<number | nul
 	const cached = questionIdByUrl.get(questionUrl);
 	if (cached && cached.expiresAt > Date.now()) return cached.id;
 
-	const supabaseAdmin = getSupabaseAdminClient() as any;
+	const supabaseAdmin = getSupabaseAdminClient();
 	const { data } = await supabaseAdmin
 		.from('questions')
 		.select('id')

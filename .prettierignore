@@ -22,8 +22,7 @@ yarn.lock
 /static
 /logs
 /test-results
-/Freshies12
-/Freshies13
+/Freshies*
 
 .vercel/
 database.types.ts

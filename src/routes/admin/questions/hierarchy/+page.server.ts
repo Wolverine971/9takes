@@ -4,14 +4,11 @@ import { error } from '@sveltejs/kit';
 import { loadRouteDemoTime } from '$lib/server/demoTime';
 import { mapDemoValues } from '../../../../utils/demo';
 
-type DistinctTagRow = { tag_id: number };
-type QuestionTagRow = { removed?: boolean | null; [key: string]: unknown };
-
 /** @type {import('./$types').PageLoad} */
 export const load: PageServerLoad = async (event) => {
 	try {
 		const supabase = event.locals.supabase;
-		const db = supabase as any;
+		const db = supabase;
 		// Same cached switch the admin layout reads, so the queries need not wait on it.
 		const demo_time = await loadRouteDemoTime(supabase);
 
@@ -28,11 +25,8 @@ export const load: PageServerLoad = async (event) => {
 			db
 				.from(demo_time === true ? 'distinct_question_tags_demo' : 'distinct_question_tags')
 				.select('tag_id')
-				.limit(1) as Promise<{ data: DistinctTagRow[] | null; error: unknown }>,
-			db.rpc('get_10_question_tags') as Promise<{
-				data: QuestionTagRow[] | null;
-				error: unknown;
-			}>,
+				.limit(1),
+			db.rpc('get_10_question_tags'),
 			supabase
 				.from('question_subcategories')
 				.select(`*, question_subcategories(*, question_subcategories(*))`),

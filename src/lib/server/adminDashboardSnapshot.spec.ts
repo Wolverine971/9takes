@@ -1,5 +1,6 @@
 // src/lib/server/adminDashboardSnapshot.spec.ts
 import { describe, expect, it } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import {
 	ADMIN_SNAPSHOT_MAX_AGE_MS,
 	adminSnapshotKeys,
@@ -9,9 +10,8 @@ import {
 
 const NOW = Date.parse('2026-10-03T20:30:00Z');
 
-const clientReturning = (result: { data: unknown; error: unknown }) => ({
-	rpc: async () => result
-});
+const clientReturning = (result: { data: unknown; error: unknown }) =>
+	asDb({ rpc: async () => result });
 
 describe('loadAdminDashboardSnapshot', () => {
 	it('maps rows by key', async () => {
@@ -29,11 +29,13 @@ describe('loadAdminDashboardSnapshot', () => {
 		const missing = await loadAdminDashboardSnapshot(
 			clientReturning({ data: null, error: { code: 'PGRST202', message: 'missing' } })
 		);
-		const failed = await loadAdminDashboardSnapshot({
-			rpc: async () => {
-				throw new Error('network');
-			}
-		});
+		const failed = await loadAdminDashboardSnapshot(
+			asDb({
+				rpc: async () => {
+					throw new Error('network');
+				}
+			})
+		);
 
 		expect(missing.size).toBe(0);
 		expect(failed.size).toBe(0);

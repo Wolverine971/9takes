@@ -84,7 +84,7 @@ When user provides a topic to write about:
 
 Generate 3-5 hook variations using these formulas:
 
-1. **Strong Statement:** "Type X doesn't [behavior]. They [deeper truth]."
+1. **Strong Statement:** "Type X will [specific behavior] because [deeper truth]."
 2. **Question:** "Why do you keep [pattern]?"
 3. **Controversial:** "Unpopular opinion: [take]"
 4. **Moment:** "The sentence you heard as a child that still controls you:"
@@ -93,7 +93,8 @@ Generate 3-5 hook variations using these formulas:
 
 ### Step 4: Apply 9takes Voice
 
-- **Direct:** Not "some people might" but "you do this because..."
+- **Direct:** "You do this because...", with no hedging
+- **No em dashes, and no "it's not X, it's Y"** in any form. Say the Y
 - **Provocative:** Name the uncomfortable truth
 - **Confident:** No hedging or academic tone
 - **Personality-specific:** Reference types by number

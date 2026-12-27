@@ -1,15 +1,4 @@
 <!-- src/routes/enneagram-corner/+page.svelte -->
-<!--
-  /enneagram-corner index — Cold Light (2026-11-06; was Streetlamp Symposium V5).
-  Phase 5 page #5a of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md).
-
-  Visual ground truth: src/routes/personality-analysis/+page.svelte (already migrated).
-  Spec: docs/design-system.md §4–§6, /design-preview/v5.
-
-  Server load (untouched): returns { enneagramBlogs, featured, recentlyUpdated }.
-  Cold Light tokens (--bg, --surface, --text*, --accent, --highlight) live in
-  src/scss/index.scss; this file references them via var(--…).
--->
 <script lang="ts">
 	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
 	import { hubQuestionCandidates } from '$lib/data/blogQuestions';
@@ -563,7 +552,7 @@
 	</section>
 
 	<!-- =====================================================================
-	  §06 CTA — quiet V5-styled outro
+	  §06 CTA: quiet outro
 	  ===================================================================== -->
 	<section class="cta">
 		<div class="cta-inner">

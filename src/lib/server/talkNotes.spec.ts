@@ -1,5 +1,6 @@
 // src/lib/server/talkNotes.spec.ts
 import { beforeEach, describe, expect, it, vi, type Mock } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import type { SendEmailOptions, SendEmailResult } from '$lib/email/sender';
 
 const { loggerMocks, consumeApiRateLimitMock } = vi.hoisted(() => ({
@@ -116,7 +117,7 @@ function createFakeSupabase(initial: { talk_notes?: Row[]; coaching_waitlist?: R
 	};
 
 	return {
-		client: { from: query, storage: { from: () => bucket } },
+		client: asDb({ from: query, storage: { from: () => bucket } }),
 		tables,
 		uploads,
 		removed,

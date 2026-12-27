@@ -8,6 +8,7 @@ import {
 	logBestEffortTelemetryFailure,
 	runBestEffortTelemetry
 } from '$lib/server/bestEffortTelemetry';
+import { sqlNull } from '$lib/types/db';
 
 export const POST = withApiLogging(async (event) => {
 	const { request, locals } = event;
@@ -16,7 +17,7 @@ export const POST = withApiLogging(async (event) => {
 		const body = await request.json();
 		const validated = pageExitSchema.parse(body);
 		// Analytics RPCs are server-only: callers never choose the visit's identity.
-		const supabaseAny = getSupabaseAdminClient() as any;
+		const supabaseAny = getSupabaseAdminClient();
 
 		const endedAt = validated.ended_at ? new Date(validated.ended_at).toISOString() : null;
 
@@ -27,7 +28,7 @@ export const POST = withApiLogging(async (event) => {
 					p_visit_key: validated.visit_key,
 					p_engaged_ms_delta: validated.engaged_ms_delta,
 					p_max_scroll_pct: validated.max_scroll_pct,
-					p_ended_at: endedAt,
+					p_ended_at: sqlNull(endedAt),
 					p_is_exit: validated.is_exit
 				});
 

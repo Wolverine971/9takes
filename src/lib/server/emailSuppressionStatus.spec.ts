@@ -1,12 +1,13 @@
 // src/lib/server/emailSuppressionStatus.spec.ts
 import { describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import { loadEmailSuppressionStatus } from './emailSuppressionStatus';
 
 describe('loadEmailSuppressionStatus', () => {
 	it('batches large recipient lists and combines every suppression row', async () => {
 		const emails = Array.from({ length: 201 }, (_, index) => `person-${index}@example.com`);
 		const queryBatches: Array<{ table: string; emails: string[] }> = [];
-		const supabase = {
+		const supabase = asDb({
 			from: vi.fn((table: string) => ({
 				select: vi.fn(() => ({
 					in: vi.fn((_column: string, emailBatch: string[]) => {
@@ -30,7 +31,7 @@ describe('loadEmailSuppressionStatus', () => {
 					})
 				}))
 			}))
-		};
+		});
 
 		const result = await loadEmailSuppressionStatus(supabase, [...emails, 'PERSON-0@EXAMPLE.COM']);
 

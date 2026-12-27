@@ -1,18 +1,19 @@
 <!-- src/routes/styleguide/+page.svelte -->
 <!--
   /styleguide — 9takes design system test bench
-  Source of truth: docs/design-system.md (locked 2026-05-04)
+  Source of truth: docs/design-system.md
   Visual identity: docs/brand/cold-light.md
 
   Hard guardrails (do not relax):
   - Scoped styles only. Reads global tokens from src/scss/index.scss; never
-    mutates them. The bridge (V5 + legacy) is rendered as documentation, not
+    mutates them. The older token names (§02) are shown as documentation, not
     re-defined here.
   - Dark only (Cold Light, 2026-11-05): no theme toggle, no light specimens.
   - No new npm packages. Production atoms are rendered directly when they
     exist; bespoke specimens are provisional and tracked for replacement.
 -->
 <script lang="ts">
+	import type { Attachment } from 'svelte/attachments';
 	import type { PageData } from './$types';
 	import {
 		Button,
@@ -50,7 +51,7 @@
 	const sections: Section[] = [
 		{ id: 's00', num: '00', label: 'HEADER' },
 		{ id: 's01', num: '01', label: 'BRAND' },
-		{ id: 's02', num: '02', label: 'COLOR · V5' },
+		{ id: 's02', num: '02', label: 'COLOR' },
 		{ id: 's03', num: '03', label: 'COLOR · ARCHIVE' },
 		{ id: 's04', num: '04', label: 'SEMANTIC' },
 		{ id: 's05', num: '05', label: 'ENNEAGRAM' },
@@ -71,106 +72,93 @@
 	// ---------------------------------------------------------------------------
 	type SwatchRow = {
 		token: string;
-		dark: string;
-		light: string;
 		use: string;
 		isRgb?: boolean;
 	};
 
-	// §02 — V5 brand palette (canonical, locked 2026-05-04)
-	const v5Lamp: SwatchRow[] = [
+	// Read from index.scss at runtime, so this page can't drift from the real colors.
+	const liveValue =
+		(token: string): Attachment<HTMLElement> =>
+		(node) => {
+			node.textContent = getComputedStyle(node).getPropertyValue(token).trim();
+		};
+
+	// §02: the older token names most components still read. index.scss aliases them to Cold Light.
+	const aliasLamp: SwatchRow[] = [
 		{
 			token: '--lamp-glow',
-			dark: '#F59E0B',
-			light: '#B45309',
-			use: 'sodium-amber primary — CTAs, brand moments'
+			use: 'highlight (lavender): links, primary fills'
 		},
-		{ token: '--lamp-deep', dark: '#B45309', light: '#92400E', use: 'hover, pressed' },
-		{ token: '--lamp-light', dark: '#FBBF24', light: '#D97706', use: 'highlights' },
+		{ token: '--lamp-deep', use: 'hover, pressed' },
+		{ token: '--lamp-light', use: 'highlights' },
 		{
 			token: '--lamp-soft',
-			dark: 'rgba(245,158,11,0.14)',
-			light: 'rgba(180,83,9,0.10)',
 			use: 'soft fill / subtle backgrounds'
 		},
 		{
 			token: '--lamp-glow-rgba',
-			dark: 'rgba(245,158,11,0.40)',
-			light: 'rgba(217,119,6,0.18)',
 			use: 'glow halos, focus ring fade'
 		}
 	];
 
-	const v5Stone: SwatchRow[] = [
-		{ token: '--night-deep', dark: '#0a0807', light: '#FAF8F4', use: 'page background' },
-		{ token: '--night-mid', dark: '#16110d', light: '#F2EBDD', use: 'secondary surfaces' },
-		{ token: '--stone-warm', dark: '#241D17', light: '#FFFFFF', use: 'cards, content containers' },
-		{ token: '--stone-mid', dark: '#3a302a', light: '#F5F0E8', use: 'elevated, hover' },
+	const aliasStone: SwatchRow[] = [
+		{ token: '--night-deep', use: 'page background' },
+		{ token: '--night-mid', use: 'secondary surfaces' },
+		{ token: '--stone-warm', use: 'cards, content containers' },
+		{ token: '--stone-mid', use: 'elevated, hover' },
 		{
 			token: '--stone-edge',
-			dark: '#5C4F47',
-			light: '#D6CCB8',
 			use: '1px hairline borders (the workhorse)'
 		}
 	];
 
-	const v5Marble: SwatchRow[] = [
+	const aliasMarble: SwatchRow[] = [
 		{
 			token: '--marble-pure',
-			dark: '#FAF8F4',
-			light: '#FFFFFF',
 			use: 'statue lit faces, pure-light moments'
 		},
-		{ token: '--marble-warm', dark: '#EDE6DA', light: '#FAF8F4', use: 'parchment, warm highlight' },
-		{ token: '--marble-shadow', dark: '#A8A095', light: '#8B7E6E', use: 'statue mid-tone shadow' }
+		{ token: '--marble-warm', use: 'soft highlight' },
+		{ token: '--marble-shadow', use: 'statue mid-tone shadow' }
 	];
 
-	const v5Data: SwatchRow[] = [
+	const aliasData: SwatchRow[] = [
 		{
 			token: '--data-teal',
-			dark: '#0D9488',
-			light: '#0F766E',
 			use: 'tech-spec annotations, dossier mode'
 		},
-		{ token: '--data-cyan', dark: '#5EEAD4', light: '#14B8A6', use: 'active data points' },
+		{ token: '--data-cyan', use: 'active data points' },
 		{
 			token: '--data-teal-rgba',
-			dark: 'rgba(13,148,136,0.18)',
-			light: 'rgba(15,118,110,0.14)',
 			use: 'data accent fill'
 		}
 	];
 
-	const v5Ink: SwatchRow[] = [
-		{ token: '--ink-bright', dark: '#FAF8F4', light: '#1C1917', use: 'primary text' },
-		{ token: '--ink-mid', dark: '#A8A095', light: '#44403C', use: 'body / secondary text' },
-		{ token: '--ink-dim', dark: '#5C4F47', light: '#78716C', use: 'captions, mono labels' },
-		{ token: '--ink-muted', dark: '#3A302A', light: '#A8A29E', use: 'disabled, placeholders' }
+	const aliasInk: SwatchRow[] = [
+		{ token: '--ink-bright', use: 'primary text' },
+		{ token: '--ink-mid', use: 'body / secondary text' },
+		{ token: '--ink-dim', use: 'captions, mono labels' },
+		{ token: '--ink-muted', use: 'disabled, placeholders' }
 	];
 
-	const v5PoolRgb: SwatchRow[] = [
+	const aliasPoolRgb: SwatchRow[] = [
 		{
 			token: '--pool-rgb',
-			dark: '245, 158, 11',
-			light: '217, 119, 6',
-			use: 'sodium-pool radial gradient origin',
+			use: 'glow gradient origin',
 			isRgb: true
 		},
 		{
 			token: '--pool-deep-rgb',
-			dark: '180, 83, 9',
-			light: '180, 83, 9',
-			use: 'sodium-pool radial gradient falloff',
+			use: 'glow gradient falloff',
 			isRgb: true
 		}
 	];
 
 	// §04 — Semantic
 	const semantic: SwatchRow[] = [
-		{ token: '--success', dark: '#10B981', light: '#10B981', use: 'success states' },
-		{ token: '--warning', dark: '#F59E0B', light: '#F59E0B', use: 'warning states' },
-		{ token: '--error', dark: '#EF4444', light: '#EF4444', use: 'error states' },
-		{ token: '--error-700', dark: '#DC2626', light: '#DC2626', use: 'error pressed / strong' }
+		{ token: '--success', use: 'success states' },
+		{ token: '--warning', use: 'warning states' },
+		{ token: '--error', use: 'error states' },
+		{ token: '--error-700', use: 'error pressed / strong' }
 	];
 
 	// §05 — Enneagram type colors
@@ -187,7 +175,7 @@
 		{ num: 9, name: 'The Peacemaker', hex: '#34D399', token: '--type-9-color' }
 	];
 
-	// §06 — Type scale samples (V5 lock)
+	// §06 — Type scale samples
 	type TypeScaleRow = {
 		token: string;
 		px: string;
@@ -347,7 +335,7 @@
 	<meta name="robots" content="noindex, nofollow" />
 	<meta
 		name="description"
-		content="9takes design system test bench — every locked V5 token + every base component, theme-aware."
+		content="9takes design system test bench: every locked token and every base component."
 	/>
 </svelte:head>
 
@@ -401,10 +389,10 @@
 			<section id="s00" class="sg-section sg-section--hero">
 				<span class="mono sg-kicker">STYLEGUIDE</span>
 				<h1 class="sg-wordmark">9takes</h1>
-				<p class="mono sg-hero-mono">DESIGN SYSTEM · STREETLAMP SYMPOSIUM · V5 LOCK · 2026-05-04</p>
+				<p class="mono sg-hero-mono">DESIGN SYSTEM · COLD LIGHT · DARK ONLY</p>
 				<p class="sg-hero-lede">
-					Every locked V5 token, every base component, both modes — one screen. This is the
-					reference. If it isn&rsquo;t here, it doesn&rsquo;t exist.
+					Every locked token and every base component on one screen. If it isn&rsquo;t here, it
+					doesn&rsquo;t exist.
 				</p>
 			</section>
 
@@ -422,14 +410,14 @@
 					</div>
 					<div class="sg-brand-card">
 						<span class="mono sg-brand-label">MOOD</span>
-						<p class="sg-brand-mood">Streetlamp Symposium</p>
+						<p class="sg-brand-mood">Cold Light</p>
 						<p class="sg-brand-sub">
-							Warm-tech baseline — sodium-amber illumination on deep stone, Greek statues lit from
-							one side, dossier annotations.
+							Near-black night, one indigo light, lavender highlights, mint for the main action.
+							Greek statues lit from one side.
 						</p>
 						<p class="sg-brand-sub">
-							Tech-spec dossier variant — same tokens, denser layout (mono labels, stat panels,
-							case-file framing). Used on <code>/personality-analysis/*</code>.
+							Dossier variant: same tokens, denser layout (mono labels, stat panels, case-file
+							framing). Used on <code>/personality-analysis/*</code>.
 						</p>
 					</div>
 					<div class="sg-brand-card">
@@ -445,30 +433,33 @@
 			</section>
 
 			<!-- =====================================================
-			  §02 — V5 BRAND PALETTE (canonical)
+			  §02 — OLDER TOKEN NAMES
 			===================================================== -->
 			<section id="s02" class="sg-section">
-				<span class="mono sg-kicker">COLOR · V5 (CANONICAL)</span>
-				<h2 class="sg-h2">V5 brand palette</h2>
+				<span class="mono sg-kicker">COLOR · ALIASES</span>
+				<h2 class="sg-h2">Older token names</h2>
 				<p class="sg-section-lede">
-					The canonical Streetlamp Symposium palette. New code uses these. Swatches preview the
-					active theme; dark/light columns explain what the token resolves to in each.
+					Most components still read these names, which now point at Cold Light colors. New code
+					uses
+					<code>--bg</code>, <code>--surface</code>, <code>--text</code>, <code>--accent</code>,
+					<code>--highlight</code> and <code>--action</code>. Values are read live from
+					<code>src/scss/index.scss</code>.
 				</p>
 
-				{@render swatchGroup('Lamp · primary illumination', v5Lamp)}
-				{@render swatchGroup('Stone · surfaces', v5Stone)}
-				{@render swatchGroup('Marble · highlights', v5Marble)}
-				{@render swatchGroup('Data accent · tech-spec', v5Data)}
-				{@render swatchGroup('Ink · text', v5Ink)}
-				{@render swatchGroup('Pool RGB triples · radial gradient origins', v5PoolRgb)}
+				{@render swatchGroup('Lamp · primary illumination', aliasLamp)}
+				{@render swatchGroup('Stone · surfaces', aliasStone)}
+				{@render swatchGroup('Marble · highlights', aliasMarble)}
+				{@render swatchGroup('Data accent · tech-spec', aliasData)}
+				{@render swatchGroup('Ink · text', aliasInk)}
+				{@render swatchGroup('Pool RGB triples · radial gradient origins', aliasPoolRgb)}
 			</section>
 
 			<!-- =====================================================
-			  §03 — PRE-V5 COLOR ARCHIVE
+			  §03 — COLOR ARCHIVE
 			===================================================== -->
 			<section id="s03" class="sg-section">
 				<span class="mono sg-kicker">COLOR · ARCHIVE</span>
-				<h2 class="sg-h2">Pre-V5 palette archive</h2>
+				<h2 class="sg-h2">Palette archive</h2>
 				<div class="sg-deprecated">
 					<p class="mono sg-deprecated-tag">HISTORICAL ONLY · DO NOT USE</p>
 					<p class="sg-deprecated-body">
@@ -487,7 +478,7 @@
 				<span class="mono sg-kicker">SEMANTIC</span>
 				<h2 class="sg-h2">Semantic palette</h2>
 				<p class="sg-section-lede">
-					Functional/status colors. Same in both modes — these are state signals, not brand.
+					Functional and status colors. These are state signals, not brand.
 				</p>
 				{@render swatchGroup(null, semantic)}
 			</section>
@@ -875,14 +866,14 @@
 					The single shell for blog callout boxes: 10px radius, 1px tone border, 4px left accent,
 					mono kicker label. <code>QuickAnswer</code> / <code>InsightBox</code> /
 					<code>Checklist</code> / <code>TypeQuotes</code> / <code>VisualMetaphor</code> /
-					<code>CorpusStatCallout</code> all render through it. Tones map to the V5 palette;
+					<code>CorpusStatCallout</code> all render through it. Tones map to the brand palette;
 					<code>data</code> is reserved for stat moments.
 				</p>
 				{#each calloutTones as t (t)}
 					<Callout tone={t} label={`${t} tone`} title="Title line (optional)">
 						<p>
 							Body copy. <strong>Strong text</strong> brightens; links read
-							<a href="#s11">amber</a>.
+							<a href="#s11">lavender</a>.
 						</p>
 					</Callout>
 				{/each}
@@ -900,7 +891,7 @@
 						href="#s11"
 						title="Standard card"
 						eyebrow="TOPIC"
-						description="Default treatment — amber eyebrow, no top stripe."
+						description="Default treatment: faint eyebrow, no top stripe."
 						imageSrc="/philosopher-gathering.webp"
 						recency="THIS WEEK"
 					/>
@@ -925,7 +916,7 @@
 				<!-- ----- IndexHero (2026-06-10 extraction) ----- -->
 				<h3 class="sg-h3">IndexHero</h3>
 				<p class="sg-section-lede">
-					The shared hero for listing pages: grain, amber pool, scale-marker, statue frame with
+					The shared hero for listing pages: grain, indigo glow, scale-marker, statue frame with
 					vignette + mono caption. Snippets: <code>actions</code> (CTAs) and
 					<code>meta</code> (Published / Updated row). The statue column hides below 968px — at this demo
 					width it may render text-only.
@@ -1036,9 +1027,8 @@
 				<span class="mono sg-kicker">PORTRAITS</span>
 				<h2 class="sg-h2">Contained-violet portrait treatment</h2>
 				<p class="sg-section-lede">
-					Violet stays inside the image, type color stays data, and amber remains reserved for
-					illumination and action. The same filter and dusk well must hold across all nine type
-					accents in both themes.
+					Violet stays inside the image, type color stays data, and mint stays reserved for the main
+					action. The same filter and dusk well must hold across all nine type accents.
 				</p>
 
 				{#if portraitPreflight}
@@ -1143,8 +1133,8 @@
 				<div class="sg-portrait-contract">
 					<span class="mono">COLOR CONTRACT</span>
 					<p>
-						Amber = illumination/action · type color = data · violet = image pixels only · stone/ink
-						= passive frame chrome.
+						Mint = main action · type color = data · violet = image pixels only · surface and text
+						tokens = passive frame.
 					</p>
 				</div>
 			</section>
@@ -1176,8 +1166,7 @@
 			<div class="sg-swatch-row sg-swatch-row--head" role="row">
 				<span class="mono" role="columnheader">TOKEN</span>
 				<span class="mono" role="columnheader">SWATCH</span>
-				<span class="mono" role="columnheader">DARK</span>
-				<span class="mono" role="columnheader">LIGHT</span>
+				<span class="mono" role="columnheader">VALUE</span>
 				<span class="mono" role="columnheader">USE</span>
 			</div>
 			{#each rows as r (r.token)}
@@ -1197,8 +1186,7 @@
 							></span>
 						{/if}
 					</span>
-					<span class="mono sg-swatch-hex" role="cell">{r.dark}</span>
-					<span class="mono sg-swatch-hex" role="cell">{r.light}</span>
+					<span class="mono sg-swatch-hex" role="cell" {@attach liveValue(r.token)}></span>
 					<span class="sg-swatch-use" role="cell">{r.use}</span>
 				</div>
 			{/each}
@@ -1208,8 +1196,7 @@
 
 <style lang="scss">
 	/* =============================================================
-	  STYLEGUIDE — scoped only. Reads global tokens (--lamp-glow,
-	  --stone-warm, --ink-bright, --shadow-md, etc.) defined in
+	  STYLEGUIDE — scoped only. Reads global tokens defined in
 	  src/scss/index.scss. Does NOT redefine them.
 	============================================================= */
 
@@ -1563,10 +1550,7 @@
 
 	.sg-swatch-row {
 		display: grid;
-		grid-template-columns: minmax(160px, 1.4fr) 80px minmax(140px, 1fr) minmax(140px, 1fr) minmax(
-				160px,
-				2fr
-			);
+		grid-template-columns: minmax(0, 1.5fr) 56px minmax(0, 1.2fr) minmax(0, 1.8fr);
 		align-items: center;
 		gap: 12px;
 		padding: 10px 14px;
@@ -1580,8 +1564,7 @@
 			grid-template-columns: 1fr 60px;
 			grid-template-areas:
 				'token swatch'
-				'dark  swatch'
-				'light swatch'
+				'value swatch'
 				'use   use';
 			gap: 4px 12px;
 			padding: 12px 14px;
@@ -1594,12 +1577,9 @@
 				justify-self: end;
 			}
 			& > *:nth-child(3) {
-				grid-area: dark;
+				grid-area: value;
 			}
 			& > *:nth-child(4) {
-				grid-area: light;
-			}
-			& > *:nth-child(5) {
 				grid-area: use;
 				margin-top: 4px;
 			}

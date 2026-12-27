@@ -10,6 +10,7 @@ import {
 	logBestEffortTelemetryFailure,
 	runBestEffortTelemetry
 } from '$lib/server/bestEffortTelemetry';
+import { sqlNull } from '$lib/types/db';
 
 function getReferrerHost(request: Request, bodyHost: string | null | undefined): string | null {
 	// The request Referer points to the first-party page that called this same-origin
@@ -32,7 +33,7 @@ export const POST = withApiLogging(async (event) => {
 		}
 
 		// Analytics RPCs are server-only: callers never choose the visit's identity.
-		const supabaseAny = getSupabaseAdminClient() as any;
+		const supabaseAny = getSupabaseAdminClient();
 		const userId = locals.session?.user?.id ?? null;
 		const referrerHost = getReferrerHost(request, validated.referrer_host);
 
@@ -45,19 +46,19 @@ export const POST = withApiLogging(async (event) => {
 					p_fingerprint: validated.fingerprint,
 					p_user_id: userId,
 					p_path: classified.path,
-					p_route_id: classified.routeId,
+					p_route_id: sqlNull(classified.routeId),
 					p_path_group: classified.pathGroup,
 					p_content_type: classified.contentType,
-					p_content_slug: classified.contentSlug,
-					p_referrer_host: referrerHost,
-					p_landing_query: validated.landing_query ?? null,
-					p_utm_source: validated.utm_source ?? null,
-					p_utm_medium: validated.utm_medium ?? null,
-					p_utm_campaign: validated.utm_campaign ?? null,
-					p_utm_term: validated.utm_term ?? null,
-					p_utm_content: validated.utm_content ?? null,
-					p_click_id_type: validated.click_id_type ?? null,
-					p_click_id_value: validated.click_id_value ?? null
+					p_content_slug: sqlNull(classified.contentSlug),
+					p_referrer_host: sqlNull(referrerHost),
+					p_landing_query: sqlNull(validated.landing_query),
+					p_utm_source: sqlNull(validated.utm_source),
+					p_utm_medium: sqlNull(validated.utm_medium),
+					p_utm_campaign: sqlNull(validated.utm_campaign),
+					p_utm_term: sqlNull(validated.utm_term),
+					p_utm_content: sqlNull(validated.utm_content),
+					p_click_id_type: sqlNull(validated.click_id_type),
+					p_click_id_value: sqlNull(validated.click_id_value)
 				});
 
 				if (rpcError) {

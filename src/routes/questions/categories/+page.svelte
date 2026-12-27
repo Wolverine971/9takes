@@ -1,10 +1,4 @@
 <!-- src/routes/questions/categories/+page.svelte -->
-<!--
-  /questions/categories — Streetlamp Symposium V5 library shelf.
-  Visual ground truth: /questions, /design-preview/v5.
-  Tokens (--lamp-*, --night-*, --stone-*, --ink-*, --data-*, --pool-rgb)
-  live globally in src/scss/index.scss.
--->
 <script lang="ts">
 	import CategoryBrowseBranch from '$lib/components/questions/CategoryBrowseBranch.svelte';
 	import { Button, SectionKicker } from '$lib/components/atoms';
@@ -171,10 +165,6 @@
 </div>
 
 <style lang="scss">
-	/* =========================================================
-	  /questions/categories — V5 library layout.
-	  Bridge tokens ship globally from src/scss/index.scss.
-	  ========================================================= */
 	.categories-page {
 		--pool-alpha-strong: 0.22;
 		--pool-alpha-mid: 0.14;

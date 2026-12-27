@@ -1,5 +1,6 @@
 // src/lib/server/stoppedEnrollments.spec.ts
 import { describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import {
 	ADMIN_END_EXIT_REASON,
 	endStoppedEnrollment,
@@ -57,12 +58,12 @@ describe('stopped enrollments', () => {
 			data: { user: { email_confirmed_at: '2026-08-31T06:07:00.000Z' } },
 			error: null
 		}));
-		const supabase = {
+		const supabase = asDb({
 			from: vi.fn((table: string) =>
 				table === 'email_sequence_enrollments' ? enrollments : steps
 			),
 			auth: { admin: { getUserById } }
-		};
+		});
 
 		const rows = await loadStoppedEnrollments(supabase);
 
@@ -81,14 +82,14 @@ describe('stopped enrollments', () => {
 	});
 
 	it('skips the follow-up lookups when nothing is stopped', async () => {
-		const supabase = { from: vi.fn(() => mockQuery({ data: [], error: null })) };
+		const supabase = asDb({ from: vi.fn(() => mockQuery({ data: [], error: null })) });
 		expect(await loadStoppedEnrollments(supabase)).toEqual([]);
 		expect(supabase.from).toHaveBeenCalledTimes(1);
 	});
 
 	it('resumes with a fresh retry budget, only from errored', async () => {
 		const query = mockQuery({ data: [{ id: 'enrollment-1' }], error: null });
-		const supabase = { from: vi.fn(() => query) };
+		const supabase = asDb({ from: vi.fn(() => query) });
 
 		expect(await resumeStoppedEnrollment(supabase, 'enrollment-1')).toBe(true);
 		expect(query.update).toHaveBeenCalledWith(
@@ -105,14 +106,14 @@ describe('stopped enrollments', () => {
 	});
 
 	it('reports when the enrollment was already resolved', async () => {
-		const supabase = { from: vi.fn(() => mockQuery({ data: [], error: null })) };
+		const supabase = asDb({ from: vi.fn(() => mockQuery({ data: [], error: null })) });
 		expect(await resumeStoppedEnrollment(supabase, 'enrollment-1')).toBe(false);
 		expect(await endStoppedEnrollment(supabase, 'enrollment-1')).toBe(false);
 	});
 
 	it('ends without clearing the error that stopped it', async () => {
 		const query = mockQuery({ data: [{ id: 'enrollment-1' }], error: null });
-		const supabase = { from: vi.fn(() => query) };
+		const supabase = asDb({ from: vi.fn(() => query) });
 
 		expect(await endStoppedEnrollment(supabase, 'enrollment-1')).toBe(true);
 		const changes = query.update.mock.calls[0][0];

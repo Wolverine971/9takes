@@ -43,6 +43,9 @@ AUDIT_STATUS=$?
 BRIEF_OUT="$("$REPO_ROOT/scripts/run-weekly-marketing-brief.sh" 2>&1)"
 BRIEF_STATUS=$?
 
+# Reported, never a failure: a retired AI model or moved price needs a code change, not a rerun.
+MODELS_OUT="$(cd "$REPO_ROOT" && node scripts/check-models.mjs 2>&1 | head -8)"
+
 STATUS_LINE="9takes weekly marketing automation — $TODAY"
 if [[ $AUDIT_STATUS -eq 0 && $BRIEF_STATUS -eq 0 ]]; then
   STATUS_LINE="$STATUS_LINE — all good ✅"
@@ -51,6 +54,8 @@ else
 fi
 
 MSG="$STATUS_LINE
+
+AI models: $MODELS_OUT
 
 — Growth audit —
 $AUDIT_OUT

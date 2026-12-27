@@ -37,6 +37,7 @@ import {
 } from '$lib/server/visitorFingerprint';
 import { getUnlockedLiveTakes } from '$lib/server/homepageLiveTake';
 import { logger } from '$lib/utils/logger';
+import { sqlNull } from '$lib/types/db';
 
 const takeSchema = z
 	.string()
@@ -193,19 +194,24 @@ export const POST: RequestHandler = async ({ request, locals, cookies, getClient
 		let alreadyAnswered = false;
 		if (chorus.questionId && (fingerprint || userId)) {
 			try {
-				const { data: commentRecord, error: commentError } = await (
-					getSupabaseAdminClient().rpc as any
-				)('create_comment_atomic', {
-					p_comment: take,
-					p_parent_id: chorus.questionId,
-					p_author_id: userId,
-					p_parent_type: 'question',
-					p_fingerprint: fingerprint,
-					p_ip: getClientAddress()
-				});
+				const { data, error: commentError } = await getSupabaseAdminClient().rpc(
+					'create_comment_atomic',
+					{
+						p_comment: take,
+						p_parent_id: chorus.questionId,
+						p_author_id: sqlNull(userId),
+						p_parent_type: 'question',
+						p_fingerprint: sqlNull(fingerprint),
+						p_ip: getClientAddress()
+					}
+				);
 
 				if (!commentError) {
 					answerRecorded = true;
+					const commentRecord = data as {
+						id?: number | string;
+						_analytics?: typeof commentAnalytics;
+					} | null;
 					const rawCommentId = commentRecord?.id;
 					commentAnalytics = commentRecord?._analytics ?? null;
 					commentId =

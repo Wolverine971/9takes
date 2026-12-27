@@ -48,7 +48,7 @@ Run these checks before doing anything else. Stop on failure; do not proceed.
 
 1. **Folder structure exists.** Confirm `docs/instagram/saves/{inbox,processed,rejected,ideas,digests,assets,templates}` exist. If any are missing, recreate them.
 2. **Templates present.** Confirm `docs/instagram/saves/templates/save.md` and `idea.md` exist.
-3. **Account verification (modes that touch the browser only — `capture`).** Before reading anything on instagram.com, verify the top-bar handle matches `capture_account` from `.local/config.json`. If it does not match, switch accounts via the profile menu, reload once, and verify again. Never proceed on a mismatch.
+3. **Account verification (modes that touch the browser only — `capture`).** Before reading anything on instagram.com, verify the top-bar handle matches `capture_account` from `.local/config.json`. If it does not match, you are in the wrong Chrome profile: use `list_connected_browsers` and select the browser signed in to that account. Never use Instagram's account switcher (it logs the other session out), and never proceed on a mismatch.
 4. **No write actions on Instagram.** You may scroll, click into posts, expand captions, and read comments. You may not like, comment, follow, DM, publish, or interact with any composer.
 
 ---
@@ -71,7 +71,7 @@ Instagram in a long-running browser session goes stale fast. You are responsible
 
 1. Reload the page once.
 2. If still stuck, navigate fresh to `https://instagram.com/`, verify the correct account in the top bar, then re-navigate to the Saved page.
-3. If wrong account is active, switch via the profile menu, reload, verify again.
+3. If the wrong account is active, select the browser signed in to `capture_account`; if none is, stop.
 4. If a soft block persists across a fresh navigation, log `browser_limitation: instagram_soft_block` in today's capture run and stop.
 5. Never retry the same failing action more than twice without a refresh in between.
 
@@ -80,7 +80,7 @@ Instagram in a long-running browser session goes stale fast. You are responsible
 When you recover from a stale state, append one line to today's capture run summary:
 
 ```
-- HH:MM — Stale state on <page>. Symptom: <brief>. Recovered via <reload | fresh-nav | account re-switch>.
+- HH:MM — Stale state on <page>. Symptom: <brief>. Recovered via <reload | fresh-nav | right browser>.
 ```
 
 ---

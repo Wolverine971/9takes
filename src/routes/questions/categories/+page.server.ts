@@ -14,7 +14,7 @@ type ActiveQuestionRow = { id: number };
 
 export const load: PageServerLoad = async (event) => {
 	try {
-		const supabase = event.locals.supabase as any;
+		const supabase = event.locals.supabase;
 		const { demo_time } = await event.parent();
 		const questionTable = demo_time === true ? 'questions_demo' : 'questions';
 

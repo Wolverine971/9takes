@@ -12,6 +12,7 @@ import { sendEmail, type SendEmailResult } from '$lib/email/sender';
 import { signLinkPayload, verifyLinkSignature } from '$lib/server/linkSigning';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import { HOST_VOICE_GUIDE, renderHostVoiceSamples } from '$lib/server/hostVoice';
+import type { Db } from '$lib/types/db';
 
 const BASE_URL = 'https://9takes.com';
 
@@ -165,7 +166,7 @@ export type DraftDependencies = {
 };
 
 export type HostDigestDependencies = Omit<DraftDependencies, 'deadline'> & {
-	supabase?: any;
+	supabase?: Db;
 	send?: (options: Parameters<typeof sendEmail>[0]) => Promise<SendEmailResult>;
 	now?: () => Date;
 	hostUserId?: string;
@@ -836,7 +837,7 @@ export function isLowEffortText(text: string): boolean {
  * draft rows. Keeps the digest and the admin page reading the same shape.
  */
 export async function enrichHostDrafts(
-	supabase: any,
+	supabase: Db,
 	rows: HostReplyDraftRow[]
 ): Promise<HostDeskDraft[]> {
 	if (rows.length === 0) return [];
@@ -959,7 +960,7 @@ function formatUtc(iso: string): string {
 }
 
 /** Start time of the latest run if it never recorded a finish (killed). */
-async function findDeadPreviousRun(supabase: any, nowMs: number): Promise<string | null> {
+async function findDeadPreviousRun(supabase: Db, nowMs: number): Promise<string | null> {
 	try {
 		const { data, error } = await supabase
 			.from('app_error_events')
@@ -971,14 +972,16 @@ async function findDeadPreviousRun(supabase: any, nowMs: number): Promise<string
 		if (error || !data) return null;
 		const startedMs = Date.parse(data.created_at);
 		const stale = Number.isFinite(startedMs) && nowMs - startedMs > STALE_RUN_MS;
-		return data.context?.status === 'running' && stale ? data.created_at : null;
+		return (data.context as { status?: string } | null)?.status === 'running' && stale
+			? data.created_at
+			: null;
 	} catch {
 		return null;
 	}
 }
 
 async function startRunLog(
-	supabase: any,
+	supabase: Db,
 	trigger: HostDigestTrigger,
 	startedAt: string
 ): Promise<number | null> {
@@ -1025,7 +1028,7 @@ function describeRun(summary: HostDigestSummary): { level: RunLevel; message: st
 }
 
 async function finishRunLog(
-	supabase: any,
+	supabase: Db,
 	runId: number | null,
 	summary: HostDigestSummary,
 	crash?: unknown
@@ -1079,7 +1082,7 @@ function applyAlarm(summary: HostDigestSummary): void {
 // The digest run
 // ---------------------------------------------------------------------------
 
-async function loadLastDigestSentAt(supabase: any): Promise<number | null> {
+async function loadLastDigestSentAt(supabase: Db): Promise<number | null> {
 	const { data, error } = await supabase
 		.from('host_reply_drafts')
 		.select('digest_sent_at')
@@ -1134,7 +1137,7 @@ function usableDraftsFromRow(
 }
 
 export async function runHostDigest(deps: HostDigestDependencies = {}): Promise<HostDigestSummary> {
-	const supabase = deps.supabase ?? (getSupabaseAdminClient() as any);
+	const supabase = deps.supabase ?? getSupabaseAdminClient();
 	const clock = deps.clock ?? Date.now;
 	const startedMs = clock();
 	const now = deps.now ? deps.now() : new Date();
@@ -1189,7 +1192,7 @@ export async function runHostDigest(deps: HostDigestDependencies = {}): Promise<
 }
 
 async function executeHostDigest(
-	supabase: any,
+	supabase: Db,
 	deps: HostDigestDependencies,
 	run: { now: Date; clock: () => number; startedMs: number; summary: HostDigestSummary }
 ): Promise<void> {

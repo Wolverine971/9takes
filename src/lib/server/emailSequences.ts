@@ -16,6 +16,7 @@ import {
 } from '$lib/email/enneagram-type-prompt-content';
 import { getSupabaseAdminClient } from './supabaseAdmin';
 import { loadReactivationCandidateSummary } from './reactivationCandidates';
+import { sqlNull, type Db } from '$lib/types/db';
 
 type SequenceProcessingSummary = {
 	claimed: number;
@@ -70,7 +71,7 @@ function emptyBucketCounts(): Record<ReactivationBucket, number> {
 }
 
 async function markEnrollmentErrored(enrollmentId: string, message: string) {
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 
 	await supabase
 		.from('email_sequence_enrollments')
@@ -86,7 +87,7 @@ async function markEnrollmentErrored(enrollmentId: string, message: string) {
 }
 
 async function deferEnrollmentUntil(enrollmentId: string, nextSendAt: string, reason: string) {
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const { error } = await supabase
 		.from('email_sequence_enrollments')
 		.update({
@@ -103,7 +104,7 @@ async function deferEnrollmentUntil(enrollmentId: string, nextSendAt: string, re
 }
 
 async function loadEnneagramPromptSendGuard(
-	supabase: any,
+	supabase: Db,
 	row: SequenceSendRow
 ): Promise<EnneagramPromptSendGuard> {
 	const { data, error } = await supabase.rpc('get_enneagram_type_prompt_send_guard', {
@@ -112,15 +113,16 @@ async function loadEnneagramPromptSendGuard(
 	});
 
 	if (error) throw error;
-	if (!data || typeof data !== 'object' || typeof data.eligible !== 'boolean') {
+	const guard = data as Partial<EnneagramPromptSendGuard> | null;
+	if (!guard || typeof guard !== 'object' || typeof guard.eligible !== 'boolean') {
 		throw new Error('Invalid Enneagram prompt send guard response');
 	}
 
-	return data as EnneagramPromptSendGuard;
+	return guard as EnneagramPromptSendGuard;
 }
 
 async function exitUserFromSequence(userId: string, sequenceKey: string, reason: string) {
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const { data, error } = await supabase.rpc('exit_user_from_sequence', {
 		p_user_id: userId,
 		p_sequence_key: sequenceKey,
@@ -135,7 +137,7 @@ async function exitUserFromSequence(userId: string, sequenceKey: string, reason:
 }
 
 async function exitEmailFromSequence(email: string, sequenceKey: string, reason: string) {
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const { data, error } = await supabase.rpc('exit_email_from_sequence', {
 		p_email: email,
 		p_sequence_key: sequenceKey,
@@ -150,7 +152,7 @@ async function exitEmailFromSequence(email: string, sequenceKey: string, reason:
 }
 
 export async function enrollUserInWelcomeSequence(userId: string, email: string) {
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const { data, error } = await supabase.rpc('enroll_user_in_sequence', {
 		p_user_id: userId,
 		p_email: email,
@@ -189,7 +191,7 @@ export async function enrollDormantCandidatesInReactivationSequence(
 ): Promise<ReactivationEnrollmentSummary> {
 	const dryRun = options.dryRun ?? true;
 	const limit = normalizeLimit(options.limit);
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const enrolled = emptyBucketCounts();
 	const errors: ReactivationEnrollmentSummary['errors'] = [];
 	const candidateSummary = await loadReactivationCandidateSummary(supabase, {
@@ -245,7 +247,7 @@ export async function enrollDormantCandidatesInReactivationSequence(
 }
 
 async function processClaimedSequenceSends(
-	supabase: any,
+	supabase: Db,
 	claimed: SequenceSendRow[]
 ): Promise<SequenceProcessingSummary> {
 	if (claimed.length === 0) {
@@ -355,7 +357,7 @@ async function processClaimedSequenceSends(
 
 			const { error: finalizeError } = await supabase.rpc('complete_sequence_send', {
 				p_enrollment_id: row.enrollment_id,
-				p_email_send_id: sendResult.emailSend?.id ?? null
+				p_email_send_id: sqlNull(sendResult.emailSend?.id)
 			});
 
 			if (finalizeError) {
@@ -397,7 +399,7 @@ async function processClaimedSequenceSends(
 }
 
 export async function processPendingSequenceSends(limit = 10): Promise<SequenceProcessingSummary> {
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const { data, error } = await supabase.rpc('claim_pending_sequence_sends', {
 		p_limit: limit
 	});
@@ -415,7 +417,7 @@ export async function processPendingSequenceSends(limit = 10): Promise<SequenceP
 export async function processSequenceEnrollmentNow(
 	enrollmentId: string
 ): Promise<SequenceProcessingSummary> {
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const { data, error } = await supabase.rpc('claim_specific_sequence_send', {
 		p_enrollment_id: enrollmentId
 	});

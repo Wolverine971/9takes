@@ -6,6 +6,7 @@ import type { RequestHandler } from './$types';
 import type { EmailRecipient, RecipientSource } from '$lib/types/email';
 import { requireAdmin } from '$lib/server/adminAuth';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import type { Db } from '$lib/types/db';
 
 const ALL_SOURCES: RecipientSource[] = ['profiles', 'signups', 'coaching_waitlist'];
 const PAGE_SIZE = 1000;
@@ -21,7 +22,7 @@ type DashboardUserRow = {
 };
 
 async function fetchAllSourceRecipients(
-	supabase: any,
+	supabase: Db,
 	source: RecipientSource
 ): Promise<DashboardUserRow[]> {
 	const rows: DashboardUserRow[] = [];

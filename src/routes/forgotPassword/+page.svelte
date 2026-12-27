@@ -1,9 +1,4 @@
 <!-- src/routes/forgotPassword/+page.svelte -->
-<!--
-  src/routes/forgotPassword/+page.svelte
-  Phase 5 #8 of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md) — auth pages.
-  Streetlamp Symposium V5: warm-stone surface, sodium-amber primary, Inter.
--->
 <script lang="ts">
 	import { applyAction, enhance } from '$app/forms';
 	import type { ActionResult } from '@sveltejs/kit';
@@ -214,7 +209,6 @@
 </div>
 
 <style lang="scss">
-	/* Streetlamp Symposium — Forgot Password form. */
 	.auth-container {
 		max-width: 400px;
 		margin: 2rem auto;

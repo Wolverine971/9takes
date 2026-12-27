@@ -1,5 +1,6 @@
 // src/lib/server/replyNotificationDelivery.spec.ts
 import { describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import {
 	buildReplyNotificationEmail,
 	processReplyNotificationOutbox
@@ -52,7 +53,7 @@ function createSupabaseStub({ preparationStatus = 'ready', failureStatus = 'fail
 		}
 	}));
 
-	return { supabase: { rpc, from }, rpc, from, writes };
+	return { supabase: asDb({ rpc, from }), rpc, from, writes };
 }
 
 describe('reply notification delivery', () => {

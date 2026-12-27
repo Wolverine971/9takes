@@ -3,6 +3,8 @@ import type { User } from '@supabase/supabase-js';
 
 import { normalizeEmail } from '$lib/email/suppression';
 import { ENNEAGRAM_TYPE_PROMPT_EMAIL_BUFFER_DAYS } from '$lib/email/enneagram-type-prompt-content';
+import type { Db } from '$lib/types/db';
+import type { Database } from '../../../database.types';
 
 const DAY_MS = 24 * 60 * 60 * 1000;
 const ACTIVE_SEQUENCE_STATUSES = new Set(['active', 'processing', 'paused']);
@@ -222,15 +224,15 @@ export function buildEnneagramCampaignAudience({
 }
 
 async function loadAllRows(
-	supabase: any,
-	table: string,
+	supabase: Db,
+	table: keyof Database['public']['Tables'],
 	columns: string,
 	configure?: (query: any) => any
 ) {
 	const rows: unknown[] = [];
 
 	for (let offset = 0; ; offset += 1000) {
-		let query = supabase
+		let query: any = supabase
 			.from(table)
 			.select(columns)
 			.range(offset, offset + 999);
@@ -245,7 +247,7 @@ async function loadAllRows(
 	return rows;
 }
 
-async function loadAllAuthUsers(supabase: any): Promise<User[]> {
+async function loadAllAuthUsers(supabase: Db): Promise<User[]> {
 	const users: User[] = [];
 
 	for (let page = 1; ; page += 1) {
@@ -261,7 +263,7 @@ async function loadAllAuthUsers(supabase: any): Promise<User[]> {
 // Use the same normalized, current suppression sources as delivery. Fail
 // closed instead of advertising a ready audience when this lookup fails.
 async function loadSuppressedEmails(
-	supabase: any,
+	supabase: Db,
 	profiles: EnneagramCampaignProfile[]
 ): Promise<SuppressionRow[]> {
 	const emails = [
@@ -290,7 +292,7 @@ async function loadSuppressedEmails(
 }
 
 export async function loadEnneagramCampaignAudience(
-	supabase: any
+	supabase: Db
 ): Promise<EnneagramCampaignAudience> {
 	const now = new Date();
 	const recentEmailCutoff = new Date(

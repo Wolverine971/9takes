@@ -518,7 +518,7 @@
 		}
 	}
 
-	/* Small amber pill after a label ("Free 1-on-1  BETA"): dark text on amber. */
+	/* Small pill after a label ("Free 1-on-1  BETA"): dark text on the highlight color. */
 	.nav-badge {
 		display: inline-block;
 		margin-left: 0.5rem;

@@ -4,6 +4,7 @@ import { z } from 'zod';
 import type { RequestHandler } from './$types';
 import { requireAdmin } from '$lib/server/adminAuth';
 import { analyticsDateSchema } from '$lib/validation/analyticsSchemas';
+import { sqlNull } from '$lib/types/db';
 
 const querySchema = z.object({
 	entrySurface: z.string().max(50).optional().default(''),
@@ -75,38 +76,38 @@ export const GET: RequestHandler = async ({ url, locals }) => {
 	const entrySurface = parsedQuery.data.entrySurface.trim();
 	const acquisitionSource = entrySurface ? parsedQuery.data.acquisitionSource.trim() : '';
 	const nextPathLimit = parsedQuery.data.nextPathLimit;
-	const supabaseAny = locals.supabase as any;
+	const supabaseAny = locals.supabase;
 
 	const [overviewRes, retentionRes, mixRes, sourceRes, nextPathsRes] = await Promise.all([
 		supabaseAny.rpc('get_entry_surface_overview', {
-			p_from: fromDate ?? null,
-			p_to: toDate ?? null,
-			p_acquisition_source: acquisitionSource || null
+			p_from: sqlNull(fromDate),
+			p_to: sqlNull(toDate),
+			p_acquisition_source: sqlNull(acquisitionSource || null)
 		}),
 		supabaseAny.rpc('get_cohort_retention_curve', {
-			p_from: fromDate ?? null,
-			p_to: toDate ?? null,
-			p_entry_surface: entrySurface || null,
-			p_acquisition_source: acquisitionSource || null
+			p_from: sqlNull(fromDate),
+			p_to: sqlNull(toDate),
+			p_entry_surface: sqlNull(entrySurface || null),
+			p_acquisition_source: sqlNull(acquisitionSource || null)
 		}),
 		supabaseAny.rpc('get_acquisition_mix_by_week', {
-			p_from: fromDate ?? null,
-			p_to: toDate ?? null,
-			p_entry_surface: entrySurface || null
+			p_from: sqlNull(fromDate),
+			p_to: sqlNull(toDate),
+			p_entry_surface: sqlNull(entrySurface || null)
 		}),
 		entrySurface
 			? supabaseAny.rpc('get_source_overview', {
-					p_from: fromDate ?? null,
-					p_to: toDate ?? null,
+					p_from: sqlNull(fromDate),
+					p_to: sqlNull(toDate),
 					p_entry_surface: entrySurface
 				})
 			: Promise.resolve({ data: [], error: null }),
 		supabaseAny.rpc('get_first_session_next_paths', {
-			p_from: fromDate ?? null,
-			p_to: toDate ?? null,
-			p_entry_surface: entrySurface || null,
+			p_from: sqlNull(fromDate),
+			p_to: sqlNull(toDate),
+			p_entry_surface: sqlNull(entrySurface || null),
 			p_limit: nextPathLimit,
-			p_acquisition_source: acquisitionSource || null
+			p_acquisition_source: sqlNull(acquisitionSource || null)
 		})
 	]);
 

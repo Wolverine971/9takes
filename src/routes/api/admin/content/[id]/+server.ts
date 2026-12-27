@@ -185,7 +185,7 @@ export const PUT: RequestHandler = async (event) => {
 
 	if (isPublishingNow && publishedAt) {
 		const contentSlug = normalizePersonalitySlug(data.person || existingContent.person);
-		const supabaseAny = supabase as any;
+		const supabaseAny = supabase;
 		const { error: eventError } = await supabaseAny.rpc('record_content_release_event', {
 			p_content_type: 'people',
 			p_content_slug: contentSlug,

@@ -1,5 +1,6 @@
 // src/lib/server/accountReplyNotificationEmail.spec.ts
 import { describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import {
 	buildAccountReplyEmail,
 	buildReadUrl,
@@ -63,7 +64,7 @@ function createSupabaseStub(options: StubOptions = {}) {
 		}
 		throw new Error(`Unexpected RPC ${name}`);
 	});
-	return { supabase: { rpc }, rpc, marks };
+	return { supabase: asDb({ rpc }), rpc, marks };
 }
 
 function successfulSend() {

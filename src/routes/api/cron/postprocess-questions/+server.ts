@@ -44,7 +44,7 @@ async function run(request: Request, url: URL) {
 
 	// Non-chorus questions that never finished post-processing. Flagged rows are
 	// a moderation state and stay untouched.
-	const { data, error: queryError } = await (supabase as any)
+	const { data, error: queryError } = await supabase
 		.from('questions')
 		.select('id, question, question_formatted, data')
 		.or('data->>source.is.null,data->>source.neq.chorus')

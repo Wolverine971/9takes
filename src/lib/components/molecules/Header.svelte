@@ -352,7 +352,7 @@
 					<CircleUserRound class="account-icon" size={24} strokeWidth={1.5} />
 				</a>
 			{:else if !(page.url.pathname === '/login' || page.url.pathname === '/register')}
-				<!-- Homepage keeps one solid amber action (Reveal); login matches the mobile tint there. -->
+				<!-- Homepage keeps one solid action (Reveal); login matches the mobile tint there. -->
 				<Button
 					href={resolve('/login')}
 					variant={page.url.pathname === '/' ? 'ghost' : 'primary'}
@@ -542,10 +542,8 @@
 		flex-shrink: 0;
 	}
 
-	/* V5 pass 2026-06-10: static nav chrome carries no shadow or hover lift —
-	   borders do the work (design-system.md §9). Pill radius dropped to the
-	   locked 10px (buttons are rounded-md; pills are for avatars/spinners),
-	   and the button now sits visually below the Log in CTA in weight. */
+	/* Static nav chrome carries no shadow or hover lift; borders do the work
+	   (design-system.md §9). Kept visually lighter than the Log in button. */
 	.library-button {
 		display: inline-grid;
 		grid-template-columns: 0.95rem auto 0.95rem;
@@ -601,7 +599,7 @@
 		outline-offset: 2px;
 	}
 
-	/* Floating UI — system shadow allowed, solid V5 surface, locked 16px radius. */
+	/* Floating UI: system shadow allowed, solid surface, locked 16px radius. */
 	.library-menu {
 		position: absolute;
 		top: calc(100% + 0.7rem);

@@ -39,6 +39,7 @@ import {
 	type BetaSurface
 } from '$lib/utils/betaInvite';
 import { logger } from '$lib/utils/logger';
+import type { Db } from '$lib/types/db';
 
 export const BETA_SIGNUP_SOURCE = 'beta_card';
 export const BETA_SIGNUP_CAMPAIGN = 'experimental_therapy';
@@ -62,7 +63,7 @@ export function betaBookingUrl(): string | null {
 export type BetaSignupsDeps = {
 	// The generated Database types lag the metadata table's use here, same as
 	// talkNotes, so the client is untyped.
-	supabase?: any;
+	supabase?: Db;
 	sendEmail?: (options: SendEmailOptions) => Promise<SendEmailResult>;
 	alertAddress?: string | null;
 	bookingUrl?: string | null;
@@ -92,7 +93,7 @@ type WaitlistMatch = {
 	details_sent_at: string | null;
 };
 
-async function findWaitlistRow(supabase: any, email: string): Promise<WaitlistMatch | null> {
+async function findWaitlistRow(supabase: Db, email: string): Promise<WaitlistMatch | null> {
 	const { data, error } = await supabase
 		.from('coaching_waitlist')
 		.select('id, flagged_reason, created_at, details_sent_at')
@@ -106,7 +107,7 @@ export async function createBetaSignup(
 	input: CreateBetaSignupInput,
 	deps: BetaSignupsDeps = {}
 ): Promise<CreateBetaSignupResult> {
-	const supabase = deps.supabase ?? (getSupabaseAdminClient() as any);
+	const supabase = deps.supabase ?? getSupabaseAdminClient();
 	const send = deps.sendEmail ?? sendEmail;
 	const alertAddress = deps.alertAddress !== undefined ? deps.alertAddress : talkNoteAlertAddress();
 	const bookingUrl = deps.bookingUrl !== undefined ? deps.bookingUrl : betaBookingUrl();
@@ -258,7 +259,7 @@ async function sendDetailsAutomatically({
 	draft,
 	now
 }: {
-	supabase: any;
+	supabase: Db;
 	send: (options: SendEmailOptions) => Promise<SendEmailResult>;
 	waitlistId: string;
 	email: string;

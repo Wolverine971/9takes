@@ -12,6 +12,7 @@ import { fetchPublicHtml } from '$lib/server/safeExternalFetch';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import type { createCommentSchema } from '$lib/validation/questionSchemas';
 import { extractFirstURL } from '../../utils/StringUtils';
+import { sqlNull, type Db } from '$lib/types/db';
 
 // Rate limit configuration: 5 comments per minute
 export const RATE_LIMIT_MAX_COMMENTS = 5;
@@ -42,10 +43,10 @@ export async function checkRateLimit(
 ): Promise<boolean> {
 	try {
 		// Server-only RPC: it takes a caller-supplied IP and window.
-		const { data, error: rpcError } = await (getSupabaseAdminClient().rpc as any)(
+		const { data, error: rpcError } = await getSupabaseAdminClient().rpc(
 			'check_comment_rate_limit',
 			{
-				p_fingerprint: fingerprint || null,
+				p_fingerprint: sqlNull(fingerprint || null),
 				p_ip: ip,
 				p_max_comments: RATE_LIMIT_MAX_COMMENTS,
 				p_window_seconds: RATE_LIMIT_WINDOW_SECONDS
@@ -153,12 +154,12 @@ export async function insertCommentAtomic(
 	commentData: CommentData,
 	parent_type: string
 ): Promise<{ data: any; error: any }> {
-	return (getSupabaseAdminClient().rpc as any)('create_comment_atomic', {
+	return getSupabaseAdminClient().rpc('create_comment_atomic', {
 		p_comment: commentData.comment,
 		p_parent_id: commentData.parent_id,
-		p_author_id: commentData.author_id || null,
+		p_author_id: sqlNull(commentData.author_id || null),
 		p_parent_type: parent_type,
-		p_fingerprint: commentData.fingerprint || null,
+		p_fingerprint: sqlNull(commentData.fingerprint || null),
 		p_ip: commentData.ip
 	});
 }
@@ -177,7 +178,7 @@ export function isOncePerQuestionError(rpcError: unknown): boolean {
 }
 
 export async function handleCommentCreation(
-	db: any,
+	db: Db,
 	commentData: CommentData,
 	parent_type: string,
 	demo_time: boolean
@@ -209,7 +210,7 @@ export async function handleCommentCreation(
 
 	return record;
 }
-export async function getQuestion(slug: string, demo_time: boolean, db: any = supabase) {
+export async function getQuestion(slug: string, demo_time: boolean, db: Db = supabase) {
 	const table = demo_time ? 'questions_demo' : 'questions';
 	const subscriptions = demo_time ? 'subscriptions_demo' : 'subscriptions';
 	const query = (db.from(table) as any).select(
@@ -235,12 +236,12 @@ export async function checkUserAnswered(
 	cookie: string | undefined,
 	questionId: number,
 	userId: string | undefined,
-	db: any = supabase
+	db: Db = supabase
 ) {
-	const { data } = await (db.rpc as any)('can_see_comments_3', {
-		userfingerprint: cookie ?? null,
+	const { data } = await db.rpc('can_see_comments_3', {
+		userfingerprint: sqlNull(cookie),
 		questionid: questionId,
-		userid: userId || null
+		userid: sqlNull(userId || null)
 	});
 	return data;
 }

@@ -5,6 +5,7 @@ import { Resend, type WebhookEventPayload } from 'resend';
 
 import type { RequestHandler } from './$types';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import type { Json } from '../../../../../database.types';
 
 const DELIVERY_EVENTS = new Set([
 	'email.sent',
@@ -52,14 +53,14 @@ export const POST: RequestHandler = async ({ request }) => {
 	}
 
 	const eventId = request.headers.get('svix-id') as string;
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const { data, error: processingError } = await supabase.rpc('process_email_provider_event', {
 		p_provider: 'resend',
 		p_event_id: eventId,
 		p_provider_message_id: event.data.email_id,
 		p_event_type: event.type,
 		p_occurred_at: event.created_at,
-		p_payload: event
+		p_payload: event as unknown as Json
 	});
 
 	if (processingError) {

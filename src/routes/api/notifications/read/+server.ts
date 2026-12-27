@@ -6,6 +6,7 @@
 
 import { json } from '@sveltejs/kit';
 import type { RequestHandler } from './$types';
+import { sqlNull } from '$lib/types/db';
 
 export const POST: RequestHandler = async ({ locals, request }) => {
 	const session = locals.session;
@@ -28,12 +29,11 @@ export const POST: RequestHandler = async ({ locals, request }) => {
 		ids = null;
 	}
 
-	const { data, error } = await (locals.supabase.rpc as any)('mark_notifications_read', {
-		p_ids: ids
+	const { data, error } = await locals.supabase.rpc('mark_notifications_read', {
+		p_ids: sqlNull(ids)
 	});
 
 	if (error) {
-		// Migration not applied yet — report it without failing the caller hard.
 		console.error('Failed to mark notifications read:', error);
 		return json({ error: 'unavailable' }, { status: 503 });
 	}

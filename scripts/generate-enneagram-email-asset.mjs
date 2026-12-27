@@ -25,7 +25,8 @@ const width = 1200;
 const height = 1040;
 const center = { x: 600, y: 490 };
 const ringRadius = 310;
-// Streetlamp Symposium palette from src/scss/index.scss and docs/design-system.md.
+// RETIRED brand colors (Streetlamp, before 2026-11-05), kept because the live email image uses them.
+// Repaint in Cold Light (docs/brand/cold-light.md) before generating a new version.
 const palette = {
 	paper: '#0A0807',
 	surface: '#16110D',
@@ -248,7 +249,7 @@ await fs.writeFile(
 		'',
 		'`node scripts/generate-enneagram-email-asset.mjs`',
 		'',
-		'Palette A uses the current Streetlamp Symposium lamp colors from `src/scss/index.scss` and `docs/design-system.md`: Instinctual / Anger uses burnt orange #B45309, Emotional / Shame uses 9takes amber #F59E0B, and Intellectual / Fear uses lamp yellow #FBBF24. Solid colored sections preserve the selected hues against deep night and warm stone. Labels and numbers use warm ivory for readability. These are triad group colors, separate from individual type colors.',
+		'Palette A uses the retired Streetlamp lamp colors (before Cold Light, 2026-11-05): Instinctual / Anger uses burnt orange #B45309, Emotional / Shame uses 9takes amber #F59E0B, and Intellectual / Fear uses lamp yellow #FBBF24. Solid colored sections preserve the selected hues against deep night and warm stone. Labels and numbers use warm ivory for readability. These are triad group colors, separate from individual type colors.',
 		'',
 		'Number placement: 9 at the top, followed by 1 through 8 clockwise. Only radial arrows connect the center to the numbers. Arrows use 6.5px warm-ivory shafts and filled 22px arrowheads so they remain visible at email size. Labels read Instinctual / Anger triad, Intellectual / Fear triad, and Emotional / Shame triad. The word intelligence and repeated number badges are omitted. The center uses a stone medallion, softly shaded silhouettes, a mono YOUR label, and tightly spaced Inter display text that fits within the circle.',
 		''

@@ -119,7 +119,7 @@ function normalizeRetentionSummary(value: unknown): AdminRetentionSummary {
 	};
 }
 
-/** True when PostgREST/Postgres says the function doesn't exist (migration not applied yet). */
+/** True when PostgREST/Postgres says the function doesn't exist in this database. */
 function isMissingRpc(err: unknown): boolean {
 	if (!err || typeof err !== 'object') return false;
 	const { code, message } = err as { code?: unknown; message?: unknown };
@@ -198,7 +198,7 @@ export const load: PageServerLoad = async (event) => {
 	// RPC, which adminQueryCache keeps warm. Demo mode always loads live.
 	const snapshotPromise: Promise<AdminDashboardSnapshot> = demoTime
 		? Promise.resolve(new Map())
-		: loadAdminDashboardSnapshot(getSupabaseAdminClient() as any);
+		: loadAdminDashboardSnapshot(getSupabaseAdminClient());
 	const snapshotMeta: { refreshedAt: string | null } = { refreshedAt: null };
 	const fromSnapshot = <Live, Snap>(
 		key: string,
@@ -300,7 +300,7 @@ export const load: PageServerLoad = async (event) => {
 					() =>
 						cachedAdminQuery<{ data: unknown; error: unknown }>(
 							'get_admin_retention_summary',
-							async () => await (supabase as any).rpc('get_admin_retention_summary'),
+							async () => await supabase.rpc('get_admin_retention_summary'),
 							{ shouldCache: withoutError }
 						),
 					(entry) => ({ data: entry.payload, error: null })
@@ -313,7 +313,7 @@ export const load: PageServerLoad = async (event) => {
 						cachedAdminQuery('get_page_analytics_trending_pages', () =>
 							// Service role, like the other aggregates: page_analytics RLS is admin-only,
 							// and this result is cached for every admin.
-							loadTrendingAnalytics(getSupabaseAdminClient() as any, {
+							loadTrendingAnalytics(getSupabaseAdminClient(), {
 								...trendingOptions,
 								scope: 'all'
 							})
@@ -359,8 +359,8 @@ export const load: PageServerLoad = async (event) => {
 	]);
 	await guard;
 
-	// Until the v2 migration is applied the RPC is missing; the dashboard falls back to
-	// the raw 30-day admin_engagement_trends_30_days data without flagging an error.
+	// A database without this RPC (a fresh or preview one) is reported as "migration_pending", not
+	// as an error, and the dashboard shows the raw 30-day data instead.
 	const growthTrendsMigrationPending = isMissingRpc(weeklyGrowthResult.error);
 	if (weeklyGrowthResult.error && !growthTrendsMigrationPending) {
 		console.error('Failed to load honest weekly growth trends', weeklyGrowthResult.error);
@@ -527,7 +527,7 @@ export const load: PageServerLoad = async (event) => {
 	let activeContributors = retentionSummary.activeContributorsThisWeek;
 	if (!retentionSummary.available) {
 		activeContributors = await countRecentActiveContributors(
-			getSupabaseAdminClient() as any,
+			getSupabaseAdminClient(),
 			sevenDaysAgo.toISOString()
 		);
 		retentionSummary.activeContributorsThisWeek = activeContributors;

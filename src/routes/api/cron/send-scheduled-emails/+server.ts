@@ -9,6 +9,7 @@ import { sendBatchEmails } from '$lib/email/sender';
 import { getSuppressedEmailSet, normalizeEmail } from '$lib/email/suppression';
 import { isAuthorizedCronRequest } from '$lib/server/cronAuth';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import type { Db } from '$lib/types/db';
 
 type ScheduledRecipient = {
 	id?: string;
@@ -37,7 +38,7 @@ const scheduledEmailsTable = (supabaseClient: any) =>
 
 // Shared handler for both GET and POST
 async function processScheduledEmails(request: Request) {
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 
 	// Verify cron secret (Vercel adds this header, pg_cron sends it via pg_net)
 	const authHeader = request.headers.get('authorization');
@@ -54,7 +55,7 @@ async function processScheduledEmails(request: Request) {
 			'claim_due_scheduled_emails',
 			{ p_limit: 5 }
 		);
-		const scheduledEmails = (scheduledEmailsData ?? []) as ScheduledEmailRow[];
+		const scheduledEmails = (scheduledEmailsData ?? []) as unknown as ScheduledEmailRow[];
 
 		if (fetchError) {
 			console.error('Error fetching scheduled emails:', fetchError);
@@ -198,7 +199,7 @@ async function processScheduledEmails(request: Request) {
 	}
 }
 
-async function recordCronHeartbeat(supabase: any, status: string) {
+async function recordCronHeartbeat(supabase: Db, status: string) {
 	const { error: heartbeatError } = await supabase
 		.from('email_cron_config')
 		.update({

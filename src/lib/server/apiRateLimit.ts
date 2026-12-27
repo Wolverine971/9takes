@@ -193,7 +193,7 @@ export async function consumeApiRateLimit({
 	}
 
 	try {
-		const adminClient = getSupabaseAdminClient() as any;
+		const adminClient = getSupabaseAdminClient();
 		const { data, error } = await adminClient.rpc('consume_api_rate_limit', {
 			p_bucket: bucket,
 			p_subject_hash: hashSubject(subject),

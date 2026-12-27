@@ -1,6 +1,7 @@
 // src/lib/server/errorTracking.ts
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import { logBestEffortTelemetryFailure } from '$lib/server/bestEffortTelemetry';
+import type { Json } from '../../../database.types';
 
 type ErrorLevel = 'ERROR' | 'WARN';
 
@@ -55,7 +56,7 @@ function sanitizeContext(context?: ErrorTrackingContext): Record<string, unknown
 
 export async function trackServerError(payload: ErrorTrackingPayload): Promise<void> {
 	try {
-		const supabaseAdmin = getSupabaseAdminClient() as any;
+		const supabaseAdmin = getSupabaseAdminClient();
 		const safeContext = sanitizeContext(payload.context);
 
 		const record = {
@@ -69,7 +70,7 @@ export async function trackServerError(payload: ErrorTrackingPayload): Promise<v
 			method: typeof safeContext.method === 'string' ? safeContext.method : null,
 			request_id: typeof safeContext.requestId === 'string' ? safeContext.requestId : null,
 			user_id: typeof safeContext.userId === 'string' ? safeContext.userId : null,
-			context: safeContext
+			context: safeContext as { [key: string]: Json }
 		};
 
 		const { error } = await supabaseAdmin.from('app_error_events').insert(record);

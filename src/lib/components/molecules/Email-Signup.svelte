@@ -147,7 +147,7 @@
 		padding: 2rem;
 		border-radius: 1rem;
 		background: var(--surface);
-		/* No static glow: borders are the elevation (V5) */
+		/* No static glow: borders are the elevation */
 	}
 	.waitlist-section--embedded {
 		border: 0;

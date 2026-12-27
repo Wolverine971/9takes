@@ -30,7 +30,7 @@ export const GET: RequestHandler = async ({ url, locals }) => {
 		throw error(400, 'Invalid release growth query parameters');
 	}
 
-	const supabaseAny = locals.supabase as any;
+	const supabaseAny = locals.supabase;
 	const { data, error: rpcError } = await supabaseAny.rpc('get_content_release_growth_curve', {
 		p_slug: parsedQuery.data.slug,
 		p_days: parsedQuery.data.days

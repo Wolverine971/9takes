@@ -66,6 +66,7 @@
 	});
 	let alsoInLane = $derived.by(() => {
 		const field = focusedGroup;
+		// eslint-disable-next-line svelte/prefer-svelte-reactivity -- lookup built and returned inside this derived
 		const matches = new Map<string, PanelPerson[]>();
 		if (!field) return matches;
 		const home = new Set(field.people.map((person) => person.slug));
@@ -152,6 +153,7 @@
 	let rightRailEl = $state<HTMLElement | null>(null);
 
 	function collectHeadings(article: HTMLElement) {
+		// eslint-disable-next-line svelte/prefer-svelte-reactivity -- local dedupe scratch set
 		const used = new Set<string>();
 		const items = [{ id: 'type-map', text: `The Type ${data.slug} map` }];
 		for (const heading of article.querySelectorAll('h2')) {

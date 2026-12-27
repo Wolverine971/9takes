@@ -547,7 +547,7 @@
 	}
 
 	/* The global input[type='search'] rules in scss/index.scss add a background,
-	   border-radius, and an amber focus glow to the inner input, which renders as
+	   border-radius, and a focus glow to the inner input, which renders as
 	   a boxed shadow inside the pill. Higher-specificity reset so only the pill
 	   (.search-field) carries the visual treatment. */
 	.search-field input,

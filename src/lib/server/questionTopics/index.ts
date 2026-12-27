@@ -14,6 +14,7 @@ import {
 	questionInputHash,
 	taxonomyHash
 } from './classify.js';
+import type { Db } from '$lib/types/db';
 
 const JEV_ENDPOINT = 'https://openrouter.ai/api/alpha/decisions';
 const JEV_TIMEOUT_MS = 25_000;
@@ -81,7 +82,7 @@ export async function classifyQuestionTopics(
 
 class ClassificationSaveError extends Error {}
 
-async function ensureQuestionTopicDirectory(db: any) {
+async function ensureQuestionTopicDirectory(db: Db) {
 	const { data, error } = await db
 		.from('question_categories')
 		.select('topic_key')
@@ -116,7 +117,7 @@ async function ensureQuestionTopicDirectory(db: any) {
  * as "abstained" for a person to look at.
  */
 export async function fileQuestionUnderTopics(
-	supabase: any,
+	supabase: Db,
 	questionId: number,
 	text: string,
 	client?: DecisionClient
@@ -126,7 +127,7 @@ export async function fileQuestionUnderTopics(
 }
 
 async function scoreAndSaveQuestion(
-	supabase: any,
+	supabase: Db,
 	questionId: number,
 	text: string,
 	client?: DecisionClient
@@ -146,7 +147,11 @@ async function scoreAndSaveQuestion(
 	});
 	if (error) throw new ClassificationSaveError(`Failed to save question topics: ${error.message}`);
 	return {
-		status: data?.kept_manual ? 'kept_manual' : result.topics.length ? 'applied' : 'abstained',
+		status: (data as { kept_manual?: boolean } | null)?.kept_manual
+			? 'kept_manual'
+			: result.topics.length
+				? 'applied'
+				: 'abstained',
 		topics: result.topics as QuestionTopicMatch[]
 	};
 }
@@ -157,7 +162,7 @@ async function scoreAndSaveQuestion(
  * save does not turn Jev's topics into hand-picked ones.
  */
 export async function setQuestionTopics(
-	supabase: any,
+	supabase: Db,
 	questionId: number,
 	categoryIds: number[],
 	source: Exclude<QuestionTopicSource, 'jev'>
@@ -188,7 +193,7 @@ type PendingQuestion = { id: number; text: string };
 
 /** Questions whose topics are missing, or stale because the wording or the directory changed. */
 export async function listQuestionsNeedingTopics(
-	supabase: any,
+	supabase: Db,
 	limit: number
 ): Promise<PendingQuestion[]> {
 	const [questions, stored] = await Promise.all([
@@ -228,7 +233,7 @@ export async function listQuestionsNeedingTopics(
 }
 
 export async function fileQuestionsNeedingTopics(
-	supabase: any,
+	supabase: Db,
 	limit: number,
 	client: DecisionClient = createJevDecisionClient()
 ) {

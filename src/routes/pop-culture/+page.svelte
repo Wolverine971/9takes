@@ -1,18 +1,7 @@
 <!-- src/routes/pop-culture/+page.svelte -->
 <!--
-  /pop-culture index — Cold Light (2026-11-06; was Streetlamp Symposium V5).
-  Phase 5 page #5d of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md).
-
-  Template: src/routes/enneagram-corner/+page.svelte (already migrated).
-  Spec: docs/design-system.md §4–§6, /design-preview/v5.
-
-  Server load returns { popCultureBlogs, featured, recentlyUpdated, categoryGroups }.
-  Cold Light tokens (--bg, --surface, --text*, --accent, --highlight) live in
-  src/scss/index.scss; this file references them via var(--…).
-
-  Pop-culture posts are organized by the `popCulture` frontmatter object:
-  category -> subcategory -> optional series. The index groups by that taxonomy
-  because `type[0]` is intentionally generic across this section.
+  Pop-culture posts are grouped by the `popCulture` frontmatter object
+  (category, subcategory, optional series) because `type[0]` is generic across this section.
 -->
 <script lang="ts">
 	import BlogAnswerCard from '$lib/components/blog/BlogAnswerCard.svelte';
@@ -319,7 +308,7 @@
 	{/if}
 
 	<!-- =====================================================================
-	  §06 CTA — quiet V5-styled outro (preserved from legacy bottom block)
+	  §06 CTA: quiet outro (preserved from legacy bottom block)
 	  ===================================================================== -->
 	<section class="cta">
 		<div class="cta-inner">

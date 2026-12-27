@@ -12,6 +12,7 @@ import {
 	searchQuestions,
 	searchQuestionsTypeahead
 } from '$lib/server/questionSearch';
+import type { Db } from '$lib/types/db';
 
 export type UniversalSearchScope = 'all' | 'library' | 'questions';
 export type UniversalSearchSource = 'blog' | 'personality_analysis' | 'question';
@@ -219,7 +220,7 @@ function compareUniversalResults(
 }
 
 export async function searchUniversal(
-	supabase: any,
+	supabase: Db,
 	query: string,
 	options: {
 		scope?: UniversalSearchScope;
@@ -273,7 +274,7 @@ export async function searchUniversal(
 }
 
 export async function searchUniversalTypeahead(
-	supabase: any,
+	supabase: Db,
 	query: string,
 	options: {
 		scope?: UniversalSearchScope;

@@ -10,6 +10,11 @@
 	import { notifications } from '$lib/components/molecules/notifications';
 	import { captureQuestionCreated } from '$lib/analytics/questionEvents';
 	import { fade } from 'svelte/transition';
+	import {
+		QUESTION_CONTEXT_MAX_CHARACTERS,
+		QUESTION_MAX_CHARACTERS,
+		QUESTION_MIN_CHARACTERS
+	} from '$lib/constants/questionLimits';
 	import type { PageData } from './$types';
 	import QuestionSocialCardTemplate from '$lib/components/questions/QuestionSocialCardTemplate.svelte';
 
@@ -48,12 +53,10 @@
 		return 'Opening your new discussion now.';
 	});
 
-	const MIN_CHAR_COUNT = 10;
-	const MAX_CHAR_COUNT = 280;
-	const MAX_CONTEXT_CHAR_COUNT = 2000;
 	let normalizedQuestion = $derived(question.trim().replace(/\s+/g, ' '));
 	let isQuestionValid = $derived(
-		normalizedQuestion.length >= MIN_CHAR_COUNT && normalizedQuestion.length <= MAX_CHAR_COUNT
+		normalizedQuestion.length >= QUESTION_MIN_CHARACTERS &&
+			normalizedQuestion.length <= QUESTION_MAX_CHARACTERS
 	);
 	let questionCharCount = $derived(question.length);
 	let questionLengthInvalid = $derived(questionCharCount > 0 && !isQuestionValid);
@@ -79,10 +82,10 @@
 
 		if (!isQuestionValid) {
 			questionError = normalizedQuestion
-				? `Question must be between ${MIN_CHAR_COUNT} and ${MAX_CHAR_COUNT} characters.`
+				? `Question must be between ${QUESTION_MIN_CHARACTERS} and ${QUESTION_MAX_CHARACTERS} characters.`
 				: 'Enter a question before continuing.';
 			notifications.warning(
-				`Please enter a valid question (${MIN_CHAR_COUNT}-${MAX_CHAR_COUNT} characters)`,
+				`Please enter a valid question (${QUESTION_MIN_CHARACTERS}-${QUESTION_MAX_CHARACTERS} characters)`,
 				3000
 			);
 			return;
@@ -286,17 +289,17 @@
 			oninput={handleInput}
 			{@attach autosize}
 			disabled={preparing}
-			maxlength={MAX_CHAR_COUNT}
+			maxlength={QUESTION_MAX_CHARACTERS}
 			aria-invalid={questionError || questionLengthInvalid ? 'true' : 'false'}
 			aria-describedby={`question-help question-count${questionError ? ' question-error' : ''}`}
 		></textarea>
 		<div
 			id="question-count"
-			class={`text-right text-sm ${questionCharCount > MAX_CHAR_COUNT || (questionCharCount > 0 && questionCharCount < MIN_CHAR_COUNT) ? 'text-[var(--error-text)]' : 'text-[var(--ink-dim)]'}`}
+			class={`text-right text-sm ${questionCharCount > QUESTION_MAX_CHARACTERS || (questionCharCount > 0 && questionCharCount < QUESTION_MIN_CHARACTERS) ? 'text-[var(--error-text)]' : 'text-[var(--ink-dim)]'}`}
 		>
-			{questionCharCount}/{MAX_CHAR_COUNT} characters
-			{#if questionCharCount > 0 && questionCharCount < MIN_CHAR_COUNT}
-				<span class="ml-2">(min {MIN_CHAR_COUNT})</span>
+			{questionCharCount}/{QUESTION_MAX_CHARACTERS} characters
+			{#if questionCharCount > 0 && questionCharCount < QUESTION_MIN_CHARACTERS}
+				<span class="ml-2">(min {QUESTION_MIN_CHARACTERS})</span>
 			{/if}
 		</div>
 		{#if questionError}
@@ -324,9 +327,9 @@
 				oninput={handleInput}
 				{@attach autosize}
 				disabled={preparing}
-				maxlength={MAX_CONTEXT_CHAR_COUNT}></textarea>
+				maxlength={QUESTION_CONTEXT_MAX_CHARACTERS}></textarea>
 			<div class="mt-2 text-right text-sm text-[var(--ink-dim)]">
-				{contextCharCount}/{MAX_CONTEXT_CHAR_COUNT} characters
+				{contextCharCount}/{QUESTION_CONTEXT_MAX_CHARACTERS} characters
 			</div>
 		</div>
 		<Button

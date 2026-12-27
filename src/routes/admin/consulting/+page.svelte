@@ -281,7 +281,7 @@
 		);
 	}
 
-	// Pipeline stages — colors map to V5 status / accent tokens
+	// Pipeline stages: colors map to status and accent tokens
 	const pipelineStages = [
 		{
 			key: 'prospect',

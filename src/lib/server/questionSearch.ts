@@ -1,5 +1,6 @@
 // src/lib/server/questionSearch.ts
 import { appendQuestionSlugSuffix } from '$lib/utils/questionSlug';
+import type { Db } from '$lib/types/db';
 
 interface QuestionSearchRow {
 	id: number;
@@ -172,7 +173,7 @@ function mapQuestionSearchRow(row: QuestionSearchRow, query: string): QuestionSe
 }
 
 async function fallbackQuestionTypeahead(
-	supabase: any,
+	supabase: Db,
 	query: string,
 	limit: number
 ): Promise<QuestionTypeaheadResult[]> {
@@ -204,7 +205,7 @@ async function fallbackQuestionTypeahead(
 }
 
 async function fallbackQuestionSearch(
-	supabase: any,
+	supabase: Db,
 	query: string,
 	limit: number,
 	offset: number
@@ -246,7 +247,7 @@ async function fallbackQuestionSearch(
 }
 
 export async function searchQuestionsTypeahead(
-	supabase: any,
+	supabase: Db,
 	query: string,
 	limit = 10
 ): Promise<QuestionTypeaheadResult[]> {
@@ -278,7 +279,7 @@ export async function searchQuestionsTypeahead(
 }
 
 export async function searchQuestions(
-	supabase: any,
+	supabase: Db,
 	query: string,
 	options: { limit?: number; offset?: number } = {}
 ): Promise<QuestionSearchResponse> {
@@ -335,7 +336,7 @@ interface CategoryRow {
 }
 
 export async function searchCategoriesTypeahead(
-	supabase: any,
+	supabase: Db,
 	query: string,
 	limit = 3
 ): Promise<CategoryTypeaheadResult[]> {
@@ -432,9 +433,9 @@ export function buildUniqueQuestionUrl(baseUrl: string, existingUrls: string[]):
 }
 
 export async function findAvailableQuestionUrl(
-	supabase: any,
+	supabase: Db,
 	baseUrl: string,
-	table = 'questions'
+	table: 'questions' | 'questions_demo' = 'questions'
 ): Promise<string> {
 	const { data, error } = await supabase
 		.from(table)

@@ -1,38 +1,9 @@
 // src/lib/server/adminAnalytics.ts
+import type { Db } from '$lib/types/db';
 type ContributorRecord = {
 	author_id?: string | null;
 	fingerprint?: string | null;
 	ip?: string | null;
-};
-
-type CountResult = {
-	count?: number | null;
-	error?: unknown;
-};
-
-type SupabaseLike = {
-	rpc: (
-		fn: string,
-		args?: Record<string, unknown>
-	) => Promise<{
-		data: unknown;
-		error: unknown;
-	}>;
-	from: (table: string) => {
-		select: (
-			columns: string,
-			options?: { count?: 'exact' | 'planned' | 'estimated'; head?: boolean }
-		) => {
-			eq: (column: string, value: string) => Promise<CountResult>;
-			gte: (
-				column: string,
-				value: string
-			) => Promise<{
-				data?: ContributorRecord[] | null;
-				error?: unknown;
-			}>;
-		};
-	};
 };
 
 type EnneagramDistributionRow = {
@@ -112,8 +83,8 @@ export function buildEnneagramDistribution(
 }
 
 async function countEnneagramDistributionByType(
-	supabase: SupabaseLike,
-	profilesTable: string
+	supabase: Db,
+	profilesTable: 'profiles' | 'profiles_demo'
 ): Promise<Record<string, number>> {
 	const results = await Promise.all(
 		ENNEAGRAM_TYPES.map((enneagram) =>
@@ -139,15 +110,15 @@ async function countEnneagramDistributionByType(
 }
 
 export async function loadAdminEnneagramDistribution(
-	supabase: SupabaseLike,
-	options: { demoTime: boolean; profilesTable: string }
+	supabase: Db,
+	options: { demoTime: boolean; profilesTable: 'profiles' | 'profiles_demo' }
 ): Promise<Record<string, number>> {
 	const result = await supabase.rpc('get_admin_enneagram_distribution', {
 		p_demo_time: options.demoTime
 	});
 
 	if (!result.error) {
-		return buildEnneagramDistribution(result.data as EnneagramDistributionRow[]);
+		return buildEnneagramDistribution(result.data as unknown as EnneagramDistributionRow[]);
 	}
 
 	if (!isMissingEnneagramDistributionRpc(result.error)) {
@@ -158,7 +129,7 @@ export async function loadAdminEnneagramDistribution(
 }
 
 export async function countRecentActiveContributors(
-	supabase: SupabaseLike,
+	supabase: Db,
 	sinceIso: string
 ): Promise<number> {
 	const [questionComments, blogComments] = await Promise.all([

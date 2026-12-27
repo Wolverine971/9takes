@@ -37,7 +37,7 @@ async function run(request: Request, url: URL) {
 	const supabase = getSupabaseAdminClient();
 
 	// Chorus questions that have been answered but are not tagged yet.
-	const { data, error: queryError } = await (supabase as any)
+	const { data, error: queryError } = await supabase
 		.from('questions')
 		.select('id, question, data')
 		.eq('data->>source', 'chorus')

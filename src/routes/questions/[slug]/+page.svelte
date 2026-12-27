@@ -1,10 +1,9 @@
 <!-- src/routes/questions/[slug]/+page.svelte -->
 <!--
-  /questions/[slug] — Cold Light rebuild (2026-11-05), "hidden until you answer".
+  Question page, "hidden until you answer".
   The question is a poster headline; the composer is the one mint action; the
   takes stay sealed (types and times only, SealedTakes) until the visitor posts,
-  then QuestionContent reveals the room. Business logic, optimistic state, form
-  actions and SEO/structured data are unchanged from the V5 page.
+  then QuestionContent reveals the room.
 -->
 <script lang="ts">
 	import { tick, untrack } from 'svelte';

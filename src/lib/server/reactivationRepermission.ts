@@ -20,7 +20,7 @@ export async function getReactivationRepermissionRecipient(
 		return null;
 	}
 
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const { data, error } = await supabase
 		.from('email_sends')
 		.select('recipient_email, recipient_source, recipient_source_id')
@@ -41,7 +41,7 @@ export async function confirmReactivationRepermission(trackingId: string) {
 		return null;
 	}
 
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const normalizedEmail = normalizeEmail(recipient.recipient_email);
 	const now = new Date().toISOString();
 
@@ -74,7 +74,7 @@ export async function declineReactivationRepermission(trackingId: string) {
 		return null;
 	}
 
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const normalizedEmail = normalizeEmail(recipient.recipient_email);
 
 	if (normalizedEmail) {

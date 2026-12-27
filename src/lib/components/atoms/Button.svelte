@@ -177,7 +177,7 @@
 		font-size: 17px;
 	}
 
-	/* variants — V5 tokens only, no legacy --primary-* references */
+	/* variants */
 	.btn--primary {
 		background: var(--lamp-glow);
 		color: var(--cta-text, var(--night-deep));

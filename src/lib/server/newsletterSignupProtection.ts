@@ -2,6 +2,8 @@
 import { createHash } from 'node:crypto';
 
 import { logger } from '$lib/utils/logger';
+import type { Db } from '$lib/types/db';
+import type { Json } from '../../../database.types';
 
 export type NewsletterSignupOutcome =
 	| 'success'
@@ -56,7 +58,7 @@ async function countNewsletterEvents({
 	since,
 	outcomes
 }: {
-	supabase: any;
+	supabase: Db;
 	column: 'ip_hash' | 'identifier_hash';
 	hash: string | null;
 	since: string;
@@ -83,7 +85,7 @@ async function countAuthEvents({
 	flow,
 	outcome
 }: {
-	supabase: any;
+	supabase: Db;
 	column: 'ip_hash' | 'identifier_hash';
 	hash: string | null;
 	since: string;
@@ -130,7 +132,7 @@ export async function getNewsletterSignupProtectionState({
 	ipAddress,
 	identifier
 }: {
-	supabase: any;
+	supabase: Db;
 	ipAddress: string;
 	identifier?: string | null;
 }): Promise<NewsletterSignupProtectionState> {
@@ -288,7 +290,7 @@ export async function recordNewsletterSignupSecurityEvent({
 	userAgent,
 	context = {}
 }: {
-	supabase: any;
+	supabase: Db;
 	outcome: NewsletterSignupOutcome;
 	ipAddress: string;
 	identifier?: string | null;
@@ -306,7 +308,7 @@ export async function recordNewsletterSignupSecurityEvent({
 			identifier_hash: normalizedIdentifier ? hashValue(normalizedIdentifier) : null,
 			fingerprint: fingerprint?.trim() || null,
 			user_agent_hash: normalizedUserAgent ? hashValue(normalizedUserAgent) : null,
-			context
+			context: context as { [key: string]: Json } | undefined
 		});
 
 		if (error) throw error;

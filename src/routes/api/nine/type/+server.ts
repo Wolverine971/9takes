@@ -47,7 +47,7 @@ export const POST: RequestHandler = async ({ request, locals, cookies, getClient
 		);
 	}
 
-	const admin = getSupabaseAdminClient() as any;
+	const admin = getSupabaseAdminClient();
 	let savedToTake = false;
 	let savedToProfile = false;
 	let takeError: unknown = null;
@@ -62,7 +62,7 @@ export const POST: RequestHandler = async ({ request, locals, cookies, getClient
 
 		takeQuery = fingerprint
 			? takeQuery.eq('fingerprint', fingerprint)
-			: takeQuery.eq('user_id', userId);
+			: takeQuery.eq('user_id', userId!);
 
 		const { data, error } = await takeQuery.select('id');
 		if (error) throw error;

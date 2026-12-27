@@ -148,7 +148,7 @@ async function attachSignupSignals(signups: SignupRow[]): Promise<SignupWithSign
 	const lookbackStart = new Date(
 		Date.now() - SIGNUP_AUTH_EVENT_LOOKBACK_DAYS * 24 * 60 * 60 * 1000
 	).toISOString();
-	const adminSupabase = getSupabaseAdminClient() as any;
+	const adminSupabase = getSupabaseAdminClient();
 
 	const [unsubscribesResult, authEventsResult] = await Promise.all([
 		normalizedEmails.length
@@ -280,7 +280,7 @@ export const load: PageServerLoad = async (event) => {
 	const profileOffset = (profilePage - 1) * ADMIN_USER_PAGE_SIZE;
 	const signupOffset = (signupPage - 1) * ADMIN_SIGNUP_PAGE_SIZE;
 	const profileTable = demo_time === true ? 'profiles_demo' : 'profiles';
-	const adminSupabase = getSupabaseAdminClient() as any;
+	const adminSupabase = getSupabaseAdminClient();
 
 	// The layout guard (parent) and the admin check run alongside the page queries;
 	// either rejection discards the rows. Admin rights always come from `profiles`.
@@ -306,7 +306,7 @@ export const load: PageServerLoad = async (event) => {
 		}),
 		supabase.from(profileTable).select('id', { count: 'exact', head: true }),
 		supabase.from(profileTable).select('id', { count: 'exact', head: true }).eq('admin', true),
-		loadAdminEnneagramDistribution(supabase as any, {
+		loadAdminEnneagramDistribution(supabase, {
 			demoTime: demo_time === true,
 			profilesTable: profileTable
 		}),
@@ -445,10 +445,10 @@ export const actions: Actions = guardAdminActions({
 			}
 
 			const { userId } = parsed.data;
-			const db = supabase as any;
+			const db = supabase;
 			// Take text is service-role only (give-first wall); guardAdminActions
 			// has already verified the caller is an admin.
-			const contentDb = getSupabaseAdminClient() as any;
+			const contentDb = getSupabaseAdminClient();
 			const profileTable = isDemo ? 'profiles_demo' : 'profiles';
 			const questionTable = isDemo ? 'questions_demo' : 'questions';
 			const commentTable = isDemo ? 'comments_demo' : 'comments';
@@ -532,7 +532,7 @@ export const actions: Actions = guardAdminActions({
 			}
 
 			const comments: UserActivityComment[] = (
-				(commentsResult.data ?? []) as UserActivityComment[]
+				(commentsResult.data ?? []) as unknown as UserActivityComment[]
 			).map((comment) => ({
 				...comment,
 				source: 'question',
@@ -611,7 +611,7 @@ export const actions: Actions = guardAdminActions({
 			return {
 				success: true,
 				details: {
-					profile: mapDemoValues(profileResult.data),
+					profile: mapDemoValues(profileResult.data as unknown as Record<string, unknown>),
 					counts: {
 						questions: questionsResult.count ?? 0,
 						comments: (commentsResult.count ?? 0) + (blogCommentsResult.count ?? 0),

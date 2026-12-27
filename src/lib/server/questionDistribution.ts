@@ -69,7 +69,7 @@ function mapHomepageFeature(row: HomepageFeatureRow): HomepageFeaturedQuestion |
 
 export async function getHomepageFeaturedQuestion(): Promise<HomepageFeaturedQuestion> {
 	try {
-		const supabaseAdmin = getSupabaseAdminClient() as any;
+		const supabaseAdmin = getSupabaseAdminClient();
 		const { data, error } = (await supabaseAdmin.rpc('get_current_homepage_feature')) as {
 			data: HomepageFeatureRow[] | HomepageFeatureRow | null;
 			error: unknown;
@@ -108,7 +108,7 @@ export async function recordHomepageFeatureImpression({
 	}
 
 	const fingerprintHash = createHash('sha256').update(fingerprint.trim()).digest('hex');
-	const supabaseAdmin = getSupabaseAdminClient() as any;
+	const supabaseAdmin = getSupabaseAdminClient();
 	const { data, error } = await supabaseAdmin.rpc('record_question_feature_impression', {
 		p_run_id: featureRunId,
 		p_question_id: questionId,

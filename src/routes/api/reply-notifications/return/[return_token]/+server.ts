@@ -43,10 +43,9 @@ function parseContext(
 export const GET: RequestHandler = async ({ params, locals, cookies }) => {
 	if (!isUuid(params.return_token)) redirect(303, HOME_URL);
 
-	const { data, error } = await (locals.supabase as any).rpc(
-		'get_reply_notification_return_context',
-		{ p_return_token: params.return_token }
-	);
+	const { data, error } = await locals.supabase.rpc('get_reply_notification_return_context', {
+		p_return_token: params.return_token
+	});
 	const parsed = error ? null : parseContext(data);
 	if (!parsed) redirect(303, HOME_URL);
 

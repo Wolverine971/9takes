@@ -6,6 +6,7 @@
 // four slow RPCs per visit. A row older than ADMIN_SNAPSHOT_MAX_AGE_MS, a
 // missing row, or a missing function (migration not applied) all mean "load
 // live", so a stalled job degrades to the old behaviour, never to stale data.
+import type { Db } from '$lib/types/db';
 import { logger } from '$lib/utils/logger';
 
 // Three missed 10-minute runs.
@@ -30,9 +31,6 @@ export type AdminSnapshotEntry = { payload: unknown; refreshedAt: string };
 export type AdminDashboardSnapshot = Map<string, AdminSnapshotEntry>;
 
 type SnapshotRow = { key: string; payload: unknown; refreshed_at: string };
-type RpcClient = {
-	rpc: (fn: string) => PromiseLike<{ data: unknown; error: unknown }>;
-};
 
 function isMissingRpc(err: unknown): boolean {
 	if (!err || typeof err !== 'object') return false;
@@ -45,9 +43,7 @@ function isMissingRpc(err: unknown): boolean {
 }
 
 /** Never throws: any failure returns an empty snapshot, which means "load live". */
-export async function loadAdminDashboardSnapshot(
-	client: RpcClient
-): Promise<AdminDashboardSnapshot> {
+export async function loadAdminDashboardSnapshot(client: Db): Promise<AdminDashboardSnapshot> {
 	try {
 		const { data, error } = await client.rpc('get_admin_dashboard_snapshot');
 		if (error) {
@@ -56,7 +52,7 @@ export async function loadAdminDashboardSnapshot(
 		}
 
 		return new Map(
-			((data ?? []) as SnapshotRow[]).map((row) => [
+			((data ?? []) as unknown as SnapshotRow[]).map((row) => [
 				row.key,
 				{ payload: row.payload, refreshedAt: row.refreshed_at }
 			])

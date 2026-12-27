@@ -1,6 +1,7 @@
 // src/lib/server/blogSearch.ts
 import { normalizePersonalitySlug } from '$lib/utils/personalityAnalysis';
 import { generateBlogUrl, normalizeTextArray, parseEnneagramParam } from './blogSearchUtils';
+import type { Db } from '$lib/types/db';
 
 export interface BlogSearchFilters {
 	enneagram?: number | null;
@@ -110,7 +111,7 @@ function findMatchingSnippet(query: string, ...texts: (string | null | undefined
 }
 
 export async function searchBlogs(
-	supabase: any,
+	supabase: Db,
 	query: string,
 	options: {
 		enneagram?: string | number | null;
@@ -254,7 +255,7 @@ export async function searchBlogs(
 }
 
 export async function searchBlogTypeahead(
-	supabase: any,
+	supabase: Db,
 	query: string,
 	limit = 10
 ): Promise<BlogTypeaheadResult[]> {
@@ -281,7 +282,7 @@ export async function searchBlogTypeahead(
 		.select('id, slug, title, description, content, enneagram, category')
 		.eq('published', true)
 		.textSearch('search_vector', normalizedQuery, { type: 'websearch' })
-		.order('lastmod', { ascending: false, nullsLast: true })
+		.order('lastmod', { ascending: false, nullsFirst: false })
 		.limit(Math.min(limit, 10));
 
 	if (contentData) {
@@ -305,11 +306,12 @@ export async function searchBlogTypeahead(
 		.select('id, person, title, description, content, enneagram, category')
 		.eq('published', true)
 		.textSearch('search_vector', normalizedQuery, { type: 'websearch' })
-		.order('lastmod', { ascending: false, nullsLast: true })
+		.order('lastmod', { ascending: false, nullsFirst: false })
 		.limit(Math.min(limit, 10));
 
 	if (peopleData) {
 		for (const row of peopleData) {
+			if (!row.person || !row.title) continue;
 			allResults.push({
 				id: row.id,
 				source: 'famous_people',

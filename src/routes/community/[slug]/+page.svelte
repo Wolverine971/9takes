@@ -1,11 +1,4 @@
 <!-- src/routes/community/[slug]/+page.svelte -->
-<!--
-  src/routes/community/[slug]/+page.svelte
-  Phase 5 #6 of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md) — blog reading layout.
-  Mechanical pass: Svelte 5 runes + V5 tokens. Visual redesign (Greek-imagery
-  section anchors, Inter body rhythm) is a follow-up design exploration.
-  Spec: docs/design-system.md §4–§6.
--->
 <script lang="ts">
 	import { blogHeroPhoneSrc } from '$lib/imageVariants.js';
 	import type { PageData } from './$types';

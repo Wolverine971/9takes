@@ -1,6 +1,11 @@
 // src/routes/questions/create/+page.server.ts
 import { redirect } from '@sveltejs/kit';
 import { error } from '@sveltejs/kit';
+import {
+	QUESTION_CONTEXT_MAX_CHARACTERS,
+	QUESTION_MAX_CHARACTERS,
+	QUESTION_MIN_CHARACTERS
+} from '$lib/constants/questionLimits';
 import { uploadQuestionImage } from '$lib/server/questionImages';
 import { findAvailableQuestionUrl } from '$lib/server/questionSearch';
 import { safelyExitWelcomeSequenceForQuestionCreation } from '$lib/server/welcomeSequenceGuards';
@@ -12,17 +17,12 @@ import { mapDemoValues } from '../../../utils/demo';
 import type { Json } from '../../../../database.types';
 import type { Actions, PageServerLoad } from './$types';
 
-// Validation schemas
-// Character limit constants - must match frontend MAX_CHAR_COUNT
-const QUESTION_MIN_LENGTH = 10;
-const QUESTION_MAX_LENGTH = 280;
-
 const questionTextSchema = z.preprocess(
 	(value) => (typeof value === 'string' ? value.trim().replace(/\s+/g, ' ') : value),
 	z
 		.string()
-		.min(QUESTION_MIN_LENGTH, `Question must be at least ${QUESTION_MIN_LENGTH} characters`)
-		.max(QUESTION_MAX_LENGTH, `Question cannot exceed ${QUESTION_MAX_LENGTH} characters`)
+		.min(QUESTION_MIN_CHARACTERS, `Question must be at least ${QUESTION_MIN_CHARACTERS} characters`)
+		.max(QUESTION_MAX_CHARACTERS, `Question cannot exceed ${QUESTION_MAX_CHARACTERS} characters`)
 );
 
 const getUrlSchema = z.object({
@@ -41,7 +41,10 @@ const createQuestionSchema = z.object({
 	author_id: optionalClientAuthorIdSchema,
 	context: z
 		.string()
-		.max(2000, 'Context cannot exceed 2000 characters')
+		.max(
+			QUESTION_CONTEXT_MAX_CHARACTERS,
+			`Context cannot exceed ${QUESTION_CONTEXT_MAX_CHARACTERS} characters`
+		)
 		.optional()
 		.default('')
 		.transform((value) => value.trim()),
@@ -95,15 +98,6 @@ export const actions: Actions = {
 			);
 
 			return { url };
-
-			// const response = await client.search(typeaheadQuery('question', 'url', tempUrl, 200));
-
-			// if (response.hits.hits.length) {
-			// 	res.json({ url: `${tempUrl}-${response.hits.hits.length}` });
-			// } else {
-			// 	res.json({ url: tempUrl });
-			// }
-			// console.log(tempUrl);
 		} catch (e) {
 			if (e instanceof z.ZodError) {
 				logger.warn('Invalid URL generation data', {

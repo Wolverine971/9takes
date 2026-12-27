@@ -1,10 +1,4 @@
 <!-- src/lib/components/questions/CategoryBrowseBranch.svelte -->
-<!--
-  Streetlamp Symposium V5 — library shelf.
-  Visual ground truth: /questions, /questions/categories.
-  Tokens (--lamp-*, --night-*, --stone-*, --ink-*, --data-*) live globally
-  in src/scss/index.scss.
--->
 <script lang="ts">
 	import { buildQuestionCategoryPath } from '$lib/utils/questionCategorySlug';
 	import CategoryBrowseBranch from './CategoryBrowseBranch.svelte';

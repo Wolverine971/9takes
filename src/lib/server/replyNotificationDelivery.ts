@@ -5,6 +5,7 @@ import {
 	type ReplyNotificationEventContext
 } from '$lib/server/posthogCapture';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import { sqlNull, type Db } from '$lib/types/db';
 
 const BASE_URL = 'https://9takes.com';
 const SUBJECT = 'Someone replied to your take on 9takes';
@@ -30,8 +31,11 @@ type TrackingRow = {
 	tracking_id: string;
 };
 
+/** The delivery RPCs return JSON with a status field. */
+type RpcStatus = { status?: string };
+
 type DeliveryDependencies = {
-	supabase?: any;
+	supabase?: Db;
 	send?: (options: Parameters<typeof sendEmail>[0]) => Promise<SendEmailResult>;
 	capture?: typeof captureReplyNotificationEvent;
 };
@@ -80,7 +84,7 @@ function analyticsContext(row: ClaimedReplyNotification): ReplyNotificationEvent
 }
 
 async function createTrackingRow(
-	supabase: any,
+	supabase: Db,
 	row: ClaimedReplyNotification,
 	email: ReturnType<typeof buildReplyNotificationEmail>
 ): Promise<TrackingRow | null> {
@@ -94,19 +98,20 @@ async function createTrackingRow(
 	const redactedPlainText = email.plainTextContent
 		.replaceAll(email.unsubscribeUrl, '[conversation stop link omitted]')
 		.replaceAll(email.readUrl, '[private reply link omitted]');
-	const { data, error } = await supabase.rpc('create_reply_notification_tracking', {
+	const { data: created, error } = await supabase.rpc('create_reply_notification_tracking', {
 		p_outbox_id: row.outbox_id,
 		p_subject: email.subject,
 		p_html_content: redactedHtml,
 		p_plain_text_content: redactedPlainText
 	});
 
-	if (error || data?.status !== 'ready' || !data?.id || !data?.tracking_id) return null;
+	const data = created as (Partial<TrackingRow> & RpcStatus) | null;
+	if (error || data?.status !== 'ready' || !data.id || !data.tracking_id) return null;
 	return { id: data.id, tracking_id: data.tracking_id };
 }
 
 async function markFailure(
-	supabase: any,
+	supabase: Db,
 	row: ClaimedReplyNotification,
 	trackingRow: TrackingRow | null,
 	category: string,
@@ -122,12 +127,12 @@ async function markFailure(
 
 	const { data } = await supabase.rpc('fail_reply_notification_delivery', {
 		p_outbox_id: row.outbox_id,
-		p_email_send_id: trackingRow?.id ?? null,
+		p_email_send_id: sqlNull(trackingRow?.id),
 		p_error_category: category,
 		p_retry_safe: retrySafe,
 		p_provider_attempted: providerAttempted
 	});
-	const status = data?.status;
+	const status = (data as RpcStatus | null)?.status;
 	return status === 'retry' || status === 'ambiguous' ? status : 'failed';
 }
 
@@ -135,7 +140,7 @@ export async function processReplyNotificationOutbox(
 	limit = 10,
 	dependencies: DeliveryDependencies = {}
 ): Promise<ReplyNotificationDeliverySummary> {
-	const supabase = dependencies.supabase ?? (getSupabaseAdminClient() as any);
+	const supabase = dependencies.supabase ?? getSupabaseAdminClient();
 	const send = dependencies.send ?? sendEmail;
 	const capture = dependencies.capture ?? captureReplyNotificationEvent;
 	const boundedLimit = Math.min(Math.max(Math.trunc(limit) || 10, 1), MAX_BATCH_SIZE);
@@ -173,7 +178,7 @@ export async function processReplyNotificationOutbox(
 			continue;
 		}
 
-		const { data: preparation, error: preparationError } = await supabase.rpc(
+		const { data: prepared, error: preparationError } = await supabase.rpc(
 			'prepare_reply_notification_delivery',
 			{ p_outbox_id: row.outbox_id }
 		);
@@ -188,6 +193,7 @@ export async function processReplyNotificationOutbox(
 			);
 			continue;
 		}
+		const preparation = prepared as RpcStatus | null;
 		if (preparation?.status !== 'ready') {
 			summary.skipped += 1;
 			await supabase
@@ -249,7 +255,7 @@ export async function processReplyNotificationOutbox(
 		await supabase.rpc('complete_reply_notification_delivery', {
 			p_outbox_id: row.outbox_id,
 			p_email_send_id: trackingRow.id,
-			p_provider_message_id: result.messageId ?? null
+			p_provider_message_id: sqlNull(result.messageId)
 		});
 		await capture('reply_notification_sent', context, { insertIdSuffix: 'sent' });
 		summary.sent += 1;

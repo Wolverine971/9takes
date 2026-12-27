@@ -55,7 +55,7 @@ export const GET: RequestHandler = async ({ url, locals }) => {
 	});
 
 	try {
-		const payload = await loadTrendingAnalytics(supabase as any, {
+		const payload = await loadTrendingAnalytics(supabase, {
 			...options,
 			scope,
 			anchorTs: anchorTs ?? null

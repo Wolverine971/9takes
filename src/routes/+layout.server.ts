@@ -27,7 +27,7 @@ export const load: LayoutServerLoad = async (event) => {
 			} | null;
 
 			if (fingerprint && typedProfile && !typedProfile.first_visit_at) {
-				const { error: attachError } = await (event.locals.supabase as any).rpc(
+				const { error: attachError } = await event.locals.supabase.rpc(
 					'attach_profile_first_touch',
 					{
 						p_profile_id: user.id,

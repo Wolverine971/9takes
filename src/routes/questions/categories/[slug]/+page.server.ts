@@ -20,12 +20,13 @@ import {
 } from '$lib/server/questionCategoryIntro';
 import legacyCategoryRedirects from '$lib/data/questionCategoryRedirects.json';
 import { readAllQuestionCategoryTags } from '$lib/utils/questionCategoryTags.js';
+import type { Db } from '$lib/types/db';
 
 type ActiveQuestionRow = { id: number };
 
 /** @type {import('./$types').PageLoad} */
 export const load: PageServerLoad = async (event) => {
-	const supabase = event.locals.supabase as any;
+	const supabase = event.locals.supabase;
 	const session = event.locals.session;
 	const [{ demo_time }, { data: categories, error: categoriesError }] = await Promise.all([
 		event.parent(),
@@ -161,7 +162,7 @@ function collectCategoryIds(node: QuestionCategoryTreeNode, ids = new Set<number
  * questionCategoryRedirects.json, or its nearest ancestor that has live questions.
  */
 async function findReplacementCategoryPath(
-	supabase: any,
+	supabase: Db,
 	legacySlug: string,
 	categories: QuestionCategoryRow[],
 	categoryTree: QuestionCategoryTreeNode[]
@@ -187,8 +188,8 @@ async function findReplacementCategoryPath(
 }
 
 async function getCategoryQuestions(
-	supabase: any,
-	questionTable: string,
+	supabase: Db,
+	questionTable: 'questions' | 'questions_demo',
 	categoryIds: Set<number>,
 	categoryTags: QuestionCategoryTagRow[]
 ) {

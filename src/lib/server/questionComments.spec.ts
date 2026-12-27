@@ -1,5 +1,6 @@
 // src/lib/server/questionComments.spec.ts
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 
 const { anonRpc, adminRpc, adminFrom, demoInsertSingle, fetchPublicHtmlMock } = vi.hoisted(() => ({
 	anonRpc: vi.fn(),
@@ -58,12 +59,12 @@ function questionQuery(result: { data: unknown; error: unknown }) {
 		};
 	}
 	query.single = () => Promise.resolve(result);
-	const db = {
+	const db = asDb({
 		from: vi.fn((table: string) => {
 			calls.push(['from', table]);
 			return query;
 		})
-	};
+	});
 	return { db, calls };
 }
 
@@ -178,7 +179,9 @@ describe('comment insert', () => {
 
 	it('creates production takes with create_comment_atomic', async () => {
 		adminRpc.mockResolvedValueOnce({ data: { id: 9 }, error: null });
-		await expect(handleCommentCreation({}, row, 'question', false)).resolves.toEqual({ id: 9 });
+		await expect(handleCommentCreation(asDb({}), row, 'question', false)).resolves.toEqual({
+			id: 9
+		});
 		expect(adminRpc).toHaveBeenCalledWith('create_comment_atomic', {
 			p_comment: 'Someone who shows up.',
 			p_parent_id: 203,
@@ -194,7 +197,7 @@ describe('comment insert', () => {
 			data: null,
 			error: { message: 'Anonymous visitors can only comment once per question' }
 		});
-		await expect(handleCommentCreation({}, row, 'question', false)).rejects.toMatchObject({
+		await expect(handleCommentCreation(asDb({}), row, 'question', false)).rejects.toMatchObject({
 			status: 500
 		});
 	});
@@ -219,7 +222,9 @@ describe('comment insert', () => {
 		const insert = vi.fn(() => ({ select }));
 		adminFrom.mockReturnValueOnce({ insert });
 		demoInsertSingle.mockResolvedValueOnce({ data: { id: 1 }, error: null });
-		await expect(handleCommentCreation({}, row, 'question', true)).resolves.toEqual({ id: 1 });
+		await expect(handleCommentCreation(asDb({}), row, 'question', true)).resolves.toEqual({
+			id: 1
+		});
 		expect(adminFrom).toHaveBeenCalledWith('comments_demo');
 		expect(insert).toHaveBeenCalledWith(row);
 		expect(adminRpc).not.toHaveBeenCalled();
@@ -257,7 +262,7 @@ describe('getQuestion', () => {
 
 describe('checkUserAnswered', () => {
 	it('asks the give-first gate with the given client so auth.uid() resolves', async () => {
-		const db = { rpc: vi.fn().mockResolvedValue({ data: true }) };
+		const db = asDb({ rpc: vi.fn().mockResolvedValue({ data: true }) });
 		await expect(checkUserAnswered(undefined, 203, USER_ID, db)).resolves.toBe(true);
 		expect(db.rpc).toHaveBeenCalledWith('can_see_comments_3', {
 			userfingerprint: null,

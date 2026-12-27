@@ -1,4 +1,5 @@
 // src/lib/server/adminTrendingAnalytics.ts
+import { sqlNull, type Db } from '$lib/types/db';
 
 export interface TrendingTrafficSource {
 	key: string;
@@ -242,7 +243,7 @@ function getFallbackConfidence(row: TrendingPageRow, minUnique: number): string 
 }
 
 async function fetchWindowedPageRows(
-	supabase: any,
+	supabase: Db,
 	options: {
 		fromTs: string;
 		toTs: string;
@@ -254,7 +255,7 @@ async function fetchWindowedPageRows(
 		p_from_ts: options.fromTs,
 		p_to_ts: options.toTs,
 		p_scope: options.scope,
-		p_search: null,
+		p_search: sqlNull<string>(null),
 		p_limit: options.limit,
 		p_offset: 0,
 		p_sort_by: 'visits',
@@ -269,7 +270,7 @@ async function fetchWindowedPageRows(
 }
 
 async function loadTrendingAnalyticsFallback(
-	supabase: any,
+	supabase: Db,
 	options: Required<ReturnType<typeof getTrendingOptions>> & { scope: string }
 ): Promise<TrendingAnalyticsPayload> {
 	const anchorParts = getTimeZoneParts(options.now);
@@ -396,7 +397,7 @@ async function loadTrendingAnalyticsFallback(
 }
 
 export async function loadTrendingAnalytics(
-	supabase: any,
+	supabase: Db,
 	options: LoadTrendingAnalyticsOptions = {}
 ): Promise<TrendingAnalyticsPayload> {
 	const normalizedOptions = getTrendingOptions({
@@ -405,7 +406,7 @@ export async function loadTrendingAnalytics(
 	});
 	const scope = options.scope ?? 'all';
 	const { data, error } = await supabase.rpc('get_page_analytics_trending_pages', {
-		p_anchor_ts: options.anchorTs ?? null,
+		p_anchor_ts: sqlNull(options.anchorTs),
 		p_baseline_days: normalizedOptions.baselineDays,
 		p_scope: scope,
 		p_min_visits: normalizedOptions.minVisits,

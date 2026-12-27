@@ -211,7 +211,7 @@ async function attachCommentParents(
 		)
 	];
 
-	const db = supabase as any;
+	const db = supabase;
 	const [questionsResult, commentsResult] = await Promise.all([
 		questionParentIds.length
 			? db

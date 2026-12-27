@@ -18,6 +18,7 @@ import {
 	type HostReplyDraftRow
 } from '$lib/server/hostDigest';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import { sqlNull } from '$lib/types/db';
 
 const HISTORY_DAYS = 30;
 
@@ -50,7 +51,7 @@ function requiredInteger(value: FormDataEntryValue | null): number | null {
 
 export const load: PageServerLoad = async (event) => {
 	await requireAdmin(event.locals);
-	const admin = getSupabaseAdminClient() as any;
+	const admin = getSupabaseAdminClient();
 	const historySince = new Date(Date.now() - HISTORY_DAYS * 24 * 60 * 60 * 1000).toISOString();
 
 	const [pendingResult, historyResult] = await Promise.all([
@@ -93,7 +94,7 @@ const actionHandlers: Actions = {
 		const form = await request.formData();
 		const draftId = requiredInteger(form.get('draftId'));
 		if (!draftId) return fail(400, { action: 'markLowEffort', message: 'Missing draft id.' });
-		const { error: updateError } = await (getSupabaseAdminClient() as any)
+		const { error: updateError } = await getSupabaseAdminClient()
 			.from('host_reply_drafts')
 			.update({
 				low_effort: form.get('lowEffort') === 'true',
@@ -127,12 +128,12 @@ const actionHandlers: Actions = {
 			ip = null;
 		}
 
-		const admin = getSupabaseAdminClient() as any;
+		const admin = getSupabaseAdminClient();
 		const { data: commentId, error: rpcError } = await admin.rpc('post_host_reply', {
 			p_draft_id: draftId,
 			p_host_user_id: resolveHostUserId(),
 			p_text: text,
-			p_ip: ip
+			p_ip: sqlNull(ip)
 		});
 		if (rpcError || !commentId) {
 			console.error('Admin host reply post failed', { draftId, error: rpcError });
@@ -152,7 +153,7 @@ const actionHandlers: Actions = {
 		const draftId = requiredInteger(formData.get('draftId'));
 		if (!draftId) return fail(400, { action: 'skip', message: 'Missing draft id.' });
 
-		const admin = getSupabaseAdminClient() as any;
+		const admin = getSupabaseAdminClient();
 		const { error: rpcError } = await admin.rpc('skip_host_reply', { p_draft_id: draftId });
 		if (rpcError) {
 			console.error('Admin host reply skip failed', { draftId, error: rpcError });

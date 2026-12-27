@@ -1,5 +1,6 @@
 // src/lib/server/emailDeliveryHealth.spec.ts
 import { describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import { getEmailDeliveryConfiguration, loadEmailDeliveryHealth } from './emailDeliveryHealth';
 
 describe('email delivery health', () => {
@@ -43,7 +44,7 @@ describe('email delivery health', () => {
 			then: (resolve: (value: unknown) => unknown) =>
 				Promise.resolve({ count: 4, error: null }).then(resolve)
 		};
-		const supabase = { from: vi.fn(() => query) };
+		const supabase = asDb({ from: vi.fn(() => query) });
 		expect(await loadEmailDeliveryHealth(supabase)).toMatchObject({ stoppedEnrollments: 4 });
 		expect(query.eq).toHaveBeenCalledWith('status', 'errored');
 		expect(query.eq).toHaveBeenCalledWith('email_sequences.status', 'active');

@@ -2,7 +2,7 @@
 //
 // DISABLED 2026-10-04 by DJ: never generate images through OpenRouter (it cost ~$7 in one run).
 // Images are generated in ChatGPT, on DJ's subscription. The workflow:
-//   1. Write the image prompt (house style: Greek marble statues, amber accent, no text).
+//   1. Write the image prompt with the `midjourney-prompt` skill (Cold Light statue style).
 //   2. DJ runs it in ChatGPT and saves the image.
 //   3. node scripts/blog-image-variants.mjs <slug> <path/to/image>   (free, local; builds the variant set)
 // Do not restore the OpenRouter call or route image generation through any paid API.

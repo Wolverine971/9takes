@@ -37,7 +37,7 @@ export const GET: RequestHandler = async ({ url, locals }) => {
 	const toDate = parseDate(url.searchParams.get('to'));
 	const scope = parseScope(url.searchParams.get('scope'));
 
-	const supabaseAny = locals.supabase as any;
+	const supabaseAny = locals.supabase;
 	const { data, error: rpcError } = await supabaseAny.rpc('get_page_analytics_timing_heatmap', {
 		p_from_date: fromDate,
 		p_to_date: toDate,

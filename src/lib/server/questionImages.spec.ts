@@ -1,5 +1,6 @@
 // src/lib/server/questionImages.spec.ts
 import { describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import sharp from 'sharp';
 import {
 	buildQuestionImagePath,
@@ -22,7 +23,7 @@ describe('question image validation', () => {
 		const storage = { from: vi.fn() };
 		await expect(
 			uploadQuestionImageBuffer({
-				supabase: { storage },
+				supabase: asDb({ storage }),
 				buffer: Buffer.from('<script>alert(1)</script>'),
 				contentType: 'image/png',
 				questionUrl: 'test-question'
@@ -38,7 +39,7 @@ describe('question image validation', () => {
 			.toBuffer();
 		const upload = vi.fn().mockResolvedValue({ error: null });
 		const result = await uploadQuestionImageBuffer({
-			supabase: { storage: { from: () => ({ upload }) } },
+			supabase: asDb({ storage: { from: () => ({ upload }) } }),
 			buffer,
 			contentType: 'image/jpeg',
 			questionUrl: 'test-question'

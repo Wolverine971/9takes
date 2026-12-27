@@ -139,15 +139,8 @@ export async function processBlogContent(
 	};
 	renderer.table = renderResponsiveTable;
 
-	// Keep the older database-backed Elon heading aligned with the subject-led
-	// local draft until its next body sync.
-	const normalizedContent = content.replace(
-		/^## DJ's reasoning: his mind is his shelter\s*$/gm,
-		'## How Elon Musk turns uncertainty into a map'
-	);
-
 	// Parse markdown to HTML with custom renderer that adds IDs to headings
-	let htmlContent = await marked.parse(normalizedContent, { renderer });
+	let htmlContent = await marked.parse(content, { renderer });
 
 	// This is an article layout slot, not a client-mounted component placeholder.
 	// The personality page splits at this exact marker and server-renders the

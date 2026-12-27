@@ -1,5 +1,6 @@
 // src/lib/server/ctaExperiments.spec.ts
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 
 const { loggerMocks } = vi.hoisted(() => ({
 	loggerMocks: { error: vi.fn(), warn: vi.fn(), info: vi.fn() }
@@ -24,7 +25,7 @@ describe('recordCtaExperimentEvent', () => {
 				path: '/x',
 				fingerprint: 'fp'
 			},
-			{ supabase: { from: () => ({ insert }) } }
+			{ supabase: asDb({ from: () => ({ insert }) }) }
 		);
 
 		expect(insert).toHaveBeenCalledWith({
@@ -45,7 +46,7 @@ describe('recordCtaExperimentEvent', () => {
 		await expect(
 			recordCtaExperimentEvent(
 				{ experiment: 'beta_card_v1', variant: 'a', event: 'viewed' },
-				{ supabase: { from: () => ({ insert }) } }
+				{ supabase: asDb({ from: () => ({ insert }) }) }
 			)
 		).resolves.toBeUndefined();
 		expect(loggerMocks.warn).toHaveBeenCalledWith('CTA experiment event not recorded', {
@@ -62,7 +63,7 @@ describe('loadCtaExperimentResults', () => {
 		error: unknown = null,
 		status = 200
 	) {
-		return {
+		return asDb({
 			from: () => {
 				const filters: Record<string, string> = {};
 				const builder = {
@@ -84,7 +85,7 @@ describe('loadCtaExperimentResults', () => {
 				};
 				return builder;
 			}
-		};
+		});
 	}
 
 	it('counts views, opens, and submits per variant', async () => {
@@ -165,11 +166,11 @@ describe('loadCtaExperimentResults', () => {
 
 	it('sanitizes unexpected exceptions without losing the unavailable state', async () => {
 		const results = await loadCtaExperimentResults(
-			{
+			asDb({
 				from: () => {
 					throw new Error('https://private.example?token=secret');
 				}
-			},
+			}),
 			'beta_card_v1',
 			[{ id: 'a', headline: 'A' }]
 		);

@@ -136,20 +136,14 @@ Closing copy.`);
 
 	it("treats DJ's structured read marker as editorial-only", async () => {
 		const result = await processBlogContent(
-			'## DJ\'s reasoning: his mind is his shelter\n\nLead paragraph.\n\n<DJReadCard readId="elon-musk" />\n\nClosing paragraph.'
+			'Lead paragraph.\n\n<DJReadCard readId="elon-musk" />\n\nClosing paragraph.'
 		);
 
 		expect(result.placeholders).not.toEqual(
 			expect.arrayContaining([expect.objectContaining({ type: 'DJReadCard' })])
 		);
-		expect(result.headings).toContainEqual({
-			level: 2,
-			text: 'How Elon Musk turns uncertainty into a map',
-			id: 'how-elon-musk-turns-uncertainty-into-a-map'
-		});
 		expect(result.content).toContain('Lead paragraph.');
 		expect(result.content).toContain('Closing paragraph.');
-		expect(result.content).not.toContain("DJ's reasoning");
 		expect(result.content).not.toContain('DJReadCard');
 		expect(result.content).not.toContain('data-dj-read-id');
 	});

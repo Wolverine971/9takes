@@ -17,7 +17,7 @@ const AUDIENCE_DEPENDENCY = 'admin:enneagram-campaign-audience';
 export const load: PageServerLoad = async ({ locals, isDataRequest, depends }) => {
 	depends(AUDIENCE_DEPENDENCY);
 	const guard = requireAdmin(locals);
-	const adminSupabase = getSupabaseAdminClient() as any;
+	const adminSupabase = getSupabaseAdminClient();
 
 	// The audience (every profile, every GoTrue user, suppression) is the slow part, so it
 	// streams in behind the page shell. It starts only once the guard passes: it reads every

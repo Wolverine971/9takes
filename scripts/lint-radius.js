@@ -28,10 +28,9 @@ const SCAN_DIRS = ['src'];
 const SCAN_EXTS = new Set(['.svelte', '.scss', '.css', '.ts', '.js', '.html', '.md']);
 
 // Directories/files excluded from enforcement.
-//  - design-preview: the V5 reference prototype (also carved out of the ESLint color ban).
 //  - src/blog: author-written MDsvex *content*, not the component design-system surface.
 //    The radius scale (design-system.md §8) governs UI chrome, not inline blog markup.
-const IGNORE_PATHS = ['src/routes/design-preview', 'src/blog'];
+const IGNORE_PATHS = ['src/blog'];
 
 // A line is skipped if it — or the line immediately above it — contains this directive
 // (covers both same-line and "disable-next-line" placement, the latter survives Prettier

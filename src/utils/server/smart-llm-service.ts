@@ -117,10 +117,10 @@ interface OpenRouterResponse {
 // ============================================
 // MODEL CONFIGURATIONS
 // ============================================
+// Costs are USD per 1M tokens. `pnpm check:models` fails when an id leaves OpenRouter or a price moves.
 
 const JSON_MODELS: Record<string, ModelProfile> = {
 	// Ultra-fast tier (1-2s) - Budget options
-	// Updated: 2026-01-15 based on OpenRouter pricing
 	'google/gemini-2.5-flash-lite': {
 		id: 'google/gemini-2.5-flash-lite',
 		name: 'Gemini 2.5 Flash Lite',
@@ -138,7 +138,7 @@ const JSON_MODELS: Record<string, ModelProfile> = {
 		speed: 4,
 		smartness: 4.5,
 		cost: 0.08,
-		outputCost: 0.24,
+		outputCost: 0.28,
 		provider: 'qwen',
 		bestFor: ['best-value', 'structured-output', 'multilingual', 'coding', 'tool-calling'],
 		limitations: []
@@ -156,49 +156,16 @@ const JSON_MODELS: Record<string, ModelProfile> = {
 		bestFor: ['json-mode', 'cost-effective', 'structured-output', 'general-purpose'],
 		limitations: []
 	},
-	'x-ai/grok-4.1-fast': {
-		id: 'x-ai/grok-4.1-fast',
-		name: 'Grok 4.1 Fast',
-		speed: 4.5,
-		smartness: 4.5,
-		cost: 0.2,
-		outputCost: 0.5,
-		provider: 'x-ai',
-		bestFor: ['tool-calling', 'json-mode', 'agentic-workflows', '2m-context'],
-		limitations: []
-	},
-	'google/gemini-2.5-flash': {
-		id: 'google/gemini-2.5-flash',
-		name: 'Gemini 2.5 Flash',
-		speed: 4.5,
-		smartness: 4.5,
-		cost: 0.3,
-		outputCost: 2.5,
-		provider: 'google',
-		bestFor: ['hybrid-reasoning', 'json-mode', 'structured-output', 'thinking-model'],
-		limitations: ['thinking-tokens-expensive']
-	},
 	'deepseek/deepseek-chat': {
 		id: 'deepseek/deepseek-chat',
 		name: 'DeepSeek Chat V3',
 		speed: 3.5,
 		smartness: 4.5,
-		cost: 0.27,
-		outputCost: 1.1,
+		cost: 0.26,
+		outputCost: 1.03,
 		provider: 'deepseek',
 		bestFor: ['complex-json', 'instruction-following', 'nested-structures', 'best-value'],
 		limitations: []
-	},
-	'minimax/minimax-m2.1': {
-		id: 'minimax/minimax-m2.1',
-		name: 'MiniMax M2.1',
-		speed: 3.5,
-		smartness: 4.6,
-		cost: 0.27,
-		outputCost: 1.12,
-		provider: 'minimax',
-		bestFor: ['agentic-workflows', 'tool-calling', 'coding'],
-		limitations: ['verbose-output', 'requires-reasoning-tokens']
 	},
 	'z-ai/glm-4.7': {
 		id: 'z-ai/glm-4.7',
@@ -206,7 +173,7 @@ const JSON_MODELS: Record<string, ModelProfile> = {
 		speed: 3.5,
 		smartness: 4.6,
 		cost: 0.4,
-		outputCost: 1.5,
+		outputCost: 1.75,
 		provider: 'z-ai',
 		bestFor: ['coding', 'long-context', 'reasoning', 'structured-output'],
 		limitations: []
@@ -226,35 +193,13 @@ const JSON_MODELS: Record<string, ModelProfile> = {
 	},
 
 	// Powerful tier (4-5s) - High quality
-	'anthropic/claude-sonnet-4': {
-		id: 'anthropic/claude-sonnet-4',
-		name: 'Claude Sonnet 4',
-		speed: 2.5,
-		smartness: 4.8,
-		cost: 3.0,
-		outputCost: 15.0,
-		provider: 'anthropic',
-		bestFor: ['complex-reasoning', 'nuanced-instructions', 'tool-calling'],
-		limitations: ['no-native-json-mode']
-	},
-	'deepseek/deepseek-r1': {
-		id: 'deepseek/deepseek-r1',
-		name: 'DeepSeek R1',
-		speed: 3.5,
-		smartness: 4.9,
-		cost: 0.55,
-		outputCost: 1.68,
-		provider: 'deepseek',
-		bestFor: ['complex-reasoning', 'math', 'coding', 'tool-calling', 'best-reasoning-value'],
-		limitations: ['slower-than-chat', 'verbose-output']
-	},
 	'moonshotai/kimi-k2.5': {
 		id: 'moonshotai/kimi-k2.5',
 		name: 'Kimi K2.5',
 		speed: 3.5,
 		smartness: 4.9,
 		cost: 0.6,
-		outputCost: 0.3,
+		outputCost: 3.0,
 		provider: 'moonshotai',
 		bestFor: ['agentic-workflows', 'multimodal', 'cost-effective-reasoning', '262k-context'],
 		limitations: []
@@ -272,6 +217,17 @@ const JSON_MODELS: Record<string, ModelProfile> = {
 	},
 
 	// Maximum tier (5-7s) - Best quality
+	'anthropic/claude-sonnet-5.5': {
+		id: 'anthropic/claude-sonnet-5.5',
+		name: 'Claude Sonnet 5.5',
+		speed: 2.5,
+		smartness: 5,
+		cost: 2.0,
+		outputCost: 10.0,
+		provider: 'anthropic',
+		bestFor: ['complex-reasoning', 'nuanced-instructions'],
+		limitations: ['no-native-json-mode']
+	},
 	'anthropic/claude-sonnet-4.5': {
 		id: 'anthropic/claude-sonnet-4.5',
 		name: 'Claude Sonnet 4.5',
@@ -287,7 +243,6 @@ const JSON_MODELS: Record<string, ModelProfile> = {
 
 const TEXT_MODELS: Record<string, ModelProfile> = {
 	// Ultra-speed tier (<1s) - Budget options
-	// Updated: 2026-01-15 based on OpenRouter pricing
 	'google/gemini-2.5-flash-lite': {
 		id: 'google/gemini-2.5-flash-lite',
 		name: 'Gemini 2.5 Flash Lite',
@@ -306,7 +261,7 @@ const TEXT_MODELS: Record<string, ModelProfile> = {
 		smartness: 4.5,
 		creativity: 4.3,
 		cost: 0.08,
-		outputCost: 0.24,
+		outputCost: 0.28,
 		provider: 'qwen',
 		bestFor: ['best-value', 'multilingual', 'coding', 'tool-calling', 'creative-writing']
 	},
@@ -323,51 +278,16 @@ const TEXT_MODELS: Record<string, ModelProfile> = {
 		provider: 'openai',
 		bestFor: ['cost-effective', 'general-purpose', 'balanced-quality']
 	},
-	'x-ai/grok-4.1-fast': {
-		id: 'x-ai/grok-4.1-fast',
-		name: 'Grok 4.1 Fast',
-		speed: 4.5,
-		smartness: 4.5,
-		creativity: 4.2,
-		cost: 0.2,
-		outputCost: 0.5,
-		provider: 'x-ai',
-		bestFor: ['tool-calling', 'agentic-workflows', '2m-context']
-	},
 	'deepseek/deepseek-chat': {
 		id: 'deepseek/deepseek-chat',
 		name: 'DeepSeek Chat V3',
 		speed: 3.5,
 		smartness: 4.5,
 		creativity: 4,
-		cost: 0.27,
-		outputCost: 1.1,
+		cost: 0.26,
+		outputCost: 1.03,
 		provider: 'deepseek',
 		bestFor: ['briefs', 'reports', 'structured-content', 'best-value']
-	},
-	'minimax/minimax-m2.1': {
-		id: 'minimax/minimax-m2.1',
-		name: 'MiniMax M2.1',
-		speed: 3.5,
-		smartness: 4.6,
-		creativity: 4.3,
-		cost: 0.27,
-		outputCost: 1.12,
-		provider: 'minimax',
-		bestFor: ['agentic-workflows', 'tool-calling', 'coding'],
-		limitations: ['verbose-output', 'requires-reasoning-tokens']
-	},
-	'google/gemini-2.5-flash': {
-		id: 'google/gemini-2.5-flash',
-		name: 'Gemini 2.5 Flash',
-		speed: 4.5,
-		smartness: 4.5,
-		creativity: 4.3,
-		cost: 0.3,
-		outputCost: 2.5,
-		provider: 'google',
-		bestFor: ['hybrid-reasoning', 'thinking-model', 'fast-quality', 'multimodal'],
-		limitations: []
 	},
 	'z-ai/glm-4.7': {
 		id: 'z-ai/glm-4.7',
@@ -376,7 +296,7 @@ const TEXT_MODELS: Record<string, ModelProfile> = {
 		smartness: 4.6,
 		creativity: 4.4,
 		cost: 0.4,
-		outputCost: 1.5,
+		outputCost: 1.75,
 		provider: 'z-ai',
 		bestFor: ['coding', 'long-content', 'reasoning', 'refined-writing']
 	},
@@ -395,17 +315,6 @@ const TEXT_MODELS: Record<string, ModelProfile> = {
 	},
 
 	// Quality tier (3-5s) - High quality
-	'deepseek/deepseek-r1': {
-		id: 'deepseek/deepseek-r1',
-		name: 'DeepSeek R1',
-		speed: 3.5,
-		smartness: 4.9,
-		creativity: 4.4,
-		cost: 0.55,
-		outputCost: 1.68,
-		provider: 'deepseek',
-		bestFor: ['reasoning', 'analysis', 'technical-writing', 'complex-content', 'coding']
-	},
 	'moonshotai/kimi-k2.5': {
 		id: 'moonshotai/kimi-k2.5',
 		name: 'Kimi K2.5',
@@ -413,7 +322,7 @@ const TEXT_MODELS: Record<string, ModelProfile> = {
 		smartness: 4.9,
 		creativity: 4.6,
 		cost: 0.6,
-		outputCost: 0.3,
+		outputCost: 3.0,
 		provider: 'moonshotai',
 		bestFor: ['agentic-workflows', 'multimodal', 'cost-effective-reasoning', '262k-context']
 	},
@@ -427,17 +336,6 @@ const TEXT_MODELS: Record<string, ModelProfile> = {
 		outputCost: 10.0,
 		provider: 'openai',
 		bestFor: ['general-purpose', 'reliable-fallback', 'multimodal']
-	},
-	'anthropic/claude-sonnet-4': {
-		id: 'anthropic/claude-sonnet-4',
-		name: 'Claude Sonnet 4',
-		speed: 2.5,
-		smartness: 4.8,
-		creativity: 4.6,
-		cost: 3.0,
-		outputCost: 15.0,
-		provider: 'anthropic',
-		bestFor: ['high-quality-writing', 'complex-content', 'nuanced-text', 'tool-calling']
 	},
 
 	// Maximum tier - Best quality
@@ -456,19 +354,14 @@ const TEXT_MODELS: Record<string, ModelProfile> = {
 
 // Models that have reliable tool-calling support when routed through OpenRouter.
 // The order doubles as our fallback priority list whenever we must guarantee tool support.
-// Updated 2026-01-15 based on latest benchmark data
 const TOOL_CALLING_MODEL_ORDER = [
-	'x-ai/grok-4.1-fast', // Best tool-calling: 100% τ²-Bench, 2M context: $0.20/$0.50
-	'moonshotai/kimi-k2.5', // Superior agentic: agent swarm, 1500 parallel tools: $0.60/$0.30
-	'anthropic/claude-haiku-4.5', // Fast + reliable: parallel tool calls, extended thinking: $1/$5
-	'openai/gpt-4o-mini', // Very good: 88% success rate, fast + cheap: $0.15/$0.60
-	'openai/gpt-4o', // Strong: 87%+ success rate: $2.50/$10
-	'minimax/minimax-m2.1', // Excellent agentic: 87% τ²-Bench: $0.27/$1.12
-	'qwen/qwen3-32b', // Best value: excellent multilingual, good tool-calling: $0.08/$0.24
-	'deepseek/deepseek-r1', // Good reasoning, slower: $0.55/$1.68
-	'deepseek/deepseek-chat', // Good for sequential tasks: $0.27/$1.10
-	'z-ai/glm-4.7', // Good tool use, strong coding: $0.40/$1.50
-	'google/gemini-2.5-flash' // Hybrid reasoning model: $0.30/$2.50
+	'moonshotai/kimi-k2.5',
+	'anthropic/claude-haiku-4.5',
+	'openai/gpt-4o-mini',
+	'openai/gpt-4o',
+	'qwen/qwen3-32b',
+	'deepseek/deepseek-chat',
+	'z-ai/glm-4.7'
 ] as const;
 const TOOL_CALLING_MODEL_SET = new Set<string>(TOOL_CALLING_MODEL_ORDER);
 
@@ -478,61 +371,38 @@ const TOOL_CALLING_MODEL_SET = new Set<string>(TOOL_CALLING_MODEL_ORDER);
 
 const JSON_PROFILE_MODELS: Record<JSONProfile, string[]> = {
 	fast: [
-		'google/gemini-2.5-flash-lite', // Ultra-fast + ultra-low cost: $0.10/$0.40
-		'qwen/qwen3-32b', // Best value + good JSON: $0.08/$0.24
-		'openai/gpt-4o-mini', // Reliable fallback with JSON mode: $0.15/$0.60
-		'deepseek/deepseek-chat' // Native JSON mode + good value: $0.27/$1.10
+		'google/gemini-2.5-flash-lite',
+		'qwen/qwen3-32b',
+		'openai/gpt-4o-mini',
+		'deepseek/deepseek-chat'
 	],
 	balanced: [
-		'moonshotai/kimi-k2.5', // Best agentic value: $0.60/$0.30
-		'qwen/qwen3-32b', // Best value + native JSON: $0.08/$0.24
-		'x-ai/grok-4.1-fast', // Best tool-calling + fast: $0.20/$0.50
-		'deepseek/deepseek-chat', // Good value + native JSON: $0.27/$1.10
-		'anthropic/claude-haiku-4.5', // Excellent tool calling: $1/$5
-		'google/gemini-2.5-flash' // Hybrid reasoning model: $0.30/$2.50
+		'moonshotai/kimi-k2.5',
+		'qwen/qwen3-32b',
+		'deepseek/deepseek-chat',
+		'anthropic/claude-haiku-4.5'
 	],
-	powerful: [
-		'moonshotai/kimi-k2.5', // Best agentic: 262K ctx, multimodal: $0.60/$0.30
-		'deepseek/deepseek-r1', // Native JSON + good reasoning: $0.55/$1.68
-		'openai/gpt-4o', // Strong general purpose + native JSON: $2.50/$10
-		'anthropic/claude-sonnet-4' // Best tool calling ~92%: $3/$15
-	],
-	maximum: [
-		'anthropic/claude-sonnet-4.5', // Best overall: extended thinking: $3/$15
-		'moonshotai/kimi-k2.5', // Best agentic: multimodal, 262K ctx: $0.60/$0.30
-		'deepseek/deepseek-r1', // Native JSON + good reasoning: $0.55/$1.68
-		'openai/gpt-4o' // Reliable fallback with native JSON: $2.50/$10
-	],
+	powerful: ['moonshotai/kimi-k2.5', 'openai/gpt-4o'],
+	maximum: ['anthropic/claude-sonnet-4.5', 'moonshotai/kimi-k2.5', 'openai/gpt-4o'],
 	custom: [] // Will be determined by requirements
 };
 
 const TEXT_PROFILE_MODELS: Record<TextProfile, string[]> = {
 	speed: [
-		'google/gemini-2.5-flash-lite', // Ultra-fast + ultra-low cost: $0.10/$0.40
-		'qwen/qwen3-32b', // Best value + fast: $0.08/$0.24
-		'openai/gpt-4o-mini', // Reliable fallback: $0.15/$0.60
-		'anthropic/claude-haiku-4.5' // Fast with extended thinking: $1/$5
+		'google/gemini-2.5-flash-lite',
+		'qwen/qwen3-32b',
+		'openai/gpt-4o-mini',
+		'anthropic/claude-haiku-4.5'
 	],
 	balanced: [
-		'moonshotai/kimi-k2.5', // Best agentic value: multimodal, 262K ctx: $0.60/$0.30
-		'x-ai/grok-4.1-fast', // Best tool-calling: 2M context: $0.20/$0.50
-		'qwen/qwen3-32b', // Best value: $0.08/$0.24
-		'deepseek/deepseek-chat', // Good value: $0.27/$1.10
-		'anthropic/claude-haiku-4.5', // Good for agents: $1/$5
-		'openai/gpt-4o-mini' // Reliable fallback: $0.15/$0.60
+		'moonshotai/kimi-k2.5',
+		'qwen/qwen3-32b',
+		'deepseek/deepseek-chat',
+		'anthropic/claude-haiku-4.5',
+		'openai/gpt-4o-mini'
 	],
-	quality: [
-		'moonshotai/kimi-k2.5', // Superior agentic: multimodal, 262K ctx: $0.60/$0.30
-		'deepseek/deepseek-r1', // Good reasoning, excellent for technical content: $0.55/$1.68
-		'anthropic/claude-sonnet-4', // High quality writing: $3/$15
-		'openai/gpt-4o' // Reliable fallback: $2.50/$10
-	],
-	creative: [
-		'anthropic/claude-sonnet-4.5', // Best creative: creativity 4.7: $3/$15
-		'anthropic/claude-sonnet-4', // Strong creative: creativity 4.6: $3/$15
-		'openai/gpt-4o', // Good creative: creativity 4.5: $2.50/$10
-		'deepseek/deepseek-r1' // Good for creative reasoning: $0.55/$1.68
-	],
+	quality: ['moonshotai/kimi-k2.5', 'openai/gpt-4o'],
+	creative: ['anthropic/claude-sonnet-4.5', 'openai/gpt-4o'],
 	custom: []
 };
 
@@ -776,8 +646,8 @@ export class SmartLLMService {
 					try {
 						// Try again with powerful profile
 						const retryResponse = await this.callOpenRouter({
-							model: 'anthropic/claude-sonnet-4',
-							models: ['anthropic/claude-sonnet-4', 'openai/gpt-4o'],
+							model: 'anthropic/claude-sonnet-5.5',
+							models: ['anthropic/claude-sonnet-5.5', 'openai/gpt-4o'],
 							messages: [
 								{ role: 'system', content: enhancedSystemPrompt },
 								{ role: 'user', content: options.userPrompt }
@@ -811,7 +681,7 @@ export class SmartLLMService {
 								operation: 'getJSONResponse_retry_parse_failure',
 								errorType: 'llm_json_parse_failure_after_retry',
 								modelRequested: preferredModels[0] || 'openai/gpt-4o-mini',
-								retryModel: 'anthropic/claude-sonnet-4',
+								retryModel: 'anthropic/claude-sonnet-5.5',
 								retryAttempt: retryCount,
 								maxRetries,
 								responseLength: cleanedRetry.length || 0
@@ -1532,13 +1402,9 @@ export class SmartLLMService {
 			'openai/gpt-4o',
 			'openai/gpt-4o-mini',
 			'deepseek/deepseek-chat',
-			'deepseek/deepseek-r1',
 			'qwen/qwen3-32b',
 			'google/gemini-2.5-flash-lite',
-			'google/gemini-2.5-flash',
-			'x-ai/grok-4.1-fast',
 			'z-ai/glm-4.7',
-			'minimax/minimax-m2.1',
 			'moonshotai/kimi-k2.5'
 		];
 

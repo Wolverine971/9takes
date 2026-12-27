@@ -22,6 +22,7 @@ import {
 import { sendRawGmailMessage } from './gmailDirect';
 import { isResendMarketingProviderEnabled, sendMarketingEmailWithResend } from './resendSender';
 import type { EmailRecipient, EmailSend } from '$lib/types/email';
+import type { Db } from '$lib/types/db';
 
 const BASE_URL = 'https://9takes.com';
 
@@ -450,7 +451,7 @@ export async function sendEmail(options: SendEmailOptions): Promise<SendEmailRes
  * Send email with full tracking - creates email_send record
  */
 export async function sendEmailWithTracking(
-	supabase: any,
+	supabase: Db,
 	options: {
 		recipient: EmailRecipient;
 		subject: string;
@@ -501,7 +502,7 @@ export async function sendEmailWithTracking(
 		if (existing) {
 			if (
 				existing.provider_message_id ||
-				['sent', 'delivered', 'delayed', 'bounced', 'complained'].includes(existing.status)
+				['sent', 'delivered', 'delayed', 'bounced', 'complained'].includes(existing.status ?? '')
 			) {
 				return { success: true, emailSend: existing as EmailSend };
 			}
@@ -519,7 +520,7 @@ export async function sendEmailWithTracking(
 				recipient_email: recipient.email,
 				recipient_name: recipient.name,
 				recipient_source: recipient.source,
-				recipient_source_id: recipient.source_id,
+				recipient_source_id: recipient.source_id || recipient.id,
 				subject,
 				html_content: htmlContent,
 				plain_text_content: resolvedPlainTextContent,
@@ -545,7 +546,7 @@ export async function sendEmailWithTracking(
 					return {
 						success: Boolean(
 							raced.provider_message_id ||
-							['sent', 'delivered', 'delayed', 'bounced', 'complained'].includes(raced.status)
+							['sent', 'delivered', 'delayed', 'bounced', 'complained'].includes(raced.status ?? '')
 						),
 						emailSend: raced as EmailSend,
 						error: raced.status === 'pending' ? 'Email send is already being processed' : undefined
@@ -600,7 +601,7 @@ export async function sendEmailWithTracking(
  * Batch send emails to multiple recipients
  */
 export async function sendBatchEmails(
-	supabase: any,
+	supabase: Db,
 	options: {
 		recipients: EmailRecipient[];
 		subject: string;

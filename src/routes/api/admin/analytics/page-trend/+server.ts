@@ -48,7 +48,7 @@ export const GET: RequestHandler = async ({ url, locals }) => {
 	}
 
 	const { path } = parsedQuery.data;
-	const supabaseAny = locals.supabase as any;
+	const supabaseAny = locals.supabase;
 	const { data, error: rpcError } = await supabaseAny.rpc('get_page_analytics_page_timeseries', {
 		p_path: path,
 		p_from_date: fromDate,

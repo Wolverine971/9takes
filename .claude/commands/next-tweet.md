@@ -229,11 +229,8 @@ After gathering inputs, generate the tweet following these rules:
 **USE:**
 
 - "dead-ass" (emphasis)
-- "it's not [harsh], it's [reframe]"
-- "you're not [bad], you're [pattern]"
 - "the quiet part out loud"
 - Parentheticals for (the twist)
-- Em dashes for — impact
 
 **KILL:**
 
@@ -241,6 +238,7 @@ After gathering inputs, generate the tweet following these rules:
 - "just my thoughts," "what do you think?"
 - "we at 9takes," "our platform"
 - Any hedging or corporate-speak
+- Em dashes, and "it's not X, it's Y" in any form ("you're not X, you're Y"). Say the Y
 
 ### Output Format
 

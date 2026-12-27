@@ -173,13 +173,12 @@ const pageBreakdownWindowLabels: Record<PageBreakdownWindow, string> = {
 	'90d': 'Last 90 Days'
 };
 
-function callRpc(
+async function callRpc(
 	supabase: AppSupabaseClient,
-	fn: string,
+	fn: keyof Database['public']['Functions'],
 	args: Record<string, unknown>
 ): Promise<{ data: unknown; error: unknown }> {
-	// The analytics RPCs are not in the generated Database types.
-	return (supabase as any).rpc(fn, args);
+	return await supabase.rpc(fn, args as never);
 }
 
 function fail(message: string, details: unknown): never {
@@ -456,7 +455,7 @@ export async function loadAnalyticsPages(
 		data = windowedResult.data ?? null;
 		rpcError = windowedResult.error;
 
-		// Fallback keeps table available if the new RPC isn't deployed yet.
+		// A database without the windowed RPC still gets the table, from the older one.
 		if (rpcError && isMissingWindowedPagesRpc(rpcError)) {
 			const fallbackResult = await callRpc(supabase, 'get_page_analytics_pages_sorted', {
 				p_from_date: bounds.fromDate,

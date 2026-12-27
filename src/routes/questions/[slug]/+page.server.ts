@@ -67,6 +67,7 @@ import {
 } from '$lib/components/questions/curatedReveal';
 import type { ReplyFocusThread } from '$lib/components/questions/newReplyTreatment';
 import { z } from 'zod';
+import type { Db } from '$lib/types/db';
 
 // =============================================================================
 // Constants
@@ -464,7 +465,7 @@ async function createQuestionComment(event: RequestEvent) {
 	const { request, getClientAddress, locals } = event;
 	const { body, demo_time } = await getRequestData(request);
 	const ip = getClientAddress();
-	const db = locals.supabase as any;
+	const db = locals.supabase;
 	const sessionUserId = locals.session?.user?.id ?? null;
 
 	const validationResult = createCommentSchema.safeParse(body);
@@ -534,7 +535,7 @@ export const actions: Actions = {
 		}
 
 		const input = validationResult.data;
-		const { data, error: subscriptionError } = await (locals.supabase as any).rpc(
+		const { data, error: subscriptionError } = await locals.supabase.rpc(
 			'create_comment_reply_subscription',
 			{
 				p_comment_id: Number.parseInt(input.comment_id, 10),
@@ -549,8 +550,13 @@ export const actions: Actions = {
 			return fail(500, { replyOptIn: { status: 'failed' } });
 		}
 
+		const result = data as { status?: unknown } | string | null;
 		const status =
-			typeof data?.status === 'string' ? data.status : typeof data === 'string' ? data : 'failed';
+			typeof result === 'string'
+				? result
+				: typeof result?.status === 'string'
+					? result.status
+					: 'failed';
 		if (status === 'subscribed' || status === 'already_subscribed') {
 			return { replyOptIn: { status } };
 		}
@@ -564,7 +570,7 @@ export const actions: Actions = {
 			throw error(401, 'Unauthorized');
 		}
 
-		const db = locals.supabase as any;
+		const db = locals.supabase;
 		const { body, demo_time } = await getRequestData(request);
 		const validationResult = likeCommentSchema.safeParse(body);
 		if (!validationResult.success) {
@@ -587,7 +593,7 @@ export const actions: Actions = {
 			throw error(401, 'Unauthorized');
 		}
 
-		const db = locals.supabase as any;
+		const db = locals.supabase;
 		const { body, demo_time } = await getRequestData(request);
 		const validationResult = subscribeSchema.safeParse(body);
 		if (!validationResult.success) {
@@ -651,7 +657,7 @@ export const actions: Actions = {
 			throw error(401, 'Unauthorized');
 		}
 
-		const db = locals.supabase as any;
+		const db = locals.supabase;
 		const demoTime = (await checkDemoTime(db)) === true;
 		if (demoTime) {
 			throw error(403, 'Image updates are unavailable in demo mode');
@@ -687,7 +693,7 @@ export const actions: Actions = {
 			throw error(401, 'Unauthorized');
 		}
 
-		const db = locals.supabase as any;
+		const db = locals.supabase;
 		const demoTime = (await checkDemoTime(db)) === true;
 		if (demoTime) {
 			throw error(403, 'Tag editing is unavailable in demo mode');
@@ -767,7 +773,7 @@ function resolveSessionBoundUserId(
 	return sessionUserId;
 }
 
-async function addLike(db: any, parent_id: string, user_id: string) {
+async function addLike(db: Db, parent_id: string, user_id: string) {
 	const { data: record, error: addLikeError } = await (db.from('comment_like') as any)
 		.insert({ comment_id: parseInt(parent_id), user_id })
 		.select('id, comment_id, user_id')
@@ -791,12 +797,12 @@ async function addLike(db: any, parent_id: string, user_id: string) {
 	return record;
 }
 
-async function removeLike(db: any, parent_id: string, user_id: string, demo_time: boolean) {
+async function removeLike(db: Db, parent_id: string, user_id: string, demo_time: boolean) {
 	const { error: removeLikeError } = await db
 		.from(demo_time ? 'comment_like_demo' : 'comment_like')
 		.delete()
 		.eq('user_id', user_id)
-		.eq('comment_id', parent_id);
+		.eq('comment_id', parseInt(parent_id));
 
 	if (removeLikeError) {
 		console.error(removeLikeError);
@@ -807,7 +813,7 @@ async function removeLike(db: any, parent_id: string, user_id: string, demo_time
 	return null;
 }
 
-async function addSubscription(db: any, parent_id: string, user_id: string, demo_time: boolean) {
+async function addSubscription(db: Db, parent_id: string, user_id: string, demo_time: boolean) {
 	const { data: subscriptionRecord, error: addSubscriptionError } = await (
 		db.from(demo_time ? 'subscriptions_demo' : 'subscriptions') as any
 	)
@@ -823,12 +829,12 @@ async function addSubscription(db: any, parent_id: string, user_id: string, demo
 	return subscriptionRecord;
 }
 
-async function removeSubscription(db: any, parent_id: string, user_id: string, demo_time: boolean) {
+async function removeSubscription(db: Db, parent_id: string, user_id: string, demo_time: boolean) {
 	const { error: removeSubscriptionError } = await db
 		.from(demo_time ? 'subscriptions_demo' : 'subscriptions')
 		.delete()
 		.eq('user_id', user_id)
-		.eq('question_id', parent_id);
+		.eq('question_id', parseInt(parent_id));
 
 	if (removeSubscriptionError) {
 		console.error(removeSubscriptionError);
@@ -841,10 +847,9 @@ async function removeSubscription(db: any, parent_id: string, user_id: string, d
 async function incrementLinkClicks(id: number) {
 	// links is service-role only (it holds URLs lifted from takes). Under the
 	// anon client this UPDATE matched nothing (no anon UPDATE policy).
-	const { error: incrementError } = await (getSupabaseAdminClient().rpc as any)(
-		'increment_clicks',
-		{ link_id: id }
-	);
+	const { error: incrementError } = await getSupabaseAdminClient().rpc('increment_clicks', {
+		link_id: id
+	});
 
 	if (incrementError) {
 		console.error('Failed to increment link clicks:', incrementError);
@@ -853,7 +858,7 @@ async function incrementLinkClicks(id: number) {
 }
 
 async function flagComment(
-	db: any,
+	db: Db,
 	userId: string,
 	commentId: string,
 	reasonId: string,
@@ -872,7 +877,7 @@ async function flagComment(
 	}
 }
 
-async function updateQuestionImageById(db: any, questionId: number, imgPath: string) {
+async function updateQuestionImageById(db: Db, questionId: number, imgPath: string) {
 	const { error: updateError } = await (db.from('questions') as any)
 		.update({ img_url: imgPath })
 		.eq('id', questionId);
@@ -946,9 +951,8 @@ type QuestionCuration = {
 const EMPTY_CURATION: QuestionCuration = { starterRank: null, pinnedCommentIds: [] };
 
 /**
- * Best-effort read of the curation columns. Kept as its own small query so
- * the question page keeps working exactly as before if the schema migration
- * has not been applied yet (the select fails, we return the empty state).
+ * Best-effort read of the curation columns. Kept as its own small query so a
+ * failed read returns the empty state instead of breaking the question page.
  */
 async function getQuestionCuration(
 	questionId: number,
@@ -1230,7 +1234,7 @@ async function getCategoryEditorData() {
 	};
 }
 
-async function getQuestionForMutation(db: any, slug: string, demoTime: boolean) {
+async function getQuestionForMutation(db: Db, slug: string, demoTime: boolean) {
 	const questionTable = demoTime ? 'questions_demo' : 'questions';
 	const idAsNumber = Number.parseInt(slug, 10);
 	const query = db.from(questionTable).select('id, author_id, url');

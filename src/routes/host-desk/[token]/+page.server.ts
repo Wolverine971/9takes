@@ -20,6 +20,7 @@ import {
 	type HostReplyDraftRow
 } from '$lib/server/hostDigest';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import { sqlNull } from '$lib/types/db';
 
 export type HostDeskPageDraft = {
 	id: number;
@@ -40,7 +41,7 @@ type HostDeskPageData =
 	| { state: 'ready'; variant: HostDeskVariant; draft: HostDeskPageDraft; initialText: string };
 
 async function loadDraft(draftId: number): Promise<HostDeskDraft | null> {
-	const admin = getSupabaseAdminClient() as any;
+	const admin = getSupabaseAdminClient();
 	const { data, error } = await admin
 		.from('host_reply_drafts')
 		.select('*')
@@ -121,12 +122,12 @@ export const actions: Actions = {
 			ip = null;
 		}
 
-		const admin = getSupabaseAdminClient() as any;
+		const admin = getSupabaseAdminClient();
 		const { data: commentId, error } = await admin.rpc('post_host_reply', {
 			p_draft_id: payload.draftId,
 			p_host_user_id: resolveHostUserId(),
 			p_text: text,
-			p_ip: ip
+			p_ip: sqlNull(ip)
 		});
 		if (error || !commentId) {
 			console.error('Host reply post failed', { draftId: payload.draftId, error });
@@ -151,7 +152,7 @@ export const actions: Actions = {
 		const payload = verifyHostDeskToken(params.token);
 		if (!payload) return fail(403, { action: 'skip', message: 'This link is no longer valid.' });
 
-		const admin = getSupabaseAdminClient() as any;
+		const admin = getSupabaseAdminClient();
 		const { data: status, error } = await admin.rpc('skip_host_reply', {
 			p_draft_id: payload.draftId
 		});

@@ -16,6 +16,7 @@ import { sendEmail, type SendEmailResult } from '$lib/email/sender';
 import { normalizeEmail } from '$lib/email/suppression';
 import { signLinkPayload, verifyLinkSignature } from '$lib/server/linkSigning';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import { sqlNull, type Db } from '$lib/types/db';
 
 const BASE_URL = 'https://9takes.com';
 const SUBJECT = 'Someone replied to your take on 9takes';
@@ -54,10 +55,7 @@ export type AccountReplyEmailSummary = {
 };
 
 type Dependencies = {
-	// TODO regen database.types.ts after applying 20260906120000; the new RPCs
-	// are not in the generated types yet, so the client is used untyped here
-	// (same idiom as replyNotificationDelivery.ts and accountDashboard.ts).
-	supabase?: any;
+	supabase?: Db;
 	send?: (options: Parameters<typeof sendEmail>[0]) => Promise<SendEmailResult>;
 	limit?: number;
 	/** Signing secret override for tests. Defaults to the keys in linkSigning.ts. */
@@ -232,7 +230,7 @@ ${
 // ---------------------------------------------------------------------------
 
 async function markRow(
-	supabase: any,
+	supabase: Db,
 	notificationId: number,
 	status: 'sent' | 'failed' | 'suppressed' | 'skipped',
 	errorCategory?: string
@@ -241,7 +239,7 @@ async function markRow(
 		const { error } = await supabase.rpc('mark_account_reply_notification_email', {
 			p_notification_id: notificationId,
 			p_status: status,
-			p_error: errorCategory ?? null
+			p_error: sqlNull(errorCategory)
 		});
 		if (error) {
 			console.error('Failed to mark account reply notification email', {
@@ -264,7 +262,7 @@ async function markRow(
  * null and the caller retries the batch later rather than sending to an
  * address that may have unsubscribed.
  */
-async function loadSuppressedEmails(supabase: any, emails: string[]): Promise<Set<string> | null> {
+async function loadSuppressedEmails(supabase: Db, emails: string[]): Promise<Set<string> | null> {
 	const normalized = [...new Set(emails.map(normalizeEmail).filter(Boolean))];
 	if (normalized.length === 0) return new Set();
 	try {
@@ -293,10 +291,10 @@ export async function processAccountReplyNotificationEmails(
 		skipped: 0
 	};
 
-	let supabase: any;
+	let supabase: Db;
 	let rows: ClaimedAccountReplyNotification[];
 	try {
-		supabase = dependencies.supabase ?? (getSupabaseAdminClient() as any);
+		supabase = dependencies.supabase ?? getSupabaseAdminClient();
 		const { data, error } = await supabase.rpc('claim_account_reply_notification_emails', {
 			p_limit: limit
 		});

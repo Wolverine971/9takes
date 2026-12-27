@@ -25,6 +25,22 @@ import { logger } from '$lib/utils/logger';
 import { profileEditSchema, toProfileUpdate } from '$lib/validation/profileSchemas';
 
 /** @type {import('./$types').PageLoad} */
+// The joined table's name follows demo mode, so the select string is built at runtime and
+// Supabase can't infer the row.
+type SubscribedQuestion = {
+	id: number;
+	question: string;
+	question_formatted: string | null;
+	url: string | null;
+};
+type AccountSubscription = {
+	id: number;
+	question_id: number;
+	user_id: string;
+	questions?: SubscribedQuestion | null;
+	questions_demo?: SubscribedQuestion | null;
+};
+
 export const load: PageServerLoad = async (event) => {
 	const session = event.locals.session;
 
@@ -39,9 +55,7 @@ export const load: PageServerLoad = async (event) => {
 	const { demo_time } = await event.parent();
 	const tables = resolveAccountTables(demo_time === true);
 	const supabase = event.locals.supabase;
-	// Demo mode resolves table names at runtime, so the generated Supabase types
-	// cannot narrow them. Same idiom as src/routes/users/[externalId].
-	const db = supabase as any;
+	const db = supabase;
 
 	const { data: user, error: findUserError } = await db
 		.from(tables.profiles)
@@ -104,7 +118,9 @@ export const load: PageServerLoad = async (event) => {
 		pageShell: 'owned' as const,
 		user: mapDemoValues(user),
 		enneagram,
-		subscriptions: mapDemoValues(subscriptionsResult.data ?? []),
+		subscriptions: mapDemoValues(
+			(subscriptionsResult.data ?? []) as unknown as AccountSubscription[]
+		),
 		questionOfTheDay,
 		sharedTypePeople,
 		communityPulse,
@@ -162,21 +178,17 @@ export const actions: Actions = {
 		const body = Object.fromEntries(await request.formData());
 		const flag = (key: string) => body[key] === 'true' || body[key] === 'on';
 
-		const { error: rpcError } = await (locals.supabase.rpc as any)(
-			'update_notification_preferences',
-			{
-				p_reply_to_take: flag('reply_to_take'),
-				p_take_on_your_question: flag('take_on_your_question'),
-				p_take_on_answered_question: flag('take_on_answered_question'),
-				p_like_on_take: flag('like_on_take'),
-				p_email_digest: flag('email_digest'),
-				p_email_replies: flag('email_replies')
-			}
-		);
+		const { error: rpcError } = await locals.supabase.rpc('update_notification_preferences', {
+			p_reply_to_take: flag('reply_to_take'),
+			p_take_on_your_question: flag('take_on_your_question'),
+			p_take_on_answered_question: flag('take_on_answered_question'),
+			p_like_on_take: flag('like_on_take'),
+			p_email_digest: flag('email_digest'),
+			p_email_replies: flag('email_replies')
+		});
 
 		if (rpcError) {
-			// The notifications migration may not be applied yet; surface a clear
-			// message instead of a 500 so the rest of the page keeps working.
+			// Show a clear message instead of a 500 so the rest of the page keeps working.
 			console.error('Failed to update notification preferences:', rpcError);
 			return { success: false, message: 'Notification settings are not available yet.' };
 		}

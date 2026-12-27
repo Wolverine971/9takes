@@ -1,5 +1,6 @@
 // src/lib/server/hostDigest.spec.ts
 import { describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import { load } from 'cheerio';
 import { generateEmailHtml } from '$lib/email/base-template';
 import {
@@ -621,7 +622,7 @@ function fakeSupabase({
 		throw new Error(`Unexpected RPC ${name}`);
 	});
 
-	return { supabase: { from, rpc }, from, rpc, inserted, updates, runLog };
+	return { supabase: asDb({ from, rpc }), from, rpc, inserted, updates, runLog };
 }
 
 function okSend() {

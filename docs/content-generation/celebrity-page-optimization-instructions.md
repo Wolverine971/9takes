@@ -43,7 +43,7 @@ For EACH page, apply these 9 steps in order:
 
 **Rules:**
 
-- 150-160 characters exactly
+- 120-155 characters (the page cuts it at 155)
 - Start with the problem/question
 - Promise an answer
 - End with curiosity hook
@@ -165,7 +165,7 @@ lastmod: '2025-12-03' # Today's date
 Before finishing, verify:
 
 - [ ] Title is under 60 characters
-- [ ] Meta description is 150-160 characters
+- [ ] Meta description is 120-155 characters
 - [ ] Quick Answer box is present and direct
 - [ ] Opening addresses a problem/question
 - [ ] No hedging language remains

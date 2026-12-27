@@ -29,7 +29,7 @@ export const load: PageServerLoad = async (event) => {
 	const profileTable = demo_time === true ? 'profiles_demo' : 'profiles';
 	const subscriptionTable = demo_time === true ? 'subscriptions_demo' : 'subscriptions';
 	const questionTable = demo_time === true ? 'questions_demo' : 'questions';
-	const db = event.locals.supabase as any;
+	const db = event.locals.supabase;
 
 	const { data: user, error: findUserError } = (await db
 		.from(`public_${profileTable}`)
@@ -110,7 +110,7 @@ export const actions: Actions = {
 
 		const demo_time = await checkDemoTime(locals.supabase);
 		const profileTable = demo_time === true ? 'profiles_demo' : 'profiles';
-		const db = locals.supabase as any;
+		const db = locals.supabase;
 
 		// The row comes from the session; any identity field in the form is ignored.
 		const { error: updateUserError } = await db

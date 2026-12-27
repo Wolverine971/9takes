@@ -3,6 +3,8 @@ import { error, json } from '@sveltejs/kit';
 import { z } from 'zod';
 import type { RequestHandler } from './$types';
 import { requireAdmin } from '$lib/server/adminAuth';
+import { sqlNull } from '$lib/types/db';
+import type { Json } from '../../../../../../database.types';
 
 interface ReleaseEventImpactRow {
 	id: number;
@@ -88,7 +90,7 @@ export const GET: RequestHandler = async ({ url, locals }) => {
 		throw error(400, 'Invalid release event query parameters');
 	}
 
-	const supabaseAny = supabase as any;
+	const supabaseAny = supabase;
 	const { data, error: rpcError } = await supabaseAny.rpc('get_content_release_event_impact', {
 		p_slug: parsedQuery.data.slug,
 		p_days_before: parsedQuery.data.daysBefore,
@@ -121,15 +123,15 @@ export const POST: RequestHandler = async ({ request, locals }) => {
 	}
 
 	const slug = payload.data.slug;
-	const supabaseAny = supabase as any;
+	const supabaseAny = supabase;
 	const { data, error: rpcError } = await supabaseAny.rpc('record_content_release_event', {
 		p_content_type: 'people',
 		p_content_slug: slug,
 		p_event_type: payload.data.eventType,
 		p_event_at: payload.data.eventAt ?? new Date().toISOString(),
-		p_source: payload.data.source || null,
+		p_source: sqlNull(payload.data.source || null),
 		p_path: payload.data.path || `/personality-analysis/${slug}`,
-		p_metadata: payload.data.metadata ?? {}
+		p_metadata: (payload.data.metadata ?? {}) as { [key: string]: Json }
 	});
 
 	if (rpcError) {

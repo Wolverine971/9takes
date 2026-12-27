@@ -18,6 +18,7 @@ import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import type {
 	EmailCampaignDetailLink,
 	EmailCampaignEnrollmentCounts,
+	EmailCampaignMessage,
 	EmailCampaignMetrics,
 	EmailCampaignOverview
 } from '$lib/types/emailCampaign';
@@ -113,7 +114,7 @@ function prepareStepPreview(sequence: any, step: any) {
 
 export const load: PageServerLoad = async ({ locals }) => {
 	await requireAdmin(locals);
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const [
 		sequencesResult,
 		stepsResult,
@@ -195,9 +196,9 @@ export const load: PageServerLoad = async ({ locals }) => {
 			const rightIndex = CAMPAIGN_ORDER.indexOf(right.key);
 			return (leftIndex === -1 ? 999 : leftIndex) - (rightIndex === -1 ? 999 : rightIndex);
 		})
-		.map((sequence: any) => {
+		.map((sequence: any): EmailCampaignOverview => {
 			const dbSteps = stepsBySequence.get(sequence.id) ?? [];
-			const emails =
+			const emails: EmailCampaignMessage[] =
 				sequence.key === ENNEAGRAM_TYPE_PROMPT_KEY
 					? ENNEAGRAM_TYPE_PROMPT_VARIANTS.map((variant) => ({
 							id: `${sequence.key}:variant-${variant.id}`,

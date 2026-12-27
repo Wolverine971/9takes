@@ -1,4 +1,5 @@
 // src/lib/email/suppression.ts
+import type { Db } from '$lib/types/db';
 // Shared helpers for email suppression checks (unsubscribe safety)
 
 export function normalizeEmail(email: string | null | undefined): string {
@@ -10,7 +11,7 @@ function uniqueNormalizedEmails(emails: Array<string | null | undefined>): strin
 }
 
 export async function getSuppressedEmailSet(
-	supabase: any,
+	supabase: Db,
 	emails: Array<string | null | undefined>
 ): Promise<Set<string>> {
 	const normalized = uniqueNormalizedEmails(emails);
@@ -35,7 +36,7 @@ export async function getSuppressedEmailSet(
 		console.warn('Suppression RPC unavailable, falling back to direct suppression lookup', e);
 	}
 
-	// Fallback path if migration/function is not yet applied.
+	// The RPC failed or is missing in this database: look the addresses up directly.
 	const targetSet = new Set(normalized);
 	const suppressed = new Set<string>();
 

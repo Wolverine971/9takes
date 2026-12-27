@@ -5,6 +5,7 @@ import {
 	QUESTION_SOCIAL_CARD_VARIANT,
 	buildQuestionSocialCardPath
 } from '$lib/socialCards/questionSocialCard';
+import type { Db } from '$lib/types/db';
 
 const DATA_URL_REGEX = /^data:(image\/(?:png|jpeg|webp));base64,/;
 const DEFAULT_EXTENSION = 'png';
@@ -17,7 +18,7 @@ export interface ParsedImageDataUrl {
 }
 
 export interface UploadQuestionImageOptions {
-	supabase: any;
+	supabase: Db;
 	dataUrl: string;
 	questionUrl: string;
 	maxBytes?: number;
@@ -26,7 +27,7 @@ export interface UploadQuestionImageOptions {
 }
 
 export interface UploadQuestionImageBufferOptions {
-	supabase: any;
+	supabase: Db;
 	buffer: Buffer;
 	contentType: string;
 	questionUrl: string;

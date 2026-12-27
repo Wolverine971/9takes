@@ -294,7 +294,7 @@ Your content should maximize these four qualities:
 ### SEO Checklist
 
 - [ ] Title tag: 50-60 characters
-- [ ] Meta description: 150-160 characters
+- [ ] Meta description: 120-155 characters
 - [ ] URL slug: Short, keyword-rich
 - [ ] H1: Contains primary keyword
 - [ ] H2s: Question-based when possible

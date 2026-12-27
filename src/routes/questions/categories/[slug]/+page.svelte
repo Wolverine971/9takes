@@ -1,10 +1,4 @@
 <!-- src/routes/questions/categories/[slug]/+page.svelte -->
-<!--
-  /questions/categories/[slug] — Streetlamp Symposium V5 category detail.
-  Visual ground truth: /questions, /questions/categories.
-  Tokens (--lamp-*, --night-*, --stone-*, --ink-*, --data-*, --pool-rgb)
-  live globally in src/scss/index.scss.
--->
 <script lang="ts">
 	import { goto } from '$app/navigation';
 	import { serializeJsonLd } from '$lib/utils/jsonLd';
@@ -297,9 +291,6 @@
 </div>
 
 <style lang="scss">
-	/* =========================================================
-	  /questions/categories/[slug] — V5 shelf detail.
-	  ========================================================= */
 	.category-page {
 		--pool-alpha-strong: 0.22;
 		--pool-alpha-mid: 0.14;

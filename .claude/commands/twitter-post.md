@@ -111,7 +111,7 @@ The format is the container. The hook is the content. Run the appropriate sub-fl
 
 ## Phase 2: Apply the DJocrates voice
 
-(See `.claude/commands/twitter-warmup.md` "DJocrates Voice Model" section for full rules. Inlined essentials:)
+(Full guide: `docs/twitter/voice-and-tone.md`. The essentials:)
 
 - **Attack + Hug** in every post: uncomfortable specific truth, then mechanism/reframe.
 - **Specificity that feels like espionage.** "Type 4s romanticize their seasonal depression because at least it's _theirs_."
@@ -157,7 +157,7 @@ A draft is REJECTED and rewritten if any of these are true:
 - ❌ Contains a link card to 9takes.com or any external URL (kills reach — proven in audit). Link goes in bio or in a reply, never in the main tweet.
 - ❌ Uses `#enneagram` as the _primary_ hook. Hashtag is dead. Use it sparingly at end, never to lead.
 - ❌ Opens with "Doing a series on…" or any throat-clearing brand voice. (DJ's Mar 28-29 posts using this got 4-8 views.)
-- ❌ More than 1 em-dash in a tweet under 280 chars (voice fail).
+- ❌ Contains an em dash, or "it's not X, it's Y" in any form ("you're not X, you're Y"). Say the Y.
 - ❌ Uses "tend to," "might," "interesting," "great point," "we at 9takes." Auto-rewrite.
 - ❌ Reads like a blog intro (declarative + multi-clause + signposting). Tweets are not blog intros.
 

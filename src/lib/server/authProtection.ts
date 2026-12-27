@@ -3,6 +3,7 @@ import { createHash } from 'node:crypto';
 
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import { logger } from '$lib/utils/logger';
+import type { Json } from '../../../database.types';
 
 export type AuthFlow = 'login' | 'register' | 'forgot_password';
 export type AuthFlowOutcome = 'success' | 'failed' | 'captcha_failed' | 'rate_limited' | 'honeypot';
@@ -92,7 +93,7 @@ async function countRecentEvents({
 		return 0;
 	}
 
-	const adminClient = getSupabaseAdminClient() as any;
+	const adminClient = getSupabaseAdminClient();
 	const { count, error } = await adminClient
 		.from(AUTH_SECURITY_EVENTS_TABLE)
 		.select('*', { count: 'exact', head: true })
@@ -188,13 +189,13 @@ export async function recordAuthProtectionEvent({
 	const normalizedIdentifier = normalizeIdentifier(identifier);
 
 	try {
-		const adminClient = getSupabaseAdminClient() as any;
+		const adminClient = getSupabaseAdminClient();
 		const { error } = await adminClient.from(AUTH_SECURITY_EVENTS_TABLE).insert({
 			flow,
 			outcome,
 			ip_hash: hashValue(ipAddress),
 			identifier_hash: normalizedIdentifier ? hashValue(normalizedIdentifier) : null,
-			context
+			context: context as { [key: string]: Json } | undefined
 		});
 
 		if (error) {

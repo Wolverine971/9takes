@@ -16,7 +16,7 @@ export const load: PageServerLoad = async ({ params, locals }) => {
 	}
 
 	await requireAdmin(locals);
-	const supabase = locals.supabase as any;
+	const supabase = locals.supabase;
 
 	const [{ category, treeNode, context }, { data: runs, error: runsError }] = await Promise.all([
 		buildQuestionCategoryIntroContext(supabase, categoryId, 'questions'),

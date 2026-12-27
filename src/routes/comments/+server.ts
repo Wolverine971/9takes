@@ -9,6 +9,7 @@ import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import { readVisitorFingerprint } from '$lib/server/visitorFingerprint';
 
 import { checkDemoTime } from '../../utils/api';
+import type { Db } from '$lib/types/db';
 
 type CommentRow = Database['public']['Tables']['comments']['Row'];
 type ProfileRow = Database['public']['Tables']['profiles']['Row'];
@@ -42,7 +43,11 @@ const MAX_THREAD_DEPTH = 10;
  * to its top-level take. Null when the chain is broken, passes through a
  * removed comment, or runs deeper than MAX_THREAD_DEPTH. Reads ids only.
  */
-async function resolveThreadQuestionId(db: any, table: string, commentId: number) {
+async function resolveThreadQuestionId(
+	db: Db,
+	table: 'comments' | 'comments_demo',
+	commentId: number
+) {
 	let currentId = commentId;
 	for (let depth = 0; depth < MAX_THREAD_DEPTH; depth += 1) {
 		const { data, error: lookupError } = await db
@@ -100,7 +105,7 @@ export const GET = withApiLogging(async ({ url, locals, cookies }) => {
 
 		// Take text is readable only by the service role (give-first wall), so
 		// every read below uses it, and only after the gate passes.
-		const db = getSupabaseAdminClient() as any;
+		const db = getSupabaseAdminClient();
 		const table = demo_time === true ? 'comments_demo' : 'comments';
 
 		// Replies are held to the gate of the question their thread hangs off.

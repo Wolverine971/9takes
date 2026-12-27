@@ -1,10 +1,8 @@
 <!-- src/lib/components/marketing/CaseCard.svelte -->
 <!--
-  Case-file card — the canonical V5 listing card.
-  Extracted 2026-06-10 (design audit): five listing pages carried near-identical
-  copies of this markup + ~120 lines of CSS each. One source of truth now.
+  Case-file card: the one listing card, shared by the five content indexes.
 
-  Cold Light (2026-11-06): --surface card, --rule border, hover lifts onto
+  Look: --surface card, --rule border, hover lifts onto
   --surface-raised, lavender focus ring. Labels (eyebrow, date, recency, stub)
   are Archivo uppercase letter-spaced in --text-faint; the title is Archivo
   semibold.

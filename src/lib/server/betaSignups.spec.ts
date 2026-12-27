@@ -1,5 +1,6 @@
 // src/lib/server/betaSignups.spec.ts
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import type { SendEmailOptions, SendEmailResult } from '$lib/email/sender';
 
 const { loggerMocks } = vi.hoisted(() => ({
@@ -86,7 +87,7 @@ function createFakeSupabase(
 		return query;
 	}
 
-	const supabase = {
+	const supabase = asDb({
 		rpc: vi.fn(async () => ({
 			data: (options.suppressed ?? []).map((email) => ({ email })),
 			error: null
@@ -104,7 +105,7 @@ function createFakeSupabase(
 			}
 			throw new Error(`unexpected table ${table}`);
 		}
-	};
+	});
 	return { supabase, waitlist, metadata };
 }
 

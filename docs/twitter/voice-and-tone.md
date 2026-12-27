@@ -67,7 +67,7 @@ Every post follows this pattern:
 
 **Example:**
 
-> "Type 2s will manipulation-guilt you into oblivion with 'After everything I've done for you...' — but it's not evil. It's protection they learned at 7 when love felt conditional. The pattern isn't the person. But they gotta see it to stop it."
+> "Type 2s will guilt you into oblivion with 'After everything I've done for you...' They learned it at 7, when love felt conditional and keeping score felt safe. They still gotta see it to stop it."
 
 ---
 
@@ -80,9 +80,9 @@ Don't say generic things. Say things so specific people think you hacked their t
 | ❌ Wrong (Generic)       | ✅ Right (Espionage-Level)                                                                                                                      |
 | ------------------------ | ----------------------------------------------------------------------------------------------------------------------------------------------- |
 | "Type 4s feel different" | "Type 4s will dead-ass romanticize their seasonal depression because at least it's _theirs_"                                                    |
-| "Type 6s worry a lot"    | "Type 6s asking for reassurance for the 47th time today aren't afraid of the thing — they're afraid of trusting their own judgment"             |
+| "Type 6s worry a lot"    | "Type 6s asking for reassurance for the 47th time today already know the answer. Trusting their own judgment is the scary part"                 |
 | "Type 8s are intense"    | "Type 8s will threaten to leave the relationship at 2 a.m. over a text tone, then Venmo you $400 the next morning with 'for therapy, love you'" |
-| "Type 5s need space"     | "Every 'how are you feeling?' feels like energy debt to a Type 5. Every 'we need to talk' is an existential threat. It's survival math."        |
+| "Type 5s need space"     | "Every 'how are you feeling?' feels like energy debt to a Type 5. Every 'we need to talk' is an existential threat. Survival math."             |
 
 ### 2. Immediate Attack + Immediate Hug
 
@@ -100,7 +100,7 @@ Open with the uncomfortable truth, close with understanding or actionable fix.
 
 **Example:**
 
-> "Type 3s don't actually know who they are without the performance. Sounds harsh but it's not their fault — they learned early that love = achievement. The fix? Do something you're bad at. On purpose. In public. Watch what doesn't die."
+> "Type 3s don't actually know who they are without the performance. Sounds harsh, but they learned early that love = achievement. The fix? Do something you're bad at. On purpose. In public. Watch what doesn't die."
 
 ### 3. Zero Filler, Pure Dopamine
 
@@ -159,9 +159,9 @@ If this hit, the full breakdown is here → [link in reply]
 
 **Example:**
 
-> Type 9s saying "I'm fine" is the biggest lie in human history. They're not fine. They're drowning but decided making waves would be worse.
+> Type 9s saying "I'm fine" is the biggest lie in human history. They're drowning and decided that making waves would be worse.
 >
-> That's not peace — that's death by accommodation.
+> That's death by accommodation.
 >
 > Full autopsy here → [link in reply]
 
@@ -222,9 +222,6 @@ Which one just called you out?
 ### Use These Words/Phrases
 
 - "dead-ass" (for emphasis)
-- "it's not [harsh thing], it's [reframe]"
-- "you're not [bad thing], you're [pattern explanation]"
-- "that's not [surface behavior] — that's [wound]"
 - "the quiet part out loud"
 - "if this hit different"
 - "your full report/autopsy/crime scene"
@@ -241,11 +238,12 @@ Which one just called you out?
 - "we at 9takes..."
 - "our platform..."
 - Any corporate-speak
+- "It's not X, it's Y" and its cousins ("you're not X, you're Y", "that's not X, that's Y"). It is the most recognizable AI-writing tell. Say the Y.
 
 ### Punctuation & Format
 
 - Short sentences. Punch. Rhythm.
-- Em dashes for — impact
+- No em dashes. Use a period, comma, or colon
 - Line breaks after every thought
 - Parentheticals for (the twist)
 - ALL CAPS sparingly for EMPHASIS
@@ -268,7 +266,7 @@ Which one just called you out?
 > "After everything I've done for you..."
 > "I'm not mad, just disappointed."
 >
-> It's not evil. It's protection they learned when love felt conditional.
+> They learned it when love felt conditional, and it worked.
 >
 > Recognizing it is the first step. Stopping it is the war.
 >
@@ -284,9 +282,7 @@ Which one just called you out?
 
 > Type 6s asking for reassurance for the 47th time today:
 >
-> The reassurance isn't working because you're not afraid of the thing.
->
-> You're afraid of trusting your own judgment.
+> The reassurance isn't working because the scary part is trusting your own judgment.
 >
 > No amount of "you'll be fine" fixes that. Only action does.
 >
@@ -300,14 +296,12 @@ Which one just called you out?
 
 **After (Target Voice):**
 
-> Type 5s don't ghost you because they're rude.
->
-> They ghost you because your emotional needs feel like a vampire sucking their life force.
+> Type 5s ghost you because your emotional needs feel like a vampire sucking their life force.
 >
 > Every "how are you feeling?" = energy debt.
 > Every "we need to talk" = existential threat.
 >
-> It's not personal. It's survival math.
+> Pure survival math.
 >
 > (Still rude though.)
 

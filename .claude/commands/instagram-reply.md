@@ -91,33 +91,26 @@ Reload the current page (or, if reload fails, navigate fresh to `https://instagr
 
 1. Reload the current page once.
 2. If still stuck, navigate to `https://instagram.com/` fresh, confirm the correct account is active in the top bar, then re-navigate to the target post.
-3. If the wrong account is active, switch via the profile menu, then reload before doing anything else.
+3. If the wrong account is active, you are in the wrong Chrome profile: see below.
 4. If a soft block persists across a fresh navigation, log `browser_limitation: instagram_soft_block` in today's replies doc and skip the affected items for this session.
 5. Never retry the same failing comment/like more than twice in a row without a refresh in between.
 
-### Account switching is the highest-risk moment for a reply pass
+### Wrong account: change browser, never switch accounts
 
-Posting from the wrong account is the worst-case failure of this command. Whenever you switch Instagram accounts:
+Switching accounts inside a Chrome profile logs @9takesdotcom out, so never use Instagram's own account switcher.
 
-1. Navigate to `https://www.instagram.com/`.
-2. Verify the active account from at least two signals: avatar alt text (`9takesdotcom's profile picture`), profile link `/9takesdotcom/`, or sidebar/top-right widget text.
-3. If the account is not `@9takesdotcom`, switch accounts using the Instagram skill's account-switching playbook:
-   - Preferred logged-in path: Settings gear -> **Switch accounts** -> `9takesdotcom` row (`div[role="button"]`).
-   - Fallback logged-out picker path: click the visible `9takesdotcom` account row/span directly.
-4. **Always do one explicit page reload** after switching.
-5. Verify the same two account signals before drafting, posting, liking, saving, or opening DMs.
-6. Re-verify the handle immediately before each post/like action, not just at session start.
-7. If `9takesdotcom` is not visible in the picker, stop and log `browser_limitation: instagram_account_not_in_picker`.
-8. If `9takesdotcom` appears but a protected route redirects to `/accounts/login/`, stop and log `browser_limitation: instagram_session_logged_out`; DJ must refresh the session manually.
-
-Do not assume an account switch took effect just because the menu animation finished.
+1. Check the active account with at least two signals: avatar alt text (`9takesdotcom's profile picture`), a profile link to `/9takesdotcom/`, or the sidebar/top-right widget text.
+2. If it isn't `@9takesdotcom`, you are in the wrong Chrome profile. Go back to `list_connected_browsers` and select the browser that has the @9takesdotcom session.
+3. If no connected browser has it, stop and log `browser_limitation: nine_takes_chrome_profile_not_connected`.
+4. If the right profile shows a login page, or `/notifications/` redirects to `/accounts/login/`, stop and log `browser_limitation: instagram_session_logged_out`. DJ has to sign in again.
+5. Posting from the wrong account is the worst thing this command can do, so check the handle again immediately before each action, not just at the start.
 
 ### Logging
 
 When you recover from a stale state, append one line to today's replies doc under a `Browser Notes` heading:
 
 ```
-- HH:MM — Stale state on <page/account>. Symptom: <brief>. Recovered via <reload | fresh-nav | account re-switch>. Continuing.
+- HH:MM — Stale state on <page/account>. Symptom: <brief>. Recovered via <reload | fresh-nav | right browser>. Continuing.
 ```
 
 ---

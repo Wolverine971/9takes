@@ -23,8 +23,7 @@ import {
 
 /**
  * Demo mode swaps every table for a *_demo twin at runtime, so table names here
- * are plain strings and the generated Supabase types cannot narrow them. Same
- * `supabase as any` idiom already used in src/routes/users/[externalId].
+ * vary and the generated Supabase types cannot narrow the query results.
  */
 type DynamicClient = any;
 
@@ -32,10 +31,10 @@ type DynamicClient = any;
 export type TypeKey = string;
 
 export interface AccountTables {
-	profiles: string;
-	questions: string;
-	comments: string;
-	commentLike: string;
+	profiles: 'profiles' | 'profiles_demo';
+	questions: 'questions' | 'questions_demo';
+	comments: 'comments' | 'comments_demo';
+	commentLike: 'comment_like' | 'comment_like_demo';
 }
 
 export function resolveAccountTables(demoTime: boolean): AccountTables {
@@ -677,7 +676,7 @@ export interface NotificationRow {
 export interface NotificationFeed {
 	items: NotificationRow[];
 	unread: number;
-	/** False when the notifications migration has not been applied yet. */
+	/** False when this database has no notifications tables. */
 	available: boolean;
 }
 
@@ -695,8 +694,8 @@ export async function loadNotifications(
 ): Promise<NotificationFeed> {
 	try {
 		const [feed, unread] = await Promise.all([
-			(supabase.rpc as any)('get_notification_feed', { p_limit: limit }),
-			(supabase.rpc as any)('get_unread_notification_count')
+			supabase.rpc('get_notification_feed', { p_limit: limit }),
+			supabase.rpc('get_unread_notification_count')
 		]);
 
 		if (feed.error || unread.error) return EMPTY_FEED;

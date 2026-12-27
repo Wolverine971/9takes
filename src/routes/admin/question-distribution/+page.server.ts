@@ -5,6 +5,7 @@ import type { Actions, PageServerLoad } from './$types';
 import { guardAdminActions, requireAdmin } from '$lib/server/adminAuth';
 import { isQuestionEditoriallyApproved } from '$lib/server/questionEditorial';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import { sqlNull } from '$lib/types/db';
 
 type FeatureQuestion = {
 	id: number;
@@ -43,7 +44,7 @@ export const load: PageServerLoad = async (event) => {
 	if (!event.locals.session?.user?.id) {
 		throw error(401, 'Unauthorized');
 	}
-	const admin = getSupabaseAdminClient() as any;
+	const admin = getSupabaseAdminClient();
 
 	// The pure reads run alongside the admin check. The sweep below writes (it ends
 	// runs already past their limits), so it waits for the check to pass.
@@ -59,7 +60,7 @@ export const load: PageServerLoad = async (event) => {
 				)
 				.order('started_at', { ascending: false })
 				.limit(25);
-			return [current, runs];
+			return [current, runs] as const;
 		}),
 		admin.from('question_distribution_settings').select('*').eq('id', true).maybeSingle(),
 		admin
@@ -120,14 +121,14 @@ const actionHandlers: Actions = {
 			return fail(400, { action: 'start', message: 'One or more pilot values are out of range.' });
 		}
 
-		const admin = getSupabaseAdminClient() as any;
+		const admin = getSupabaseAdminClient();
 		const { error: rpcError } = await admin.rpc('start_question_feature_run', {
 			p_question_id: questionId,
 			p_reason_selected: reason,
 			p_selection_mode: 'manual',
 			p_target_unique_impressions: target,
 			p_max_duration_days: maxDurationDays,
-			p_operator_notes: notes || null,
+			p_operator_notes: sqlNull(notes || null),
 			p_created_by: event.locals.session!.user.id
 		});
 
@@ -154,11 +155,11 @@ const actionHandlers: Actions = {
 			return fail(400, { action: 'control', message: 'Extension must be 90 days or less.' });
 		}
 
-		const admin = getSupabaseAdminClient() as any;
+		const admin = getSupabaseAdminClient();
 		const { error: rpcError } = await admin.rpc('control_question_feature_run', {
 			p_run_id: runId,
 			p_action: controlAction,
-			p_extension_days: extensionDays
+			p_extension_days: sqlNull(extensionDays)
 		});
 
 		if (rpcError) {
@@ -181,7 +182,7 @@ const actionHandlers: Actions = {
 			return fail(400, { action: 'setFallback', message: 'Choose an eligible fallback question.' });
 		}
 
-		const admin = getSupabaseAdminClient() as any;
+		const admin = getSupabaseAdminClient();
 		const { error: rpcError } = await admin.rpc('set_homepage_fallback_question', {
 			p_question_id: questionId,
 			p_updated_by: event.locals.session!.user.id

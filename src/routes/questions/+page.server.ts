@@ -345,7 +345,7 @@ export const actions: Actions = {
 		try {
 			const session = locals.session;
 			const supabase = locals.supabase;
-			const db = supabase as any;
+			const db = supabase;
 
 			if (!session?.user?.id) {
 				throw error(400, 'unauthorized');

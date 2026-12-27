@@ -6,6 +6,7 @@
 // signup it describes.
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import { logger } from '$lib/utils/logger';
+import type { Db } from '$lib/types/db';
 
 export const CTA_EXPERIMENT_EVENTS = ['viewed', 'opened', 'submitted'] as const;
 export type CtaExperimentEvent = (typeof CTA_EXPERIMENT_EVENTS)[number];
@@ -57,10 +58,10 @@ export type RecordCtaExperimentEventInput = {
 
 export async function recordCtaExperimentEvent(
 	input: RecordCtaExperimentEventInput,
-	deps: { supabase?: any } = {}
+	deps: { supabase?: Db } = {}
 ): Promise<void> {
 	try {
-		const supabase = deps.supabase ?? (getSupabaseAdminClient() as any);
+		const supabase = deps.supabase ?? getSupabaseAdminClient();
 		const { error, status } = await supabase.from('cta_experiment_events').insert({
 			experiment: input.experiment.slice(0, 60),
 			variant: input.variant.slice(0, 60),
@@ -94,7 +95,7 @@ export type CtaVariantResult = {
  * read as signups per card seen. Returns null when the table can't be read.
  */
 export async function loadCtaExperimentResults(
-	supabase: any,
+	supabase: Db,
 	experiment: string,
 	variants: readonly { id: string; headline: string }[]
 ): Promise<CtaVariantResult[] | null> {
@@ -111,7 +112,8 @@ export async function loadCtaExperimentResults(
 			.eq('event', event);
 		if (error) throw sanitizedCtaError(error, status);
 		// Missing exact-count headers are unavailable data, not zero conversions.
-		if (!Number.isSafeInteger(total) || total < 0) throw { code: 'CTA_COUNT_UNAVAILABLE' };
+		if (total === null || !Number.isSafeInteger(total) || total < 0)
+			throw { code: 'CTA_COUNT_UNAVAILABLE' };
 		return total;
 	};
 

@@ -1,10 +1,5 @@
 <!-- src/routes/intake/[token]/+page.svelte -->
-<!--
-  src/routes/intake/[token]/+page.svelte
-  Phase 5 #9 of the May 2026 redesign rollout (doc retired; current identity: docs/brand/cold-light.md) — token-gated intake form.
-  Streetlamp Symposium V5: warm-stone surface, sodium-amber primary, Inter.
-  Client-facing intake form for personality coaching.
--->
+<!-- Client-facing coaching intake form, opened through a private link. -->
 <script lang="ts">
 	import { enhance } from '$app/forms';
 	import { onMount, tick } from 'svelte';
@@ -599,7 +594,6 @@
 </div>
 
 <style>
-	/* Streetlamp Symposium — Coaching intake form. */
 	:global(body) {
 		background: var(--night-deep);
 		color: var(--ink-bright);

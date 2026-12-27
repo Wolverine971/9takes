@@ -260,7 +260,7 @@ export const GET: RequestHandler = async ({ url, locals }) => {
 		throw error(400, 'Invalid release analytics query parameters');
 	}
 
-	const supabaseAny = locals.supabase as any;
+	const supabaseAny = locals.supabase;
 	const needsUnfilteredBaseline = Boolean(fromDate || toDate);
 	const selectedRowsPromise = fetchReleasePerformanceRows(
 		supabaseAny,

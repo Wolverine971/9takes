@@ -8,7 +8,7 @@ import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 
 export const GET: RequestHandler = async ({ params, locals }) => {
 	await requireAdmin(locals);
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 
 	const { id } = params;
 	if (!id) {

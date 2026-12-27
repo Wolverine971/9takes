@@ -1,5 +1,6 @@
 // src/lib/server/questionInvites.spec.ts
 import { beforeEach, describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 
 const { consumeApiRateLimitMock } = vi.hoisted(() => ({ consumeApiRateLimitMock: vi.fn() }));
 
@@ -234,7 +235,7 @@ function fakeDb(tables: Tables) {
 		return builder;
 	}
 
-	return { db: { from }, writes };
+	return { db: asDb({ from }), writes };
 }
 
 const allowed = { allowed: true, retryAfterSeconds: 86400, degraded: false };

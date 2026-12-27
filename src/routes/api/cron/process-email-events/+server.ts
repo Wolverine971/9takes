@@ -11,7 +11,7 @@ async function processEmailEvents(request: Request) {
 		throw error(401, 'Unauthorized');
 	}
 
-	const supabase = getSupabaseAdminClient() as any;
+	const supabase = getSupabaseAdminClient();
 	const [qualification, providerReplay] = await Promise.all([
 		supabase.rpc('qualify_pending_email_clicks', {
 			p_min_age: '2 minutes',

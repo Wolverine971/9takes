@@ -388,7 +388,7 @@ figcaption {
 }
 
 /* ----------------------------------------------------------------
-   V5 type utilities — design-system.md §6 type scale.
+   Type utilities: design-system.md §6 type scale.
    Promoted from identical per-route copies (home, questions index,
    question detail) on 2026-06-10; routes may still override locally.
    ---------------------------------------------------------------- */
@@ -702,9 +702,7 @@ input[type='search'],
 input[type='url'],
 input[type='tel'],
 select {
-	/* Phase-7 regression fix: --bg-elevated/--bg-highlight both collapsed to
-	   --stone-warm, making inputs invisible on stone-warm cards (login page).
-	   Elevated fill + edge border is the V5 equivalent of the old pair. */
+	/* Raised fill plus an edge border, so inputs stay visible on surface-colored cards. */
 	background-color: var(--stone-mid);
 	border: 1px solid var(--stone-edge);
 	border-radius: var(--border-radius);

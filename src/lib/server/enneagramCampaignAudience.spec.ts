@@ -1,5 +1,6 @@
 // src/lib/server/enneagramCampaignAudience.spec.ts
 import { describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 import type { User } from '@supabase/supabase-js';
 
 import {
@@ -136,7 +137,7 @@ describe('Enneagram campaign audience', () => {
 						? { data: null, error: new Error('suppression unavailable') }
 						: { data: [{ email: 'bounced@example.com' }], error: null }
 				);
-			const supabase = {
+			const supabase = asDb({
 				rpc,
 				auth: {
 					admin: {
@@ -157,7 +158,7 @@ describe('Enneagram campaign audience', () => {
 					};
 					return query;
 				})
-			};
+			});
 			if (fails)
 				await expect(loadEnneagramCampaignAudience(supabase)).rejects.toThrow(
 					'suppression unavailable'
@@ -186,7 +187,7 @@ describe('Enneagram campaign audience', () => {
 			inFlight -= 1;
 			return { data: overlappedAuthUsers ? [] : null, error: null };
 		});
-		const supabase = {
+		const supabase = asDb({
 			rpc,
 			auth: {
 				admin: {
@@ -209,7 +210,7 @@ describe('Enneagram campaign audience', () => {
 				};
 				return query;
 			})
-		};
+		});
 
 		// A batch that started after listUsers resolved returns null and fails closed.
 		const audience = await loadEnneagramCampaignAudience(supabase);

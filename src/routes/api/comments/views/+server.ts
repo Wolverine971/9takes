@@ -5,6 +5,7 @@ import type { RequestHandler } from './$types';
 import { consumeApiRateLimit } from '$lib/server/apiRateLimit';
 import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
 import { readVisitorFingerprint } from '$lib/server/visitorFingerprint';
+import { sqlNull } from '$lib/types/db';
 
 const payloadSchema = z
 	.object({
@@ -44,11 +45,11 @@ export const POST: RequestHandler = async ({ request, locals, cookies, url }) =>
 			}
 		);
 
-	const { error } = await (getSupabaseAdminClient().rpc as any)('increment_comment_views', {
+	const { error } = await getSupabaseAdminClient().rpc('increment_comment_views', {
 		p_question_id: parsed.data.questionId,
 		p_comment_ids: [...new Set(parsed.data.commentIds)],
-		p_viewer_id: viewerId,
-		p_fingerprint: fingerprint
+		p_viewer_id: sqlNull(viewerId),
+		p_fingerprint: sqlNull(fingerprint)
 	});
 	if (error) {
 		console.warn('Comment view increment unavailable');

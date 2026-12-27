@@ -72,7 +72,7 @@ prose:
 
 - Search-intent titling: `title`/`meta_title`/`persona_title` match how people search the person
   (`[Person] enneagram`, `[Person] personality type`, `what type is [Person]`); name early/exact;
-  `meta_title` 35–65 chars; `description` 120–170 chars and CTR-worthy.
+  `meta_title` 35–65 chars; `description` 120–155 chars (the page cuts it at 155) and CTR-worthy.
 - A direct, early, **extractable** type answer (a reader or AI can lift it in one block) — type not buried.
 - AEO structure: real `faqs` schema on genuine search questions; specific citable claims; `same_as`/entity
   metadata; search-intent headings.

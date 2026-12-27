@@ -26,6 +26,7 @@ import type {
 	TalkNoteStatus
 } from '$lib/types/talkNotes';
 import { logger } from '$lib/utils/logger';
+import type { Db } from '$lib/types/db';
 
 export type { AdminTalkNote, TalkNoteFilter, TalkNotePreview, TalkNotesOverview, TalkNoteStatus };
 
@@ -137,7 +138,7 @@ export type TalkNoteRow = {
 export type TalkNotesDeps = {
 	// The generated Database types don't include talk_notes yet (same as
 	// host_reply_drafts), so the client is untyped here.
-	supabase?: any;
+	supabase?: Db;
 	sendEmail?: (options: SendEmailOptions) => Promise<SendEmailResult>;
 	now?: () => Date;
 	/** True the first time it is asked about a note, false ever after. */
@@ -161,7 +162,7 @@ async function claimSessionAlertOnce(noteId: string): Promise<boolean> {
 
 function resolveDeps(deps: TalkNotesDeps) {
 	return {
-		supabase: deps.supabase ?? (getSupabaseAdminClient() as any),
+		supabase: deps.supabase ?? getSupabaseAdminClient(),
 		send: deps.sendEmail ?? sendEmail,
 		now: deps.now ?? (() => new Date()),
 		claimSessionAlert: deps.claimSessionAlert ?? claimSessionAlertOnce
@@ -258,12 +259,7 @@ function checkAudio(audio: unknown): AudioCheck {
 	return { ok: true, file: audio, mime };
 }
 
-async function uploadAudio(
-	supabase: any,
-	path: string,
-	file: File,
-	mime: string
-): Promise<boolean> {
+async function uploadAudio(supabase: Db, path: string, file: File, mime: string): Promise<boolean> {
 	const { error } = await supabase.storage
 		.from(TALK_NOTES_BUCKET)
 		.upload(path, Buffer.from(await file.arrayBuffer()), { contentType: mime, upsert: true });
@@ -274,7 +270,7 @@ async function uploadAudio(
 	return true;
 }
 
-async function signAudioPaths(supabase: any, paths: string[]): Promise<Map<string, string>> {
+async function signAudioPaths(supabase: Db, paths: string[]): Promise<Map<string, string>> {
 	const signed = new Map<string, string>();
 	if (paths.length === 0) return signed;
 	const { data, error } = await supabase.storage
@@ -450,7 +446,7 @@ export type SaveTalkNoteDetailsResult =
 	{ ok: true; replyExpected: boolean; wantsSession: boolean; email: string | null } | Failure;
 
 async function linkWaitlistRow(
-	supabase: any,
+	supabase: Db,
 	name: string,
 	email: string,
 	sessionGoal: string
@@ -899,7 +895,7 @@ export async function loadTalkReply(
 		.eq('reply_token', token)
 		.maybeSingle();
 	if (error || !note || !note.replied_at) return null;
-	if (!tokensMatch(note.reply_token, token)) return null;
+	if (!note.reply_token || !tokensMatch(note.reply_token, token)) return null;
 
 	let replyAudioUrl: string | null = null;
 	if (note.reply_audio_path) {

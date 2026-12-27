@@ -1,4 +1,5 @@
 // src/lib/server/stoppedEnrollments.ts
+import type { Db } from '$lib/types/db';
 // Enrollments that hit the retry ceiling sit in `errored` until an admin decides.
 // This is the same set the process-sequences cron alarms on (errored + active sequence).
 
@@ -16,7 +17,7 @@ export type StoppedEnrollment = {
 
 export const ADMIN_END_EXIT_REASON = 'ended_by_admin_after_error';
 
-export async function loadStoppedEnrollments(supabase: any): Promise<StoppedEnrollment[]> {
+export async function loadStoppedEnrollments(supabase: Db): Promise<StoppedEnrollment[]> {
 	const { data, error } = await supabase
 		.from('email_sequence_enrollments')
 		.select(
@@ -59,7 +60,7 @@ export async function loadStoppedEnrollments(supabase: any): Promise<StoppedEnro
 	}));
 }
 
-async function loadEmailConfirmed(supabase: any, userId: string | null): Promise<boolean | null> {
+async function loadEmailConfirmed(supabase: Db, userId: string | null): Promise<boolean | null> {
 	if (!userId) return null;
 	try {
 		const { data, error } = await supabase.auth.admin.getUserById(userId);
@@ -73,7 +74,7 @@ async function loadEmailConfirmed(supabase: any, userId: string | null): Promise
 // Both transitions only touch rows still in `errored`, so a double-click or a
 // stale page can't resurrect an enrollment someone already resolved.
 async function transitionStoppedEnrollment(
-	supabase: any,
+	supabase: Db,
 	enrollmentId: string,
 	changes: Record<string, unknown>
 ): Promise<boolean> {
@@ -88,7 +89,7 @@ async function transitionStoppedEnrollment(
 }
 
 /** Picks up at the step that failed on the next cron run, with a fresh retry budget. */
-export function resumeStoppedEnrollment(supabase: any, enrollmentId: string) {
+export function resumeStoppedEnrollment(supabase: Db, enrollmentId: string) {
 	return transitionStoppedEnrollment(supabase, enrollmentId, {
 		status: 'active',
 		next_send_at: new Date().toISOString(),
@@ -98,7 +99,7 @@ export function resumeStoppedEnrollment(supabase: any, enrollmentId: string) {
 }
 
 /** Ends the sequence for this recipient. Keeps last_error as the record of why. */
-export function endStoppedEnrollment(supabase: any, enrollmentId: string) {
+export function endStoppedEnrollment(supabase: Db, enrollmentId: string) {
 	return transitionStoppedEnrollment(supabase, enrollmentId, {
 		status: 'exited',
 		exit_reason: ADMIN_END_EXIT_REASON,

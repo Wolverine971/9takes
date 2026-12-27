@@ -48,28 +48,6 @@
 	let searchOptions = $state.raw<SearchOption[]>([]);
 	let isSubmitting = $state(false);
 
-	// Remove the existing onMount geolocation code so it's no longer automatic
-	/*
-	onMount(() => {
-		if (browser) {
-			navigator.geolocation.getCurrentPosition(
-				(position) => {
-					location = position?.coords;
-				},
-				(error) => {
-					console.error('Geolocation error:', error);
-					notifications.warning(
-						'Location access failed. Some features may not work properly.',
-						5000
-					);
-				},
-				{ enableHighAccuracy: true, timeout: 5000, maximumAge: 0 }
-			);
-		}
-	});
-	*/
-
-	// New function for explicitly requesting location
 	function requestLocation() {
 		if (browser && navigator.geolocation) {
 			navigator.geolocation.getCurrentPosition(

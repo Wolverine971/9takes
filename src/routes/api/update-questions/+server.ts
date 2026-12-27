@@ -11,8 +11,20 @@ import {
 	updateQuestionAiTaggingState
 } from '../../../utils/server/openai';
 import { checkDemoTime } from '../../../utils/api';
+import type { Json } from '../../../../database.types';
 
 // tagQuestion fans out to a director plus nine voice calls after the response.
+/** Demo rows have no `tagged` or `flagged` column, so the select string varies. */
+type QuestionStatusRow = {
+	id: number;
+	tagged?: boolean | null;
+	flagged?: boolean | null;
+	question_formatted: string | null;
+	updated_at: string | null;
+	data: Json | null;
+	question_tag: unknown[] | null;
+};
+
 export const config = {
 	maxDuration: 300
 };
@@ -58,17 +70,18 @@ export const GET = withApiLogging(async (event) => {
 				jobId: event.url.searchParams.get('jobId') ?? undefined
 			});
 			const questionTable = demo_time === true ? 'questions_demo' : 'questions';
-			const db = supabase as any;
+			const db = supabase;
 			const statusSelect =
 				demo_time === true
 					? 'id, question_formatted, updated_at, data, question_tag(*)'
 					: 'id, tagged, flagged, question_formatted, updated_at, data, question_tag(*)';
 
-			const { data: question, error: questionError } = await db
+			const { data: questionRow, error: questionError } = await db
 				.from(questionTable)
 				.select(statusSelect)
 				.eq('id', questionId)
 				.maybeSingle();
+			const question = questionRow as unknown as QuestionStatusRow | null;
 
 			if (questionError || !question) {
 				logger.warn('Question status lookup failed', {

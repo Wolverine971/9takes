@@ -108,7 +108,7 @@ Reviewers and the verifier treat this voice as the required style. They challeng
 
 Finish FAQs, titles, descriptions, citations and biographical facts against the edited article. Update affected FAQs during refresh; preserve still-supported facts. Never turn a birth year into January 1. Omit an unsupported full date. Do not add unsupported precision elsewhere.
 
-Required frontmatter: `title`, `meta_title` (35–65 characters), `persona_title`, `description` (120–170 characters), `author`, `date`, `lastmod`, `loc`, `changefreq`, `priority`, `published`, `enneagram`, `type`, `person`, `suggestions`, and at least two substantive `faqs` with `question` and `answer`. Use existing site conventions, including `type: ['celebrity']` where appropriate; do not create new template/schema conventions. New drafts are unpublished. Never change an existing `date`, `lastmod`, `published`, `person` or `loc`; the runner preserves them. Publishing remains a separate action under the site's existing release policy.
+Required frontmatter: `title`, `meta_title` (35–65 characters), `persona_title`, `description` (120–155 characters; the page cuts it at 155), `author`, `date`, `lastmod`, `loc`, `changefreq`, `priority`, `published`, `enneagram`, `type`, `person`, `suggestions`, and at least two substantive `faqs` with `question` and `answer`. Use existing site conventions, including `type: ['celebrity']` where appropriate; do not create new template/schema conventions. New drafts are unpublished. Never change an existing `date`, `lastmod`, `published`, `person` or `loc`; the runner preserves them. Publishing remains a separate action under the site's existing release policy.
 
 ### Cluster tag in `type`
 

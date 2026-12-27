@@ -1,5 +1,6 @@
 // src/lib/server/emailDeliveryHealth.ts
 import { env } from '$env/dynamic/private';
+import type { Db } from '$lib/types/db';
 
 export function getEmailDeliveryConfiguration(values: Record<string, string | undefined> = env) {
 	const provider = values.EMAIL_MARKETING_PROVIDER?.trim().toLowerCase() || 'gmail';
@@ -24,7 +25,7 @@ export function getEmailDeliveryConfiguration(values: Record<string, string | un
 	return { provider, configured: blockers.length === 0, blockers };
 }
 
-export async function loadEmailDeliveryHealth(supabase: any) {
+export async function loadEmailDeliveryHealth(supabase: Db) {
 	const { count, error } = await supabase
 		.from('email_sequence_enrollments')
 		.select('email_sequences!inner(status)', { count: 'exact', head: true })

@@ -55,7 +55,7 @@ pass() { echo "ok    $1"; }
 FM="$(awk '/^---$/{c++; next} c==1' "$FILE")"
 BODY="$(awk '/^---$/{c++; next} c>=2' "$FILE")"
 # HTML-comment-stripped body, for STRUCTURAL checks only. Grade/review comments and
-# the QUALITY GRADE block contain arbitrary prose (CSS class names, TODO/FAQ words,
+# the QUALITY GRADE block contain arbitrary prose (CSS class names, to-do/FAQ words,
 # self-slugs) that must not fool presence/count checks. The gate-LEDGER checks below
 # deliberately read raw $FILE because the ledgers ARE comments; the em-dash and
 # banned-phrase checks already use their own stripped BODY_PROSE. Reuses the exact
@@ -77,14 +77,14 @@ for field in title meta_title persona_title description author date enneagram pe
   fi
 done
 
-# --- description length (creator spec: 145-160; rubric tolerance: 120-170) --
+# --- description length (the page cuts it at 155: DESCRIPTION_SNIPPET_BUDGET in seoBudget.ts) --
 DESC="$(grep -m1 -E "^description:" <<<"$FM" | sed -E "s/^description:[[:space:]]*//; s/^['\"]//; s/['\"]$//")"
 if [[ -n "$DESC" ]]; then
   DLEN=${#DESC}
   if (( DLEN < 120 || DLEN > 170 )); then
-    fail "description length $DLEN chars (must be 120-170; target 145-160)"
-  elif (( DLEN < 145 || DLEN > 160 )); then
-    warn "description length $DLEN chars (inside tolerance, but target is 145-160)"
+    fail "description length $DLEN chars (must be 120-170; target 120-155)"
+  elif (( DLEN > 155 )); then
+    warn "description length $DLEN chars (the page cuts it at 155)"
   else
     pass "description length $DLEN chars"
   fi

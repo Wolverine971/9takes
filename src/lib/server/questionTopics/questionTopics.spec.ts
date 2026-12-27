@@ -1,5 +1,6 @@
 // src/lib/server/questionTopics/questionTopics.spec.ts
 import { describe, expect, it, vi } from 'vitest';
+import { asDb } from '$lib/server/testing/asDb';
 
 vi.mock('$env/static/private', () => ({ PRIVATE_OPENROUTER_API_KEY: 'or-test-key' }));
 vi.mock('$lib/utils/logger', () => ({
@@ -50,7 +51,7 @@ function database(tables: Record<string, unknown[]> = {}, rpcResult: unknown = {
 		};
 		return chain;
 	});
-	return { rpc, from };
+	return asDb({ rpc, from });
 }
 
 describe('filing a question with Jev', () => {

@@ -80,7 +80,7 @@ export const actions: Actions = {
 			}
 
 			const sourceId = String(updatedSignup[0].id);
-			const { error: suppressionError } = await (getSupabaseAdminClient() as any).rpc(
+			const { error: suppressionError } = await getSupabaseAdminClient().rpc(
 				'unsubscribe_email_direct',
 				{
 					p_email: normalizedSignupEmail,

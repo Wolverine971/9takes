@@ -42,10 +42,7 @@ const nodeGlobals = {
 	__filename: 'readonly'
 };
 
-// Phase 7c (2026-05-05): banned raw Tailwind color/grayscale class roots.
-// Use semantic V5 tokens (`var(--lamp-glow)`, `var(--ink-bright)`, `var(--stone-warm)`,
-// `var(--data-teal)`) or Tailwind's `bg-[var(--…)]` arbitrary-value escape hatch instead.
-// See docs/design-system.md §5 for the canonical palette.
+// Raw Tailwind color classes are banned: use the Cold Light tokens in src/scss/index.scss.
 const BANNED_TW_COLOR_ROOTS = [
 	'slate',
 	'gray',
@@ -65,7 +62,6 @@ const BANNED_TW_COLOR_ROOTS = [
 ].join('|');
 const TW_SHADES = '50|100|200|300|400|500|600|700|800|900|950';
 // Pattern catches `bg-gray-500`, `text-blue-700`, etc. as standalone class tokens.
-// Doesn't try to match opacity-suffix variants (`bg-gray-500/50`) — PR review handles those.
 const BANNED_TW_RE = new RegExp(
 	`\\b(?:bg|text|border|ring|fill|stroke|from|via|to|outline|divide|placeholder|caret|accent|decoration|shadow)-(?:${BANNED_TW_COLOR_ROOTS})-(?:${TW_SHADES})\\b`
 );
@@ -88,32 +84,15 @@ export default [
 			// Local Playwright captures and compiled previews are generated output.
 			'output/**',
 			'test-results/**',
-			'Freshies12/**',
-			'Freshies13/**',
+			'Freshies*/**',
 			'youtube-transcript-research/**',
 			'youtube-transcripts/**',
 			'youtube-transcripts-people/**',
 			'database.types.ts',
 			'src/lib/components/molecules/famousTypes.ts',
 			'src/lib/generated/**',
-			// Design preview routes intentionally inline raw Tailwind for documentation purposes.
-			'src/routes/design-preview/**',
-			// Styleguide is the canonical visual spec; raw Tailwind utilities used to demo what NOT to do.
-			'src/routes/styleguide/**',
-			// svelte-eslint-parser chokes on <script> tags inside template literals
-			// (e.g. JSON-LD blobs in {@html `<script type="application/ld+json">…`}).
-			// Skip these files until the parser ships a fix.
-			'src/lib/components/SEOHead.svelte',
-			'src/lib/components/blog/BlogPageHead.svelte',
-			'src/lib/components/blog/PeopleBlogPageHead.svelte',
-			'src/lib/components/blog/SuggestionsBlog.svelte',
-			'src/lib/components/blog/SuggestionsPeople.svelte',
-			'src/lib/components/blog/EnneagramCategoryIntro.svelte',
-			'src/lib/components/atoms/MarqueeHorizontal.svelte',
-			'src/routes/+layout.svelte',
-			'src/routes/how-to-guides/**/+page.svelte',
-			'src/routes/personality-analysis/type/**/+page.svelte',
-			'src/routes/questions/categories/**/+page.svelte'
+			// The styleguide shows raw Tailwind utilities as examples of what not to do.
+			'src/routes/styleguide/**'
 		]
 	},
 	js.configs.recommended,
@@ -155,9 +134,6 @@ export default [
 			'no-undef': 'off'
 		}
 	},
-	// Svelte files — Phase 7c (2026-05-05): finally lintable. Raw Tailwind color/grayscale
-	// classes are banned to enforce the V5 token palette; use semantic V5 tokens or
-	// `bg-[var(--…)]` arbitrary-value classes instead.
 	...sveltePlugin.configs['flat/recommended'].map((cfg) => {
 		if (!cfg.files) return cfg;
 		return {
@@ -214,9 +190,7 @@ export default [
 			'no-empty': 'off',
 			'no-useless-escape': 'off',
 			'no-case-declarations': 'off',
-			// Phase 7c (2026-05-05): ban raw Tailwind color/grayscale class roots in
-			// static class="…" attrs. Use Cold Light tokens or `bg-[var(--token)]` instead.
-			// Dynamic class={...} expressions can't be caught; PR review is the net there.
+			// Static class="..." attributes only; dynamic class={...} expressions are not checked.
 			'no-restricted-syntax': [
 				'error',
 				{
@@ -227,25 +201,35 @@ export default [
 			]
 		}
 	},
-	// Phase 7c (2026-05-05) — pre-existing raw Tailwind class violations.
-	// These files were NOT cleaned up during the migration; the ban is active
-	// for everything else. As each file migrates to V5 tokens, remove it from
-	// this list. (10 files, ~57 violations as of 2026-05-05.)
+	// Still on raw Tailwind colors. Remove a file from this list when it moves to tokens.
 	{
 		files: [
 			'src/lib/amp-stories/EnneagramMentalIllnessPromo.svelte',
 			'src/lib/components/admin/BlogDiffViewer.svelte',
-			'src/lib/components/error/ErrorBoundary.svelte',
-			'src/lib/components/molecules/CategoryTree.svelte',
-			'src/lib/components/molecules/Comment.svelte',
-			'src/lib/components/molecules/WordCloud.svelte',
-			'src/routes/admin/content-board/ContentEditorModal.svelte',
-			'src/routes/admin/content-board/MetadataSidebar.svelte',
-			'src/routes/admin/transactional-emails/+page.svelte',
-			'src/routes/enneagram-test/+page.svelte'
+			'src/routes/admin/transactional-emails/+page.svelte'
 		],
 		rules: {
 			'no-restricted-syntax': 'off'
+		}
+	},
+	// An untyped Supabase client hides wrong columns, options and RPC arguments.
+	{
+		files: ['src/**/*.ts'],
+		ignores: ['src/**/*.spec.ts'],
+		rules: {
+			'no-restricted-syntax': [
+				'error',
+				...[
+					"TSAsExpression[typeAnnotation.type='TSAnyKeyword'][expression.name=/^(supabase|supabaseAdmin|adminClient)$/]",
+					"TSAsExpression[typeAnnotation.type='TSAnyKeyword'][expression.property.name=/^(supabase|rpc)$/]",
+					"TSAsExpression[typeAnnotation.type='TSAnyKeyword'][expression.callee.name='getSupabaseAdminClient']",
+					'Identifier[name=/^(supabase|supabaseAdmin|adminClient|db)$/][typeAnnotation.typeAnnotation.type="TSAnyKeyword"]'
+				].map((selector) => ({
+					selector,
+					message:
+						"Keep the Supabase client typed: use `Db` from '$lib/types/db', `sqlNull()` for NULL arguments, and cast the result, not the client. If a table or RPC is missing, regenerate database.types.ts."
+				}))
+			]
 		}
 	},
 	prettier

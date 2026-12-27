@@ -88,7 +88,7 @@ export const POST: RequestHandler = async ({ request, getClientAddress }) => {
 			{ status: verification === 'unavailable' ? 503 : 400 }
 		);
 	}
-	const db = getSupabaseAdminClient() as any;
+	const db = getSupabaseAdminClient();
 
 	// Server-side rate limiting: max 3 suggestions per email per 24 hours
 	const twentyFourHoursAgo = new Date(Date.now() - 24 * 60 * 60 * 1000).toISOString();

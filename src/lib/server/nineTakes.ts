@@ -119,14 +119,14 @@ export type ChorusData = {
 export async function getChorusForQuestion(questionUrl: string): Promise<ChorusData | null> {
 	const supabase = getSupabaseAdminClient();
 
-	const { data: q } = await (supabase as any)
+	const { data: q } = await supabase
 		.from('questions')
 		.select('id, question, question_formatted, flagged, removed, data')
 		.eq('url', questionUrl)
 		.maybeSingle();
 	if (!q?.id || !isQuestionPubliclyEligible(q)) return null;
 
-	const { data: row } = await (supabase as any)
+	const { data: row } = await supabase
 		.from('nine_takes')
 		.select('takes, situation')
 		.eq('subject_type', 'question')
@@ -147,7 +147,7 @@ export async function getChorusForQuestion(questionUrl: string): Promise<ChorusD
 export async function getChorus(subjectSlug: string): Promise<ChorusData | null> {
 	const supabase = getSupabaseAdminClient();
 
-	const { data: person } = await (supabase as any)
+	const { data: person } = await supabase
 		.from('blogs_famous_people')
 		.select('chorus_question, chorus_question_url')
 		.eq('person', subjectSlug)
@@ -156,7 +156,7 @@ export async function getChorus(subjectSlug: string): Promise<ChorusData | null>
 	const questionUrl = clean(person?.chorus_question_url);
 	if (!questionUrl) return null;
 
-	const { data: questionRow } = await (supabase as any)
+	const { data: questionRow } = await supabase
 		.from('questions')
 		.select('id, question, question_formatted, flagged, removed, data')
 		.eq('url', questionUrl)
@@ -169,7 +169,7 @@ export async function getChorus(subjectSlug: string): Promise<ChorusData | null>
 		clean(person?.chorus_question);
 	if (!question) return null;
 
-	const { data: row } = await (supabase as any)
+	const { data: row } = await supabase
 		.from('nine_takes')
 		.select('takes')
 		.eq('subject_type', 'personality-analysis')
@@ -195,7 +195,7 @@ export async function recordUserTake(input: {
 }): Promise<void> {
 	try {
 		const supabase = getSupabaseAdminClient();
-		await (supabase as any).from('nine_user_takes').insert({
+		await supabase.from('nine_user_takes').insert({
 			subject_type: input.subjectType,
 			subject_slug: input.subjectSlug,
 			take: input.take.slice(0, 2000),
