@@ -1,7 +1,7 @@
 # Link Opportunities
 
-_Generated: 2026-12-24 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
-_Search data: GSC 2026-09-16 → 2026-12-15. 52 candidate links found (+118 weaker ones offered only for gate debt); 428 suppressed in `docs/crosslinks/skipped.json`._
+_Generated: 2026-12-26 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
+_Search data: GSC 2026-09-16 → 2026-12-15. 54 candidate links found (+118 weaker ones offered only for gate debt); 428 suppressed in `docs/crosslinks/skipped.json`._
 
 Each row is a sentence in a live post that already talks about another page without linking to it.
 Score = target's search demand × link deficit × mention strength × source visibility (cross-section links get a bonus).
@@ -54,6 +54,8 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 | 2.95 | `/enneagram-corner/enneagram-leadership` (L276) | `/personality-analysis/satya-nadella` | "Satya Nadella" | …itting on a decision right now? One you have been sitting on for days or weeks? Satya Nadella transformed Microsoft with a consensus-build… |
 | 2.45 | `/enneagram-corner/enneagram-wings-complete-guide` (L240) | `/personality-analysis/bill-gates` | "Bill Gates" | **Public-figure interpretations:** Bill Gates, [Stephen Hawking](/personality-analysis/stephen-hawking), [Mark Zuckerberg](/personality-ana… |
 | 2.14 | `/pop-culture/podcaster-personality-map` (L96) | `/personality-analysis/andrew-huberman` | "Andrew Huberman" | **[Lex Fridman](/personality-analysis/lex-fridman). [Shawn Ryan](/personality-analysis/shawn-ryan). Andrew Huberman.** |
+| 1.55 | `/pop-culture/artificial-movie-real-people` (L106) | `/personality-analysis/greg-brockman` | "Greg Brockman" | …r) voted Altman out on Friday and signed a letter demanding his return on Monday, by which time Greg Brockman had already quit. Microsoft'… |
+| 1.05 | `/pop-culture/musk-vs-altman-trial-personality-dynamics` (L36) | `/personality-analysis/greg-brockman` | "Greg Brockman" | OpenAI, Sam Altman, Greg Brockman, and Microsoft won at the trial level on May 18, 2026. A nine-person advisory jury unanimously found that… |
 | 0.88 | `/pop-culture/podcaster-personality-map` (L213) | `/personality-analysis/saagar-enjeti` | "Saagar Enjeti" | …ysis), with [Krystal Ball](/personality-analysis/krystal-ball) typed as a 1 and Saagar Enjeti as a 7. The 7 opens the aperture; the ground… |
 | 0.61 | `/community/societal-ticking-time-bombs` (L393) | `/personality-analysis/shaan-puri` | "Shaan Puri" | The numbers bear this out. Sam Parr and Shaan Puri discussed this on [My First Million (Episode 797)](https://www.youtube.com/watch?v=Jd3he… |
 
@@ -62,11 +64,14 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-4 unlinked mentions found; top 4 after caps.
+8 unlinked mentions found; top 7 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
 | `/personality-analysis/steve-wozniak` (0, 13) | `src/blog/people/drafts/Steve-Jobs.md` (L250) | "Steve Wozniak" | The next eleven years were what journalists called "the wilderness." He founded NeXT Computer — beautiful, expensive, a commercial failure.… |
 | `/personality-analysis/quenlin-blackwell` (0, 13) | `src/blog/people/drafts/sombr.md` (L283) | "Quenlin Blackwell" | Seven has its own evidence. "Touring is the biggest high you can get as an artist," he told Variety. "For me, it's more about how I can sur… |
 | `/personality-analysis/codie-sanchez` (0, 12) | `src/blog/people/drafts/dhar-mann.md` (L262) | "Codie Sanchez" | "For me, as a 30-year-old Indian man, I was looking at it as like my family is ashamed of me, my culture I'm letting down," he told Codie S… |
+| `/personality-analysis/greg-brockman` (0, 0) | `src/blog/people/drafts/jack-clark.md` (L222) | "Greg Brockman" | After interviewing OpenAI co-founder Greg Brockman, he turned off his dictaphone and asked, "How can I work for you?" In 2016 he quit Bloom… |
+| `/personality-analysis/greg-brockman` (0, 0) | `src/blog/people/drafts/Dario-Amodei.md` (L307) | "Greg Brockman" | The Times, citing people with knowledge of the company, adds an earlier test. After he and Daniela took over OpenAI's GPT project in 2018 a… |
+| `/personality-analysis/greg-brockman` (0, 0) | `src/blog/people/drafts/Mira-Murati.md` (L257) | "Greg Brockman" | And the moment the explosion came, she could not bear it. More than 700 of OpenAI's roughly 770 employees signed a letter threatening to wa… |
 | `/personality-analysis/kate-middleton` (1, 26) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |

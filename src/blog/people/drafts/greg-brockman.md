@@ -7,12 +7,12 @@ description: >-
   after a colleague's better results left him "nothing to show." Why Type 3
   leads over Type 1.
 author: DJ Wayne
-date: '2026-10-07'
+date: '2026-12-27'
 loc: 'https://9takes.com/personality-analysis/greg-brockman'
-lastmod: '2026-10-07'
+lastmod: '2026-12-27'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '3'
 type:
   - techie
@@ -135,10 +135,10 @@ faqs:
       on October 5, 2026. As of October 2026, Neon had scheduled a U.S.
       theatrical release for December 25, 2026.
 production_pretext:
-  status: draft
-  handoff_from: blog_draft_people_v3
-  reviewed: false
-  ready_for_production: false
+  status: ready
+  handoff_from: blog_pipeline_v3
+  reviewed: true
+  ready_for_production: true
   sync_mode: full
   requires:
     - db_sync
@@ -160,9 +160,9 @@ content_quality:
   overall: 8.3
   letter: B
   rubric_version: 3
-  graded_at: '2026-10-07'
+  graded_at: '2026-12-27'
   caps_applied: []
-  needs_review: true
+  needs_review: false
   content_sha256: 7abfc59c666b51bf85c6a81b7f9360f4bc7e133ba828d5d72952e749e7343929
 path: src/blog/people/drafts/greg-brockman.md
 ---

@@ -7,12 +7,12 @@ description: >-
   expectation that you have to deliver." Why Type 3 fits, and where Types 7 and
   6 push back.
 author: DJ Wayne
-date: '2026-09-20'
+date: '2026-12-27'
 loc: 'https://9takes.com/personality-analysis/ben-shelton'
-lastmod: '2026-09-20'
+lastmod: '2026-12-27'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '3'
 type:
   - celebrity
@@ -161,7 +161,7 @@ content_quality:
   overall: 8.5
   letter: B+
   rubric_version: 3
-  graded_at: '2026-09-20'
+  graded_at: '2026-12-27'
   caps_applied: []
   needs_review: false
   content_sha256: 8332ea2000f8ea73396031a1a10faf1eb4a3899caa18c9205a65b40f5557540f

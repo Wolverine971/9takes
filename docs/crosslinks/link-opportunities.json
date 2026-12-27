@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-24",
+	"generatedAt": "2026-12-26",
 	"gsc": {
 		"runDate": "2026-12-17",
 		"window": {
@@ -13,11 +13,11 @@
 		"minOut": 3
 	},
 	"counts": {
-		"candidates": 170,
+		"candidates": 172,
 		"gateDebt": 0,
 		"topBlog": 25,
-		"peopleBridge": 11,
-		"peopleToPeople": 4,
+		"peopleBridge": 13,
+		"peopleToPeople": 7,
 		"skipped": 428
 	},
 	"gateDebt": [],
@@ -943,6 +943,60 @@
 			"excerpt": "**[Lex Fridman](/personality-analysis/lex-fridman). [Shawn Ryan](/personality-analysis/shawn-ryan). Andrew Huberman.**"
 		},
 		{
+			"id": "/pop-culture/artificial-movie-real-people -> /personality-analysis/greg-brockman",
+			"score": 1.55,
+			"target": {
+				"url": "/personality-analysis/greg-brockman",
+				"title": "Greg Brockman",
+				"kind": "person",
+				"section": "people",
+				"impressions": 0,
+				"clicks": 0,
+				"position": null,
+				"inbound": 0
+			},
+			"source": {
+				"url": "/pop-culture/artificial-movie-real-people",
+				"file": "src/blog/pop-culture/artificial-movie-real-people.md",
+				"section": "pop-culture",
+				"impressions": 784,
+				"outCount": 12
+			},
+			"line": 106,
+			"anchor": "Greg Brockman",
+			"phrase": "Greg Brockman",
+			"phraseKind": "name",
+			"mentionScore": 3,
+			"excerpt": "…r) voted Altman out on Friday and signed a letter demanding his return on Monday, by which time Greg Brockman had already quit. Microsoft's Satya Nadella offered Altman a landing spot while saying he still backed OpenAI."
+		},
+		{
+			"id": "/pop-culture/musk-vs-altman-trial-personality-dynamics -> /personality-analysis/greg-brockman",
+			"score": 1.05,
+			"target": {
+				"url": "/personality-analysis/greg-brockman",
+				"title": "Greg Brockman",
+				"kind": "person",
+				"section": "people",
+				"impressions": 0,
+				"clicks": 0,
+				"position": null,
+				"inbound": 0
+			},
+			"source": {
+				"url": "/pop-culture/musk-vs-altman-trial-personality-dynamics",
+				"file": "src/blog/pop-culture/musk-vs-altman-trial-personality-dynamics.md",
+				"section": "pop-culture",
+				"impressions": 0,
+				"outCount": 8
+			},
+			"line": 36,
+			"anchor": "Greg Brockman",
+			"phrase": "Greg Brockman",
+			"phraseKind": "name",
+			"mentionScore": 3,
+			"excerpt": "OpenAI, Sam Altman, Greg Brockman, and Microsoft won at the trial level on May 18, 2026. A nine-person advisory jury unanimously found that Elon Musk waited too long to bring his claims, and Judge Yvonne Gonzalez Rogers …"
+		},
+		{
 			"id": "/pop-culture/podcaster-personality-map -> /personality-analysis/saagar-enjeti",
 			"score": 0.88,
 			"target": {
@@ -1053,6 +1107,63 @@
 			"line": 262,
 			"anchor": "Codie Sanchez",
 			"excerpt": "\"For me, as a 30-year-old Indian man, I was looking at it as like my family is ashamed of me, my culture I'm letting down,\" he told Codie Sanchez in July 2026. ([BigDeal, July 29, 2026](https://www.youtube.com/watch?v=Jx1gRjdgyVs)) And to Shetty:",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/jack-clark -> /personality-analysis/greg-brockman",
+			"source": {
+				"url": "/personality-analysis/jack-clark",
+				"file": "src/blog/people/drafts/jack-clark.md",
+				"outCount": 3
+			},
+			"target": {
+				"url": "/personality-analysis/greg-brockman",
+				"name": "Greg Brockman",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 222,
+			"anchor": "Greg Brockman",
+			"excerpt": "After interviewing OpenAI co-founder Greg Brockman, he turned off his dictaphone and asked, \"How can I work for you?\" In 2016 he quit Bloomberg for OpenAI, then less than a year old. \"If there was ever a moment to stack all my chips on AI, it was then,\" he said on The Rest Is Politics.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/dario-amodei -> /personality-analysis/greg-brockman",
+			"source": {
+				"url": "/personality-analysis/dario-amodei",
+				"file": "src/blog/people/drafts/Dario-Amodei.md",
+				"outCount": 8
+			},
+			"target": {
+				"url": "/personality-analysis/greg-brockman",
+				"name": "Greg Brockman",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 307,
+			"anchor": "Greg Brockman",
+			"excerpt": "The Times, citing people with knowledge of the company, adds an earlier test. After he and Daniela took over OpenAI's GPT project in 2018 and pushed back on co-founder Greg Brockman's attempt to help with it, Amodei \"repeatedly told Altman that if he did not keep Brockman away from the work, he would leave.\" Altman refused, a person with knowledge of his thinking told the paper.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/mira-murati -> /personality-analysis/greg-brockman",
+			"source": {
+				"url": "/personality-analysis/mira-murati",
+				"file": "src/blog/people/drafts/Mira-Murati.md",
+				"outCount": 8
+			},
+			"target": {
+				"url": "/personality-analysis/greg-brockman",
+				"name": "Greg Brockman",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 257,
+			"anchor": "Greg Brockman",
+			"excerpt": "And the moment the explosion came, she could not bear it. More than 700 of OpenAI's roughly 770 employees signed a letter threatening to walk. So the interim CEO of the company that had just fired Sam Altman went to work bringing Sam Altman back: Bloomberg reported she was negotiating to re-hire him and Greg Brockman within days. On Sunday night, with the board wavering, Altman texted her: \"can you indicate directionally good or bad? satya and others anxious.\" Her three-word reply, preserved in a November 19, 2023 text exchange and entered as a Musk v. OpenAI trial exhibit in May 2026, was \"Directionally very bad.\" Honest, precise, and delivered to the man her own words had helped depose.",
 			"typeClaim": null
 		},
 		{

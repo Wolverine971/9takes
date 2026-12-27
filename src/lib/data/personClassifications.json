@@ -653,6 +653,18 @@
 		"why": "Conservative commentator, Daily Wire co-founder, and podcast host.",
 		"source": "agent-draft"
 	},
+	"ben-shelton": {
+		"home": ["sports", "tennis"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"ben-wang": {
 		"home": ["screen", "actors"],
 		"also": [],
@@ -2019,6 +2031,18 @@
 		"confidence": "high",
 		"why": "Singer-songwriter of The Secret of Us.",
 		"source": "agent-draft"
+	},
+	"greg-brockman": {
+		"home": ["tech", "founders", "ai"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
 	},
 	"greta-gerwig": {
 		"home": ["screen", "directors"],
