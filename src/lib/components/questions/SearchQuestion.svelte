@@ -381,8 +381,8 @@
 	:global(.search-container .combobox__list mark) {
 		font-style: normal;
 		font-weight: 600;
-		color: var(--lamp-glow);
-		background-color: var(--lamp-soft);
+		color: var(--highlight);
+		background-color: var(--accent-wash);
 		padding: 0 2px;
 		border-radius: 0.25rem;
 	}
@@ -394,8 +394,8 @@
 		font-size: 0.6875rem;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--lamp-glow);
-		border-bottom: 1px solid var(--lamp-soft);
+		color: var(--highlight);
+		border-bottom: 1px solid var(--accent-wash);
 		cursor: default;
 	}
 
@@ -411,7 +411,7 @@
 	.result-question {
 		font-size: 0.9375rem;
 		line-height: 1.4;
-		color: var(--ink-bright);
+		color: var(--text);
 		overflow-wrap: anywhere;
 	}
 
@@ -419,11 +419,11 @@
 		font-family: var(--font-mono);
 		font-size: 0.6875rem;
 		letter-spacing: 0.06em;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.result-meta--category {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	/* Mobile styles */

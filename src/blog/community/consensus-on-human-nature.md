@@ -1,7 +1,7 @@
 ---
 title: 'The Consensus on Human Nature'
 meta_title: 'The 3 Parts of Human Nature: Plato to the Enneagram'
-description: "Plato, Hume, Freud, and modern neuroscience keep finding the same three forces in human nature: thinking, feeling, and instinct. 'Rational vs. emotional' misses two."
+description: "Plato, Hume, Freud and modern neuroscience keep finding three forces in human nature: thinking, feeling and instinct. 'Rational vs. emotional' falls short."
 author: 'DJ Wayne'
 date: '2023-05-13'
 loc: 'https://9takes.com/community/consensus-on-human-nature'

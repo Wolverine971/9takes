@@ -1,7 +1,7 @@
 ---
 title: 'The Disruptors: Why Type 8s Break Industries and Type 5s Decode Them'
 meta_title: 'Musk, Bezos, Kalanick & Hastings: Enneagram Types Compared'
-description: 'Three Type 8s and a Type 5 who destroyed entire industries. The 8s did it through force. The 5 did it through first principles. One of them got ousted. The personality type explains which one.'
+description: 'Three Type 8s and a Type 5 destroyed entire industries. The 8s used force, the 5 used first principles. One got ousted, and personality explains which.'
 author: 'DJ Wayne'
 date: '2026-03-21'
 loc: 'https://9takes.com/pop-culture/tech-titans-disruptors'

@@ -2,7 +2,7 @@
 title: "Bryan Johnson: An Enneagram Type 4 Analysis of Don't Die"
 meta_title: "Bryan Johnson's Enneagram Type: His Body Became Art"
 persona_title: "Longevity's Living Prototype"
-description: "Bryan Johnson sold Braintree, lost his identity, and rebuilt himself as the Don't Die prototype. His Type 4w3 pattern explains why his body became philosophy."
+description: "Bryan Johnson sold Braintree, lost his identity, and rebuilt himself as the Don't Die prototype. How his Type 4w3 pattern turned his body into philosophy."
 author: 'DJ Wayne'
 date: '2026-08-13'
 loc: 'https://9takes.com/personality-analysis/Bryan-Johnson'

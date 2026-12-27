@@ -89,9 +89,9 @@
 		width: min(100%, 700px);
 		margin: 1.5rem auto;
 		overflow: hidden;
-		border: 2px solid var(--lamp-glow);
+		border: 2px solid var(--highlight);
 		border-radius: var(--border-radius);
-		background: linear-gradient(135deg, var(--night-deep), var(--night-deep));
+		background: linear-gradient(135deg, var(--bg), var(--bg));
 	}
 
 	.pop-group__people {
@@ -177,7 +177,7 @@
 		font-family: var(--font-mono);
 		font-size: clamp(0.5rem, 1.5vw, 0.65rem);
 		letter-spacing: 0.1em;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		/* Phase 2 (2026-05-04): brand-glow text-shadow removed per design-system.md §5. */
 	}
 

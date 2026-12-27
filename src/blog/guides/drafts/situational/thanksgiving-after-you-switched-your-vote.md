@@ -1,8 +1,9 @@
 ---
 title: 'You Switched Your Vote. How to Face Thanksgiving When You Know You Are About to Get Dunked On'
-description: 'Your family voted one way, you voted the other, and everyone is about to find out. What they will say, what they are really asking, and how to hold your ground.'
+description: "Your family voted one way, you voted the other, and everyone's about to find out. What they'll say, what they're really asking, and how to hold ground."
 author: 'DJ Wayne'
 published: false
+path: src/blog/guides/drafts/situational/thanksgiving-after-you-switched-your-vote.md
 ---
 
 <!-- SKELETON. Beats only. [DJ: ...] = your story or line. [CHECK] = verify before publishing. -->

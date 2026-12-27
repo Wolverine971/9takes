@@ -60,7 +60,7 @@
 		display: flex;
 		align-items: baseline;
 		gap: 0.35rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
 		font-size: 0.75rem;
 		font-weight: 600;
@@ -74,7 +74,7 @@
 	}
 
 	.field-optional {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: var(--font-family, 'Inter Variable', 'Inter', system-ui, sans-serif);
 		font-size: 0.7rem;
 		font-weight: 500;
@@ -90,7 +90,7 @@
 	}
 
 	.field-help {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.field-error {

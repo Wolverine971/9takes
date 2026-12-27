@@ -247,7 +247,7 @@
 		max-width: 1120px;
 		margin: 0 auto;
 		padding: 5rem 1.25rem 4rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.manifesto-hero {
@@ -268,7 +268,7 @@
 
 	.hero-promise {
 		margin: 0;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-family: var(--font-display);
 		font-size: clamp(1.4rem, 2.5vw, 2rem);
 		font-weight: 700;
@@ -277,7 +277,7 @@
 	.hero-intro {
 		max-width: 680px;
 		margin: 1rem auto 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 1.08rem;
 		line-height: 1.75;
 		text-wrap: pretty;
@@ -298,7 +298,7 @@
 
 	.manifesto-body section {
 		padding: 3.25rem 0;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 	}
 
 	.manifesto-body h2,
@@ -319,20 +319,20 @@
 
 	.manifesto-body p {
 		margin: 0 0 1.2rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.manifesto-body blockquote {
 		margin: 2rem 0;
 		padding: 1.25rem 1.5rem;
-		background: var(--stone-warm);
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 28%, var(--stone-edge));
-		border-left: 4px solid var(--lamp-glow);
+		background: var(--surface);
+		border: 1px solid color-mix(in srgb, var(--highlight) 28%, var(--rule-solid));
+		border-left: 4px solid var(--highlight);
 		border-radius: 0.625rem;
 
 		p {
 			margin: 0;
-			color: var(--ink-bright);
+			color: var(--text);
 			font-family: var(--font-display);
 			font-size: clamp(1.35rem, 3vw, 2rem);
 			font-weight: 700;
@@ -341,7 +341,7 @@
 	}
 
 	.section-emphasis {
-		color: var(--ink-bright) !important;
+		color: var(--text) !important;
 		font-family: var(--font-display);
 		font-size: 1.28rem !important;
 		font-weight: 700;
@@ -351,14 +351,14 @@
 	.belief-card {
 		margin-top: 2rem;
 		padding: 1.5rem;
-		background: var(--stone-warm);
-		border: 1px solid color-mix(in srgb, var(--data-teal) 38%, var(--stone-edge));
+		background: var(--surface);
+		border: 1px solid color-mix(in srgb, var(--data-accent) 38%, var(--rule-solid));
 		border-radius: 1rem;
 
 		span {
 			display: block;
 			margin-bottom: 0.65rem;
-			color: var(--data-teal);
+			color: var(--data-accent);
 			font-family: var(--font-mono);
 			font-size: 0.75rem;
 			font-weight: 700;
@@ -384,21 +384,21 @@
 		gap: 0.7rem;
 		margin: 1.5rem 0;
 		padding-left: 1.35rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.convictions li::marker {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-family: var(--font-mono);
 		font-weight: 700;
 	}
 
 	.values-list li::marker {
-		color: var(--data-teal);
+		color: var(--data-accent);
 	}
 
 	.research-link a {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-weight: 700;
 		text-decoration: underline;
 		text-underline-offset: 3px;
@@ -409,7 +409,7 @@
 		gap: 0.25rem;
 		margin-top: 2rem;
 		padding-top: 1.5rem;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 
 		strong {
 			font-family: var(--font-display);
@@ -417,7 +417,7 @@
 		}
 
 		span {
-			color: var(--ink-dim);
+			color: var(--text-faint);
 			font-size: 0.9rem;
 		}
 	}
@@ -426,15 +426,15 @@
 		max-width: 900px;
 		margin: 3rem auto 0;
 		padding: 3rem 1.5rem;
-		background: var(--stone-warm);
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 28%, var(--stone-edge));
+		background: var(--surface);
+		border: 1px solid color-mix(in srgb, var(--highlight) 28%, var(--rule-solid));
 		border-radius: 1rem;
 		text-align: center;
 
 		p {
 			max-width: 580px;
 			margin: 0 auto 1.5rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 1.05rem;
 			line-height: 1.65;
 		}

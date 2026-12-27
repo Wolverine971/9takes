@@ -2,7 +2,7 @@
 title: "Joseph Stalin: An Enneagram Type 6 Analysis of History's Most Paranoid Ruler"
 meta_title: "Why Stalin Couldn't Trust Anyone — Not Even Himself"
 persona_title: "History's Paranoid Architect"
-description: 'Stalin said he trusted no one, not even himself. His 40,000-book library, midnight purges, and lonely death reveal the terrified man inside the Man of Steel.'
+description: 'Stalin said he trusted no one, not even himself. His 40,000-book library, midnight purges, and lonely death reveal the terrified man inside.'
 author: 'DJ Wayne'
 date: '2026-03-27'
 loc: 'https://9takes.com/personality-analysis/joseph-stalin'

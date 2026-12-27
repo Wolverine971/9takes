@@ -68,9 +68,9 @@
 		gap: 6px;
 		margin-bottom: 20px;
 		padding: 6px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 		overflow-x: auto;
 		scrollbar-width: none;
 		-webkit-overflow-scrolling: touch;
@@ -92,7 +92,7 @@
 		cursor: pointer;
 		font-size: 0.8125rem;
 		font-weight: 650;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		transition:
 			background 0.15s ease,
 			border-color 0.15s ease,
@@ -108,8 +108,8 @@
 		flex: 0 0 28px;
 		place-items: center;
 		border-radius: 10px;
-		background: var(--stone-warm);
-		color: var(--lamp-glow);
+		background: var(--surface);
+		color: var(--highlight);
 	}
 
 	.sub-nav-badge {
@@ -119,7 +119,7 @@
 		place-items: center;
 		padding: 0 6px;
 		border-radius: 999px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: var(--text-on-primary);
 		font-size: 0.6875rem;
 		font-weight: 700;
@@ -128,18 +128,18 @@
 	}
 
 	.sub-nav-link:hover {
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 	}
 
 	.sub-nav-link.active {
-		border-color: color-mix(in srgb, var(--lamp-glow) 48%, var(--stone-edge));
-		background: color-mix(in srgb, var(--lamp-glow) 10%, var(--stone-warm));
-		color: var(--ink-bright);
+		border-color: color-mix(in srgb, var(--highlight) 48%, var(--rule-solid));
+		background: color-mix(in srgb, var(--highlight) 10%, var(--surface));
+		color: var(--text);
 	}
 
 	:global(.consulting-layout .sub-nav-link:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 

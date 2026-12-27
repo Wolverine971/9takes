@@ -632,12 +632,12 @@
 	.question-detail-modal {
 		overflow: hidden;
 		width: 100%;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 12%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 12%, var(--rule-solid));
 		border-radius: 1rem;
 		background: linear-gradient(
 			180deg,
-			var(--stone-warm) 0%,
-			color-mix(in srgb, var(--stone-warm) 82%, var(--night-deep)) 100%
+			var(--surface) 0%,
+			color-mix(in srgb, var(--surface) 82%, var(--bg)) 100%
 		);
 		box-shadow: var(--shadow-md);
 	}
@@ -649,11 +649,11 @@
 		justify-content: space-between;
 		gap: 16px;
 		padding: 28px 72px 24px 28px;
-		border-bottom: 1px solid color-mix(in srgb, var(--lamp-glow) 10%, var(--stone-edge));
+		border-bottom: 1px solid color-mix(in srgb, var(--highlight) 10%, var(--rule-solid));
 		background: linear-gradient(
 			140deg,
-			color-mix(in srgb, var(--lamp-glow) 10%, var(--stone-warm)) 0%,
-			var(--night-deep) 100%
+			color-mix(in srgb, var(--highlight) 10%, var(--surface)) 0%,
+			var(--bg) 100%
 		);
 	}
 
@@ -668,14 +668,14 @@
 		font-weight: 700;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.question-detail-modal__title {
 		margin: 10px 0 0;
 		font-size: clamp(1.3rem, 1.8vw, 1.85rem);
 		line-height: 1.35;
-		color: var(--ink-bright);
+		color: var(--text);
 		word-break: break-word;
 	}
 
@@ -684,7 +684,7 @@
 		max-width: 58ch;
 		font-size: 0.92rem;
 		line-height: 1.6;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.question-detail-modal__status-list {
@@ -743,12 +743,12 @@
 		gap: 18px;
 		min-width: 0;
 		padding: 20px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		background: linear-gradient(
 			180deg,
-			color-mix(in srgb, var(--night-deep) 88%, black) 0%,
-			var(--night-deep) 100%
+			color-mix(in srgb, var(--bg) 88%, black) 0%,
+			var(--bg) 100%
 		);
 	}
 
@@ -764,22 +764,22 @@
 	.question-detail-modal__empty-card {
 		margin: 0;
 		padding: 16px;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 8%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 8%, var(--rule-solid));
 		border-radius: 16px;
-		background: color-mix(in srgb, var(--stone-warm) 78%, var(--night-deep));
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--surface) 78%, var(--bg));
+		color: var(--text);
 		line-height: 1.65;
 		word-break: break-word;
 	}
 
 	.question-detail-modal__text-block--muted,
 	.question-detail-modal__empty-card {
-		color: color-mix(in srgb, var(--ink-mid) 88%, white 12%);
+		color: color-mix(in srgb, var(--text-muted) 88%, white 12%);
 	}
 
 	.question-detail-modal__text-block--accent {
-		border-color: color-mix(in srgb, var(--lamp-glow) 20%, var(--stone-edge));
-		background: color-mix(in srgb, var(--lamp-glow) 8%, var(--stone-warm));
+		border-color: color-mix(in srgb, var(--highlight) 20%, var(--rule-solid));
+		background: color-mix(in srgb, var(--highlight) 8%, var(--surface));
 	}
 
 	.question-detail-modal__textarea {
@@ -791,8 +791,8 @@
 
 	.question-detail-modal__textarea:focus {
 		outline: none;
-		border-color: color-mix(in srgb, var(--lamp-glow) 60%, var(--stone-edge));
-		box-shadow: 0 0 0 3px color-mix(in srgb, var(--lamp-glow) 18%, transparent);
+		border-color: color-mix(in srgb, var(--highlight) 60%, var(--rule-solid));
+		box-shadow: 0 0 0 3px color-mix(in srgb, var(--highlight) 18%, transparent);
 	}
 
 	.question-detail-modal__toggle-grid {
@@ -808,10 +808,10 @@
 		gap: 10px;
 		min-height: 48px;
 		padding: 12px 14px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--stone-warm) 74%, var(--night-deep));
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--surface) 74%, var(--bg));
+		color: var(--text-muted);
 		font-size: 0.85rem;
 		font-weight: 650;
 		cursor: pointer;
@@ -822,8 +822,8 @@
 	}
 
 	.question-detail-modal__toggle:hover {
-		border-color: color-mix(in srgb, var(--lamp-glow) 30%, var(--stone-edge));
-		color: var(--ink-bright);
+		border-color: color-mix(in srgb, var(--highlight) 30%, var(--rule-solid));
+		color: var(--text);
 	}
 
 	.question-detail-modal__toggle--warning {
@@ -862,8 +862,8 @@
 	}
 
 	.question-detail-modal__chip--selected {
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		color: color-mix(in srgb, var(--lamp-glow) 82%, white);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
+		color: color-mix(in srgb, var(--highlight) 82%, white);
 	}
 
 	.question-detail-modal__chip-remove {
@@ -896,10 +896,10 @@
 
 	.question-detail-modal__tag-action {
 		padding: 8px 12px;
-		border: 1px dashed color-mix(in srgb, var(--lamp-glow) 20%, var(--stone-edge));
+		border: 1px dashed color-mix(in srgb, var(--highlight) 20%, var(--rule-solid));
 		border-radius: 999px;
 		background: transparent;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 		font-weight: 650;
 		cursor: pointer;
@@ -910,20 +910,20 @@
 	}
 
 	.question-detail-modal__tag-action:hover {
-		border-color: color-mix(in srgb, var(--lamp-glow) 50%, var(--stone-edge));
-		background: color-mix(in srgb, var(--lamp-glow) 10%, transparent);
-		color: color-mix(in srgb, var(--lamp-glow) 82%, white);
+		border-color: color-mix(in srgb, var(--highlight) 50%, var(--rule-solid));
+		background: color-mix(in srgb, var(--highlight) 10%, transparent);
+		color: color-mix(in srgb, var(--highlight) 82%, white);
 	}
 
 	.question-detail-modal__empty {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.84rem;
 		line-height: 1.5;
 	}
 
 	.question-detail-modal__summary-value {
 		font-size: 0.95rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.question-detail-modal__summary-value--wrap {
@@ -951,7 +951,7 @@
 		flex: 1 1 280px;
 		font-size: 0.86rem;
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.question-detail-modal__actions {
@@ -968,15 +968,15 @@
 		gap: 10px;
 		width: 100%;
 		padding: 12px 14px;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 16%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 16%, var(--rule-solid));
 		border-radius: 16px;
-		background: color-mix(in srgb, var(--lamp-glow) 8%, var(--stone-warm));
+		background: color-mix(in srgb, var(--highlight) 8%, var(--surface));
 	}
 
 	.question-detail-modal__confirm-text {
 		font-size: 0.88rem;
 		font-weight: 650;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.question-detail-modal__confirm-actions {
@@ -1023,21 +1023,21 @@
 	}
 
 	.question-detail-modal__button--primary {
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: white;
 	}
 
 	.question-detail-modal__button--secondary,
 	.question-detail-modal__button--outline {
-		border-color: var(--stone-edge);
-		background: color-mix(in srgb, var(--stone-warm) 76%, var(--night-deep));
-		color: var(--ink-bright);
+		border-color: var(--rule-solid);
+		background: color-mix(in srgb, var(--surface) 76%, var(--bg));
+		color: var(--text);
 	}
 
 	.question-detail-modal__button--secondary:hover:not(:disabled),
 	.question-detail-modal__button--outline:hover:not(:disabled) {
-		border-color: color-mix(in srgb, var(--lamp-glow) 35%, var(--stone-edge));
-		color: color-mix(in srgb, var(--lamp-glow) 82%, white);
+		border-color: color-mix(in srgb, var(--highlight) 35%, var(--rule-solid));
+		color: color-mix(in srgb, var(--highlight) 82%, white);
 	}
 
 	@media (max-width: 920px) {

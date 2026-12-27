@@ -2,7 +2,7 @@
 title: 'Stephen A. Smith: The Loudest Voice in Sports Built on a Boyhood of Doubt'
 meta_title: 'Stephen A. Smith Enneagram Type 3: Always Proving'
 persona_title: "Sports Media's Self-Made Thunder"
-description: "Stephen A. Smith built an empire out of volume. But the real story is what he won't say on camera — and the childhood wound that made silence feel like death."
+description: "Stephen A. Smith built an empire out of volume. The real story is what he won't say on camera, and the childhood wound that made silence feel like death."
 author: 'DJ Wayne'
 date: '2026-04-06'
 loc: 'https://9takes.com/personality-analysis/stephen-a-smith'

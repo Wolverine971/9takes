@@ -2,7 +2,7 @@
 title: "Andrew Schulz: The Psychology Behind Comedy's Most Fearless Entrepreneur"
 persona_title: "Comedy's Freedom Addict"
 meta_title: 'Andrew Schulz Enneagram Type 7: Freedom, Comedy, Control'
-description: 'Amazon told Andrew Schulz to cut jokes. He spent his life savings buying the special back and made 3x more. Inside the psychology of never being controlled.'
+description: 'Amazon told Andrew Schulz to cut jokes. He spent his life savings buying the special back and made 3x more. The psychology of never being controlled.'
 author: 'DJ Wayne'
 date: '2026-01-07'
 loc: 'https://9takes.com/personality-analysis/andrew-schulz'

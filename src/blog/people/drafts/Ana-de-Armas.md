@@ -2,7 +2,7 @@
 title: 'Ana de Armas: Enneagram Type 4w5 Analysis'
 meta_title: "Why Ana de Armas Keeps Running From the Spotlight She Chased"
 persona_title: "Hollywood's Beautiful Stranger"
-description: "Ana de Armas left Cuba to be seen and Hollywood to be invisible. Inside the Type 4w5 longing that explains both leaps — and the Vermont cocoon she built last."
+description: 'Ana de Armas left Cuba to be seen and Hollywood to be invisible. The Type 4w5 longing behind both leaps, and the Vermont cocoon she built last.'
 author: 'DJ Wayne'
 date: '2026-06-08'
 loc: 'https://9takes.com/personality-analysis/ana-de-armas'

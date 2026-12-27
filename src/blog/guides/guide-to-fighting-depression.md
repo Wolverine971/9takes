@@ -824,23 +824,23 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 .info-banner {
   display: flex;
   gap: 1rem;
-  background: color-mix(in srgb, var(--data-teal) 10%, var(--stone-warm));
-  border: 1px solid color-mix(in srgb, var(--data-teal) 34%, var(--stone-edge));
-  border-left: 4px solid var(--data-teal);
+  background: color-mix(in srgb, var(--data-accent) 10%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--data-accent) 34%, var(--rule-solid));
+  border-left: 4px solid var(--data-accent);
   border-radius: 12px;
   padding: 1.5rem;
   margin-bottom: 2rem;
 
   &__icon {
     flex-shrink: 0;
-    color: var(--data-cyan);
+    color: var(--highlight);
   }
 
   &__content {
     h3 {
       font-size: 1.1rem;
       font-weight: 600;
-      color: var(--ink-bright);
+      color: var(--text);
       margin: 0 0 0.75rem;
     }
   }
@@ -848,7 +848,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   &__text {
     p {
       font-size: 0.9rem;
-      color: var(--ink-mid);
+      color: var(--text-muted);
       line-height: 1.6;
       margin: 0 0 0.5rem;
 
@@ -858,11 +858,11 @@ Read your type's inner dialogue above. If something resonates, that's your entry
     }
 
     a {
-      color: var(--data-cyan);
+      color: var(--highlight);
       text-decoration: underline;
 
       &:hover {
-        color: var(--data-teal);
+        color: var(--data-accent);
       }
     }
   }
@@ -871,24 +871,24 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 /* Content Section */
 .content-section {
   h2, h3, h4 {
-    color: var(--ink-bright);
+    color: var(--text);
   }
 
   p {
-    color: var(--ink-mid);
+    color: var(--text-muted);
     line-height: 1.7;
     margin-bottom: 1rem;
   }
 
   em {
-    color: var(--lamp-glow);
+    color: var(--highlight);
   }
 }
 
 /* Intro Card */
 .intro-card {
-  background: var(--stone-warm);
-  border: 1px solid var(--stone-edge);
+  background: var(--surface);
+  border: 1px solid var(--rule-solid);
   border-radius: 12px;
   padding: 2rem;
   margin-bottom: 2rem;
@@ -896,13 +896,13 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   h2 {
     font-size: 1.5rem;
     font-weight: 600;
-    color: var(--ink-bright);
+    color: var(--text);
     margin: 0 0 1.5rem;
   }
 
   p {
     font-size: 1rem;
-    color: var(--ink-mid);
+    color: var(--text-muted);
     line-height: 1.7;
     margin-bottom: 1rem;
   }
@@ -910,7 +910,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 
 /* Pattern Flow */
 .pattern-flow {
-  background: var(--stone-mid);
+  background: var(--surface-raised);
   border-radius: 12px;
   padding: 1.5rem;
   margin: 1.5rem 0;
@@ -918,7 +918,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   h3 {
     font-size: 1.1rem;
     font-weight: 600;
-    color: var(--ink-bright);
+    color: var(--text);
     margin: 0 0 1rem;
   }
 }
@@ -953,9 +953,9 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   }
 
   &--paralysis {
-    background: var(--stone-mid);
-    color: var(--ink-mid);
-    border: 1px solid var(--stone-edge);
+    background: var(--surface-raised);
+    color: var(--text-muted);
+    border: 1px solid var(--rule-solid);
   }
 
   &--criticism {
@@ -965,14 +965,14 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   }
 
   &--isolation {
-    background: var(--stone-mid);
-    color: var(--ink-bright);
-    border: 1px solid var(--stone-edge);
+    background: var(--surface-raised);
+    color: var(--text);
+    border: 1px solid var(--rule-solid);
   }
 }
 
 .pattern-arrow {
-  color: var(--ink-dim);
+  color: var(--text-faint);
   font-weight: bold;
 }
 
@@ -1004,19 +1004,19 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 }
 
 .advice-item {
-  background: var(--stone-mid);
+  background: var(--surface-raised);
   border-radius: 8px;
   padding: 1rem;
 
   &__title {
     font-weight: 600;
-    color: var(--ink-bright);
+    color: var(--text);
     margin-bottom: 0.5rem;
   }
 
   &__text {
     font-size: 0.85rem;
-    color: var(--ink-mid);
+    color: var(--text-muted);
     line-height: 1.5;
   }
 }
@@ -1029,13 +1029,13 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   h2 {
     font-size: 1.75rem;
     font-weight: 600;
-    color: var(--ink-bright);
+    color: var(--text);
     margin: 0 0 0.75rem;
   }
 
   p {
     font-size: 1rem;
-    color: var(--ink-mid);
+    color: var(--text-muted);
     max-width: 600px;
     margin: 0 auto;
   }
@@ -1043,17 +1043,17 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 
 /* Type Cards */
 .type-card {
-  background: var(--stone-warm);
-  border: 1px solid var(--stone-edge);
-  border-left: 4px solid var(--lamp-glow);
+  background: var(--surface);
+  border: 1px solid var(--rule-solid);
+  border-left: 4px solid var(--highlight);
   border-radius: 12px;
   padding: 1.5rem;
   margin-bottom: 1.5rem;
   transition: all 0.2s ease;
 
   &:hover {
-    background: var(--stone-mid);
-    border-color: color-mix(in srgb, var(--lamp-glow) 38%, var(--stone-edge));
+    background: var(--surface-raised);
+    border-color: color-mix(in srgb, var(--highlight) 38%, var(--rule-solid));
   }
 
   &__header {
@@ -1065,7 +1065,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
     h3 {
       font-size: 1.25rem;
       font-weight: 600;
-      color: var(--ink-bright);
+      color: var(--text);
       margin: 0;
     }
   }
@@ -1083,9 +1083,9 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   justify-content: center;
   min-width: 4.5rem;
   padding: 0.5rem 1rem;
-  background: var(--lamp-soft);
-  color: var(--lamp-glow);
-  border: 1px solid color-mix(in srgb, var(--lamp-glow) 36%, transparent);
+  background: var(--accent-wash);
+  color: var(--highlight);
+  border: 1px solid color-mix(in srgb, var(--highlight) 36%, transparent);
   border-radius: 9999px;
   font-weight: 700;
   font-size: 0.9rem;
@@ -1094,7 +1094,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 .type-column {
   p {
     font-size: 0.9rem;
-    color: var(--ink-mid);
+    color: var(--text-muted);
     line-height: 1.6;
     margin-bottom: 1rem;
   }
@@ -1192,15 +1192,15 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 
 /* Action Box */
 .action-box {
-  background: var(--lamp-soft);
-  border: 1px solid color-mix(in srgb, var(--lamp-glow) 32%, transparent);
+  background: var(--accent-wash);
+  border: 1px solid color-mix(in srgb, var(--highlight) 32%, transparent);
   border-radius: 8px;
   padding: 1rem;
 
   h5 {
     font-size: 0.9rem;
     font-weight: 600;
-    color: var(--lamp-glow);
+    color: var(--highlight);
     margin: 0 0 0.75rem;
   }
 
@@ -1212,7 +1212,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 
   li {
     font-size: 0.85rem;
-    color: var(--ink-bright);
+    color: var(--text);
     line-height: 1.5;
     margin-bottom: 0.375rem;
   }
@@ -1220,8 +1220,8 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 
 /* Help Section */
 .help-section {
-  background: var(--stone-warm);
-  border: 1px solid var(--stone-edge);
+  background: var(--surface);
+  border: 1px solid var(--rule-solid);
   border-radius: 12px;
   padding: 2rem;
   margin: 2rem 0;
@@ -1229,7 +1229,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   h2 {
     font-size: 1.5rem;
     font-weight: 600;
-    color: var(--ink-bright);
+    color: var(--text);
     margin: 0 0 1.5rem;
   }
 }
@@ -1251,7 +1251,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
     }
 
     &--self {
-      color: var(--lamp-glow);
+      color: var(--highlight);
     }
   }
 }
@@ -1263,20 +1263,20 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 }
 
 .help-item {
-  background: var(--stone-mid);
+  background: var(--surface-raised);
   border-radius: 8px;
   padding: 1rem;
 
   h4 {
     font-size: 0.95rem;
     font-weight: 600;
-    color: var(--ink-bright);
+    color: var(--text);
     margin: 0 0 0.375rem;
   }
 
   p {
     font-size: 0.85rem;
-    color: var(--ink-mid);
+    color: var(--text-muted);
     line-height: 1.5;
     margin: 0;
   }
@@ -1284,8 +1284,8 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 
 /* Experiment Section */
 .experiment-section {
-  background: var(--stone-warm);
-  border: 1px solid var(--stone-edge);
+  background: var(--surface);
+  border: 1px solid var(--rule-solid);
   border-radius: 12px;
   padding: 2rem;
   margin: 2rem 0;
@@ -1294,13 +1294,13 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   h2 {
     font-size: 1.5rem;
     font-weight: 600;
-    color: var(--ink-bright);
+    color: var(--text);
     margin: 0 0 1rem;
   }
 
   &__intro, &__text {
     font-size: 1rem;
-    color: var(--ink-mid);
+    color: var(--text-muted);
     line-height: 1.7;
     max-width: 700px;
     margin: 0 auto 1.5rem;
@@ -1308,8 +1308,8 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 }
 
 .experiment-box {
-  background: var(--lamp-soft);
-  border: 1px solid color-mix(in srgb, var(--lamp-glow) 36%, transparent);
+  background: var(--accent-wash);
+  border: 1px solid color-mix(in srgb, var(--highlight) 36%, transparent);
   border-radius: 8px;
   padding: 1.5rem;
   margin: 1.5rem auto;
@@ -1318,20 +1318,20 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   h3 {
     font-size: 1.1rem;
     font-weight: 600;
-    color: var(--lamp-glow);
+    color: var(--highlight);
     margin: 0 0 0.75rem;
   }
 
   p {
     font-size: 0.95rem;
-    color: var(--ink-bright);
+    color: var(--text);
     line-height: 1.6;
     margin: 0;
   }
 }
 
 .experiment-quote {
-  background: var(--stone-mid);
+  background: var(--surface-raised);
   border-radius: 8px;
   padding: 1.5rem;
   max-width: 500px;
@@ -1340,7 +1340,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   p {
     font-size: 1rem;
     font-weight: 500;
-    color: var(--ink-bright);
+    color: var(--text);
     margin: 0;
   }
 }
@@ -1348,9 +1348,9 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 /* Type Scenarios */
 .type-scenario {
   font-style: italic;
-  color: var(--ink-mid);
-  background: var(--stone-mid);
-  border-left: 3px solid color-mix(in srgb, var(--lamp-glow) 42%, var(--stone-edge));
+  color: var(--text-muted);
+  background: var(--surface-raised);
+  border-left: 3px solid color-mix(in srgb, var(--highlight) 42%, var(--rule-solid));
   padding: 0.75rem 1rem;
   margin: 0.75rem 0 1rem;
   border-radius: 0 8px 8px 0;
@@ -1360,8 +1360,8 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 
 /* Body Section */
 .body-section {
-  background: var(--stone-warm);
-  border: 1px solid var(--stone-edge);
+  background: var(--surface);
+  border: 1px solid var(--rule-solid);
   border-radius: 12px;
   padding: 2rem;
   margin: 2rem 0;
@@ -1369,12 +1369,12 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   h2 {
     font-size: 1.5rem;
     font-weight: 600;
-    color: var(--ink-bright);
+    color: var(--text);
     margin: 0 0 1rem;
   }
 
   > p {
-    color: var(--ink-mid);
+    color: var(--text-muted);
     line-height: 1.7;
     margin-bottom: 1.5rem;
   }
@@ -1388,20 +1388,20 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 }
 
 .body-item {
-  background: var(--stone-mid);
+  background: var(--surface-raised);
   border-radius: 8px;
   padding: 1.25rem;
 
   h4 {
     font-size: 0.95rem;
     font-weight: 600;
-    color: var(--ink-bright);
+    color: var(--text);
     margin: 0 0 0.5rem;
   }
 
   p {
     font-size: 0.875rem;
-    color: var(--ink-mid);
+    color: var(--text-muted);
     line-height: 1.6;
     margin: 0;
   }
@@ -1409,7 +1409,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 
 /* Escalation Section */
 .escalation-section {
-  background: color-mix(in srgb, var(--error) 8%, var(--stone-warm));
+  background: color-mix(in srgb, var(--error) 8%, var(--surface));
   border: 1px solid color-mix(in srgb, var(--error) 34%, transparent);
   border-radius: 12px;
   padding: 2rem;
@@ -1418,12 +1418,12 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   h2 {
     font-size: 1.3rem;
     font-weight: 600;
-    color: var(--ink-bright);
+    color: var(--text);
     margin: 0 0 1rem;
   }
 
   > p {
-    color: var(--ink-mid);
+    color: var(--text-muted);
     line-height: 1.7;
     margin-bottom: 1rem;
   }
@@ -1438,7 +1438,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
     position: relative;
     padding-left: 1.5rem;
     margin-bottom: 0.75rem;
-    color: var(--ink-mid);
+    color: var(--text-muted);
     font-size: 0.95rem;
     line-height: 1.5;
 
@@ -1458,7 +1458,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   padding: 1rem 1.25rem;
 
   p {
-    color: var(--ink-bright);
+    color: var(--text);
     font-size: 0.9rem;
     margin: 0 0 0.5rem;
 
@@ -1470,8 +1470,8 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 
 /* Progress Box */
 .progress-box {
-  background: color-mix(in srgb, var(--data-teal) 8%, var(--stone-warm));
-  border: 1px solid color-mix(in srgb, var(--data-teal) 34%, transparent);
+  background: color-mix(in srgb, var(--data-accent) 8%, var(--surface));
+  border: 1px solid color-mix(in srgb, var(--data-accent) 34%, transparent);
   border-radius: 12px;
   padding: 1.5rem;
   margin: 1.5rem 0 0;
@@ -1479,12 +1479,12 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   h3 {
     font-size: 1.1rem;
     font-weight: 600;
-    color: var(--data-cyan);
+    color: var(--highlight);
     margin: 0 0 0.75rem;
   }
 
   p {
-    color: var(--ink-mid);
+    color: var(--text-muted);
     font-size: 0.95rem;
     line-height: 1.6;
     margin: 0 0 0.75rem;
@@ -1499,7 +1499,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
     padding-left: 1.25rem;
 
     li {
-      color: var(--ink-mid);
+      color: var(--text-muted);
       font-size: 0.9rem;
       line-height: 1.6;
       margin-bottom: 0.5rem;
@@ -1509,7 +1509,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 
 /* CTA Section */
 .cta-section {
-  background: var(--lamp-glow);
+  background: var(--highlight);
   border-radius: 12px;
   padding: 2rem;
   margin: 2rem 0;
@@ -1525,8 +1525,8 @@ Read your type's inner dialogue above. If something resonates, that's your entry
 .cta-button {
   display: inline-block;
   padding: 0.875rem 2rem;
-  background: var(--night-deep);
-  color: var(--marble-pure);
+  background: var(--bg);
+  color: var(--text);
   border: 1px solid color-mix(in srgb, var(--text-on-primary) 28%, transparent);
   font-weight: 600;
   font-size: 0.95rem;
@@ -1535,7 +1535,7 @@ Read your type's inner dialogue above. If something resonates, that's your entry
   transition: all 0.2s ease;
 
   &:hover {
-    background: var(--stone-mid);
+    background: var(--surface-raised);
   }
 }
 

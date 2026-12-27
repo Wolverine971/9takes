@@ -66,12 +66,12 @@
 
 	const statusColors: Record<string, string> = {
 		scheduled: 'var(--warning)',
-		confirmed: 'var(--data-teal)',
+		confirmed: 'var(--data-accent)',
 		in_progress: 'var(--success)',
-		completed: 'var(--ink-dim)',
+		completed: 'var(--text-faint)',
 		cancelled: 'var(--error)',
 		no_show: 'var(--error)',
-		rescheduled: 'var(--ink-mid)'
+		rescheduled: 'var(--text-muted)'
 	};
 </script>
 
@@ -167,7 +167,7 @@
 							<span class="session-duration">{session.duration_minutes} min</span>
 							<span
 								class="session-status"
-								style="--status-color: {statusColors[session.status ?? ''] || 'var(--ink-dim)'}"
+								style="--status-color: {statusColors[session.status ?? ''] || 'var(--text-faint)'}"
 							>
 								{session.status?.replace('_', ' ')}
 							</span>
@@ -216,7 +216,7 @@
 		justify-content: space-between;
 		gap: 1rem;
 		margin-top: 1rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.85rem;
 	}
 
@@ -230,7 +230,7 @@
 	}
 
 	.subtitle {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 		font-size: 0.875rem;
 	}
@@ -245,8 +245,8 @@
 	.stat-btn {
 		flex: 1;
 		padding: 0.75rem;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		cursor: pointer;
 		text-align: center;
@@ -254,24 +254,24 @@
 	}
 
 	.stat-btn:hover {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.stat-btn.active {
 		background: rgba(99, 102, 241, 0.1);
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.stat-num {
 		display: block;
 		font-size: 1.25rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.stat-label {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	/* Filters */
@@ -289,15 +289,15 @@
 
 	.filter-group label {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.filter-group select {
 		padding: 0.5rem 0.75rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 0.875rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	/* Sessions List */
@@ -312,8 +312,8 @@
 		align-items: center;
 		gap: 1.5rem;
 		padding: 1rem;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 	}
 
@@ -331,16 +331,16 @@
 		display: block;
 		font-weight: 600;
 		font-size: 0.875rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.session-date.highlight {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.session-time {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.session-main {
@@ -356,17 +356,17 @@
 
 	.client-name {
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-decoration: none;
 	}
 
 	.client-name:hover {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.type-badge {
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
+		color: var(--highlight);
 		padding: 0.0625rem 0.375rem;
 		border-radius: 4px;
 		font-size: 0.7rem;
@@ -402,12 +402,12 @@
 	.session-type {
 		font-size: 0.8rem;
 		text-transform: capitalize;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.session-duration {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.session-status {
@@ -428,14 +428,14 @@
 	.empty-state {
 		text-align: center;
 		padding: 3rem;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 	}
 
 	.empty-state p {
 		margin: 0 0 1rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	/* Button visuals now owned by the Button atom. */

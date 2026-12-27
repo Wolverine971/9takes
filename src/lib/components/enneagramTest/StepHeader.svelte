@@ -42,11 +42,11 @@
 	.seg {
 		height: 3px;
 		border-radius: 4px;
-		background: var(--stone-mid);
+		background: var(--surface-raised);
 	}
 
 	.seg.on {
-		background: var(--lamp-glow);
+		background: var(--highlight);
 	}
 
 	.step-row {
@@ -63,7 +63,7 @@
 		font-weight: 600;
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.back {
@@ -71,7 +71,7 @@
 		padding: 0.35rem 0;
 		border: 0;
 		background: none;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font: inherit;
 		font-size: 0.9rem;
 		cursor: pointer;
@@ -79,6 +79,6 @@
 
 	.back:hover,
 	.back:focus-visible {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 </style>

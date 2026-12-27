@@ -354,7 +354,7 @@
 
 		h2 {
 			font-size: 1.25rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 
@@ -376,16 +376,16 @@
 	}
 
 	.selected-question {
-		background: var(--night-deep);
+		background: var(--bg);
 		padding: 1rem;
 		border-radius: 4px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		margin-bottom: 1.5rem;
 
 		h3 {
 			margin-bottom: 0.5rem;
 			font-size: 1rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 
 		p {
@@ -399,10 +399,10 @@
 	}
 
 	.statistics {
-		background: var(--night-deep);
+		background: var(--bg);
 		padding: 1rem;
 		border-radius: 4px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		margin-bottom: 1.5rem;
 
 		h2 {
@@ -422,7 +422,7 @@
 
 			.stat-label {
 				font-weight: 500;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 				margin-bottom: 0.25rem;
 			}
 
@@ -442,7 +442,7 @@
 	}
 
 	.info-message {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-style: italic;
 		margin: 0.5rem 0 0;
 	}

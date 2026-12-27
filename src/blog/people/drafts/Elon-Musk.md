@@ -1,7 +1,7 @@
 ---
 title: 'Elon Musk: The Type 5 Who Can Debug Anything Except People'
 meta_title: "Elon Musk's Enneagram Type: Why He Debugs Systems, Not People"
-description: "Elon Musk rebuilds rockets, companies and AI labs after every failure. Why this Type 5 can debug almost any system but keeps arguing with the people who pay the cost."
+description: 'Elon Musk rebuilds rockets, companies and AI labs after every failure. Why this Type 5 can debug almost any system but argues with those who pay the cost.'
 head_term_exception: 'Persona title retained after July 2026 corpus test found keyword titles convert worse'
 persona_title: "Technology's Apocalyptic Engineer"
 author: 'DJ Wayne'

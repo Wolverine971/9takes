@@ -1,7 +1,7 @@
 ---
 title: 'Enneagram Type 6: Loyalist - Search for Solid Ground'
 meta_title: "Why You Can't Stop Worrying (Type 6 Anxiety Patterns)"
-description: "Can't quiet the 'what if' spiral even when everything's fine? That's Type 6. Learn why your mind catastrophizes, why trust feels impossible, and how to stop worst-case thinking."
+description: "Can't quiet the 'what if' spiral even when everything's fine? That's Type 6. Why your mind catastrophizes, why trust is hard, and how to break the loop."
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-6'

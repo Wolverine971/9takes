@@ -2,7 +2,7 @@
 title: 'Jon Bernthal: The Psychology Behind His Intense Roles'
 meta_title: 'Why Jon Bernthal Only Plays Broken Protectors'
 persona_title: "Hollywood's Tender Brawler"
-description: "14 broken noses, jail at 17, sober at 30. Inside the psychology that makes Jon Bernthal one of Hollywood's most compelling actors and a textbook Enneagram Type 8."
+description: "14 broken noses, jail at 17, sober at 30. The psychology that makes Jon Bernthal one of Hollywood's most compelling actors and an Enneagram Type 8."
 author: 'DJ Wayne'
 date: '2026-04-12'
 loc: 'https://9takes.com/personality-analysis/jon-bernthal'

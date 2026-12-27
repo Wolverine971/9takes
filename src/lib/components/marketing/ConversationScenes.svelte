@@ -152,7 +152,7 @@
 		aspect-ratio: 2;
 		overflow: hidden;
 		border-radius: 16px;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 	}
 	.scene-stage img {
 		position: absolute;

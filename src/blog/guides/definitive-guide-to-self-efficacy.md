@@ -1,6 +1,6 @@
 ---
 title: "Why You Don't Believe in Yourself (And How to Fix It in 30 Days)"
-description: "Two people with identical skills, different outcomes — one acts, the other doesn't. Bandura called the gap self-efficacy. Here's the 30-day plan to close yours, built on the four sources he identified in 1977."
+description: "Two people, identical skills: one acts, the other doesn't. Bandura called the gap self-efficacy. A 30-day plan to close yours, built on his four sources."
 author: 'DJ Wayne'
 date: '2023-08-31'
 loc: 'https://9takes.com/how-to-guides/definitive-guide-to-self-efficacy'

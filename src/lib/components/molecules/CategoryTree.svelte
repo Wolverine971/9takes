@@ -27,13 +27,13 @@
 <div class="category-item mb-2">
 	<div
 		role="button"
-		class="flex cursor-pointer items-center rounded-md p-2 hover:bg-[var(--stone-mid)]"
+		class="flex cursor-pointer items-center rounded-md p-2 hover:bg-[var(--surface-raised)]"
 		onclick={toggleExpand}
 		onkeydown={(e) => e.key === 'Enter' && toggleExpand()}
 		tabindex="0"
 	>
 		{#if category.children && category.children.length > 0}
-			<span class="mr-2 text-[var(--ink-mid)]">
+			<span class="mr-2 text-[var(--text-muted)]">
 				{expanded ? '▼' : '►'}
 			</span>
 		{/if}

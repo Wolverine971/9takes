@@ -597,9 +597,9 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 		gap: 0.5rem 1.5rem;
 		margin: 1.25rem 0 2rem;
 		padding: 0.75rem 0;
-		border-top: 1px solid var(--stone-edge);
-		border-bottom: 1px solid var(--stone-edge);
-		color: var(--ink-dim);
+		border-top: 1px solid var(--rule-solid);
+		border-bottom: 1px solid var(--rule-solid);
+		color: var(--text-faint);
 		font-family: var(--font-mono);
 		font-size: 0.72rem;
 		letter-spacing: 0.06em;
@@ -608,7 +608,7 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 
 	.lead {
 		margin-top: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: clamp(1.25rem, 3vw, 1.55rem);
 		font-weight: 650;
 		line-height: 1.35;
@@ -618,9 +618,9 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	.core-thesis {
 		margin: 2rem 0 2.5rem;
 		padding: 1.25rem 1.5rem;
-		border-left: 4px solid var(--lamp-glow);
+		border-left: 4px solid var(--highlight);
 		border-radius: 0 0.625rem 0.625rem 0;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.core-thesis span,
@@ -634,7 +634,7 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	}
 
 	.core-thesis span {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.core-thesis p {
@@ -659,20 +659,20 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	}
 
 	.stage-definition {
-		--stage-accent: var(--ink-mid);
+		--stage-accent: var(--text-muted);
 		padding: 1.1rem 1.2rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-top: 3px solid var(--stage-accent);
 		border-radius: 1rem;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 	}
 
 	.stage-definition[data-stage='fear'] {
-		--stage-accent: var(--lamp-glow);
+		--stage-accent: var(--highlight);
 	}
 
 	.stage-definition[data-stage='defense'] {
-		--stage-accent: var(--data-teal);
+		--stage-accent: var(--data-accent);
 	}
 
 	.stage-definition[data-stage='backfire'] {
@@ -696,7 +696,7 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 
 	.stage-definition p {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.92rem;
 		line-height: 1.55;
 	}
@@ -704,14 +704,14 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	.clarifier {
 		margin: 2rem 0;
 		padding: 1.25rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 	}
 
 	.clarifier figcaption {
 		margin-bottom: 1rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.clarifier-flow {
@@ -726,21 +726,21 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 		align-content: start;
 		gap: 0.4rem;
 		padding: 0.9rem;
-		border-top: 3px solid var(--ink-mid);
+		border-top: 3px solid var(--text-muted);
 		border-radius: 0.625rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.clarifier-node--fear {
-		border-top-color: var(--lamp-glow);
+		border-top-color: var(--highlight);
 	}
 
 	.clarifier-node--defense {
-		border-top-color: var(--data-teal);
+		border-top-color: var(--data-accent);
 	}
 
 	.clarifier-node span {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: var(--font-mono);
 		font-size: 0.65rem;
 		font-weight: 600;
@@ -757,7 +757,7 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 		display: grid;
 		max-width: 5rem;
 		place-items: center;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: var(--font-mono);
 		font-size: 0.58rem;
 		line-height: 1.35;
@@ -774,9 +774,9 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	.distinction-list p {
 		margin: 0;
 		padding: 0.85rem 1rem;
-		border-left: 3px solid var(--data-teal);
-		background: color-mix(in srgb, var(--data-teal) 5%, var(--night-mid));
-		color: var(--ink-mid);
+		border-left: 3px solid var(--data-accent);
+		background: color-mix(in srgb, var(--data-accent) 5%, var(--bg-alt));
+		color: var(--text-muted);
 		font-size: 0.95rem;
 	}
 
@@ -789,7 +789,7 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	}
 
 	.type-section-header > span {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.type-section-header h2 {
@@ -798,23 +798,23 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	}
 
 	.type-section-header p {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.type-distinction {
 		margin: -1.5rem 0 0;
 		padding: 1rem 1.15rem;
-		border-left: 3px solid var(--stone-edge);
-		color: var(--ink-mid);
+		border-left: 3px solid var(--rule-solid);
+		color: var(--text-muted);
 		font-size: 0.95rem;
 		line-height: 1.55;
 	}
 
 	.scope-note {
 		padding: 1.25rem 1.5rem;
-		border: 1px solid color-mix(in srgb, var(--data-teal) 30%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--data-accent) 30%, var(--rule-solid));
 		border-radius: 1rem;
-		background: color-mix(in srgb, var(--data-teal) 5%, var(--night-mid));
+		background: color-mix(in srgb, var(--data-accent) 5%, var(--bg-alt));
 	}
 
 	.scope-note h2 {
@@ -837,9 +837,9 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 		overflow: hidden;
 		margin: 1.5rem 0;
 		padding: 0;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-edge);
+		background: var(--rule-solid);
 		list-style: none;
 	}
 
@@ -847,13 +847,13 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 		position: relative;
 		min-width: 0;
 		padding: 1rem;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 	}
 
 	.reflection-chain span {
 		display: block;
 		margin-bottom: 0.85rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: var(--font-mono);
 		font-size: 0.68rem;
 	}
@@ -865,23 +865,23 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 
 	.reflection-chain p {
 		margin: 0.35rem 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 		line-height: 1.45;
 	}
 
 	.closing-line {
 		padding: 1rem 1.15rem;
-		border-left: 4px solid var(--lamp-glow);
-		background: var(--stone-warm);
+		border-left: 4px solid var(--highlight);
+		background: var(--surface);
 	}
 
 	.arrow-chart-wrap {
 		overflow-x: auto;
 		margin: 1.75rem 0;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 	}
 
 	.arrow-chart {
@@ -894,7 +894,7 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 
 	.arrow-chart caption {
 		padding: 1rem 1.15rem 0.5rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: var(--font-mono);
 		font-size: 0.7rem;
 		font-weight: 600;
@@ -906,13 +906,13 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	.arrow-chart th,
 	.arrow-chart td {
 		padding: 0.75rem 1rem;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 		text-align: left;
 		vertical-align: top;
 	}
 
 	.arrow-chart thead th {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: var(--font-mono);
 		font-size: 0.68rem;
 		font-weight: 600;
@@ -927,12 +927,12 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	}
 
 	.arrow-chart td {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.arrow-chart td strong {
 		display: block;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-family: var(--font-mono);
 	}
 
@@ -941,7 +941,7 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	}
 
 	.arrow-chart td:nth-child(3) strong {
-		color: var(--data-teal);
+		color: var(--data-accent);
 	}
 
 	.stress-arrow {
@@ -951,10 +951,10 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 		align-items: start;
 		margin: 1.75rem 0 0;
 		padding: 1.25rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-left: 4px solid var(--error-text);
 		border-radius: 0 1rem 1rem 0;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 	}
 
 	.arrow-diagram {
@@ -962,7 +962,7 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 		height: auto;
 		padding: 0.35rem;
 		border-radius: 0.625rem;
-		background: var(--marble-warm);
+		background: var(--text-soft);
 	}
 
 	.stress-arrow-body .arrow-label {
@@ -982,7 +982,7 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 
 	.stress-arrow-body p,
 	.stress-arrow-body li {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.95rem;
 		line-height: 1.55;
 	}
@@ -1000,12 +1000,12 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 	.stress-arrow-body .arrow-growth {
 		padding: 0.7rem 0.9rem;
 		border-radius: 0.625rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.stress-arrow-body .arrow-growth {
 		margin-bottom: 0;
-		border-left: 3px solid var(--data-teal);
+		border-left: 3px solid var(--data-accent);
 	}
 
 	.stress-faq h3 {
@@ -1016,13 +1016,13 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 
 	.stress-faq p {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.related-reading {
 		margin: 4rem 0 1rem;
 		padding-top: 2rem;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 	}
 
 	.related-reading ul {
@@ -1104,7 +1104,7 @@ Each Enneagram type has a stress point: the type whose least healthy habits it t
 
 		.arrow-chart tr {
 			padding: 0.85rem 1rem;
-			border-top: 1px solid var(--stone-edge);
+			border-top: 1px solid var(--rule-solid);
 		}
 
 		.arrow-chart caption {

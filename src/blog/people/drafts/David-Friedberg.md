@@ -2,7 +2,7 @@
 title: 'David Friedberg: The Mind That Follows Data Past Its Own Heart'
 meta_title: "David Friedberg: Why He Sold His Climate Company to Monsanto"
 persona_title: "Silicon Valley's Quiet Systems Builder"
-description: "David Friedberg's father called Monsanto evil. His son sold them a billion-dollar company anyway. Inside the mind of the All-In podcast's Sultan of Science."
+description: "David Friedberg's father called Monsanto evil. His son sold them a billion-dollar company anyway. Inside the mind of All-In's Sultan of Science."
 author: 'DJ Wayne'
 date: '2026-02-20'
 loc: 'https://9takes.com/personality-analysis/david-friedberg'

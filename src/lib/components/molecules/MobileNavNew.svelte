@@ -351,11 +351,11 @@
 		transition: background-color 0.2s ease;
 
 		&:hover {
-			background-color: var(--lamp-soft);
+			background-color: var(--accent-wash);
 		}
 
 		&:focus {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: 2px;
 		}
 	}
@@ -374,7 +374,7 @@
 	.line {
 		width: 100%;
 		height: 2px;
-		background-color: var(--ink-bright);
+		background-color: var(--text);
 		border-radius: 9999px;
 		transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
 		transform-origin: center;
@@ -410,7 +410,7 @@
 
 	/* Navigation Panel */
 	.mobile-nav-panel {
-		background-color: var(--stone-warm);
+		background-color: var(--surface);
 		width: 320px;
 		max-width: 85vw;
 		/* dvh: with 100vh the bottom actions (Login/Register) sat behind the
@@ -431,13 +431,13 @@
 		align-items: center;
 		justify-content: space-between;
 		padding: 1.5rem 1.25rem 1rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 	}
 
 	.nav-title {
 		font-size: 1.25rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0;
 	}
 
@@ -446,19 +446,19 @@
 		border: none;
 		cursor: pointer;
 		padding: 8px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		border-radius: 0.625rem;
 		transition:
 			background-color 0.2s ease,
 			color 0.2s ease;
 
 		&:hover {
-			background-color: var(--stone-mid);
-			color: var(--ink-bright);
+			background-color: var(--surface-raised);
+			color: var(--text);
 		}
 
 		&:focus {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: 2px;
 		}
 	}
@@ -488,7 +488,7 @@
 		display: block;
 		padding: 0.875rem 1.25rem;
 		background: transparent;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-decoration: none;
 		font-family: var(--font-mono);
 		font-size: 1.125rem;
@@ -501,19 +501,19 @@
 		border-left: 3px solid transparent;
 
 		&:hover {
-			background-color: var(--stone-mid);
-			color: var(--lamp-glow);
+			background-color: var(--surface-raised);
+			color: var(--highlight);
 		}
 
 		&.active {
-			background-color: var(--lamp-soft);
-			color: var(--lamp-glow);
-			border-left-color: var(--lamp-glow);
+			background-color: var(--accent-wash);
+			color: var(--highlight);
+			border-left-color: var(--highlight);
 			font-weight: 600;
 		}
 
 		&:focus {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: -2px;
 		}
 	}
@@ -524,7 +524,7 @@
 		margin-left: 0.5rem;
 		padding: 0.15rem 0.45rem;
 		border-radius: 999px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: var(--text-on-primary);
 		font-size: 0.6875rem;
 		font-weight: 700;
@@ -547,7 +547,7 @@
 		align-items: center;
 		justify-content: space-between;
 		padding: 0.875rem 1.25rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1.125rem;
 		font-weight: 500;
 		cursor: pointer;
@@ -555,19 +555,19 @@
 		text-align: left;
 
 		&:hover {
-			background-color: var(--stone-mid);
-			color: var(--lamp-glow);
+			background-color: var(--surface-raised);
+			color: var(--highlight);
 		}
 
 		&:focus {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: -2px;
 		}
 	}
 
 	.dropdown-arrow {
 		transition: transform 0.3s ease;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 
 		&.rotated {
 			transform: rotate(180deg);
@@ -578,8 +578,8 @@
 		list-style: none;
 		margin: 0;
 		padding: 0;
-		background-color: var(--night-mid);
-		border-top: 1px solid var(--stone-edge);
+		background-color: var(--bg-alt);
+		border-top: 1px solid var(--rule-solid);
 	}
 
 	.submenu-item {
@@ -590,7 +590,7 @@
 	.submenu-link {
 		display: block;
 		padding: 0.75rem 1.25rem 0.75rem 2.5rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-decoration: none;
 		font-size: 1rem;
 		font-weight: 400;
@@ -598,19 +598,19 @@
 		border-left: 3px solid transparent;
 
 		&:hover {
-			background-color: var(--stone-mid);
-			color: var(--lamp-glow);
+			background-color: var(--surface-raised);
+			color: var(--highlight);
 		}
 
 		&.active {
-			background-color: var(--lamp-soft);
-			color: var(--lamp-glow);
-			border-left-color: var(--lamp-glow);
+			background-color: var(--accent-wash);
+			color: var(--highlight);
+			border-left-color: var(--highlight);
 			font-weight: 500;
 		}
 
 		&:focus {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: -2px;
 		}
 	}
@@ -619,7 +619,7 @@
 	.nav-actions {
 		padding: 1rem 1.25rem;
 		padding-bottom: calc(1rem + env(safe-area-inset-bottom, 0px));
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 		display: flex;
 		flex-direction: column;
 		gap: 0.75rem;
@@ -629,25 +629,25 @@
 		display: block;
 		width: 100%;
 		padding: 0.875rem 1.25rem;
-		background-color: var(--stone-warm);
-		color: var(--ink-bright);
+		background-color: var(--surface);
+		color: var(--text);
 		text-align: center;
 		text-decoration: none;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 22%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 22%, var(--rule-solid));
 		border-radius: 0.625rem;
 		font-weight: 600;
 		font-size: 1rem;
 		transition: all 0.2s ease;
 
 		&:hover {
-			background-color: color-mix(in srgb, var(--lamp-glow) 10%, var(--stone-warm));
-			border-color: color-mix(in srgb, var(--lamp-glow) 40%, var(--stone-edge));
+			background-color: color-mix(in srgb, var(--highlight) 10%, var(--surface));
+			border-color: color-mix(in srgb, var(--highlight) 40%, var(--rule-solid));
 		}
 
 		&.active {
-			background-color: color-mix(in srgb, var(--lamp-glow) 12%, var(--stone-warm));
-			border-color: color-mix(in srgb, var(--lamp-glow) 48%, var(--stone-edge));
-			color: var(--lamp-glow);
+			background-color: color-mix(in srgb, var(--highlight) 12%, var(--surface));
+			border-color: color-mix(in srgb, var(--highlight) 48%, var(--rule-solid));
+			color: var(--highlight);
 		}
 	}
 
@@ -655,7 +655,7 @@
 		display: block;
 		width: 100%;
 		padding: 0.875rem 1.25rem;
-		background-color: var(--lamp-glow);
+		background-color: var(--highlight);
 		color: var(--text-on-primary);
 		text-align: center;
 		text-decoration: none;
@@ -665,12 +665,12 @@
 		transition: all 0.2s ease;
 
 		&:hover {
-			background-color: var(--lamp-glow);
+			background-color: var(--highlight);
 			transform: translateY(-1px);
 		}
 
 		&:focus {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: 2px;
 		}
 	}

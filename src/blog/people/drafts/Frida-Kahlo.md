@@ -2,7 +2,7 @@
 title: 'Frida Kahlo: The Artist Who Hid Her Body and Exposed Her Soul'
 meta_title: 'Why Frida Kahlo Dressed to Hide What She Painted to Reveal'
 persona_title: "Art's Unfinished Self-Portrait"
-description: "Frida Kahlo hid her broken body behind elaborate costumes while exposing her broken soul on canvas. Inside the psychology of art history's most honest liar."
+description: "Frida Kahlo hid her broken body behind elaborate costumes and exposed her broken soul on canvas. The psychology of art history's most honest liar."
 author: 'DJ Wayne'
 date: '2026-04-06'
 loc: 'https://9takes.com/personality-analysis/frida-kahlo'

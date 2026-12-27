@@ -835,14 +835,14 @@
 
 	.back-link {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-decoration: none;
 		margin-bottom: 0.25rem;
 		display: inline-block;
 	}
 
 	.back-link:hover {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.page-header h1 {
@@ -851,7 +851,7 @@
 	}
 
 	.client-email {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0.25rem 0 0;
 		font-size: 0.875rem;
 	}
@@ -864,8 +864,8 @@
 
 	/* Section Cards */
 	.section-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 1rem;
 		margin-bottom: 1rem;
@@ -901,7 +901,7 @@
 	.subsection-title {
 		font-size: 0.75rem;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 1rem 0 0.5rem;
 		letter-spacing: 0.5px;
 	}
@@ -928,7 +928,7 @@
 	.info-label {
 		font-size: 0.7rem;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		letter-spacing: 0.5px;
 	}
 
@@ -949,8 +949,8 @@
 	}
 
 	.status-prospect {
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
+		color: var(--highlight);
 	}
 	.status-intake_sent {
 		background: color-mix(in srgb, var(--warning) 12%, transparent);
@@ -961,16 +961,16 @@
 		color: var(--success-text);
 	}
 	.status-active {
-		background: color-mix(in srgb, var(--data-teal) 14%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 14%, transparent);
+		color: var(--highlight);
 	}
 	.status-completed {
-		background: color-mix(in srgb, var(--ink-dim) 14%, transparent);
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--text-faint) 14%, transparent);
+		color: var(--text-muted);
 	}
 	.status-paused {
-		background: color-mix(in srgb, var(--ink-dim) 12%, transparent);
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--text-faint) 12%, transparent);
+		color: var(--text-muted);
 	}
 	.status-churned {
 		background: color-mix(in srgb, var(--error) 12%, transparent);
@@ -998,8 +998,8 @@
 	}
 
 	.type-badge {
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
+		color: var(--highlight);
 		padding: 0.125rem 0.5rem;
 		border-radius: 4px;
 		font-weight: 600;
@@ -1016,7 +1016,7 @@
 	}
 
 	.unknown {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.875rem;
 	}
 
@@ -1041,33 +1041,33 @@
 		color: var(--warning);
 	}
 	.intake-sent {
-		background: color-mix(in srgb, var(--data-teal) 14%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 14%, transparent);
+		color: var(--highlight);
 	}
 	.intake-completed {
 		background: color-mix(in srgb, var(--success) 12%, transparent);
 		color: var(--success-text);
 	}
 	.intake-reviewed {
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
+		color: var(--highlight);
 	}
 
 	.intake-date {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.intake-link-section {
 		margin-top: 0.75rem;
 		padding: 0.75rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
 	}
 
 	.intake-link-label {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0 0 0.5rem;
 	}
 
@@ -1080,8 +1080,8 @@
 	.intake-link {
 		flex: 1;
 		padding: 0.375rem 0.5rem;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 4px;
 		font-size: 0.75rem;
 		overflow: hidden;
@@ -1099,7 +1099,7 @@
 		font-size: 0.75rem;
 		font-weight: 600;
 		margin: 0 0 0.25rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.response-item p {
@@ -1119,7 +1119,7 @@
 		align-items: center;
 		gap: 1rem;
 		padding: 0.5rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
 	}
 
@@ -1140,7 +1140,7 @@
 
 	.session-time {
 		font-size: 0.7rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.session-info {
@@ -1158,7 +1158,7 @@
 
 	.session-duration {
 		font-size: 0.7rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.session-status {
@@ -1169,7 +1169,7 @@
 
 	.session-link {
 		font-size: 0.75rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 	}
 
@@ -1182,13 +1182,13 @@
 
 	.note-item {
 		padding: 0.75rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
-		border-left: 3px solid var(--stone-warm);
+		border-left: 3px solid var(--surface);
 	}
 
 	.note-observation {
-		border-left-color: var(--lamp-glow);
+		border-left-color: var(--highlight);
 	}
 	.note-insight {
 		border-left-color: var(--success);
@@ -1197,7 +1197,7 @@
 		border-left-color: var(--warning);
 	}
 	.note-action_item {
-		border-left-color: var(--data-teal);
+		border-left-color: var(--data-accent);
 	}
 	.note-breakthrough {
 		border-left-color: var(--success-text);
@@ -1216,13 +1216,13 @@
 	.note-type {
 		font-size: 0.65rem;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		letter-spacing: 0.5px;
 	}
 
 	.note-date {
 		font-size: 0.65rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.note-title {
@@ -1249,10 +1249,10 @@
 		width: 100%;
 		padding: 0.5rem;
 		text-align: center;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-decoration: none;
 		font-size: 0.8rem;
 		cursor: pointer;
@@ -1260,13 +1260,13 @@
 
 	.action-btn:hover {
 		background: rgba(99, 102, 241, 0.1);
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.action-btn.email-btn {
-		background: var(--lamp-glow);
-		color: var(--cta-text, var(--night-deep));
-		border-color: var(--lamp-glow);
+		background: var(--highlight);
+		color: var(--cta-text, var(--bg));
+		border-color: var(--highlight);
 	}
 
 	.action-btn.email-btn:hover {
@@ -1299,7 +1299,7 @@
 
 	.ref-link {
 		font-size: 0.8rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 	}
 
@@ -1314,12 +1314,12 @@
 	}
 
 	.origin-goal {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-style: italic;
 	}
 
 	.empty-note {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.875rem;
 		text-align: center;
 		padding: 1rem;
@@ -1341,7 +1341,7 @@
 	.form-group select,
 	.form-group textarea {
 		padding: 0.5rem 0.75rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 0.875rem;
 		font-family: inherit;
@@ -1350,7 +1350,7 @@
 	.form-footer {
 		margin-top: 1rem;
 		padding-top: 1rem;
-		border-top: 1px solid var(--stone-warm);
+		border-top: 1px solid var(--surface);
 	}
 
 	.form-row {
@@ -1363,7 +1363,7 @@
 
 	/* Modal */
 	.modal {
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 1rem;
 		width: 100%;
 		max-width: 450px;
@@ -1374,7 +1374,7 @@
 		justify-content: space-between;
 		align-items: center;
 		padding: 1rem;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 	}
 
 	.modal-header h2 {
@@ -1387,7 +1387,7 @@
 		border: none;
 		font-size: 1.25rem;
 		cursor: pointer;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.modal-body {
@@ -1402,7 +1402,7 @@
 		justify-content: flex-end;
 		gap: 0.5rem;
 		padding: 1rem;
-		border-top: 1px solid var(--stone-warm);
+		border-top: 1px solid var(--surface);
 	}
 
 	@media (max-width: 768px) {

@@ -1,7 +1,7 @@
 ---
 title: 'Tom Hardy: The Armor Built Around a Frightened Boy'
 meta_title: 'Why Tom Hardy Built Himself Into Armor'
-description: 'Tom Hardy spent decades building armor around a frightened boy who felt small and preyed on. His Enneagram Type 8 pattern, from crack to jiu-jitsu, decoded.'
+description: 'Tom Hardy spent decades building armor around a frightened boy who felt small and preyed on. His Type 8 pattern, from crack to jiu-jitsu, decoded.'
 persona_title: "Cinema's Armored Brawler"
 author: 'DJ Wayne'
 date: '2024-07-12'

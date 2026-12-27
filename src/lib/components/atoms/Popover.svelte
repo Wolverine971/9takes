@@ -167,7 +167,7 @@
 		<!-- svelte-ignore a11y_click_events_have_key_events, a11y_no_static_element_interactions -->
 		<div
 			id={panelId}
-			class="fixed z-[9999] min-w-[180px] rounded-md border border-[var(--stone-edge)] bg-[var(--stone-warm)] p-2 shadow-[var(--shadow-lg)]"
+			class="fixed z-[9999] min-w-[180px] rounded-md border border-[var(--rule-solid)] bg-[var(--surface)] p-2 shadow-[var(--shadow-lg)]"
 			style={popoverStyle}
 			bind:this={panelElement}
 			onclick={(e) => e.stopPropagation()}

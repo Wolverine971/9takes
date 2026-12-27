@@ -2,10 +2,7 @@
 title: 'Rosalía: Enneagram Type 3, the Restless Star Who Wanted It All'
 meta_title: 'Rosalía Personality Type: Why She Is an Enneagram 3'
 persona_title: The Shapeshifter Who Begged for It All
-description: >-
-  Rosalía trained for a decade, rebuilt her sound with each album and nearly
-  broke finishing Lux. Why the Spanish star is an Enneagram Type 3, in her own
-  words.
+description: 'Rosalía trained for a decade, rebuilt her sound with each album and nearly broke finishing Lux. Why the Spanish star is a Type 3, in her own words.'
 author: DJ Wayne
 date: '2026-12-18'
 loc: 'https://9takes.com/personality-analysis/rosalia'

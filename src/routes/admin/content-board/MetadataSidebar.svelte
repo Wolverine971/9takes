@@ -446,7 +446,7 @@
 								<span class="suggestion-pill">{suggestion.replace(/-/g, ' ')}</span>
 							{/each}
 						{:else}
-							<span class="text-xs text-[var(--ink-mid)]">None</span>
+							<span class="text-xs text-[var(--text-muted)]">None</span>
 						{/if}
 					</div>
 				</div>
@@ -562,12 +562,12 @@
 	.metadata-sidebar {
 		height: 100%;
 		overflow-y: auto;
-		background: var(--stone-warm);
-		border-left: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border-left: 1px solid var(--surface);
 	}
 
 	.section {
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 	}
 
 	.section-header {
@@ -583,7 +583,7 @@
 		transition: background 0.15s ease;
 
 		&:hover {
-			background: var(--stone-warm);
+			background: var(--surface);
 		}
 
 		@media (max-width: 768px) {
@@ -595,7 +595,7 @@
 	.section-title {
 		font-size: 12px;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-transform: uppercase;
 		letter-spacing: 0.05em;
 
@@ -607,7 +607,7 @@
 	.chevron {
 		width: 16px;
 		height: 16px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		transition: transform 0.15s ease;
 
 		&.expanded {
@@ -633,7 +633,7 @@
 		justify-content: space-between;
 		font-size: 11px;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-bottom: 4px;
 	}
 
@@ -644,13 +644,13 @@
 		min-height: 36px;
 		font-size: 14px;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		cursor: pointer;
 
 		input {
 			width: 18px;
 			height: 18px;
-			accent-color: var(--lamp-glow);
+			accent-color: var(--highlight);
 		}
 	}
 
@@ -658,7 +658,7 @@
 		margin: 0;
 		font-size: 13px;
 		line-height: 1.5;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.char-count {
@@ -681,22 +681,22 @@
 	.field-textarea {
 		width: 100%;
 		padding: 6px 10px;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 13px;
-		color: var(--ink-bright);
-		background: var(--stone-warm);
+		color: var(--text);
+		background: var(--surface);
 		transition: all 0.15s ease;
 
 		&:focus {
 			outline: none;
-			border-color: var(--lamp-glow);
+			border-color: var(--highlight);
 			box-shadow: var(--glow-sm);
 		}
 
 		&:disabled {
-			background: var(--night-deep);
-			color: var(--ink-dim);
+			background: var(--bg);
+			color: var(--text-faint);
 			cursor: not-allowed;
 		}
 
@@ -718,18 +718,18 @@
 
 	.field-readonly {
 		font-size: 13px;
-		color: var(--ink-bright);
+		color: var(--text);
 		padding: 6px 0;
 	}
 
 	.url-link {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 		font-size: 12px;
 		word-break: break-all;
 
 		&:hover {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-shadow: var(--glow-sm);
 		}
 	}
@@ -742,12 +742,12 @@
 			display: flex;
 			align-items: center;
 			padding: 0 8px;
-			background: var(--night-deep);
-			border: 1px solid var(--stone-warm);
+			background: var(--bg);
+			border: 1px solid var(--surface);
 			border-right: none;
 			border-radius: 0.625rem 0 0 0.625rem;
 			font-size: 13px;
-			color: var(--ink-dim);
+			color: var(--text-faint);
 		}
 
 		.field-input {
@@ -767,7 +767,7 @@
 			height: 0;
 
 			&:checked + .toggle-slider {
-				background: var(--lamp-glow);
+				background: var(--highlight);
 				box-shadow: var(--glow-sm);
 			}
 
@@ -798,7 +798,7 @@
 		left: 0;
 		right: 0;
 		bottom: 0;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 9999px;
 		transition: 0.2s;
 
@@ -809,7 +809,7 @@
 			width: 16px;
 			left: 3px;
 			bottom: 3px;
-			background: var(--ink-bright);
+			background: var(--text);
 			border-radius: 50%;
 			transition: 0.2s;
 		}
@@ -833,10 +833,10 @@
 	.suggestion-pill {
 		display: inline-flex;
 		padding: 2px 8px;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 9999px;
 		font-size: 11px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.history-list {
@@ -851,28 +851,28 @@
 		align-items: center;
 		justify-content: space-between;
 		padding: 6px 8px;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 4px;
 		font-size: 11px;
 	}
 
 	.history-time {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-weight: 500;
 	}
 
 	.history-date {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.view-changes-link {
 		display: block;
 		font-size: 12px;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 
 		&:hover {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-shadow: var(--glow-sm);
 		}
 	}
@@ -893,18 +893,18 @@
 		justify-content: center;
 		gap: 6px;
 		padding: 8px 12px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 12px;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 		cursor: pointer;
 		transition: all 0.15s ease;
 
 		&:hover {
-			background: var(--stone-warm);
-			border-color: var(--lamp-glow-rgba);
+			background: var(--surface);
+			border-color: var(--accent-glow);
 			box-shadow: var(--glow-sm);
 		}
 
@@ -915,8 +915,8 @@
 			gap: 8px;
 
 			&:active {
-				background: var(--lamp-soft);
-				border-color: var(--lamp-glow);
+				background: var(--accent-wash);
+				border-color: var(--highlight);
 			}
 		}
 	}
@@ -933,29 +933,29 @@
 
 	/* Utility classes */
 	.text-muted {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 12px;
 	}
 
 	/* Scrollbar */
 	.metadata-sidebar {
 		scrollbar-width: thin;
-		scrollbar-color: var(--lamp-glow) var(--stone-warm);
+		scrollbar-color: var(--highlight) var(--surface);
 
 		&::-webkit-scrollbar {
 			width: 6px;
 		}
 
 		&::-webkit-scrollbar-track {
-			background: var(--stone-warm);
+			background: var(--surface);
 		}
 
 		&::-webkit-scrollbar-thumb {
-			background: var(--lamp-glow);
+			background: var(--highlight);
 			border-radius: 0.25rem;
 
 			&:hover {
-				background: var(--lamp-glow);
+				background: var(--highlight);
 			}
 		}
 	}

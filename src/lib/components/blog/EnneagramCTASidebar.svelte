@@ -255,9 +255,9 @@
 		width: 15rem;
 		transform: translateY(-50%);
 		padding: 1rem;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 16%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 16%, var(--rule-solid));
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--stone-warm) 94%, var(--night-deep));
+		background: color-mix(in srgb, var(--surface) 94%, var(--bg));
 		box-shadow: var(--shadow-md);
 		backdrop-filter: blur(12px);
 	}
@@ -288,14 +288,14 @@
 		font-weight: 700;
 		line-height: 1.3;
 		letter-spacing: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.sidebar-copy {
 		margin: 0 0 0.9rem;
 		font-size: 0.85rem;
 		line-height: 1.5;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.sidebar-success,
@@ -308,10 +308,10 @@
 
 	.sidebar-success {
 		padding: 0.7rem 0.75rem;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 18%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 18%, var(--rule-solid));
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--lamp-glow) 8%, transparent);
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--highlight) 8%, transparent);
+		color: var(--text);
 	}
 
 	.sidebar-error {
@@ -338,7 +338,7 @@
 	}
 
 	.sidebar-label {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.78rem;
 		font-weight: 600;
 		line-height: 1.3;
@@ -349,10 +349,10 @@
 		width: 100%;
 		min-height: 2.55rem;
 		padding: 0.7rem 0.75rem;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 16%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 16%, var(--rule-solid));
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--stone-warm) 90%, var(--night-deep));
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--surface) 90%, var(--bg));
+		color: var(--text);
 		font-size: 1rem;
 		line-height: 1.2;
 		transition:
@@ -362,18 +362,18 @@
 	}
 
 	.sidebar-input::placeholder {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.sidebar-input:hover {
-		border-color: color-mix(in srgb, var(--lamp-glow) 28%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--highlight) 28%, var(--rule-solid));
 	}
 
 	.sidebar-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: var(--glow-sm);
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.sidebar-input[aria-invalid='true'] {
@@ -396,7 +396,7 @@
 		padding: 0.75rem 0.85rem;
 		border: 1px solid transparent;
 		border-radius: 0.625rem;
-		background: linear-gradient(135deg, var(--lamp-glow) 0%, var(--lamp-glow) 100%);
+		background: linear-gradient(135deg, var(--highlight) 0%, var(--highlight) 100%);
 		color: var(--text-on-primary);
 		font-size: 0.9rem;
 		font-weight: 700;
@@ -417,7 +417,7 @@
 	}
 
 	.sidebar-button:focus-visible {
-		outline: 2px solid color-mix(in srgb, var(--lamp-glow) 70%, white);
+		outline: 2px solid color-mix(in srgb, var(--highlight) 70%, white);
 		outline-offset: 2px;
 	}
 

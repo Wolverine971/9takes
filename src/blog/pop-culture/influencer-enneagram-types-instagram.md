@@ -1,7 +1,7 @@
 ---
 title: 'Influencer Enneagram Types: Nine Creator Pressure Patterns'
 meta_title: 'Influencer Enneagram Types: A Responsible Creator Guide'
-description: 'Do Type 3s dominate Instagram? Research has not established that. Use these nine Enneagram prompts to examine creator pressure, boundaries, and sustainability.'
+description: 'Do Type 3s dominate Instagram? Research has not established that. Nine Enneagram prompts to examine creator pressure, boundaries and sustainability.'
 author: 'DJ Wayne'
 date: '2025-12-16'
 loc: 'https://9takes.com/pop-culture/influencer-enneagram-types-instagram'

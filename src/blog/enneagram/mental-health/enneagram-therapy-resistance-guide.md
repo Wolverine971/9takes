@@ -1,6 +1,6 @@
 ---
 title: 'How Each Enneagram Type Resists Therapy'
-description: 'Your therapist can see your defense patterns playing out in real time. Here is how each Enneagram type gets stuck, resists, and accidentally sabotages their own healing.'
+description: 'Your therapist can see your defenses playing out in real time. How each Enneagram type gets stuck, resists, and accidentally sabotages its own healing.'
 author: 'DJ Wayne'
 date: '2026-03-28'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-therapy-resistance-guide'

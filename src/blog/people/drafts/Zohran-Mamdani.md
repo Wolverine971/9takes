@@ -2,7 +2,7 @@
 title: 'Zohran Mamdani: Three Continents, No Home, and a Need to Belong'
 meta_title: "Why Zohran Mamdani Can't Stop Showing Up for Everyone"
 persona_title: "New York's Devoted Outsider"
-description: "Three continents by age seven. A failed rapper named Young Cardamom. Then Zohran Mamdani became NYC's youngest mayor in generations — driven by the psychology of belonging."
+description: "Three continents by age seven. A failed rapper named Young Cardamom. Then NYC's youngest mayor in generations. Zohran Mamdani's drive to belong."
 author: 'DJ Wayne'
 date: '2026-02-18'
 loc: 'https://9takes.com/personality-analysis/zohran-mamdani'

@@ -1,6 +1,6 @@
 ---
 title: 'The Crash Course on Emotions We All Missed in Kindergarten'
-description: "Nobody taught us how emotions actually work. Here's the tactical guide to emotional literacy through the Enneagram lens — from body signals to relationship patterns to the superpower hiding in your blind spot."
+description: 'Nobody taught us how emotions actually work. A tactical guide to emotional literacy, from body signals to relationship patterns to your blind spot.'
 author: 'DJ Wayne'
 date: '2025-09-14'
 loc: 'https://9takes.com/how-to-guides/the-crash-course-on-emotions-that-we-missed-in-kindergarten'

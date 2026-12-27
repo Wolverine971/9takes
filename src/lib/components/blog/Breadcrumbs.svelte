@@ -54,23 +54,23 @@
 		}
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-decoration: none;
 			transition: color 0.2s ease;
 
 			&:hover {
-				color: var(--lamp-glow);
+				color: var(--highlight);
 				text-decoration: underline;
 			}
 		}
 
 		.separator {
-			color: var(--ink-dim);
+			color: var(--text-faint);
 			margin: 0 0.15rem;
 		}
 
 		.current {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 </style>

@@ -2,7 +2,7 @@
 title: 'Hailee Steinfeld: An Enneagram Type 3 Analysis'
 meta_title: "Why Hailee Steinfeld Works Like Her Oscar Didn't Count"
 persona_title: 'The Prodigy Who Never Arrives'
-description: "Hailee Steinfeld got an Oscar nod at 14 and treated it as a debt. Inside the Enneagram Type 3 engine that turns every win into proof she hasn't done enough."
+description: "Hailee Steinfeld got an Oscar nod at 14 and treated it as a debt. The Enneagram Type 3 engine that turns every win into proof she hasn't done enough."
 author: 'DJ Wayne'
 date: '2026-06-15'
 loc: 'https://9takes.com/personality-analysis/Hailee-Steinfeld'

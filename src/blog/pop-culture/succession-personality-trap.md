@@ -1,7 +1,7 @@
 ---
 title: "You Can't Inherit a Personality: The Succession Trap That Topples Founder-Built Empires"
 meta_title: 'Succession Personality Dynamics: Buffett, Wintour, Murdoch, Dimon, Arnault'
-description: "Jensen Huang turned down Morris Chang's offer to run TSMC—and he was right to. Why founder-built empires are personality externalized as infrastructure, and why most successors can't inherit the wiring."
+description: "Jensen Huang turned down Morris Chang's offer to run TSMC, and he was right to. Why most successors can't inherit the wiring of a founder-built empire."
 author: 'DJ Wayne'
 date: '2026-04-30'
 loc: 'https://9takes.com/pop-culture/succession-personality-trap'

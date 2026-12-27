@@ -195,16 +195,16 @@
 		justify-content: center;
 		width: 2.5rem;
 		height: 2.5rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.notification-bell:hover {
-		background-color: color-mix(in srgb, var(--lamp-glow) 15%, transparent);
-		color: var(--lamp-glow);
+		background-color: color-mix(in srgb, var(--highlight) 15%, transparent);
+		color: var(--highlight);
 	}
 
 	.notification-bell:focus {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
@@ -217,7 +217,7 @@
 	}
 
 	.notification-bell.has-messages {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		animation: shake 0.5s ease-in-out;
 	}
 
@@ -236,7 +236,7 @@
 		align-items: center;
 		justify-content: center;
 		font-weight: 700;
-		border: 2px solid var(--stone-warm);
+		border: 2px solid var(--surface);
 		box-shadow: 0 2px 4px rgba(0, 0, 0, 0.3);
 		z-index: 10;
 	}
@@ -247,12 +247,12 @@
 		right: -0.5rem;
 		width: 340px;
 		max-height: 450px;
-		background: var(--night-deep);
-		border: 1px solid var(--lamp-soft);
+		background: var(--bg);
+		border: 1px solid var(--accent-wash);
 		border-radius: 0.625rem;
 		box-shadow:
 			0 20px 25px -5px rgba(0, 0, 0, 0.2),
-			0 0 30px var(--lamp-soft);
+			0 0 30px var(--accent-wash);
 		z-index: 1000;
 		overflow: hidden;
 		transform: translateY(-8px);
@@ -269,13 +269,13 @@
 
 	.notification-header {
 		padding: 1rem 1.25rem;
-		border-bottom: 1px solid var(--lamp-soft);
+		border-bottom: 1px solid var(--accent-wash);
 		display: flex;
 		justify-content: space-between;
 		align-items: center;
 		background: linear-gradient(
 			180deg,
-			color-mix(in srgb, var(--lamp-glow) 8%, transparent) 0%,
+			color-mix(in srgb, var(--highlight) 8%, transparent) 0%,
 			transparent 100%
 		);
 	}
@@ -284,7 +284,7 @@
 		margin: 0;
 		font-size: 0.9375rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		letter-spacing: -0.01em;
 	}
 
@@ -294,7 +294,7 @@
 		border-radius: 0.625rem;
 		font-size: 1.25rem;
 		cursor: pointer;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		width: 1.75rem;
 		height: 1.75rem;
 		display: flex;
@@ -305,8 +305,8 @@
 	}
 
 	.close-btn:hover {
-		background: color-mix(in srgb, var(--lamp-glow) 15%, transparent);
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--highlight) 15%, transparent);
+		color: var(--text);
 	}
 
 	.close-btn:active {
@@ -317,7 +317,7 @@
 		max-height: 300px;
 		overflow-y: auto;
 		scrollbar-width: thin;
-		scrollbar-color: var(--lamp-glow-rgba) transparent;
+		scrollbar-color: var(--accent-glow) transparent;
 	}
 
 	.notification-content::-webkit-scrollbar {
@@ -329,18 +329,18 @@
 	}
 
 	.notification-content::-webkit-scrollbar-thumb {
-		background-color: var(--lamp-glow-rgba);
+		background-color: var(--accent-glow);
 		border-radius: 9999px;
 	}
 
 	.notification-content::-webkit-scrollbar-thumb:hover {
-		background-color: var(--lamp-glow);
+		background-color: var(--highlight);
 	}
 
 	.no-messages {
 		padding: 2.5rem 1.25rem;
 		text-align: center;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.875rem;
 		line-height: 1.5;
 	}
@@ -353,7 +353,7 @@
 		padding: 0.875rem 1rem;
 		margin: 0.25rem 0;
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--lamp-glow) 5%, transparent);
+		background: color-mix(in srgb, var(--highlight) 5%, transparent);
 		border: 1px solid transparent;
 		transition: all 0.15s ease;
 		position: relative;
@@ -368,8 +368,8 @@
 	}
 
 	.message-item:hover {
-		background: var(--lamp-soft);
-		border-color: var(--lamp-soft);
+		background: var(--accent-wash);
+		border-color: var(--accent-wash);
 	}
 
 	.message-item::before {
@@ -380,7 +380,7 @@
 		transform: translateY(-50%);
 		height: 50%;
 		width: 2px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		border-radius: 0 9999px 9999px 0;
 		opacity: 0;
 		transition: opacity 0.15s ease;
@@ -401,7 +401,7 @@
 	.message-type {
 		font-size: 0.75rem;
 		font-weight: 600;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		display: flex;
 		align-items: center;
 		gap: 0.25rem;
@@ -409,23 +409,23 @@
 
 	.message-time {
 		font-size: 0.6875rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		white-space: nowrap;
 	}
 
 	.message-content {
 		font-size: 0.8125rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.5;
 		word-wrap: break-word;
 	}
 
 	.notification-actions {
 		padding: 0.75rem 1rem;
-		border-top: 1px solid var(--lamp-soft);
+		border-top: 1px solid var(--accent-wash);
 		display: flex;
 		gap: 0.5rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.clear-btn,
@@ -433,10 +433,10 @@
 		flex: 1;
 		padding: 0.5rem 0.75rem;
 		min-height: 2.25rem;
-		border: 1px solid var(--lamp-soft);
+		border: 1px solid var(--accent-wash);
 		border-radius: 0.625rem;
-		background: var(--lamp-soft);
-		color: var(--ink-bright);
+		background: var(--accent-wash);
+		color: var(--text);
 		font-size: 0.75rem;
 		font-weight: 500;
 		cursor: pointer;
@@ -447,19 +447,19 @@
 	}
 
 	.permission-btn {
-		background: linear-gradient(135deg, var(--lamp-glow) 0%, var(--lamp-glow) 100%);
+		background: linear-gradient(135deg, var(--highlight) 0%, var(--highlight) 100%);
 		color: var(--text-on-primary);
 		border-color: transparent;
 	}
 
 	.clear-btn:hover {
-		background: var(--lamp-soft);
-		border-color: var(--lamp-glow-rgba);
+		background: var(--accent-wash);
+		border-color: var(--accent-glow);
 	}
 
 	.permission-btn:hover {
-		background: linear-gradient(135deg, var(--lamp-glow) 0%, var(--lamp-glow) 100%);
-		box-shadow: 0 0 15px var(--lamp-glow-rgba);
+		background: linear-gradient(135deg, var(--highlight) 0%, var(--highlight) 100%);
+		box-shadow: 0 0 15px var(--accent-glow);
 	}
 
 	@keyframes shake {

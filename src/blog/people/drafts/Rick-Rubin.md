@@ -2,7 +2,7 @@
 title: 'Rick Rubin: An In-Depth Enneagram Type 4 Analysis'
 meta_title: "Why Rick Rubin Says He Knows Nothing About Music"
 persona_title: "The Producer of Missing Pieces"
-description: 'How Rick Rubin turned the refusal of technique into the space where feeling lives — a Type 4 analysis of the producer who closes his eyes to hear what the song is actually about.'
+description: 'How Rick Rubin turned the refusal of technique into a space where feeling lives. A Type 4 analysis of the producer who closes his eyes to hear the song.'
 author: 'DJ Wayne'
 date: '2026-04-25'
 loc: 'https://9takes.com/personality-analysis/rick-rubin'

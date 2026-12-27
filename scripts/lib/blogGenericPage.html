@@ -8,18 +8,18 @@
 		<title>Generic Audit</title>
 		<style>
 			/* Streetlamp V5 tokens (docs/design-system.md), dark only. The three family
-			   colors were checked with the dataviz validator against --stone-warm:
+			   colors were checked with the dataviz validator against --surface:
 			   all pairs clear the colorblind and normal-vision floors. */
 			:root {
 				color-scheme: dark;
-				--night-deep: #0a0807;
-				--night-mid: #16110d;
-				--stone-warm: #241d17;
-				--stone-mid: #3a302a;
-				--stone-edge: #5c4f47;
-				--ink-bright: #faf8f4;
-				--ink-mid: #a8a095;
-				--lamp-glow: #f59e0b;
+				--bg: #0a0807;
+				--bg-alt: #16110d;
+				--surface: #241d17;
+				--surface-raised: #3a302a;
+				--rule-solid: #5c4f47;
+				--text: #faf8f4;
+				--text-muted: #a8a095;
+				--highlight: #f59e0b;
 				--fam-wording: #d97706;
 				--fam-type: #d55181;
 				--fam-claims: #3987e5;
@@ -32,8 +32,8 @@
 			}
 			body {
 				margin: 0;
-				background: var(--night-deep);
-				color: var(--ink-bright);
+				background: var(--bg);
+				color: var(--text);
 				font:
 					15px/1.5 Inter,
 					ui-sans-serif,
@@ -49,14 +49,14 @@
 				color: inherit;
 			}
 			a {
-				color: var(--lamp-glow);
+				color: var(--highlight);
 				text-decoration: none;
 			}
 			a:hover {
 				text-decoration: underline;
 			}
 			:focus-visible {
-				outline: 2px solid var(--lamp-glow);
+				outline: 2px solid var(--highlight);
 				outline-offset: 2px;
 			}
 
@@ -69,7 +69,7 @@
 				font: 600 11px/1 var(--mono);
 				letter-spacing: 0.14em;
 				text-transform: uppercase;
-				color: var(--lamp-glow);
+				color: var(--highlight);
 			}
 			h1 {
 				margin: 10px 0 6px;
@@ -80,7 +80,7 @@
 			.lede {
 				margin: 0;
 				max-width: 70ch;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 
 			.tiles {
@@ -90,14 +90,14 @@
 				margin: 20px 0 16px;
 			}
 			.tile {
-				background: var(--stone-warm);
-				border: 1px solid var(--stone-mid);
+				background: var(--surface);
+				border: 1px solid var(--surface-raised);
 				border-radius: var(--radius);
 				padding: 12px 14px;
 			}
 			.tile .label {
 				font-size: 12px;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 			.tile .value {
 				font-size: 24px;
@@ -106,7 +106,7 @@
 			}
 			.tile .note {
 				font-size: 12px;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 
 			.legend {
@@ -114,7 +114,7 @@
 				flex-wrap: wrap;
 				gap: 6px 18px;
 				font-size: 13px;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 			.legend span {
 				display: inline-flex;
@@ -154,8 +154,8 @@
 			.filters input[type='search'],
 			.filters select,
 			.btn {
-				background: var(--stone-warm);
-				border: 1px solid var(--stone-edge);
+				background: var(--surface);
+				border: 1px solid var(--rule-solid);
 				border-radius: var(--radius);
 				padding: 7px 10px;
 			}
@@ -166,25 +166,25 @@
 				cursor: pointer;
 			}
 			.btn:hover {
-				background: var(--stone-mid);
+				background: var(--surface-raised);
 			}
 			.segmented {
 				display: inline-flex;
-				border: 1px solid var(--stone-edge);
+				border: 1px solid var(--rule-solid);
 				border-radius: var(--radius);
 				overflow: hidden;
 			}
 			.segmented button {
-				background: var(--stone-warm);
+				background: var(--surface);
 				border: 0;
 				padding: 7px 12px;
 				cursor: pointer;
 			}
 			.segmented button + button {
-				border-left: 1px solid var(--stone-edge);
+				border-left: 1px solid var(--rule-solid);
 			}
 			.segmented button[aria-pressed='true'] {
-				background: var(--lamp-glow);
+				background: var(--highlight);
 				color: #1c1917;
 				font-weight: 600;
 			}
@@ -192,12 +192,12 @@
 				display: inline-flex;
 				align-items: center;
 				gap: 6px;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 				font-size: 13px;
 			}
 			.count {
 				margin-left: auto;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 				font-size: 13px;
 			}
 
@@ -220,8 +220,8 @@
 				top: 12px;
 				max-height: calc(100vh - 24px);
 				overflow: auto;
-				background: var(--night-mid);
-				border: 1px solid var(--stone-mid);
+				background: var(--bg-alt);
+				border: 1px solid var(--surface-raised);
 				border-radius: var(--radius);
 			}
 			.row {
@@ -230,16 +230,16 @@
 				text-align: left;
 				background: none;
 				border: 0;
-				border-bottom: 1px solid var(--stone-mid);
+				border-bottom: 1px solid var(--surface-raised);
 				padding: 10px 12px;
 				cursor: pointer;
 			}
 			.row:hover {
-				background: var(--stone-warm);
+				background: var(--surface);
 			}
 			.row[aria-current='true'] {
-				background: var(--stone-warm);
-				box-shadow: inset 3px 0 0 var(--lamp-glow);
+				background: var(--surface);
+				box-shadow: inset 3px 0 0 var(--highlight);
 			}
 			.row .name {
 				font-weight: 600;
@@ -247,7 +247,7 @@
 			}
 			.row .meta {
 				font-size: 12px;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 
 			/* One bar form everywhere: thin, square at the baseline, rounded at the
@@ -280,8 +280,8 @@
 
 			.detail {
 				min-width: 0;
-				background: var(--stone-warm);
-				border: 1px solid var(--stone-mid);
+				background: var(--surface);
+				border: 1px solid var(--surface-raised);
 				border-radius: var(--radius);
 				padding: 20px 22px 28px;
 				transition: opacity 0.12s;
@@ -301,7 +301,7 @@
 				align-items: center;
 				gap: 8px 12px;
 				font-size: 13px;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 			.path code {
 				font: 12px var(--mono);
@@ -310,10 +310,10 @@
 			.path .btn {
 				padding: 3px 8px;
 				font-size: 12px;
-				background: var(--night-mid);
+				background: var(--bg-alt);
 			}
 			.detail .tiles .tile {
-				background: var(--night-mid);
+				background: var(--bg-alt);
 			}
 			.whole .bar {
 				height: 12px;
@@ -326,7 +326,7 @@
 				font: 600 11px/1 var(--mono);
 				letter-spacing: 0.14em;
 				text-transform: uppercase;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 
 			table {
@@ -338,12 +338,12 @@
 			td {
 				text-align: left;
 				padding: 6px 10px 6px 0;
-				border-bottom: 1px solid var(--stone-mid);
+				border-bottom: 1px solid var(--surface-raised);
 				vertical-align: top;
 			}
 			th {
 				font-weight: 500;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 			td.num,
 			th.num {
@@ -357,7 +357,7 @@
 				vertical-align: -1px;
 			}
 			.muted {
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 
 			.sections {
@@ -377,7 +377,7 @@
 				cursor: pointer;
 			}
 			.section-row:hover {
-				background: var(--stone-mid);
+				background: var(--surface-raised);
 			}
 			.section-row .sname {
 				overflow: hidden;
@@ -393,7 +393,7 @@
 				display: flex;
 				gap: 4px;
 				margin: 26px 0 0;
-				border-bottom: 1px solid var(--stone-edge);
+				border-bottom: 1px solid var(--rule-solid);
 			}
 			.tabs button {
 				background: none;
@@ -401,11 +401,11 @@
 				border-bottom: 2px solid transparent;
 				padding: 8px 12px;
 				cursor: pointer;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 			.tabs button[aria-selected='true'] {
-				color: var(--ink-bright);
-				border-bottom-color: var(--lamp-glow);
+				color: var(--text);
+				border-bottom-color: var(--highlight);
 				font-weight: 600;
 			}
 
@@ -422,7 +422,7 @@
 			.prose h4 .share {
 				margin-left: 8px;
 				font: 500 12px var(--mono);
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 			.prose p,
 			.prose ul,
@@ -431,8 +431,8 @@
 			}
 			.prose blockquote {
 				padding-left: 14px;
-				border-left: 2px solid var(--stone-edge);
-				color: var(--ink-mid);
+				border-left: 2px solid var(--rule-solid);
+				color: var(--text-muted);
 			}
 			.flag {
 				background: color-mix(in srgb, var(--fam) 24%, transparent);
@@ -449,7 +449,7 @@
 				margin: 0 4px 0 3px;
 				font: 500 10.5px var(--mono);
 				letter-spacing: 0.02em;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 				white-space: nowrap;
 			}
 			.flag.off + .tag,
@@ -464,14 +464,14 @@
 			}
 			.item {
 				padding: 10px 12px;
-				background: var(--night-mid);
+				background: var(--bg-alt);
 				border-radius: var(--radius);
-				box-shadow: inset 3px 0 0 var(--fam, var(--stone-edge));
+				box-shadow: inset 3px 0 0 var(--fam, var(--rule-solid));
 			}
 			.item .why {
 				margin-top: 4px;
 				font-size: 12.5px;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 			.group-title {
 				margin: 18px 0 2px;
@@ -484,7 +484,7 @@
 				max-width: 340px;
 				padding: 10px 12px;
 				background: #0a0807;
-				border: 1px solid var(--stone-edge);
+				border: 1px solid var(--rule-solid);
 				border-radius: var(--radius);
 				font-size: 13px;
 				line-height: 1.45;
@@ -496,11 +496,11 @@
 			}
 			#tip .fix {
 				margin-top: 6px;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 			.empty {
 				padding: 40px 12px;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 				text-align: center;
 			}
 		</style>

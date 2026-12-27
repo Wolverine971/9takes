@@ -1,7 +1,7 @@
 ---
 title: 'Kylie Jenner: The Type 9 Who Built an Empire by Disappearing'
 meta_title: 'Why Kylie Jenner Keeps Disappearing From Her Own Life'
-description: 'Why does Kylie Jenner keep disappearing from her own life? We decode the Type 9 pattern behind the persona, silence, relationships, and billion-dollar brand.'
+description: 'Why does Kylie Jenner keep disappearing from her own life? The Type 9 pattern behind the persona, silence, relationships, and billion-dollar brand.'
 persona_title: "America's Most Visible Ghost"
 author: 'DJ Wayne'
 date: '2023-07-24'

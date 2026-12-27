@@ -1,6 +1,6 @@
 ---
 title: 'Enneagram Self-Development: What I Got Wrong as a Type 8'
-description: "I overtrained until my body broke. Joined the Marines because 'pain is weakness leaving the body' felt like home. Personality isn't to overcome — it's to decode."
+description: "I overtrained until my body broke. Joined the Marines because 'pain is weakness leaving the body' felt like home. Your personality is something to decode."
 author: 'DJ Wayne'
 date: '2023-03-26'
 loc: 'https://9takes.com/enneagram-corner/enneagram-self-development'

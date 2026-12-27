@@ -2,10 +2,7 @@
 title: 'Dakota Johnson: The Fear She Names and the Fight She Picks'
 meta_title: 'Dakota Johnson Enneagram Type: Type 4, With Type 6 Close Behind'
 persona_title: The Tender Fighter
-description: >-
-  Dakota Johnson names her fears freely: fame, a contract at 23, stage fright.
-  What she fights over is the work itself. Why Type 4 leads and Type 6 stays
-  close.
+description: 'Dakota Johnson names her fears freely: fame, a contract at 23, stage fright. What she fights over is the work. Why Type 4 leads and Type 6 stays close.'
 author: DJ Wayne
 date: '2026-10-09'
 loc: 'https://9takes.com/personality-analysis/dakota-johnson'

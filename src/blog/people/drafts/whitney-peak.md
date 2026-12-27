@@ -2,10 +2,7 @@
 title: 'Whitney Peak: Enneagram Type 9 Personality Analysis'
 meta_title: 'Whitney Peak Enneagram Type 9: Learning to Take Up Space'
 persona_title: The Quiet Lead Learning to Take Up Space
-description: >-
-  As a kid, Whitney Peak pitched an agent from her mom's email. In 2026 she
-  called her growth learning to take up space. Why the Lenore Dove actress is a
-  Type 9.
+description: "As a kid, Whitney Peak pitched an agent from her mom's email. In 2026 she called her growth learning to take up space. Why she reads as a Type 9."
 author: DJ Wayne
 date: '2026-12-17'
 loc: 'https://9takes.com/personality-analysis/whitney-peak'

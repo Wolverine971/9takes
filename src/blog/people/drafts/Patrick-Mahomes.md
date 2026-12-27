@@ -2,7 +2,7 @@
 title: 'Patrick Mahomes: An Enneagram Type 6 Analysis'
 meta_title: 'Why Patrick Mahomes Rehearses Chaos (Enneagram Type 6)'
 persona_title: "Football's Prepared Improviser"
-description: 'Patrick Mahomes looks like pure instinct. His own words say the no-look is rehearsed, the helmet is the safest one made, and the draft-night nerves were real.'
+description: 'Patrick Mahomes looks like pure instinct. His own words say the no-look is rehearsed, the helmet is the safest made, and the draft-night nerves were real.'
 author: 'DJ Wayne'
 date: '2026-09-08'
 loc: 'https://9takes.com/personality-analysis/patrick-mahomes'

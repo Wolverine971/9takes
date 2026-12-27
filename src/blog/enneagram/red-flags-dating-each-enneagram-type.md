@@ -1,6 +1,6 @@
 ---
 title: 'Red Flags You Are Dating Each Enneagram Type (And What to Do)'
-description: "Is your partner's behavior a red flag or just their personality? Discover the warning signs for each Enneagram type, why they happen, and what to do about them."
+description: "Is your partner's behavior a red flag or just their personality? The warning signs for each Enneagram type, why they happen, and what to do about them."
 author: 'DJ Wayne'
 date: '2025-12-03'
 loc: 'https://9takes.com/enneagram-corner/red-flags-dating-each-enneagram-type'

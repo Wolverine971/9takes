@@ -285,7 +285,7 @@
 
 	.personality-portrait-well {
 		background-color: var(--personality-portrait-well);
-		border-color: var(--stone-edge);
+		border-color: var(--rule-solid);
 	}
 
 	.personality-portrait-image {

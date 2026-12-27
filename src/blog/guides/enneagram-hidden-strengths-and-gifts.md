@@ -1,6 +1,6 @@
 ---
 title: 'Your Hidden Superpower: How the Enneagram Reveals the Gifts You Cannot See'
-description: "Discover the hidden strengths your personality type gives you. The Enneagram's three intelligence centers reveal how your biggest emotional struggle is the flip side of your greatest gift."
+description: "The hidden strengths your personality type gives you, and how the Enneagram's three centers show your biggest struggle is the flip side of your best gift."
 author: 'DJ Wayne'
 date: '2026-02-06'
 loc: 'https://9takes.com/how-to-guides/enneagram-hidden-strengths-and-gifts'

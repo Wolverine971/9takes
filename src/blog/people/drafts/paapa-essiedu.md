@@ -2,10 +2,7 @@
 title: 'Paapa Essiedu: Enneagram Type 6 Personality Analysis'
 meta_title: 'Paapa Essiedu Enneagram Type 6: The Fear of Being Found Out'
 persona_title: The Actor Who Kept Expecting to Be Found Out
-description: >-
-  For years, Paapa Essiedu has described dreading being found out before each
-  new job. Why that fear, and how he walks into the work anyway, make him a Type
-  6.
+description: 'Paapa Essiedu has described dreading being found out before each new job. Why that fear, and how he walks into the work anyway, make him a Type 6.'
 author: DJ Wayne
 date: '2026-10-27'
 loc: 'https://9takes.com/personality-analysis/paapa-essiedu'

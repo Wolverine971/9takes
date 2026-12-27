@@ -1,6 +1,6 @@
 ---
 title: 'How Your Enneagram Type Shapes Your Relationship with Medication'
-description: 'Explore how each Enneagram type tends to approach psychiatric medication — common fears, resistance patterns, and strategies for better conversations with your provider.'
+description: 'How each Enneagram type tends to approach psychiatric medication: common fears, resistance patterns, and better conversations with your provider.'
 author: 'DJ Wayne'
 date: '2025-08-25'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-medication-mental-health'

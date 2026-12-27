@@ -1,7 +1,7 @@
 ---
 title: 'Alexandria Ocasio-Cortez: Enneagram Type 6 Personality Analysis'
 meta_title: 'Alexandria Ocasio-Cortez: Enneagram Type 6'
-description: "Why does Alexandria Ocasio-Cortez keep confronting power? This Enneagram Type 6 analysis traces AOC's fights to one question: who can be trusted with authority?"
+description: "Why does Alexandria Ocasio-Cortez keep confronting power? A Type 6 analysis traces AOC's fights to one question: who can be trusted with authority?"
 persona_title: "Congress's Vigilant Insurgent"
 author: 'DJ Wayne'
 date: '2024-05-06'

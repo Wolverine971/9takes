@@ -46,11 +46,11 @@
 		align-items: center;
 		justify-content: center;
 		gap: 0.625rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.spinner-container--data {
-		color: var(--data-teal);
+		color: var(--data-accent);
 	}
 
 	.spinner-container--success {
@@ -66,7 +66,7 @@
 	}
 
 	.spinner-container--neutral {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.spinner {
@@ -110,7 +110,7 @@
 	}
 
 	.spinner-text {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.875rem;
 		line-height: 1.4;
 	}

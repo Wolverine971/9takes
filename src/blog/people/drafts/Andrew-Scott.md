@@ -2,10 +2,7 @@
 title: 'Andrew Scott: Enneagram Type 4 Personality Analysis'
 meta_title: 'Andrew Scott Enneagram Type 4: The Actor Who Resists Definition'
 persona_title: The Actor Who Refuses to Be One Thing
-description: >-
-  Andrew Scott turns down parts that would repeat him and takes the ones he can
-  pour his own life into. Why the Fleabag and Ripley star is a Type 4, not a 7
-  or 3.
+description: 'Andrew Scott turns down parts that would repeat him and takes ones he can pour his life into. Why the Fleabag and Ripley star is a Type 4, not a 7 or 3.'
 author: DJ Wayne
 date: '2026-12-01'
 loc: 'https://9takes.com/personality-analysis/andrew-scott'

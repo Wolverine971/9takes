@@ -1,7 +1,7 @@
 ---
 title: 'The PayPal Mafia: How One Company Produced More Tech Billionaires Than Any Startup in History'
 meta_title: 'Peter Thiel, Elon Musk & David Sacks Enneagram Types - PayPal Mafia Personality Analysis'
-description: 'Two Type 6s and a Type 5 walked into a startup. Then they built PayPal, split up, and conquered separate empires. The personality dynamics that made one company a billionaire factory.'
+description: 'Two Type 6s and a Type 5 built PayPal, split up, and conquered separate empires. The personality dynamics that made one company a billionaire factory.'
 author: 'DJ Wayne'
 date: '2026-03-21'
 loc: 'https://9takes.com/pop-culture/tech-titans-paypal-mafia'

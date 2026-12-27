@@ -226,7 +226,7 @@
 		display: grid;
 		gap: 1.5rem;
 		padding-bottom: 3rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.page-header,
@@ -266,7 +266,7 @@
 	.foot {
 		max-width: 44rem;
 		margin-top: 0.65rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		line-height: 1.55;
 	}
 
@@ -278,24 +278,24 @@
 		font-weight: 700;
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.panel {
 		padding: 1.25rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.form-message {
 		padding: 0.75rem 1rem;
 		border-radius: 10px;
-		background: var(--lamp-soft);
+		background: var(--accent-wash);
 	}
 
 	.form-message.error {
-		border: 1px solid var(--lamp-deep);
+		border: 1px solid var(--highlight-deep);
 	}
 
 	.draft-list {
@@ -310,9 +310,9 @@
 		display: grid;
 		gap: 0.75rem;
 		padding: 1rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--stone-mid);
+		background: var(--surface-raised);
 	}
 
 	.draft-meta {
@@ -330,20 +330,20 @@
 	td small {
 		display: block;
 		font-size: 0.75rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.parent {
 		font-size: 0.85rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.take {
 		margin: 0;
 		padding: 0.75rem 0.9rem;
-		border-left: 3px solid var(--lamp-glow);
+		border-left: 3px solid var(--highlight);
 		border-radius: 10px;
-		background: var(--stone-warm);
+		background: var(--surface);
 		line-height: 1.5;
 		white-space: pre-wrap;
 		overflow-wrap: anywhere;
@@ -364,7 +364,7 @@
 		display: grid;
 		gap: 0.25rem;
 		padding: 0.65rem 0.8rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
 		background: transparent;
 		color: inherit;
@@ -376,8 +376,8 @@
 	}
 
 	.draft-option.active {
-		border-color: var(--lamp-glow);
-		background: var(--lamp-soft);
+		border-color: var(--highlight);
+		background: var(--accent-wash);
 	}
 
 	.option-label {
@@ -386,7 +386,7 @@
 		font-weight: 700;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.post-form {
@@ -405,8 +405,8 @@
 		margin-left: 0.4rem;
 		padding: 0.2rem 0.55rem;
 		border-radius: 999px;
-		background: var(--stone-mid);
-		color: var(--ink-mid);
+		background: var(--surface-raised);
+		color: var(--text-muted);
 		font-family: var(--font-mono, monospace);
 		font-size: 0.65rem;
 		font-weight: 800;
@@ -415,21 +415,21 @@
 	}
 
 	.status-pill.posted {
-		background: var(--data-teal-rgba);
-		color: var(--data-teal);
+		background: var(--data-wash);
+		color: var(--data-accent);
 	}
 
 	.status-pill.low,
 	.status-pill.skipped {
-		background: var(--lamp-soft);
-		color: var(--lamp-deep);
+		background: var(--accent-wash);
+		color: var(--highlight-deep);
 	}
 
 	.status-pill.failed,
 	.status-pill.expired,
 	.status-pill.ended {
-		background: var(--stone-edge);
-		color: var(--ink-bright);
+		background: var(--rule-solid);
+		color: var(--text);
 	}
 
 	.table-wrap {
@@ -446,7 +446,7 @@
 	th,
 	td {
 		padding: 0.6rem 0.5rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 		text-align: left;
 		vertical-align: top;
 	}
@@ -455,7 +455,7 @@
 		font-size: 0.7rem;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	td a {

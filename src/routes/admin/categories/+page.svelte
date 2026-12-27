@@ -572,8 +572,8 @@
 	.controls-card,
 	.table-card,
 	.stat-card {
-		border: 1px solid var(--stone-warm);
-		background: var(--stone-warm);
+		border: 1px solid var(--surface);
+		background: var(--surface);
 		border-radius: 1rem;
 	}
 
@@ -592,20 +592,20 @@
 		font-weight: 700;
 		letter-spacing: 0.12em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.page-title {
 		margin: 0;
 		font-size: clamp(1.8rem, 3vw, 2.4rem);
 		line-height: 1.05;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.page-subtitle {
 		max-width: 52rem;
 		margin: 0.7rem 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.6;
 	}
 
@@ -619,7 +619,7 @@
 	.secondary-link,
 	.admin-link,
 	.table-link {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 		font-weight: 600;
 	}
@@ -647,12 +647,12 @@
 	}
 
 	.stat-card.eligible {
-		border-color: color-mix(in srgb, var(--lamp-glow) 28%, var(--stone-warm));
-		background: color-mix(in srgb, var(--lamp-glow) 8%, var(--stone-warm));
+		border-color: color-mix(in srgb, var(--highlight) 28%, var(--surface));
+		background: color-mix(in srgb, var(--highlight) 8%, var(--surface));
 	}
 
 	.stat-card.muted {
-		background: color-mix(in srgb, var(--night-deep) 72%, var(--stone-warm));
+		background: color-mix(in srgb, var(--bg) 72%, var(--surface));
 	}
 
 	.stat-label {
@@ -660,17 +660,17 @@
 		font-weight: 700;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.stat-value {
 		font-size: 2rem;
 		line-height: 1;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.stat-note {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.5;
 	}
 
@@ -695,13 +695,13 @@
 	.table-head h2 {
 		margin: 0;
 		font-size: 1.15rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.controls-head p,
 	.table-head p {
 		margin: 0.35rem 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.5;
 	}
 
@@ -718,8 +718,8 @@
 	}
 
 	.threshold-badge {
-		background: color-mix(in srgb, var(--lamp-glow) 12%, var(--night-deep));
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--highlight) 12%, var(--bg));
+		color: var(--text);
 	}
 
 	.controls-row,
@@ -734,7 +734,7 @@
 	.batch-row {
 		margin-top: 1rem;
 		padding-top: 1rem;
-		border-top: 1px solid color-mix(in srgb, var(--stone-warm) 72%, transparent);
+		border-top: 1px solid color-mix(in srgb, var(--surface) 72%, transparent);
 	}
 
 	.search-field,
@@ -751,16 +751,16 @@
 	.batch-field span {
 		font-size: 0.82rem;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.search-field input,
 	.batch-field input {
 		padding: 0.85rem 0.95rem;
 		border-radius: 0.625rem;
-		border: 1px solid var(--stone-warm);
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		border: 1px solid var(--surface);
+		background: var(--bg);
+		color: var(--text);
 	}
 
 	.batch-field input {
@@ -777,7 +777,7 @@
 	}
 
 	.queue-summary span {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.9rem;
 	}
 
@@ -786,27 +786,27 @@
 	.table-btn {
 		padding: 0.72rem 1rem;
 		border-radius: 999px;
-		border: 1px solid var(--stone-warm);
-		background: var(--night-deep);
-		color: var(--ink-mid);
+		border: 1px solid var(--surface);
+		background: var(--bg);
+		color: var(--text-muted);
 		font-weight: 600;
 		cursor: pointer;
 	}
 
 	.filter-pill.active {
-		border-color: color-mix(in srgb, var(--lamp-glow) 48%, var(--stone-warm));
-		background: color-mix(in srgb, var(--lamp-glow) 14%, var(--night-deep));
-		color: var(--ink-bright);
+		border-color: color-mix(in srgb, var(--highlight) 48%, var(--surface));
+		background: color-mix(in srgb, var(--highlight) 14%, var(--bg));
+		color: var(--text);
 	}
 
 	.batch-btn,
 	.table-btn {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.batch-btn--secondary,
 	.table-btn--secondary {
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.filter-pill:disabled,
@@ -832,7 +832,7 @@
 	th,
 	td {
 		padding: 0.95rem 0.75rem;
-		border-top: 1px solid color-mix(in srgb, var(--stone-warm) 72%, transparent);
+		border-top: 1px solid color-mix(in srgb, var(--surface) 72%, transparent);
 		vertical-align: top;
 		text-align: left;
 	}
@@ -843,7 +843,7 @@
 		font-weight: 700;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.category-cell {
@@ -852,49 +852,49 @@
 	}
 
 	.category-cell strong {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.category-cell span,
 	.path-text {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.5;
 	}
 
 	.numeric-cell {
 		font-variant-numeric: tabular-nums;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.status-pill {
-		background: color-mix(in srgb, var(--night-deep) 82%, var(--night-deep));
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--bg) 82%, var(--bg));
+		color: var(--text-muted);
 	}
 
 	.status-pill--completed,
 	.status-pill--eligible {
-		background: color-mix(in srgb, var(--lamp-glow) 14%, var(--night-deep));
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--highlight) 14%, var(--bg));
+		color: var(--text);
 	}
 
 	.status-pill--stale {
-		background: color-mix(in srgb, var(--warning) 14%, var(--night-deep));
+		background: color-mix(in srgb, var(--warning) 14%, var(--bg));
 		color: var(--warning);
 	}
 
 	.status-pill--failed {
-		background: color-mix(in srgb, var(--error) 12%, var(--night-deep));
+		background: color-mix(in srgb, var(--error) 12%, var(--bg));
 		color: var(--error-text);
 	}
 
 	.status-pill--processing {
-		background: color-mix(in srgb, var(--data-teal) 12%, var(--night-deep));
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 12%, var(--bg));
+		color: var(--highlight);
 	}
 
 	.status-pill--muted {
-		background: color-mix(in srgb, var(--night-deep) 82%, var(--night-deep));
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--bg) 82%, var(--bg));
+		color: var(--text-muted);
 	}
 
 	.empty-state {
@@ -904,12 +904,12 @@
 
 	.empty-state h3 {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.empty-state p {
 		margin: 0.5rem 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	@media (max-width: 720px) {
@@ -958,9 +958,9 @@
 			grid-template-columns: repeat(3, minmax(0, 1fr));
 			gap: 1px;
 			overflow: hidden;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: var(--stone-edge);
+			background: var(--rule-solid);
 		}
 
 		.queue-summary span {
@@ -968,7 +968,7 @@
 			align-content: center;
 			min-height: 52px;
 			padding: 0.5rem;
-			background: var(--night-mid);
+			background: var(--bg-alt);
 			font-size: 0.66rem;
 			line-height: 1.25;
 			text-align: center;
@@ -1007,9 +1007,9 @@
 			gap: 0.75rem;
 			min-width: 0;
 			padding: 0.85rem;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: color-mix(in srgb, var(--night-deep) 62%, var(--stone-warm));
+			background: color-mix(in srgb, var(--bg) 62%, var(--surface));
 		}
 
 		.mobile-category-card header,
@@ -1029,7 +1029,7 @@
 
 		.mobile-category-identity a {
 			overflow: hidden;
-			color: var(--ink-bright);
+			color: var(--text);
 			font-size: 0.9rem;
 			font-weight: 750;
 			text-decoration: none;
@@ -1039,7 +1039,7 @@
 
 		.mobile-category-identity span,
 		.mobile-category-status > span:first-child {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.68rem;
 			line-height: 1.4;
 			overflow-wrap: anywhere;
@@ -1050,20 +1050,20 @@
 			grid-template-columns: repeat(3, minmax(0, 1fr));
 			gap: 1px;
 			overflow: hidden;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: var(--stone-edge);
+			background: var(--rule-solid);
 		}
 
 		.mobile-category-metrics div {
 			display: grid;
 			gap: 0.15rem;
 			padding: 0.55rem;
-			background: var(--night-mid);
+			background: var(--bg-alt);
 		}
 
 		.mobile-category-metrics span {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-family: var(--font-mono);
 			font-size: 0.58rem;
 			letter-spacing: 0.06em;
@@ -1071,7 +1071,7 @@
 		}
 
 		.mobile-category-metrics strong {
-			color: var(--ink-bright);
+			color: var(--text);
 			font-size: 0.9rem;
 			font-variant-numeric: tabular-nums;
 		}
@@ -1097,14 +1097,14 @@
 			align-items: center;
 			justify-content: center;
 			padding: 0.5rem;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
 			font-size: 0.72rem;
 			text-align: center;
 		}
 
 		.mobile-category-actions a {
-			background: var(--night-mid);
+			background: var(--bg-alt);
 		}
 	}
 </style>

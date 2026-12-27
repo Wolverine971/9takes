@@ -1,7 +1,7 @@
 ---
 title: "Marvel's Avengers IRL: The Enneagram Types Behind the MCU's Biggest Stars"
 meta_title: 'Robert Downey Jr, Tom Holland, Scarlett Johansson Enneagram Types'
-description: "A Type 7 who became Iron Man by being himself. A Type 7 who can't keep secrets. A Type 9 billion-dollar introvert. The real personalities behind Marvel's biggest faces."
+description: "A Type 7 who became Iron Man by being himself. Another who can't keep secrets. A Type 9 billion-dollar introvert. The people behind Marvel's biggest faces."
 author: 'DJ Wayne'
 date: '2026-03-04'
 loc: 'https://9takes.com/pop-culture/marvel-universe-enneagram-analysis'

@@ -79,7 +79,7 @@
 		display: block;
 		width: 100%;
 		min-height: 20rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		background: #ffffff;
 		color-scheme: light;

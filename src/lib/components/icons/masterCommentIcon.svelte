@@ -12,7 +12,7 @@
 	let {
 		className = '',
 		height = '1rem',
-		fill = 'var(--ink-mid)',
+		fill = 'var(--text-muted)',
 		iconStyle = '',
 		type = 'empty'
 	}: Props = $props();

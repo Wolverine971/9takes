@@ -1,6 +1,6 @@
 ---
 title: 'Enneagram Dating Guide for Men: Blind Spots and Practical Moves'
-description: 'See how your Enneagram type shapes attraction, texting, first dates, rejection, and compatibility—then use one practical move to stop repeating the same pattern.'
+description: 'See how your Enneagram type shapes attraction, texting, first dates, rejection and compatibility, then use one practical move to break the pattern.'
 author: 'DJ Wayne'
 date: '2024-09-13'
 loc: 'https://9takes.com/enneagram-corner/enneagram-dating-guide-for-men'

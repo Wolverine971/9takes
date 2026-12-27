@@ -1,7 +1,7 @@
 ---
 title: 'Online Gurus: The Personality Types Selling You a Better Life'
 meta_title: 'Alex Hormozi, Gary Vee, Ali Abdaal & Tony Robbins Enneagram Types Compared'
-description: 'Two Type 3 achievers. A Type 3 content machine. A Type 3 life coach. Why every online guru sounds different but runs on the same psychological fuel—and what that means for you.'
+description: 'Two Type 3 achievers. A Type 3 content machine. A Type 3 life coach. Why every online guru sounds different but runs on the same psychological fuel.'
 author: 'DJ Wayne'
 date: '2026-03-04'
 loc: 'https://9takes.com/pop-culture/online-gurus-enneagram-analysis'

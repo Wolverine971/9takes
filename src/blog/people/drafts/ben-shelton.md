@@ -2,10 +2,7 @@
 title: 'Ben Shelton: Enneagram Type 3 Personality Analysis'
 meta_title: 'Ben Shelton Enneagram Type 3: The Chaser Who Feeds Off Crowds'
 persona_title: The Chaser Who Feeds Off Crowds
-description: >-
-  Ben Shelton says he feeds off crowds, and that a supportive one brings "this
-  expectation that you have to deliver." Why Type 3 fits, and where Types 7 and
-  6 push back.
+description: 'Ben Shelton says he feeds off crowds, and that a supportive one brings "this expectation that you have to deliver." Why Type 3 fits best.'
 author: DJ Wayne
 date: '2026-12-27'
 loc: 'https://9takes.com/personality-analysis/ben-shelton'

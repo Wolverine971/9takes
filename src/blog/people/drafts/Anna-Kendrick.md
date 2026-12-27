@@ -2,7 +2,7 @@
 title: 'Anna Kendrick: An In-Depth Enneagram Type 7 Analysis'
 meta_title: "Inside Anna Kendrick's Mind: The Joke That Kept Her Safe"
 persona_title: "Hollywood's Scrappy Reframer"
-description: 'Anna Kendrick spent 25 years turning anxiety into comedy — until a six-year relationship stopped being something she could laugh her way out of. Type 7 read.'
+description: 'Anna Kendrick spent 25 years turning anxiety into comedy, until a six-year relationship stopped being something she could laugh her way out of. Type 7.'
 author: 'DJ Wayne'
 date: '2026-05-26'
 loc: 'https://9takes.com/personality-analysis/anna-kendrick'

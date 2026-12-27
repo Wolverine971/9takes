@@ -564,7 +564,7 @@
 		gap: 12px;
 		width: 100%;
 		min-width: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.command-header {
@@ -585,7 +585,7 @@
 		flex-wrap: wrap;
 		gap: 6px;
 		margin-bottom: 6px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.64rem;
 		font-weight: 600;
@@ -607,7 +607,7 @@
 	}
 
 	.status-separator {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	h1,
@@ -625,7 +625,7 @@
 
 	.command-heading > p {
 		margin-top: 5px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 		line-height: 1.4;
 	}
@@ -636,10 +636,10 @@
 		height: 44px;
 		flex: 0 0 44px;
 		place-items: center;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 24%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 24%, var(--rule-solid));
 		border-radius: 10px;
-		background: color-mix(in srgb, var(--lamp-glow) 8%, var(--stone-warm));
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 8%, var(--surface));
+		color: var(--highlight);
 	}
 
 	.degraded-alert {
@@ -648,9 +648,9 @@
 		align-items: center;
 		gap: 10px;
 		padding: 10px 12px;
-		border: 1px solid color-mix(in srgb, var(--warning) 42%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--warning) 42%, var(--rule-solid));
 		border-radius: 10px;
-		background: color-mix(in srgb, var(--warning) 8%, var(--stone-warm));
+		background: color-mix(in srgb, var(--warning) 8%, var(--surface));
 	}
 
 	.degraded-alert > :global(svg) {
@@ -663,7 +663,7 @@
 
 	.degraded-alert p {
 		margin-top: 2px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.69rem;
 		line-height: 1.35;
 	}
@@ -681,9 +681,9 @@
 	.activity-panel,
 	.system-actions {
 		min-width: 0;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--stone-warm);
+		background: var(--surface);
 		overflow: hidden;
 	}
 
@@ -694,13 +694,13 @@
 		justify-content: space-between;
 		gap: 10px;
 		padding: 12px 14px 10px;
-		border-bottom: 1px solid color-mix(in srgb, var(--stone-edge) 72%, transparent);
+		border-bottom: 1px solid color-mix(in srgb, var(--rule-solid) 72%, transparent);
 	}
 
 	.eyebrow {
 		display: block;
 		margin-bottom: 2px;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-family: var(--font-mono);
 		font-size: 0.58rem;
 		font-weight: 700;
@@ -715,7 +715,7 @@
 	}
 
 	.period-label {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.58rem;
 		letter-spacing: 0.02em;
@@ -724,7 +724,7 @@
 
 	.pulse-note {
 		padding: 10px 14px;
-		border-bottom: 1px solid color-mix(in srgb, var(--stone-edge) 62%, transparent);
+		border-bottom: 1px solid color-mix(in srgb, var(--rule-solid) 62%, transparent);
 		background: color-mix(in srgb, var(--warning) 8%, transparent);
 		color: var(--warning-text);
 		font-size: 0.68rem;
@@ -744,8 +744,8 @@
 		min-width: 0;
 		min-height: 74px;
 		padding: 10px 12px;
-		border-right: 1px solid color-mix(in srgb, var(--stone-edge) 62%, transparent);
-		border-bottom: 1px solid color-mix(in srgb, var(--stone-edge) 62%, transparent);
+		border-right: 1px solid color-mix(in srgb, var(--rule-solid) 62%, transparent);
+		border-bottom: 1px solid color-mix(in srgb, var(--rule-solid) 62%, transparent);
 		color: inherit;
 		text-decoration: none;
 	}
@@ -763,8 +763,8 @@
 		display: grid;
 		place-items: center;
 		border-radius: 10px;
-		background: var(--night-mid);
-		color: var(--ink-mid);
+		background: var(--bg-alt);
+		color: var(--text-muted);
 	}
 
 	.metric-icon {
@@ -774,17 +774,17 @@
 
 	.metric-cell[data-tone='primary'] .metric-icon,
 	.metric-cell[data-tone='data'] .metric-icon {
-		background: color-mix(in srgb, var(--data-teal) 14%, var(--night-mid));
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 14%, var(--bg-alt));
+		color: var(--highlight);
 	}
 
 	.metric-cell[data-tone='success'] .metric-icon {
-		background: color-mix(in srgb, var(--success) 13%, var(--night-mid));
+		background: color-mix(in srgb, var(--success) 13%, var(--bg-alt));
 		color: var(--success-text);
 	}
 
 	.metric-cell[data-tone='warning'] .metric-icon {
-		background: color-mix(in srgb, var(--warning) 13%, var(--night-mid));
+		background: color-mix(in srgb, var(--warning) 13%, var(--bg-alt));
 		color: var(--warning-text);
 	}
 
@@ -795,7 +795,7 @@
 
 	.metric-label {
 		overflow: hidden;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.62rem;
 		font-weight: 650;
 		line-height: 1.25;
@@ -813,7 +813,7 @@
 	.metric-copy small {
 		margin-top: 3px;
 		overflow: hidden;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.58rem;
 		text-overflow: ellipsis;
 		white-space: nowrap;
@@ -833,9 +833,9 @@
 		flex-direction: column;
 		gap: 6px;
 		padding: 8px 3px;
-		border-right: 1px solid color-mix(in srgb, var(--stone-edge) 62%, transparent);
-		border-bottom: 1px solid color-mix(in srgb, var(--stone-edge) 62%, transparent);
-		color: var(--ink-mid);
+		border-right: 1px solid color-mix(in srgb, var(--rule-solid) 62%, transparent);
+		border-bottom: 1px solid color-mix(in srgb, var(--rule-solid) 62%, transparent);
+		color: var(--text-muted);
 		font-size: 0.61rem;
 		font-weight: 650;
 		text-align: center;
@@ -860,7 +860,7 @@
 	.launch-icon {
 		width: 32px;
 		height: 32px;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.signal-heading a {
@@ -868,7 +868,7 @@
 		align-items: center;
 		gap: 3px;
 		min-height: 32px;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 0.68rem;
 		font-weight: 700;
 		text-decoration: none;
@@ -881,7 +881,7 @@
 	}
 
 	.signal-list li + li {
-		border-top: 1px solid color-mix(in srgb, var(--stone-edge) 62%, transparent);
+		border-top: 1px solid color-mix(in srgb, var(--rule-solid) 62%, transparent);
 	}
 
 	.signal-row {
@@ -924,7 +924,7 @@
 	.signal-main small,
 	.signal-value small {
 		margin-top: 2px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.58rem;
 		white-space: nowrap;
 	}
@@ -945,8 +945,8 @@
 		gap: 8px;
 		min-height: 40px;
 		padding: 7px 12px;
-		border-top: 1px solid color-mix(in srgb, var(--warning) 24%, var(--stone-edge));
-		background: color-mix(in srgb, var(--warning) 6%, var(--night-mid));
+		border-top: 1px solid color-mix(in srgb, var(--warning) 24%, var(--rule-solid));
+		background: color-mix(in srgb, var(--warning) 6%, var(--bg-alt));
 	}
 
 	.watch-label {
@@ -959,7 +959,7 @@
 
 	.watch-strip a {
 		overflow: hidden;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.62rem;
 		text-decoration: none;
 		text-overflow: ellipsis;
@@ -973,7 +973,7 @@
 
 	.empty-copy {
 		padding: 18px 14px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.72rem;
 		line-height: 1.45;
 	}
@@ -995,7 +995,7 @@
 	}
 
 	.compact-panel-header > :global(svg) {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.compact-panel h2 {
@@ -1015,7 +1015,7 @@
 		gap: 6px;
 		min-height: 30px;
 		padding: 6px 0;
-		border-bottom: 1px solid color-mix(in srgb, var(--stone-edge) 55%, transparent);
+		border-bottom: 1px solid color-mix(in srgb, var(--rule-solid) 55%, transparent);
 	}
 
 	.funnel-list > div:last-child {
@@ -1024,7 +1024,7 @@
 
 	.funnel-list dt {
 		overflow: hidden;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.59rem;
 		text-overflow: ellipsis;
 		white-space: nowrap;
@@ -1069,7 +1069,7 @@
 	}
 
 	.traffic-day small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.bar-track {
@@ -1079,14 +1079,14 @@
 		align-items: flex-end;
 		overflow: hidden;
 		border-radius: 999px;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 	}
 
 	.bar-fill {
 		display: block;
 		width: 100%;
 		border-radius: 999px;
-		background: var(--data-teal);
+		background: var(--data-accent);
 	}
 
 	.activity-heading {
@@ -1100,15 +1100,15 @@
 		place-items: center;
 		padding: 0 7px;
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--lamp-glow) 13%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 13%, transparent);
+		color: var(--highlight);
 		font-family: var(--font-mono);
 		font-size: 0.62rem;
 		font-weight: 700;
 	}
 
 	.activity-panel details + details {
-		border-top: 1px solid color-mix(in srgb, var(--stone-edge) 70%, transparent);
+		border-top: 1px solid color-mix(in srgb, var(--rule-solid) 70%, transparent);
 	}
 
 	.activity-panel summary {
@@ -1118,7 +1118,7 @@
 		justify-content: space-between;
 		gap: 10px;
 		padding: 8px 14px;
-		color: var(--ink-bright);
+		color: var(--text);
 		cursor: pointer;
 		font-size: 0.72rem;
 		font-weight: 700;
@@ -1131,7 +1131,7 @@
 
 	.activity-panel summary::after {
 		content: '+';
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.82rem;
 	}
@@ -1142,14 +1142,14 @@
 
 	.activity-panel summary strong {
 		margin-left: auto;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.62rem;
 	}
 
 	.activity-list {
-		border-top: 1px solid color-mix(in srgb, var(--stone-edge) 55%, transparent);
-		background: color-mix(in srgb, var(--night-mid) 70%, transparent);
+		border-top: 1px solid color-mix(in srgb, var(--rule-solid) 55%, transparent);
+		background: color-mix(in srgb, var(--bg-alt) 70%, transparent);
 	}
 
 	.activity-row {
@@ -1164,7 +1164,7 @@
 	}
 
 	.activity-row + .activity-row {
-		border-top: 1px solid color-mix(in srgb, var(--stone-edge) 45%, transparent);
+		border-top: 1px solid color-mix(in srgb, var(--rule-solid) 45%, transparent);
 	}
 
 	.activity-row.unsubscribe-row {
@@ -1173,7 +1173,7 @@
 
 	.activity-row > :global(svg) {
 		flex: 0 0 auto;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.activity-main {
@@ -1192,7 +1192,7 @@
 	.activity-main small {
 		margin-top: 2px;
 		overflow: hidden;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.57rem;
 		text-overflow: ellipsis;
 		white-space: nowrap;
@@ -1218,10 +1218,10 @@
 		min-height: 48px;
 		gap: 3px;
 		padding: 7px 9px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-mid);
-		color: var(--ink-bright);
+		background: var(--bg-alt);
+		color: var(--text);
 		cursor: pointer;
 		text-align: left;
 	}
@@ -1231,7 +1231,7 @@
 		min-width: 0;
 		align-items: center;
 		gap: 6px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.59rem;
 	}
 
@@ -1240,7 +1240,7 @@
 	}
 
 	.system-action-list button.active {
-		border-color: color-mix(in srgb, var(--success) 52%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--success) 52%, var(--rule-solid));
 	}
 
 	.system-action-list button:disabled {
@@ -1251,7 +1251,7 @@
 	a:focus-visible,
 	button:focus-visible,
 	summary:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: -2px;
 	}
 
@@ -1260,11 +1260,11 @@
 		.launch-link:hover,
 		.signal-row:hover,
 		.activity-row:hover {
-			background: color-mix(in srgb, var(--lamp-glow) 5%, var(--stone-mid));
+			background: color-mix(in srgb, var(--highlight) 5%, var(--surface-raised));
 		}
 
 		.launch-link:hover {
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 	}
 

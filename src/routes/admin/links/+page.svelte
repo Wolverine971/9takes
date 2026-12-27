@@ -135,12 +135,12 @@
 	.header-content h1 {
 		font-size: 1.75rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 0.5rem 0;
 	}
 
 	.subtitle {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.9rem;
 		margin: 0;
 	}
@@ -155,8 +155,8 @@
 		flex-direction: column;
 		align-items: center;
 		padding: 0.625rem 1rem;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		min-width: 90px;
 	}
@@ -164,20 +164,20 @@
 	.stat-value {
 		font-size: 1.375rem;
 		font-weight: 700;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.stat-label {
 		font-size: 0.65rem;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
 	}
 
 	.section-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 1.25rem;
 		margin-bottom: 1.25rem;
@@ -194,7 +194,7 @@
 		h2 {
 			font-size: 1.1rem;
 			font-weight: 600;
-			color: var(--ink-bright);
+			color: var(--text);
 			margin: 0;
 		}
 	}
@@ -211,16 +211,16 @@
 		align-items: center;
 		gap: 0.375rem;
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 
 		input {
 			width: 56px;
 			padding: 0.3rem 0.4rem;
-			border: 1px solid var(--stone-warm);
+			border: 1px solid var(--surface);
 			border-radius: 0.625rem;
 			font-size: 0.8rem;
-			background: var(--night-deep);
-			color: var(--ink-bright);
+			background: var(--bg);
+			color: var(--text);
 		}
 	}
 
@@ -229,13 +229,13 @@
 		align-items: center;
 		justify-content: center;
 		padding: 0.2rem 0.625rem;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 30%, transparent);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 30%, transparent);
 		font-size: 0.7rem;
 		font-weight: 500;
 		letter-spacing: 0.025em;
 		text-transform: uppercase;
 		background: rgba(139, 92, 246, 0.1);
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		border-radius: 9999px;
 		white-space: nowrap;
 	}
@@ -245,14 +245,14 @@
 		flex-direction: column;
 		align-items: center;
 		padding: 2.5rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.spinner {
 		width: 32px;
 		height: 32px;
-		border: 3px solid var(--stone-warm);
-		border-top-color: var(--lamp-glow);
+		border: 3px solid var(--surface);
+		border-top-color: var(--highlight);
 		border-radius: 50%;
 		animation: spin 0.7s linear infinite;
 		margin-bottom: 0.75rem;
@@ -271,15 +271,15 @@
 	}
 
 	.qr-card {
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 0.875rem;
 		text-align: center;
 		transition: all 0.15s ease;
 
 		&:hover {
-			border-color: var(--lamp-glow);
+			border-color: var(--highlight);
 			box-shadow: var(--glow-sm);
 		}
 
@@ -301,13 +301,13 @@
 	.qr-id {
 		font-size: 0.65rem;
 		font-family: monospace;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.brand {
 		font-size: 0.7rem;
 		font-weight: 600;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	/* Print view for cutting */
@@ -319,7 +319,7 @@
 
 	.print-item {
 		position: relative;
-		border: 1px dashed var(--stone-warm);
+		border: 1px dashed var(--surface);
 		padding: 4px;
 		text-align: center;
 
@@ -334,7 +334,7 @@
 		display: block;
 		font-size: 0.6rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-top: 2px;
 	}
 

@@ -2,7 +2,7 @@
 title: 'Robert Downey Jr.: The Escape Artist Who Learned to Stay'
 meta_title: 'Robert Downey Jr. Personality Type: Enneagram 7 Profile'
 persona_title: "Hollywood's Comeback Alchemist"
-description: "Inside the psychology of Robert Downey Jr. — how a father who taught love through drugs created Hollywood's greatest escape artist, and the three forces that finally made him stay."
+description: 'Inside the psychology of Robert Downey Jr.: how a father who taught love through drugs created a great escape artist, and what finally made him stay.'
 author: 'DJ Wayne'
 date: '2025-03-25'
 loc: 'https://9takes.com/personality-analysis/robert-downey-jr'

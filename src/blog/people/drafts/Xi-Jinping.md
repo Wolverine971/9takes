@@ -1,7 +1,7 @@
 ---
 title: "Xi Jinping: The Sent-Down Youth Who Became China's Supreme Leader"
 meta_title: "Xi Jinping: The Personality Behind His Pursuit of Control"
-description: 'Why does Xi Jinping consolidate power so ruthlessly? His Type 8 psychology reveals how Cultural Revolution trauma created a leader who will never be powerless again.'
+description: "Why does Xi Jinping consolidate power so ruthlessly? How Cultural Revolution trauma and Type 8 psychology made a leader who won't be powerless again."
 author: 'DJ Wayne'
 date: '2025-06-25'
 loc: 'https://9takes.com/personality-analysis/xi-jinping'

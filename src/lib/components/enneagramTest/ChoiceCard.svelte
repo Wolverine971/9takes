@@ -31,9 +31,9 @@
 		padding: 1rem 1.1rem;
 		text-align: left;
 		font: inherit;
-		color: var(--ink-bright);
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-mid);
+		color: var(--text);
+		background: var(--surface);
+		border: 1px solid var(--surface-raised);
 		/* lint-radius-role: card */
 		border-radius: 16px;
 		cursor: pointer;
@@ -43,18 +43,18 @@
 	}
 
 	.choice:hover {
-		border-color: var(--stone-edge);
+		border-color: var(--rule-solid);
 	}
 
 	.choice:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
 	.choice[aria-pressed='true'] {
-		border-color: var(--lamp-glow);
-		background: linear-gradient(var(--lamp-soft), var(--lamp-soft)), var(--stone-warm);
-		box-shadow: inset 0 0 0 1px var(--lamp-glow);
+		border-color: var(--highlight);
+		background: linear-gradient(var(--accent-wash), var(--accent-wash)), var(--surface);
+		box-shadow: inset 0 0 0 1px var(--highlight);
 	}
 
 	.choice:disabled {

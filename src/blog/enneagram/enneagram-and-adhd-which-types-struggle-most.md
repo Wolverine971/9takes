@@ -1,6 +1,6 @@
 ---
 title: 'Enneagram and ADHD: Which Types Struggle Most (And Why)'
-description: 'Do you have ADHD or is it just your personality? Discover how ADHD affects each Enneagram type differently, plus type-specific coping strategies that actually work.'
+description: 'Do you have ADHD or is it just your personality? How ADHD affects each Enneagram type differently, plus type-specific coping strategies that actually work.'
 author: 'DJ Wayne'
 date: '2025-12-06'
 loc: 'https://9takes.com/enneagram-corner/enneagram-and-adhd-which-types-struggle-most'

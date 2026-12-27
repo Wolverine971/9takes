@@ -1,6 +1,6 @@
 ---
 title: "What's My Enneagram Type? (The 5-Minute Answer You Actually Need)"
-description: 'Stop taking 40-minute tests. Find your Enneagram type in 5 minutes by matching your core fear and motivation. All 9 types explained with the ONE question that reveals yours instantly.'
+description: 'Stop taking 40-minute tests. Find your Enneagram type in 5 minutes by matching your core fear and motivation, with the one question that reveals yours.'
 author: 'DJ Wayne'
 date: '2023-02-10'
 loc: 'https://9takes.com/enneagram-corner/enneagram-tldr'

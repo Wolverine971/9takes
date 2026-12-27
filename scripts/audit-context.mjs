@@ -34,9 +34,10 @@ export const RETIRED_TERMS = [
 		fix: 'Streetlamp Symposium was retired 2026-11-05. Describe Cold Light (docs/brand/cold-light.md) instead.'
 	},
 	{
-		id: 'lamp-glow',
-		pattern: /--lamp-glow\b/,
-		fix: '`--lamp-glow` is a retired Streetlamp token. Use the Cold Light tokens in docs/brand/cold-light.md.'
+		id: 'old-color-names',
+		pattern: /--(?:lamp|night|stone|ink|marble|pool)-(?:\*|[\w-]+)|--data-(?:teal|cyan)\b/,
+		unless: /\b(?:retired|removed|old|was|never)\b/i,
+		fix: 'That color name was removed 2026-12-26. Use the Cold Light tokens in docs/brand/cold-light.md.'
 	},
 	{
 		id: 'gemini-imagegen',

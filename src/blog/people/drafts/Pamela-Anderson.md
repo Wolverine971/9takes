@@ -1,7 +1,7 @@
 ---
 title: 'Pamela Anderson: An In-Depth Enneagram Type 7 Analysis'
 meta_title: "Why Pamela Anderson Keeps Falling in Love (and Walking Away)"
-description: "The Baywatch icon was never the fantasy. A Type 7 lens on Pamela Anderson's four-day wedding, her Ladysmith garden, and the survival skill behind her chaos."
+description: "The Baywatch icon was never the fantasy. A Type 7 lens on Pamela Anderson's four-day wedding, Ladysmith garden, and the survival skill behind her chaos."
 persona_title: "Hollywood's Romantic Fugitive"
 author: 'DJ Wayne'
 date: '2026-05-20'

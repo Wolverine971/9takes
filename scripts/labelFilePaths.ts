@@ -277,6 +277,8 @@ function addOrUpdatePathComment(filePath: string, rootDir: string): boolean {
 				// No frontmatter - prepend HTML comment, NEVER replace existing content
 				const pathComment = commentFunction(relativePath);
 				newContent = addOrUpdatePathCommentInContent(content, pathComment);
+				// Prettier wants a blank line between the comment and the first heading.
+				newContent = newContent.replace(/^(<!-- .* -->)\n(?=#)/, '$1\n\n');
 			}
 		} else {
 			// Non-markdown files: keep shebangs executable by labeling after them.

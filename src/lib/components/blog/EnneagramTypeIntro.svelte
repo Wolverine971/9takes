@@ -441,21 +441,21 @@
 	/* 9takes Warm Tech Theme Typography */
 	h2 {
 		font-size: 1.8rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-top: 2rem;
 		margin-bottom: 1rem;
 		font-weight: 600;
 	}
 
 	p {
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.75;
 		margin-bottom: 1rem;
 		font-size: 1.1rem;
 	}
 
 	ul {
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 1rem 0;
 		padding-left: 1.5rem;
 	}
@@ -465,7 +465,7 @@
 		line-height: 1.6;
 
 		strong {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			font-weight: 600;
 		}
 	}

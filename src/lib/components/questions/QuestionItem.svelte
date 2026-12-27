@@ -17,7 +17,7 @@
 
 	let { questionData, showDetails = true }: Props = $props();
 
-	let commentColor = $state('var(--lamp-glow)');
+	let commentColor = $state('var(--highlight)');
 	let hovered = false;
 
 	// Format date - use Intl.DateTimeFormat for efficiency
@@ -40,11 +40,11 @@
 	// Memoize hover/leave handlers
 	const handleMouseEnter = () => {
 		hovered = true;
-		commentColor = 'var(--lamp-glow)';
+		commentColor = 'var(--highlight)';
 	};
 	const handleMouseLeave = () => {
 		hovered = false;
-		commentColor = 'var(--lamp-glow)';
+		commentColor = 'var(--highlight)';
 	};
 </script>
 
@@ -72,7 +72,7 @@
 	{#if showDetails}
 		<div class="flex flex-shrink-0 flex-col items-end gap-1 sm:flex-row sm:items-center">
 			<span
-				class="flex min-w-[2rem] items-center text-xs font-bold text-[var(--ink-bright)] sm:min-w-[2.5rem] sm:text-sm"
+				class="flex min-w-[2rem] items-center text-xs font-bold text-[var(--text)] sm:min-w-[2.5rem] sm:text-sm"
 			>
 				<span class="min-w-3 text-right sm:min-w-4">{questionData.comment_count || ''}</span>
 				<MasterCommentIcon
@@ -83,7 +83,7 @@
 				/>
 			</span>
 			<span
-				class="xs:min-w-14 xs:px-2 bg-[var(--night-deep)]/60 flex min-w-12 justify-center rounded-md border border-[var(--lamp-soft)] px-1.5 py-0.5 text-center text-xs text-[var(--ink-mid)] sm:min-w-16 sm:text-sm"
+				class="xs:min-w-14 xs:px-2 bg-[var(--bg)]/60 flex min-w-12 justify-center rounded-md border border-[var(--accent-wash)] px-1.5 py-0.5 text-center text-xs text-[var(--text-muted)] sm:min-w-16 sm:text-sm"
 			>
 				{formattedDate}
 			</span>
@@ -96,20 +96,20 @@
 	:global(.greek-question-card) {
 		position: relative;
 		overflow: hidden;
-		background-color: var(--stone-warm);
-		border-left: 3px solid color-mix(in srgb, var(--lamp-glow) 60%, transparent);
+		background-color: var(--surface);
+		border-left: 3px solid color-mix(in srgb, var(--highlight) 60%, transparent);
 		border-radius: 0.625rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	:global(.greek-question-card:hover) {
-		border-left: 3px solid var(--lamp-glow);
-		background: linear-gradient(to right, var(--lamp-soft), var(--stone-warm));
+		border-left: 3px solid var(--highlight);
+		background: linear-gradient(to right, var(--accent-wash), var(--surface));
 		box-shadow: var(--glow-sm);
 	}
 
 	:global(.greek-question-card:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 

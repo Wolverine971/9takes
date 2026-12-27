@@ -232,9 +232,9 @@
 	}
 
 	function getCampaignColor(campaignId: string | null | undefined) {
-		if (!campaignId) return 'var(--stone-warm)';
+		if (!campaignId) return 'var(--surface)';
 		const campaign = campaigns.find((c) => c.id === campaignId);
-		return campaign?.color || 'var(--stone-warm)';
+		return campaign?.color || 'var(--surface)';
 	}
 
 	function getStatusClass(status: string | undefined): string {
@@ -665,15 +665,15 @@
 		width: 32px;
 		height: 32px;
 		border-radius: 0.625rem;
-		border: 1px solid var(--stone-warm);
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		border: 1px solid var(--surface);
+		background: var(--surface);
+		color: var(--text);
 		cursor: pointer;
 		transition: all 0.15s ease;
 	}
 
 	.nav-btn:hover {
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.nav-loading {
@@ -683,7 +683,7 @@
 	.period-label {
 		font-size: 1.125rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.filter-controls {
@@ -695,10 +695,10 @@
 	.filter-select {
 		padding: 0.375rem 2rem 0.375rem 0.75rem;
 		font-size: 0.8125rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		appearance: none;
 		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 		background-repeat: no-repeat;
@@ -716,7 +716,7 @@
 		left: 0.625rem;
 		top: 50%;
 		transform: translateY(-50%);
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		pointer-events: none;
 	}
 
@@ -724,15 +724,15 @@
 		width: 100%;
 		padding: 0.375rem 0.75rem 0.375rem 2rem;
 		font-size: 0.8125rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 	}
 
 	.search-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	/* Spinner */
@@ -740,8 +740,8 @@
 		display: inline-block;
 		width: 16px;
 		height: 16px;
-		border: 2px solid var(--stone-warm);
-		border-top-color: var(--lamp-glow);
+		border: 2px solid var(--surface);
+		border-top-color: var(--highlight);
 		border-radius: 50%;
 		animation: spin 0.6s linear infinite;
 	}
@@ -769,7 +769,7 @@
 		text-align: center;
 		font-size: 0.8125rem;
 		font-weight: 700;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.day-cell {
@@ -777,9 +777,9 @@
 		min-height: 8rem;
 		overflow: hidden;
 		border-radius: 0.625rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		padding: 0.5rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		transition: all 0.2s ease;
 	}
 
@@ -788,7 +788,7 @@
 	}
 
 	.day-cell.is-active:hover {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.day-cell.is-today {
@@ -797,13 +797,13 @@
 	}
 
 	.day-cell.is-empty {
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.day-number {
 		font-size: 0.8125rem;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-bottom: 0.25rem;
 	}
 
@@ -856,7 +856,7 @@
 		padding: 0.25rem 0;
 		text-align: center;
 		font-size: 0.75rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		background: none;
 		border: none;
 		cursor: pointer;
@@ -889,7 +889,7 @@
 	.week-day-label {
 		font-size: 0.875rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.today-label {
@@ -916,8 +916,8 @@
 		gap: 0.5rem;
 		padding: 0.5rem;
 		border-radius: 0.625rem;
-		border: 1px solid var(--stone-warm);
-		background: var(--stone-warm);
+		border: 1px solid var(--surface);
+		background: var(--surface);
 	}
 
 	.week-item {
@@ -943,13 +943,13 @@
 		align-items: center;
 		flex-shrink: 0;
 		padding-right: 0.75rem;
-		border-right: 1px solid var(--stone-warm);
+		border-right: 1px solid var(--surface);
 	}
 
 	.time-bold {
 		font-size: 0.875rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.week-item-content {
@@ -957,12 +957,12 @@
 		display: flex;
 		flex-direction: column;
 		font-size: 0.875rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.week-item-hashtags {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-top: 0.25rem;
 	}
 
@@ -1000,8 +1000,8 @@
 	}
 
 	.status-draft {
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.campaign-pill {
@@ -1016,17 +1016,17 @@
 		padding: 1rem;
 		text-align: center;
 		font-size: 0.875rem;
-		color: var(--ink-mid);
-		border: 1px dashed var(--stone-warm);
+		color: var(--text-muted);
+		border: 1px dashed var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.modal-title {
 		margin: 0 0 1rem 0;
 		font-size: 1.25rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.all-content-list {
@@ -1069,12 +1069,12 @@
 		flex-grow: 1;
 		display: flex;
 		flex-direction: column;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.hashtags-text {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-top: 0.25rem;
 	}
 

@@ -1,6 +1,6 @@
 ---
 title: 'Why MBTI Failed and What to Use Instead'
-description: 'MBTI gave you a label and a job suggestion. The Enneagram gives you a growth map. Here is why the switch matters for your career, relationships, and self-awareness.'
+description: 'MBTI gave you a label and a job suggestion. The Enneagram gives you a growth map. Why the switch matters for your career, relationships and self-awareness.'
 author: 'DJ Wayne'
 date: '2025-07-07'
 loc: 'https://9takes.com/community/mbti-vs-enneagram'

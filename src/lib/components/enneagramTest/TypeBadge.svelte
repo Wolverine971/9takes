@@ -21,7 +21,7 @@
 		border: 2px solid var(--type-color);
 		border-radius: 9999px;
 		background: color-mix(in srgb, var(--type-color) 14%, transparent);
-		color: var(--ink-bright);
+		color: var(--text);
 		font-weight: 800;
 		font-size: 1.05rem;
 		font-variant-numeric: tabular-nums;

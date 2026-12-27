@@ -194,21 +194,21 @@
 	.compact-card {
 		display: flex;
 		align-items: stretch;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 0.625rem;
 		box-shadow: 0 1px 3px rgba(0, 0, 0, 0.2);
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		cursor: pointer;
 		transition: all 0.15s ease;
 		overflow: hidden;
 
 		&:hover {
 			box-shadow: var(--glow-sm);
-			border-color: var(--lamp-glow-rgba);
+			border-color: var(--accent-glow);
 		}
 
 		&:focus-visible {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: 2px;
 		}
 
@@ -225,8 +225,8 @@
 			border-radius: 0.625rem;
 
 			&:active {
-				background: var(--lamp-soft);
-				border-color: var(--lamp-glow);
+				background: var(--accent-wash);
+				border-color: var(--highlight);
 			}
 		}
 	}
@@ -237,8 +237,8 @@
 		justify-content: center;
 		width: 16px;
 		flex-shrink: 0;
-		background: var(--night-deep);
-		color: var(--ink-dim);
+		background: var(--bg);
+		color: var(--text-faint);
 		cursor: grab;
 		opacity: 0;
 		transition: opacity 0.15s ease;
@@ -249,7 +249,7 @@
 
 		&:active {
 			cursor: grabbing;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 
 		@media (max-width: 768px) {
@@ -294,7 +294,7 @@
 		flex: 1;
 		font-size: 11px;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		white-space: nowrap;
 		overflow: hidden;
 		text-overflow: ellipsis;
@@ -307,14 +307,14 @@
 
 	.external-link {
 		flex-shrink: 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		padding: 2px;
 		border-radius: 0.25rem;
 		transition: all 0.15s ease;
 
 		&:hover {
-			color: var(--lamp-glow);
-			background: var(--lamp-soft);
+			color: var(--highlight);
+			background: var(--accent-wash);
 		}
 
 		@media (max-width: 768px) {
@@ -347,8 +347,8 @@
 		font-size: 9px;
 		font-weight: 600;
 		line-height: 1.4;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 
 		@media (max-width: 768px) {
 			padding: 3px 8px;
@@ -402,8 +402,8 @@
 		border-radius: 0.25rem;
 		font-size: 9px;
 		font-weight: 500;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 		line-height: 1.4;
 
 		@media (max-width: 768px) {
@@ -418,8 +418,8 @@
 		align-items: center;
 		gap: 6px;
 		font-size: 9px;
-		color: var(--ink-dim);
-		border-top: 1px solid var(--stone-warm);
+		color: var(--text-faint);
+		border-top: 1px solid var(--surface);
 		padding-top: 4px;
 		margin-top: 2px;
 

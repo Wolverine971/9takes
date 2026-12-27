@@ -1,7 +1,7 @@
 ---
 title: 'OnlyFans Creators by Enneagram: The Psychology of Digital Intimacy'
 meta_title: 'OnlyFans Creators by Enneagram Type: The Psychology of Digital Intimacy'
-description: 'Why certain personality types thrive on OnlyFans while others struggle. The Enneagram psychology behind selling intimacy—and the psychological costs involved.'
+description: 'Why certain personality types thrive on OnlyFans while others struggle: the Enneagram psychology behind selling intimacy, and the costs involved.'
 author: 'DJ Wayne'
 date: '2025-12-21'
 loc: 'https://9takes.com/pop-culture/onlyfans-creators-enneagram-digital-intimacy'

@@ -1,4 +1,5 @@
 <!-- docs/growth/baselines/2026-11-20-qa-motion-pass-baseline.md -->
+
 # Baseline: question-page motion pass (give-first funnel)
 
 - **Recorded:** 2026-11-21 (queries run 2026-11-21 ~23:10 UTC, read-only, `scripts/db-query.sh`)

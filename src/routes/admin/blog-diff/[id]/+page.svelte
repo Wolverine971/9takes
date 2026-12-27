@@ -287,9 +287,9 @@
 		padding: 6px 12px;
 		margin-bottom: 12px;
 		background: transparent;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 0.8rem;
 		font-weight: 500;
 		cursor: pointer;
@@ -297,8 +297,8 @@
 	}
 
 	.back-btn:hover {
-		border-color: var(--lamp-glow);
-		background: var(--stone-warm);
+		border-color: var(--highlight);
+		background: var(--surface);
 	}
 
 	.blog-meta {
@@ -308,20 +308,20 @@
 	.blog-title {
 		font-size: 1rem;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 2px;
 	}
 
 	.blog-person {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 	}
 
 	/* Section Card */
 	.section-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 20px;
 		margin-bottom: 16px;
@@ -330,7 +330,7 @@
 	.card-title {
 		font-size: 0.95rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 16px;
 	}
 
@@ -350,16 +350,16 @@
 	.field-label {
 		font-size: 0.8rem;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.field-select {
 		width: 100%;
 		padding: 9px 12px;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		font-size: 0.8rem;
 		font-family: inherit;
 		cursor: pointer;
@@ -368,15 +368,15 @@
 
 	.field-select:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
 	}
 
 	/* Summary Banner */
 	.summary-banner {
 		padding: 14px 16px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		margin-bottom: 16px;
 	}
@@ -384,13 +384,13 @@
 	.summary-title {
 		font-size: 0.85rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 4px;
 	}
 
 	.summary-text {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 	}
 
@@ -409,7 +409,7 @@
 	.tab-bar {
 		display: flex;
 		gap: 2px;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 		margin-bottom: 16px;
 	}
 
@@ -418,7 +418,7 @@
 		background: transparent;
 		border: none;
 		border-bottom: 2px solid transparent;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8rem;
 		font-weight: 500;
 		cursor: pointer;
@@ -427,26 +427,26 @@
 	}
 
 	.tab-btn:hover {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.tab-btn.active {
-		color: var(--lamp-glow);
-		border-bottom-color: var(--lamp-glow);
+		color: var(--highlight);
+		border-bottom-color: var(--highlight);
 	}
 
 	/* Content Card */
 	.content-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		overflow: hidden;
 	}
 
 	.content-header {
 		padding: 14px 16px;
-		border-bottom: 1px solid var(--stone-warm);
-		background: var(--night-deep);
+		border-bottom: 1px solid var(--surface);
+		background: var(--bg);
 	}
 
 	.content-header.info {
@@ -458,7 +458,7 @@
 	}
 
 	.content-header.preview {
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.preview-header-row {
@@ -473,13 +473,13 @@
 	.content-header-title {
 		font-size: 0.85rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0;
 	}
 
 	.content-header-hint {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 4px 0 0;
 	}
 
@@ -493,8 +493,8 @@
 	}
 
 	.source-badge.info {
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.source-badge.warning {
@@ -517,7 +517,7 @@
 		white-space: pre-wrap;
 		font-family: var(--font-mono, monospace);
 		font-size: 0.8rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.6;
 		margin: 0;
 	}
@@ -526,36 +526,36 @@
 	.empty-state {
 		padding: 48px 24px;
 		text-align: center;
-		border: 2px dashed var(--stone-warm);
+		border: 2px dashed var(--surface);
 		border-radius: 1rem;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.empty-icon {
 		width: 48px;
 		height: 48px;
 		margin: 0 auto 12px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		opacity: 0.5;
 	}
 
 	.empty-title {
 		font-size: 1rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 4px;
 	}
 
 	.empty-hint {
 		font-size: 0.85rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 	}
 
 	/* Legend */
 	.legend-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 16px;
 		margin-top: 16px;
@@ -564,7 +564,7 @@
 	.legend-title {
 		font-size: 0.85rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 10px;
 	}
 
@@ -579,7 +579,7 @@
 		align-items: center;
 		gap: 8px;
 		font-size: 0.8rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.legend-swatch {
@@ -604,15 +604,15 @@
 	}
 
 	.legend-swatch.unchanged {
-		background: var(--stone-warm);
-		border-left: 3px solid var(--stone-warm);
+		background: var(--surface);
+		border-left: 3px solid var(--surface);
 	}
 
 	/* Blog Preview - content-specific styles */
 	.blog-preview {
 		font-family: var(--font-family);
 		line-height: 1.8;
-		color: var(--ink-bright);
+		color: var(--text);
 
 		:global(h1),
 		:global(h2),
@@ -624,7 +624,7 @@
 			line-height: 1.3;
 			margin-top: 2rem;
 			margin-bottom: 1rem;
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 
 		:global(h1) {
@@ -645,7 +645,7 @@
 		}
 
 		:global(a) {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-decoration: underline;
 			&:hover {
 				opacity: 0.8;
@@ -663,12 +663,12 @@
 		}
 
 		:global(blockquote) {
-			border-left: 4px solid var(--lamp-glow);
+			border-left: 4px solid var(--highlight);
 			padding: 1rem;
 			margin: 1.5rem 0;
 			font-style: italic;
-			color: var(--ink-mid);
-			background: var(--stone-warm);
+			color: var(--text-muted);
+			background: var(--surface);
 			border-radius: 0 0.625rem 0.625rem 0;
 		}
 
@@ -682,7 +682,7 @@
 		:global(pre),
 		:global(code) {
 			font-family: var(--font-mono, monospace);
-			background: var(--night-deep);
+			background: var(--bg);
 			border-radius: 4px;
 		}
 
@@ -703,7 +703,7 @@
 
 		:global(hr) {
 			border: none;
-			border-top: 1px solid var(--stone-warm);
+			border-top: 1px solid var(--surface);
 			margin: 2rem 0;
 		}
 
@@ -714,18 +714,18 @@
 
 			:global(th),
 			:global(td) {
-				border: 1px solid var(--stone-warm);
+				border: 1px solid var(--surface);
 				padding: 0.75rem;
 				text-align: left;
 			}
 
 			:global(th) {
-				background: var(--night-deep);
+				background: var(--bg);
 				font-weight: 600;
 			}
 
 			:global(tr:nth-child(even)) {
-				background: var(--night-deep);
+				background: var(--bg);
 			}
 		}
 
@@ -757,8 +757,8 @@
 		right: 0;
 		z-index: 10;
 		padding: 2px 8px;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 		border-radius: 9999px;
 		font-size: 0.6rem;
 		font-weight: 600;
@@ -767,15 +767,15 @@
 	.blog-purpose-placeholder {
 		margin: 1.5rem 0;
 		padding: 16px;
-		border: 2px dashed var(--stone-warm);
+		border: 2px dashed var(--surface);
 		border-radius: 1rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		text-align: center;
 
 		p {
 			margin: 0;
 			font-size: 0.8rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 

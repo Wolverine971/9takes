@@ -2,10 +2,7 @@
 title: 'Johnny Flynn: Enneagram Type 9 Personality Analysis'
 meta_title: 'Johnny Flynn Enneagram Type 9: Panic, Surrender and Saying No'
 persona_title: The Actor Who Goes Along Until He Says No
-description: >-
-  Johnny Flynn talks himself into scripts, surrenders to directors and forgives
-  people who hurt him, yet won't budge on a few things. Why he's a Type 9, not a
-  6.
+description: "Johnny Flynn talks himself into scripts, surrenders to directors and forgives people who hurt him, yet won't budge on a few things. Why he's a Type 9."
 author: DJ Wayne
 date: '2026-12-21'
 loc: 'https://9takes.com/personality-analysis/johnny-flynn'

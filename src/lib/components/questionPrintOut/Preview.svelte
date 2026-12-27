@@ -115,7 +115,7 @@
 		display: flex;
 		justify-content: center;
 		align-items: center;
-		color: var(--marble-pure);
+		color: var(--text);
 		z-index: 12433;
 		text-decoration: none !important;
 	}

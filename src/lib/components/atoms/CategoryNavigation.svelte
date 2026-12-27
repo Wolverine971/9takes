@@ -165,7 +165,7 @@
 		display: flex;
 		align-items: center;
 		height: 2.5rem;
-		border-bottom: 1px solid color-mix(in srgb, var(--ink-dim) 30%, transparent);
+		border-bottom: 1px solid color-mix(in srgb, var(--text-faint) 30%, transparent);
 		width: 100%;
 
 		&.scrollable {
@@ -186,7 +186,7 @@
 	.category-item {
 		display: flex;
 		align-items: center;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-decoration: none;
 		padding: 0.25rem 0.5rem;
 		border-radius: 4px;
@@ -196,18 +196,18 @@
 		transition: all 0.2s ease;
 
 		&:hover {
-			background-color: color-mix(in srgb, var(--lamp-glow) 10%, transparent);
-			color: var(--lamp-glow);
+			background-color: color-mix(in srgb, var(--highlight) 10%, transparent);
+			color: var(--highlight);
 		}
 
 		&.current {
 			font-weight: 500;
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 	}
 
 	.category-ellipsis {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		opacity: 0.8;
 		padding: 0 0.25rem;
 	}
@@ -215,7 +215,7 @@
 	.separator {
 		display: flex;
 		align-items: center;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		opacity: 0.6;
 		margin: 0 0.125rem;
 	}

@@ -116,13 +116,13 @@
 		h1 {
 			font-size: 1.75rem;
 			font-weight: 700;
-			color: var(--ink-bright);
+			color: var(--text);
 			margin-bottom: 0.5rem;
 		}
 
 		.header-subtitle {
 			font-size: 0.9rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			margin-bottom: 1rem;
 		}
 
@@ -135,16 +135,16 @@
 				flex-direction: column;
 				align-items: center;
 				padding: 0.75rem 1.25rem;
-				background: var(--stone-warm);
-				border: 1px solid var(--stone-warm);
+				background: var(--surface);
+				border: 1px solid var(--surface);
 				border-radius: 1rem;
 				min-width: 100px;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 
 				strong {
 					font-size: 1.5rem;
 					font-weight: 700;
-					color: var(--lamp-glow);
+					color: var(--highlight);
 				}
 			}
 		}
@@ -153,18 +153,18 @@
 	.empty-state {
 		text-align: center;
 		padding: 3rem 1.5rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 1rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 
 		h2 {
-			color: var(--ink-bright);
+			color: var(--text);
 			margin-bottom: 0.5rem;
 			font-size: 1.25rem;
 		}
 
 		p {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.9rem;
 		}
 	}
@@ -176,16 +176,16 @@
 	}
 
 	.draft-card {
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 1rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		overflow: hidden;
 		transition: all 0.15s ease;
 
 		&:hover {
 			transform: translateY(-1px);
 			box-shadow: var(--glow-sm);
-			border-color: var(--lamp-glow);
+			border-color: var(--highlight);
 		}
 	}
 
@@ -213,7 +213,7 @@
 		h3 {
 			font-size: 1.05rem;
 			font-weight: 600;
-			color: var(--ink-bright);
+			color: var(--text);
 			margin: 0 0 0.625rem 0;
 			line-height: 1.4;
 		}
@@ -225,7 +225,7 @@
 			flex-wrap: wrap;
 
 			.person-name {
-				background: var(--lamp-glow);
+				background: var(--highlight);
 				color: var(--text-on-primary);
 				padding: 0.2rem 0.625rem;
 				border-radius: 9999px;
@@ -235,7 +235,7 @@
 
 			.enneagram-badge {
 				background: rgba(139, 92, 246, 0.1);
-				color: var(--lamp-glow);
+				color: var(--highlight);
 				padding: 0.2rem 0.625rem;
 				border-radius: 9999px;
 				font-size: 0.7rem;
@@ -245,7 +245,7 @@
 	}
 
 	.draft-description {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.6;
 		margin: 0 0 0.75rem 0;
 		flex: 1;
@@ -265,18 +265,18 @@
 		flex-wrap: wrap;
 		gap: 0.75rem;
 		padding-top: 0.75rem;
-		border-top: 1px solid var(--stone-warm);
+		border-top: 1px solid var(--surface);
 
 		.draft-dates {
 			display: flex;
 			flex-direction: column;
 			gap: 0.2rem;
 			font-size: 0.7rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 
 			.last-modified {
 				font-weight: 600;
-				color: var(--ink-bright);
+				color: var(--text);
 			}
 		}
 
@@ -284,7 +284,7 @@
 			.view-draft {
 				display: flex;
 				align-items: center;
-				color: var(--lamp-glow);
+				color: var(--highlight);
 				font-weight: 600;
 				font-size: 0.8rem;
 				transition: opacity 0.15s ease;

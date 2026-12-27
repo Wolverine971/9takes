@@ -215,8 +215,8 @@
 		position: sticky;
 		top: var(--site-header-height);
 		z-index: 40;
-		background: var(--night-deep);
-		border-bottom: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border-bottom: 1px solid var(--surface);
 		padding: 12px 16px;
 		align-items: center;
 		justify-content: space-between;
@@ -227,7 +227,7 @@
 	.current-page {
 		font-weight: 600;
 		font-size: 1rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		flex: 1;
 		min-width: 0;
 		overflow: hidden;
@@ -243,7 +243,7 @@
 	}
 
 	.mobile-title > span {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-family: var(--font-mono);
 		font-size: 0.58rem;
 		font-weight: 700;
@@ -262,16 +262,16 @@
 		background: transparent;
 		border: none;
 		cursor: pointer;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		color: var(--ink-bright);
+		color: var(--text);
 		transition:
 			background 0.2s ease,
 			border-color 0.2s ease;
 	}
 
 	.menu-toggle:hover {
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.hamburger {
@@ -288,7 +288,7 @@
 		display: block;
 		width: 100%;
 		height: 2px;
-		background: var(--ink-bright);
+		background: var(--text);
 		border-radius: 0.25rem;
 		transition: all 0.3s ease;
 		position: absolute;
@@ -328,7 +328,7 @@
 		margin-left: auto;
 		padding: 0 6px;
 		border-radius: 999px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: var(--text-on-primary);
 		font-family: var(--font-mono);
 		font-size: 0.6875rem;
@@ -345,7 +345,7 @@
 		flex: 0 0 auto;
 		padding: 0 12px;
 		border-radius: 10px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: var(--text-on-primary);
 		font-family: var(--font-mono);
 		font-size: 0.8125rem;
@@ -355,7 +355,7 @@
 	}
 
 	.mobile-notes-pill:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
@@ -377,14 +377,14 @@
 		justify-content: center;
 		min-height: 100vh;
 		padding: 16px;
-		background-color: var(--night-deep);
+		background-color: var(--bg);
 	}
 
 	.error-container {
 		text-align: center;
 		padding: 40px 32px;
-		background-color: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background-color: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 16px;
 		box-shadow: var(--shadow-xl);
 		max-width: 400px;
@@ -398,7 +398,7 @@
 	}
 
 	.error-container p {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-bottom: 24px;
 	}
 
@@ -410,12 +410,12 @@
 	:global(.page-header h1) {
 		font-size: 1.5rem;
 		margin: 0 0 6px 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-weight: 700;
 	}
 
 	:global(.page-header .subtitle) {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 		font-size: 0.875rem;
 	}
@@ -450,7 +450,7 @@
 		gap: 16px;
 		min-height: calc(100dvh - 3rem);
 		align-content: start;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.mobile-nav-header {
@@ -463,7 +463,7 @@
 
 	.mobile-nav-header span {
 		display: block;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-family: var(--font-mono);
 		font-size: 0.64rem;
 		font-weight: 700;
@@ -473,7 +473,7 @@
 
 	.mobile-nav-header h2 {
 		margin: 3px 0 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1.35rem;
 		letter-spacing: -0.02em;
 	}
@@ -485,10 +485,10 @@
 		flex: 0 0 44px;
 		place-items: center;
 		padding: 0;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-mid);
-		color: var(--ink-bright);
+		background: var(--bg-alt);
+		color: var(--text);
 		cursor: pointer;
 	}
 
@@ -508,15 +508,15 @@
 		gap: 10px;
 		min-height: 48px;
 		padding: 0 13px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-mid);
-		color: var(--ink-mid);
+		background: var(--bg-alt);
+		color: var(--text-muted);
 	}
 
 	.mobile-nav-search:focus-within {
-		border-color: var(--lamp-glow);
-		box-shadow: 0 0 0 2px color-mix(in srgb, var(--lamp-glow) 20%, transparent);
+		border-color: var(--highlight);
+		box-shadow: 0 0 0 2px color-mix(in srgb, var(--highlight) 20%, transparent);
 	}
 
 	.mobile-nav-search input {
@@ -527,12 +527,12 @@
 		border: none;
 		outline: none;
 		background: transparent;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1rem;
 	}
 
 	.mobile-nav-search input::placeholder {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.mobile-nav-groups {
@@ -547,7 +547,7 @@
 
 	.mobile-nav-group h3 {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.64rem;
 		font-weight: 700;
@@ -568,19 +568,19 @@
 		align-items: center;
 		gap: 10px;
 		padding: 8px 10px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-mid);
-		color: var(--ink-mid);
+		background: var(--bg-alt);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		font-weight: 650;
 		text-decoration: none;
 	}
 
 	.mobile-nav-grid a.active {
-		border-color: color-mix(in srgb, var(--lamp-glow) 55%, var(--stone-edge));
-		background: color-mix(in srgb, var(--lamp-glow) 10%, var(--night-mid));
-		color: var(--ink-bright);
+		border-color: color-mix(in srgb, var(--highlight) 55%, var(--rule-solid));
+		background: color-mix(in srgb, var(--highlight) 10%, var(--bg-alt));
+		color: var(--text);
 	}
 
 	.mobile-nav-icon {
@@ -590,8 +590,8 @@
 		flex: 0 0 32px;
 		place-items: center;
 		border-radius: 10px;
-		background: var(--stone-warm);
-		color: var(--lamp-glow);
+		background: var(--surface);
+		color: var(--highlight);
 	}
 
 	.mobile-nav-label {
@@ -606,14 +606,14 @@
 		justify-items: center;
 		gap: 6px;
 		padding: 30px 16px;
-		border: 1px dashed var(--stone-edge);
+		border: 1px dashed var(--rule-solid);
 		border-radius: 16px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-align: center;
 	}
 
 	.mobile-nav-empty strong {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.85rem;
 	}
 
@@ -625,7 +625,7 @@
 
 	.mobile-nav-grid a:focus-visible,
 	.mobile-nav-close:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 

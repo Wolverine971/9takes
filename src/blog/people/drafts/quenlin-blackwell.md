@@ -2,10 +2,7 @@
 title: 'Quenlin Blackwell Hates Having to Convince You, So She Studies Her Own Tape'
 meta_title: 'Quenlin Blackwell''s Enneagram Type: Done Convincing Anyone'
 persona_title: The Clown Who Studies Her Own Tape
-description: >-
-  Quenlin Blackwell says she hates having to convince anyone. Why her fear of
-  looking mediocre, not a need for control, makes her an Enneagram Type 3, not a
-  Type 8.
+description: 'Quenlin Blackwell says she hates having to convince anyone. Why her fear of looking mediocre, not a need for control, makes her a Type 3, not a Type 8.'
 author: DJ Wayne
 date: '2026-12-01'
 lastmod: '2026-12-01'

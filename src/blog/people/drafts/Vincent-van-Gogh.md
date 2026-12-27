@@ -2,7 +2,7 @@
 title: 'Vincent van Gogh: An Enneagram Type 4 Personality Analysis'
 meta_title: 'Why Van Gogh Destroyed Everything He Loved (The Pattern No One Sees)'
 persona_title: "Art's Sacred Arsonist"
-description: 'Van Gogh failed at 5 careers before painting. Each failure reveals the same psychological pattern. The fire that built masterpieces burned down everything else.'
+description: 'Van Gogh failed at 5 careers before painting. Each failure reveals the same pattern. The fire that built masterpieces burned down everything else.'
 author: 'DJ Wayne'
 date: '2026-04-24'
 loc: 'https://9takes.com/personality-analysis/vincent-van-gogh'

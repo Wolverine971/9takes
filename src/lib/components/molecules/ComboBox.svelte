@@ -465,12 +465,12 @@
 	$breakpoint-sm: 576px;
 
 	// Defaults. Route-specific consumers can still style option snippets.
-	$text-color: var(--ink-bright);
-	$background-color: var(--stone-warm);
-	$border-color: var(--stone-edge);
-	$hover-color: var(--stone-mid);
-	$selected-color: var(--lamp-glow);
-	$disabled-color: var(--ink-dim);
+	$text-color: var(--text);
+	$background-color: var(--surface);
+	$border-color: var(--rule-solid);
+	$hover-color: var(--surface-raised);
+	$selected-color: var(--highlight);
+	$disabled-color: var(--text-faint);
 	$error-color: var(--error);
 
 	// Component layout
@@ -525,11 +525,11 @@
 			&:focus {
 				outline: none;
 				border-color: $selected-color;
-				box-shadow: 0 0 0 3px var(--lamp-soft);
+				box-shadow: 0 0 0 3px var(--accent-wash);
 			}
 
 			&:disabled {
-				background-color: var(--stone-mid);
+				background-color: var(--surface-raised);
 				color: $disabled-color;
 				cursor: not-allowed;
 			}
@@ -600,8 +600,8 @@
 			}
 
 			&.selected {
-				background-color: var(--lamp-soft);
-				color: var(--ink-bright);
+				background-color: var(--accent-wash);
+				color: var(--text);
 				font-weight: 500;
 			}
 
@@ -668,11 +668,11 @@
 	}
 
 	.combobox__list::-webkit-scrollbar-track {
-		background: color-mix(in srgb, var(--stone-warm) 50%, transparent);
+		background: color-mix(in srgb, var(--surface) 50%, transparent);
 	}
 
 	.combobox__list::-webkit-scrollbar-thumb {
-		background-color: color-mix(in srgb, var(--lamp-glow) 45%, transparent);
+		background-color: color-mix(in srgb, var(--highlight) 45%, transparent);
 		border-radius: 4px;
 		border: 2px solid $background-color;
 

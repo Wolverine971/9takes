@@ -2,7 +2,7 @@
 title: 'Stavros Halkias: An In-Depth Enneagram Type 7 Analysis'
 meta_title: "Stavros Halkias's Enneagram Type 7: The $30K House"
 persona_title: "Greektown's Bottomless Meal Ticket"
-description: "The eldest son of Greek immigrants was supposed to be a lawyer. He bought his parents a house with podcast money instead. Stavros Halkias's Type 7, decoded."
+description: "The eldest son of Greek immigrants was supposed to be a lawyer. He bought his parents a house with podcast money. Stavros Halkias's Type 7, decoded."
 author: 'DJ Wayne'
 date: '2026-07-25'
 loc: 'https://9takes.com/personality-analysis/stavros-halkias'

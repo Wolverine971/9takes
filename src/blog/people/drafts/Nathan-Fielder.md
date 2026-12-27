@@ -2,7 +2,7 @@
 title: 'Nathan Fielder: Enneagram Type 6, the Rehearsal Habit and Elizabeth Holmes'
 meta_title: "Nathan Fielder's Enneagram Type: The Doubter Who Filmed Holmes"
 persona_title: "Comedy's Contingency Planner"
-description: "Nathan Fielder rehearses almost everything. Then he lived with Elizabeth Holmes and still can't say what he saw. Here's why that's the Enneagram Type 6 tell."
+description: "Nathan Fielder rehearses almost everything. Then he lived with Elizabeth Holmes and still can't say what he saw. Why that's the Type 6 tell."
 author: 'DJ Wayne'
 date: '2026-10-26'
 loc: 'https://9takes.com/personality-analysis/Nathan-Fielder'

@@ -398,7 +398,7 @@
 	}
 
 	.accordion {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		overflow: hidden;
 	}
@@ -409,9 +409,9 @@
 		justify-content: space-between;
 		align-items: center;
 		padding: 0.75rem 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border: none;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.875rem;
 		font-weight: 500;
 		cursor: pointer;
@@ -419,7 +419,7 @@
 	}
 
 	.accordion-header:hover {
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.accordion-chevron {
@@ -432,8 +432,8 @@
 
 	.accordion-content {
 		padding: 1rem;
-		border-top: 1px solid var(--stone-warm);
-		background: var(--night-deep);
+		border-top: 1px solid var(--surface);
+		background: var(--bg);
 	}
 
 	.form-grid {
@@ -457,23 +457,23 @@
 	.field-label {
 		font-size: 0.8125rem;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.field-input {
 		width: 100%;
 		padding: 0.5rem 0.75rem;
 		font-size: 0.875rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		transition: border-color 0.15s ease;
 	}
 
 	.field-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.field-textarea {
@@ -515,7 +515,7 @@
 		position: relative;
 		width: 36px;
 		height: 20px;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 10px;
 		transition: background 0.2s ease;
 	}
@@ -533,7 +533,7 @@
 	}
 
 	.toggle-input:checked + .toggle-switch {
-		background: var(--lamp-glow);
+		background: var(--highlight);
 	}
 
 	.toggle-input:checked + .toggle-switch::after {
@@ -542,7 +542,7 @@
 
 	.toggle-text {
 		font-size: 0.8125rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.thread-block {
@@ -552,7 +552,7 @@
 
 	.thread-footer {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		display: flex;
 		align-items: center;
 		gap: 0.75rem;
@@ -566,7 +566,7 @@
 	.delete-link {
 		background: none;
 		border: none;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		cursor: pointer;
 		font-size: 0.75rem;
 		padding: 0;
@@ -586,13 +586,13 @@
 		margin: 0 0 1.25rem 0;
 		font-size: 1rem;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-align: center;
 	}
 
 	.modal-description {
 		margin: -0.75rem 0 1.25rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.875rem;
 		text-align: center;
 	}

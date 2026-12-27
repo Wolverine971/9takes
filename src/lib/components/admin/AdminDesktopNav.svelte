@@ -118,8 +118,8 @@
 		position: sticky;
 		top: var(--site-header-height, 65px);
 		z-index: 30;
-		border-bottom: 1px solid var(--stone-edge);
-		background: var(--night-deep);
+		border-bottom: 1px solid var(--rule-solid);
+		background: var(--bg);
 	}
 
 	.nav-container {
@@ -141,7 +141,7 @@
 		gap: 8px;
 		border: 1px solid transparent;
 		border-radius: 10px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8125rem;
 		font-weight: 600;
 		text-decoration: none;
@@ -150,7 +150,7 @@
 
 	.admin-home {
 		flex: 0 0 auto;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.nav-groups {
@@ -170,15 +170,15 @@
 	}
 
 	.group-trigger.active {
-		background: color-mix(in srgb, var(--lamp-glow) 10%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 10%, transparent);
+		color: var(--highlight);
 	}
 
 	.group-trigger:hover,
 	.group-trigger.expanded,
 	.nav-link:hover {
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 	}
 
 	.group-trigger.expanded :global(svg) {
@@ -194,9 +194,9 @@
 		max-height: calc(100dvh - 180px);
 		overflow-y: auto;
 		padding: 8px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 		box-shadow: var(--shadow-xl);
 	}
 
@@ -208,7 +208,7 @@
 	.group-description {
 		margin: 0;
 		padding: 8px 10px 12px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		line-height: 1.5;
 	}
@@ -224,8 +224,8 @@
 	}
 
 	.nav-link.active {
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
+		color: var(--highlight);
 	}
 
 	.nav-badge {
@@ -235,7 +235,7 @@
 		place-items: center;
 		padding: 0 5px;
 		border-radius: 999px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: var(--text-on-primary);
 		font-family: var(--font-mono);
 		font-size: 0.6875rem;
@@ -250,23 +250,23 @@
 		flex: 0 0 auto;
 		margin-left: auto;
 		padding: 0 12px;
-		border-color: color-mix(in srgb, var(--lamp-glow) 35%, var(--stone-edge));
-		color: var(--lamp-glow);
+		border-color: color-mix(in srgb, var(--highlight) 35%, var(--rule-solid));
+		color: var(--highlight);
 	}
 
 	.host-desk-link:hover,
 	.host-desk-link.active {
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: var(--text-on-primary);
 	}
 
 	.admin-home:hover {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.admin-nav :global(a:focus-visible),
 	.admin-nav :global(button:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 

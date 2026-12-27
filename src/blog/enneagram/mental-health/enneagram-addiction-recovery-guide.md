@@ -1,6 +1,6 @@
 ---
 title: 'Enneagram and Addiction: Why Each Type Self-Medicates Differently'
-description: "The Type 1 billing 80-hour weeks isn't dedicated. The Type 7 life of the party isn't fun. Each type runs from a different pain — and generic recovery misses most of them."
+description: "The Type 1 billing 80-hour weeks. The Type 7 who's the life of the party. Each type runs from a different pain, and generic recovery misses most of them."
 author: 'DJ Wayne'
 date: '2025-09-01'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-addiction-recovery-guide'

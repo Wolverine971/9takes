@@ -2,7 +2,7 @@
 title: "John F. Kennedy: The Hidden Pain Behind America's Most Charismatic President"
 meta_title: 'Why Was JFK So Charismatic? Pain, Power, and Camelot'
 persona_title: "Camelot's Graceful Fugitive"
-description: 'JFK projected vitality while living in agony. How Type 7 wiring shaped Camelot, the Cuban Missile Crisis, the Vietnam escalation, and the affairs the Camelot story was built to hide.'
+description: 'JFK projected vitality while living in agony. How Type 7 wiring shaped Camelot, the Cuban Missile Crisis, Vietnam, and the affairs the story hid.'
 author: 'DJ Wayne'
 date: '2024-07-10'
 loc: 'https://9takes.com/personality-analysis/john-f-kennedy'

@@ -78,7 +78,7 @@
 			class:form-send={true}
 			class={email.length ? 'regular' : 'disabled'}
 			>Invite
-			<Envelope height="1rem" fill="var(--lamp-glow)" />
+			<Envelope height="1rem" fill="var(--highlight)" />
 		</button>
 	</form>
 	{#if error}
@@ -89,7 +89,7 @@
 <style>
 	.invite-section {
 		text-align: center;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		padding: 2rem;
 		border-radius: var(--base-border-radius);
 	}
@@ -113,7 +113,7 @@
 		margin-bottom: 10px;
 		padding: 10px;
 		border-radius: var(--base-border-radius);
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 	}
 	.invite-form button {
 		/* background-color: #007bff; */
@@ -121,7 +121,7 @@
 		border-radius: var(--base-border-radius);
 		border: none;
 		cursor: pointer;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		border: 1px solid;
 		width: 200px;
 		display: flex;
@@ -159,17 +159,17 @@
 	}
 	::placeholder {
 		/* Chrome, Firefox, Opera, Safari 10.1+ */
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		opacity: 1; /* Firefox */
 	}
 
 	:-ms-input-placeholder {
 		/* Internet Explorer 10-11 */
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	::-ms-input-placeholder {
 		/* Microsoft Edge */
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 </style>

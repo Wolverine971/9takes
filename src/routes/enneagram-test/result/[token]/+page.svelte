@@ -455,7 +455,7 @@
 		max-width: 40rem;
 		margin-inline: auto;
 		padding-block: clamp(1rem, 4vw, 2.5rem) 3rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.block {
@@ -472,7 +472,7 @@
 		font-weight: 750;
 		line-height: 1.2;
 		letter-spacing: -0.02em;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	p {
@@ -481,7 +481,7 @@
 	}
 
 	.muted {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.small {
@@ -490,9 +490,9 @@
 
 	.notice {
 		padding: 0.8rem 1rem;
-		border: 1px solid var(--lamp-glow);
+		border: 1px solid var(--highlight);
 		border-radius: 10px;
-		background: var(--lamp-soft);
+		background: var(--accent-wash);
 	}
 
 	.keep {
@@ -628,7 +628,7 @@
 	}
 
 	.read-body q {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.text-link {
@@ -637,7 +637,7 @@
 		padding: 0;
 		border: 0;
 		background: none;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font: inherit;
 		font-weight: 600;
 		text-decoration: underline;
@@ -650,6 +650,6 @@
 		flex-direction: column;
 		gap: 0.5rem;
 		padding-top: 1.25rem;
-		border-top: 1px solid var(--stone-mid);
+		border-top: 1px solid var(--surface-raised);
 	}
 </style>

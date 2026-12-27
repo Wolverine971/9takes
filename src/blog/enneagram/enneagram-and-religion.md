@@ -1,6 +1,6 @@
 ---
 title: 'Is the Enneagram Religious? (The Truth About Its Spiritual Origins)'
-description: "Some churches embrace it, others ban it. Here's the real story of the Enneagram's spiritual roots—from Sufism to Christianity to New Age—and whether it conflicts with your faith."
+description: "Some churches embrace it, others ban it. The real story of the Enneagram's roots, from Sufism to Christianity to New Age, and whether it fits your faith."
 author: 'DJ Wayne'
 date: '2024-08-23'
 loc: 'https://9takes.com/enneagram-corner/enneagram-and-religion'

@@ -1,6 +1,6 @@
 ---
 title: 'The Intellectual Fortress That Becomes a Prison'
-description: 'Fear can sharpen you or suffocate you. For Enneagram types 5, 6, and 7, the difference comes down to one daily habit: how much poison you are willing to swallow.'
+description: "Fear can sharpen you or suffocate you. For Enneagram Types 5, 6 and 7, it comes down to one daily habit: how much poison you're willing to swallow."
 author: 'DJ Wayne'
 date: '2026-03-05'
 loc: 'https://9takes.com/community/fear-triad-intellectual-fortress-or-prison'

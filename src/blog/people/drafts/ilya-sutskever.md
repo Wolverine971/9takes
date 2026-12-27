@@ -2,10 +2,7 @@
 title: What Ilya Sutskever Didn't Think to Check
 meta_title: 'Ilya Sutskever Personality Type: What He Didn''t Think to Check'
 persona_title: The Scientist Who Went Offline
-description: >-
-  Asked under oath why he never checked a memo claim with the colleague it
-  named, Ilya Sutskever said: 'It didn't occur to me.' Why Type 5 fits, where
-  Type 6 pushes back.
+description: "Asked under oath why he never checked a memo claim with the colleague it named, Ilya Sutskever said: 'It didn't occur to me.' Why Type 5 fits."
 author: DJ Wayne
 date: '2026-10-25'
 loc: 'https://9takes.com/personality-analysis/ilya-sutskever'

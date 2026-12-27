@@ -3015,7 +3015,7 @@
 						data={visitsChartData}
 						title="Visits Over Time"
 						height={280}
-						color="var(--data-teal)"
+						color="var(--data-accent)"
 						showPoints={true}
 						showGrid={true}
 						showSummary={true}
@@ -3086,7 +3086,7 @@
 								data={selectedTrendChartData}
 								title={selectedTrendPath ? `Visits Trend - ${selectedTrendPath}` : 'Visits Trend'}
 								height={300}
-								color="var(--lamp-glow)"
+								color="var(--highlight)"
 								showPoints={true}
 								showGrid={true}
 								showSummary={true}
@@ -4527,31 +4527,31 @@
 	}
 
 	.analytics-tab {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 999px;
 		padding: 8px 14px;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 		font-weight: 600;
 		cursor: pointer;
 	}
 
 	.analytics-tab.active {
-		background: color-mix(in srgb, var(--data-teal) 14%, transparent);
-		border-color: color-mix(in srgb, var(--data-teal) 32%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 14%, transparent);
+		border-color: color-mix(in srgb, var(--data-accent) 32%, transparent);
+		color: var(--highlight);
 	}
 
 	.page-title {
 		margin: 0;
 		font-size: 1.6rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.page-subtitle {
 		margin: 6px 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.filter-card,
@@ -4559,8 +4559,8 @@
 	.table-card,
 	.insight-card,
 	.list-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 14px;
 	}
@@ -4583,16 +4583,16 @@
 
 	.field span {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.field input,
 	.field select {
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		padding: 8px 10px;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.filter-actions {
@@ -4606,7 +4606,7 @@
 	.reporting-time-zone {
 		margin-left: auto;
 		font-size: 0.78rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.metrics-grid {
@@ -4636,14 +4636,14 @@
 
 	.insight-header p {
 		margin: 4px 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.85rem;
 	}
 
 	.trend-hint {
 		margin: 6px 0 0;
 		font-size: 0.76rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		opacity: 0.85;
 	}
 
@@ -4651,8 +4651,8 @@
 		font-size: 0.75rem;
 		padding: 4px 8px;
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--data-teal) 16%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 16%, transparent);
+		color: var(--highlight);
 		white-space: nowrap;
 	}
 
@@ -4680,14 +4680,14 @@
 
 	.trending-controls label span {
 		font-size: 0.72rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.trending-controls select {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		padding: 8px;
 	}
 
@@ -4698,15 +4698,15 @@
 	}
 
 	.trending-list-panel {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 10px;
-		background: var(--night-deep);
+		background: var(--bg);
 		padding: 10px;
 		min-width: 0;
 	}
 
 	.trending-list-panel.repeat {
-		border-color: color-mix(in srgb, var(--warning) 28%, var(--stone-warm));
+		border-color: color-mix(in srgb, var(--warning) 28%, var(--surface));
 	}
 
 	.trending-list-header {
@@ -4729,8 +4729,8 @@
 		min-width: 28px;
 		height: 24px;
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--data-teal) 16%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 16%, transparent);
+		color: var(--highlight);
 		font-size: 0.72rem;
 		font-weight: 700;
 	}
@@ -4748,9 +4748,9 @@
 			'meta source';
 		gap: 5px 10px;
 		width: 100%;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--night-deep) 88%, var(--stone-warm));
+		background: color-mix(in srgb, var(--bg) 88%, var(--surface));
 		color: inherit;
 		text-align: left;
 		padding: 9px;
@@ -4760,16 +4760,16 @@
 
 	.trending-row:hover,
 	.trending-row.active {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.trending-row.active {
-		background: color-mix(in srgb, var(--lamp-glow) 14%, transparent);
+		background: color-mix(in srgb, var(--highlight) 14%, transparent);
 	}
 
 	.trend-page-path {
 		grid-area: path;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.82rem;
 		font-weight: 700;
 		overflow: hidden;
@@ -4779,7 +4779,7 @@
 
 	.trend-page-score {
 		grid-area: score;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.8rem;
 		font-weight: 700;
 		white-space: nowrap;
@@ -4787,7 +4787,7 @@
 
 	.trend-page-meta {
 		grid-area: meta;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.74rem;
 		overflow: hidden;
 		text-overflow: ellipsis;
@@ -4796,7 +4796,7 @@
 
 	.trend-page-source {
 		grid-area: source;
-		color: var(--data-cyan);
+		color: var(--highlight);
 		font-size: 0.72rem;
 		font-weight: 700;
 		white-space: nowrap;
@@ -4804,17 +4804,17 @@
 
 	.trending-empty {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.82rem;
 		line-height: 1.5;
 	}
 
 	.empty-panel {
 		padding: 14px;
-		border: 1px dashed var(--stone-warm);
+		border: 1px dashed var(--surface);
 		border-radius: 10px;
 		text-align: center;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.9rem;
 	}
 
@@ -4851,9 +4851,9 @@
 		grid-template-columns: auto 1fr auto;
 		gap: 8px;
 		align-items: center;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--bg);
+		border: 1px solid var(--surface);
+		color: var(--text);
 		padding: 9px 10px;
 		border-radius: 0.625rem;
 		cursor: pointer;
@@ -4861,18 +4861,18 @@
 	}
 
 	.path-pill:hover {
-		border-color: var(--stone-warm);
+		border-color: var(--surface);
 	}
 
 	.path-pill.active {
-		border-color: var(--lamp-glow);
-		background: color-mix(in srgb, var(--lamp-glow) 14%, transparent);
+		border-color: var(--highlight);
+		background: color-mix(in srgb, var(--highlight) 14%, transparent);
 	}
 
 	.path-rank {
 		font-size: 0.75rem;
 		font-weight: 700;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.path-text {
@@ -4884,15 +4884,15 @@
 
 	.path-visits {
 		font-size: 0.74rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		white-space: nowrap;
 	}
 
 	.trend-panel {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 10px;
 		padding: 8px;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.trend-meta {
@@ -4900,7 +4900,7 @@
 		align-items: center;
 		gap: 10px;
 		font-size: 0.78rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		padding: 6px 10px 8px;
 		flex-wrap: wrap;
 	}
@@ -4927,7 +4927,7 @@
 	.list-header p {
 		margin: 0;
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		white-space: nowrap;
 	}
 
@@ -4942,12 +4942,12 @@
 
 	.rank-item-button {
 		width: 100%;
-		border: 1px solid var(--stone-warm);
-		background: var(--night-deep);
+		border: 1px solid var(--surface);
+		background: var(--bg);
 		color: inherit;
 		text-align: left;
 		cursor: pointer;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
 		padding: 9px;
 		display: flex;
@@ -4956,12 +4956,12 @@
 	}
 
 	.rank-item-button:hover {
-		border-color: var(--stone-warm);
+		border-color: var(--surface);
 	}
 
 	.rank-item-button.active {
-		border-color: var(--lamp-glow);
-		background: color-mix(in srgb, var(--lamp-glow) 14%, transparent);
+		border-color: var(--highlight);
+		background: color-mix(in srgb, var(--highlight) 14%, transparent);
 	}
 
 	.rank-top {
@@ -4978,15 +4978,15 @@
 		width: 24px;
 		height: 24px;
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--ink-dim) 26%, transparent);
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--text-faint) 26%, transparent);
+		color: var(--text);
 		font-size: 0.75rem;
 		font-weight: 700;
 	}
 
 	.rank-path {
 		font-size: 0.8rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		overflow: hidden;
 		text-overflow: ellipsis;
 		white-space: nowrap;
@@ -4994,13 +4994,13 @@
 
 	.rank-value {
 		font-size: 0.74rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		white-space: nowrap;
 	}
 
 	.bar-track {
 		height: 8px;
-		background: color-mix(in srgb, var(--ink-dim) 18%, transparent);
+		background: color-mix(in srgb, var(--text-faint) 18%, transparent);
 		border-radius: 999px;
 		overflow: hidden;
 	}
@@ -5011,7 +5011,7 @@
 	}
 
 	.bar-week {
-		background: linear-gradient(90deg, var(--data-teal) 0%, var(--data-cyan) 100%);
+		background: linear-gradient(90deg, var(--data-accent) 0%, var(--highlight) 100%);
 	}
 
 	.bar-month {
@@ -5019,12 +5019,12 @@
 	}
 
 	.bar-duration {
-		background: linear-gradient(90deg, var(--lamp-glow) 0%, var(--lamp-light) 100%);
+		background: linear-gradient(90deg, var(--highlight) 0%, var(--highlight-light) 100%);
 	}
 
 	.rank-meta {
 		font-size: 0.73rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.timing-overview,
@@ -5036,8 +5036,8 @@
 	}
 
 	.timing-stat {
-		border: 1px solid var(--stone-warm);
-		background: var(--night-deep);
+		border: 1px solid var(--surface);
+		background: var(--bg);
 		border-radius: 0.625rem;
 		padding: 10px;
 		display: flex;
@@ -5049,20 +5049,20 @@
 	.timing-stat span,
 	.release-detail-grid span {
 		font-size: 0.74rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.timing-stat strong,
 	.release-detail-grid strong {
 		font-size: 1rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		overflow: hidden;
 		text-overflow: ellipsis;
 		white-space: nowrap;
 	}
 
 	.timing-stat small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.72rem;
 		line-height: 1.25;
 		overflow: hidden;
@@ -5079,8 +5079,8 @@
 
 	.timing-panel,
 	.timing-outliers {
-		border: 1px solid var(--stone-warm);
-		background: color-mix(in srgb, var(--night-deep) 88%, transparent);
+		border: 1px solid var(--surface);
+		background: color-mix(in srgb, var(--bg) 88%, transparent);
 		border-radius: 0.625rem;
 		padding: 12px;
 		min-width: 0;
@@ -5089,13 +5089,13 @@
 	.timing-panel h3,
 	.timing-outlier-header h3 {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.95rem;
 	}
 
 	.timing-lede {
 		margin: 8px 0 10px;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.9rem;
 		line-height: 1.45;
 	}
@@ -5107,8 +5107,8 @@
 	}
 
 	.timing-rollup-grid div {
-		border: 1px solid var(--stone-edge);
-		background: color-mix(in srgb, var(--ink-dim) 8%, transparent);
+		border: 1px solid var(--rule-solid);
+		background: color-mix(in srgb, var(--text-faint) 8%, transparent);
 		border-radius: 0.625rem;
 		padding: 9px;
 		display: grid;
@@ -5121,7 +5121,7 @@
 	.timing-outlier-header p,
 	.timing-outlier-list p,
 	.timing-outlier-item small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.timing-rollup-grid span {
@@ -5129,7 +5129,7 @@
 	}
 
 	.timing-rollup-grid strong {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.95rem;
 		overflow: hidden;
 		text-overflow: ellipsis;
@@ -5143,7 +5143,7 @@
 	.timing-recommendations {
 		margin: 8px 0 0;
 		padding-left: 20px;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.86rem;
 		line-height: 1.45;
 	}
@@ -5179,7 +5179,7 @@
 
 	.timing-outlier-list h4 {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.82rem;
 	}
 
@@ -5189,8 +5189,8 @@
 	}
 
 	.timing-outlier-item {
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 52%, var(--stone-edge));
-		background: color-mix(in srgb, var(--lamp-glow) 10%, transparent);
+		border: 1px solid color-mix(in srgb, var(--highlight) 52%, var(--rule-solid));
+		background: color-mix(in srgb, var(--highlight) 10%, transparent);
 		border-radius: 0.625rem;
 		padding: 8px;
 		display: grid;
@@ -5200,12 +5200,12 @@
 	}
 
 	.timing-outlier-item.low {
-		border-color: color-mix(in srgb, var(--data-cyan) 48%, var(--stone-edge));
-		background: color-mix(in srgb, var(--data-cyan) 8%, transparent);
+		border-color: color-mix(in srgb, var(--highlight) 48%, var(--rule-solid));
+		background: color-mix(in srgb, var(--highlight) 8%, transparent);
 	}
 
 	.timing-outlier-item span {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-weight: 700;
 		overflow: hidden;
 		text-overflow: ellipsis;
@@ -5213,7 +5213,7 @@
 	}
 
 	.timing-outlier-item strong {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.82rem;
 		white-space: nowrap;
 	}
@@ -5225,7 +5225,7 @@
 
 	.heatmap-wrapper {
 		overflow-x: auto;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 	}
 
@@ -5238,20 +5238,20 @@
 
 	.heatmap-table th,
 	.heatmap-table td {
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		padding: 6px;
 		text-align: center;
 	}
 
 	.heatmap-table th {
-		background: var(--night-deep);
-		color: var(--ink-mid);
+		background: var(--bg);
+		color: var(--text-muted);
 		font-weight: 700;
 	}
 
 	.heatmap-table td {
-		background: color-mix(in srgb, var(--data-teal) calc(var(--heat) * 100%), transparent);
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--data-accent) calc(var(--heat) * 100%), transparent);
+		color: var(--text);
 		min-width: 38px;
 		height: 34px;
 	}
@@ -5268,8 +5268,8 @@
 	}
 
 	.timing-top-item {
-		border: 1px solid var(--stone-warm);
-		background: var(--night-deep);
+		border: 1px solid var(--surface);
+		background: var(--bg);
 		border-radius: 0.625rem;
 		padding: 9px;
 		display: grid;
@@ -5278,11 +5278,11 @@
 
 	.timing-top-item span,
 	.timing-top-item small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.timing-top-item strong {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.release-performance-card {
@@ -5301,9 +5301,9 @@
 	}
 
 	.release-range-panel {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		padding: 10px;
 		display: grid;
 		grid-template-columns: minmax(0, 1fr) auto;
@@ -5327,9 +5327,9 @@
 	}
 
 	.range-preset {
-		border: 1px solid var(--stone-warm);
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		border: 1px solid var(--surface);
+		background: var(--surface);
+		color: var(--text);
 		border-radius: 0.625rem;
 		padding: 8px 10px;
 		cursor: pointer;
@@ -5338,8 +5338,8 @@
 	}
 
 	.range-preset:hover:not(:disabled) {
-		border-color: var(--data-cyan);
-		color: var(--data-cyan);
+		border-color: var(--highlight);
+		color: var(--highlight);
 	}
 
 	.range-preset:disabled {
@@ -5369,9 +5369,9 @@
 	}
 
 	.summary-filter {
-		border: 1px solid var(--stone-warm);
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		border: 1px solid var(--surface);
+		background: var(--bg);
+		color: var(--text);
 		border-radius: 0.625rem;
 		padding: 8px 9px;
 		display: flex;
@@ -5384,7 +5384,7 @@
 
 	.summary-filter span {
 		font-size: 0.72rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		overflow: hidden;
 		text-overflow: ellipsis;
 		white-space: nowrap;
@@ -5392,16 +5392,16 @@
 
 	.summary-filter strong {
 		font-size: 0.95rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.summary-filter:hover {
-		border-color: var(--stone-warm);
+		border-color: var(--surface);
 	}
 
 	.summary-filter.active {
-		border-color: var(--data-teal);
-		background: color-mix(in srgb, var(--data-teal) 16%, transparent);
+		border-color: var(--data-accent);
+		background: color-mix(in srgb, var(--data-accent) 16%, transparent);
 	}
 
 	.summary-filter.above.active {
@@ -5415,9 +5415,9 @@
 	}
 
 	.release-sort-controls {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		padding: 8px;
 		display: flex;
 		align-items: end;
@@ -5432,14 +5432,14 @@
 
 	.release-sort-controls label span {
 		font-size: 0.72rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.release-sort-controls select {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 		padding: 8px;
 	}
 
@@ -5451,9 +5451,9 @@
 	}
 
 	.release-signal-panel {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		padding: 9px;
 		display: grid;
 		gap: 7px;
@@ -5478,25 +5478,25 @@
 
 	.signal-header span {
 		font-size: 0.78rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-weight: 700;
 	}
 
 	.signal-header strong {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.release-signal-panel button {
 		border: none;
 		background: transparent;
-		color: var(--ink-bright);
+		color: var(--text);
 		padding: 0;
 		cursor: pointer;
 		text-align: left;
 	}
 
 	.release-signal-panel button:hover span {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 		text-decoration: underline;
 	}
 
@@ -5509,12 +5509,12 @@
 
 	.release-signal-panel button strong {
 		font-size: 0.78rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.release-signal-panel p {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 	}
 
@@ -5524,7 +5524,7 @@
 		justify-content: space-between;
 		gap: 10px;
 		margin-bottom: 8px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 		flex-wrap: wrap;
 	}
@@ -5604,7 +5604,7 @@
 	.release-table td small {
 		display: block;
 		margin-top: 3px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.7rem;
 		line-height: 1.35;
 		overflow-wrap: break-word;
@@ -5631,7 +5631,7 @@
 
 	.release-path {
 		margin-top: 4px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.72rem;
 		line-height: 1.35;
 		overflow-wrap: break-word;
@@ -5644,7 +5644,7 @@
 	}
 
 	.release-path-link:hover {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 		text-decoration: underline;
 	}
 
@@ -5669,13 +5669,13 @@
 	}
 
 	.band-collecting {
-		background: color-mix(in srgb, var(--data-teal) 18%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 18%, transparent);
+		color: var(--highlight);
 	}
 
 	.band-neutral {
-		background: color-mix(in srgb, var(--ink-dim) 22%, transparent);
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--text-faint) 22%, transparent);
+		color: var(--text-muted);
 	}
 
 	.release-growth-panel {
@@ -5701,7 +5701,7 @@
 
 	.release-detail-header p {
 		margin: 4px 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8rem;
 	}
 
@@ -5713,7 +5713,7 @@
 	}
 
 	.release-detail-grid div {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		padding: 8px;
 		display: grid;
@@ -5722,7 +5722,7 @@
 
 	.release-demand-notes {
 		margin-top: 10px;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		padding: 10px;
 		display: grid;
@@ -5731,7 +5731,7 @@
 
 	.release-demand-notes span {
 		display: block;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.72rem;
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
@@ -5746,14 +5746,14 @@
 	.release-demand-notes ul {
 		margin: 0;
 		padding-left: 18px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 		line-height: 1.45;
 	}
 
 	.release-events-section {
 		margin-top: 14px;
-		border-top: 1px solid var(--stone-warm);
+		border-top: 1px solid var(--surface);
 		padding-top: 12px;
 	}
 
@@ -5772,7 +5772,7 @@
 
 	.release-events-header p {
 		margin: 3px 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.76rem;
 	}
 
@@ -5792,17 +5792,17 @@
 
 	.release-event-form label span {
 		font-size: 0.72rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.release-event-form select,
 	.release-event-form input {
 		width: 100%;
 		min-width: 0;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		padding: 8px;
 		font-size: 0.8rem;
 	}
@@ -5813,7 +5813,7 @@
 	}
 
 	.release-event-item {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		padding: 9px;
 		display: grid;
@@ -5823,13 +5823,13 @@
 	}
 
 	.release-event-item strong {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.release-event-item span,
 	.release-event-item small {
 		display: block;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.74rem;
 	}
 
@@ -5859,9 +5859,9 @@
 
 	.blog-insight-summary-grid div,
 	.blog-diagnostic-grid section {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		padding: 10px;
 		min-width: 0;
 	}
@@ -5870,7 +5870,7 @@
 	.blog-insight-metrics span,
 	.blog-diagnostic-grid dt {
 		display: block;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.7rem;
 		font-weight: 700;
 		letter-spacing: 0.04em;
@@ -5881,18 +5881,18 @@
 	.blog-insight-metrics strong {
 		display: block;
 		margin-top: 4px;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1rem;
 	}
 
 	.blog-insight-note {
 		margin: 0 0 10px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 	}
 
 	.blog-insight-note code {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.blog-insight-layout {
@@ -5903,9 +5903,9 @@
 	}
 
 	.blog-insight-list {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		max-height: 760px;
 		overflow: auto;
 		padding: 6px;
@@ -5917,7 +5917,7 @@
 		border: 1px solid transparent;
 		border-radius: 0.625rem;
 		background: transparent;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-align: left;
 		padding: 8px;
 		cursor: pointer;
@@ -5927,8 +5927,8 @@
 
 	.blog-insight-list button:hover,
 	.blog-insight-list button.active {
-		border-color: color-mix(in srgb, var(--lamp-glow) 45%, transparent);
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
+		border-color: color-mix(in srgb, var(--highlight) 45%, transparent);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
 	}
 
 	.blog-insight-list span {
@@ -5938,7 +5938,7 @@
 
 	.blog-insight-list strong,
 	.blog-insight-list small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.74rem;
 	}
 
@@ -5963,13 +5963,13 @@
 	.blog-insight-title a {
 		display: inline-block;
 		margin-top: 4px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 		text-decoration: none;
 	}
 
 	.blog-insight-title a:hover {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 		text-decoration: underline;
 	}
 
@@ -5981,7 +5981,7 @@
 	}
 
 	.blog-insight-metrics div {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		padding: 9px;
 		min-width: 0;
@@ -5991,7 +5991,7 @@
 	.blog-action-table small {
 		display: block;
 		margin-top: 3px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.7rem;
 		line-height: 1.35;
 	}
@@ -6005,7 +6005,7 @@
 	.blog-diagnostic-grid h4 {
 		margin: 0 0 8px;
 		font-size: 0.9rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.blog-diagnostic-grid dl {
@@ -6016,7 +6016,7 @@
 
 	.blog-diagnostic-grid dd {
 		margin: 2px 0 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.8rem;
 		line-height: 1.35;
 		overflow-wrap: break-word;
@@ -6031,8 +6031,8 @@
 
 	.diagnostic-score-row span {
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--data-teal) 15%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 15%, transparent);
+		color: var(--highlight);
 		padding: 4px 7px;
 		font-size: 0.68rem;
 		font-weight: 700;
@@ -6041,7 +6041,7 @@
 	.diagnostic-note-list {
 		margin: 0;
 		padding-left: 18px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8rem;
 		line-height: 1.45;
 	}
@@ -6081,7 +6081,7 @@
 	.table-window-summary {
 		margin: 4px 0 0;
 		font-size: 0.78rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.table-header-controls {
@@ -6099,9 +6099,9 @@
 	}
 
 	.window-tab {
-		border: 1px solid var(--stone-warm);
-		background: var(--night-deep);
-		color: var(--ink-mid);
+		border: 1px solid var(--surface);
+		background: var(--bg);
+		color: var(--text-muted);
 		font-size: 0.74rem;
 		font-weight: 600;
 		border-radius: 999px;
@@ -6110,14 +6110,14 @@
 	}
 
 	.window-tab:hover {
-		border-color: var(--stone-warm);
-		color: var(--ink-bright);
+		border-color: var(--surface);
+		color: var(--text);
 	}
 
 	.window-tab.active {
-		border-color: var(--data-teal);
-		background: color-mix(in srgb, var(--data-teal) 18%, transparent);
-		color: var(--data-cyan);
+		border-color: var(--data-accent);
+		background: color-mix(in srgb, var(--data-accent) 18%, transparent);
+		color: var(--highlight);
 	}
 
 	.window-tab:disabled {
@@ -6130,13 +6130,13 @@
 		flex-wrap: wrap;
 		justify-content: flex-end;
 		gap: 10px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.85rem;
 	}
 
 	.table-wrapper {
 		overflow-x: auto;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 	}
 
@@ -6197,14 +6197,14 @@
 	.data-table th,
 	.data-table td {
 		padding: 10px 10px;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 		text-align: left;
 		vertical-align: top;
 	}
 
 	.data-table th {
-		background: var(--night-deep);
-		color: var(--ink-mid);
+		background: var(--bg);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
@@ -6233,7 +6233,7 @@
 	}
 
 	.sort-button.active {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.sort-indicator {
@@ -6242,7 +6242,7 @@
 		justify-content: center;
 		min-width: 12px;
 		font-size: 0.74rem;
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 	}
 
 	.table-path-cell {
@@ -6252,7 +6252,7 @@
 	.table-page-link,
 	.table-page-text {
 		display: block;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.84rem;
 		line-height: 1.3;
 		max-width: 100%;
@@ -6265,15 +6265,15 @@
 	}
 
 	.table-page-link:hover {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 		text-decoration: underline;
 	}
 
 	.table-trend-button {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--ink-dim) 12%, transparent);
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--text-faint) 12%, transparent);
+		color: var(--text-muted);
 		font-size: 0.7rem;
 		font-weight: 700;
 		line-height: 1;
@@ -6282,9 +6282,9 @@
 	}
 
 	.table-trend-button:hover {
-		border-color: color-mix(in srgb, var(--lamp-glow) 55%, transparent);
-		background: color-mix(in srgb, var(--lamp-glow) 14%, transparent);
-		color: var(--lamp-light);
+		border-color: color-mix(in srgb, var(--highlight) 55%, transparent);
+		background: color-mix(in srgb, var(--highlight) 14%, transparent);
+		color: var(--highlight-light);
 		text-decoration: none;
 	}
 
@@ -6294,9 +6294,9 @@
 	}
 
 	.table-trend-button.active {
-		border-color: color-mix(in srgb, var(--lamp-glow) 70%, transparent);
-		background: color-mix(in srgb, var(--lamp-glow) 18%, transparent);
-		color: var(--lamp-light);
+		border-color: color-mix(in srgb, var(--highlight) 70%, transparent);
+		background: color-mix(in srgb, var(--highlight) 18%, transparent);
+		color: var(--highlight-light);
 	}
 
 	.table-path-button {
@@ -6304,7 +6304,7 @@
 		border: none;
 		padding: 0;
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.84rem;
 		line-height: 1.25;
 		cursor: pointer;
@@ -6315,12 +6315,12 @@
 	}
 
 	.table-path-button:hover {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 		text-decoration: underline;
 	}
 
 	.table-path-button.active {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 	}
 
 	.data-table .num {
@@ -6346,16 +6346,16 @@
 	}
 
 	.data-table tr:hover {
-		background: color-mix(in srgb, var(--ink-dim) 10%, transparent);
+		background: color-mix(in srgb, var(--text-faint) 10%, transparent);
 	}
 
 	.data-table tr.active-row {
-		background: color-mix(in srgb, var(--lamp-glow) 14%, transparent);
+		background: color-mix(in srgb, var(--highlight) 14%, transparent);
 	}
 
 	.empty {
 		text-align: center !important;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.pagination {
@@ -6542,9 +6542,9 @@
 		}
 
 		.data-table tr {
-			border: 1px solid var(--stone-warm);
+			border: 1px solid var(--surface);
 			border-radius: 0.625rem;
-			background: color-mix(in srgb, var(--stone-warm) 94%, var(--night-deep));
+			background: color-mix(in srgb, var(--surface) 94%, var(--bg));
 			padding: 0.95rem;
 		}
 
@@ -6571,7 +6571,7 @@
 			font-weight: 700;
 			letter-spacing: 0.08em;
 			text-transform: uppercase;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 
 		.data-table td.empty {

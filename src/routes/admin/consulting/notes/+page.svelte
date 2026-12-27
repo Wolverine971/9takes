@@ -214,19 +214,19 @@
 
 	.notes-header h1 {
 		margin: 0 0 0.25rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1.5rem;
 	}
 
 	.notes-header p {
 		margin: 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.875rem;
 		line-height: 1.5;
 	}
 
 	.notes-header a {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 	}
 
 	.notes-stats {
@@ -240,26 +240,26 @@
 		display: grid;
 		gap: 0.2rem;
 		padding: 0.75rem 0.9rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 	}
 
 	.notes-stat dt {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.75rem;
 		font-weight: 600;
 	}
 
 	.notes-situations h2 {
 		margin: 0 0 0.5rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1rem;
 	}
 
 	.notes-situations__wrapper {
 		overflow-x: auto;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
 	}
 
@@ -272,7 +272,7 @@
 	.notes-situations th,
 	.notes-situations td {
 		padding: 0.5rem 0.75rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 		text-align: left;
 	}
 
@@ -281,47 +281,47 @@
 	}
 
 	.notes-situations th {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-weight: 600;
 	}
 
 	.notes-situations td {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-variant-numeric: tabular-nums;
 	}
 
 	.notes-situations p {
 		margin: 0.4rem 0 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.75rem;
 	}
 
 	.notes-stat dd {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1.35rem;
 		font-weight: 700;
 		line-height: 1.1;
 	}
 
 	.notes-stat--highlight {
-		border-color: var(--lamp-glow);
-		background: var(--lamp-soft);
+		border-color: var(--highlight);
+		background: var(--accent-wash);
 	}
 
 	.notes-stat--highlight dd {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 	}
 
 	.notes-alert-line {
 		margin: 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.8125rem;
 		line-height: 1.5;
 	}
 
 	.notes-alert-line strong {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.notes-tabs {
@@ -332,18 +332,18 @@
 
 	.notes-tab {
 		padding: 0.4rem 0.9rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 999px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8125rem;
 		font-weight: 600;
 		text-decoration: none;
 	}
 
 	.notes-tab--active {
-		border-color: var(--lamp-glow);
-		background: var(--lamp-soft);
-		color: var(--lamp-light);
+		border-color: var(--highlight);
+		background: var(--accent-wash);
+		color: var(--highlight-light);
 	}
 
 	.notes-list {
@@ -354,9 +354,9 @@
 	.notes-empty {
 		margin: 0;
 		padding: 2rem;
-		border: 1px dashed var(--stone-edge);
+		border: 1px dashed var(--rule-solid);
 		border-radius: 16px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		text-align: center;
 	}
 

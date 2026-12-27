@@ -2,7 +2,7 @@
 title: 'Rooney Mara: An Enneagram Type 5 Analysis'
 meta_title: "Inside Rooney Mara's Mind: Why She Guards Herself So Fiercely"
 persona_title: "Hollywood's Disappearing Act"
-description: "Born into NFL royalty, Rooney Mara became Hollywood's most private star. This Type 5 analysis shows why her guardedness and her greatness are the same thing."
+description: "Born into NFL royalty, Rooney Mara became Hollywood's most private star. A Type 5 analysis of why her guardedness and her greatness are the same thing."
 author: 'DJ Wayne'
 date: '2026-04-15'
 loc: 'https://9takes.com/personality-analysis/rooney-mara'

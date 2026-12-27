@@ -115,12 +115,12 @@
 	}
 
 	.draft-header {
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 16px;
 		padding: 2rem;
 		margin-bottom: 2rem;
 		box-shadow: var(--shadow-md);
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 	}
 
 	.navigation {
@@ -129,7 +129,7 @@
 		.back-link {
 			display: inline-flex;
 			align-items: center;
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-decoration: none;
 			font-weight: 600;
 			padding: 0.5rem 1rem;
@@ -137,8 +137,8 @@
 			transition: all 0.2s ease;
 
 			&:hover {
-				background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-				color: var(--lamp-light);
+				background: color-mix(in srgb, var(--highlight) 12%, transparent);
+				color: var(--highlight-light);
 			}
 		}
 	}
@@ -154,7 +154,7 @@
 			flex-wrap: wrap;
 
 			.person-badge {
-				background: var(--lamp-glow);
+				background: var(--highlight);
 				color: white;
 				padding: 0.5rem 1rem;
 				border-radius: 999px;
@@ -163,7 +163,7 @@
 			}
 
 			.enneagram-badge {
-				background: var(--data-teal);
+				background: var(--data-accent);
 				color: white;
 				padding: 0.5rem 1rem;
 				border-radius: 999px;
@@ -187,14 +187,14 @@
 		h1 {
 			font-size: 2.25rem;
 			font-weight: 700;
-			color: var(--ink-bright);
+			color: var(--text);
 			margin: 0 0 1rem 0;
 			line-height: 1.3;
 		}
 
 		.draft-description {
 			font-size: 1.1rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			line-height: 1.6;
 			margin: 0 0 2rem 0;
 		}
@@ -212,7 +212,7 @@
 
 					.stat-label {
 						font-size: 0.75rem;
-						color: var(--ink-dim);
+						color: var(--text-faint);
 						font-weight: 700;
 						text-transform: uppercase;
 						letter-spacing: 0.08em;
@@ -221,7 +221,7 @@
 
 					span {
 						font-size: 1rem;
-						color: var(--ink-bright);
+						color: var(--text);
 						font-weight: 600;
 					}
 				}
@@ -237,10 +237,10 @@
 	}
 
 	.draft-content {
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 16px;
 		box-shadow: var(--shadow-md);
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		overflow: hidden;
 
 		.content-wrapper {
@@ -255,7 +255,7 @@
 			:global(h1) {
 				font-size: 2rem;
 				font-weight: 700;
-				color: var(--ink-bright);
+				color: var(--text);
 				margin: 2rem 0 1rem 0;
 				line-height: 1.3;
 			}
@@ -263,7 +263,7 @@
 			:global(h2) {
 				font-size: 1.5rem;
 				font-weight: 700;
-				color: var(--ink-bright);
+				color: var(--text);
 				margin: 2rem 0 1rem 0;
 				line-height: 1.4;
 			}
@@ -271,13 +271,13 @@
 			:global(h3) {
 				font-size: 1.25rem;
 				font-weight: 600;
-				color: var(--ink-bright);
+				color: var(--text);
 				margin: 1.5rem 0 0.75rem 0;
 			}
 
 			:global(p) {
 				margin: 0 0 1.5rem 0;
-				color: var(--ink-bright);
+				color: var(--text);
 			}
 
 			// Wide markdown tables would overflow the page on phones; let them scroll.
@@ -302,12 +302,12 @@
 			}
 
 			:global(blockquote) {
-				border-left: 4px solid var(--lamp-glow);
+				border-left: 4px solid var(--highlight);
 				padding: 1rem 1.5rem;
 				margin: 2rem 0;
-				background: color-mix(in srgb, var(--lamp-glow) 8%, transparent);
+				background: color-mix(in srgb, var(--highlight) 8%, transparent);
 				font-style: italic;
-				color: var(--ink-mid);
+				color: var(--text-muted);
 			}
 
 			:global(ul),
@@ -322,19 +322,19 @@
 
 			:global(details) {
 				margin: 2rem 0;
-				border: 1px solid var(--stone-edge);
+				border: 1px solid var(--rule-solid);
 				border-radius: 10px;
 				overflow: hidden;
 
 				:global(summary) {
-					background: var(--stone-mid);
+					background: var(--surface-raised);
 					padding: 1rem;
 					cursor: pointer;
 					font-weight: 600;
-					border-bottom: 1px solid var(--stone-edge);
+					border-bottom: 1px solid var(--rule-solid);
 
 					&:hover {
-						background: var(--stone-edge);
+						background: var(--rule-solid);
 					}
 				}
 

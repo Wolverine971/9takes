@@ -2,10 +2,7 @@
 title: 'Brittany Snow: Enneagram Type 3 Personality Analysis'
 meta_title: 'Brittany Snow''s Enneagram Type 3: Love Earned by Performing'
 persona_title: The Achiever Who Learned to Just Exist
-description: >-
-  Brittany Snow says she learned as a baby actor that love came from performing
-  well. Why the Pitch Perfect and Hunting Wives star is an Enneagram Type 3, not
-  a 6.
+description: 'Brittany Snow says she learned as a baby actor that love came from performing well. Why the Pitch Perfect and Hunting Wives star is a Type 3, not a 6.'
 author: DJ Wayne
 date: '2026-12-21'
 loc: 'https://9takes.com/personality-analysis/brittany-snow'

@@ -347,11 +347,11 @@
 		font-size: 1.75rem;
 		font-weight: 700;
 		margin-bottom: 0.5rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.subtitle {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-bottom: 1.5rem;
 	}
 
@@ -365,15 +365,15 @@
 		flex: 1;
 		padding: 0.625rem 0.875rem;
 		font-size: 0.95rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 		transition: border-color 0.15s ease;
 
 		&:focus {
 			outline: none;
-			border-color: var(--lamp-glow);
+			border-color: var(--highlight);
 		}
 	}
 
@@ -381,7 +381,7 @@
 		padding: 0.625rem 1.25rem;
 		font-size: 0.875rem;
 		font-weight: 600;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: white;
 		border: none;
 		border-radius: 0.625rem;
@@ -405,8 +405,8 @@
 		align-items: flex-end;
 		margin-bottom: 1.5rem;
 		padding: 0.875rem;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 	}
 
@@ -418,16 +418,16 @@
 		label {
 			font-size: 0.8rem;
 			font-weight: 500;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 
 		select {
 			padding: 0.4rem 0.625rem;
 			font-size: 0.8rem;
-			border: 1px solid var(--stone-warm);
+			border: 1px solid var(--surface);
 			border-radius: 0.625rem;
-			background: var(--stone-warm);
-			color: var(--ink-bright);
+			background: var(--surface);
+			color: var(--text);
 			min-width: 150px;
 		}
 	}
@@ -462,14 +462,14 @@
 		flex-direction: column;
 		align-items: center;
 		padding: 3rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.spinner {
 		width: 32px;
 		height: 32px;
-		border: 3px solid var(--stone-warm);
-		border-top-color: var(--lamp-glow);
+		border: 3px solid var(--surface);
+		border-top-color: var(--highlight);
 		border-radius: 50%;
 		animation: spin 0.7s linear infinite;
 	}
@@ -482,7 +482,7 @@
 
 	.results-header h2 {
 		font-size: 1.1rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-bottom: 1.25rem;
 	}
 
@@ -495,15 +495,15 @@
 	.result-card {
 		display: block;
 		padding: 1.25rem;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		text-decoration: none;
 		color: inherit;
 		transition: all 0.15s ease;
 
 		&:hover {
-			border-color: var(--lamp-glow);
+			border-color: var(--highlight);
 			box-shadow: var(--glow-sm);
 			transform: translateY(-1px);
 		}
@@ -525,13 +525,13 @@
 	}
 
 	.badge-famous {
-		background: color-mix(in srgb, var(--lamp-glow) 14%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 14%, transparent);
+		color: var(--highlight);
 	}
 
 	.badge-content {
-		background: color-mix(in srgb, var(--data-teal) 14%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 14%, transparent);
+		color: var(--highlight);
 	}
 
 	.enneagram-badge {
@@ -545,14 +545,14 @@
 	.result-title {
 		font-size: 1rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-bottom: 0.375rem;
 		line-height: 1.4;
 	}
 
 	.result-description {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.5;
 		margin-bottom: 0.75rem;
 	}
@@ -571,7 +571,7 @@
 
 		&.category {
 			background: rgba(139, 92, 246, 0.1);
-			color: var(--lamp-glow);
+			color: var(--highlight);
 		}
 
 		&.type {
@@ -584,13 +584,13 @@
 		display: flex;
 		justify-content: space-between;
 		font-size: 0.7rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.empty-state {
 		text-align: center;
 		padding: 3rem 1.5rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 
 		.hint {
 			font-size: 0.8rem;
@@ -611,29 +611,29 @@
 		font-size: 0.8rem;
 		font-weight: 500;
 		text-decoration: none;
-		color: var(--ink-mid);
-		border: 1px solid var(--stone-warm);
+		color: var(--text-muted);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		transition:
 			color 0.15s ease,
 			background-color 0.15s ease,
 			border-color 0.15s ease;
 
 		&:hover {
-			color: var(--lamp-glow);
-			border-color: var(--lamp-glow);
+			color: var(--highlight);
+			border-color: var(--highlight);
 		}
 
 		&.active {
-			background: var(--lamp-glow);
+			background: var(--highlight);
 			color: white;
-			border-color: var(--lamp-glow);
+			border-color: var(--highlight);
 		}
 	}
 
 	.search-tabs :global(.tab:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: -2px;
 	}
 

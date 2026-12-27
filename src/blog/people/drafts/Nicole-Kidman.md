@@ -1,7 +1,7 @@
 ---
 title: 'Nicole Kidman: Enneagram Type 4 and the Art of Disappearing'
 meta_title: 'Why Nicole Kidman Vanishes Into Roles: Enneagram Type 4'
-description: 'Why does Nicole Kidman disappear so completely into every role? An Enneagram Type 4 read on the shy Sydney girl who became Hollywood''s fearless shape-shifter.'
+description: "Why does Nicole Kidman disappear so completely into every role? A Type 4 read on the shy Sydney girl who became Hollywood's fearless shape-shifter."
 persona_title: "Hollywood's Beautiful Vanishing Act"
 author: DJ Wayne
 date: '2025-06-25'

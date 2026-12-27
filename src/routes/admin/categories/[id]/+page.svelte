@@ -377,8 +377,8 @@
 	.editor-card,
 	.sidebar-card,
 	.preview-card {
-		border: 1px solid var(--stone-warm);
-		background: var(--stone-warm);
+		border: 1px solid var(--surface);
+		background: var(--surface);
 		border-radius: 1rem;
 	}
 
@@ -411,15 +411,15 @@
 	.back-btn,
 	.secondary-btn,
 	.secondary-link {
-		border: 1px solid var(--stone-warm);
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		border: 1px solid var(--surface);
+		background: var(--bg);
+		color: var(--text);
 	}
 
 	.primary-btn {
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 55%, var(--stone-warm));
-		background: color-mix(in srgb, var(--lamp-glow) 14%, var(--night-deep));
-		color: var(--ink-bright);
+		border: 1px solid color-mix(in srgb, var(--highlight) 55%, var(--surface));
+		background: color-mix(in srgb, var(--highlight) 14%, var(--bg));
+		color: var(--text);
 	}
 
 	.back-btn:disabled,
@@ -435,20 +435,20 @@
 		font-weight: 700;
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	h1,
 	h2 {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.page-path,
 	.card-head p,
 	.empty-note {
 		margin: 0.4rem 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.5;
 	}
 
@@ -499,16 +499,16 @@
 
 	.description-field label {
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.description-field textarea {
 		width: 100%;
 		padding: 0.9rem;
 		border-radius: 0.625rem;
-		border: 1px solid var(--stone-warm);
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		border: 1px solid var(--surface);
+		background: var(--bg);
+		color: var(--text);
 		resize: vertical;
 	}
 
@@ -533,7 +533,7 @@
 	.run-list {
 		margin: 0.8rem 0 0;
 		padding-left: 1.1rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.pill-list {
@@ -547,9 +547,9 @@
 	.pill-list li {
 		padding: 0.45rem 0.7rem;
 		border-radius: 999px;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--bg);
+		border: 1px solid var(--surface);
+		color: var(--text);
 	}
 
 	.run-list li {
@@ -559,7 +559,7 @@
 	}
 
 	.intro-preview {
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.7;
 	}
 
@@ -574,7 +574,7 @@
 	}
 
 	:global([data-preview] a) {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	@media (max-width: 980px) {

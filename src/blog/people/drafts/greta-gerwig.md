@@ -2,7 +2,7 @@
 title: 'Greta Gerwig: The Anxious Enneagram Type 6 Behind Barbie'
 meta_title: 'Why Greta Gerwig Still Sees a B+, Not a Billion'
 persona_title: "Hollywood's Gold-Star Worrier"
-description: 'Why does the first woman to solo-direct a billion-dollar film still grade her own work a B+? Inside Greta Gerwig''s Type 6 wiring—the fear behind the gold stars.'
+description: "Why does the first woman to solo-direct a billion-dollar film still grade her own work a B+? Greta Gerwig's Type 6 wiring, and the fear behind it."
 author: 'DJ Wayne'
 date: '2026-05-30'
 loc: 'https://9takes.com/personality-analysis/Greta-Gerwig'

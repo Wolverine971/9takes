@@ -2,7 +2,7 @@
 title: 'David Goggins: Enneagram Type 8 Analysis'
 meta_title: "Why David Goggins Will Never Be Finished"
 persona_title: "Anger, Forged Into Armor"
-description: "Why David Goggins keeps pushing himself at 51, after world records and bestsellers. An Enneagram Type 8 analysis of a man who turns weakness into anger, and anger into armor."
+description: 'Why David Goggins keeps pushing at 51, after world records and bestsellers. A Type 8 analysis of a man who turns weakness into anger, and anger into armor.'
 author: 'DJ Wayne'
 date: '2026-05-30'
 loc: 'https://9takes.com/personality-analysis/david-goggins'

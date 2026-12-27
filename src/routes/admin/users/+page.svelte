@@ -529,7 +529,7 @@
 											{@const profileType = Number(profile.enneagram)}
 											<span
 												class="type-badge"
-												style="background: {typeColors[profileType] || 'var(--ink-dim)'}"
+												style="background: {typeColors[profileType] || 'var(--text-faint)'}"
 											>
 												{profile.enneagram}
 											</span>
@@ -710,7 +710,8 @@
 					{#if detailProfile.enneagram}
 						<span
 							class="avatar-type"
-							style="background: {typeColors[Number(detailProfile.enneagram)] || 'var(--ink-dim)'}"
+							style="background: {typeColors[Number(detailProfile.enneagram)] ||
+								'var(--text-faint)'}"
 						>
 							{detailProfile.enneagram}
 						</span>
@@ -905,7 +906,7 @@
 				{#if active?.enneagram}
 					<span
 						class="avatar-type"
-						style="background: {typeColors[Number(active.enneagram)] || 'var(--ink-dim)'}"
+						style="background: {typeColors[Number(active.enneagram)] || 'var(--text-faint)'}"
 					>
 						{active.enneagram}
 					</span>
@@ -955,13 +956,13 @@
 	.page-header {
 		margin-bottom: 20px;
 		padding-bottom: 12px;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 	}
 
 	.page-title {
 		font-size: 1.375rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0;
 	}
 
@@ -982,8 +983,8 @@
 	}
 
 	.distribution-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 10px;
 		overflow: hidden;
 	}
@@ -994,16 +995,16 @@
 	}
 
 	.table-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 10px;
 		overflow: hidden;
 	}
 
 	.table-header {
 		padding: 12px 16px;
-		border-bottom: 1px solid var(--stone-warm);
-		background: var(--night-deep);
+		border-bottom: 1px solid var(--surface);
+		background: var(--bg);
 		display: flex;
 		justify-content: space-between;
 		align-items: center;
@@ -1018,7 +1019,7 @@
 		margin: 0;
 		font-size: 0.8125rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.title-icon {
@@ -1027,7 +1028,7 @@
 
 	.count-badge {
 		padding: 2px 8px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: white;
 		border-radius: 10px;
 		font-size: 0.6875rem;
@@ -1042,26 +1043,26 @@
 
 	.search-input {
 		padding: 8px 12px;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 0.75rem;
 		min-width: 160px;
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 	}
 
 	.search-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.filter-select {
 		padding: 8px 12px;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 0.75rem;
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 		cursor: pointer;
 	}
 
@@ -1074,7 +1075,7 @@
 
 	.table-empty {
 		padding: 36px 16px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8125rem;
 		text-align: center;
 	}
@@ -1085,22 +1086,22 @@
 		justify-content: space-between;
 		gap: 12px;
 		padding: 12px 14px;
-		border-top: 1px solid var(--stone-warm);
-		color: var(--ink-mid);
+		border-top: 1px solid var(--surface);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 	}
 
 	.pagination a {
 		padding: 7px 10px;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-decoration: none;
 		font-weight: 650;
 	}
 
 	.pagination a:hover {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.pagination a.disabled {
@@ -1117,7 +1118,7 @@
 	.data-table thead {
 		position: sticky;
 		top: 0;
-		background: var(--stone-warm);
+		background: var(--surface);
 		z-index: 1;
 	}
 
@@ -1125,11 +1126,11 @@
 		padding: 10px 12px;
 		text-align: left;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.625rem;
 		text-transform: uppercase;
 		letter-spacing: 0.5px;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 		white-space: nowrap;
 	}
 
@@ -1152,33 +1153,33 @@
 
 	.sort-button:hover,
 	.sort-button:focus-visible {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.sort-button:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 4px;
 	}
 
 	.sort-icon {
 		margin-left: 4px;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.data-table td {
 		padding: 10px 12px;
-		border-bottom: 1px solid var(--stone-warm);
-		color: var(--ink-bright);
+		border-bottom: 1px solid var(--surface);
+		color: var(--text);
 	}
 
 	.data-table tbody tr:hover {
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.date-cell {
 		white-space: nowrap;
 		font-size: 0.6875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.name-cell {
@@ -1189,12 +1190,12 @@
 	}
 
 	.email-link {
-		color: var(--ink-bright);
+		color: var(--text);
 		text-decoration: none;
 	}
 
 	.email-link:hover {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.profile-email-cell {
@@ -1229,7 +1230,7 @@
 
 	.source-main,
 	.suppression-reason {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-weight: 700;
 		line-height: 1.35;
 	}
@@ -1237,7 +1238,7 @@
 	.source-path {
 		max-width: 260px;
 		margin-top: 3px;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 		overflow: hidden;
 		text-overflow: ellipsis;
@@ -1253,7 +1254,7 @@
 	.signal-reason,
 	.signal-auth,
 	.suppression-date {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.6875rem;
 		line-height: 1.45;
 	}
@@ -1267,8 +1268,8 @@
 		margin-bottom: 4px;
 		padding: 3px 8px;
 		border-radius: 999px;
-		background: var(--night-deep);
-		color: var(--ink-mid);
+		background: var(--bg);
+		color: var(--text-muted);
 		font-size: 0.625rem;
 		font-weight: 700;
 		line-height: 1;
@@ -1283,8 +1284,8 @@
 	}
 
 	.signal-badge.review {
-		background: color-mix(in srgb, var(--lamp-glow) 16%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 16%, transparent);
+		color: var(--highlight);
 	}
 
 	.signal-badge.looks_real {
@@ -1309,7 +1310,7 @@
 	}
 
 	.empty-badge {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.admin-badge {
@@ -1323,8 +1324,8 @@
 
 	.user-badge {
 		padding: 2px 6px;
-		background: var(--night-deep);
-		color: var(--ink-mid);
+		background: var(--bg);
+		color: var(--text-muted);
 		border-radius: 10px;
 		font-size: 0.625rem;
 		font-weight: 500;
@@ -1339,9 +1340,9 @@
 	.edit-btn,
 	.details-btn {
 		padding: 4px 10px;
-		background: var(--stone-warm);
-		color: var(--lamp-glow);
-		border: 1px solid var(--lamp-glow);
+		background: var(--surface);
+		color: var(--highlight);
+		border: 1px solid var(--highlight);
 		border-radius: 0.625rem;
 		font-size: 0.6875rem;
 		font-weight: 500;
@@ -1350,15 +1351,15 @@
 	}
 
 	.details-btn {
-		color: var(--ink-bright);
-		border-color: var(--stone-warm);
+		color: var(--text);
+		border-color: var(--surface);
 	}
 
 	.edit-btn:hover,
 	.details-btn:hover {
-		background: var(--lamp-glow);
-		color: var(--cta-text, var(--night-deep));
-		border-color: var(--lamp-glow);
+		background: var(--highlight);
+		color: var(--cta-text, var(--bg));
+		border-color: var(--highlight);
 	}
 
 	/* Modal Styles */
@@ -1374,7 +1375,7 @@
 		margin: 0 0 16px 0;
 		font-size: 1.125rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.modal-user-info {
@@ -1382,7 +1383,7 @@
 		align-items: center;
 		gap: 12px;
 		padding: 12px;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
 		margin-bottom: 16px;
 	}
@@ -1416,8 +1417,8 @@
 		border-radius: 0.625rem;
 		font-size: 1.125rem;
 		font-weight: 700;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.user-details {
@@ -1427,7 +1428,7 @@
 	.user-email {
 		font-size: 0.8125rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 4px 0;
 		overflow: hidden;
 		text-overflow: ellipsis;
@@ -1436,7 +1437,7 @@
 
 	.user-name {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 	}
 
@@ -1444,10 +1445,10 @@
 	.error-state,
 	.detail-empty {
 		padding: 14px;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8125rem;
 	}
 
@@ -1466,8 +1467,8 @@
 
 	.activity-stat {
 		padding: 12px;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		min-width: 0;
 	}
@@ -1476,7 +1477,7 @@
 		display: block;
 		font-size: 1rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 		overflow-wrap: anywhere;
 	}
 
@@ -1487,13 +1488,13 @@
 		font-weight: 600;
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.detail-section {
 		padding-top: 16px;
 		margin-top: 16px;
-		border-top: 1px solid var(--stone-warm);
+		border-top: 1px solid var(--surface);
 	}
 
 	.detail-section h3,
@@ -1501,7 +1502,7 @@
 		margin: 0;
 		font-size: 0.875rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.detail-section-header {
@@ -1513,7 +1514,7 @@
 	}
 
 	.detail-section-header span {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 	}
 
@@ -1527,29 +1528,29 @@
 	.detail-grid div {
 		min-width: 0;
 		padding: 10px;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 	}
 
 	.detail-grid dt {
 		font-size: 0.6875rem;
 		font-weight: 700;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
 	}
 
 	.detail-grid dd {
 		margin: 4px 0 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.8125rem;
 		overflow-wrap: anywhere;
 	}
 
 	.detail-link,
 	.activity-title {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 	}
 
@@ -1568,8 +1569,8 @@
 
 	.activity-list li {
 		padding: 12px;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 	}
 
@@ -1583,7 +1584,7 @@
 
 	.activity-body {
 		margin: 8px 0 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.8125rem;
 		line-height: 1.45;
 		overflow-wrap: anywhere;
@@ -1594,7 +1595,7 @@
 		flex-wrap: wrap;
 		gap: 8px;
 		margin-top: 8px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.6875rem;
 	}
 
@@ -1701,9 +1702,9 @@
 		}
 
 		.data-table tr {
-			border: 1px solid var(--stone-warm);
+			border: 1px solid var(--surface);
 			border-radius: 10px;
-			background: color-mix(in srgb, var(--night-deep) 68%, var(--stone-warm));
+			background: color-mix(in srgb, var(--bg) 68%, var(--surface));
 			padding: 0.85rem;
 		}
 
@@ -1726,7 +1727,7 @@
 			font-weight: 700;
 			letter-spacing: 0.08em;
 			text-transform: uppercase;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 
 		/* Badges and values hug their content instead of stretching across the cell */

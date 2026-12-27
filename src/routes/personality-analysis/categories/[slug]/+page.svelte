@@ -679,9 +679,9 @@
 
 <style lang="scss">
 	.page-shell {
-		--surface-card: color-mix(in srgb, var(--stone-warm) 90%, var(--night-deep));
-		--surface-card-strong: color-mix(in srgb, var(--stone-warm) 82%, var(--night-deep));
-		--accent-border: color-mix(in srgb, var(--lamp-glow) 18%, var(--stone-edge));
+		--surface-card: color-mix(in srgb, var(--surface) 90%, var(--bg));
+		--surface-card-strong: color-mix(in srgb, var(--surface) 82%, var(--bg));
+		--accent-border: color-mix(in srgb, var(--highlight) 18%, var(--rule-solid));
 		--image-overlay-strong: rgba(12, 10, 9, 0.96);
 		--image-overlay-mid: rgba(12, 10, 9, 0.58);
 		--image-overlay-light: rgba(12, 10, 9, 0.14);
@@ -689,14 +689,10 @@
 		background:
 			radial-gradient(
 				circle at top,
-				color-mix(in srgb, var(--lamp-glow) 7%, transparent) 0%,
+				color-mix(in srgb, var(--highlight) 7%, transparent) 0%,
 				transparent 36%
 			),
-			linear-gradient(
-				180deg,
-				color-mix(in srgb, var(--night-deep) 88%, var(--night-deep)) 0%,
-				var(--night-deep) 100%
-			);
+			linear-gradient(180deg, color-mix(in srgb, var(--bg) 88%, var(--bg)) 0%, var(--bg) 100%);
 	}
 
 	.hero,
@@ -726,13 +722,13 @@
 		border-radius: 999px;
 		border: 1px solid var(--accent-border);
 		background: var(--surface-card);
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.82rem;
 		text-decoration: none;
 
 		&:hover {
-			color: var(--lamp-glow);
-			border-color: color-mix(in srgb, var(--lamp-glow) 38%, transparent);
+			color: var(--highlight);
+			border-color: color-mix(in srgb, var(--highlight) 38%, transparent);
 		}
 	}
 
@@ -760,7 +756,7 @@
 	h1,
 	h2,
 	h3 {
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.1;
 	}
 
@@ -775,7 +771,7 @@
 	.person-copy p,
 	.featured-copy p,
 	.related-card p {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.65;
 	}
 
@@ -800,7 +796,7 @@
 		background: var(--surface-card);
 		border: 1px solid var(--accent-border);
 		font-size: 0.78rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.corpus-insight {
@@ -809,7 +805,7 @@
 		border-radius: 1rem;
 		background: linear-gradient(
 			180deg,
-			color-mix(in srgb, var(--data-teal) 6%, transparent) 0%,
+			color-mix(in srgb, var(--data-accent) 6%, transparent) 0%,
 			var(--surface-card) 100%
 		);
 		border: 1px solid var(--accent-border);
@@ -823,18 +819,18 @@
 		letter-spacing: 0.08em;
 		font-size: 12px;
 		font-weight: 500;
-		color: var(--data-teal);
+		color: var(--data-accent);
 		margin: 0 0 0.35rem;
 	}
 
 	.corpus-insight-claim {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.55;
 		font-size: 0.94rem;
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-decoration: underline;
 			text-underline-offset: 2px;
 		}
@@ -842,11 +838,11 @@
 
 	.corpus-insight-meta {
 		margin: 0.55rem 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.82rem;
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-decoration: none;
 
 			&:hover {
@@ -892,7 +888,7 @@
 
 	.cluster-nav-copy {
 		max-width: 460px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-align: right;
 		line-height: 1.6;
 	}
@@ -913,11 +909,11 @@
 		text-decoration: none;
 		background: var(--surface-card);
 		border: 1px solid var(--accent-border);
-		color: var(--ink-bright);
+		color: var(--text);
 
 		&:hover {
-			border-color: color-mix(in srgb, var(--lamp-glow) 38%, transparent);
-			color: var(--lamp-glow);
+			border-color: color-mix(in srgb, var(--highlight) 38%, transparent);
+			color: var(--highlight);
 		}
 
 		span {
@@ -931,7 +927,7 @@
 			min-width: 2rem;
 			padding: 0.25rem 0.45rem;
 			border-radius: 999px;
-			background: color-mix(in srgb, var(--accent-soft) 22%, var(--stone-warm));
+			background: color-mix(in srgb, var(--accent-soft) 22%, var(--surface));
 			font-size: 0.78rem;
 		}
 	}
@@ -952,18 +948,18 @@
 		background: var(--surface-card);
 		border: 1px solid var(--accent-border);
 		text-decoration: none;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.82rem;
 
 		&:hover {
-			border-color: color-mix(in srgb, var(--lamp-glow) 38%, transparent);
-			color: var(--lamp-glow);
+			border-color: color-mix(in srgb, var(--highlight) 38%, transparent);
+			color: var(--highlight);
 		}
 	}
 
 	.empty-note,
 	.empty-state p {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.content {
@@ -1003,7 +999,7 @@
 		border-radius: 1rem;
 		text-decoration: none;
 		border: 1px solid var(--accent-border);
-		background: var(--stone-warm);
+		background: var(--surface);
 		box-shadow: var(--shadow-sm);
 		padding: 0.5rem;
 		transition:
@@ -1013,7 +1009,7 @@
 
 		&:hover {
 			transform: translateY(-4px);
-			border-color: color-mix(in srgb, var(--lamp-glow) 38%, transparent);
+			border-color: color-mix(in srgb, var(--highlight) 38%, transparent);
 			box-shadow: var(--shadow-lg);
 		}
 	}
@@ -1141,7 +1137,7 @@
 
 	.group-copy {
 		font-size: 0.95rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.6;
 	}
 
@@ -1176,7 +1172,7 @@
 		text-decoration: none;
 		background: var(--surface-card-strong);
 		border: 1px solid var(--accent-border);
-		border-top-color: color-mix(in srgb, var(--related-accent) 62%, var(--stone-edge));
+		border-top-color: color-mix(in srgb, var(--related-accent) 62%, var(--rule-solid));
 		box-shadow: var(--shadow-sm);
 
 		&:hover {
@@ -1194,7 +1190,7 @@
 			padding: 0.35rem 0.55rem;
 			border-radius: 999px;
 			background: var(--surface-card);
-			color: var(--ink-bright);
+			color: var(--text);
 			font-size: 0.78rem;
 			font-weight: 700;
 		}
@@ -1203,7 +1199,7 @@
 	.seo-intro {
 		margin-top: 0.85rem;
 		max-width: 760px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.65;
 		font-size: 0.95rem;
 	}
@@ -1214,18 +1210,18 @@
 		flex-wrap: wrap;
 		align-items: center;
 		gap: 0.4rem 0.55rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.85rem;
 		line-height: 1.4;
 
 		time {
-			color: var(--ink-bright);
+			color: var(--text);
 			font-weight: 600;
 		}
 	}
 
 	.meta-sep {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		opacity: 0.6;
 	}
 
@@ -1248,7 +1244,7 @@
 			gap: 1rem;
 			cursor: pointer;
 			list-style: none;
-			color: var(--ink-bright);
+			color: var(--text);
 			font-weight: 600;
 			line-height: 1.4;
 
@@ -1266,7 +1262,7 @@
 			border-radius: 999px;
 			background: var(--surface-card);
 			border: 1px solid var(--accent-border);
-			color: var(--ink-bright);
+			color: var(--text);
 			font-size: 1rem;
 			font-weight: 600;
 			transition: transform 0.2s ease;
@@ -1278,7 +1274,7 @@
 
 		.faq-answer {
 			margin-top: 0.65rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			line-height: 1.65;
 			font-size: 0.95rem;
 		}

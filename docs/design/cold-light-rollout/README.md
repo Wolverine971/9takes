@@ -8,15 +8,15 @@ Three tools keep each screen clean once it has been moved to Cold Light. Run the
 
 Counts style debt **per file**. A file's count may only go down. The baseline is `scripts/style-ratchet-baseline.json`.
 
-| Metric        | What counts                                                                                                                                | Where                       |
-| ------------- | ------------------------------------------------------------------------------------------------------------------------------------------ | --------------------------- |
-| `hex`         | raw `#rgb` / `#rrggbb` / `#rrggbbaa`                                                                                                       | `<style>`, `.scss`, `.css`  |
-| `rgb`         | `rgb()` / `rgba()` / `hsl()` / `hsla()` with no `var()` inside                                                                             | `<style>`, `.scss`, `.css`  |
-| `fontSize`    | `font-size:` values that aren't `var(...)`, a SCSS variable or a keyword (`inherit`, `1em`, `100%`, …)                                     | same, **except admin**      |
-| `important`   | `!important`                                                                                                                               | same                        |
-| `legacyToken` | uses of `--lamp-*`, `--night-*`, `--stone-*`, `--data-teal*`, `--data-cyan`, `--ink-*`, `--marble-*`, `--pool-*` (definitions don't count) | whole file, incl. `.ts/.js` |
-| `twLegacy`    | Tailwind `{bg,text,border,ring,from,…}-{primary,amber,yellow,orange}-NNN`                                                                  | whole file, incl. `.ts/.js` |
-| `amber`       | known amber hex values (`#f59e0b` family) and amber `r, g, b` triples                                                                      | whole file, incl. `.ts/.js` |
+| Metric        | What counts                                                                                                                             | Where                       |
+| ------------- | --------------------------------------------------------------------------------------------------------------------------------------- | --------------------------- |
+| `hex`         | raw `#rgb` / `#rrggbb` / `#rrggbbaa`                                                                                                    | `<style>`, `.scss`, `.css`  |
+| `rgb`         | `rgb()` / `rgba()` / `hsl()` / `hsla()` with no `var()` inside                                                                          | `<style>`, `.scss`, `.css`  |
+| `fontSize`    | `font-size:` values that aren't `var(...)`, a SCSS variable or a keyword (`inherit`, `1em`, `100%`, …)                                  | same, **except admin**      |
+| `important`   | `!important`                                                                                                                            | same                        |
+| `legacyToken` | uses of `--lamp-*`, `--night-*`, `--stone-*`, `--data-teal*`, `--data-cyan`, `--ink-*`, `--marble-*`, `--pool-*`. At 0 since 2026-12-26 | whole file, incl. `.ts/.js` |
+| `twLegacy`    | Tailwind `{bg,text,border,ring,from,…}-{primary,amber,yellow,orange}-NNN`                                                               | whole file, incl. `.ts/.js` |
+| `amber`       | known amber hex values (`#f59e0b` family) and amber `r, g, b` triples                                                                   | whole file, incl. `.ts/.js` |
 
 - **Admin is left out of `fontSize`.** About 990 literal font sizes live in `src/routes/admin/**`, and admin only gets new colors in this rebrand, so counting them would only add noise. Every other metric still covers admin.
 - **Token files may define literal colors.** Lines like `--x: #abc` in `src/scss/index.scss` and `src/scss/_tokens*.scss` don't count toward `hex`, `rgb` or `amber`.

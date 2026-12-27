@@ -3,10 +3,7 @@ title: 'Codie Sanchez: Never Controlled Again, or Never a Failure?'
 meta_title: 'Codie Sanchez: Is She Driven by Control or by Failing?'
 persona_title: Main Street's Workhorse
 head_term_exception: 'Emerging Entity Gap: exact-name biography intent is primary'
-description: >-
-  Codie Sanchez founded Contrarian Thinking and wrote Own or Be Owned. She says
-  she wants no master, yet her setback stories often name failure. Type 3 leads,
-  Type 8 close.
+description: 'Codie Sanchez founded Contrarian Thinking and says she wants no master, yet her setback stories often name failure. Type 3 leads, with Type 8 close.'
 author: DJ Wayne
 date: '2026-12-01'
 loc: 'https://9takes.com/personality-analysis/codie-sanchez'

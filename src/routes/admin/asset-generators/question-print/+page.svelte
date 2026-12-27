@@ -762,18 +762,14 @@
 		padding: 1.75rem;
 		margin-bottom: 1.5rem;
 		border-radius: 1.5rem;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 22%, transparent);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 22%, transparent);
 		background:
 			radial-gradient(
 				circle at top left,
-				color-mix(in srgb, var(--lamp-glow) 24%, transparent),
+				color-mix(in srgb, var(--highlight) 24%, transparent),
 				transparent 42%
 			),
-			linear-gradient(
-				145deg,
-				color-mix(in srgb, var(--stone-warm) 90%, white 10%),
-				var(--stone-warm)
-			);
+			linear-gradient(145deg, color-mix(in srgb, var(--surface) 90%, white 10%), var(--surface));
 		box-shadow: 0 20px 60px
 			color-mix(in srgb, var(--shadow-color, rgba(15, 23, 42, 0.2)) 60%, transparent);
 	}
@@ -786,7 +782,7 @@
 		font-weight: 700;
 		letter-spacing: 0.12em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.page-hero h1,
@@ -798,7 +794,7 @@
 	.lede {
 		max-width: 62ch;
 		margin: 0.75rem 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.6;
 	}
 
@@ -825,11 +821,11 @@
 	.panel,
 	.preview-shell {
 		border-radius: 1.25rem;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 20%, transparent);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 20%, transparent);
 		background: linear-gradient(
 			180deg,
-			color-mix(in srgb, var(--stone-warm) 92%, white 8%),
-			color-mix(in srgb, var(--stone-warm) 98%, transparent)
+			color-mix(in srgb, var(--surface) 92%, white 8%),
+			color-mix(in srgb, var(--surface) 98%, transparent)
 		);
 		box-shadow: 0 18px 45px
 			color-mix(in srgb, var(--shadow-color, rgba(15, 23, 42, 0.18)) 55%, transparent);
@@ -857,7 +853,7 @@
 
 	.field span {
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.field textarea,
@@ -870,9 +866,9 @@
 	.field input[type='text'] {
 		padding: 0.85rem 0.95rem;
 		border-radius: 0.95rem;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 22%, transparent);
-		background: color-mix(in srgb, var(--night-deep) 85%, white 15%);
-		color: var(--ink-bright);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 22%, transparent);
+		background: color-mix(in srgb, var(--bg) 85%, white 15%);
+		color: var(--text);
 		font: inherit;
 		transition:
 			border-color 0.2s ease,
@@ -888,18 +884,18 @@
 	.field textarea:focus,
 	.field input[type='text']:focus {
 		outline: none;
-		border-color: color-mix(in srgb, var(--lamp-glow) 65%, transparent);
-		box-shadow: 0 0 0 3px color-mix(in srgb, var(--lamp-glow) 18%, transparent);
+		border-color: color-mix(in srgb, var(--highlight) 65%, transparent);
+		box-shadow: 0 0 0 3px color-mix(in srgb, var(--highlight) 18%, transparent);
 		transform: translateY(-1px);
 	}
 
 	.field input[type='range'] {
-		accent-color: var(--lamp-glow);
+		accent-color: var(--highlight);
 	}
 
 	.field-note {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.55;
 	}
 
@@ -914,8 +910,8 @@
 		gap: 1rem;
 		padding: 0.9rem 1rem;
 		border-radius: 1rem;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 18%, transparent);
-		background: color-mix(in srgb, var(--night-deep) 90%, white 10%);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 18%, transparent);
+		background: color-mix(in srgb, var(--bg) 90%, white 10%);
 	}
 
 	.toggle-row__copy {
@@ -926,18 +922,18 @@
 
 	.toggle-row__copy strong {
 		font-size: 0.95rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.toggle-row__copy small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.45;
 	}
 
 	.toggle-row input[type='checkbox'] {
 		width: 1.15rem;
 		height: 1.15rem;
-		accent-color: var(--lamp-glow);
+		accent-color: var(--highlight);
 		flex-shrink: 0;
 	}
 
@@ -968,9 +964,9 @@
 			transform 0.2s ease,
 			box-shadow 0.2s ease,
 			background 0.2s ease;
-		background: color-mix(in srgb, var(--stone-warm) 82%, white 18%);
-		color: var(--ink-bright);
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 18%, transparent);
+		background: color-mix(in srgb, var(--surface) 82%, white 18%);
+		color: var(--text);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 18%, transparent);
 	}
 
 	.upload-button:hover {
@@ -980,7 +976,7 @@
 	.text-button {
 		padding: 0;
 		background: none;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-weight: 700;
 	}
 
@@ -992,12 +988,12 @@
 		font-size: 0.8rem;
 		font-weight: 700;
 		color: var(--text-on-primary, #ffffff);
-		background: color-mix(in srgb, var(--lamp-glow) 72%, black 8%);
+		background: color-mix(in srgb, var(--highlight) 72%, black 8%);
 	}
 
 	.status-pill--subtle {
-		background: color-mix(in srgb, var(--stone-warm) 82%, white 18%);
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--surface) 82%, white 18%);
+		color: var(--text-muted);
 	}
 
 	.background-grid {
@@ -1012,9 +1008,9 @@
 		flex-direction: column;
 		gap: 0.75rem;
 		padding: 0.7rem;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 18%, transparent);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 18%, transparent);
 		border-radius: 1rem;
-		background: color-mix(in srgb, var(--night-deep) 88%, white 12%);
+		background: color-mix(in srgb, var(--bg) 88%, white 12%);
 		cursor: pointer;
 		text-align: left;
 		transition:
@@ -1025,12 +1021,12 @@
 
 	.background-option:hover {
 		transform: translateY(-1px);
-		border-color: color-mix(in srgb, var(--lamp-glow) 42%, transparent);
+		border-color: color-mix(in srgb, var(--highlight) 42%, transparent);
 	}
 
 	.background-option.is-selected {
-		border-color: color-mix(in srgb, var(--lamp-glow) 58%, transparent);
-		box-shadow: 0 0 0 2px color-mix(in srgb, var(--lamp-glow) 18%, transparent);
+		border-color: color-mix(in srgb, var(--highlight) 58%, transparent);
+		box-shadow: 0 0 0 2px color-mix(in srgb, var(--highlight) 18%, transparent);
 	}
 
 	.background-option__swatch {
@@ -1050,11 +1046,11 @@
 
 	.background-option__copy strong {
 		font-size: 0.95rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.background-option__copy small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.45;
 	}
 
@@ -1081,8 +1077,8 @@
 		border-radius: 999px;
 		font-size: 0.82rem;
 		font-weight: 600;
-		color: var(--ink-mid);
-		background: color-mix(in srgb, var(--stone-warm) 82%, white 18%);
+		color: var(--text-muted);
+		background: color-mix(in srgb, var(--surface) 82%, white 18%);
 	}
 
 	.poster-card {
@@ -1192,7 +1188,7 @@
 		height: 0.24rem;
 		margin: 0.85rem auto 0;
 		border-radius: 999px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 	}
 
 	.poster-card__footer {
@@ -1283,7 +1279,7 @@
 		margin: 0;
 		font-size: 1.5rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.2;
 	}
 
@@ -1297,7 +1293,7 @@
 
 	.modal-preview__toolbar p {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.modal-preview__poster {

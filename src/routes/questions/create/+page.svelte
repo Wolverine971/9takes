@@ -260,23 +260,23 @@
 <!-- No staged intro: the navigation cross-fade already eases the page in, and
      the form should be usable on the first frame. -->
 <div class="mx-auto max-w-3xl px-4 py-10 sm:px-6 lg:px-0">
-	<h1 class="text-center text-3xl font-semibold text-[var(--lamp-glow)] sm:text-4xl">
+	<h1 class="text-center text-3xl font-semibold text-[var(--highlight)] sm:text-4xl">
 		Drop a question. Get nine reads.
 	</h1>
-	<p class="mt-2 text-center text-base text-[var(--ink-mid)] sm:text-lg">
+	<p class="mt-2 text-center text-base text-[var(--text-muted)] sm:text-lg">
 		Ask one clear, open-ended question. Each person gives their take before seeing everyone
 		else&rsquo;s.
 	</p>
 	<div
-		class="mt-6 rounded-xl border border-[var(--stone-warm)] bg-[var(--stone-warm)] p-lg shadow-[var(--shadow-md)] transition hover:border-[var(--lamp-soft)] hover:shadow-[var(--glow-sm)] sm:p-8"
+		class="mt-6 rounded-xl border border-[var(--surface)] bg-[var(--surface)] p-lg shadow-[var(--shadow-md)] transition hover:border-[var(--accent-wash)] hover:shadow-[var(--glow-sm)] sm:p-8"
 	>
 		<label
 			for="question-input"
-			class="mb-2 block text-sm font-semibold uppercase tracking-[0.16em] text-[var(--ink-mid)]"
+			class="mb-2 block text-sm font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)]"
 		>
 			Your question
 		</label>
-		<p id="question-help" class="mb-3 text-sm text-[var(--ink-mid)]">
+		<p id="question-help" class="mb-3 text-sm text-[var(--text-muted)]">
 			Ask one clear, open-ended question that invites people to share their perspective.
 		</p>
 		<textarea
@@ -284,7 +284,7 @@
 			rows="4"
 			name="question"
 			placeholder="What are you trying to understand?"
-			class="font-body w-full rounded-md border-2 border-[var(--stone-warm)] bg-[var(--stone-warm)] p-4 text-lg text-[var(--ink-bright)] placeholder-[var(--ink-dim)] shadow-sm transition focus:border-[var(--lamp-glow)] focus:outline-none focus:ring-2 focus:ring-[var(--lamp-soft)]"
+			class="font-body w-full rounded-md border-2 border-[var(--surface)] bg-[var(--surface)] p-4 text-lg text-[var(--text)] placeholder-[var(--text-faint)] shadow-sm transition focus:border-[var(--highlight)] focus:outline-none focus:ring-2 focus:ring-[var(--accent-wash)]"
 			bind:value={question}
 			oninput={handleInput}
 			{@attach autosize}
@@ -295,7 +295,7 @@
 		></textarea>
 		<div
 			id="question-count"
-			class={`text-right text-sm ${questionCharCount > QUESTION_MAX_CHARACTERS || (questionCharCount > 0 && questionCharCount < QUESTION_MIN_CHARACTERS) ? 'text-[var(--error-text)]' : 'text-[var(--ink-dim)]'}`}
+			class={`text-right text-sm ${questionCharCount > QUESTION_MAX_CHARACTERS || (questionCharCount > 0 && questionCharCount < QUESTION_MIN_CHARACTERS) ? 'text-[var(--error-text)]' : 'text-[var(--text-faint)]'}`}
 		>
 			{questionCharCount}/{QUESTION_MAX_CHARACTERS} characters
 			{#if questionCharCount > 0 && questionCharCount < QUESTION_MIN_CHARACTERS}
@@ -310,11 +310,11 @@
 		<div class="mt-5">
 			<label
 				for="question-context"
-				class="mb-2 block text-sm font-semibold uppercase tracking-[0.16em] text-[var(--ink-mid)]"
+				class="mb-2 block text-sm font-semibold uppercase tracking-[0.16em] text-[var(--text-muted)]"
 			>
 				Optional context
 			</label>
-			<p class="mb-3 text-sm text-[var(--ink-mid)]">
+			<p class="mb-3 text-sm text-[var(--text-muted)]">
 				Add a little backstory if it will help people understand the situation behind your question.
 			</p>
 			<textarea
@@ -322,13 +322,13 @@
 				rows="3"
 				name="context"
 				placeholder="Optional: share the situation, what prompted the question, or any relevant background..."
-				class="w-full rounded-md border border-[var(--stone-warm)] bg-[var(--stone-warm)] p-4 text-base text-[var(--ink-bright)] placeholder-[var(--ink-dim)] shadow-sm transition focus:border-[var(--lamp-glow)] focus:outline-none focus:ring-2 focus:ring-[var(--lamp-soft)]"
+				class="w-full rounded-md border border-[var(--surface)] bg-[var(--surface)] p-4 text-base text-[var(--text)] placeholder-[var(--text-faint)] shadow-sm transition focus:border-[var(--highlight)] focus:outline-none focus:ring-2 focus:ring-[var(--accent-wash)]"
 				bind:value={context}
 				oninput={handleInput}
 				{@attach autosize}
 				disabled={preparing}
 				maxlength={QUESTION_CONTEXT_MAX_CHARACTERS}></textarea>
-			<div class="mt-2 text-right text-sm text-[var(--ink-dim)]">
+			<div class="mt-2 text-right text-sm text-[var(--text-faint)]">
 				{contextCharCount}/{QUESTION_CONTEXT_MAX_CHARACTERS} characters
 			</div>
 		</div>
@@ -344,20 +344,20 @@
 			{createdQuestionPath ? 'View your question' : 'Preview your question'}
 		</Button>
 	</div>
-	<p class="mt-6 text-center text-sm text-[var(--ink-mid)]">
+	<p class="mt-6 text-center text-sm text-[var(--text-muted)]">
 		Your email is never displayed. Responses stay hidden until each person answers.
 	</p>
 </div>
 
 <Modal id="question-create" name="Create question" navTop={loading} disableClose={loading}>
 	<div
-		class="relative w-full max-w-2xl rounded-xl border border-[var(--stone-warm)] bg-[var(--night-deep)] p-6 text-[var(--ink-bright)] shadow-[var(--shadow-lg)] sm:p-8"
+		class="relative w-full max-w-2xl rounded-xl border border-[var(--surface)] bg-[var(--bg)] p-6 text-[var(--text)] shadow-[var(--shadow-lg)] sm:p-8"
 		in:fade={{ duration: 300 }}
 		aria-busy={loading}
 	>
 		{#if loading}
 			<div
-				class="absolute inset-0 z-20 flex flex-col items-center justify-center rounded-xl bg-[var(--night-deep)] px-6 text-center"
+				class="absolute inset-0 z-20 flex flex-col items-center justify-center rounded-xl bg-[var(--bg)] px-6 text-center"
 				in:fade={{ duration: 150 }}
 				bind:this={loadingStatus}
 				role="status"
@@ -367,7 +367,7 @@
 			>
 				{#if createProgressStage === 'redirecting'}
 					<div
-						class="flex h-12 w-12 items-center justify-center rounded-full border border-[var(--lamp-soft)] bg-[var(--lamp-soft)] text-[var(--lamp-glow)]"
+						class="flex h-12 w-12 items-center justify-center rounded-full border border-[var(--accent-wash)] bg-[var(--accent-wash)] text-[var(--highlight)]"
 						aria-hidden="true"
 					>
 						<svg viewBox="0 0 24 24" class="h-6 w-6" fill="none" stroke="currentColor">
@@ -382,19 +382,19 @@
 				{:else}
 					<div class="creation-spinner" aria-hidden="true"></div>
 				{/if}
-				<h3 class="mt-5 text-xl font-semibold text-[var(--lamp-glow)]">
+				<h3 class="mt-5 text-xl font-semibold text-[var(--highlight)]">
 					{createProgressTitle}
 				</h3>
-				<p class="mt-2 max-w-sm text-sm text-[var(--ink-mid)]">{createProgressMessage}</p>
+				<p class="mt-2 max-w-sm text-sm text-[var(--text-muted)]">{createProgressMessage}</p>
 
 				<ol class="mt-6 grid w-full max-w-md grid-cols-2 gap-2" aria-label="Creation progress">
 					{#each CREATE_PROGRESS_STEPS as step, index (step.stage)}
 						<li
-							class={`flex flex-col items-center gap-2 text-xs font-medium ${index <= createProgressIndex ? 'text-[var(--ink-bright)]' : 'text-[var(--ink-dim)]'}`}
+							class={`flex flex-col items-center gap-2 text-xs font-medium ${index <= createProgressIndex ? 'text-[var(--text)]' : 'text-[var(--text-faint)]'}`}
 							aria-current={index === createProgressIndex ? 'step' : undefined}
 						>
 							<span
-								class={`flex h-6 w-6 items-center justify-center rounded-full border ${index <= createProgressIndex ? 'border-[var(--lamp-glow)]' : 'border-[var(--stone-edge)]'} ${index < createProgressIndex ? 'bg-[var(--lamp-glow)] text-[var(--text-on-primary)]' : ''}`}
+								class={`flex h-6 w-6 items-center justify-center rounded-full border ${index <= createProgressIndex ? 'border-[var(--highlight)]' : 'border-[var(--rule-solid)]'} ${index < createProgressIndex ? 'bg-[var(--highlight)] text-[var(--text-on-primary)]' : ''}`}
 								aria-hidden="true"
 							>
 								{#if index < createProgressIndex}
@@ -407,7 +407,7 @@
 										></path>
 									</svg>
 								{:else if index === createProgressIndex}
-									<span class="h-2 w-2 rounded-full bg-[var(--lamp-glow)]"></span>
+									<span class="h-2 w-2 rounded-full bg-[var(--highlight)]"></span>
 								{/if}
 							</span>
 							<span>{step.label}</span>
@@ -422,9 +422,9 @@
 			inert={loading}
 			aria-hidden={loading ? 'true' : undefined}
 		>
-			<h2 class="mt-0 text-2xl font-semibold text-[var(--lamp-glow)]">Preview your question</h2>
+			<h2 class="mt-0 text-2xl font-semibold text-[var(--highlight)]">Preview your question</h2>
 
-			<div class="mt-4 rounded-xl border border-[var(--lamp-soft)] bg-[var(--stone-warm)] p-4">
+			<div class="mt-4 rounded-xl border border-[var(--accent-wash)] bg-[var(--surface)] p-4">
 				<div
 					class="mx-auto w-full max-w-[480px] overflow-hidden rounded-xl"
 					bind:clientWidth={previewWidth}
@@ -439,7 +439,7 @@
 				</div>
 			</div>
 			<button
-				class="mt-5 inline-flex w-full items-center justify-center rounded-md bg-[var(--lamp-glow)] px-5 py-3 text-base font-semibold text-[var(--text-on-primary)] transition-colors hover:bg-[var(--lamp-glow)] disabled:cursor-not-allowed disabled:opacity-70"
+				class="mt-5 inline-flex w-full items-center justify-center rounded-md bg-[var(--highlight)] px-5 py-3 text-base font-semibold text-[var(--text-on-primary)] transition-colors hover:bg-[var(--highlight)] disabled:cursor-not-allowed disabled:opacity-70"
 				onclick={createQuestion}
 				disabled={loading}
 			>
@@ -454,8 +454,8 @@
 	.creation-spinner {
 		width: 3rem;
 		height: 3rem;
-		border: 3px solid var(--lamp-soft);
-		border-top-color: var(--lamp-glow);
+		border: 3px solid var(--accent-wash);
+		border-top-color: var(--highlight);
 		border-radius: 9999px;
 		animation: creation-spin 0.8s linear infinite;
 		box-shadow: var(--glow-sm);

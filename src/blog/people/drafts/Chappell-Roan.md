@@ -2,7 +2,7 @@
 title: "Chappell Roan: The Type 8 Psychology Behind Pop's Most Defiant Star"
 meta_title: 'Chappell Roan Personality Type: Enneagram 8 Profile'
 persona_title: "Pop's Unapologetic Rebel"
-description: "Chappell Roan turned Catholic guilt, firm boundaries, and queer self-invention into pop's most defiant persona — a stage name borrowed from her late grandfather and a refusal to perform smaller than she is."
+description: "Chappell Roan turned Catholic guilt, firm boundaries, and queer self-invention into pop's most defiant persona, and refuses to perform smaller than she is."
 author: 'DJ Wayne'
 date: '2024-08-16'
 loc: 'https://9takes.com/personality-analysis/chappell-roan'

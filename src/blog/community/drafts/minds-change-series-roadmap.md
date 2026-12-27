@@ -1,6 +1,6 @@
 ---
 title: '9takes Mind-Change Series Roadmap'
-description: 'Inventory of current community coverage, synthesis from Think Again + How Minds Change, and a prioritized content backlog for 9takes depolarization positioning.'
+description: 'Inventory of community coverage, synthesis from Think Again and How Minds Change, and a prioritized content backlog for 9takes depolarization work.'
 author: 'DJ Wayne'
 date: '2026-02-17'
 loc: 'https://9takes.com/community/mind-change-series-roadmap'

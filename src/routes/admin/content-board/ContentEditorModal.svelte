@@ -419,7 +419,7 @@
 		max-width: 1440px;
 		height: min(85vh, calc(100vh - 2rem));
 		height: min(85dvh, calc(100dvh - 2rem));
-		background: var(--stone-warm);
+		background: var(--surface);
 		display: flex;
 		flex-direction: column;
 		align-items: stretch;
@@ -445,8 +445,8 @@
 		align-items: center;
 		justify-content: space-between;
 		padding: 12px 16px;
-		border-bottom: 1px solid var(--stone-edge);
-		background: var(--night-deep);
+		border-bottom: 1px solid var(--rule-solid);
+		background: var(--bg);
 		flex-shrink: 0;
 
 		@media (max-width: 768px) {
@@ -477,7 +477,7 @@
 	.modal-title {
 		font-size: 16px;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0;
 		white-space: nowrap;
 		overflow: hidden;
@@ -524,8 +524,8 @@
 
 	.mobile-tabs {
 		display: none;
-		border-bottom: 1px solid var(--stone-edge);
-		background: var(--stone-warm);
+		border-bottom: 1px solid var(--rule-solid);
+		background: var(--surface);
 
 		@media (max-width: 768px) {
 			display: flex;
@@ -539,16 +539,16 @@
 		background: none;
 		font-size: 15px;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		cursor: pointer;
 		border-bottom: 3px solid transparent;
 		transition: all 0.15s ease;
 		min-height: 48px;
 
 		&.active {
-			color: var(--lamp-glow);
-			border-bottom-color: var(--lamp-glow);
-			background: var(--stone-warm);
+			color: var(--highlight);
+			border-bottom-color: var(--highlight);
+			background: var(--surface);
 		}
 	}
 
@@ -558,7 +558,7 @@
 		width: 100%;
 		overflow: hidden;
 		min-height: 0;
-		background: var(--night-deep);
+		background: var(--bg);
 
 		@media (max-width: 768px) {
 			flex-direction: column;
@@ -573,7 +573,7 @@
 		align-items: center;
 		justify-content: center;
 		gap: 12px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 14px;
 	}
 
@@ -599,7 +599,7 @@
 		width: 360px;
 		min-height: 0;
 		overflow: hidden;
-		border-left: 1px solid var(--stone-warm);
+		border-left: 1px solid var(--surface);
 
 		@media (max-width: 1200px) {
 			flex: 0 0 320px;
@@ -619,7 +619,7 @@
 	}
 
 	.warning-dialog {
-		background: var(--stone-warm);
+		background: var(--surface);
 		padding: 24px;
 		width: 100%;
 	}
@@ -636,13 +636,13 @@
 	.warning-title {
 		font-size: 18px;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 8px;
 	}
 
 	.warning-message {
 		font-size: 14px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0 0 20px;
 	}
 

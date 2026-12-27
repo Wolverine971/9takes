@@ -1,7 +1,7 @@
 ---
 title: 'Streaming Royalty: The Personality Types That Built Empires From Bedrooms'
 meta_title: 'MrBeast, Kai Cenat & xQc Enneagram Types: Psychology of Top Streamers'
-description: 'A Type 8 who gamified generosity. A Type 7 who turned chaos into community. A Type 7 who streams his own nervous system. How personality type determines streaming success.'
+description: 'A Type 8 who gamified generosity. A Type 7 who turned chaos into community. A Type 7 who streams his nervous system. How type shapes streaming success.'
 author: 'DJ Wayne'
 date: '2026-03-04'
 loc: 'https://9takes.com/pop-culture/streaming-royalty-enneagram-analysis'

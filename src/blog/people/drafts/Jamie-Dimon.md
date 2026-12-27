@@ -2,7 +2,7 @@
 title: 'Jamie Dimon: An In-Depth Enneagram Type 8w7 Analysis'
 meta_title: "Why Jamie Dimon Can't Stop Warning About the Storm"
 persona_title: "Wall Street's Fortress Builder"
-description: "Jamie Dimon runs the safest balance sheet in banking and won't stop warning about the storm. What Enneagram Type 8w7 reveals about the fortress and the wound."
+description: "Jamie Dimon runs the safest balance sheet in banking and won't stop warning about the storm. What Type 8w7 reveals about the fortress and the wound."
 author: 'DJ Wayne'
 date: '2026-05-27'
 loc: 'https://9takes.com/personality-analysis/jamie-dimon'

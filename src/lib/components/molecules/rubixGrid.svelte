@@ -125,14 +125,14 @@
 	.pop-card {
 		display: flex;
 		justify-content: center;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		aspect-ratio: 1/1;
 		border-radius: 1rem;
 		background-color: var(--personality-portrait-well);
 		overflow: hidden;
 		position: relative;
 		z-index: 10;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		width: 100%;
 		height: 100%;
 	}
@@ -146,7 +146,7 @@
 		img {
 			filter: var(--personality-portrait-filter) brightness(0.9);
 		}
-		color: var(--marble-pure);
+		color: var(--text);
 	}
 
 	.pop-card-user {
@@ -165,8 +165,8 @@
 		font-weight: 200;
 		margin: 1rem;
 		font-family: var(--font-family);
-		color: var(--marble-pure);
-		text-shadow: 1px 1px 1px var(--night-deep);
+		color: var(--text);
+		text-shadow: 1px 1px 1px var(--bg);
 		text-align: center;
 		text-transform: uppercase;
 		z-index: 2;

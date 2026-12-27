@@ -125,7 +125,7 @@
 		max-width: 800px;
 		margin-inline: auto;
 		padding: var(--space-3xl) var(--space-xl);
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 16px;
 		line-height: 1.65;
 	}
@@ -154,7 +154,7 @@
 		gap: var(--space-xs) var(--space-xl);
 		margin-top: var(--space-xl);
 		padding-block: var(--space-md);
-		border-block: 1px solid var(--stone-edge);
+		border-block: 1px solid var(--rule-solid);
 	}
 	nav a {
 		display: inline-flex;
@@ -183,15 +183,15 @@
 		margin-top: var(--space-md);
 	}
 	a {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: underline;
 		text-underline-offset: 3px;
 	}
 	:global(:root.light) a {
-		color: var(--lamp-deep);
+		color: var(--highlight-deep);
 	}
 	a:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 4px;
 	}
 </style>

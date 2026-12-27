@@ -186,7 +186,7 @@
 		gap: clamp(2.5rem, 7vw, 4rem);
 		width: 100%;
 		padding-block: 0.5rem 3rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.about {
@@ -197,7 +197,7 @@
 		max-width: 40rem;
 		margin-inline: auto;
 		padding-top: 2rem;
-		border-top: 1px solid var(--stone-mid);
+		border-top: 1px solid var(--surface-raised);
 	}
 
 	.about[hidden] {
@@ -214,7 +214,7 @@
 	h3 {
 		margin: 0;
 		padding: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-wrap: balance;
 	}
 
@@ -238,11 +238,11 @@
 		margin: 0;
 		font-size: 1rem;
 		line-height: 1.65;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	a {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.how {
@@ -251,12 +251,12 @@
 		gap: 0.6rem;
 		margin: 0;
 		padding-left: 1.25rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.6;
 	}
 
 	.how strong {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.type-groups {
@@ -292,16 +292,16 @@
 		align-items: center;
 		gap: 0.75rem;
 		padding: 0.7rem 0.9rem;
-		border: 1px solid var(--stone-mid);
+		border: 1px solid var(--surface-raised);
 		border-radius: 10px;
-		background: var(--night-mid);
-		color: var(--ink-bright);
+		background: var(--bg-alt);
+		color: var(--text);
 		text-decoration: none;
 	}
 
 	.type-link:hover,
 	.type-link:focus-visible {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.type-text {
@@ -316,7 +316,7 @@
 
 	.type-fear {
 		font-size: 0.9rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.faqs {

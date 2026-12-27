@@ -198,8 +198,8 @@
 		flex-basis: calc(50% - 20px);
 		margin-bottom: 20px;
 		padding: 10px;
-		background-color: var(--lamp-glow);
-		border: 1px solid var(--stone-edge);
+		background-color: var(--highlight);
+		border: 1px solid var(--rule-solid);
 		box-sizing: border-box;
 		border-radius: 0.25rem;
 	}

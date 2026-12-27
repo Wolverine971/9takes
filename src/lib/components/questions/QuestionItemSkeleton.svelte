@@ -25,8 +25,8 @@
 		gap: 0.5rem;
 		padding: 0.75rem 1rem;
 		margin: 0.25rem 0;
-		background-color: var(--stone-warm);
-		border-left: 3px solid var(--lamp-glow);
+		background-color: var(--surface);
+		border-left: 3px solid var(--highlight);
 		border-radius: 0.25rem;
 		min-height: 3rem;
 	}

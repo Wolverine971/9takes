@@ -1,6 +1,6 @@
 ---
 title: "Why Your Enneagram Clients Aren't Changing (And the Homework That Actually Works)"
-description: "Your session was brilliant. The pattern clicked. Then she came back next week and nothing had changed. Most Enneagram coaching dies in the gap between insight and action — here's the type-specific homework that closes it."
+description: 'Your session was brilliant. Then she came back next week and nothing had changed. Type-specific homework that closes the gap between insight and action.'
 author: 'DJ Wayne'
 date: '2024-04-19'
 loc: 'https://9takes.com/enneagram-corner/enneagram-coach-toolkit'

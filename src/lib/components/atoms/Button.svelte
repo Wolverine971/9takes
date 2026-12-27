@@ -9,9 +9,9 @@
 	// the global `.btn`/`.btn-*` classes, and LoadingButton (all removed 2026-05-29).
 	//
 	// Variants:
-	//   primary    — solid lamp-glow bg, dark text. Default brand action.
-	//   secondary  — transparent bg, 1px stone-edge border, ink-bright text.
-	//   ghost      — transparent bg + border, lamp-glow text, hover lamp-soft bg.
+	//   primary    — solid lavender (--highlight) bg, dark text. Default brand action.
+	//   secondary  — transparent bg, 1px --rule-solid border, --text text.
+	//   ghost      — transparent bg + border, --highlight text, hover --accent-wash bg.
 	//   danger     — theme-safe danger surface + paired text. Destructive only.
 	//
 	// Sizes: sm | md | lg.  All rounded-md (10px). NO gradients. NO resting glow.
@@ -145,7 +145,7 @@
 			color 0.18s ease;
 
 		&:focus-visible {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: 2px;
 		}
 
@@ -179,13 +179,13 @@
 
 	/* variants */
 	.btn--primary {
-		background: var(--lamp-glow);
-		color: var(--cta-text, var(--night-deep));
-		border-color: var(--lamp-glow);
+		background: var(--highlight);
+		color: var(--cta-text, var(--bg));
+		border-color: var(--highlight);
 
 		&:hover:not(:disabled):not([aria-disabled='true']) {
-			background: var(--lamp-deep);
-			border-color: var(--lamp-deep);
+			background: var(--highlight-deep);
+			border-color: var(--highlight-deep);
 		}
 	}
 
@@ -202,22 +202,22 @@
 
 	.btn--secondary {
 		background: transparent;
-		color: var(--ink-bright);
-		border-color: var(--stone-edge);
+		color: var(--text);
+		border-color: var(--rule-solid);
 
 		&:hover:not(:disabled):not([aria-disabled='true']) {
-			border-color: var(--ink-dim);
-			background: var(--stone-mid);
+			border-color: var(--text-faint);
+			background: var(--surface-raised);
 		}
 	}
 
 	.btn--ghost {
 		background: transparent;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		border-color: transparent;
 
 		&:hover:not(:disabled):not([aria-disabled='true']) {
-			background: var(--lamp-soft);
+			background: var(--accent-wash);
 		}
 	}
 

@@ -106,8 +106,8 @@
 		justify-content: space-between;
 		gap: 10px;
 		padding: 14px 16px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 10px;
 		transition: all 0.2s ease;
 		text-decoration: none;
@@ -115,11 +115,11 @@
 	}
 
 	.stat-card:hover {
-		border-color: var(--stone-warm);
+		border-color: var(--surface);
 	}
 
 	.stat-card.clickable:hover {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: var(--glow-sm);
 		transform: translateY(-2px);
 	}
@@ -128,19 +128,19 @@
 	.stat-primary {
 		background: linear-gradient(
 			135deg,
-			color-mix(in srgb, var(--data-teal) 15%, transparent) 0%,
-			color-mix(in srgb, var(--data-teal) 5%, transparent) 100%
+			color-mix(in srgb, var(--data-accent) 15%, transparent) 0%,
+			color-mix(in srgb, var(--data-accent) 5%, transparent) 100%
 		);
-		border-color: color-mix(in srgb, var(--data-teal) 30%, transparent);
+		border-color: color-mix(in srgb, var(--data-accent) 30%, transparent);
 	}
 
 	.stat-primary:hover {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: var(--glow-sm);
 	}
 
 	.stat-primary .stat-value {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.stat-success {
@@ -204,7 +204,7 @@
 	.stat-label {
 		font-size: 0.6875rem;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-transform: uppercase;
 		letter-spacing: 0.3px;
 		white-space: nowrap;
@@ -222,7 +222,7 @@
 	.stat-value {
 		font-size: 1.5rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.1;
 		opacity: 0;
 		transform: translateY(4px);
@@ -260,7 +260,7 @@
 
 	.stat-sub {
 		font-size: 0.6875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		white-space: nowrap;
 		overflow: hidden;
 		text-overflow: ellipsis;
@@ -279,7 +279,7 @@
 
 	.sparkline-line {
 		fill: none;
-		stroke: var(--lamp-glow);
+		stroke: var(--highlight);
 		stroke-width: 2;
 		stroke-linecap: round;
 		stroke-linejoin: round;

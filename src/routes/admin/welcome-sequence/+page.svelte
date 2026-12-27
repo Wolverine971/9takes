@@ -30,11 +30,11 @@
 
 	const statusColors: Record<string, string> = {
 		active: 'var(--success)',
-		completed: 'var(--data-teal)',
+		completed: 'var(--data-accent)',
 		exited: 'var(--warning)',
 		errored: 'var(--error)',
-		processing: 'var(--lamp-glow)',
-		paused: 'var(--ink-dim)'
+		processing: 'var(--highlight)',
+		paused: 'var(--text-faint)'
 	};
 
 	function formatDate(dateStr: string | null): string {
@@ -264,7 +264,7 @@
 					<span class="stat-value" style="color: var(--error)">{fc.errored}</span> errored
 				</span>
 				<span class="stat">
-					<span class="stat-value" style="color: var(--data-teal)">{returnRate}%</span> return rate
+					<span class="stat-value" style="color: var(--data-accent)">{returnRate}%</span> return rate
 				</span>
 			</div>
 		</section>
@@ -326,7 +326,7 @@
 								<td data-label="Status">
 									<span
 										class="status-dot"
-										style="background: {statusColors[queued.status] || 'var(--ink-dim)'}"
+										style="background: {statusColors[queued.status] || 'var(--text-faint)'}"
 									></span>
 									{queued.status}
 								</td>
@@ -475,7 +475,7 @@
 							<td data-label="Status">
 								<span
 									class="status-dot"
-									style="background: {statusColors[enrollment.status] || 'var(--ink-dim)'}"
+									style="background: {statusColors[enrollment.status] || 'var(--text-faint)'}"
 								></span>
 								{enrollment.status}
 								{#if enrollment.exit_reason}
@@ -585,7 +585,7 @@
 	.empty-state {
 		text-align: center;
 		padding: 60px 20px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.status-bar {
@@ -602,8 +602,8 @@
 		font-size: 0.75rem;
 		font-weight: 600;
 		text-transform: uppercase;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.status-badge.active {
@@ -613,11 +613,11 @@
 
 	.meta {
 		font-size: 0.8125rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.link {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 	}
 
@@ -633,12 +633,12 @@
 		font-size: 1.125rem;
 		font-weight: 600;
 		margin: 0 0 16px 0;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.section-note {
 		margin: -0.75rem 0 1rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.85rem;
 	}
 
@@ -647,14 +647,14 @@
 		grid-template-columns: minmax(0, 0.9fr) minmax(320px, 1.1fr);
 		gap: 20px;
 		padding: 16px;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.panel-copy p {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.875rem;
 		line-height: 1.5;
 	}
@@ -665,7 +665,7 @@
 
 	.info-note {
 		margin: 0 0 12px 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8125rem;
 		line-height: 1.5;
 	}
@@ -678,7 +678,7 @@
 	.test-form label {
 		display: grid;
 		gap: 6px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		font-weight: 600;
 	}
@@ -687,18 +687,18 @@
 	.test-form select {
 		width: 100%;
 		min-height: 38px;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		font-size: 0.875rem;
 		padding: 8px 10px;
 	}
 
 	.test-form input:focus,
 	.test-form select:focus {
-		outline: 2px solid color-mix(in srgb, var(--lamp-glow) 40%, transparent);
-		border-color: var(--lamp-glow);
+		outline: 2px solid color-mix(in srgb, var(--highlight) 40%, transparent);
+		border-color: var(--highlight);
 	}
 
 	.button-row {
@@ -708,9 +708,9 @@
 	}
 
 	.button-row button {
-		border: 1px solid var(--lamp-glow);
+		border: 1px solid var(--highlight);
 		border-radius: 0.625rem;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: white;
 		padding: 8px 14px;
 		font-size: 0.8125rem;
@@ -729,7 +729,7 @@
 
 	.button-row .secondary-button {
 		background: transparent;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	/* Funnel */
@@ -747,7 +747,7 @@
 
 	.funnel-bar {
 		height: 32px;
-		background: linear-gradient(90deg, var(--lamp-glow) 0%, var(--lamp-deep) 100%);
+		background: linear-gradient(90deg, var(--highlight) 0%, var(--highlight-deep) 100%);
 		border-radius: 0.625rem;
 		display: flex;
 		align-items: center;
@@ -764,12 +764,12 @@
 
 	.funnel-label {
 		font-size: 0.8125rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		white-space: nowrap;
 	}
 
 	.funnel-pct {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		margin-left: 4px;
 	}
@@ -783,7 +783,7 @@
 
 	.stat {
 		font-size: 0.8125rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.stat-value {
@@ -799,15 +799,15 @@
 	}
 
 	.summary-tile {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		padding: 12px;
 	}
 
 	.summary-value {
 		display: block;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1.25rem;
 		font-weight: 700;
 		line-height: 1;
@@ -816,7 +816,7 @@
 	.summary-label {
 		display: block;
 		margin-top: 4px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 	}
 
@@ -831,7 +831,7 @@
 		max-width: 360px;
 		overflow: hidden;
 		text-overflow: ellipsis;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		margin-top: 2px;
 	}
@@ -844,8 +844,8 @@
 	.copy-source {
 		display: inline-block;
 		border-radius: 0.625rem;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 		font-size: 0.6875rem;
 		font-weight: 600;
 		padding: 3px 8px;
@@ -860,8 +860,8 @@
 	}
 
 	.step-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 16px;
 	}
@@ -877,13 +877,13 @@
 		font-size: 0.75rem;
 		font-weight: 600;
 		text-transform: uppercase;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.step-delay {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
-		background: var(--stone-warm);
+		color: var(--text-muted);
+		background: var(--surface);
 		padding: 2px 8px;
 		border-radius: 0.625rem;
 	}
@@ -893,7 +893,7 @@
 		margin-bottom: 8px;
 		border-radius: 0.625rem;
 		background: rgba(15, 118, 110, 0.12);
-		color: var(--data-teal);
+		color: var(--data-accent);
 		font-size: 0.6875rem;
 		font-weight: 600;
 		padding: 3px 8px;
@@ -903,13 +903,13 @@
 		font-size: 0.875rem;
 		font-weight: 600;
 		margin: 0 0 6px 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.4;
 	}
 
 	.step-preheader {
 		margin: 0 0 12px 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		line-height: 1.4;
 	}
@@ -929,20 +929,20 @@
 	.metric-value {
 		font-size: 1.25rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1;
 	}
 
 	.metric-label {
 		font-size: 0.6875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-top: 2px;
 	}
 
 	.toggle-content {
 		background: none;
-		border: 1px solid var(--stone-warm);
-		color: var(--lamp-glow);
+		border: 1px solid var(--surface);
+		color: var(--highlight);
 		padding: 6px 12px;
 		border-radius: 0.625rem;
 		font-size: 0.75rem;
@@ -951,13 +951,13 @@
 	}
 
 	.toggle-content:hover {
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.email-preview-shell {
 		margin-top: 12px;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		overflow: hidden;
 	}
@@ -974,7 +974,7 @@
 		width: 100%;
 		display: flex;
 		flex-direction: column;
-		background: var(--night-deep);
+		background: var(--bg);
 		overflow: hidden;
 	}
 
@@ -984,8 +984,8 @@
 		justify-content: space-between;
 		gap: 16px;
 		padding: 18px 20px 14px;
-		border-bottom: 1px solid var(--stone-edge);
-		background: var(--stone-warm);
+		border-bottom: 1px solid var(--rule-solid);
+		background: var(--surface);
 	}
 
 	.email-modal-title-group {
@@ -994,7 +994,7 @@
 
 	.email-modal-title-group h2 {
 		margin: 4px 0 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1rem;
 		line-height: 1.35;
 		overflow-wrap: anywhere;
@@ -1002,7 +1002,7 @@
 
 	.email-modal-title-group p {
 		margin: 6px 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8125rem;
 		line-height: 1.45;
 		overflow-wrap: anywhere;
@@ -1013,14 +1013,14 @@
 		gap: 10px;
 		flex-wrap: wrap;
 		padding: 10px 20px;
-		border-bottom: 1px solid var(--stone-edge);
-		background: var(--night-deep);
+		border-bottom: 1px solid var(--rule-solid);
+		background: var(--bg);
 	}
 
 	.email-modal-meta span {
 		border-radius: 0.625rem;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		font-weight: 600;
 		padding: 4px 8px;
@@ -1045,7 +1045,7 @@
 	/* Enrollments Table */
 	.table-wrapper {
 		overflow-x: auto;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 	}
 
@@ -1056,11 +1056,11 @@
 	}
 
 	.enrollments-table th {
-		background: var(--stone-warm);
+		background: var(--surface);
 		padding: 10px 12px;
 		text-align: left;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		text-transform: uppercase;
 		letter-spacing: 0;
@@ -1069,13 +1069,13 @@
 
 	.enrollments-table td {
 		padding: 10px 12px;
-		border-top: 1px solid var(--stone-warm);
-		color: var(--ink-bright);
+		border-top: 1px solid var(--surface);
+		color: var(--text);
 		white-space: nowrap;
 	}
 
 	.enrollments-table tr:hover td {
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.email-cell {
@@ -1095,18 +1095,18 @@
 
 	.exit-reason {
 		font-size: 0.6875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.no-data {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-style: italic;
 	}
 
 	.badge {
 		display: inline-block;
 		padding: 2px 8px;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 30%, transparent);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 30%, transparent);
 		border-radius: 0.625rem;
 		font-size: 0.6875rem;
 		font-weight: 600;
@@ -1126,29 +1126,29 @@
 	}
 
 	.badge-unknown {
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.show-all-btn {
 		display: block;
 		margin: 12px auto 0;
 		padding: 8px 20px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.8125rem;
 		cursor: pointer;
 	}
 
 	.show-all-btn:hover {
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.empty-note {
 		text-align: center;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		padding: 24px;
 		font-size: 0.875rem;
 	}
@@ -1195,9 +1195,9 @@
 		}
 
 		.enrollments-table tr {
-			border: 1px solid var(--stone-warm);
+			border: 1px solid var(--surface);
 			border-radius: 0.625rem;
-			background: color-mix(in srgb, var(--stone-warm) 92%, var(--night-deep));
+			background: color-mix(in srgb, var(--surface) 92%, var(--bg));
 			padding: 0.95rem;
 		}
 
@@ -1221,7 +1221,7 @@
 			font-weight: 700;
 			letter-spacing: 0;
 			text-transform: uppercase;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 
 		.email-cell {

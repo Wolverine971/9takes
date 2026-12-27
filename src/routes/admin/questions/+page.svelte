@@ -549,13 +549,13 @@
 		align-items: flex-start;
 		gap: 20px;
 		padding: 24px;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 14%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 14%, var(--rule-solid));
 		border-radius: 1rem;
 		background: linear-gradient(
 			145deg,
-			color-mix(in srgb, var(--lamp-glow) 9%, var(--stone-warm)) 0%,
-			var(--stone-warm) 54%,
-			var(--night-deep) 100%
+			color-mix(in srgb, var(--highlight) 9%, var(--surface)) 0%,
+			var(--surface) 54%,
+			var(--bg) 100%
 		);
 		box-shadow: var(--shadow-md);
 	}
@@ -570,8 +570,8 @@
 		padding: 6px 10px;
 		margin-bottom: 12px;
 		border-radius: 999px;
-		background: var(--lamp-soft);
-		color: var(--lamp-glow);
+		background: var(--accent-wash);
+		color: var(--highlight);
 		font-size: 0.72rem;
 		font-weight: 700;
 		letter-spacing: 0.08em;
@@ -582,7 +582,7 @@
 		margin: 0;
 		font-size: clamp(1.65rem, 2vw, 2.25rem);
 		font-weight: 750;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.page-subtitle {
@@ -590,7 +590,7 @@
 		max-width: 62ch;
 		font-size: 0.95rem;
 		line-height: 1.6;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.header-actions {
@@ -607,7 +607,7 @@
 		gap: 4px;
 		min-width: 110px;
 		padding: 12px 14px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
 		background: rgba(0, 0, 0, 0.12);
 	}
@@ -617,13 +617,13 @@
 		font-weight: 600;
 		letter-spacing: 0.05em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.header-pill-value {
 		font-size: 1.35rem;
 		line-height: 1;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.hierarchy-btn {
@@ -632,7 +632,7 @@
 		justify-content: center;
 		padding: 10px 16px;
 		border-radius: 0.625rem;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 30%, transparent);
+		border: 1px solid color-mix(in srgb, var(--highlight) 30%, transparent);
 		background: var(--highlight);
 		color: var(--bg);
 		text-decoration: none;
@@ -666,12 +666,12 @@
 
 	.questions-card {
 		overflow: hidden;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		background: linear-gradient(
 			180deg,
-			var(--stone-warm) 0%,
-			color-mix(in srgb, var(--stone-warm) 78%, var(--night-deep)) 100%
+			var(--surface) 0%,
+			color-mix(in srgb, var(--surface) 78%, var(--bg)) 100%
 		);
 		box-shadow: var(--shadow-md);
 	}
@@ -681,11 +681,11 @@
 		flex-direction: column;
 		gap: 18px;
 		padding: 24px;
-		border-bottom: 1px solid color-mix(in srgb, var(--lamp-glow) 10%, var(--stone-edge));
+		border-bottom: 1px solid color-mix(in srgb, var(--highlight) 10%, var(--rule-solid));
 		background: linear-gradient(
 			180deg,
-			color-mix(in srgb, var(--lamp-glow) 6%, var(--night-deep)) 0%,
-			var(--night-deep) 100%
+			color-mix(in srgb, var(--highlight) 6%, var(--bg)) 0%,
+			var(--bg) 100%
 		);
 	}
 
@@ -700,7 +700,7 @@
 		margin: 0;
 		font-size: 1.15rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.card-subtitle {
@@ -708,7 +708,7 @@
 		max-width: 60ch;
 		font-size: 0.88rem;
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.count-badge {
@@ -717,8 +717,8 @@
 		justify-content: center;
 		padding: 8px 12px;
 		border-radius: 999px;
-		background: var(--lamp-soft);
-		color: var(--lamp-glow);
+		background: var(--accent-wash);
+		color: var(--highlight);
 		font-size: 0.78rem;
 		font-weight: 700;
 		white-space: nowrap;
@@ -730,21 +730,21 @@
 		justify-content: space-between;
 		gap: 16px;
 		padding: 18px 24px;
-		border-top: 1px solid var(--stone-edge);
-		color: var(--ink-mid);
+		border-top: 1px solid var(--rule-solid);
+		color: var(--text-muted);
 	}
 
 	.pagination a {
 		padding: 9px 13px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-decoration: none;
 		font-weight: 650;
 	}
 
 	.pagination a:hover {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.pagination a.disabled {
@@ -774,7 +774,7 @@
 		font-weight: 700;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.search-input,
@@ -782,10 +782,10 @@
 		width: 100%;
 		height: 44px;
 		padding: 0 14px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--stone-warm) 82%, var(--night-deep));
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--surface) 82%, var(--bg));
+		color: var(--text);
 		font-size: 0.9rem;
 		transition:
 			border-color 0.2s ease,
@@ -794,15 +794,15 @@
 	}
 
 	.search-input::placeholder {
-		color: color-mix(in srgb, var(--ink-mid) 88%, transparent);
+		color: color-mix(in srgb, var(--text-muted) 88%, transparent);
 	}
 
 	.search-input:focus,
 	.filter-select:focus {
 		outline: none;
-		border-color: color-mix(in srgb, var(--lamp-glow) 70%, var(--stone-edge));
-		box-shadow: 0 0 0 3px color-mix(in srgb, var(--lamp-glow) 18%, transparent);
-		background: var(--stone-warm);
+		border-color: color-mix(in srgb, var(--highlight) 70%, var(--rule-solid));
+		box-shadow: 0 0 0 3px color-mix(in srgb, var(--highlight) 18%, transparent);
+		background: var(--surface);
 	}
 
 	.filter-select {
@@ -821,7 +821,7 @@
 		font-weight: 700;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.sort-tabs {
@@ -832,10 +832,10 @@
 
 	.sort-tab {
 		padding: 8px 14px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--stone-warm) 78%, var(--night-deep));
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--surface) 78%, var(--bg));
+		color: var(--text-muted);
 		font-size: 0.8rem;
 		font-weight: 650;
 		cursor: pointer;
@@ -848,14 +848,14 @@
 
 	.sort-tab:hover {
 		transform: translateY(-1px);
-		border-color: color-mix(in srgb, var(--lamp-glow) 45%, var(--stone-edge));
-		color: var(--ink-bright);
+		border-color: color-mix(in srgb, var(--highlight) 45%, var(--rule-solid));
+		color: var(--text);
 	}
 
 	.sort-tab.active {
-		border-color: color-mix(in srgb, var(--lamp-glow) 35%, transparent);
-		background: var(--lamp-soft);
-		color: var(--lamp-glow);
+		border-color: color-mix(in srgb, var(--highlight) 35%, transparent);
+		background: var(--accent-wash);
+		color: var(--highlight);
 	}
 
 	.questions-list {
@@ -870,12 +870,12 @@
 		gap: 18px;
 		align-items: start;
 		padding: 18px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		background: linear-gradient(
 			180deg,
-			color-mix(in srgb, var(--stone-warm) 86%, var(--night-deep)) 0%,
-			var(--night-deep) 100%
+			color-mix(in srgb, var(--surface) 86%, var(--bg)) 0%,
+			var(--bg) 100%
 		);
 		transition:
 			transform 0.2s ease,
@@ -885,17 +885,17 @@
 
 	.question-item:hover {
 		transform: translateY(-2px);
-		border-color: color-mix(in srgb, var(--lamp-glow) 18%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--highlight) 18%, var(--rule-solid));
 		box-shadow: var(--shadow-sm);
 	}
 
 	.question-item.flagged {
-		border-color: color-mix(in srgb, var(--warning) 45%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--warning) 45%, var(--rule-solid));
 		box-shadow: inset 3px 0 0 color-mix(in srgb, var(--warning) 70%, transparent);
 	}
 
 	.question-item.removed {
-		border-color: color-mix(in srgb, var(--error) 45%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--error) 45%, var(--rule-solid));
 		box-shadow: inset 3px 0 0 color-mix(in srgb, var(--error) 72%, transparent);
 	}
 
@@ -919,7 +919,7 @@
 		font-size: 1rem;
 		line-height: 1.55;
 		font-weight: 650;
-		color: var(--ink-bright);
+		color: var(--text);
 		word-break: break-word;
 	}
 
@@ -952,13 +952,13 @@
 	}
 
 	.status-badge.processed {
-		background: color-mix(in srgb, var(--data-teal) 18%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 18%, transparent);
+		color: var(--highlight);
 	}
 
 	.status-badge.unprocessed {
-		background: color-mix(in srgb, var(--ink-dim) 22%, transparent);
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--text-faint) 22%, transparent);
+		color: var(--text-muted);
 	}
 
 	.status-badge.flagged-badge {
@@ -972,13 +972,13 @@
 	}
 
 	.status-badge.starter-badge {
-		background: color-mix(in srgb, var(--lamp-glow) 20%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 20%, transparent);
+		color: var(--highlight);
 	}
 
 	.status-badge.pinned-badge {
-		background: color-mix(in srgb, var(--lamp-glow) 10%, transparent);
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--highlight) 10%, transparent);
+		color: var(--text-muted);
 	}
 
 	.question-origin {
@@ -1019,10 +1019,10 @@
 		display: inline-flex;
 		align-items: center;
 		padding: 6px 10px;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 22%, transparent);
+		border: 1px solid color-mix(in srgb, var(--highlight) 22%, transparent);
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--lamp-glow) 9%, transparent);
-		color: color-mix(in srgb, var(--lamp-glow) 82%, white);
+		background: color-mix(in srgb, var(--highlight) 9%, transparent);
+		color: color-mix(in srgb, var(--highlight) 82%, white);
 		font-size: 0.72rem;
 		font-weight: 650;
 	}
@@ -1040,7 +1040,7 @@
 		padding: 7px 10px;
 		border-radius: 999px;
 		background: rgba(255, 255, 255, 0.03);
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 		font-weight: 550;
 	}
@@ -1086,14 +1086,14 @@
 	}
 
 	.action-btn.view {
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		background: rgba(255, 255, 255, 0.04);
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.action-btn.view:hover {
-		border-color: color-mix(in srgb, var(--lamp-glow) 40%, var(--stone-edge));
-		color: var(--lamp-glow);
+		border-color: color-mix(in srgb, var(--highlight) 40%, var(--rule-solid));
+		color: var(--highlight);
 	}
 
 	.action-btn.details {
@@ -1114,12 +1114,12 @@
 	.empty-state h3 {
 		margin: 0 0 8px;
 		font-size: 1.05rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.empty-state p {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	@media (max-width: 900px) {

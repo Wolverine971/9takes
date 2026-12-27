@@ -83,7 +83,7 @@
 	  ========================================================= */
 	.shelf {
 		padding: 24px 0 28px;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 
 		&:first-child {
 			border-top: none;
@@ -100,7 +100,7 @@
 
 	.shelf-kicker {
 		font-size: 11px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.shelf-title {
@@ -113,12 +113,12 @@
 	}
 
 	.shelf-link {
-		color: var(--ink-bright);
+		color: var(--text);
 		text-decoration: none;
 		transition: color 0.15s ease;
 
 		&:hover {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 		}
 	}
 
@@ -148,14 +148,14 @@
 		padding: 8px 0;
 		text-decoration: none;
 		color: inherit;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 		transition: border-color 0.15s ease;
 
 		&:hover {
-			border-bottom-color: var(--lamp-glow);
+			border-bottom-color: var(--highlight);
 
 			.branch-name {
-				color: var(--lamp-glow);
+				color: var(--highlight);
 			}
 		}
 	}
@@ -165,7 +165,7 @@
 		font-weight: 600;
 		font-size: 15px;
 		line-height: 1.3;
-		color: var(--ink-bright);
+		color: var(--text);
 		min-width: 0;
 		overflow: hidden;
 		text-overflow: ellipsis;
@@ -175,7 +175,7 @@
 
 	.branch-count {
 		font-size: 11px;
-		color: var(--data-teal);
+		color: var(--data-accent);
 		font-variant-numeric: tabular-nums;
 		flex-shrink: 0;
 	}
@@ -191,11 +191,11 @@
 		font-family: var(--font-mono);
 		text-transform: uppercase;
 		letter-spacing: 0.06em;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.branch--deep .branch-count {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.leaf-list {
@@ -204,7 +204,7 @@
 	}
 
 	.branch--deep .leaf-list {
-		border-left: 1px solid var(--stone-edge);
+		border-left: 1px solid var(--rule-solid);
 		margin-left: 4px;
 		padding-left: 10px;
 	}
@@ -221,7 +221,7 @@
 		text-decoration: none;
 		color: inherit;
 		border-top: 1px dotted transparent;
-		border-bottom: 1px dotted color-mix(in srgb, var(--stone-edge) 60%, transparent);
+		border-bottom: 1px dotted color-mix(in srgb, var(--rule-solid) 60%, transparent);
 		transition:
 			color 0.15s ease,
 			border-color 0.15s ease;
@@ -232,11 +232,11 @@
 
 		&:hover {
 			.leaf-name {
-				color: var(--lamp-glow);
+				color: var(--highlight);
 			}
 
 			.leaf-count {
-				color: var(--lamp-glow);
+				color: var(--highlight);
 			}
 		}
 	}
@@ -245,7 +245,7 @@
 		font-family: var(--font-display);
 		font-size: 14px;
 		line-height: 1.4;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		min-width: 0;
 		overflow: hidden;
 		text-overflow: ellipsis;
@@ -255,7 +255,7 @@
 
 	.leaf-count {
 		font-size: 11px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-variant-numeric: tabular-nums;
 		flex-shrink: 0;
 		transition: color 0.15s ease;

@@ -39,7 +39,7 @@ export default {
 					900: '#24127A'
 				},
 				// Data / dossier accent. Was teal; now the same violet family as
-				// --data-teal (#A08CFF) so stat panels stay on-palette.
+				// --data-accent (#A08CFF) so stat panels stay on-palette.
 				data: {
 					50: '#F5F2FF',
 					100: '#EBE5FF',

@@ -2,7 +2,7 @@
 title: "Andrew Huberman: Inside the Mind of Neuroscience's Most Influential Voice"
 persona_title: "Neuroscience's Protocol Monk"
 meta_title: 'Andrew Huberman Enneagram Type 5: Protocols and Psychology'
-description: 'Andrew Huberman had a childhood tic he could only control by learning. That same psychology now runs a wellness empire — and nearly destroyed his personal life.'
+description: 'Andrew Huberman had a childhood tic he could only control by learning. That same psychology runs a wellness empire and nearly destroyed his personal life.'
 author: 'DJ Wayne'
 date: '2025-12-21'
 loc: 'https://9takes.com/personality-analysis/andrew-huberman'

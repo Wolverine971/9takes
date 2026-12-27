@@ -2,7 +2,7 @@
 title: 'Ice Spice: An In-Depth Enneagram Type 3 Analysis'
 meta_title: "Why Ice Spice Won't Raise Her Voice (And Still Wins)"
 persona_title: "Rap's Cool Operator"
-description: "Why does Ice Spice rap deadpan while chasing the Met Gala, Taylor Swift, and Super Bowl-sized fame? A Type 3 Enneagram analysis of rap's quietest strategist."
+description: "Why does Ice Spice rap deadpan while chasing the Met Gala, Taylor Swift, and Super Bowl-sized fame? A Type 3 analysis of rap's quietest strategist."
 author: 'DJ Wayne'
 date: '2026-04-28'
 loc: 'https://9takes.com/personality-analysis/ice-spice'

@@ -2,7 +2,7 @@
 title: "Rachel McAdams: The Enneagram Behind Hollywood's Most Deliberate Disappearing Act"
 meta_title: 'Rachel McAdams Personality Type: Why She Vanished'
 persona_title: "Hollywood's Deliberate Ghost"
-description: 'A Type 9 analysis of Rachel McAdams: why she turned down Iron Man, Casino Royale, and The Devil Wears Prada to protect the inner calm fame kept threatening.'
+description: 'A Type 9 analysis of Rachel McAdams: why she turned down Iron Man, Casino Royale, and The Devil Wears Prada to protect the calm fame kept threatening.'
 author: 'DJ Wayne'
 date: '2026-04-12'
 loc: 'https://9takes.com/personality-analysis/rachel-mcadams'

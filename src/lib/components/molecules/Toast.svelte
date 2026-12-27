@@ -77,7 +77,7 @@
 	}
 
 	.toast[data-type='default'] {
-		background: var(--ink-mid);
-		color: var(--night-deep);
+		background: var(--text-muted);
+		color: var(--bg);
 	}
 </style>

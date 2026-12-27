@@ -2,7 +2,7 @@
 title: 'Alex Lieberman: An In-Depth Enneagram Type 7 Analysis'
 meta_title: "Why Alex Lieberman Can't Stop Building (Even After $75M)"
 persona_title: "Media's Anxious Optimist"
-description: "Alex Lieberman sold Morning Brew for $75M at 28 and felt worse. Inside the Type 7 founder's panic attacks, OCD, and the grief he kept burying in the next project."
+description: "Alex Lieberman sold Morning Brew for $75M at 28 and felt worse. Inside the Type 7 founder's panic attacks, OCD, and the grief he kept burying in work."
 author: 'DJ Wayne'
 date: '2026-06-06'
 loc: 'https://9takes.com/personality-analysis/alex-lieberman'

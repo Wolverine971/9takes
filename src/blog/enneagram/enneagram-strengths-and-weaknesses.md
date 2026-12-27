@@ -1,7 +1,7 @@
 ---
 title: "Enneagram Strengths and Weaknesses: Why Each Type's Superpower Is Also Its Kryptonite"
 meta_title: 'Enneagram Strengths and Weaknesses of All 9 Types'
-description: 'Enneagram strengths and weaknesses for all 9 types: how coping with anger, shame, or fear gives each type a superpower and a kryptonite, with scenes of both.'
+description: 'Enneagram strengths and weaknesses for all 9 types: how coping with anger, shame or fear gives each a superpower and a kryptonite, with scenes of both.'
 author: 'DJ Wayne'
 date: '2023-05-10'
 loc: 'https://9takes.com/enneagram-corner/enneagram-strengths-and-weaknesses'

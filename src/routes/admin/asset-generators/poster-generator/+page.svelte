@@ -82,7 +82,7 @@
 	// Style settings
 	let activeBackground = $state('greek_pantheon');
 	let overlayOpacity = $state(60);
-	let overlayColor = $state('var(--stone-warm)');
+	let overlayColor = $state('var(--surface)');
 	let questionFontSize = $state<PosterQuestionFontSize>('auto');
 	let questionColor = $state('text-white');
 	let showLogo = $state(true);
@@ -522,7 +522,7 @@
 								class="color-btn"
 								class:active={questionColor === 'text-primary-200'}
 								onclick={() => (questionColor = 'text-primary-200')}
-								style="background: var(--lamp-glow);"
+								style="background: var(--highlight);"
 								aria-label="Purple text"
 							></button>
 						</div>
@@ -759,7 +759,7 @@
 		h1 {
 			font-size: 1.5rem;
 			font-weight: 700;
-			background: linear-gradient(135deg, var(--lamp-glow), var(--lamp-glow));
+			background: linear-gradient(135deg, var(--highlight), var(--highlight));
 			-webkit-background-clip: text;
 			-webkit-text-fill-color: transparent;
 			background-clip: text;
@@ -768,7 +768,7 @@
 
 		p {
 			font-size: 0.875rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			margin: 0.25rem 0 0;
 		}
 	}
@@ -794,9 +794,9 @@
 	}
 
 	.controls-panel {
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 0.75rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		box-shadow: var(--shadow-md);
 		overflow: hidden;
 	}
@@ -804,7 +804,7 @@
 	.tabs {
 		display: flex;
 		gap: 0.25rem;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 		overflow-x: auto;
 	}
 
@@ -818,7 +818,7 @@
 		padding: 0.875rem 0.5rem;
 		font-size: 0.8125rem;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		background: none;
 		border: none;
 		cursor: pointer;
@@ -831,14 +831,14 @@
 		white-space: nowrap;
 
 		&:hover {
-			color: var(--ink-bright);
-			background: var(--stone-warm);
+			color: var(--text);
+			background: var(--surface);
 		}
 
 		&.active {
-			color: var(--lamp-glow);
-			border-bottom-color: var(--lamp-glow);
-			box-shadow: 0 0 10px var(--lamp-glow-rgba);
+			color: var(--highlight);
+			border-bottom-color: var(--highlight);
+			box-shadow: 0 0 10px var(--accent-glow);
 		}
 
 		svg {
@@ -847,7 +847,7 @@
 	}
 
 	.poster-generator :global(.tab:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: -2px;
 	}
 
@@ -867,41 +867,41 @@
 		display: block;
 		font-size: 0.8125rem;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-bottom: 0.5rem;
 	}
 
 	.hint {
 		font-size: 0.75rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		margin: 0;
 	}
 
 	.field-note {
 		margin: 0.5rem 0 0;
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.input {
 		width: 100%;
 		padding: 0.625rem 0.75rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.5rem;
 		font-size: 0.875rem;
-		color: var(--ink-bright);
-		background: var(--stone-warm);
+		color: var(--text);
+		background: var(--surface);
 		transition:
 			border-color 0.2s,
 			box-shadow 0.2s;
 
 		&::placeholder {
-			color: var(--ink-dim);
+			color: var(--text-faint);
 		}
 
 		&:focus {
 			outline: none;
-			border-color: var(--lamp-glow);
+			border-color: var(--highlight);
 			box-shadow: var(--glow-sm);
 		}
 	}
@@ -915,7 +915,7 @@
 		margin-top: 0.75rem;
 		max-height: 200px;
 		overflow-y: auto;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.5rem;
 	}
 
@@ -924,10 +924,10 @@
 		padding: 0.625rem 0.75rem;
 		text-align: left;
 		font-size: 0.8125rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		background: none;
 		border: none;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 		cursor: pointer;
 		transition: background 0.15s;
 
@@ -936,7 +936,7 @@
 		}
 
 		&:hover {
-			background: var(--stone-warm);
+			background: var(--surface);
 		}
 	}
 
@@ -960,7 +960,7 @@
 		}
 
 		&.active {
-			border-color: var(--lamp-glow);
+			border-color: var(--highlight);
 		}
 	}
 
@@ -970,12 +970,12 @@
 		gap: 0.625rem;
 		cursor: pointer;
 		font-size: 0.875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 
 		input[type='checkbox'] {
 			width: 1rem;
 			height: 1rem;
-			accent-color: var(--lamp-glow);
+			accent-color: var(--highlight);
 		}
 	}
 
@@ -990,20 +990,20 @@
 		flex-direction: column;
 		align-items: center;
 		padding: 0.5rem;
-		border: 2px solid var(--stone-warm);
+		border: 2px solid var(--surface);
 		border-radius: 0.5rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		cursor: pointer;
 		transition: all 0.2s;
 
 		&:hover {
-			border-color: var(--lamp-glow);
+			border-color: var(--highlight);
 			box-shadow: var(--glow-sm);
 		}
 
 		&.active {
-			border-color: var(--lamp-glow);
-			background: var(--lamp-soft);
+			border-color: var(--highlight);
+			background: var(--accent-wash);
 			box-shadow: var(--glow-sm);
 		}
 
@@ -1017,7 +1017,7 @@
 		span {
 			margin-top: 0.375rem;
 			font-size: 0.6875rem;
-			color: var(--ink-dim);
+			color: var(--text-faint);
 		}
 	}
 
@@ -1025,7 +1025,7 @@
 		width: 100%;
 		height: 0.375rem;
 		border-radius: 0.25rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		appearance: none;
 		cursor: pointer;
 
@@ -1034,7 +1034,7 @@
 			width: 1rem;
 			height: 1rem;
 			border-radius: 50%;
-			background: var(--lamp-glow);
+			background: var(--highlight);
 			cursor: pointer;
 		}
 	}
@@ -1048,14 +1048,14 @@
 	.color-picker {
 		width: 3rem;
 		height: 2rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.375rem;
 		cursor: pointer;
 	}
 
 	.color-value {
 		font-size: 0.8125rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: monospace;
 	}
 
@@ -1071,16 +1071,16 @@
 		align-items: center;
 		gap: 0.875rem;
 		padding: 1rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		cursor: pointer;
 		text-align: left;
 		transition: all 0.2s;
 
 		&:hover:not(:disabled) {
-			border-color: var(--lamp-glow);
-			background: var(--lamp-soft);
+			border-color: var(--highlight);
+			background: var(--accent-wash);
 			box-shadow: var(--glow-sm);
 			transform: translateY(-2px);
 		}
@@ -1091,7 +1091,7 @@
 		}
 
 		svg {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			flex-shrink: 0;
 		}
 	}
@@ -1099,24 +1099,24 @@
 	.export-btn-title {
 		font-size: 0.875rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		display: block;
 	}
 
 	.export-btn-desc {
 		font-size: 0.75rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.tips {
 		padding: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 0.5rem;
 
 		h4 {
 			font-size: 0.8125rem;
 			font-weight: 600;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			margin: 0 0 0.5rem;
 		}
 
@@ -1127,15 +1127,15 @@
 
 		li {
 			font-size: 0.75rem;
-			color: var(--ink-dim);
+			color: var(--text-faint);
 			margin-bottom: 0.25rem;
 		}
 	}
 
 	.preview-panel {
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 0.75rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		box-shadow: var(--shadow-md);
 		padding: 1rem;
 	}
@@ -1150,7 +1150,7 @@
 	.preview-label {
 		font-size: 0.875rem;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.format-badge {
@@ -1158,7 +1158,7 @@
 		padding: 0.25rem 0.625rem;
 		background: rgba(45, 212, 191, 0.15);
 		border: 1px solid rgba(45, 212, 191, 0.3);
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		border-radius: 1rem;
 	}
 
@@ -1166,7 +1166,7 @@
 		display: flex;
 		justify-content: center;
 		align-items: center;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.5rem;
 		padding: 1.5rem;
 		min-height: 300px;
@@ -1181,7 +1181,7 @@
 		overflow: hidden;
 		box-shadow:
 			0 10px 40px -10px rgba(0, 0, 0, 0.5),
-			0 0 20px var(--lamp-glow-rgba);
+			0 0 20px var(--accent-glow);
 		width: 100%;
 		max-width: 500px;
 		max-height: 70vh;
@@ -1265,7 +1265,7 @@
 	.qr-label {
 		font-size: 0.6875rem;
 		font-weight: 600;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		margin-bottom: 0.375rem;
 	}
 

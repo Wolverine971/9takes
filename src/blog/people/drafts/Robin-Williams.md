@@ -2,7 +2,7 @@
 title: 'Robin Williams: An In-Depth Enneagram Type 7 Analysis'
 meta_title: "Why Robin Williams Couldn't Keep the Joy He Gave Away"
 persona_title: "Comedy's Lonely Possibility Engine"
-description: 'Robin Williams was a Type 7 who built joy as survival. Inside the third-floor toy soldiers, the cocaine that slowed him down, and the engine that finally broke.'
+description: 'Robin Williams was a Type 7 who built joy as survival. The third-floor toy soldiers, the cocaine that slowed him down, and the engine that finally broke.'
 author: 'DJ Wayne'
 date: '2026-05-06'
 loc: 'https://9takes.com/personality-analysis/robin-williams'

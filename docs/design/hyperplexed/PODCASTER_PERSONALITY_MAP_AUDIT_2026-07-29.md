@@ -1,4 +1,5 @@
 <!-- docs/design/hyperplexed/PODCASTER_PERSONALITY_MAP_AUDIT_2026-07-29.md -->
+<!-- context-ok-file: dated 2026-07 audit, kept as history -->
 
 # Podcaster Personality Map Audit — 2026-07-29
 

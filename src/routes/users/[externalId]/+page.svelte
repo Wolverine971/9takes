@@ -232,29 +232,29 @@
 
 <style lang="scss">
 	.page {
-		--profile-card-bg: color-mix(in srgb, var(--stone-warm) 88%, var(--night-deep));
-		--profile-card-border: color-mix(in srgb, var(--lamp-glow) 12%, var(--stone-warm));
+		--profile-card-bg: color-mix(in srgb, var(--surface) 88%, var(--bg));
+		--profile-card-border: color-mix(in srgb, var(--highlight) 12%, var(--surface));
 		--profile-card-shadow: 0 24px 48px color-mix(in srgb, var(--shadow-color) 24%, transparent);
-		--profile-stat-bg: color-mix(in srgb, var(--stone-warm) 76%, var(--night-deep));
-		--profile-stat-border: color-mix(in srgb, var(--ink-dim) 18%, transparent);
-		--profile-chip-bg: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		--profile-chip-border: color-mix(in srgb, var(--lamp-glow) 22%, transparent);
-		--profile-chip-text: color-mix(in srgb, var(--lamp-glow) 70%, var(--ink-bright));
-		--profile-list-bg: color-mix(in srgb, var(--night-deep) 72%, var(--stone-warm));
-		--profile-list-border: color-mix(in srgb, var(--ink-dim) 16%, transparent);
-		--profile-list-hover-bg: color-mix(in srgb, var(--lamp-glow) 10%, var(--stone-warm));
-		--profile-list-hover-border: color-mix(in srgb, var(--lamp-glow) 24%, var(--stone-warm));
+		--profile-stat-bg: color-mix(in srgb, var(--surface) 76%, var(--bg));
+		--profile-stat-border: color-mix(in srgb, var(--text-faint) 18%, transparent);
+		--profile-chip-bg: color-mix(in srgb, var(--highlight) 12%, transparent);
+		--profile-chip-border: color-mix(in srgb, var(--highlight) 22%, transparent);
+		--profile-chip-text: color-mix(in srgb, var(--highlight) 70%, var(--text));
+		--profile-list-bg: color-mix(in srgb, var(--bg) 72%, var(--surface));
+		--profile-list-border: color-mix(in srgb, var(--text-faint) 16%, transparent);
+		--profile-list-hover-bg: color-mix(in srgb, var(--highlight) 10%, var(--surface));
+		--profile-list-hover-border: color-mix(in srgb, var(--highlight) 24%, var(--surface));
 		min-height: 100vh;
 		padding: 1.5rem 1rem 3rem;
 		background:
 			radial-gradient(
 				circle at top center,
-				color-mix(in srgb, var(--lamp-glow) 14%, transparent) 0%,
+				color-mix(in srgb, var(--highlight) 14%, transparent) 0%,
 				transparent 42%
 			),
 			linear-gradient(
 				180deg,
-				color-mix(in srgb, var(--stone-warm) 32%, transparent) 0%,
+				color-mix(in srgb, var(--surface) 32%, transparent) 0%,
 				transparent 100%
 			);
 	}
@@ -283,15 +283,15 @@
 		background:
 			linear-gradient(
 				135deg,
-				color-mix(in srgb, var(--lamp-glow) 16%, transparent) 0%,
+				color-mix(in srgb, var(--highlight) 16%, transparent) 0%,
 				transparent 58%
 			),
 			linear-gradient(
 				180deg,
-				color-mix(in srgb, var(--stone-warm) 92%, var(--night-deep)) 0%,
+				color-mix(in srgb, var(--surface) 92%, var(--bg)) 0%,
 				var(--profile-card-bg) 100%
 			);
-		border-color: color-mix(in srgb, var(--lamp-glow) 22%, var(--stone-warm));
+		border-color: color-mix(in srgb, var(--highlight) 22%, var(--surface));
 	}
 
 	.header-content {
@@ -303,10 +303,10 @@
 	.avatar {
 		width: 3.5rem;
 		height: 3.5rem;
-		background: linear-gradient(135deg, var(--lamp-glow) 0%, var(--lamp-glow) 100%);
-		border: 1px solid color-mix(in srgb, var(--stone-warm) 65%, transparent);
+		background: linear-gradient(135deg, var(--highlight) 0%, var(--highlight) 100%);
+		border: 1px solid color-mix(in srgb, var(--surface) 65%, transparent);
 		border-radius: 0.625rem;
-		box-shadow: 0 18px 36px color-mix(in srgb, var(--lamp-glow-rgba) 45%, transparent);
+		box-shadow: 0 18px 36px color-mix(in srgb, var(--accent-glow) 45%, transparent);
 		display: flex;
 		align-items: center;
 		justify-content: center;
@@ -326,7 +326,7 @@
 		h1 {
 			font-size: 1.25rem;
 			font-weight: 600;
-			color: var(--ink-bright);
+			color: var(--text);
 			margin: 0 0 0.25rem;
 			line-height: 1.2;
 		}
@@ -358,20 +358,20 @@
 		display: flex;
 		flex-direction: column;
 		gap: 0.125rem;
-		box-shadow: inset 0 1px 0 color-mix(in srgb, var(--stone-warm) 45%, transparent);
+		box-shadow: inset 0 1px 0 color-mix(in srgb, var(--surface) 45%, transparent);
 		backdrop-filter: blur(10px);
 	}
 
 	.stat-value {
 		font-size: 1rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.3;
 	}
 
 	.stat-label {
 		font-size: 0.6875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-transform: uppercase;
 		letter-spacing: 0.08em;
 	}
@@ -382,7 +382,7 @@
 		h2 {
 			font-size: 1rem;
 			font-weight: 600;
-			color: var(--ink-bright);
+			color: var(--text);
 			margin: 0 0 0.125rem;
 		}
 	}
@@ -395,7 +395,7 @@
 
 	.card-subtitle {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 	}
 
@@ -418,12 +418,12 @@
 	.empty-state {
 		text-align: center;
 		padding: 1.5rem 1rem;
-		border: 1px dashed color-mix(in srgb, var(--ink-dim) 22%, transparent);
+		border: 1px dashed color-mix(in srgb, var(--text-faint) 22%, transparent);
 		border-radius: 1rem;
-		background: color-mix(in srgb, var(--night-deep) 46%, var(--stone-warm));
+		background: color-mix(in srgb, var(--bg) 46%, var(--surface));
 
 		p {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			margin: 0.5rem 0 0.25rem;
 			font-size: 0.875rem;
 			font-weight: 500;
@@ -432,7 +432,7 @@
 		.empty-hint {
 			display: block;
 			font-size: 0.75rem;
-			color: var(--ink-dim);
+			color: var(--text-faint);
 		}
 	}
 
@@ -440,7 +440,7 @@
 		width: 2.5rem;
 		height: 2.5rem;
 		margin: 0 auto;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 
 		svg {
 			width: 100%;
@@ -458,7 +458,7 @@
 		max-height: 400px;
 		overflow-y: auto;
 		scrollbar-width: thin;
-		scrollbar-color: color-mix(in srgb, var(--lamp-glow) 40%, transparent) transparent;
+		scrollbar-color: color-mix(in srgb, var(--highlight) 40%, transparent) transparent;
 
 		&::-webkit-scrollbar {
 			width: 4px;
@@ -469,7 +469,7 @@
 		}
 
 		&::-webkit-scrollbar-thumb {
-			background: color-mix(in srgb, var(--lamp-glow) 30%, transparent);
+			background: color-mix(in srgb, var(--highlight) 30%, transparent);
 			border-radius: 9999px;
 		}
 	}
@@ -485,7 +485,7 @@
 		border-radius: 0.625rem;
 		color: inherit;
 		text-decoration: none;
-		box-shadow: inset 0 1px 0 color-mix(in srgb, var(--stone-warm) 42%, transparent);
+		box-shadow: inset 0 1px 0 color-mix(in srgb, var(--surface) 42%, transparent);
 		transition:
 			background-color 0.15s ease,
 			border-color 0.15s ease,
@@ -498,7 +498,7 @@
 			border-color: var(--profile-list-hover-border);
 			transform: translateY(-1px);
 			box-shadow:
-				inset 0 1px 0 color-mix(in srgb, var(--stone-warm) 52%, transparent),
+				inset 0 1px 0 color-mix(in srgb, var(--surface) 52%, transparent),
 				0 14px 24px color-mix(in srgb, var(--shadow-color) 14%, transparent);
 			outline: none;
 
@@ -515,7 +515,7 @@
 	}
 
 	.item-question {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.8125rem;
 		font-weight: 500;
 		line-height: 1.4;
@@ -523,7 +523,7 @@
 	}
 
 	.item-answer {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		line-height: 1.4;
 		margin: 0.25rem 0 0;
@@ -537,7 +537,7 @@
 	.chevron {
 		width: 1rem;
 		height: 1rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		opacity: 0.55;
 		flex-shrink: 0;
 		transition: all 0.15s ease;

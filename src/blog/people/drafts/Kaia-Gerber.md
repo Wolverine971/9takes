@@ -2,7 +2,7 @@
 title: 'Kaia Gerber: An Enneagram Type 6 Analysis'
 meta_title: 'Why Kaia Gerber Hides in Plain Sight (Enneagram Type 6)'
 persona_title: "Fashion's Undercover Librarian"
-description: 'She could book any runway on earth. So why was Kaia Gerber doing five performances a week in a 99-seat theater? Inside the preparation that runs her career.'
+description: 'She could book any runway on earth. So why was Kaia Gerber doing five performances a week in a 99-seat theater? The preparation that runs her career.'
 author: 'DJ Wayne'
 date: '2026-07-19'
 loc: 'https://9takes.com/personality-analysis/Kaia-Gerber'

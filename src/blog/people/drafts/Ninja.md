@@ -2,7 +2,7 @@
 title: 'Ninja: An In-Depth Enneagram Type 6w7 Analysis'
 meta_title: 'Ninja Enneagram Type 6: The Vigilance He Outsourced'
 persona_title: "Gaming's Anxious Hype-Man"
-description: "Ninja built the most-watched career in streaming on hypervigilance. So why did his wife have to schedule the dermatologist appointment that caught his cancer?"
+description: 'Ninja built the most-watched career in streaming on hypervigilance. So why did his wife have to schedule the appointment that caught his cancer?'
 author: 'DJ Wayne'
 date: '2026-07-28'
 loc: 'https://9takes.com/personality-analysis/ninja'

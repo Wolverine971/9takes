@@ -1,6 +1,6 @@
 ---
 title: 'The Voice in Your Head: Self-Talk by Enneagram Type'
-description: "Decode your inner critic's patterns and transform negative self-talk into type-specific affirmations that actually work. Practical scripts for each Enneagram type."
+description: "Decode your inner critic's patterns and turn negative self-talk into type-specific affirmations that work. Practical scripts for each Enneagram type."
 author: 'DJ Wayne'
 date: '2025-08-28'
 loc: 'https://9takes.com/enneagram-corner/enneagram-positive-self-talk'

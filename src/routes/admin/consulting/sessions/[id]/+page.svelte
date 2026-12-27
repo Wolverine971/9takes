@@ -88,13 +88,13 @@
 	function getStatusColor(status: string): string {
 		const colors: Record<string, string> = {
 			scheduled: 'var(--warning)',
-			confirmed: 'var(--data-teal)',
+			confirmed: 'var(--data-accent)',
 			in_progress: 'var(--success)',
-			completed: 'var(--ink-dim)',
+			completed: 'var(--text-faint)',
 			cancelled: 'var(--error)',
 			no_show: 'var(--error)'
 		};
-		return colors[status] || 'var(--ink-dim)';
+		return colors[status] || 'var(--text-faint)';
 	}
 
 	const noteTypes = [
@@ -627,13 +627,13 @@
 	.back-link,
 	.client-link {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-decoration: none;
 	}
 
 	.back-link:hover,
 	.client-link:hover {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.header-main {
@@ -657,16 +657,16 @@
 
 	.session-datetime {
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.session-type {
 		text-transform: capitalize;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.session-duration {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.875rem;
 	}
 
@@ -694,8 +694,8 @@
 
 	/* Section Cards */
 	.section-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 1rem;
 		margin-bottom: 1rem;
@@ -726,7 +726,7 @@
 
 	.prep-progress {
 		font-size: 0.75rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-weight: 500;
 	}
 
@@ -741,14 +741,14 @@
 		align-items: center;
 		gap: 0.75rem;
 		padding: 0.5rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 0.625rem;
 		cursor: pointer;
 		transition: all 0.2s;
 	}
 
 	.prep-item:hover {
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.prep-item.checked {
@@ -757,7 +757,7 @@
 
 	.prep-item.checked .prep-label {
 		text-decoration: line-through;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.prep-item input[type='checkbox'] {
@@ -779,19 +779,19 @@
 
 	.context-item {
 		padding: 0.5rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
 	}
 
 	.context-item.highlight {
 		background: rgba(99, 102, 241, 0.1);
-		border-left: 3px solid var(--lamp-glow);
+		border-left: 3px solid var(--highlight);
 	}
 
 	.context-label {
 		font-size: 0.7rem;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		letter-spacing: 0.5px;
 		display: block;
 		margin-bottom: 0.25rem;
@@ -812,9 +812,9 @@
 
 	.prev-session-item {
 		padding: 0.75rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
-		border-left: 3px solid var(--stone-warm);
+		border-left: 3px solid var(--surface);
 	}
 
 	.prev-session-header {
@@ -830,7 +830,7 @@
 
 	.prev-session-type {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-transform: capitalize;
 	}
 
@@ -842,7 +842,7 @@
 
 	.prev-session-next {
 		font-size: 0.8rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		margin-bottom: 0.5rem;
 	}
 
@@ -854,7 +854,7 @@
 
 	.mini-note {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.mini-note-type {
@@ -865,18 +865,18 @@
 
 	/* Notes Section */
 	.notes-section {
-		border: 2px solid var(--lamp-glow);
+		border: 2px solid var(--highlight);
 	}
 
 	.note-count {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.quick-note-form {
 		margin-bottom: 1rem;
 		padding-bottom: 1rem;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 	}
 
 	.note-type-selector {
@@ -891,8 +891,8 @@
 		align-items: center;
 		gap: 0.25rem;
 		padding: 0.25rem 0.5rem;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 4px;
 		cursor: pointer;
 		font-size: 0.75rem;
@@ -904,9 +904,9 @@
 	}
 
 	.note-type-option.selected {
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: white;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.note-type-icon {
@@ -917,7 +917,7 @@
 	.note-content-input {
 		width: 100%;
 		padding: 0.5rem 0.75rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 0.875rem;
 		font-family: inherit;
@@ -937,13 +937,13 @@
 
 	.note-item {
 		padding: 0.75rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
-		border-left: 3px solid var(--stone-warm);
+		border-left: 3px solid var(--surface);
 	}
 
 	.note-observation {
-		border-left-color: var(--lamp-glow);
+		border-left-color: var(--highlight);
 	}
 	.note-insight {
 		border-left-color: var(--success);
@@ -952,7 +952,7 @@
 		border-left-color: var(--warning);
 	}
 	.note-action_item {
-		border-left-color: var(--data-teal);
+		border-left-color: var(--data-accent);
 	}
 	.note-breakthrough {
 		border-left-color: var(--success-text);
@@ -970,13 +970,13 @@
 	.note-type-badge {
 		font-size: 0.65rem;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-weight: 500;
 	}
 
 	.note-time {
 		font-size: 0.65rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.note-title {
@@ -993,7 +993,7 @@
 
 	.empty-notes {
 		text-align: center;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.875rem;
 		padding: 1rem;
 	}
@@ -1002,15 +1002,15 @@
 	.type-reference {
 		background: linear-gradient(
 			135deg,
-			color-mix(in srgb, var(--lamp-glow) 8%, transparent),
-			color-mix(in srgb, var(--data-teal) 6%, transparent)
+			color-mix(in srgb, var(--highlight) 8%, transparent),
+			color-mix(in srgb, var(--data-accent) 6%, transparent)
 		);
-		border-color: color-mix(in srgb, var(--lamp-glow) 30%, transparent);
+		border-color: color-mix(in srgb, var(--highlight) 30%, transparent);
 	}
 
 	.type-name {
 		font-size: 0.75rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.type-core {
@@ -1060,7 +1060,7 @@
 	.watch-for h4 {
 		font-size: 0.75rem;
 		margin: 0 0 0.375rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.type-patterns ul,
@@ -1125,8 +1125,8 @@
 		width: 100%;
 		text-align: left;
 		padding: 0.625rem;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		cursor: pointer;
 		transition: all 0.2s;
@@ -1134,20 +1134,20 @@
 
 	.question-item:hover {
 		background: rgba(99, 102, 241, 0.1);
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.question-text {
 		display: block;
 		font-size: 0.8rem;
 		line-height: 1.4;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.copy-hint {
 		display: block;
 		font-size: 0.65rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-top: 0.25rem;
 	}
 
@@ -1191,30 +1191,30 @@
 
 	.quick-link {
 		font-size: 0.8rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 		padding: 0.375rem;
 		border-radius: 4px;
 	}
 
 	.quick-link:hover {
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
 	}
 
 	.empty-type {
 		font-size: 0.875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.empty-type a {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	/* Button visuals now owned by the Button atom. */
 
 	/* Modal */
 	.modal {
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 1rem;
 		width: 100%;
 		max-width: 550px;
@@ -1227,7 +1227,7 @@
 		justify-content: space-between;
 		align-items: center;
 		padding: 1rem;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 	}
 
 	.modal-header h2 {
@@ -1240,7 +1240,7 @@
 		border: none;
 		font-size: 1.5rem;
 		cursor: pointer;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.modal-body {
@@ -1252,7 +1252,7 @@
 		justify-content: flex-end;
 		gap: 0.5rem;
 		padding: 1rem;
-		border-top: 1px solid var(--stone-warm);
+		border-top: 1px solid var(--surface);
 	}
 
 	.form-group {
@@ -1269,7 +1269,7 @@
 	.form-group textarea {
 		width: 100%;
 		padding: 0.5rem 0.75rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 0.875rem;
 		font-family: inherit;

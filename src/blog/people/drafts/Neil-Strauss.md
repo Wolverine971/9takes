@@ -2,7 +2,7 @@
 title: "Neil Strauss: An Enneagram Type 4 Analysis — The Man Who Kept Trying On Selves"
 meta_title: "Why Neil Strauss Wrote 'The Game' Before He Had a Self To Keep"
 persona_title: "Journalism's Method Actor"
-description: "Neil Strauss wrote the world's most famous seduction manual, then a 500-page confession about surviving it. A Type 4 analysis of the journalist who couldn't stay a journalist."
+description: "Neil Strauss wrote the world's most famous seduction manual, then a 500-page confession about surviving it. A Type 4 analysis of the journalist."
 author: 'DJ Wayne'
 date: '2026-04-25'
 loc: 'https://9takes.com/personality-analysis/neil-strauss'

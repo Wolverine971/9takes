@@ -77,7 +77,7 @@
 		font-weight: 600;
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	h1 {
@@ -88,13 +88,13 @@
 		line-height: 1.08;
 		letter-spacing: -0.03em;
 		text-wrap: balance;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.sub {
 		margin: 0;
 		font-size: 1.15rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.readback {
@@ -111,8 +111,8 @@
 		flex-direction: column;
 		gap: 0.6rem;
 		padding: 1rem 1.1rem;
-		background: var(--night-mid);
-		border: 1px solid var(--stone-mid);
+		background: var(--bg-alt);
+		border: 1px solid var(--surface-raised);
 		border-radius: 16px;
 		min-width: 0;
 	}
@@ -140,7 +140,7 @@
 		font-size: 0.7rem;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	dd {
@@ -160,6 +160,6 @@
 	.honesty {
 		margin: 0;
 		font-size: 0.92rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 </style>

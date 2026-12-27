@@ -2,7 +2,7 @@
 title: 'Taylor Frankie Paul: An In-Depth Enneagram Type 7w8 Analysis'
 meta_title: "Why Taylor Frankie Paul Keeps Detonating Her Own Life"
 persona_title: "MomTok's Restless Detonator"
-description: "Why does Taylor Frankie Paul keep blowing up her own life in public? An Enneagram Type 7w8 analysis of the MomTok star, the soft-swinging confession, and the Bachelorette cancellation."
+description: 'Why does Taylor Frankie Paul keep blowing up her own life in public? A Type 7w8 analysis of the MomTok star and the soft-swinging confession.'
 author: 'DJ Wayne'
 date: '2026-05-01'
 loc: 'https://9takes.com/personality-analysis/taylor-frankie-paul'

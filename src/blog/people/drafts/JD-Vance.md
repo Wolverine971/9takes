@@ -2,7 +2,7 @@
 title: 'JD Vance: The Boy Who Learned to Become Every Room He Entered'
 meta_title: "JD Vance: Identity, Ambition, and the Need to Belong"
 persona_title: "Appalachia's Self-Made Shapeshifter"
-description: 'JD Vance learned to perform before he could choose to. From Middletown chaos to the Vice Presidency, the Enneagram Type 3 psychology behind his reinventions.'
+description: 'JD Vance learned to perform before he could choose to. From Middletown chaos to the Vice Presidency, the Type 3 psychology behind his reinventions.'
 author: 'DJ Wayne'
 date: '2026-02-13'
 loc: 'https://9takes.com/personality-analysis/jd-vance'

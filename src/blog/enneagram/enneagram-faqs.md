@@ -1,6 +1,6 @@
 ---
 title: 'Is the Enneagram Real? 27 Questions Everyone Asks (Finally Answered)'
-description: 'Get straight answers about the Enneagram personality system. From "Is it scientific?" to "Can my type change?" - everything skeptics and beginners need to know.'
+description: 'Straight answers about the Enneagram personality system, from "Is it scientific?" to "Can my type change?" Everything skeptics and beginners need to know.'
 author: 'DJ Wayne'
 date: '2023-02-10'
 loc: 'https://9takes.com/enneagram-corner/enneagram-faqs'

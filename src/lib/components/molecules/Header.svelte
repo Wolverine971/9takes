@@ -419,7 +419,7 @@
 	}
 
 	.nav-main :global(.logo-link:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 		border-radius: var(--border-radius-sm);
 	}
@@ -428,12 +428,12 @@
 		font-family: var(--font-display);
 		font-size: 1.5rem;
 		font-weight: 700;
-		color: color-mix(in srgb, var(--ink-bright) 90%, var(--lamp-deep));
+		color: color-mix(in srgb, var(--text) 90%, var(--highlight-deep));
 		transition: color 0.2s ease;
 	}
 
 	.logo-link:hover .logo-text {
-		color: color-mix(in srgb, var(--ink-bright) 72%, var(--lamp-glow));
+		color: color-mix(in srgb, var(--text) 72%, var(--highlight));
 	}
 
 	.account-button {
@@ -446,7 +446,7 @@
 		border: 0;
 		border-radius: 0.625rem;
 		background: transparent;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-decoration: none;
 		cursor: pointer;
 		transition:
@@ -455,12 +455,12 @@
 	}
 
 	.account-button:hover {
-		background-color: var(--lamp-soft);
-		color: var(--lamp-glow);
+		background-color: var(--accent-wash);
+		color: var(--highlight);
 	}
 
 	.nav-main :global(.account-button:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
@@ -479,7 +479,7 @@
 		align-items: center;
 		justify-content: center;
 		border-radius: 999px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: var(--text-on-primary);
 		font-family: var(--font-mono);
 		font-size: 0.62rem;
@@ -494,7 +494,7 @@
 	}
 
 	.header-shell :global(.btn--ghost.desktop-auth) {
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
 	}
 
 	/* Top-level funnel link (2026-07-18): Questions is the give-first product,
@@ -507,10 +507,10 @@
 		flex-shrink: 0;
 		height: 3rem;
 		padding: 0 1rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.82rem;
 		font-weight: 600;
@@ -527,13 +527,13 @@
 
 	.questions-link:hover,
 	.questions-link.is-active {
-		color: var(--lamp-glow);
-		border-color: color-mix(in srgb, var(--lamp-glow) 42%, var(--stone-edge));
-		background: var(--stone-mid);
+		color: var(--highlight);
+		border-color: color-mix(in srgb, var(--highlight) 42%, var(--rule-solid));
+		background: var(--surface-raised);
 	}
 
 	.questions-link:focus {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
@@ -553,10 +553,10 @@
 		height: 3rem;
 		min-width: 8.1rem;
 		padding: 0 1rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.82rem;
 		font-weight: 600;
@@ -589,13 +589,13 @@
 
 	.library-button:hover,
 	.library-button.is-active {
-		color: var(--lamp-glow);
-		border-color: color-mix(in srgb, var(--lamp-glow) 42%, var(--stone-edge));
-		background: var(--stone-mid);
+		color: var(--highlight);
+		border-color: color-mix(in srgb, var(--highlight) 42%, var(--rule-solid));
+		background: var(--surface-raised);
 	}
 
 	.library-button:focus {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
@@ -606,9 +606,9 @@
 		right: 0;
 		width: min(26rem, 82vw);
 		padding: 0.55rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		box-shadow: var(--shadow-lg);
 	}
 
@@ -620,7 +620,7 @@
 		padding: 0.9rem 0.95rem;
 		border-radius: 0.625rem;
 		box-shadow: inset 0 0 0 1px transparent;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-decoration: none;
 		transition:
 			background-color 0.16s ease,
@@ -631,59 +631,59 @@
 
 	.library-item:hover,
 	.library-item.is-current {
-		background: color-mix(in srgb, var(--lamp-soft) 84%, transparent);
-		box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--accent-wash) 84%, transparent);
+		box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--highlight) 12%, transparent);
+		color: var(--text);
 	}
 
 	.library-item.is-featured {
 		background: linear-gradient(
 			135deg,
-			color-mix(in srgb, var(--lamp-glow) 12%, transparent),
-			color-mix(in srgb, var(--lamp-glow) 10%, transparent)
+			color-mix(in srgb, var(--highlight) 12%, transparent),
+			color-mix(in srgb, var(--highlight) 10%, transparent)
 		);
-		box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lamp-glow) 14%, transparent);
+		box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--highlight) 14%, transparent);
 	}
 
 	.library-item.is-featured:hover,
 	.library-item.is-featured.is-current {
 		background: linear-gradient(
 			135deg,
-			color-mix(in srgb, var(--lamp-glow) 18%, transparent),
-			color-mix(in srgb, var(--lamp-glow) 14%, transparent)
+			color-mix(in srgb, var(--highlight) 18%, transparent),
+			color-mix(in srgb, var(--highlight) 14%, transparent)
 		);
-		box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--lamp-glow) 22%, transparent);
+		box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--highlight) 22%, transparent);
 	}
 
 	.library-label {
 		font-size: 0.95rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.library-description {
 		font-size: 0.82rem;
 		line-height: 1.45;
-		color: color-mix(in srgb, var(--ink-mid) 90%, var(--lamp-glow) 10%);
+		color: color-mix(in srgb, var(--text-muted) 90%, var(--highlight) 10%);
 	}
 
 	.library-item:hover .library-description,
 	.library-item.is-current .library-description {
-		color: color-mix(in srgb, var(--ink-mid) 72%, var(--ink-bright));
+		color: color-mix(in srgb, var(--text-muted) 72%, var(--text));
 	}
 
 	.library-item.is-featured .library-label {
-		color: color-mix(in srgb, var(--ink-bright) 94%, var(--lamp-glow));
+		color: color-mix(in srgb, var(--text) 94%, var(--highlight));
 	}
 
 	.library-item.is-featured .library-description {
-		color: color-mix(in srgb, var(--ink-mid) 82%, var(--lamp-glow));
+		color: color-mix(in srgb, var(--text-muted) 82%, var(--highlight));
 	}
 
 	.library-button :global(.dropdown-arrow) {
 		width: 0.95rem;
 		height: 0.95rem;
-		color: color-mix(in srgb, var(--ink-mid) 72%, var(--lamp-glow));
+		color: color-mix(in srgb, var(--text-muted) 72%, var(--highlight));
 		justify-self: end;
 		transition: transform 0.2s ease;
 	}
@@ -713,8 +713,8 @@
 		min-height: 2.75rem;
 		padding: 0 1rem;
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
+		color: var(--highlight);
 		font-size: 0.875rem;
 		font-weight: 600;
 		text-decoration: none;

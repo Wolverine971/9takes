@@ -1,7 +1,7 @@
 ---
 title: 'The Enneagram and Personality Disorders: Which Types Overlap With BPD, HPD and Psychopathy?'
 meta_title: 'Enneagram and Personality Disorders: What the Research Shows'
-description: 'No Enneagram type causes a personality disorder. Here is the one clinical study, where the teachers disagree, and how BPD, HPD and psychopathy overlap with type.'
+description: 'No Enneagram type causes a personality disorder. The one clinical study, where the teachers disagree, and how BPD, HPD and psychopathy overlap with type.'
 author: 'DJ Wayne'
 date: '2026-11-21'
 loc: 'https://9takes.com/enneagram-corner/enneagram-and-personality-disorders'

@@ -49,7 +49,7 @@ Per region, check in this order:
 3. Hierarchy by type, size, weight, color, and subtext, not extra containers (P4/P5)
 4. Decluttered paths, filters, drawers, scroll regions, and duplicate actions (P7/P8)
 5. Explicit overflow handling for user-supplied strings (P1)
-6. 9takes V5 token fit: `--lamp-*`, `--night-*`, `--stone-*`, `--ink-*`, `--data-teal`, type colors as data only
+6. Cold Light token fit: `--bg`, `--surface*`, `--rule`, `--text*`, `--accent`, `--highlight`, `--action`, type colors as data only
 7. Radius and shadow discipline: `rounded-md` for controls, `rounded-xl` for cards/panels, borders before shadows
 8. Icons, imagery, text scrims, and asset fit (P9/P10)
 9. Motion, reduced-motion gating, keyboard access, and primitive usage (P11/P13)
@@ -81,7 +81,7 @@ Every finding cites a pattern (`-> P#`, `-> P6+P1`, or `-> new P?`). Stop and wa
 
 - Use the P-recipes in `HYPERPLEXED_FIX_PATTERNS.md` directly where they fit.
 - If an approved fix has no pattern and a second surface will plausibly need it, add the next P-number to the fix-patterns doc with the same finding/recipe shape and reduced-motion behavior.
-- Respect 9takes conventions: Svelte 5 runes when touching modern files, Tailwind + SCSS with V5 tokens, no raw color-name classes, no off-scale radii, and `Button`/`Modal`/`Callout` atoms where appropriate.
+- Respect 9takes conventions: Svelte 5 runes when touching modern files, Tailwind + SCSS with Cold Light tokens, no raw color-name classes, no off-scale radii, and `Button`/`Modal`/`Callout` atoms where appropriate.
 - Do not edit canonical primitives (`src/lib/components/atoms/Button.svelte`, `src/lib/components/atoms/Modal.svelte`, `src/lib/components/blog/callouts/Callout.svelte`) unless DJ explicitly asks.
 
 ### 5. Verify

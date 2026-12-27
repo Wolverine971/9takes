@@ -25,10 +25,10 @@
 {#if navSteps.length}
 	<div class="xs:px-1 mx-auto w-full px-2" class:max-w-4xl={!wide} class:max-w-7xl={wide}>
 		<div
-			class="flex min-h-12 items-center border-b border-[var(--stone-edge)] transition-transform hover:-translate-x-0.5 hover:bg-[var(--lamp-soft)] active:-translate-x-1"
+			class="flex min-h-12 items-center border-b border-[var(--rule-solid)] transition-transform hover:-translate-x-0.5 hover:bg-[var(--accent-wash)] active:-translate-x-1"
 		>
 			<button
-				class="mr-1 flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-md border-0 bg-transparent p-2 text-[var(--ink-mid)] transition-colors duration-200 hover:text-[var(--lamp-glow)]"
+				class="mr-1 flex min-h-11 min-w-11 cursor-pointer items-center justify-center rounded-md border-0 bg-transparent p-2 text-[var(--text-muted)] transition-colors duration-200 hover:text-[var(--highlight)]"
 				onclick={goBack}
 				aria-label="Go back"
 			>
@@ -51,7 +51,7 @@
 			{#if previousPage}
 				<a
 					href={previousPage.url}
-					class="flex min-h-11 max-w-[calc(100%-50px)] items-center overflow-hidden text-ellipsis whitespace-nowrap rounded-md px-2 py-2 capitalize text-[var(--ink-mid)] no-underline transition-colors duration-200 hover:text-[var(--lamp-glow)]"
+					class="flex min-h-11 max-w-[calc(100%-50px)] items-center overflow-hidden text-ellipsis whitespace-nowrap rounded-md px-2 py-2 capitalize text-[var(--text-muted)] no-underline transition-colors duration-200 hover:text-[var(--highlight)]"
 				>
 					{previousPage.name}
 				</a>

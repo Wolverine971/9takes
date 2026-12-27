@@ -2,7 +2,7 @@
 title: 'Bella Hadid: The Face She Cut Before She Knew Whose It Was'
 persona_title: "Fashion's Erased Daughter"
 meta_title: 'Bella Hadid Enneagram Type 4: Identity, Beauty, and Loss'
-description: "Bella Hadid altered the nose her Palestinian father's family left behind, then spent a decade trying to rebuild what she'd cut. The Type 4 wound is the brand."
+description: "Bella Hadid altered the nose her Palestinian father's family left behind, then spent a decade trying to rebuild what she'd cut. Inside her Type 4 wound."
 author: 'DJ Wayne'
 date: '2025-06-25'
 loc: 'https://9takes.com/personality-analysis/bella-hadid'

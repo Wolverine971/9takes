@@ -2,9 +2,7 @@
 title: Why Kate Middleton Won't Argue in Public (Enneagram Type 9)
 meta_title: 'Kate Middleton Personality Type: Why She Is an Enneagram 9'
 persona_title: The Peacemaker Who Picked the Soggy Bonfire
-description: >-
-  Kate Middleton's personality type is Enneagram 9. Her own words, from the 2007
-  split to cancer, show a woman who keeps the peace and plays her own pain down.
+description: "Kate Middleton's personality type is Enneagram 9. Her own words, from the 2007 split to cancer, show a woman who keeps the peace and plays down her pain."
 author: DJ Wayne
 date: '2026-11-28'
 loc: 'https://9takes.com/personality-analysis/kate-middleton'

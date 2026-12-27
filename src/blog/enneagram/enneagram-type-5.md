@@ -1,7 +1,7 @@
 ---
 title: 'Enneagram Type 5: Observer - Inside the Fortress Mind'
 meta_title: 'Why You Withdraw From Everyone (Type 5 Isolation Patterns)'
-description: "Feel drained by people and crave constant alone time? That's Type 5. Learn why social interaction feels depleting, why you need to withdraw to recharge, and what you're really protecting."
+description: "Feel drained by people and crave constant alone time? That's Type 5. Why socializing depletes you, why you withdraw, and what you're really protecting."
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-5'

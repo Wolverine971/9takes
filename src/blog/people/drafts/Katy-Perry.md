@@ -2,7 +2,7 @@
 title: "Katy Perry: The Girl Who Couldn't Stop Escaping"
 meta_title: "Inside Katy Perry's Mind: Why She Can't Stop Reinventing Herself"
 persona_title: "Pop's Restless Escape Artist"
-description: "From Pentecostal pastor's daughter to pop icon to identity crisis — how Katy Perry's relentless reinvention reveals an Enneagram Type 7 running from deprivation."
+description: "From Pentecostal pastor's daughter to pop icon to identity crisis: how Katy Perry's reinvention reveals a Type 7 running from deprivation."
 author: 'DJ Wayne'
 date: '2026-04-01'
 loc: 'https://9takes.com/personality-analysis/katy-perry'

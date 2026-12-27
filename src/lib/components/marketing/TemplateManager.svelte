@@ -433,12 +433,12 @@
 		margin: 0;
 		font-size: 1.25rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.template-count {
 		font-size: 0.8125rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.header-right {
@@ -457,7 +457,7 @@
 		left: 0.75rem;
 		top: 50%;
 		transform: translateY(-50%);
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		pointer-events: none;
 	}
 
@@ -465,15 +465,15 @@
 		width: 100%;
 		padding: 0.5rem 0.75rem 0.5rem 2.25rem;
 		font-size: 0.8125rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 	}
 
 	.search-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.type-section {
@@ -486,14 +486,14 @@
 		gap: 0.5rem;
 		margin-bottom: 0.75rem;
 		padding-bottom: 0.5rem;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 	}
 
 	.type-header h3 {
 		margin: 0;
 		font-size: 0.9375rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.type-count {
@@ -505,8 +505,8 @@
 		font-size: 0.6875rem;
 		font-weight: 600;
 		border-radius: 9999px;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.templates-grid {
@@ -516,22 +516,22 @@
 	}
 
 	.template-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		overflow: hidden;
 		transition: all 0.15s ease;
 	}
 
 	.template-card:hover {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: var(--glow-sm);
 	}
 
 	.card-header {
 		padding: 0.75rem 1rem;
-		background: var(--night-deep);
-		border-bottom: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border-bottom: 1px solid var(--surface);
 	}
 
 	.type-badge {
@@ -551,14 +551,14 @@
 	.content-preview {
 		margin: 0 0 0.75rem 0;
 		font-size: 0.875rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.5;
 	}
 
 	.purpose-text {
 		margin: 0;
 		font-size: 0.8125rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.purpose-label {
@@ -567,7 +567,7 @@
 
 	.card-actions {
 		display: flex;
-		border-top: 1px solid var(--stone-warm);
+		border-top: 1px solid var(--surface);
 	}
 
 	.action-btn {
@@ -586,8 +586,8 @@
 	}
 
 	.action-btn.edit {
-		color: var(--lamp-glow);
-		border-right: 1px solid var(--stone-warm);
+		color: var(--highlight);
+		border-right: 1px solid var(--surface);
 	}
 
 	.action-btn.edit:hover {
@@ -612,7 +612,7 @@
 	}
 
 	.empty-icon {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-bottom: 1rem;
 	}
 
@@ -620,20 +620,20 @@
 		margin: 0 0 0.5rem 0;
 		font-size: 1.125rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.empty-state p {
 		margin: 0 0 1rem 0;
 		font-size: 0.875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.modal-title {
 		margin: 0 0 1rem 0;
 		font-size: 1.125rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.modal-form {
@@ -662,22 +662,22 @@
 	.field-label {
 		font-size: 0.8125rem;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.field-input {
 		width: 100%;
 		padding: 0.5rem 0.75rem;
 		font-size: 0.875rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 	}
 
 	.field-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.field-textarea {
@@ -702,7 +702,7 @@
 
 	.delete-message {
 		font-size: 0.875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0 0 1.25rem 0;
 	}
 

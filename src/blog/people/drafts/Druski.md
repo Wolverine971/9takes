@@ -1,10 +1,7 @@
 ---
 title: 'Druski: The Scorekeeper Behind Comedy''s Boss Act'
 meta_title: 'Druski Enneagram Type 3: The Scorekeeper Behind the Boss Act'
-description: >-
-  Druski plays the boss, but his own words tell a Type 3 story: a secret
-  childhood contest to be the funniest, follower counts before any paycheck, and
-  no plan B.
+description: 'Druski plays the boss, but his own words tell a Type 3 story: a secret childhood contest to be funniest, follower counts before a paycheck, no plan B.'
 persona_title: The Kid Keeping Score
 author: DJ Wayne
 date: '2025-03-26'

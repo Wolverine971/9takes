@@ -1,7 +1,7 @@
 ---
 title: 'Which Enneagram Type Is the Hardest to Love? Type 4. The Most Difficult to Deal With? Type 8'
 meta_title: 'Which Enneagram Type Is the Hardest to Love? Our Picks'
-description: 'Hardest to love: Type 4. Most difficult to deal with: Type 8. Two different questions, two picks, and how each of the 9 types makes love or daily life hard.'
+description: 'Hardest to love: Type 4. Most difficult to deal with: Type 8. Two questions, two picks, and how each of the 9 types makes love or daily life hard.'
 author: 'DJ Wayne'
 date: '2026-11-21'
 loc: 'https://9takes.com/enneagram-corner/which-enneagram-type-is-the-hardest-to-love'

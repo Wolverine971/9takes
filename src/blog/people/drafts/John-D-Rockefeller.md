@@ -2,7 +2,7 @@
 title: 'John D. Rockefeller: An In-Depth Enneagram Type 5 Analysis'
 meta_title: "Inside John D. Rockefeller: Why He Counted Every Penny"
 persona_title: "The Ledger's First Billionaire"
-description: 'The robber-baron story is true. It is also surface. The real John D. Rockefeller was an Enneagram Type 5 who turned the oil industry into one enormous ledger.'
+description: 'The robber-baron story is true. It is also surface. The real John D. Rockefeller was a Type 5 who turned the oil industry into one enormous ledger.'
 author: 'DJ Wayne'
 date: '2026-06-22'
 loc: 'https://9takes.com/personality-analysis/john-d-rockefeller'

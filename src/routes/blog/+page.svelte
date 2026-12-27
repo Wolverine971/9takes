@@ -226,7 +226,7 @@
 <style lang="scss">
 	.page-wrapper {
 		min-height: 100vh;
-		background: linear-gradient(180deg, var(--night-deep) 0%, var(--night-deep) 100%);
+		background: linear-gradient(180deg, var(--bg) 0%, var(--bg) 100%);
 	}
 
 	/* Hero */
@@ -248,7 +248,7 @@
 		height: 175px;
 		background: radial-gradient(
 			ellipse,
-			color-mix(in srgb, var(--lamp-glow) 12%, transparent) 0%,
+			color-mix(in srgb, var(--highlight) 12%, transparent) 0%,
 			transparent 70%
 		);
 		pointer-events: none;
@@ -261,7 +261,7 @@
 		margin: 0;
 		letter-spacing: -0.02em;
 		position: relative;
-		background: linear-gradient(135deg, var(--ink-bright) 0%, var(--lamp-glow) 100%);
+		background: linear-gradient(135deg, var(--text) 0%, var(--highlight) 100%);
 		-webkit-background-clip: text;
 		-webkit-text-fill-color: transparent;
 		background-clip: text;
@@ -269,7 +269,7 @@
 
 	.hero-subtitle {
 		font-size: 1rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0.75rem auto 0;
 		position: relative;
 		max-width: 540px;
@@ -280,10 +280,10 @@
 	.quick-nav {
 		background: linear-gradient(
 			180deg,
-			var(--night-deep) 0%,
-			color-mix(in srgb, var(--night-deep) 95%, var(--stone-warm)) 100%
+			var(--bg) 0%,
+			color-mix(in srgb, var(--bg) 95%, var(--surface)) 100%
 		);
-		border-bottom: 1px solid color-mix(in srgb, var(--lamp-glow) 15%, transparent);
+		border-bottom: 1px solid color-mix(in srgb, var(--highlight) 15%, transparent);
 		padding: 0.75rem 0;
 		margin-bottom: 1rem;
 	}
@@ -307,21 +307,21 @@
 		display: flex;
 		align-items: center;
 		padding: 0.5rem 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 0.625rem;
 		font-size: 0.8125rem;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		white-space: nowrap;
 		transition: all 0.2s ease;
 		text-decoration: none;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 20%, transparent);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 20%, transparent);
 		flex-shrink: 0;
 
 		&:hover {
-			background: color-mix(in srgb, var(--lamp-soft) 56%, transparent);
-			color: var(--lamp-glow);
-			border-color: color-mix(in srgb, var(--lamp-glow) 24%, transparent);
+			background: color-mix(in srgb, var(--accent-wash) 56%, transparent);
+			color: var(--highlight);
+			border-color: color-mix(in srgb, var(--highlight) 24%, transparent);
 			transform: translateY(-1px);
 		}
 	}
@@ -345,13 +345,13 @@
 		align-items: flex-start;
 		margin-bottom: 1.25rem;
 		padding-bottom: 0.75rem;
-		border-bottom: 1px solid color-mix(in srgb, var(--ink-dim) 15%, transparent);
+		border-bottom: 1px solid color-mix(in srgb, var(--text-faint) 15%, transparent);
 		gap: 1rem;
 
 		h2 {
 			font-size: 1.25rem;
 			font-weight: 600;
-			color: var(--ink-bright);
+			color: var(--text);
 			margin: 0;
 			line-height: 1.3;
 			display: flex;
@@ -362,7 +362,7 @@
 				content: '';
 				width: 3px;
 				height: 1.25rem;
-				background: linear-gradient(180deg, var(--lamp-glow) 0%, var(--lamp-glow) 100%);
+				background: linear-gradient(180deg, var(--highlight) 0%, var(--highlight) 100%);
 				border-radius: 0.25rem;
 			}
 		}
@@ -370,13 +370,13 @@
 
 	.section-subtitle {
 		font-size: 0.8125rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		margin: 0.25rem 0 0;
 	}
 
 	.section-description {
 		font-size: 0.8125rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0.375rem 0 0;
 		max-width: 600px;
 		line-height: 1.5;
@@ -385,7 +385,7 @@
 	.view-all-link {
 		font-size: 0.8125rem;
 		font-weight: 500;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		text-decoration: none;
 		transition: all 0.2s ease;
 		padding: 0.375rem 0.75rem;
@@ -395,9 +395,9 @@
 		margin-top: 0.25rem;
 
 		&:hover {
-			color: var(--lamp-glow);
-			background: color-mix(in srgb, var(--lamp-soft) 54%, transparent);
-			border-color: color-mix(in srgb, var(--lamp-glow) 24%, transparent);
+			color: var(--highlight);
+			background: color-mix(in srgb, var(--accent-wash) 54%, transparent);
+			border-color: color-mix(in srgb, var(--highlight) 24%, transparent);
 		}
 	}
 
@@ -414,10 +414,10 @@
 		aspect-ratio: 4 / 3;
 		border-radius: 1rem;
 		overflow: hidden;
-		background: var(--stone-warm);
+		background: var(--surface);
 		text-decoration: none;
 		transition: all 0.25s ease;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 15%, transparent);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 15%, transparent);
 
 		&::before {
 			content: '';
@@ -425,7 +425,7 @@
 			inset: 0;
 			background: linear-gradient(
 				135deg,
-				color-mix(in srgb, var(--lamp-glow) 8%, transparent) 0%,
+				color-mix(in srgb, var(--highlight) 8%, transparent) 0%,
 				transparent 50%
 			);
 			opacity: 0;
@@ -435,10 +435,10 @@
 
 		&:hover {
 			transform: translateY(-3px);
-			border-color: color-mix(in srgb, var(--lamp-glow) 30%, transparent);
+			border-color: color-mix(in srgb, var(--highlight) 30%, transparent);
 			box-shadow:
 				var(--shadow-lg),
-				0 0 0 1px color-mix(in srgb, var(--lamp-glow) 10%, transparent);
+				0 0 0 1px color-mix(in srgb, var(--highlight) 10%, transparent);
 
 			&::before {
 				opacity: 1;
@@ -449,7 +449,7 @@
 			}
 
 			.card-content h3 {
-				color: var(--lamp-glow);
+				color: var(--highlight);
 			}
 		}
 
@@ -503,8 +503,8 @@
 		inset: 0;
 		background: linear-gradient(
 			135deg,
-			color-mix(in srgb, var(--stone-warm) 95%, transparent) 0%,
-			color-mix(in srgb, var(--night-deep) 98%, transparent) 100%
+			color-mix(in srgb, var(--surface) 95%, transparent) 0%,
+			color-mix(in srgb, var(--bg) 98%, transparent) 100%
 		);
 	}
 
@@ -523,7 +523,7 @@
 			font-weight: 600;
 			line-height: 1.4;
 			margin: 0;
-			color: var(--ink-bright);
+			color: var(--text);
 			transition: color 0.2s ease;
 			display: -webkit-box;
 			-webkit-line-clamp: 3;
@@ -536,7 +536,7 @@
 		p {
 			font-size: 0.75rem;
 			line-height: 1.5;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			margin: 0.375rem 0 0;
 			display: -webkit-box;
 			-webkit-line-clamp: 2;

@@ -1,7 +1,7 @@
 ---
 title: 'Morgan Freeman: An Enneagram Type 1 (Perfectionist) Analysis'
 meta_title: 'Morgan Freeman: The Type 1 Behind the Voice of God'
-description: "How Morgan Freeman's Enneagram Type 1 turned a trained voice, decades of bit parts, and a private moral standard into the calm the world mistakes for grace."
+description: "How Morgan Freeman's Type 1 turned a trained voice, decades of bit parts, and a private moral standard into the calm the world mistakes for grace."
 persona_title: Cinema's Voice of Conscience
 author: DJ Wayne
 date: '2024-07-08'

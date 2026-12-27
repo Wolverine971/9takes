@@ -325,9 +325,9 @@
 		flex-direction: column;
 		gap: 14px;
 		padding: 16px;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 22%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 22%, var(--rule-solid));
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--lamp-soft) 30%, var(--stone-warm));
+		background: color-mix(in srgb, var(--accent-wash) 30%, var(--surface));
 	}
 
 	.curation__head {
@@ -340,7 +340,7 @@
 		margin: 0;
 		font-size: 0.95rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.curation__copy,
@@ -350,7 +350,7 @@
 		margin: 0;
 		font-size: 0.8rem;
 		line-height: 1.5;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.curation__error {
@@ -381,7 +381,7 @@
 		font-weight: 700;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.curation__list {
@@ -402,9 +402,9 @@
 		align-items: start;
 		width: 100%;
 		padding: 8px 10px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 		color: inherit;
 		text-align: left;
 		cursor: pointer;
@@ -414,17 +414,17 @@
 	}
 
 	.curation__answer:hover {
-		border-color: var(--ink-dim);
+		border-color: var(--text-faint);
 	}
 
 	.curation__answer:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
 	.curation__answer--pinned {
-		border-color: var(--lamp-glow);
-		background: color-mix(in srgb, var(--lamp-soft) 45%, var(--night-mid));
+		border-color: var(--highlight);
+		background: color-mix(in srgb, var(--accent-wash) 45%, var(--bg-alt));
 	}
 
 	.curation__answer-slot {
@@ -434,7 +434,7 @@
 		min-height: 1.6rem;
 		font-family: var(--font-mono, ui-monospace, monospace);
 		font-size: 0.72rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.curation__answer-body {
@@ -447,7 +447,7 @@
 	.curation__answer-text {
 		font-size: 0.86rem;
 		line-height: 1.4;
-		color: var(--ink-bright);
+		color: var(--text);
 		overflow-wrap: anywhere;
 	}
 
@@ -455,7 +455,7 @@
 		font-family: var(--font-mono, ui-monospace, monospace);
 		font-size: 0.66rem;
 		letter-spacing: 0.04em;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.curation__actions {

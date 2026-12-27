@@ -1,7 +1,7 @@
 ---
 title: 'Jimmy Carter: An In-Depth Enneagram Type 2 Analysis'
 meta_title: "Why Jimmy Carter's Humility Cost Him the Presidency"
-description: "Was Jimmy Carter a failed president or the greatest ex-president? How Enneagram Type 2, the servant's need to be needed, drove his rise, fall, and redemption."
+description: "Was Jimmy Carter a failed president or the greatest ex-president? How Type 2, the servant's need to be needed, drove his rise, fall, and redemption."
 persona_title: The Servant President
 author: DJ Wayne
 date: '2023-03-09'

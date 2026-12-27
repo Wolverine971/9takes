@@ -1,6 +1,6 @@
 ---
 title: 'Enneagram Books, Websites, Podcasts & Influencers'
-description: 'The definitive guide to Enneagram resources: 60+ vetted books, podcasts, YouTube channels, apps, certification programs, and online communities for every learning style.'
+description: 'The definitive guide to Enneagram resources: 60+ vetted books, podcasts, YouTube channels, apps, certification programs and online communities.'
 author: 'DJ Wayne'
 date: '2023-04-01'
 loc: 'https://9takes.com/enneagram-corner/enneagram-books-websites-podcasts'
@@ -816,7 +816,7 @@ For a zero-cost deep dive: read the type descriptions on the Enneagram Institute
 	/* Streetlamp V5 — warm, theme-aware resource furniture. */
 
 	a:hover {
-		color: var(--lamp-light) !important;
+		color: var(--highlight-light) !important;
 	}
 
 	/* Social media icons - make white for dark theme */
@@ -832,21 +832,21 @@ For a zero-cost deep dive: read the type descriptions on the Enneagram Institute
 
 	/* Resource cards */
 	.resource-card {
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 12px;
 		padding: 1.5rem;
 		margin-bottom: 1.5rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		transition: background-color 0.2s, border-color 0.2s;
 	}
 
 	.resource-card:hover {
-		background: var(--stone-mid);
-		border-color: color-mix(in srgb, var(--lamp-glow) 38%, var(--stone-edge));
+		background: var(--surface-raised);
+		border-color: color-mix(in srgb, var(--highlight) 38%, var(--rule-solid));
 	}
 
 	.resource-card h3 {
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-top: 0;
 		border-bottom: none !important;
 	}
@@ -860,9 +860,9 @@ For a zero-cost deep dive: read the type descriptions on the Enneagram Institute
 	/* Tag styling */
 	.tag {
 		display: inline-block;
-		background: var(--lamp-soft);
-		color: var(--lamp-glow);
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 32%, transparent);
+		background: var(--accent-wash);
+		color: var(--highlight);
+		border: 1px solid color-mix(in srgb, var(--highlight) 32%, transparent);
 		border-radius: 9999px;
 		font-size: 0.875rem;
 		font-weight: 500;
@@ -884,30 +884,30 @@ For a zero-cost deep dive: read the type descriptions on the Enneagram Institute
 	}
 
 	.tag-spiritual {
-		background: var(--lamp-soft);
-		color: var(--lamp-glow);
-		border-color: color-mix(in srgb, var(--lamp-glow) 32%, transparent);
+		background: var(--accent-wash);
+		color: var(--highlight);
+		border-color: color-mix(in srgb, var(--highlight) 32%, transparent);
 	}
 
 	.tag-professional {
-		background: var(--data-teal-rgba);
-		color: var(--data-cyan);
-		border-color: color-mix(in srgb, var(--data-teal) 38%, transparent);
+		background: var(--data-wash);
+		color: var(--highlight);
+		border-color: color-mix(in srgb, var(--data-accent) 38%, transparent);
 	}
 
 	/* Tooltip styling - Solo Leveling dark theme */
 	.tooltip {
 		position: relative;
 		display: inline-block;
-		border-bottom: 1px dotted var(--stone-edge);
+		border-bottom: 1px dotted var(--rule-solid);
 		cursor: help;
 	}
 
 	.tooltip .tooltip-text {
 		visibility: hidden;
 		width: 200px;
-		background: var(--stone-mid);
-		color: var(--ink-bright);
+		background: var(--surface-raised);
+		color: var(--text);
 		text-align: center;
 		border-radius: 8px;
 		padding: 0.75rem;
@@ -919,7 +919,7 @@ For a zero-cost deep dive: read the type descriptions on the Enneagram Institute
 		opacity: 0;
 		transition: opacity 0.3s;
 		font-size: 0.875rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		box-shadow: var(--shadow-md);
 	}
 
@@ -937,26 +937,26 @@ For a zero-cost deep dive: read the type descriptions on the Enneagram Institute
 	}
 
 	.influencer-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 12px;
 		padding: 1.25rem;
 		transition: background-color 0.2s, border-color 0.2s;
 
 		&:hover {
-			background: var(--stone-mid);
-			border-color: color-mix(in srgb, var(--lamp-glow) 38%, var(--stone-edge));
+			background: var(--surface-raised);
+			border-color: color-mix(in srgb, var(--highlight) 38%, var(--rule-solid));
 		}
 
 		h4 {
-			color: var(--ink-bright);
+			color: var(--text);
 			margin: 0 0 0.75rem;
 			font-size: 1.1rem;
 			font-weight: 700;
 		}
 
 		p {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.9rem;
 			line-height: 1.6;
 			margin: 0 0 0.75rem;
@@ -967,10 +967,10 @@ For a zero-cost deep dive: read the type descriptions on the Enneagram Institute
 		}
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 
 			&:hover {
-				color: var(--lamp-light) !important;
+				color: var(--highlight-light) !important;
 			}
 		}
 	}
@@ -984,27 +984,27 @@ For a zero-cost deep dive: read the type descriptions on the Enneagram Institute
 	}
 
 	.influencer-item {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
-		border-left: 4px solid var(--lamp-glow);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
+		border-left: 4px solid var(--highlight);
 		border-radius: 8px;
 		padding: 1rem 1.25rem;
 		transition: background-color 0.2s, border-color 0.2s;
 
 		&:hover {
-			background: var(--stone-mid);
-			border-color: color-mix(in srgb, var(--lamp-glow) 38%, var(--stone-edge));
+			background: var(--surface-raised);
+			border-color: color-mix(in srgb, var(--highlight) 38%, var(--rule-solid));
 		}
 
 		h4 {
-			color: var(--ink-bright);
+			color: var(--text);
 			margin: 0 0 0.5rem;
 			font-size: 1rem;
 			font-weight: 600;
 		}
 
 		p {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.9rem;
 			line-height: 1.6;
 			margin: 0 0 0.5rem;
@@ -1015,10 +1015,10 @@ For a zero-cost deep dive: read the type descriptions on the Enneagram Institute
 		}
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 
 			&:hover {
-				color: var(--lamp-light) !important;
+				color: var(--highlight-light) !important;
 			}
 		}
 	}

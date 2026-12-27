@@ -24,9 +24,9 @@
 	const statusColors: Record<string, string> = {
 		draft: 'var(--warning)',
 		active: 'var(--success)',
-		paused: 'var(--ink-dim)',
-		processing: 'var(--lamp-glow)',
-		completed: 'var(--data-teal)',
+		paused: 'var(--text-faint)',
+		processing: 'var(--highlight)',
+		completed: 'var(--data-accent)',
 		exited: 'var(--warning)',
 		errored: 'var(--error)',
 		unsubscribed: 'var(--warning)'
@@ -115,7 +115,7 @@
 				<div class="status-row">
 					<span
 						class="status-dot"
-						style="background: {statusColors[sequence.status] || 'var(--ink-dim)'}"
+						style="background: {statusColors[sequence.status] || 'var(--text-faint)'}"
 					></span>
 					<span>{sequence.display_name}</span>
 				</div>
@@ -322,7 +322,7 @@
 		width: min(100% - 2rem, 1500px);
 		margin: 0 auto;
 		padding: 2rem 0 4rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.page-header,
@@ -346,7 +346,7 @@
 
 	.eyebrow {
 		margin: 0 0 0.25rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 0.75rem;
 		font-weight: 700;
 		text-transform: uppercase;
@@ -379,26 +379,26 @@
 	.inline-warning,
 	.save-scope,
 	.preview-meta span {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.5;
 	}
 
 	.header-actions a {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 	}
 
 	.header-actions a {
 		padding: 0.55rem 0.75rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.25rem;
 	}
 
 	.notice,
 	.section,
 	.status-tile {
-		border: 1px solid var(--stone-warm);
-		background: var(--stone-warm);
+		border: 1px solid var(--surface);
+		background: var(--surface);
 	}
 
 	.notice,
@@ -434,7 +434,7 @@
 
 	.status-tile span {
 		font-size: 0.85rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.status-dot {
@@ -465,7 +465,7 @@
 	}
 
 	label span {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.82rem;
 		font-weight: 650;
 	}
@@ -474,10 +474,10 @@
 	select,
 	textarea {
 		width: 100%;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		font: inherit;
 	}
 
@@ -499,7 +499,7 @@
 		padding: 0 0.9rem;
 		border: 0;
 		border-radius: 0.25rem;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: var(--text-on-primary);
 		font-weight: 700;
 		cursor: pointer;
@@ -545,14 +545,14 @@
 		display: grid;
 		gap: 0.25rem;
 		padding: 0.85rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.25rem;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.schedule-item span,
 	.schedule-item small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.schedule-item small {
@@ -581,19 +581,19 @@
 		height: auto;
 		min-height: 3.4rem;
 		padding: 0.7rem;
-		border: 1px solid var(--stone-warm);
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		border: 1px solid var(--surface);
+		background: var(--bg);
+		color: var(--text);
 		text-align: left;
 	}
 
 	.step-nav button.active {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.step-nav small {
 		display: block;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.editor-heading {
@@ -604,7 +604,7 @@
 
 	.editor-heading p span {
 		display: block;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.preview-panel {
@@ -618,17 +618,17 @@
 		display: grid;
 		gap: 0.2rem;
 		padding: 0.8rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.25rem;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	iframe {
 		width: 100%;
 		min-height: 46rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--marble-pure);
+		background: var(--text);
 	}
 
 	@media (max-width: 1100px) {

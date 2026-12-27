@@ -199,9 +199,9 @@
 	.description {
 		margin: 0 0 0.5rem 0;
 		padding: 0 0 0.5rem 0;
-		border-bottom: 1px solid var(--stone-warm, var(--stone-warm));
+		border-bottom: 1px solid var(--surface, var(--surface));
 		line-height: 1.4;
-		color: var(--ink-mid, var(--ink-mid));
+		color: var(--text-muted, var(--text-muted));
 	}
 
 	.meta-row {
@@ -221,13 +221,13 @@
 		font-size: 0.5625rem;
 		text-transform: uppercase;
 		letter-spacing: 0.025em;
-		color: var(--ink-dim, var(--ink-dim));
+		color: var(--text-faint, var(--text-faint));
 		font-weight: 500;
 	}
 
 	.meta-value {
 		font-size: 0.6875rem;
-		color: var(--ink-mid, var(--ink-mid));
+		color: var(--text-muted, var(--text-muted));
 	}
 
 	.actions {
@@ -251,11 +251,11 @@
 		transition: all 0.15s ease;
 
 		&.primary {
-			background: var(--lamp-soft);
-			color: var(--lamp-glow);
+			background: var(--accent-wash);
+			color: var(--highlight);
 
 			&:hover {
-				background: color-mix(in srgb, var(--lamp-glow) 18%, transparent);
+				background: color-mix(in srgb, var(--highlight) 18%, transparent);
 			}
 		}
 
@@ -278,12 +278,12 @@
 		}
 
 		&.toggle {
-			background: var(--stone-warm, var(--stone-warm));
-			color: var(--ink-dim, var(--ink-dim));
+			background: var(--surface, var(--surface));
+			color: var(--text-faint, var(--text-faint));
 
 			&:hover {
-				background: var(--lamp-soft);
-				color: var(--ink-mid, var(--ink-mid));
+				background: var(--accent-wash);
+				color: var(--text-muted, var(--text-muted));
 			}
 		}
 	}
@@ -297,9 +297,9 @@
 	.details-panel {
 		margin-top: 0.5rem;
 		padding: 0.5rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.25rem;
-		border: 1px solid var(--stone-warm, var(--stone-warm));
+		border: 1px solid var(--surface, var(--surface));
 		max-height: 150px;
 		overflow-y: auto;
 	}
@@ -315,22 +315,22 @@
 		flex-direction: column;
 		gap: 0;
 		padding: 0.25rem;
-		background: var(--stone-warm, var(--stone-warm));
+		background: var(--surface, var(--surface));
 		border-radius: 0.25rem;
-		border: 1px solid var(--stone-warm, var(--stone-warm));
+		border: 1px solid var(--surface, var(--surface));
 	}
 
 	.detail-label {
 		font-size: 0.5rem;
 		text-transform: uppercase;
 		letter-spacing: 0.025em;
-		color: var(--ink-dim, var(--ink-dim));
+		color: var(--text-faint, var(--text-faint));
 		font-weight: 500;
 	}
 
 	.detail-value {
 		font-size: 0.625rem;
-		color: var(--ink-mid, var(--ink-mid));
+		color: var(--text-muted, var(--text-muted));
 		word-break: break-word;
 		line-height: 1.3;
 	}
@@ -338,7 +338,7 @@
 	// Scrollbar styling
 	.details-panel {
 		scrollbar-width: thin;
-		scrollbar-color: var(--stone-warm, var(--stone-warm)) transparent;
+		scrollbar-color: var(--surface, var(--surface)) transparent;
 
 		&::-webkit-scrollbar {
 			width: 3px;
@@ -349,7 +349,7 @@
 		}
 
 		&::-webkit-scrollbar-thumb {
-			background-color: var(--stone-warm, var(--stone-warm));
+			background-color: var(--surface, var(--surface));
 			border-radius: 9999px;
 		}
 	}

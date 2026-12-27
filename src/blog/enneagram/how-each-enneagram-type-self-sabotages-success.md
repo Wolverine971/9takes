@@ -1,6 +1,6 @@
 ---
 title: 'How Each Enneagram Type Self-Sabotages Success (And How to Stop)'
-description: "You can see the pattern happening and still can't stop it. Each Enneagram type has a specific self-sabotage loop wired in childhood. Here's yours, and how to interrupt it."
+description: "You can see the pattern happening and still can't stop it. Each Enneagram type has its own self-sabotage loop. Here's yours, and how to interrupt it."
 author: 'DJ Wayne'
 date: '2025-12-04'
 loc: 'https://9takes.com/enneagram-corner/how-each-enneagram-type-self-sabotages-success'

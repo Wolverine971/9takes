@@ -1,7 +1,7 @@
 ---
 title: 'Enneagram Type 7: Enthusiast - The Possibility Engine'
 meta_title: "Why You Can't Stop Chasing the Next Thing (Type 7 Restlessness)"
-description: "Can't stop planning the next adventure before finishing this one? That's Type 7. Learn why stillness feels threatening, why you chase possibilities endlessly, and how to find depth in the present."
+description: "Can't stop planning the next adventure before finishing this one? That's Type 7. Why stillness feels threatening, and how to find depth in the present."
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-7'

@@ -437,17 +437,17 @@
 
 <style lang="scss">
 	.resource-editor-page {
-		--resource-accent: var(--lamp-glow);
-		--resource-accent-strong: color-mix(in srgb, var(--lamp-glow) 28%, var(--stone-warm));
-		--resource-accent-soft: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		--resource-surface-border: color-mix(in srgb, var(--lamp-glow) 12%, var(--stone-warm));
-		--resource-surface-border-strong: color-mix(in srgb, var(--lamp-glow) 22%, var(--stone-warm));
-		--resource-surface: color-mix(in srgb, var(--stone-warm) 94%, var(--night-deep));
-		--resource-surface-muted: color-mix(in srgb, var(--stone-warm) 84%, var(--night-deep));
-		--resource-surface-deep: color-mix(in srgb, var(--night-deep) 66%, var(--stone-warm));
-		--resource-hero-top: color-mix(in srgb, var(--stone-warm) 92%, var(--night-deep));
-		--resource-hero-bottom: color-mix(in srgb, var(--stone-warm) 76%, var(--night-deep));
-		--resource-shadow: 0 20px 40px color-mix(in srgb, var(--night-deep) 20%, transparent);
+		--resource-accent: var(--highlight);
+		--resource-accent-strong: color-mix(in srgb, var(--highlight) 28%, var(--surface));
+		--resource-accent-soft: color-mix(in srgb, var(--highlight) 12%, transparent);
+		--resource-surface-border: color-mix(in srgb, var(--highlight) 12%, var(--surface));
+		--resource-surface-border-strong: color-mix(in srgb, var(--highlight) 22%, var(--surface));
+		--resource-surface: color-mix(in srgb, var(--surface) 94%, var(--bg));
+		--resource-surface-muted: color-mix(in srgb, var(--surface) 84%, var(--bg));
+		--resource-surface-deep: color-mix(in srgb, var(--bg) 66%, var(--surface));
+		--resource-hero-top: color-mix(in srgb, var(--surface) 92%, var(--bg));
+		--resource-hero-bottom: color-mix(in srgb, var(--surface) 76%, var(--bg));
+		--resource-shadow: 0 20px 40px color-mix(in srgb, var(--bg) 20%, transparent);
 		--resource-warning: var(--warning);
 		display: flex;
 		flex-direction: column;
@@ -483,7 +483,7 @@
 	.back-btn {
 		border: 1px solid var(--resource-surface-border);
 		background: var(--resource-surface-muted);
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		border-radius: 999px;
 		padding: 0.65rem 0.9rem;
 		cursor: pointer;
@@ -492,7 +492,7 @@
 			color 0.2s ease;
 
 		&:hover {
-			color: var(--ink-bright);
+			color: var(--text);
 			border-color: var(--resource-surface-border-strong);
 		}
 	}
@@ -517,7 +517,7 @@
 
 	.page-subtitle {
 		margin: 0.45rem 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		max-width: 42rem;
 	}
 
@@ -556,7 +556,7 @@
 	.ghost-btn {
 		border: 1px solid var(--resource-surface-border);
 		background: var(--resource-surface-muted);
-		color: var(--ink-bright);
+		color: var(--text);
 		padding: 0.72rem 1rem;
 		text-decoration: none;
 		cursor: pointer;
@@ -569,14 +569,14 @@
 
 	.primary-btn {
 		border: none;
-		background: linear-gradient(135deg, var(--lamp-glow), var(--lamp-glow));
+		background: linear-gradient(135deg, var(--highlight), var(--highlight));
 		color: white;
 		padding: 0.78rem 1.1rem;
 		cursor: pointer;
 
 		&:hover:not(:disabled) {
 			transform: translateY(-1px);
-			box-shadow: 0 12px 24px color-mix(in srgb, var(--lamp-glow) 24%, transparent);
+			box-shadow: 0 12px 24px color-mix(in srgb, var(--highlight) 24%, transparent);
 		}
 	}
 
@@ -614,7 +614,7 @@
 		}
 
 		span:last-child {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.86rem;
 		}
 	}
@@ -636,14 +636,14 @@
 		flex: 1;
 		border: 1px solid var(--resource-surface-border);
 		background: var(--resource-surface);
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		padding: 0.72rem 0.95rem;
 		cursor: pointer;
 
 		&.active {
 			border-color: var(--resource-surface-border-strong);
 			background: var(--resource-accent-soft);
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 	}
 
@@ -679,7 +679,7 @@
 
 		p {
 			margin: 0;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.92rem;
 		}
 	}
@@ -699,7 +699,7 @@
 		span {
 			font-size: 0.82rem;
 			font-weight: 600;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 
@@ -714,7 +714,7 @@
 		border: 1px solid var(--resource-surface-border);
 		border-radius: 0.625rem;
 		background: var(--resource-surface-muted);
-		color: var(--ink-bright);
+		color: var(--text);
 		padding: 0.85rem 0.95rem;
 		font: inherit;
 	}
@@ -729,7 +729,7 @@
 	select:focus {
 		outline: none;
 		border-color: var(--resource-surface-border-strong);
-		box-shadow: 0 0 0 0.18rem color-mix(in srgb, var(--lamp-glow) 14%, transparent);
+		box-shadow: 0 0 0 0.18rem color-mix(in srgb, var(--highlight) 14%, transparent);
 	}
 
 	.slug-row {
@@ -784,14 +784,14 @@
 		span {
 			margin-top: 0.25rem;
 			font-size: 0.85rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 
 	.note-list {
 		margin: 0;
 		padding-left: 1rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 
 		li + li {
 			margin-top: 0.55rem;
@@ -833,7 +833,7 @@
 
 		span,
 		small {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.82rem;
 			margin-top: 0.25rem;
 		}
@@ -849,7 +849,7 @@
 		padding: 0.45rem 0.7rem;
 		border-radius: 999px;
 		background: color-mix(in srgb, var(--resource-warning) 14%, transparent);
-		color: color-mix(in srgb, var(--resource-warning) 72%, var(--ink-bright));
+		color: color-mix(in srgb, var(--resource-warning) 72%, var(--text));
 		font-size: 0.78rem;
 		font-weight: 600;
 	}
@@ -857,7 +857,7 @@
 	.resource-preview {
 		padding: 1.5rem;
 		border-radius: 16px;
-		background: color-mix(in srgb, var(--stone-warm) 76%, var(--night-deep));
+		background: color-mix(in srgb, var(--surface) 76%, var(--bg));
 		border: 1px solid var(--resource-surface-border);
 		line-height: 1.75;
 
@@ -906,7 +906,7 @@
 			padding: 0.95rem 1rem;
 			border-left: 3px solid var(--resource-accent);
 			background: color-mix(in srgb, var(--resource-accent) 10%, transparent);
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 
 		:global(pre),
@@ -915,13 +915,13 @@
 		}
 
 		:global(code) {
-			background: color-mix(in srgb, var(--night-deep) 72%, var(--stone-warm));
+			background: color-mix(in srgb, var(--bg) 72%, var(--surface));
 			padding: 0.14rem 0.34rem;
 			border-radius: 0.25rem;
 		}
 
 		:global(pre) {
-			background: color-mix(in srgb, var(--night-deep) 82%, var(--stone-warm));
+			background: color-mix(in srgb, var(--bg) 82%, var(--surface));
 			padding: 1rem;
 			border-radius: 0.625rem;
 			overflow-x: auto;
@@ -957,7 +957,7 @@
 
 	.empty-note {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	@media (max-width: 1100px) {

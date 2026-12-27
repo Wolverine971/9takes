@@ -2,7 +2,7 @@
 title: "Robert Pattinson: The Bond Who Doesn't Feel Real"
 meta_title: "Robert Pattinson Personality Type: Why He Said Yes to Bond"
 persona_title: "The Disappearing Act"
-description: 'Robert Pattinson spent two decades disappearing: car trunks, unrecognizable roles, made-up interview stories. Now he is James Bond. Inside his Enneagram Type 4.'
+description: 'Robert Pattinson spent two decades disappearing: car trunks, unrecognizable roles, made-up stories. Now he is James Bond. Inside his Enneagram Type 4.'
 author: 'DJ Wayne'
 date: '2025-03-24'
 loc: 'https://9takes.com/personality-analysis/robert-pattinson'

@@ -1,6 +1,6 @@
 ---
 title: 'Online Dating, Decoded: A Guide for Real Connection'
-description: "Online dating is two completely different games for men and women. Here's what each side needs to know — including what she's actually thinking when she looks at your profile."
+description: "Online dating is two completely different games for men and women. What each side needs to know, including what she's thinking when she sees your profile."
 author: 'DJ Wayne'
 date: '2026-04-07'
 loc: 'https://9takes.com/enneagram-corner/enneagram-online-dating-guide'

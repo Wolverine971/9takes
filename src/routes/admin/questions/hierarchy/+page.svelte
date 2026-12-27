@@ -69,12 +69,12 @@
 	.header-content h1 {
 		font-size: 1.75rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 0.5rem 0;
 	}
 
 	.subtitle {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.9rem;
 		margin: 0;
 	}
@@ -89,8 +89,8 @@
 		flex-direction: column;
 		align-items: center;
 		padding: 0.625rem 1rem;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		min-width: 90px;
 	}
@@ -98,20 +98,20 @@
 	.stat-value {
 		font-size: 1.375rem;
 		font-weight: 700;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.stat-label {
 		font-size: 0.65rem;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
 	}
 
 	.hierarchy-container {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		overflow: hidden;
 	}
@@ -140,12 +140,12 @@
 	.empty-state h3 {
 		font-size: 1.1rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 0.375rem 0;
 	}
 
 	.empty-state p {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 		font-size: 0.875rem;
 	}

@@ -68,8 +68,8 @@ describe('semantic contrast tokens', () => {
 		expect(contrast(token(darkTokens, 'text'), token(darkTokens, 'accent'))).toBeGreaterThanOrEqual(
 			4.5
 		);
-		// Legacy aliases that components still use as text must stay readable.
-		for (const name of ['lamp-deep', 'data-teal']) {
+		// Supporting shades that components use as text must stay readable.
+		for (const name of ['highlight-deep', 'data-accent']) {
 			expect(
 				contrast(token(darkTokens, name), token(darkTokens, 'surface'))
 			).toBeGreaterThanOrEqual(4.5);

@@ -111,19 +111,19 @@
 <style lang="scss">
 	.people-wall-page {
 		min-height: 100vh;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 	}
 
 	.hero {
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 		background:
 			radial-gradient(
 				circle at 18% 0%,
-				color-mix(in srgb, var(--lamp-glow) 14%, transparent),
+				color-mix(in srgb, var(--highlight) 14%, transparent),
 				transparent 52%
 			),
-			var(--night-mid);
+			var(--bg-alt);
 	}
 
 	.hero-inner,
@@ -141,19 +141,19 @@
 		display: block;
 		width: fit-content;
 		margin-bottom: 28px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 14px;
 		text-decoration: none;
 	}
 
 	.back-link:hover,
 	.back-link:focus-visible {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.back-link:focus-visible,
 	.person-card:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 3px;
 	}
 
@@ -176,7 +176,7 @@
 	.hero-inner > p {
 		max-width: 760px;
 		margin-top: 22px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 18px;
 		line-height: 1.6;
 	}
@@ -189,7 +189,7 @@
 	}
 
 	.hero-note {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: var(--font-mono);
 		font-size: 12px;
 		line-height: 1.5;
@@ -217,7 +217,7 @@
 	.map-heading p,
 	.closing p {
 		margin-top: 16px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 17px;
 		line-height: 1.6;
 	}
@@ -229,7 +229,7 @@
 
 	.type-row {
 		padding-top: 22px;
-		border-top: 1px solid color-mix(in srgb, var(--type-color) 58%, var(--stone-edge));
+		border-top: 1px solid color-mix(in srgb, var(--type-color) 58%, var(--rule-solid));
 	}
 
 	.type-heading {
@@ -252,7 +252,7 @@
 	}
 
 	.type-heading h3 {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 14px;
 		font-weight: 500;
 		text-align: right;
@@ -271,18 +271,18 @@
 		min-width: 0;
 		min-height: 148px;
 		overflow: hidden;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-top: 3px solid var(--type-color);
 		border-radius: 1rem;
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 		text-decoration: none;
 	}
 
 	.person-media {
 		position: relative;
 		min-width: 0;
-		border-right: 1px solid var(--stone-edge);
+		border-right: 1px solid var(--rule-solid);
 		overflow: hidden;
 	}
 
@@ -306,7 +306,7 @@
 	}
 
 	.person-name {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 18px;
 		font-weight: 700;
 		line-height: 1.18;
@@ -315,7 +315,7 @@
 	}
 
 	.person-title {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 12.5px;
 		line-height: 1.35;
 		overflow-wrap: anywhere;
@@ -323,12 +323,12 @@
 
 	.person-card:hover {
 		border-color: var(--type-color);
-		background: var(--stone-mid);
+		background: var(--surface-raised);
 	}
 
 	.closing {
-		border-top: 1px solid var(--stone-edge);
-		background: var(--night-mid);
+		border-top: 1px solid var(--rule-solid);
+		background: var(--bg-alt);
 	}
 
 	.closing-inner {
@@ -427,7 +427,7 @@
 			width: 100%;
 			aspect-ratio: 3 / 4;
 			border-right: 0;
-			border-bottom: 1px solid var(--stone-edge);
+			border-bottom: 1px solid var(--rule-solid);
 		}
 
 		.person-copy {

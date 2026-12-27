@@ -2,7 +2,7 @@
 title: >-
   Jimmy Fallon: Enneagram Type 7 and the Comedian Who Can't Sit in Silence
 meta_title: Why Jimmy Fallon Can't Let a Room Go Quiet
-description: 'Why does Jimmy Fallon laugh at his own jokes and refuse to let a room go quiet? His Enneagram Type 7 turns relentless delight into a shield against silence.'
+description: 'Why does Jimmy Fallon laugh at his own jokes and refuse to let a room go quiet? His Type 7 turns relentless delight into a shield against silence.'
 persona_title: Late Night's Grinning Escape Artist
 author: DJ Wayne
 date: '2024-05-07'

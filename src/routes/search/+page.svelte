@@ -390,26 +390,26 @@
 	}
 
 	.search-page {
-		--search-panel-bg: var(--stone-warm);
-		--search-panel-hover-bg: color-mix(in srgb, var(--stone-warm) 88%, var(--lamp-soft));
-		--search-panel-border: var(--stone-edge);
-		--search-control-bg: var(--night-deep);
-		--search-control-border: color-mix(in srgb, var(--lamp-glow) 16%, var(--stone-edge));
-		--search-control-focus: color-mix(in srgb, var(--lamp-glow) 42%, var(--stone-edge));
-		--search-chip-bg: color-mix(in srgb, var(--stone-mid) 72%, var(--stone-warm));
+		--search-panel-bg: var(--surface);
+		--search-panel-hover-bg: color-mix(in srgb, var(--surface) 88%, var(--accent-wash));
+		--search-panel-border: var(--rule-solid);
+		--search-control-bg: var(--bg);
+		--search-control-border: color-mix(in srgb, var(--highlight) 16%, var(--rule-solid));
+		--search-control-focus: color-mix(in srgb, var(--highlight) 42%, var(--rule-solid));
+		--search-chip-bg: color-mix(in srgb, var(--surface-raised) 72%, var(--surface));
 		--search-shadow: var(--shadow-sm);
-		--source-library: var(--lamp-glow);
-		--source-personality: var(--data-teal);
+		--source-library: var(--highlight);
+		--source-personality: var(--data-accent);
 		--source-question: var(--type-7-color);
 
 		min-height: 100vh;
 		background:
 			radial-gradient(
 				circle at top,
-				color-mix(in srgb, var(--lamp-glow) 10%, transparent),
+				color-mix(in srgb, var(--highlight) 10%, transparent),
 				transparent 32%
 			),
-			linear-gradient(180deg, var(--night-deep) 0%, var(--night-deep) 100%);
+			linear-gradient(180deg, var(--bg) 0%, var(--bg) 100%);
 		padding: 1.5rem 1rem 4rem;
 	}
 
@@ -434,7 +434,7 @@
 		font-size: 0.74rem;
 		letter-spacing: 0.16em;
 		text-transform: uppercase;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		margin: 0 0 0.7rem;
 	}
 
@@ -444,14 +444,14 @@
 		font-size: clamp(2rem, 4vw, 3.25rem);
 		line-height: 1.04;
 		letter-spacing: -0.03em;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.hero-description {
 		margin: 1rem 0 0;
 		font-size: 1.05rem;
 		line-height: 1.7;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		max-width: 60ch;
 	}
 
@@ -484,7 +484,7 @@
 		text-decoration: none;
 		background: var(--search-control-bg);
 		border: 1px solid transparent;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		transition:
 			transform 180ms ease,
 			border-color 180ms ease,
@@ -493,7 +493,7 @@
 
 	.scope-pill span {
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.scope-pill small {
@@ -504,7 +504,7 @@
 	.scope-pill.is-active {
 		transform: translateY(-1px);
 		border-color: var(--search-control-focus);
-		background: color-mix(in srgb, var(--lamp-soft) 70%, var(--search-control-bg));
+		background: color-mix(in srgb, var(--accent-wash) 70%, var(--search-control-bg));
 	}
 
 	.search-form {
@@ -524,7 +524,7 @@
 		border-radius: 10px;
 		border: 1px solid var(--search-control-border);
 		background: var(--search-control-bg);
-		color: var(--ink-bright);
+		color: var(--text);
 		font: inherit;
 	}
 
@@ -534,30 +534,30 @@
 	}
 
 	.query-row input::placeholder {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.query-row input:focus,
 	.filter-grid select:focus {
 		border-color: var(--search-control-focus);
-		outline: 3px solid color-mix(in srgb, var(--lamp-glow) 14%, transparent);
+		outline: 3px solid color-mix(in srgb, var(--highlight) 14%, transparent);
 		outline-offset: 0;
 	}
 
 	.query-row button {
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 35%, transparent);
+		border: 1px solid color-mix(in srgb, var(--highlight) 35%, transparent);
 		border-radius: 16px;
 		padding: 0 1.2rem;
 		font: inherit;
 		font-weight: 700;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: var(--text-on-primary);
 		box-shadow: var(--glow-sm);
 		cursor: pointer;
 	}
 
 	.query-row button:hover {
-		background: var(--lamp-light);
+		background: var(--highlight-light);
 	}
 
 	.filter-grid {
@@ -574,7 +574,7 @@
 	.filter-grid span {
 		font-size: 0.82rem;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.filter-grid select {
@@ -588,7 +588,7 @@
 		justify-content: space-between;
 		gap: 1rem;
 		font-size: 0.95rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.active-query-row p {
@@ -602,7 +602,7 @@
 	}
 
 	.clear-link {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-weight: 600;
 	}
 
@@ -618,17 +618,17 @@
 	.message-card h2 {
 		margin: 0 0 0.65rem;
 		font-size: 1.45rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.message-card p {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.7;
 	}
 
 	.message-error {
-		border-color: color-mix(in srgb, var(--error) 26%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--error) 26%, var(--rule-solid));
 	}
 
 	.sample-query-row {
@@ -644,7 +644,7 @@
 		border-radius: 999px;
 		border: 1px solid var(--search-control-border);
 		background: var(--search-chip-bg);
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.sample-chip {
@@ -666,7 +666,7 @@
 
 	.results-summary {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.results-list {
@@ -711,9 +711,9 @@
 		font-weight: 700;
 		text-transform: uppercase;
 		letter-spacing: 0.08em;
-		background: color-mix(in srgb, var(--source-tone) 12%, var(--stone-warm));
-		color: color-mix(in srgb, var(--source-tone) 74%, var(--ink-bright));
-		border: 1px solid color-mix(in srgb, var(--source-tone) 30%, var(--stone-edge));
+		background: color-mix(in srgb, var(--source-tone) 12%, var(--surface));
+		color: color-mix(in srgb, var(--source-tone) 74%, var(--text));
+		border: 1px solid color-mix(in srgb, var(--source-tone) 30%, var(--rule-solid));
 	}
 
 	.badge-library {
@@ -732,7 +732,7 @@
 		margin: 0;
 		font-size: 1.35rem;
 		line-height: 1.25;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.result-description,
@@ -742,16 +742,16 @@
 	}
 
 	.result-description {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.result-headline {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.result-headline :global(mark) {
-		background: var(--lamp-soft);
-		color: var(--ink-bright);
+		background: var(--accent-wash);
+		color: var(--text);
 		padding: 0.05rem 0.22rem;
 		border-radius: 0.25rem;
 	}
@@ -771,8 +771,8 @@
 	}
 
 	.page-link {
-		background: color-mix(in srgb, var(--stone-mid) 62%, var(--stone-warm));
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--surface-raised) 62%, var(--surface));
+		color: var(--text);
 		font-weight: 600;
 	}
 
@@ -781,7 +781,7 @@
 	}
 
 	.page-status {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	@media (max-width: 820px) {

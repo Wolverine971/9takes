@@ -82,7 +82,7 @@
 <style>
 	.reply-page {
 		min-height: 100vh;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.reply-container {
@@ -104,14 +104,14 @@
 	.reply-photo {
 		width: 4rem;
 		height: 4rem;
-		border: 2px solid color-mix(in srgb, var(--lamp-glow) 55%, var(--stone-edge));
+		border: 2px solid color-mix(in srgb, var(--highlight) 55%, var(--rule-solid));
 		border-radius: 999px;
 		object-fit: cover;
 	}
 
 	.reply-eyebrow {
 		margin: 0;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 0.75rem;
 		font-weight: 700;
 		letter-spacing: 0.08em;
@@ -121,7 +121,7 @@
 	.reply-head h1,
 	.reply-card--empty h1 {
 		margin: 0.15rem 0 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-family: var(--font-display);
 		font-size: clamp(1.75rem, 6vw, 2.25rem);
 		line-height: 1.15;
@@ -129,7 +129,7 @@
 
 	.reply-date {
 		margin: 0.2rem 0 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.8125rem;
 	}
 
@@ -137,9 +137,9 @@
 		display: grid;
 		gap: 0.875rem;
 		padding: 1.5rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 	}
 
 	.reply-card audio {
@@ -149,23 +149,23 @@
 	.reply-card p,
 	.reply-original p {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.65;
 	}
 
 	.reply-card .reply-sign {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-weight: 700;
 	}
 
 	.reply-original {
 		padding: 1rem 1.25rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
 	}
 
 	.reply-original summary {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.875rem;
 		font-weight: 600;
 		cursor: pointer;
@@ -184,7 +184,7 @@
 
 	.reply-actions p {
 		margin: 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.9375rem;
 	}
 

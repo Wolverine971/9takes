@@ -5,9 +5,7 @@ head_term_exception: >-
   Preserve the ranking curiosity title; the exact Enneagram query is answered by
   the opening, type heading, description, and FAQ schema.
 persona_title: AI's Reluctant Prometheus
-description: >-
-  Dario Amodei keeps building the AI he warns about, then building checks around
-  himself. Why he is an Enneagram Type 6, down to his IPO's seven-founder vote.
+description: "Dario Amodei keeps building the AI he warns about, then building checks around himself. Why he's an Enneagram Type 6, down to his IPO's seven-founder vote."
 author: DJ Wayne
 date: '2026-03-23'
 loc: 'https://9takes.com/personality-analysis/dario-amodei'

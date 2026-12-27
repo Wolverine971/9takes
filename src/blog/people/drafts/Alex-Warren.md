@@ -2,7 +2,7 @@
 title: 'Alex Warren: An Enneagram Type 3 (The Achiever) Analysis'
 meta_title: 'Alex Warren Enneagram Type 3: Why Praise Feels False'
 persona_title: "Pop's Reassurance Machine"
-description: 'He makes anthems telling the world it will be alright. So why does Alex Warren believe the hate and call his own success a lie? An Enneagram Type 3 analysis.'
+description: 'He makes anthems telling the world it will be alright. So why does Alex Warren believe the hate and call his own success a lie? A Type 3 analysis.'
 author: 'DJ Wayne'
 date: '2026-07-27'
 loc: 'https://9takes.com/personality-analysis/Alex-Warren'

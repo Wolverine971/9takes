@@ -53,16 +53,16 @@
 			min-width: 0;
 			margin-bottom: 12px;
 			padding: 10px;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 16px;
 			background:
 				linear-gradient(
 					135deg,
-					color-mix(in srgb, var(--lamp-glow) 7%, transparent),
+					color-mix(in srgb, var(--highlight) 7%, transparent),
 					transparent 55%
 				),
-				var(--night-mid);
-			color: var(--ink-bright);
+				var(--bg-alt);
+			color: var(--text);
 		}
 
 		.route-rail-header {
@@ -80,7 +80,7 @@
 		}
 
 		.route-rail-header span {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			font-family: var(--font-mono);
 			font-size: 0.61rem;
 			font-weight: 700;
@@ -90,7 +90,7 @@
 
 		.route-rail-header strong {
 			overflow: hidden;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.7rem;
 			font-weight: 550;
 			text-overflow: ellipsis;
@@ -104,10 +104,10 @@
 			align-items: center;
 			gap: 6px;
 			padding: 0 10px;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: var(--stone-warm);
-			color: var(--ink-bright);
+			background: var(--surface);
+			color: var(--text);
 			font-size: 0.68rem;
 			font-weight: 700;
 			cursor: pointer;
@@ -136,17 +136,17 @@
 			padding: 4px 9px 4px 5px;
 			border: 1px solid transparent;
 			border-radius: 10px;
-			background: color-mix(in srgb, var(--stone-warm) 82%, transparent);
-			color: var(--ink-mid);
+			background: color-mix(in srgb, var(--surface) 82%, transparent);
+			color: var(--text-muted);
 			font-size: 0.68rem;
 			font-weight: 650;
 			text-decoration: none;
 		}
 
 		.route-rail-links a.active {
-			border-color: color-mix(in srgb, var(--lamp-glow) 48%, var(--stone-edge));
-			background: color-mix(in srgb, var(--lamp-glow) 10%, var(--stone-warm));
-			color: var(--ink-bright);
+			border-color: color-mix(in srgb, var(--highlight) 48%, var(--rule-solid));
+			background: color-mix(in srgb, var(--highlight) 10%, var(--surface));
+			color: var(--text);
 		}
 
 		.route-rail-icon {
@@ -156,13 +156,13 @@
 			flex: 0 0 28px;
 			place-items: center;
 			border-radius: 10px;
-			background: var(--night-deep);
-			color: var(--lamp-glow);
+			background: var(--bg);
+			color: var(--highlight);
 		}
 
 		:global(.mobile-route-rail .route-rail-header button:focus-visible),
 		:global(.mobile-route-rail .route-rail-links a:focus-visible) {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: 2px;
 		}
 	}

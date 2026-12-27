@@ -508,7 +508,7 @@ The blackpill downward spiral begins with real pain—rejection, bullying, lonel
 			font-weight: 700;
 			letter-spacing: 0.08em;
 			text-transform: uppercase;
-			color: var(--lamp-glow);
+			color: var(--highlight);
 		}
 
 		section {
@@ -518,30 +518,30 @@ The blackpill downward spiral begins with real pain—rejection, bullying, lonel
 		.core-thesis {
 			margin: 2rem 0;
 			padding: 1.25rem;
-			border: 1px solid color-mix(in srgb, var(--lamp-glow) 42%, var(--stone-edge));
-			border-left: 4px solid var(--lamp-glow);
+			border: 1px solid color-mix(in srgb, var(--highlight) 42%, var(--rule-solid));
+			border-left: 4px solid var(--highlight);
 			border-radius: 0 10px 10px 0;
-			background: color-mix(in srgb, var(--lamp-glow) 8%, var(--stone-warm));
+			background: color-mix(in srgb, var(--highlight) 8%, var(--surface));
 			font-size: clamp(1.1rem, 3vw, 1.35rem);
 			font-style: normal;
 		}
 
 		.core-thesis p {
 			margin: 0;
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 
 		.zero-sum-card,
 		.evidence-panel {
 			margin: 1.5rem 0;
 			padding: 1rem;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: var(--stone-warm);
+			background: var(--surface);
 		}
 
 		.zero-sum-card {
-			border-color: color-mix(in srgb, var(--lamp-glow) 35%, var(--stone-edge));
+			border-color: color-mix(in srgb, var(--highlight) 35%, var(--rule-solid));
 		}
 
 		.zero-sum-card p:last-child,
@@ -561,15 +561,15 @@ The blackpill downward spiral begins with real pain—rejection, bullying, lonel
 		.help-grid article {
 			min-width: 0;
 			padding: 1rem;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: var(--stone-warm);
+			background: var(--surface);
 		}
 
 		.three-gifts span {
 			font-family: var(--font-mono);
 			font-size: 0.7rem;
-			color: var(--data-cyan);
+			color: var(--highlight);
 		}
 
 		.three-gifts h3 {
@@ -582,15 +582,15 @@ The blackpill downward spiral begins with real pain—rejection, bullying, lonel
 			margin: 0;
 			font-size: 0.95rem;
 			line-height: 1.5;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 
 		.evidence-panel {
-			border-color: color-mix(in srgb, var(--data-teal) 42%, var(--stone-edge));
+			border-color: color-mix(in srgb, var(--data-accent) 42%, var(--rule-solid));
 		}
 
 		.evidence-panel .card-label {
-			color: var(--data-cyan);
+			color: var(--highlight);
 		}
 
 		.evidence-panel li {
@@ -604,9 +604,9 @@ The blackpill downward spiral begins with real pain—rejection, bullying, lonel
 			gap: 0.5rem;
 			margin: 1.75rem 0;
 			padding: 1rem;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: var(--night-deep);
+			background: var(--bg);
 			font-family: var(--font-mono);
 			font-size: 0.76rem;
 			line-height: 1.35;
@@ -616,12 +616,12 @@ The blackpill downward spiral begins with real pain—rejection, bullying, lonel
 		.loop-equation span {
 			padding: 0.45rem 0.6rem;
 			border-radius: 4px;
-			background: var(--stone-warm);
+			background: var(--surface);
 			text-align: center;
 		}
 
 		.loop-equation b {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 		}
 
 		.truth-ladder {
@@ -634,43 +634,43 @@ The blackpill downward spiral begins with real pain—rejection, bullying, lonel
 
 		.truth-ladder article {
 			padding: 1rem;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: var(--stone-warm);
+			background: var(--surface);
 		}
 
 		.truth-ladder article:last-child {
-			border-color: color-mix(in srgb, var(--error) 34%, var(--stone-edge));
+			border-color: color-mix(in srgb, var(--error) 34%, var(--rule-solid));
 		}
 
 		.truth-ladder article > p:not(.card-label) {
 			margin-bottom: 0.55rem;
 			font-size: 0.92rem;
 			line-height: 1.4;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 
 		.truth-ladder > div {
 			display: grid;
 			place-items: center;
-			color: var(--lamp-glow);
+			color: var(--highlight);
 		}
 
 		.defense-list {
 			padding: 1rem 1rem 1rem 2rem;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: var(--stone-warm);
+			background: var(--surface);
 		}
 
 		.closing-section {
 			margin-top: 3rem;
 			padding: clamp(1rem, 4vw, 2rem);
-			border: 1px solid color-mix(in srgb, var(--lamp-glow) 42%, var(--stone-edge));
+			border: 1px solid color-mix(in srgb, var(--highlight) 42%, var(--rule-solid));
 			border-radius: 16px;
 			background:
-				linear-gradient(135deg, color-mix(in srgb, var(--lamp-glow) 8%, transparent), transparent 55%),
-				var(--stone-warm);
+				linear-gradient(135deg, color-mix(in srgb, var(--highlight) 8%, transparent), transparent 55%),
+				var(--surface);
 		}
 
 		.closing-section h2 {

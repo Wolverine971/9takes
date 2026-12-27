@@ -51,11 +51,11 @@
 		font-size: 2rem;
 		font-weight: 400;
 		margin: 1rem;
-		color: var(--lamp-glow) !important;
+		color: var(--highlight) !important;
 		display: flex;
 		text-shadow:
-			-1px -1px 0 var(--lamp-glow),
-			1px -1px 0 var(--lamp-glow),
+			-1px -1px 0 var(--highlight),
+			1px -1px 0 var(--highlight),
 			-1px 1px 0 #000,
 			1px 1px 0 #000;
 	}

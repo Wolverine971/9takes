@@ -450,25 +450,25 @@
 		font-size: clamp(1.3rem, 2.4vw, 1.65rem);
 		font-weight: 700;
 		margin: 0 0 0.75rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 	h3 {
 		font-family: var(--font-display);
 		font-size: 1.1rem;
 		font-weight: 700;
 		margin: 0 0 0.5rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 	h4 {
 		font-family: var(--font-display);
 		font-size: 1rem;
 		font-weight: 700;
 		margin: 0.25rem 0 0.5rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 	p {
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0 0 0.75rem;
 		max-width: 720px;
 	}
@@ -476,23 +476,23 @@
 		margin: 0 0 1.25rem;
 	}
 	p.lede-sub {
-		color: var(--text-mist, var(--ink-mid));
+		color: var(--text-muted);
 		font-size: 0.95rem;
 		margin: 0 0 1rem;
 	}
 
 	/* ===== Caveat box ===== */
 	.caveat-box {
-		border: 1px solid color-mix(in srgb, var(--data-teal) 25%, transparent);
-		border-left: 3px solid var(--shadow-flame, var(--lamp-glow));
-		background: var(--stone-warm);
+		border: 1px solid color-mix(in srgb, var(--data-accent) 25%, transparent);
+		border-left: 3px solid var(--highlight);
+		background: var(--surface);
 		border-radius: 10px;
 		padding: 1rem 1.15rem 0.75rem;
 		margin: 0 0 1.75rem;
 	}
 	.caveat-box h3 {
 		margin-bottom: 0.35rem;
-		color: var(--shadow-flame, var(--lamp-glow));
+		color: var(--highlight);
 		font-size: 0.95rem;
 		letter-spacing: 0.01em;
 	}
@@ -500,12 +500,12 @@
 		margin-bottom: 0.65rem;
 	}
 	.caveat-box p.sub {
-		color: var(--text-mist, var(--ink-mid));
+		color: var(--text-muted);
 		font-size: 0.85rem;
 		margin-bottom: 0;
 	}
 	.caveat-box a {
-		color: var(--shadow-flame, var(--lamp-glow));
+		color: var(--highlight);
 	}
 
 	/* ===== Table ===== */
@@ -525,13 +525,13 @@
 		font-size: 0.75rem;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--text-mist);
+		color: var(--text-muted);
 		padding-bottom: 0.5rem;
 	}
 	.comparison-table th,
 	.comparison-table td {
 		padding: 0.55rem 0.75rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 		text-align: left;
 		vertical-align: baseline;
 	}
@@ -540,13 +540,13 @@
 		font-size: 0.72rem;
 		letter-spacing: 0.05em;
 		text-transform: uppercase;
-		color: var(--text-mist);
+		color: var(--text-muted);
 		font-weight: 600;
 	}
 	.comparison-table tbody th {
 		font-weight: 700;
 		font-variant-numeric: tabular-nums;
-		color: var(--shadow-flame, var(--lamp-glow));
+		color: var(--highlight);
 	}
 	.comparison-table .num {
 		text-align: right;
@@ -554,23 +554,23 @@
 	}
 	.comparison-table td.corpus {
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 	.col-sub {
 		display: block;
 		font-size: 0.68rem;
-		color: var(--text-mist);
+		color: var(--text-muted);
 		text-transform: none;
 		letter-spacing: 0.02em;
 		margin-top: 0.15rem;
 		font-weight: 400;
 	}
 	.comparison-table td.pos {
-		color: var(--shadow-flame, var(--lamp-glow));
+		color: var(--highlight);
 		font-weight: 600;
 	}
 	.comparison-table td.neg {
-		color: var(--text-mist);
+		color: var(--text-muted);
 		font-weight: 600;
 	}
 	.missing-note {
@@ -578,11 +578,11 @@
 		margin-left: 0.25rem;
 		font-family: var(--font-mono);
 		font-size: 0.7rem;
-		color: var(--text-mist);
+		color: var(--text-muted);
 	}
 	.table-note {
 		font-size: 0.82rem;
-		color: var(--text-mist);
+		color: var(--text-muted);
 		margin: 0 0 1.5rem;
 	}
 
@@ -592,9 +592,9 @@
 	}
 	.interpretation {
 		padding: 0.85rem 1rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--stone-warm);
+		background: var(--surface);
 		margin-bottom: 0.6rem;
 	}
 	.interpretation-head {
@@ -609,7 +609,7 @@
 		font-size: 0.72rem;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--text-mist);
+		color: var(--text-muted);
 	}
 	.interpretation-delta {
 		font-family: var(--font-mono);
@@ -617,10 +617,10 @@
 		font-variant-numeric: tabular-nums;
 	}
 	.interpretation-delta.pos {
-		color: var(--shadow-flame, var(--lamp-glow));
+		color: var(--highlight);
 	}
 	.interpretation-delta.neg {
-		color: var(--text-mist);
+		color: var(--text-muted);
 	}
 	.interpretation p {
 		margin: 0;
@@ -629,10 +629,10 @@
 
 	/* ===== Conflict note ===== */
 	.conflict-note {
-		border: 1px dashed var(--stone-edge);
+		border: 1px dashed var(--rule-solid);
 		border-radius: 10px;
 		padding: 0.9rem 1rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		margin: 0 0 2rem;
 	}
 	.conflict-note h3 {
@@ -654,7 +654,7 @@
 	}
 	.source-list li {
 		padding: 0.65rem 0;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 	}
 	.source-list li:last-child {
 		border-bottom: 0;
@@ -662,10 +662,10 @@
 	.source-name {
 		font-weight: 700;
 		font-size: 0.98rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 	.source-name a {
-		color: var(--shadow-flame, var(--lamp-glow));
+		color: var(--highlight);
 		text-decoration: none;
 	}
 	.source-name a:hover {
@@ -675,7 +675,7 @@
 	.source-meta-inline {
 		font-family: var(--font-mono);
 		font-size: 0.78rem;
-		color: var(--text-mist);
+		color: var(--text-muted);
 	}
 	.source-meta {
 		margin-top: 0.15rem;
@@ -686,13 +686,13 @@
 	.partial-tag {
 		display: inline-block;
 		padding: 0 0.35rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.25rem;
 		font-family: var(--font-mono);
 		font-size: 0.7rem;
 		text-transform: uppercase;
 		letter-spacing: 0.05em;
-		color: var(--text-mist);
+		color: var(--text-muted);
 	}
 	.source-methodology,
 	.source-notes,
@@ -700,12 +700,12 @@
 	.source-contribution {
 		font-size: 0.9rem;
 		line-height: 1.5;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-top: 0.2rem;
 	}
 	.source-notes,
 	.source-contribution {
-		color: var(--text-mist);
+		color: var(--text-muted);
 	}
 	.source-list.academic li {
 		padding: 0.5rem 0;

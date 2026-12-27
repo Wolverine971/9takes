@@ -2,7 +2,7 @@
 title: 'Scott Galloway Got Rich and Awesome. He Still Cries on Planes.'
 meta_title: 'Scott Galloway Enneagram Type 4: The Sadness Under the Swagger'
 persona_title: 'The Professor Who Feels Everything'
-description: 'Scott Galloway set out to be rich and awesome. His own essays keep circling back to loss, self-doubt and his mother. Inside the Enneagram Type 4 under the swagger.'
+description: 'Scott Galloway set out to be rich and awesome. His own essays keep circling back to loss, self-doubt and his mother. The Type 4 under the swagger.'
 author: 'DJ Wayne'
 date: '2026-03-24'
 loc: 'https://9takes.com/personality-analysis/scott-galloway'

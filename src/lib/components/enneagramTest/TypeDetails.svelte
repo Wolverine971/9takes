@@ -82,7 +82,7 @@
 		font-size: 0.7rem;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.check {
@@ -92,16 +92,16 @@
 		width: 1.5rem;
 		height: 1.5rem;
 		margin-left: auto;
-		border: 1.5px solid var(--stone-edge);
+		border: 1.5px solid var(--rule-solid);
 		border-radius: 9999px;
 		font-size: 0.8rem;
 		font-weight: 800;
 	}
 
 	.check.on {
-		border-color: var(--lamp-glow);
-		background: var(--lamp-glow);
-		color: var(--night-deep);
+		border-color: var(--highlight);
+		background: var(--highlight);
+		color: var(--bg);
 	}
 
 	.carries {
@@ -131,7 +131,7 @@
 		gap: 0.2rem;
 		padding-left: 1rem;
 		font-size: 0.93rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.pattern {
@@ -141,11 +141,11 @@
 
 	.say {
 		font-size: 0.93rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.say q {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-weight: 600;
 	}
 </style>

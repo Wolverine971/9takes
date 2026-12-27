@@ -1,6 +1,6 @@
 ---
 title: 'The Enneagram Under Fire: Common Criticisms Addressed'
-description: 'Discover thoughtful responses to the top criticisms of the Enneagram personality system - from scientific validity concerns to stereotyping fears and beyond.'
+description: 'Thoughtful responses to the top criticisms of the Enneagram personality system, from scientific validity concerns to stereotyping fears and beyond.'
 author: 'DJ Wayne'
 date: '2023-02-10'
 loc: 'https://9takes.com/enneagram-corner/enneagram-criticisms'

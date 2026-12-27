@@ -210,8 +210,8 @@
 		max-width: 400px;
 		margin: 3rem auto;
 		padding: 2rem;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		box-shadow: var(--shadow-lg);
 		min-height: auto;
@@ -222,30 +222,30 @@
 		margin-bottom: 0.5rem;
 		font-size: 1.8rem;
 		font-weight: bold;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.auth-lede {
 		margin: 0 0 0.5rem;
 		text-align: center;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.95rem;
 	}
 
 	.auth-switch {
 		margin: 0 0 0.75rem;
 		text-align: center;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.95rem;
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			font-weight: 700;
 			text-decoration: none;
 			transition: color 0.2s ease;
 
 			&:hover {
-				color: var(--lamp-deep);
+				color: var(--highlight-deep);
 			}
 		}
 	}
@@ -294,13 +294,13 @@
 		margin-top: 1.5rem;
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-decoration: none;
 			font-size: 0.9rem;
 			transition: all 0.3s ease;
 
 			&:hover {
-				color: var(--ink-bright);
+				color: var(--text);
 				text-decoration: underline;
 			}
 		}

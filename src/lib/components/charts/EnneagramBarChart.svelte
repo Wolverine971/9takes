@@ -92,7 +92,7 @@
 <style>
 	.enneagram-chart {
 		width: 100%;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 1rem;
 		padding: 16px;
 	}
@@ -118,7 +118,7 @@
 		margin: 0;
 		font-size: 1rem;
 		font-weight: 600;
-		color: var(--ink-bright, #1e293b);
+		color: var(--text, #1e293b);
 	}
 
 	.compact .chart-title {
@@ -133,7 +133,7 @@
 	}
 
 	.total-users {
-		color: var(--ink-mid, var(--ink-dim));
+		color: var(--text-muted, var(--text-faint));
 	}
 
 	.top-type {
@@ -210,13 +210,13 @@
 
 	.type-name {
 		font-size: 0.8rem;
-		color: var(--ink-mid, var(--ink-dim));
+		color: var(--text-muted, var(--text-faint));
 		white-space: nowrap;
 	}
 
 	.bar-track {
 		height: 24px;
-		background: var(--stone-mid);
+		background: var(--surface-raised);
 		border-radius: 0.25rem;
 		overflow: hidden;
 		position: relative;
@@ -260,7 +260,7 @@
 	.count {
 		font-size: 0.875rem;
 		font-weight: 600;
-		color: var(--ink-bright, #1e293b);
+		color: var(--text, #1e293b);
 	}
 
 	.compact .count {
@@ -269,7 +269,7 @@
 
 	.percentage {
 		font-size: 0.7rem;
-		color: var(--ink-mid, var(--ink-dim));
+		color: var(--text-muted, var(--text-faint));
 	}
 
 	.compact .percentage {

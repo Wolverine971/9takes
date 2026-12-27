@@ -1,7 +1,7 @@
 ---
 title: "My First Million's Real Engine: What Happens When a Type 7 and a Type 8 Build a Business Together"
 meta_title: 'Shaan Puri & Sam Parr Enneagram: The 7+8 Engine Behind MFM'
-description: "Shaan Puri is a Type 7 idea machine. Sam Parr is a Type 8 reality check. The show isn't about businesses — it's a live personality experiment that's run for seven years."
+description: "Shaan Puri is a Type 7 idea machine. Sam Parr is a Type 8 reality check. Their show is a live personality experiment that's run for seven years."
 author: 'DJ Wayne'
 date: '2026-05-19'
 loc: 'https://9takes.com/pop-culture/my-first-million-shaan-sam-enneagram-dynamic'

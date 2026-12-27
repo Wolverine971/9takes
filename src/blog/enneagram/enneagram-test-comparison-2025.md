@@ -1,6 +1,6 @@
 ---
 title: 'Best Free Enneagram Test (2025): Which One Actually Works?'
-description: "Most Enneagram tests are garbage—too short, outdated, or designed to sell you something. Here's an honest comparison of the best free and paid tests, ranked by accuracy and value."
+description: 'Most Enneagram tests are too short, outdated, or designed to sell you something. An honest comparison of the best free and paid tests, ranked by accuracy.'
 author: 'DJ Wayne'
 date: '2025-08-16'
 loc: 'https://9takes.com/enneagram-corner/enneagram-test-comparison-2025'

@@ -347,7 +347,7 @@
 	.analysis-title {
 		font-size: 11px;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-transform: uppercase;
 		letter-spacing: 0.05em;
 	}
@@ -359,15 +359,15 @@
 		width: 24px;
 		height: 24px;
 		background: transparent;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 4px;
 		cursor: pointer;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		transition: all 0.15s ease;
 
 		&:hover:not(:disabled) {
-			color: var(--lamp-glow);
-			border-color: var(--lamp-glow-rgba);
+			color: var(--highlight);
+			border-color: var(--accent-glow);
 		}
 
 		&:disabled {
@@ -405,7 +405,7 @@
 		gap: 8px;
 		padding: 16px;
 		font-size: 12px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		text-align: center;
 	}
 
@@ -416,7 +416,7 @@
 		.spinner {
 			width: 24px;
 			height: 24px;
-			color: var(--lamp-glow);
+			color: var(--highlight);
 		}
 	}
 
@@ -441,15 +441,15 @@
 
 	.retry-btn {
 		padding: 4px 12px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 4px;
 		font-size: 11px;
-		color: var(--ink-bright);
+		color: var(--text);
 		cursor: pointer;
 
 		&:hover {
-			border-color: var(--lamp-glow-rgba);
+			border-color: var(--accent-glow);
 		}
 	}
 
@@ -465,9 +465,9 @@
 		flex-direction: column;
 		align-items: center;
 		padding: 8px 4px;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 0.625rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 
 		&.warning .stat-value {
 			color: var(--warning);
@@ -488,19 +488,19 @@
 	.stat-value {
 		font-size: 18px;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1;
 	}
 
 	.stat-label {
 		font-size: 9px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		text-transform: uppercase;
 		margin-top: 2px;
 	}
 
 	.subsection {
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		margin-bottom: 8px;
 		overflow: hidden;
@@ -524,7 +524,7 @@
 		transition: background 0.15s ease;
 
 		&:hover {
-			background: var(--stone-warm);
+			background: var(--surface);
 		}
 	}
 
@@ -534,7 +534,7 @@
 		justify-content: center;
 		width: 20px;
 		height: 20px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 
 		&.highlight {
 			color: var(--warning);
@@ -554,7 +554,7 @@
 		flex: 1;
 		font-size: 12px;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.badge {
@@ -562,24 +562,24 @@
 		align-items: center;
 		justify-content: center;
 		padding: 2px 6px;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 30%, transparent);
-		background: var(--stone-warm);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 30%, transparent);
+		background: var(--surface);
 		border-radius: 10px;
 		font-size: 10px;
 		font-weight: 600;
 		letter-spacing: 0.025em;
 		text-transform: uppercase;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		white-space: nowrap;
 
 		&.empty {
 			background: transparent;
-			color: var(--ink-dim);
+			color: var(--text-faint);
 		}
 
 		&.highlight {
 			background: var(--warning);
-			color: var(--stone-warm);
+			color: var(--surface);
 		}
 
 		&.warning {
@@ -591,7 +591,7 @@
 	.chevron {
 		width: 14px;
 		height: 14px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		transition: transform 0.15s ease;
 
 		&.expanded {
@@ -605,7 +605,7 @@
 
 	.hint {
 		font-size: 11px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		margin-bottom: 8px;
 
 		&.warning {
@@ -615,7 +615,7 @@
 
 	.empty-list {
 		font-size: 11px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-style: italic;
 		padding: 4px 0;
 
@@ -637,7 +637,7 @@
 		gap: 6px;
 		padding: 4px 0;
 		font-size: 11px;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 
 		&:last-child {
 			border-bottom: none;
@@ -654,24 +654,24 @@
 
 	.link-name {
 		flex: 1;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 		overflow: hidden;
 		text-overflow: ellipsis;
 		white-space: nowrap;
 
 		&:hover {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-shadow: var(--glow-sm);
 		}
 	}
 
 	.mention-count {
 		padding: 1px 4px;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 4px;
 		font-size: 9px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 
 		&.excessive {
 			background: var(--error);
@@ -681,7 +681,7 @@
 
 	.type-badge {
 		padding: 1px 4px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		border-radius: 4px;
 		font-size: 9px;
 		color: white;
@@ -705,7 +705,7 @@
 	.more-items {
 		padding: 4px 0;
 		font-size: 10px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-style: italic;
 	}
 
@@ -728,7 +728,7 @@
 		width: 16px;
 		height: 16px;
 		background: var(--warning);
-		color: var(--stone-warm);
+		color: var(--surface);
 		border-radius: 50%;
 		font-size: 10px;
 		font-weight: bold;

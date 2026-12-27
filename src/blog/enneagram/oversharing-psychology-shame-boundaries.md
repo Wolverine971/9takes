@@ -1,6 +1,6 @@
 ---
 title: 'Why People Overshare: Shame, Boundaries, and Safe Spaces'
-description: "When someone overshares, they're processing shame out loud. When you label it 'oversharing,' you're drawing a boundary. Here's what's really happening on both sides."
+description: "When someone overshares, they're processing shame out loud. When you call it 'oversharing,' you're drawing a boundary. What's happening on both sides."
 author: 'DJ Wayne'
 date: '2025-12-09'
 loc: 'https://9takes.com/enneagram-corner/oversharing-psychology-shame-boundaries'

@@ -1,7 +1,7 @@
 ---
 title: 'Pop Queens: The Personality Types Ruling Music Right Now'
 meta_title: 'Chappell Roan, Charli xcx, Billie Eilish & More: Pop Star Enneagram Types'
-description: 'A Type 8 rebel. A Type 3 anarchist. A Type 4 wound. A Type 3 machine. Why the women dominating pop music right now represent radically different psychological blueprints.'
+description: 'A Type 8 rebel. A Type 3 anarchist. A Type 4 wound. A Type 3 machine. The women dominating pop run on radically different psychological blueprints.'
 author: 'DJ Wayne'
 date: '2026-03-04'
 loc: 'https://9takes.com/pop-culture/pop-queens-enneagram-analysis'

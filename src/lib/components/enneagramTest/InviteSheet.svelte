@@ -190,7 +190,7 @@
 
 	/* Matches the Field atom's label so the three rows read as one form. */
 	.link-label {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-family: var(--font-mono);
 		font-size: 0.75rem;
 		font-weight: 600;
@@ -201,9 +201,9 @@
 
 	.link-box {
 		padding: 0.6rem 0.8rem;
-		border: 1px dashed var(--stone-edge);
+		border: 1px dashed var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 		font-family: var(--font-mono);
 		font-size: 0.82rem;
 		overflow-wrap: anywhere;
@@ -226,6 +226,6 @@
 		min-height: 1.2em;
 		margin: 0;
 		font-size: 0.88rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 </style>

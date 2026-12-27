@@ -2,7 +2,7 @@
 title: 'Ed Sheeran: An Enneagram Type 9 Personality Analysis'
 meta_title: "Ed Sheeran's Hidden Anxiety: The Man Who Fills Stadiums Alone"
 persona_title: "Pop's Invisible Stadium-Filler"
-description: 'He fills stadiums with one guitar and no band. Then he goes home to four friends, no phone, and daily anxiety. Inside the contradiction that powers Ed Sheeran.'
+description: 'He fills stadiums with one guitar and no band, then goes home to four friends, no phone, and daily anxiety. The contradiction that powers Ed Sheeran.'
 author: 'DJ Wayne'
 date: '2026-04-22'
 loc: 'https://9takes.com/personality-analysis/ed-sheeran'

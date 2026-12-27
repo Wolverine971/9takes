@@ -180,8 +180,8 @@
 		z-index: 10;
 		margin-top: 4rem;
 		width: 100%;
-		border-top: 1px solid var(--stone-edge);
-		background: var(--night-deep);
+		border-top: 1px solid var(--rule-solid);
+		background: var(--bg);
 	}
 
 	.footer-container {
@@ -217,13 +217,13 @@
 	.brand-name {
 		font-size: 1.25rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.brand-description {
 		font-size: 0.875rem;
 		line-height: 1.6;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		margin-bottom: 1.5rem;
 	}
 
@@ -238,8 +238,8 @@
 		justify-content: center;
 		width: 2.5rem;
 		height: 2.5rem;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
 		transition: all 0.2s ease;
 
@@ -250,10 +250,10 @@
 		}
 
 		&:hover {
-			background: var(--lamp-soft);
-			border-color: var(--lamp-glow);
+			background: var(--accent-wash);
+			border-color: var(--highlight);
 			transform: translateY(-2px);
-			box-shadow: 0 0 15px var(--lamp-glow-rgba);
+			box-shadow: 0 0 15px var(--accent-glow);
 
 			img {
 				opacity: 1;
@@ -278,7 +278,7 @@
 			font-weight: 600;
 			text-transform: uppercase;
 			letter-spacing: 0.1em;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			margin-bottom: 1rem;
 		}
 
@@ -306,13 +306,13 @@
 			min-height: 2.75rem;
 			padding: 0.5rem 0;
 			font-size: 0.875rem;
-			color: var(--ink-dim);
+			color: var(--text-faint);
 			text-decoration: none;
 			transition: color 0.2s ease;
 
 			&:hover,
 			&.active {
-				color: var(--lamp-glow);
+				color: var(--highlight);
 			}
 
 			&::after {
@@ -324,7 +324,7 @@
 	.connect-section {
 		p {
 			font-size: 0.8125rem;
-			color: var(--ink-dim);
+			color: var(--text-faint);
 			line-height: 1.5;
 			margin-bottom: 1rem;
 		}
@@ -343,7 +343,7 @@
 		gap: 0.25rem;
 		font-size: 0.875rem;
 		font-weight: 500;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 		transition: color 0.2s ease;
 
@@ -353,7 +353,7 @@
 		}
 
 		&:hover {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 		}
 
 		&::after {
@@ -374,23 +374,23 @@
 		align-items: center;
 		min-height: 44px;
 		font-size: 14px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-decoration: underline;
 		text-underline-offset: 3px;
 	}
 	.trust-links a:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 4px;
 	}
 	.footer-bottom {
 		margin-top: 2.5rem;
 		padding-top: 1.5rem;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 		text-align: center;
 
 		p {
 			font-size: 0.8125rem;
-			color: var(--ink-dim);
+			color: var(--text-faint);
 			margin: 0;
 		}
 	}
@@ -612,7 +612,7 @@
 
 	/* Focus states */
 	a:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 </style>

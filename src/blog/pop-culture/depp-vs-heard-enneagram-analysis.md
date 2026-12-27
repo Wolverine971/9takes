@@ -1,7 +1,7 @@
 ---
 title: 'Depp vs Heard: Why a Type 4 and a Type 3 Were Built to Destroy Each Other'
 meta_title: 'Johnny Depp vs Amber Heard Enneagram Analysis: The Psychology Behind the Trial'
-description: "A Type 4 who hides inside masks to feel real. A Type 3 who performs reality to feel worthy. The trial of the century wasn't about defamation — it was the most public personality collision in history."
+description: 'A Type 4 who hides inside masks to feel real. A Type 3 who performs reality to feel worthy. Inside the most public personality collision in history.'
 author: 'DJ Wayne'
 date: '2026-03-04'
 loc: 'https://9takes.com/pop-culture/depp-vs-heard-enneagram-analysis'

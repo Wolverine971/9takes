@@ -369,7 +369,7 @@
 			</div>
 			<button
 				type="button"
-				class="close-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--lamp-glow)]"
+				class="close-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--highlight)]"
 				aria-label="Close email composer"
 				onclick={closeModal}
 			>
@@ -483,7 +483,7 @@
 			</div>
 			<button
 				type="button"
-				class="close-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--lamp-glow)]"
+				class="close-btn focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-[var(--highlight)]"
 				aria-label="Close email generator"
 				onclick={closeGenerateModal}
 			>
@@ -548,13 +548,13 @@
 		justify-content: space-between;
 		gap: 1rem;
 		padding: 1rem 1.5rem;
-		border-bottom: 1px solid var(--stone-edge);
-		background: var(--stone-warm);
+		border-bottom: 1px solid var(--rule-solid);
+		background: var(--surface);
 	}
 
 	.compose-header h2 {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1.25rem;
 		line-height: 1.2;
 		letter-spacing: -0.015em;
@@ -572,11 +572,11 @@
 
 	.compose-kicker {
 		margin: 0 0 0.25rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.form-label {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.close-btn {
@@ -587,10 +587,10 @@
 		align-items: center;
 		justify-content: center;
 		padding: 0;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
-		background: var(--night-mid);
-		color: var(--ink-mid);
+		background: var(--bg-alt);
+		color: var(--text-muted);
 		cursor: pointer;
 		transition:
 			background-color 180ms ease,
@@ -599,8 +599,8 @@
 	}
 
 	.close-btn:hover {
-		background: var(--stone-mid);
-		color: var(--ink-bright);
+		background: var(--surface-raised);
+		color: var(--text);
 	}
 
 	.compose-body {
@@ -620,8 +620,8 @@
 		justify-content: flex-end;
 		gap: 0.75rem;
 		padding: 1rem 1.5rem;
-		border-top: 1px solid var(--stone-edge);
-		background: var(--stone-warm);
+		border-top: 1px solid var(--rule-solid);
+		background: var(--surface);
 	}
 
 	.recipient-field,
@@ -632,7 +632,7 @@
 
 	.field-hint {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8125rem;
 		line-height: 1.45;
 	}
@@ -647,18 +647,18 @@
 	.recipient-chip {
 		max-width: 100%;
 		padding: 0.25rem 0.5rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 4px;
-		background: var(--night-mid);
-		color: var(--ink-bright);
+		background: var(--bg-alt);
+		color: var(--text);
 		font-size: 0.75rem;
 		overflow-wrap: anywhere;
 	}
 
 	.recipient-chip.more {
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: var(--text-on-primary);
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.content-header {
@@ -683,9 +683,9 @@
 		display: grid;
 		gap: 0.5rem;
 		padding: 0.75rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 		font-size: 0.875rem;
 	}
 
@@ -694,20 +694,20 @@
 		justify-content: space-between;
 		gap: 1rem;
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.context-info span {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-align: right;
 	}
 
 	.form-error {
 		margin: 0;
 		padding: 0.75rem;
-		border: 1px solid color-mix(in srgb, var(--error) 45%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--error) 45%, var(--rule-solid));
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--error) 8%, var(--stone-warm));
+		background: color-mix(in srgb, var(--error) 8%, var(--surface));
 		color: var(--error-text);
 		font-size: 0.875rem;
 		line-height: 1.45;

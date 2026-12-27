@@ -2,7 +2,7 @@
 title: "Lili Reinhart: The Enneagram Type 4 Poet Who Can't Live in Her Own Skin"
 meta_title: "The Real Reason Lili Reinhart Can't Look in the Mirror"
 persona_title: "Riverdale's Confessional Poet"
-description: "Lili Reinhart can articulate her pain better than most therapists can describe it. Why she still can't stand being in her own body, decoded through Enneagram Type 4."
+description: "Lili Reinhart can articulate her pain better than most therapists. Why she still can't stand being in her own body, decoded through Enneagram Type 4."
 author: 'DJ Wayne'
 date: '2026-05-15'
 loc: 'https://9takes.com/personality-analysis/lili-reinhart'

@@ -1,7 +1,7 @@
 ---
 title: 'Enneagram Type 3: Achiever - Success Becomes Identity'
 meta_title: 'When Success Becomes Your Prison (Type 3 Achievement Addiction)'
-description: "Can't stop achieving even when you're exhausted? That's Type 3. Learn why success feels like a trap, why you can't slow down, and what you're really running from."
+description: "Can't stop achieving even when you're exhausted? That's Type 3. Why success feels like a trap, why you can't slow down, and what you're running from."
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-3'

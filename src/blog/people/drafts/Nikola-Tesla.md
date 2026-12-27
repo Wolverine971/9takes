@@ -1,7 +1,7 @@
 ---
 title: 'Nikola Tesla: An Enneagram Type 4 Analysis of the Misunderstood Genius'
 meta_title: 'Nikola Tesla: The Genius Who Died Broke Feeding Pigeons'
-description: "Why did the man who electrified the world die broke, alone, and in love with a pigeon? Decoding Nikola Tesla's Enneagram Type 4 mind and lifelong apartness."
+description: "Why did the man who electrified the world die broke, alone, and in love with a pigeon? Nikola Tesla's Enneagram Type 4 mind and lifelong apartness."
 persona_title: "Electricity's Haunted Prophet"
 author: DJ Wayne
 date: '2023-09-03'

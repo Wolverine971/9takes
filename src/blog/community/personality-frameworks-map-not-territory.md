@@ -1,6 +1,6 @@
 ---
 title: "You Didn't Find Yourself in the Enneagram. You Found a Map."
-description: 'Personality type debates never end because people argue over maps, not territory. Here is the distinction that separates people who use frameworks from people who are trapped by them.'
+description: 'Personality type debates never end because people argue over maps, not territory. What separates people who use frameworks from people trapped by them.'
 author: 'DJ Wayne'
 date: '2026-04-15'
 loc: 'https://9takes.com/community/personality-frameworks-map-not-territory'

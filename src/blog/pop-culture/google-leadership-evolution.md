@@ -1,7 +1,7 @@
 ---
 title: "Google's Three Personality Eras: Why the Founders Had to Come Back"
 meta_title: "Page, Brin, Pichai: Google's Leadership Evolution Through Personality"
-description: "Larry Page built Google as a Type 5w6 fortress. Sergey Brin (5w7) kept it weird. Sundar Pichai (Type 9) stabilized it. Then ChatGPT hit, and the founders came back. Google is the only Big Tech where that happened — here's the personality story."
+description: 'Larry Page built Google as a Type 5w6 fortress, Sergey Brin kept it weird, and Sundar Pichai stabilized it. Then ChatGPT hit, and the founders came back.'
 author: 'DJ Wayne'
 date: '2026-05-07'
 loc: 'https://9takes.com/pop-culture/google-leadership-evolution'

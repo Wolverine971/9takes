@@ -87,13 +87,13 @@
 		font-size: 0.78rem;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--text-mist);
+		color: var(--text-muted);
 		padding-bottom: 0.5rem;
 	}
 	.corpus-table th,
 	.corpus-table td {
 		padding: 0.55rem 0.75rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 		text-align: left;
 		vertical-align: baseline;
 	}
@@ -102,23 +102,23 @@
 		font-size: 0.75rem;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--text-mist);
+		color: var(--text-muted);
 		font-weight: 600;
 	}
 	.corpus-table tbody th {
 		font-weight: 700;
 		font-variant-numeric: tabular-nums;
-		color: var(--shadow-flame);
+		color: var(--highlight);
 	}
 	.corpus-table .num {
 		text-align: right;
 		font-variant-numeric: tabular-nums;
 	}
 	.corpus-table td.pos {
-		color: var(--shadow-flame);
+		color: var(--highlight);
 	}
 	.corpus-table td.neg {
-		color: var(--text-mist);
+		color: var(--text-muted);
 	}
 	.unit-head {
 		display: none;

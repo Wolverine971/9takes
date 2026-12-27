@@ -213,8 +213,8 @@
 		max-width: 400px;
 		margin: 2rem auto;
 		padding: 2rem;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		box-shadow: var(--shadow-lg);
 	}
@@ -224,7 +224,7 @@
 		margin-bottom: 2rem;
 		font-size: 1.5rem;
 		font-weight: bold;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.auth-form {
@@ -236,10 +236,10 @@
 	.success-message {
 		padding: 1rem;
 		margin-bottom: 1rem;
-		background-color: color-mix(in srgb, var(--data-teal) 10%, var(--stone-warm));
-		border: 1px solid color-mix(in srgb, var(--data-teal) 35%, transparent);
+		background-color: color-mix(in srgb, var(--data-accent) 10%, var(--surface));
+		border: 1px solid color-mix(in srgb, var(--data-accent) 35%, transparent);
 		border-radius: 0.625rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-align: center;
 	}
 
@@ -257,13 +257,13 @@
 		margin-top: 1rem;
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-decoration: none;
 			font-size: 0.9rem;
 			transition: all 0.3s ease;
 
 			&:hover {
-				color: var(--ink-bright);
+				color: var(--text);
 				text-decoration: underline;
 			}
 		}

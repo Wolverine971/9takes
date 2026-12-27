@@ -1,7 +1,7 @@
 ---
 title: 'Enneagram Harmonic Approaches: How Each Type Handles Conflict'
 meta_title: 'Enneagram Harmonics: The 3 Conflict Styles That Explain Every Fight'
-description: "Every Enneagram type defaults to one of three conflict styles: react, reframe, or detach. Decode the Harmonic Approaches and you'll predict friction before it happens."
+description: 'Every Enneagram type defaults to one of three conflict styles: react, reframe or detach. Learn the Harmonic Approaches to predict friction early.'
 author: 'DJ Wayne'
 date: '2026-05-04'
 loc: 'https://9takes.com/enneagram-corner/enneagram-harmonic-approaches'

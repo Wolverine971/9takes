@@ -1,6 +1,6 @@
 ---
 title: 'Why They Ghosted You (Based on Their Enneagram Type)'
-description: 'They disappeared without explanation and you need to know why. Each Enneagram type ghosts for specific reasons. Learn what triggered their vanishing act and how your type processes the abandonment.'
+description: 'They disappeared and you need to know why. Each Enneagram type ghosts for specific reasons. What triggered theirs, and how your type processes abandonment.'
 author: 'DJ Wayne'
 date: '2023-02-10'
 loc: 'https://9takes.com/enneagram-corner/enneagram-types-being-ghosted'

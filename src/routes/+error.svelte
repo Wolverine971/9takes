@@ -103,10 +103,10 @@
 	.error-card {
 		width: min(100%, 44rem);
 		padding: clamp(1.5rem, 5vw, 3rem);
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-top: 3px solid var(--error-text);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		text-align: center;
 	}
 
@@ -141,7 +141,7 @@
 	h1 {
 		margin: 0;
 		padding: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: clamp(2rem, 7vw, 3.5rem);
 		line-height: 1.05;
 	}
@@ -149,7 +149,7 @@
 	.error-description {
 		max-width: 36rem;
 		margin: var(--space-lg) auto 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: var(--font-size-lg);
 		line-height: var(--line-height-relaxed);
 	}
@@ -164,22 +164,22 @@
 
 	.error-footnote {
 		margin: var(--space-xl) 0 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: var(--font-size-sm);
 	}
 
 	.error-footnote a {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-weight: var(--font-weight-semibold);
 		text-underline-offset: 0.2em;
 	}
 
 	.error-footnote a:hover {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 	}
 
 	:global(.error-footnote a:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 3px;
 	}
 

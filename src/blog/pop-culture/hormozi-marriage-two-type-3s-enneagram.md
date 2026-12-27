@@ -1,7 +1,7 @@
 ---
 title: 'Alex and Leila Hormozi: What a Marriage Between Two Type 3s Actually Looks Like'
 meta_title: 'Hormozi Marriage Enneagram Analysis: Two Type 3s, One Empire'
-description: 'She made him propose business before he proposed marriage. He worked alongside a thief she caught in one conversation. The most quoted line about their relationship horrifies normal couples — and is the most honest thing two Achievers can say to each other.'
+description: 'She made him propose business before he proposed marriage. The most quoted line about them horrifies normal couples. Inside a marriage of two Achievers.'
 author: 'DJ Wayne'
 date: '2026-05-19'
 loc: 'https://9takes.com/pop-culture/hormozi-marriage-two-type-3s-enneagram'

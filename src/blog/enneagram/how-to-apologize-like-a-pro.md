@@ -1,6 +1,6 @@
 ---
 title: 'How to Apologize by Enneagram Type: The Nine Scripts Each Type Skips'
-description: 'Each Enneagram type skips a different part of the apology. See which components your type swallows, the one-line fix, and a script you can actually say out loud.'
+description: 'Each Enneagram type skips a different part of the apology. See which parts your type swallows, the one-line fix, and a script you can say out loud.'
 author: 'DJ Wayne'
 date: '2025-09-14'
 loc: 'https://9takes.com/enneagram-corner/how-to-apologize-like-a-pro'

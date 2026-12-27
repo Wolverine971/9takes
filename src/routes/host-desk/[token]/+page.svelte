@@ -197,16 +197,16 @@
 		max-width: 34rem;
 		margin: 0 auto;
 		padding: 1.25rem 1rem 4rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.card {
 		display: grid;
 		gap: 0.85rem;
 		padding: 1.1rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	h1 {
@@ -226,7 +226,7 @@
 		font-weight: 700;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.eyebrow a {
@@ -236,7 +236,7 @@
 	}
 
 	.muted {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		line-height: 1.5;
 	}
 
@@ -252,9 +252,9 @@
 	.reply {
 		margin: 0;
 		padding: 0.9rem 1rem;
-		border-left: 3px solid var(--lamp-glow);
+		border-left: 3px solid var(--highlight);
 		border-radius: 10px;
-		background: var(--stone-mid);
+		background: var(--surface-raised);
 		font-size: 1.05rem;
 		line-height: 1.5;
 		white-space: pre-wrap;
@@ -262,7 +262,7 @@
 	}
 
 	.reply {
-		border-left-color: var(--data-teal);
+		border-left-color: var(--data-accent);
 	}
 
 	.field {
@@ -273,7 +273,7 @@
 	.label {
 		font-size: 0.85rem;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	form {
@@ -289,19 +289,19 @@
 
 	.chip {
 		padding: 0.35rem 0.75rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 999px;
 		background: transparent;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font: inherit;
 		font-size: 0.8rem;
 		cursor: pointer;
 	}
 
 	.chip.active {
-		border-color: var(--lamp-glow);
-		background: var(--lamp-soft);
-		color: var(--ink-bright);
+		border-color: var(--highlight);
+		background: var(--accent-wash);
+		color: var(--text);
 	}
 
 	.skip-form {
@@ -311,12 +311,12 @@
 	.notice {
 		padding: 0.75rem 0.9rem;
 		border-radius: 10px;
-		background: var(--lamp-soft);
-		color: var(--ink-bright);
+		background: var(--accent-wash);
+		color: var(--text);
 		font-size: 0.9rem;
 	}
 
 	.notice.error {
-		border: 1px solid var(--lamp-deep);
+		border: 1px solid var(--highlight-deep);
 	}
 </style>

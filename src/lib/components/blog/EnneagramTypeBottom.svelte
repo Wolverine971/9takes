@@ -822,7 +822,7 @@
 	/* 9takes Warm Tech Theme Typography */
 	h2 {
 		font-size: 1.8rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-top: 2.5rem;
 		margin-bottom: 1rem;
 		font-weight: 600;
@@ -830,21 +830,21 @@
 
 	h3 {
 		font-size: 1.4rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-top: 1.5rem;
 		margin-bottom: 0.75rem;
 		font-weight: 600;
 	}
 
 	p {
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.75;
 		margin-bottom: 1rem;
 		font-size: 1.05rem;
 	}
 
 	ul {
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 1rem 0;
 		padding-left: 1.5rem;
 	}
@@ -855,7 +855,7 @@
 	}
 
 	em {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-style: italic;
 	}
 
@@ -863,17 +863,17 @@
 		margin-top: 1rem;
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-decoration: none;
 			font-weight: 600;
-			border-bottom: 1px solid color-mix(in srgb, var(--lamp-glow) 35%, transparent);
+			border-bottom: 1px solid color-mix(in srgb, var(--highlight) 35%, transparent);
 			transition:
 				color 0.2s ease,
 				border-color 0.2s ease;
 
 			&:hover {
-				color: var(--ink-bright);
-				border-bottom-color: var(--ink-bright);
+				color: var(--text);
+				border-bottom-color: var(--text);
 			}
 		}
 	}

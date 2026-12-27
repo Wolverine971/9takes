@@ -357,8 +357,8 @@
 		gap: 12px;
 		padding: 14px 16px;
 		margin-bottom: 20px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 	}
 
@@ -369,7 +369,7 @@
 		width: 24px;
 		height: 24px;
 		border-radius: 50%;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		color: white;
 		font-size: 0.75rem;
 		font-weight: 700;
@@ -379,7 +379,7 @@
 	.info-content p {
 		margin: 0 0 6px;
 		font-size: 0.85rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.info-content ul {
@@ -390,14 +390,14 @@
 
 	.info-content li {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		padding: 2px 0;
 	}
 
 	/* Section Card */
 	.section-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 20px;
 		margin-bottom: 20px;
@@ -406,13 +406,13 @@
 	.section-title {
 		font-size: 1.1rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 4px;
 	}
 
 	.section-description {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0 0 20px;
 	}
 
@@ -432,7 +432,7 @@
 	.panel-title {
 		font-size: 0.95rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 16px;
 	}
 
@@ -442,13 +442,13 @@
 		gap: 8px;
 		font-size: 0.85rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 10px;
 	}
 
 	.panel-description {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0 0 12px;
 	}
 
@@ -461,23 +461,23 @@
 		display: block;
 		font-size: 0.8rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-bottom: 6px;
 	}
 
 	.field-hint {
 		font-weight: 400;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 	}
 
 	.field-input {
 		width: 100%;
 		padding: 9px 12px;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		font-size: 0.85rem;
 		font-family: inherit;
 		transition: border-color 0.15s ease;
@@ -486,12 +486,12 @@
 
 	.field-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: 0 0 0 3px rgba(139, 92, 246, 0.15);
 	}
 
 	.field-input::placeholder {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		opacity: 0.6;
 	}
 
@@ -506,16 +506,16 @@
 	.message-list {
 		max-height: 400px;
 		overflow-y: auto;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 10px;
 		padding: 12px;
 	}
 
 	.message-item {
 		padding: 10px 12px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		margin-bottom: 8px;
 		transition: border-color 0.15s ease;
@@ -526,7 +526,7 @@
 	}
 
 	.message-item:hover {
-		border-color: var(--stone-warm);
+		border-color: var(--surface);
 	}
 
 	.message-header {
@@ -539,23 +539,23 @@
 	.message-from {
 		font-size: 0.75rem;
 		font-weight: 600;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.message-to {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-weight: 400;
 	}
 
 	.message-time {
 		font-size: 0.7rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.message-content {
 		margin: 0;
 		font-size: 0.85rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.4;
 	}
 
@@ -566,8 +566,8 @@
 
 	.count-badge {
 		padding: 1px 8px;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 		border-radius: 9999px;
 		font-size: 0.7rem;
 		font-weight: 600;
@@ -581,8 +581,8 @@
 	.user-list {
 		max-height: 200px;
 		overflow-y: auto;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 10px;
 		padding: 6px;
 	}
@@ -603,7 +603,7 @@
 	}
 
 	.user-item:hover {
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.user-info {
@@ -615,7 +615,7 @@
 	.user-email {
 		font-size: 0.8rem;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 		overflow: hidden;
 		text-overflow: ellipsis;
 		white-space: nowrap;
@@ -623,7 +623,7 @@
 
 	.user-id {
 		font-size: 0.7rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.user-status {
@@ -634,7 +634,7 @@
 
 	.select-hint {
 		font-size: 0.7rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.online-dot {
@@ -658,7 +658,7 @@
 	/* Empty States */
 	.empty-text {
 		font-size: 0.85rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-align: center;
 		padding: 16px 0;
 		margin: 0;
@@ -671,7 +671,7 @@
 
 	.empty-hint {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		opacity: 0.7;
 		margin: 4px 0 0;
 	}

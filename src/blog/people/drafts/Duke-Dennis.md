@@ -2,7 +2,7 @@
 title: 'Duke Dennis: An In-Depth Enneagram Type 8 Analysis'
 meta_title: 'Why Duke Dennis Hates the Word Rizz: A Type 8 Analysis'
 persona_title: "Streaming's Unbossable Titan"
-description: "Why does the internet's king of charisma hate the word rizz? Duke Dennis's Type 8 pattern links the Army regret, the sealed circle, and every label he refuses."
+description: "Why does the internet's king of charisma hate the word rizz? Duke Dennis's Type 8 pattern links the Army regret, the sealed circle, and refused labels."
 author: 'DJ Wayne'
 date: '2026-08-15'
 loc: 'https://9takes.com/personality-analysis/Duke-Dennis'

@@ -398,7 +398,7 @@
 		width: min(100% - 2rem, 1540px);
 		margin: 0 auto;
 		padding: 2rem 0 4rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.page-header,
@@ -457,7 +457,7 @@
 	.eyebrow,
 	.section-kicker {
 		margin-bottom: 0.4rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 0.68rem;
 		font-weight: 750;
 	}
@@ -467,7 +467,7 @@
 	.inspector-header p,
 	.section-heading > span {
 		margin-bottom: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.header-actions {
@@ -490,25 +490,25 @@
 		display: inline-flex;
 		align-items: center;
 		padding: 0.65rem 0.85rem;
-		border: 1px solid var(--stone-edge);
-		color: var(--ink-mid);
+		border: 1px solid var(--rule-solid);
+		color: var(--text-muted);
 	}
 
 	.primary-link {
 		gap: 0.45rem;
 		padding: 0.65rem 0.9rem;
-		background: var(--lamp-glow);
-		color: var(--night-deep);
+		background: var(--highlight);
+		color: var(--bg);
 	}
 
 	.preflight {
 		gap: 0.8rem;
 		margin-bottom: 1rem;
 		padding: 0.9rem 1rem;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 40%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 40%, var(--rule-solid));
 		border-radius: 16px;
-		background: color-mix(in srgb, var(--lamp-glow) 6%, var(--night-surface));
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 6%, var(--surface));
+		color: var(--highlight);
 	}
 
 	.preflight > div {
@@ -518,7 +518,7 @@
 
 	.preflight p {
 		margin-bottom: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8rem;
 	}
 
@@ -527,9 +527,9 @@
 		gap: 0.8rem;
 		margin-bottom: 1rem;
 		padding: 0.9rem 1rem;
-		border: 1px solid color-mix(in srgb, var(--error) 45%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--error) 45%, var(--rule-solid));
 		border-radius: 16px;
-		background: color-mix(in srgb, var(--error) 6%, var(--night-surface));
+		background: color-mix(in srgb, var(--error) 6%, var(--surface));
 	}
 
 	.stopped-header {
@@ -545,12 +545,12 @@
 	}
 
 	.stopped-header strong {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.stopped p {
 		margin-bottom: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8rem;
 	}
 
@@ -571,9 +571,9 @@
 		display: grid;
 		gap: 0.3rem;
 		padding: 0.75rem 0.85rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-surface);
+		background: var(--surface);
 	}
 
 	.stopped-who {
@@ -587,8 +587,8 @@
 	.confirm-badge {
 		padding: 0.1rem 0.45rem;
 		border-radius: 4px;
-		background: color-mix(in srgb, var(--lamp-glow) 12%, var(--night-deep));
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 12%, var(--bg));
+		color: var(--highlight);
 		font-family: var(--font-mono);
 		font-size: 0.66rem;
 		font-weight: 700;
@@ -597,12 +597,12 @@
 	}
 
 	.confirm-badge.unconfirmed {
-		background: var(--night-deep);
-		color: var(--ink-dim);
+		background: var(--bg);
+		color: var(--text-faint);
 	}
 
 	.stopped .stopped-reason {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: var(--font-mono);
 		font-size: 0.72rem;
 	}
@@ -624,15 +624,15 @@
 	}
 
 	.resume-button {
-		border: 1px solid var(--lamp-glow);
-		background: var(--lamp-glow);
-		color: var(--night-deep);
+		border: 1px solid var(--highlight);
+		background: var(--highlight);
+		color: var(--bg);
 	}
 
 	.end-button {
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		background: transparent;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.resume-button:disabled,
@@ -653,9 +653,9 @@
 		align-items: center;
 		gap: 0.7rem;
 		padding: 0.85rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--night-surface);
+		background: var(--surface);
 	}
 
 	.summary-icon {
@@ -664,8 +664,8 @@
 		height: 36px;
 		place-items: center;
 		border-radius: 10px;
-		background: color-mix(in srgb, var(--lamp-glow) 10%, var(--night-deep));
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 10%, var(--bg));
+		color: var(--highlight);
 	}
 
 	.summary-grid article div {
@@ -679,7 +679,7 @@
 	}
 
 	.summary-grid article div span {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.72rem;
 	}
 
@@ -687,23 +687,23 @@
 		display: grid;
 		grid-template-columns: minmax(15rem, 0.32fr) minmax(0, 1fr);
 		min-height: 64rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-surface);
+		background: var(--surface);
 		overflow: hidden;
 	}
 
 	.campaign-rail {
-		border-right: 1px solid var(--stone-edge);
-		background: color-mix(in srgb, var(--night-deep) 75%, var(--night-surface));
+		border-right: 1px solid var(--rule-solid);
+		background: color-mix(in srgb, var(--bg) 75%, var(--surface));
 	}
 
 	.rail-heading {
 		display: flex;
 		justify-content: space-between;
 		padding: 1rem;
-		border-bottom: 1px solid var(--stone-edge);
-		color: var(--ink-dim);
+		border-bottom: 1px solid var(--rule-solid);
+		color: var(--text-faint);
 		font-size: 0.72rem;
 		font-weight: 700;
 		letter-spacing: 0.06em;
@@ -730,17 +730,17 @@
 		display: grid;
 		gap: 0.45rem;
 		padding: 1rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 		box-shadow: inset 3px 0 transparent;
 	}
 
 	.campaign-option:hover,
 	.campaign-option.selected {
-		background: color-mix(in srgb, var(--lamp-glow) 6%, transparent);
+		background: color-mix(in srgb, var(--highlight) 6%, transparent);
 	}
 
 	.campaign-option.selected {
-		box-shadow: inset 3px 0 var(--lamp-glow);
+		box-shadow: inset 3px 0 var(--highlight);
 	}
 
 	.campaign-option-top,
@@ -757,7 +757,7 @@
 	}
 
 	.campaign-key {
-		color: var(--ink-faint);
+		color: var(--text-faint);
 		font-size: 0.57rem;
 		text-transform: none;
 	}
@@ -766,7 +766,7 @@
 		display: flex;
 		flex-wrap: wrap;
 		gap: 0.55rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.65rem;
 	}
 
@@ -785,18 +785,18 @@
 
 	.status-pill {
 		padding: 0.23rem 0.42rem;
-		border: 1px solid var(--stone-edge);
-		color: var(--ink-mid);
+		border: 1px solid var(--rule-solid);
+		color: var(--text-muted);
 	}
 
 	.status-active {
-		border-color: color-mix(in srgb, var(--data-teal) 45%, var(--stone-edge));
-		color: var(--data-teal);
+		border-color: color-mix(in srgb, var(--data-accent) 45%, var(--rule-solid));
+		color: var(--data-accent);
 	}
 
 	.status-paused {
-		border-color: color-mix(in srgb, var(--lamp-glow) 45%, var(--stone-edge));
-		color: var(--lamp-glow);
+		border-color: color-mix(in srgb, var(--highlight) 45%, var(--rule-solid));
+		color: var(--highlight);
 	}
 
 	.campaign-main {
@@ -820,7 +820,7 @@
 	.campaign-title-line {
 		gap: 0.55rem;
 		margin-bottom: 0.65rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.68rem;
 		text-transform: capitalize;
 	}
@@ -829,8 +829,8 @@
 		flex: 0 0 auto;
 		gap: 0.4rem;
 		padding: 0.55rem 0.7rem;
-		border: 1px solid var(--stone-edge);
-		color: var(--lamp-glow);
+		border: 1px solid var(--rule-solid);
+		color: var(--highlight);
 	}
 
 	.health-grid {
@@ -844,13 +844,13 @@
 		display: grid;
 		gap: 0.3rem;
 		padding: 0.8rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.health-grid span {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.66rem;
 		font-weight: 750;
 		letter-spacing: 0.06em;
@@ -862,7 +862,7 @@
 	}
 
 	.health-grid small {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.66rem;
 	}
 
@@ -870,14 +870,14 @@
 	.message-stats {
 		gap: 0.75rem;
 		flex-wrap: wrap;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.68rem;
 	}
 
 	.enrollment-strip {
 		margin-bottom: 1.3rem;
 		padding: 0.65rem 0.75rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
 	}
 
@@ -907,23 +907,23 @@
 		gap: 0.35rem;
 		min-height: 9.5rem;
 		padding: 0.8rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.email-option:hover,
 	.email-option.selected {
-		border-color: color-mix(in srgb, var(--lamp-glow) 58%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--highlight) 58%, var(--rule-solid));
 	}
 
 	.email-option.selected {
-		background: color-mix(in srgb, var(--lamp-glow) 5%, var(--night-deep));
-		box-shadow: inset 0 3px var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 5%, var(--bg));
+		box-shadow: inset 0 3px var(--highlight);
 	}
 
 	.email-option-meta strong {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 0.7rem;
 		text-transform: uppercase;
 		letter-spacing: 0.05em;
@@ -931,18 +931,18 @@
 
 	.variant-pill {
 		padding: 0.2rem 0.38rem;
-		background: var(--stone-warm);
-		color: var(--ink-dim);
+		background: var(--surface);
+		color: var(--text-faint);
 	}
 
 	.variant-pill.pilot {
-		background: color-mix(in srgb, var(--data-teal) 16%, var(--night-deep));
-		color: var(--data-teal);
+		background: color-mix(in srgb, var(--data-accent) 16%, var(--bg));
+		color: var(--data-accent);
 	}
 
 	.email-context,
 	.email-option-results {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.66rem;
 	}
 
@@ -957,15 +957,15 @@
 	}
 
 	.inspector {
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--night-deep);
+		background: var(--bg);
 		overflow: hidden;
 	}
 
 	.inspector-header {
 		padding: 1rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 	}
 
 	.inspector-header > div:first-child {
@@ -975,9 +975,9 @@
 	.view-toggle {
 		flex: 0 0 auto;
 		padding: 0.2rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-surface);
+		background: var(--surface);
 	}
 
 	.view-toggle button {
@@ -986,20 +986,20 @@
 		border: 0;
 		border-radius: 10px;
 		background: transparent;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font: inherit;
 		font-size: 0.68rem;
 		cursor: pointer;
 	}
 
 	.view-toggle button.active {
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 	}
 
 	.message-stats {
 		padding: 0.6rem 1rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 	}
 
 	.preview-wrap {
@@ -1024,9 +1024,9 @@
 		place-items: center;
 		align-content: center;
 		gap: 0.5rem;
-		border: 1px dashed var(--stone-edge);
+		border: 1px dashed var(--rule-solid);
 		border-radius: 16px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		text-align: center;
 	}
 
@@ -1046,7 +1046,7 @@
 
 		.campaign-rail {
 			border-right: 0;
-			border-bottom: 1px solid var(--stone-edge);
+			border-bottom: 1px solid var(--rule-solid);
 		}
 
 		.campaign-list {
@@ -1054,12 +1054,12 @@
 		}
 
 		.campaign-option {
-			border-right: 1px solid var(--stone-edge);
+			border-right: 1px solid var(--rule-solid);
 			box-shadow: inset 0 3px transparent;
 		}
 
 		.campaign-option.selected {
-			box-shadow: inset 0 3px var(--lamp-glow);
+			box-shadow: inset 0 3px var(--highlight);
 		}
 	}
 

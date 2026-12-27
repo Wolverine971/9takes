@@ -401,7 +401,7 @@
 		left: 0.75rem;
 		top: 50%;
 		transform: translateY(-50%);
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		pointer-events: none;
 	}
 
@@ -409,25 +409,25 @@
 		width: 100%;
 		padding: 0.5rem 0.75rem 0.5rem 2.25rem;
 		font-size: 0.8125rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		transition: border-color 0.15s ease;
 	}
 
 	.search-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.filter-select {
 		padding: 0.5rem 2rem 0.5rem 0.75rem;
 		font-size: 0.8125rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		cursor: pointer;
 		appearance: none;
 		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
@@ -437,7 +437,7 @@
 
 	.filter-select:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.clear-filters-btn {
@@ -447,9 +447,9 @@
 		padding: 0.5rem 0.75rem;
 		font-size: 0.75rem;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		background: transparent;
-		border: 1px dashed var(--stone-warm);
+		border: 1px dashed var(--surface);
 		border-radius: 0.625rem;
 		cursor: pointer;
 		transition: all 0.15s ease;
@@ -462,8 +462,8 @@
 
 	/* Create Form */
 	.create-form-wrapper {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		margin-bottom: 1.25rem;
 		overflow: hidden;
@@ -471,15 +471,15 @@
 
 	.create-form-header {
 		padding: 1rem 1.25rem;
-		background: var(--night-deep);
-		border-bottom: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border-bottom: 1px solid var(--surface);
 	}
 
 	.create-form-header h3 {
 		margin: 0;
 		font-size: 0.9375rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	/* Results Info */
@@ -489,11 +489,11 @@
 
 	.results-count {
 		font-size: 0.8125rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.filtered-label {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	/* Content Grid */
@@ -507,8 +507,8 @@
 		position: relative;
 		display: flex;
 		flex-direction: column;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		overflow: hidden;
 		cursor: pointer;
@@ -518,7 +518,7 @@
 	}
 
 	.content-card:hover {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: var(--glow-sm);
 		transform: translateY(-2px);
 	}
@@ -546,7 +546,7 @@
 		font-weight: 600;
 		text-transform: uppercase;
 		letter-spacing: 0.05em;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.status-badge {
@@ -579,14 +579,14 @@
 	}
 
 	.status-default {
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.content-preview {
 		margin: 0;
 		font-size: 0.875rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.5;
 		display: -webkit-box;
 		line-clamp: 3;
@@ -610,12 +610,12 @@
 	.date-label {
 		font-size: 0.8125rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.time-label {
 		font-size: 0.6875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.campaign-tag {
@@ -628,11 +628,11 @@
 
 	.hashtags {
 		font-size: 0.75rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.more-hashtags {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	/* Responsive */

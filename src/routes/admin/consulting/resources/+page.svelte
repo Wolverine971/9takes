@@ -389,16 +389,16 @@
 
 <style lang="scss">
 	.resources-page {
-		--resource-accent: var(--lamp-glow);
-		--resource-accent-strong: color-mix(in srgb, var(--lamp-glow) 26%, var(--stone-warm));
-		--resource-accent-soft: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		--resource-surface: color-mix(in srgb, var(--stone-warm) 94%, var(--night-deep));
-		--resource-surface-muted: color-mix(in srgb, var(--stone-warm) 84%, var(--night-deep));
-		--resource-hero-top: color-mix(in srgb, var(--stone-warm) 92%, var(--night-deep));
-		--resource-hero-bottom: color-mix(in srgb, var(--stone-warm) 78%, var(--night-deep));
-		--resource-border: color-mix(in srgb, var(--lamp-glow) 12%, var(--stone-warm));
-		--resource-border-strong: color-mix(in srgb, var(--lamp-glow) 22%, var(--stone-warm));
-		--resource-shadow: 0 22px 44px color-mix(in srgb, var(--night-deep) 16%, transparent);
+		--resource-accent: var(--highlight);
+		--resource-accent-strong: color-mix(in srgb, var(--highlight) 26%, var(--surface));
+		--resource-accent-soft: color-mix(in srgb, var(--highlight) 12%, transparent);
+		--resource-surface: color-mix(in srgb, var(--surface) 94%, var(--bg));
+		--resource-surface-muted: color-mix(in srgb, var(--surface) 84%, var(--bg));
+		--resource-hero-top: color-mix(in srgb, var(--surface) 92%, var(--bg));
+		--resource-hero-bottom: color-mix(in srgb, var(--surface) 78%, var(--bg));
+		--resource-border: color-mix(in srgb, var(--highlight) 12%, var(--surface));
+		--resource-border-strong: color-mix(in srgb, var(--highlight) 22%, var(--surface));
+		--resource-shadow: 0 22px 44px color-mix(in srgb, var(--bg) 16%, transparent);
 		--resource-warning: var(--warning);
 		display: flex;
 		flex-direction: column;
@@ -451,7 +451,7 @@
 	.hero-text,
 	.hero-note {
 		margin: 0.55rem 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		max-width: 42rem;
 	}
 
@@ -476,14 +476,14 @@
 
 	.hero-cta {
 		border: none;
-		background: linear-gradient(135deg, var(--lamp-glow), var(--lamp-glow));
+		background: linear-gradient(135deg, var(--highlight), var(--highlight));
 		color: white;
 		padding: 0.82rem 1.15rem;
 		text-decoration: none;
 
 		&:hover {
 			transform: translateY(-1px);
-			box-shadow: 0 12px 24px color-mix(in srgb, var(--lamp-glow) 24%, transparent);
+			box-shadow: 0 12px 24px color-mix(in srgb, var(--highlight) 24%, transparent);
 		}
 	}
 
@@ -504,7 +504,7 @@
 		}
 
 		span:last-child {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.86rem;
 		}
 	}
@@ -518,7 +518,7 @@
 		border: 1px solid var(--resource-border);
 		border-radius: 0.625rem;
 		background: var(--resource-surface-muted);
-		color: var(--ink-bright);
+		color: var(--text);
 		padding: 0.95rem 1rem;
 		font: inherit;
 	}
@@ -526,7 +526,7 @@
 	.search-shell input:focus {
 		outline: none;
 		border-color: var(--resource-border-strong);
-		box-shadow: 0 0 0 0.18rem color-mix(in srgb, var(--lamp-glow) 14%, transparent);
+		box-shadow: 0 0 0 0.18rem color-mix(in srgb, var(--highlight) 14%, transparent);
 	}
 
 	.toolbar-row {
@@ -547,19 +547,19 @@
 	.filter-pill {
 		border: 1px solid var(--resource-border);
 		background: var(--resource-surface-muted);
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		padding: 0.62rem 0.88rem;
 		cursor: pointer;
 
 		&:hover {
 			transform: translateY(-1px);
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 
 		&.active {
 			border-color: var(--resource-border-strong);
 			background: var(--resource-accent-soft);
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 	}
 
@@ -595,7 +595,7 @@
 
 		p {
 			margin: 0;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.9rem;
 		}
 	}
@@ -665,7 +665,7 @@
 	.blog-link span,
 	.recent-item span {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.priority-card p,
@@ -681,22 +681,22 @@
 		gap: 0.35rem;
 		padding: 0.32rem 0.6rem;
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--stone-warm) 82%, var(--night-deep));
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--surface) 82%, var(--bg));
+		color: var(--text-muted);
 		font-size: 0.78rem;
 		font-weight: 600;
 	}
 
 	.mini-badge--pinned {
 		background: color-mix(in srgb, var(--resource-warning) 14%, transparent);
-		color: color-mix(in srgb, var(--resource-warning) 72%, var(--ink-bright));
+		color: color-mix(in srgb, var(--resource-warning) 72%, var(--text));
 	}
 
 	.mini-meta,
 	.resource-row__meta span,
 	.resource-row code,
 	.recent-item small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8rem;
 	}
 
@@ -751,7 +751,7 @@
 
 		p {
 			margin: 0;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 

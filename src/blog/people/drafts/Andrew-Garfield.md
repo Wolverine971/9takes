@@ -2,10 +2,7 @@
 title: 'Andrew Garfield: Enneagram Type 4 Personality Analysis'
 meta_title: 'Andrew Garfield Enneagram Type 4: Why He Walks Toward Grief'
 persona_title: The Seeker Learning to Be Ordinary
-description: >-
-  Andrew Garfield says he grew up feeling there had to be more to life. Grief
-  taught him he wasn't special. Why Type 4 fits, and where Types 3 and 9 push
-  back.
+description: "Andrew Garfield says he grew up feeling there had to be more to life. Grief taught him he wasn't special. Why Type 4 fits, and what pushes back."
 author: DJ Wayne
 date: '2026-10-05'
 loc: 'https://9takes.com/personality-analysis/Andrew-Garfield'

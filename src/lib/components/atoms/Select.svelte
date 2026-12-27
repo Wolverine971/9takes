@@ -47,7 +47,7 @@
 	}
 
 	.select :global(option) {
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 	}
 </style>

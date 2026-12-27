@@ -542,8 +542,8 @@
 
 	/* Controls Card */
 	.controls-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 10px;
 		padding: 12px 14px;
 		margin-bottom: 20px;
@@ -562,10 +562,10 @@
 	.search-input {
 		width: 100%;
 		padding: 8px 12px;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 0.8125rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		transition:
 			border-color 0.15s,
 			box-shadow 0.15s;
@@ -573,16 +573,16 @@
 
 	.search-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: 0 0 0 2px rgba(99, 102, 241, 0.1);
 	}
 
 	.tabs {
 		display: flex;
 		gap: 2px;
-		background: var(--night-deep);
+		background: var(--bg);
 		padding: 3px;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 		border-radius: 0.625rem;
 	}
 
@@ -596,7 +596,7 @@
 		border-radius: 0.625rem;
 		font-size: 0.75rem;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		cursor: pointer;
 		transition:
 			color 0.15s,
@@ -605,18 +605,18 @@
 	}
 
 	.tab:hover {
-		color: var(--ink-bright);
-		background: var(--stone-warm);
+		color: var(--text);
+		background: var(--surface);
 	}
 
 	.tab.active {
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 		box-shadow: 0 1px 2px rgba(0, 0, 0, 0.08);
 	}
 
 	.admin-comments :global(.tab:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: -2px;
 	}
 
@@ -624,8 +624,8 @@
 		font-size: 0.625rem;
 		padding: 1px 5px;
 		border-radius: 9999px;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.tab-badge.warning {
@@ -635,8 +635,8 @@
 
 	/* Content Card */
 	.content-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 10px;
 		overflow: hidden;
 	}
@@ -646,14 +646,14 @@
 		align-items: center;
 		justify-content: space-between;
 		padding: 12px 16px;
-		border-bottom: 1px solid var(--stone-warm);
-		background: var(--night-deep);
+		border-bottom: 1px solid var(--surface);
+		background: var(--bg);
 	}
 
 	.card-header h2 {
 		font-size: 0.875rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0;
 	}
 
@@ -661,8 +661,8 @@
 		font-size: 0.6875rem;
 		padding: 3px 8px;
 		border-radius: 10px;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.header-badge.warning {
@@ -689,7 +689,7 @@
 
 	.comment-item {
 		padding: 12px 16px;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 		transition: background-color 0.15s;
 	}
 
@@ -698,7 +698,7 @@
 	}
 
 	.comment-item:hover {
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.comment-item.flagged {
@@ -717,7 +717,7 @@
 
 	.comment-text {
 		font-size: 0.8125rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.5;
 		margin: 0;
 	}
@@ -744,7 +744,7 @@
 	.flag-info {
 		margin-top: 8px;
 		padding: 8px 10px;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
 		font-size: 0.75rem;
 	}
@@ -761,7 +761,7 @@
 
 	.flag-label {
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.comment-footer {
@@ -785,24 +785,24 @@
 
 	.meta-link {
 		font-size: 0.75rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 		transition: color 0.15s;
 	}
 
 	.meta-link:hover {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: underline;
 	}
 
 	.meta-text {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.comment-date {
 		font-size: 0.6875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	/* Empty State */
@@ -822,7 +822,7 @@
 	}
 
 	.empty-state p {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 		font-size: 0.8125rem;
 	}
@@ -834,7 +834,7 @@
 		gap: 14px;
 		margin-top: 18px;
 		font-size: 0.8125rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.pagination a {
@@ -843,14 +843,14 @@
 		justify-content: center;
 		min-height: 40px;
 		padding: 8px 14px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 	}
 
 	.pagination a:hover:not(.disabled) {
-		background: var(--stone-mid);
+		background: var(--surface-raised);
 	}
 
 	.pagination a.disabled {
@@ -873,7 +873,7 @@
 		display: flex;
 		flex-direction: column;
 		align-items: center;
-		background: var(--stone-warm);
+		background: var(--surface);
 		padding: 20px 28px;
 		border-radius: 10px;
 		box-shadow: 0 20px 40px rgba(0, 0, 0, 0.15);
@@ -881,7 +881,7 @@
 
 	.loading-content p {
 		margin-top: 12px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8125rem;
 	}
 
@@ -893,12 +893,12 @@
 	.modal-title {
 		font-size: 1rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0 0 10px 0;
 	}
 
 	.modal-text {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0 0 20px 0;
 		line-height: 1.5;
 		font-size: 0.8125rem;

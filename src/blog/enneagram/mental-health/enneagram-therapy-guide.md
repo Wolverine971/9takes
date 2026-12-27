@@ -1,6 +1,6 @@
 ---
 title: 'How Your Enneagram Type Shapes Your Therapy Experience'
-description: 'Your personality patterns affect how you show up in therapy — and which approaches tend to resonate. Understand your tendencies so you can get more out of the process.'
+description: 'Your personality patterns affect how you show up in therapy and which approaches tend to resonate. Understand yours to get more out of the process.'
 author: 'DJ Wayne'
 date: '2025-09-09'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-therapy-guide'

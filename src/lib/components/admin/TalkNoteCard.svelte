@@ -225,13 +225,13 @@
 		display: grid;
 		gap: 0.75rem;
 		padding: 1.25rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 	}
 
 	.note-card--new {
-		border-color: color-mix(in srgb, var(--lamp-glow) 45%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--highlight) 45%, var(--rule-solid));
 	}
 
 	.note-card--archived {
@@ -244,7 +244,7 @@
 		align-items: center;
 		justify-content: space-between;
 		gap: 0.5rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.8125rem;
 	}
 
@@ -256,16 +256,16 @@
 
 	.note-badge {
 		padding: 0.15rem 0.55rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 999px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.72rem;
 		font-weight: 650;
 	}
 
 	.note-badge--session {
-		border-color: color-mix(in srgb, var(--lamp-glow) 60%, var(--stone-edge));
-		color: var(--lamp-light);
+		border-color: color-mix(in srgb, var(--highlight) 60%, var(--rule-solid));
+		color: var(--highlight-light);
 	}
 
 	.note-badge--replied {
@@ -273,19 +273,19 @@
 	}
 
 	.note-badge--new {
-		border-color: var(--lamp-glow);
-		background: color-mix(in srgb, var(--lamp-glow) 16%, transparent);
-		color: var(--lamp-glow);
+		border-color: var(--highlight);
+		background: color-mix(in srgb, var(--highlight) 16%, transparent);
+		color: var(--highlight);
 	}
 
 	.note-from {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.875rem;
 	}
 
 	.note-from a {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 	}
 
 	.note-card audio,
@@ -295,7 +295,7 @@
 
 	.note-body {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.6;
 		white-space: pre-wrap;
 		overflow-wrap: anywhere;
@@ -305,19 +305,19 @@
 		display: grid;
 		gap: 0.5rem;
 		padding: 0.875rem;
-		border-left: 3px solid var(--lamp-glow);
+		border-left: 3px solid var(--highlight);
 		border-radius: 4px;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.note-reply__label {
 		margin: 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.78rem;
 	}
 
 	.note-reply__label a {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 	}
 
 	.note-result {
@@ -340,7 +340,7 @@
 		grid-template-columns: 1fr auto;
 		align-items: center;
 		gap: 0.5rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.875rem;
 	}
 
@@ -351,7 +351,7 @@
 	.note-link {
 		border: 0;
 		background: none;
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 		font: inherit;
 		text-decoration: underline;
 		cursor: pointer;

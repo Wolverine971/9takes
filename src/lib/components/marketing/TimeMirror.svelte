@@ -128,9 +128,9 @@
 		width: 100%;
 		aspect-ratio: 16 / 9;
 		padding: 0;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 24%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 24%, var(--rule-solid));
 		border-radius: 1rem;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 		color: inherit;
 		font: inherit;
 		text-align: left;
@@ -139,7 +139,7 @@
 	}
 
 	:global(.era-frame:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 4px;
 	}
 
@@ -149,7 +149,7 @@
 		z-index: 3;
 		width: 4rem;
 		height: 4rem;
-		border-color: color-mix(in srgb, var(--lamp-glow) 60%, transparent);
+		border-color: color-mix(in srgb, var(--highlight) 60%, transparent);
 		pointer-events: none;
 		content: '';
 	}
@@ -226,7 +226,7 @@
 	.caption-mark {
 		width: 1.8rem;
 		height: 1px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 	}
 
 	figcaption {
@@ -234,7 +234,7 @@
 		justify-content: space-between;
 		gap: 1rem;
 		padding: 0.8rem 0.2rem 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: 'JetBrains Mono', ui-monospace, monospace;
 		font-size: 0.65rem;
 		letter-spacing: 0.08em;

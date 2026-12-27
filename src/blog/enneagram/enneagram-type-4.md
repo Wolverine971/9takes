@@ -1,7 +1,7 @@
 ---
 title: 'Enneagram Type 4: Individualist - The Missing Piece'
 meta_title: 'Why You Feel Different From Everyone Else (The Missing Piece)'
-description: "You feel things others don't. You notice absences they never see. This isn't a flaw. This is the territory of Type 4, where depth is currency and authenticity is survival."
+description: "You feel things others don't. You notice absences they never see. This is the territory of Type 4, where depth is currency and authenticity is survival."
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-4'

@@ -244,8 +244,7 @@ surfaces, and one intentional signature moment when earned.
 3. **Hierarchy by type, not addition** — demote secondary metadata to `--text-muted`/`--text-faint`, smaller
    size, letter-spaced Archivo labels, or subtext instead of adding containers, cards, dividers, or badges.
 4. **Cold Light token discipline** — use `--bg`, `--surface*`, `--rule`, `--text*`, `--accent`,
-   `--highlight`, `--action`, semantic tokens, and type colors by role; no new uses of the retired
-   `--lamp-*`/`--stone-*`/`--night-*`/`--ink-*` aliases. No raw color-name Tailwind classes in `src/`; no off-scale radii.
+   `--highlight`, `--action`, semantic tokens, and type colors by role. No raw color-name Tailwind classes in `src/`; no off-scale radii.
 5. **Radius and shadow discipline** — `rounded-md` (10px) for buttons/inputs/chips, `rounded-xl`
    (16px) for cards/modals/banners, `rounded-full` only for true pills/avatars/dots/spinners.
    Static UI uses borders; shadows are for hover/floating UI.
@@ -271,7 +270,7 @@ surfaces, and one intentional signature moment when earned.
   audited, what shipped, what's still unaudited, and the verification (before/after screenshot) status.
   Start there to pick the next surface; every new audit gets a row.
 - **[`HYPERPLEXED_FIX_PATTERNS.md`](./HYPERPLEXED_FIX_PATTERNS.md)** — the fix side of the rubric: each
-  recurring finding mapped to its 9takes-native recipe (V5 tokens, local atoms, Svelte 5), so
+  recurring finding mapped to its 9takes-native recipe (Cold Light tokens, local atoms, Svelte 5), so
   audits link to a pattern instead of re-deriving the fix.
 - **Audit method:** grade the rendered markup region by region against §1–§2 (static pass), then confirm
   color/contrast and real-device behavior with a live pass (`pnpm dev`, localhost:5173). Cross-reference

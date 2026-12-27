@@ -67,21 +67,21 @@
 		position: relative;
 		overflow: hidden;
 		padding: 1.25rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
 		background:
 			radial-gradient(
 				circle at 90% 10%,
-				color-mix(in srgb, var(--lamp-glow) 14%, transparent),
+				color-mix(in srgb, var(--highlight) 14%, transparent),
 				transparent 42%
 			),
-			var(--stone-warm);
+			var(--surface);
 	}
 
 	.page-kicker {
 		display: block;
 		margin-bottom: 0.35rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-family: var(--font-mono);
 		font-size: 0.68rem;
 		font-weight: 700;
@@ -92,13 +92,13 @@
 	.page-header h1 {
 		margin: 0;
 		font-size: 1.7rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		letter-spacing: -0.025em;
 	}
 
 	.page-header p {
 		margin: 0.5rem 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.generator-grid {
@@ -114,9 +114,9 @@
 		gap: 0.75rem;
 		min-width: 0;
 		padding: 1rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--stone-warm);
+		background: var(--surface);
 		text-decoration: none;
 		color: inherit;
 		transition:
@@ -127,8 +127,8 @@
 
 	.card:hover {
 		transform: translateY(-1px);
-		border-color: color-mix(in srgb, var(--lamp-glow) 50%, var(--stone-edge));
-		background: color-mix(in srgb, var(--lamp-glow) 5%, var(--stone-warm));
+		border-color: color-mix(in srgb, var(--highlight) 50%, var(--rule-solid));
+		background: color-mix(in srgb, var(--highlight) 5%, var(--surface));
 	}
 
 	.card-icon {
@@ -137,10 +137,10 @@
 		height: 42px;
 		flex: 0 0 42px;
 		place-items: center;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-mid);
-		color: var(--lamp-glow);
+		background: var(--bg-alt);
+		color: var(--highlight);
 	}
 
 	.card-copy {
@@ -150,7 +150,7 @@
 	}
 
 	.card-label {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.6rem;
 		font-weight: 700;
@@ -159,12 +159,12 @@
 	}
 
 	.card-copy strong {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.98rem;
 	}
 
 	.card-copy small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.76rem;
 		line-height: 1.45;
 	}
@@ -173,7 +173,7 @@
 		display: inline-flex;
 		align-items: center;
 		gap: 4px;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 0.7rem;
 		font-weight: 700;
 	}

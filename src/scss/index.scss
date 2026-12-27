@@ -54,7 +54,6 @@
 
 	/* ========================================
 	   COLD LIGHT CONTRACT — the only color source of truth.
-	   Every other color token below is an alias of these.
 	   Rules: mint (--action) is rationed to about one element in view (the
 	   main "give your take" CTA). Indigo (--accent) is never text and never a
 	   focus outline (3.3:1 on --bg); text on an indigo fill is --text (5.7:1).
@@ -83,48 +82,29 @@
 	--font-talk: 'Archivo', 'Archivo Fallback', 'Helvetica Neue', Arial, sans-serif;
 
 	/* ========================================
-	   LEGACY V5 TOKEN NAMES → COLD LIGHT
-	   267+ components still read the Streetlamp V5 names (--night-*,
-	   --stone-*, --lamp-*, --ink-*, --data-*). They are kept as aliases so the
-	   whole site repaints from here; new code should use the contract above.
+	   SUPPORTING COLORS — shades the contract doesn't cover. Named by job,
+	   like the contract. Reach for the contract first.
 	   ======================================== */
 
-	/* Surfaces */
-	--night-deep: var(--bg);
-	--night-mid: #07061a; /* between --bg and --surface: alternate sections */
-	--stone-warm: var(--surface);
-	--stone-mid: var(--surface-raised);
-	/* Solid border/edge. --rule is translucent; this is the opaque equivalent
-	   with enough presence for input and chip outlines. */
-	--stone-edge: #383360;
+	/* Between --bg and --surface: alternate page sections */
+	--bg-alt: #07061a;
+	/* Opaque version of --rule, with enough presence for input and chip outlines */
+	--rule-solid: #383360;
 
-	/* Old sodium-amber accent → lavender. Amber fills carried dark text, and
-	   so does lavender, so every "amber button" stays legible. */
-	--lamp-glow: var(--highlight);
-	--lamp-deep: #b3a3ff; /* hover/pressed + some text — 9.5:1 on --bg */
-	--lamp-light: #e4dcff;
-	--lamp-soft: rgba(99, 49, 251, 0.18); /* indigo wash behind lavender text */
-	--lamp-glow-rgba: rgba(99, 49, 251, 0.45); /* indigo glow / soft borders */
+	--highlight-deep: #b3a3ff; /* hover and pressed, some text (9.5:1 on --bg) */
+	--highlight-light: #e4dcff;
+	--accent-wash: rgba(99, 49, 251, 0.18); /* indigo wash behind lavender text */
+	--accent-glow: rgba(99, 49, 251, 0.45); /* indigo glow, soft borders */
+	--text-soft: #e4dffa;
+	--fill-disabled: #2c2850; /* disabled fills, near-invisible hairlines; never text */
 
-	/* Marble — high-light moments */
-	--marble-pure: var(--text);
-	--marble-warm: #e4dffa;
-	--marble-shadow: var(--text-muted);
+	/* Statistics and data moments. Readable as text (7.6:1 on --bg). */
+	--data-accent: #a08cff;
+	--data-wash: rgba(160, 140, 255, 0.16);
 
-	/* Data accent (was teal) → mid violet. Readable as text (7.6:1 on --bg). */
-	--data-teal: #a08cff;
-	--data-cyan: var(--highlight);
-	--data-teal-rgba: rgba(160, 140, 255, 0.16);
-
-	/* Ink — semantic text */
-	--ink-bright: var(--text);
-	--ink-mid: var(--text-muted);
-	--ink-dim: var(--text-faint); /* 5.8:1 on --surface */
-	--ink-muted: #2c2850; /* disabled fills / near-invisible hairlines */
-
-	/* Pool / glow rgb triples for radial gradients (indigo, deep indigo) */
-	--pool-rgb: 99, 49, 251;
-	--pool-deep-rgb: 36, 18, 122;
+	/* RGB triples for radial gradients: rgba(var(--accent-rgb), 0.2) */
+	--accent-rgb: 99, 49, 251;
+	--accent-deep-rgb: 36, 18, 122;
 
 	/* ========================================
 	   FUNCTIONAL / STATUS COLORS (dark surfaces)
@@ -156,7 +136,7 @@
 	/* ========================================
 	   ON-COLOR TEXT
 	   ======================================== */
-	/* --lamp-glow (lavender) fills → dark text. */
+	/* --highlight (lavender) fills → dark text. */
 	--text-on-primary: var(--text-on-action);
 	/* Indigo (--accent) fills → light text. */
 	--text-on-accent: var(--text);
@@ -174,8 +154,8 @@
 	--shadow-xl: 0 24px 48px rgba(0, 0, 0, 0.4);
 	--shadow-color: rgba(0, 0, 0, 0.3);
 
-	--glow-sm: 0 0 10px var(--lamp-glow-rgba);
-	--glow-md: 0 0 20px var(--lamp-glow-rgba);
+	--glow-sm: 0 0 10px var(--accent-glow);
+	--glow-md: 0 0 20px var(--accent-glow);
 
 	/* ========================================
 	   LAYOUT
@@ -398,7 +378,7 @@ figcaption {
 	font-size: clamp(40px, 7.4vw, 72px);
 	line-height: 1.04;
 	letter-spacing: -0.03em;
-	color: var(--ink-bright);
+	color: var(--text);
 	margin: 0;
 }
 
@@ -408,7 +388,7 @@ figcaption {
 	font-size: clamp(28px, 4vw, 40px);
 	line-height: 1.1;
 	letter-spacing: -0.02em;
-	color: var(--ink-bright);
+	color: var(--text);
 	margin: 0;
 }
 
@@ -418,7 +398,7 @@ figcaption {
 	font-weight: 500;
 	letter-spacing: 0.08em;
 	text-transform: uppercase;
-	color: var(--ink-dim);
+	color: var(--text-faint);
 }
 
 .highlight {
@@ -442,12 +422,12 @@ figcaption {
 }
 
 .txt-white {
-	color: var(--marble-pure);
-	text-shadow: 1px 1px 1px var(--night-deep);
+	color: var(--text);
+	text-shadow: 1px 1px 1px var(--bg);
 }
 
 .txt-dark {
-	color: var(--ink-mid);
+	color: var(--text-muted);
 	text-shadow: 1px 1px 1px var(--bg);
 }
 
@@ -471,7 +451,7 @@ a {
 	transition: var(--transition-glow);
 
 	&:hover {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 	}
 
 	&:focus-visible {
@@ -483,7 +463,7 @@ a {
 	&.disabled {
 		cursor: default;
 		text-decoration: line-through;
-		color: var(--ink-dim) !important;
+		color: var(--text-faint) !important;
 	}
 }
 
@@ -615,7 +595,7 @@ figure {
 	transition: var(--transition-glow);
 
 	&:hover {
-		border-color: var(--lamp-glow-rgba);
+		border-color: var(--accent-glow);
 		box-shadow: var(--glow-sm);
 	}
 }
@@ -655,8 +635,8 @@ figure {
   `::after`) was leaking onto atom buttons; removing it makes them match spec.
 ==============================================*/
 .disabled {
-	background-color: var(--stone-warm);
-	color: var(--ink-dim);
+	background-color: var(--surface);
+	color: var(--text-faint);
 	cursor: not-allowed;
 }
 
@@ -675,21 +655,21 @@ figure {
 textarea {
 	margin-bottom: 20px;
 	background-color: var(--surface);
-	border: 1px solid var(--stone-edge);
+	border: 1px solid var(--rule-solid);
 	border-radius: var(--base-border-radius);
 	padding: 10px 20px;
 	width: 100%;
-	color: var(--ink-bright);
+	color: var(--text);
 	font-size: 16px;
 	transition: var(--transition-glow);
 
 	&::placeholder {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	&:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: var(--glow-sm);
 	}
 }
@@ -703,29 +683,29 @@ input[type='url'],
 input[type='tel'],
 select {
 	/* Raised fill plus an edge border, so inputs stay visible on surface-colored cards. */
-	background-color: var(--stone-mid);
-	border: 1px solid var(--stone-edge);
+	background-color: var(--surface-raised);
+	border: 1px solid var(--rule-solid);
 	border-radius: var(--border-radius);
 	padding: 8px 12px;
 	font-size: 16px;
-	color: var(--ink-bright);
+	color: var(--text);
 	transition: var(--transition-glow);
 
 	&::placeholder {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	&:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: var(--glow-sm);
 	}
 }
 
 select {
 	option {
-		background-color: var(--stone-warm);
-		color: var(--ink-bright);
+		background-color: var(--surface);
+		color: var(--text);
 	}
 }
 
@@ -740,13 +720,13 @@ select {
 	cursor: pointer;
 	padding: 0.5rem;
 	text-align: left;
-	color: var(--ink-bright);
+	color: var(--text);
 	background-color: transparent;
 	font-size: 15px;
 
 	&:hover {
-		background-color: var(--lamp-soft);
-		color: var(--lamp-glow);
+		background-color: var(--accent-wash);
+		color: var(--highlight);
 	}
 
 	&:focus-visible {
@@ -763,16 +743,16 @@ details {
 	padding: 0.5rem;
 
 	&:hover {
-		border-color: var(--lamp-glow-rgba);
+		border-color: var(--accent-glow);
 	}
 
 	summary {
 		cursor: pointer;
-		color: var(--ink-bright);
+		color: var(--text);
 		padding: 0.5rem;
 
 		&:hover {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 		}
 	}
 }
@@ -806,19 +786,19 @@ th {
 	border: 1px solid var(--rule);
 	text-align: center;
 	vertical-align: baseline;
-	color: var(--ink-bright);
+	color: var(--text);
 }
 
 th {
 	padding: 0.5rem;
-	background-color: var(--stone-warm);
-	color: var(--ink-bright);
+	background-color: var(--surface);
+	color: var(--text);
 	font-weight: var(--font-weight-semibold);
 }
 
 td {
 	padding: 0.5rem;
-	background-color: var(--night-deep);
+	background-color: var(--bg);
 }
 
 table {
@@ -868,7 +848,7 @@ table {
   VISUAL EFFECTS
 ==============================================*/
 .loader {
-	border: 5px solid var(--marble-pure);
+	border: 5px solid var(--text);
 	border-bottom-color: transparent;
 	border-radius: 50%;
 	animation: rotation 1s linear infinite;
@@ -933,16 +913,16 @@ body::-webkit-scrollbar,
 body::-webkit-scrollbar-track,
 .scroll-table::-webkit-scrollbar-track,
 .scrollable-div::-webkit-scrollbar-track {
-	background-color: var(--night-deep);
+	background-color: var(--bg);
 	border-radius: var(--base-border-radius);
 }
 
 body::-webkit-scrollbar-thumb,
 .scroll-table::-webkit-scrollbar-thumb,
 .scrollable-div::-webkit-scrollbar-thumb {
-	background-color: var(--stone-edge);
+	background-color: var(--rule-solid);
 	border-radius: var(--base-border-radius);
-	border: 2px solid var(--night-deep);
+	border: 2px solid var(--bg);
 
 	&:hover {
 		background-color: var(--text-faint);
@@ -952,7 +932,7 @@ body::-webkit-scrollbar-thumb,
 /* Firefox scrollbar */
 * {
 	scrollbar-width: thin;
-	scrollbar-color: var(--stone-edge) var(--night-deep);
+	scrollbar-color: var(--rule-solid) var(--bg);
 }
 
 /*==============================================

@@ -2,7 +2,7 @@
 title: 'Ariana Grande: The Psychology Behind the Ponytail, the Voice, and the Wicked Journey'
 meta_title: "Ariana Grande: The Type 3 Psychology Behind the Reinvention"
 persona_title: "Pop's Relentless Achiever"
-description: "From Broadway kid to Oscar-nominated actress, Ariana Grande's four-octave range and strategic reinventions reveal classic Type 3 Achiever psychology in motion."
+description: "From Broadway kid to Oscar-nominated actress, Ariana Grande's four-octave range and strategic reinventions reveal Type 3 Achiever psychology in motion."
 author: 'DJ Wayne'
 date: '2023-06-21'
 loc: 'https://9takes.com/personality-analysis/ariana-grande'

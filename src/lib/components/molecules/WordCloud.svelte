@@ -106,6 +106,6 @@
 	}
 </script>
 
-<div class="h-full w-full rounded-xl bg-[var(--stone-mid)]">
+<div class="h-full w-full rounded-xl bg-[var(--surface-raised)]">
 	<svg bind:this={svg} />
 </div>

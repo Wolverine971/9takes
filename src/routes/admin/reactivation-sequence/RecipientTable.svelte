@@ -317,13 +317,13 @@
 	}
 
 	function getLifecycleColor(lifecycle: string): string {
-		if (lifecycle === 'queued') return 'var(--lamp-glow)';
-		if (lifecycle === 'eligible') return 'var(--data-teal)';
+		if (lifecycle === 'queued') return 'var(--highlight)';
+		if (lifecycle === 'eligible') return 'var(--data-accent)';
 		if (lifecycle === 'active' || lifecycle === 'completed') return 'var(--success)';
-		if (lifecycle === 'processing') return 'var(--data-cyan)';
+		if (lifecycle === 'processing') return 'var(--highlight)';
 		if (lifecycle === 'errored') return 'var(--error)';
 		if (lifecycle === 'unsubscribed' || lifecycle === 'exited') return 'var(--warning)';
-		return 'var(--ink-dim)';
+		return 'var(--text-faint)';
 	}
 
 	function formatDateTime(dateStr: string | null): string {
@@ -612,9 +612,9 @@
 	.recipient-section {
 		margin-bottom: 1.25rem;
 		padding: 1.25rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.section-header,
@@ -648,7 +648,7 @@
 
 	.section-kicker {
 		margin: 0 0 0.35rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-family: var(--font-mono);
 		font-size: 0.68rem;
 		font-weight: 700;
@@ -659,7 +659,7 @@
 	.info-note {
 		max-width: 52rem;
 		margin-bottom: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.5;
 	}
 
@@ -682,7 +682,7 @@
 	.recipient-cell > span,
 	.card-action span,
 	.card-action small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.load-summary span,
@@ -695,9 +695,9 @@
 		gap: 0.75rem;
 		margin-top: 1rem;
 		padding: 0.75rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.search-control {
@@ -706,15 +706,15 @@
 		align-items: center;
 		gap: 0.5rem;
 		padding: 0 0.7rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.recipient-section :global(.search-control:focus-within) {
-		border-color: var(--lamp-glow);
-		outline: 2px solid color-mix(in srgb, var(--lamp-glow) 22%, transparent);
+		border-color: var(--highlight);
+		outline: 2px solid color-mix(in srgb, var(--highlight) 22%, transparent);
 		outline-offset: 1px;
 	}
 
@@ -725,7 +725,7 @@
 		border: 0;
 		outline: 0;
 		background: transparent;
-		color: var(--ink-bright);
+		color: var(--text);
 		font: inherit;
 	}
 
@@ -739,10 +739,10 @@
 	.mobile-sort button,
 	.empty-state button {
 		min-height: 2.65rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 		font-weight: 700;
 		cursor: pointer;
 	}
@@ -756,7 +756,7 @@
 	}
 
 	.recipient-filters button span {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-family: var(--font-mono);
 		font-size: 0.68rem;
 	}
@@ -764,19 +764,19 @@
 	.recipient-filters button:hover,
 	.recipient-filters button.active,
 	.recipient-section :global(.recipient-filters button:focus-visible) {
-		border-color: var(--lamp-glow);
-		color: var(--lamp-glow);
+		border-color: var(--highlight);
+		color: var(--highlight);
 	}
 
 	.recipient-filters button.active {
-		background: color-mix(in srgb, var(--lamp-glow) 10%, var(--stone-warm));
+		background: color-mix(in srgb, var(--highlight) 10%, var(--surface));
 	}
 
 	.recipient-section :global(.recipient-filters button:focus-visible),
 	.recipient-section :global(.mobile-sort button:focus-visible),
 	.recipient-section :global(.empty-state button:focus-visible),
 	.recipient-section :global(th button:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
@@ -792,7 +792,7 @@
 	}
 
 	.mobile-sort label span {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.72rem;
 		font-weight: 700;
 	}
@@ -801,10 +801,10 @@
 		width: 100%;
 		min-height: 2.75rem;
 		padding: 0 0.7rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 		font: inherit;
 	}
 
@@ -826,9 +826,9 @@
 
 	.table-wrapper {
 		overflow-x: auto;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	table {
@@ -840,14 +840,14 @@
 	th,
 	td {
 		padding: 0.75rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 		text-align: left;
 		vertical-align: top;
 	}
 
 	th {
 		padding-block: 0.35rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	th button {
@@ -860,7 +860,7 @@
 		padding: 0;
 		border: 0;
 		background: transparent;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.68rem;
 		font-weight: 700;
@@ -872,7 +872,7 @@
 
 	th button.active,
 	th button:hover {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	th button :global(svg) {
@@ -884,7 +884,7 @@
 	}
 
 	tbody tr:hover {
-		background: color-mix(in srgb, var(--lamp-glow) 4%, transparent);
+		background: color-mix(in srgb, var(--highlight) 4%, transparent);
 	}
 
 	tbody tr.unsubscribed-row {
@@ -926,8 +926,8 @@
 		display: inline-flex;
 		padding: 0.25rem 0.5rem;
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--data-teal) 10%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 10%, transparent);
+		color: var(--highlight);
 		font-family: var(--font-mono);
 		font-size: 0.68rem;
 		font-weight: 700;
@@ -955,17 +955,17 @@
 
 	.engagement-cell span {
 		padding: 0.25rem 0.4rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 4px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.68rem;
 	}
 
 	.engagement-cell span.has-signal {
-		border-color: color-mix(in srgb, var(--data-teal) 32%, var(--stone-edge));
-		background: color-mix(in srgb, var(--data-teal) 10%, transparent);
-		color: var(--data-cyan);
+		border-color: color-mix(in srgb, var(--data-accent) 32%, var(--rule-solid));
+		background: color-mix(in srgb, var(--data-accent) 10%, transparent);
+		color: var(--highlight);
 	}
 
 	.next-cell {
@@ -973,7 +973,7 @@
 	}
 
 	.due {
-		color: var(--lamp-glow) !important;
+		color: var(--highlight) !important;
 		font-weight: 700;
 	}
 
@@ -986,19 +986,19 @@
 		justify-items: start;
 		gap: 0.4rem;
 		padding: 1.25rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.empty-state span {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.empty-state button {
 		margin-top: 0.5rem;
 		padding: 0 0.8rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.sr-only {
@@ -1072,13 +1072,13 @@
 			gap: 0.75rem;
 			min-width: 0;
 			padding: 0.9rem;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 16px;
-			background: var(--night-deep);
+			background: var(--bg);
 		}
 
 		.recipient-cards article.unsubscribed-card {
-			border-color: color-mix(in srgb, var(--warning) 36%, var(--stone-edge));
+			border-color: color-mix(in srgb, var(--warning) 36%, var(--rule-solid));
 		}
 
 		.recipient-cards article header,
@@ -1106,14 +1106,14 @@
 			grid-template-columns: minmax(0, 1.5fr) repeat(2, minmax(0, 1fr));
 			margin: 0;
 			overflow: hidden;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
 		}
 
 		.recipient-cards dl div {
 			min-width: 0;
 			padding: 0.7rem;
-			border-right: 1px solid var(--stone-edge);
+			border-right: 1px solid var(--rule-solid);
 		}
 
 		.recipient-cards dl div:last-child {
@@ -1121,11 +1121,11 @@
 		}
 
 		.recipient-cards dl div.has-signal {
-			background: color-mix(in srgb, var(--data-teal) 8%, transparent);
+			background: color-mix(in srgb, var(--data-accent) 8%, transparent);
 		}
 
 		.recipient-cards dt {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-family: var(--font-mono);
 			font-size: 0.62rem;
 			text-transform: uppercase;
@@ -1145,7 +1145,7 @@
 			display: grid;
 			gap: 0.25rem;
 			padding: 0.75rem;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
 		}
 
@@ -1163,12 +1163,12 @@
 		}
 
 		.recipient-cards article footer {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.7rem;
 		}
 
 		.recipient-cards article footer strong {
-			color: var(--ink-bright);
+			color: var(--text);
 			font-weight: 600;
 		}
 	}

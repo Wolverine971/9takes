@@ -105,7 +105,7 @@
 		align-items: center;
 		gap: 0.75rem;
 		text-align: center;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.status-state--default {
@@ -129,7 +129,7 @@
 		height: 3rem;
 		align-items: center;
 		justify-content: center;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.status-state--compact .status-state-icon {
@@ -149,7 +149,7 @@
 
 	.status-state-title {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-family: var(--font-display, 'Inter Variable', 'Inter', system-ui, sans-serif);
 		font-size: 1.125rem;
 		font-weight: 700;
@@ -162,7 +162,7 @@
 
 	.status-state-body {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.875rem;
 		line-height: 1.5;
 	}

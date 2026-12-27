@@ -98,10 +98,10 @@
 		<!-- Custom styles for the Web Story - 9takes branding -->
 		<style amp-custom>
 			:root {
-				/* Streetlamp V5 — AMP doc is self-contained, so tokens live here */
-				--lamp-glow: #f59e0b;
-				--night-deep: #0a0807;
-				--marble-pure: #faf8f4;
+				/* The AMP doc is self-contained, so its own colors live here */
+				--highlight: #f59e0b;
+				--bg: #0a0807;
+				--text: #faf8f4;
 				--success: #2f8f8c;
 				--warning: #fdcb6e;
 				--error: #b8797f;
@@ -111,11 +111,11 @@
 
 			amp-story {
 				font-family: 'Inter Variable', 'Inter', system-ui, sans-serif;
-				color: var(--marble-pure);
+				color: var(--text);
 			}
 
 			amp-story-page {
-				background-color: var(--night-deep);
+				background-color: var(--bg);
 			}
 
 			h1 {
@@ -195,20 +195,20 @@
 				content: '•';
 				position: absolute;
 				left: 0.3em;
-				color: var(--lamp-glow);
+				color: var(--highlight);
 			}
 
 			/* Type-specific colors - using 9takes palette */
 			.type1-color {
-				background: linear-gradient(135deg, var(--lamp-glow), var(--lamp-glow));
+				background: linear-gradient(135deg, var(--highlight), var(--highlight));
 			}
 
 			.type2-color {
-				background: linear-gradient(135deg, var(--lamp-glow), var(--lamp-glow));
+				background: linear-gradient(135deg, var(--highlight), var(--highlight));
 			}
 
 			.type3-color {
-				background: linear-gradient(135deg, var(--lamp-glow), var(--lamp-glow));
+				background: linear-gradient(135deg, var(--highlight), var(--highlight));
 			}
 
 			.type4-color {
@@ -220,7 +220,7 @@
 			}
 
 			.type6-color {
-				background: linear-gradient(135deg, var(--lamp-glow), var(--lamp-glow));
+				background: linear-gradient(135deg, var(--highlight), var(--highlight));
 			}
 
 			.type7-color {
@@ -228,7 +228,7 @@
 			}
 
 			.type8-color {
-				background: linear-gradient(135deg, #b9683c, var(--lamp-glow));
+				background: linear-gradient(135deg, #b9683c, var(--highlight));
 			}
 
 			.type9-color {
@@ -236,7 +236,7 @@
 			}
 
 			.brand-gradient {
-				background: linear-gradient(135deg, var(--lamp-glow), var(--lamp-glow));
+				background: linear-gradient(135deg, var(--highlight), var(--highlight));
 			}
 
 			/* Improved styling for bookend */
@@ -246,8 +246,8 @@
 
 			/* Buttons and interactive elements */
 			.cta-button {
-				background-color: var(--lamp-glow);
-				color: var(--night-deep);
+				background-color: var(--highlight);
+				color: var(--bg);
 				border-radius: var(--border-radius);
 				padding: 0.75em 1.5em;
 				font-weight: bold;

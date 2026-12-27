@@ -2,10 +2,7 @@
 title: Does Greg Brockman Need Something to Show?
 meta_title: 'Greg Brockman Personality Type: Does He Need Something to Show?'
 persona_title: OpenAI's Engine Room
-description: >-
-  OpenAI co-founder Greg Brockman quit machine learning on the Dota project
-  after a colleague's better results left him "nothing to show." Why Type 3
-  leads over Type 1.
+description: 'Greg Brockman quit machine learning on OpenAI''s Dota project after a colleague''s better results left him "nothing to show." Why Type 3 leads over Type 1.'
 author: DJ Wayne
 date: '2026-12-27'
 loc: 'https://9takes.com/personality-analysis/greg-brockman'

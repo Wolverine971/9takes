@@ -66,7 +66,7 @@
 		padding: 0.5rem;
 		margin-bottom: 1rem;
 		font-size: 1.5rem;
-		color: var(--text-color);
+		color: var(--text);
 	}
 
 	.people-grid {

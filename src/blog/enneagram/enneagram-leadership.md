@@ -1,6 +1,6 @@
 ---
 title: 'Enneagram Leadership: Why Your Approach Keeps Backfiring'
-description: 'Each Enneagram type has a leadership superpower that becomes their fatal flaw when overused. Find your blind spot and the specific fix that works for your type.'
+description: 'Each Enneagram type has a leadership superpower that becomes a fatal flaw when overused. Find your blind spot and the specific fix for your type.'
 author: 'DJ Wayne'
 date: '2025-09-14'
 loc: 'https://9takes.com/enneagram-corner/enneagram-leadership'

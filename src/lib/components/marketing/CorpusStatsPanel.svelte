@@ -159,11 +159,11 @@
 		align-items: flex-start;
 		gap: 0.35rem;
 		padding: 1.5rem 1.25rem;
-		background: linear-gradient(180deg, var(--void-shadow) 0%, var(--void-umbra) 100%);
-		border: 1px solid var(--data-teal-rgba);
+		background: linear-gradient(180deg, var(--bg) 0%, var(--surface) 100%);
+		border: 1px solid var(--data-wash);
 		border-radius: 1rem;
 		text-align: left;
-		box-shadow: var(--card-shadow-soft), var(--card-highlight);
+		box-shadow: var(--shadow-md);
 	}
 
 	.tile-value {
@@ -171,7 +171,7 @@
 		font-size: 2.1rem;
 		font-weight: 700;
 		line-height: 1.05;
-		color: var(--shadow-flame);
+		color: var(--highlight);
 		letter-spacing: 0;
 	}
 
@@ -179,13 +179,13 @@
 		font-family: var(--font-mono);
 		font-size: 0.82rem;
 		letter-spacing: 0.04em;
-		color: var(--text-pale);
+		color: var(--text);
 		text-transform: uppercase;
 	}
 
 	.tile-detail {
 		font-size: 0.9rem;
-		color: var(--text-mist);
+		color: var(--text-muted);
 		line-height: 1.4;
 	}
 

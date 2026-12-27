@@ -2,7 +2,7 @@
 title: 'George W. Bush: The Boy Who Turned Fear Into Certainty'
 meta_title: 'Why George W. Bush Turned Fear Into Command'
 persona_title: "America's Counterphobic Commander"
-description: 'Inside the mind of George W. Bush — how a C-student frat boy became a wartime president, and why the man who sent soldiers to war now paints their portraits.'
+description: 'Inside the mind of George W. Bush: how a C-student frat boy became a wartime president, and why the man who sent soldiers to war now paints them.'
 author: 'DJ Wayne'
 date: '2023-03-09'
 loc: 'https://9takes.com/personality-analysis/george-w-bush'

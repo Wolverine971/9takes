@@ -4,10 +4,7 @@ title: >-
   Type 9
 meta_title: 'Stella Lefty: The ''Boston'' Singer''s Personality, an Open Case'
 persona_title: 'The ''Boston'' Singer, Still an Open Case'
-description: >-
-  Stella Lefty, the singer of 'Boston,' bristled when a publisher said what she
-  was, then spent a year making pop. Leading read: Enneagram Type 9, held
-  loosely.
+description: "Stella Lefty, the singer of 'Boston,' bristled when a publisher said what she was, then spent a year making pop. Leading read: Type 9, held loosely."
 author: DJ Wayne
 date: '2026-10-28'
 loc: 'https://9takes.com/personality-analysis/stella-lefty'

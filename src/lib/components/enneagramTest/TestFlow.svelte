@@ -484,7 +484,7 @@
 		width: 100%;
 		max-width: 40rem;
 		margin-inline: auto;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.flow :global([data-step-heading]:focus) {
@@ -505,7 +505,7 @@
 		font-weight: 600;
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	h1,
@@ -513,7 +513,7 @@
 	h3 {
 		margin: 0;
 		padding: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		letter-spacing: -0.02em;
 		text-wrap: balance;
 	}
@@ -549,11 +549,11 @@
 
 	.lede {
 		font-size: 1.15rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.muted {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.facts {
@@ -564,18 +564,18 @@
 		padding: 0;
 		list-style: none;
 		font-size: 0.92rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.facts li::before {
 		content: '✓ ';
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-weight: 800;
 	}
 
 	.resumed {
 		font-size: 0.9rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.stack {
@@ -589,8 +589,8 @@
 		flex-direction: column;
 		gap: 0.75rem;
 		padding: 1rem 1.1rem;
-		background: var(--night-mid);
-		border: 1px solid var(--stone-mid);
+		background: var(--bg-alt);
+		border: 1px solid var(--surface-raised);
 		border-radius: 16px;
 	}
 
@@ -603,7 +603,7 @@
 
 	.emo-row + .emo-row {
 		padding-top: 0.75rem;
-		border-top: 1px solid var(--stone-mid);
+		border-top: 1px solid var(--surface-raised);
 	}
 
 	.emo-name,
@@ -636,16 +636,16 @@
 
 	.chip {
 		padding: 0.1rem 0.6rem;
-		border: 1px solid var(--stone-mid);
+		border: 1px solid var(--surface-raised);
 		border-radius: 9999px;
 		font-size: 0.84rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.hidden-line {
 		font-size: 0.92rem;
 		font-style: italic;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.mono-tag {
@@ -653,7 +653,7 @@
 		font-size: 0.7rem;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.text-link {
@@ -662,7 +662,7 @@
 		padding: 0.25rem 0;
 		border: 0;
 		background: none;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font: inherit;
 		font-weight: 600;
 		text-decoration: underline;
@@ -683,7 +683,7 @@
 	}
 
 	.pairs dt {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-weight: 600;
 	}
 
@@ -700,7 +700,7 @@
 
 	.way + .way {
 		padding-top: 0.75rem;
-		border-top: 1px solid var(--stone-mid);
+		border-top: 1px solid var(--surface-raised);
 	}
 
 	.way-text {
@@ -716,7 +716,7 @@
 
 	.way-line {
 		font-size: 0.94rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.group-label {
@@ -736,8 +736,8 @@
 		bottom: 0;
 		z-index: 30;
 		padding: 0.75rem 1rem calc(0.75rem + env(safe-area-inset-bottom, 0px));
-		background: var(--night-deep);
-		border-top: 1px solid var(--stone-mid);
+		background: var(--bg);
+		border-top: 1px solid var(--surface-raised);
 	}
 
 	.foot-inner {
@@ -750,7 +750,7 @@
 
 	.hint {
 		font-size: 0.88rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.tiebreak {
@@ -771,14 +771,14 @@
 		align-items: flex-start;
 		gap: 0.75rem;
 		padding: 1rem 1.1rem;
-		border: 1px solid var(--lamp-glow);
+		border: 1px solid var(--highlight);
 		border-radius: 16px;
-		background: var(--lamp-soft);
+		background: var(--accent-wash);
 	}
 
 	.saving {
 		padding-block: 3rem;
 		text-align: center;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 </style>

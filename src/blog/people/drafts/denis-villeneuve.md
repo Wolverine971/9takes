@@ -2,10 +2,7 @@
 title: 'Denis Villeneuve: Enneagram Type 4 and the Voice He Had to Find'
 meta_title: 'Denis Villeneuve''s Enneagram Type 4: Why He Stopped for 9 Years'
 persona_title: The Director Who Had to Find His Voice
-description: >-
-  Denis Villeneuve felt empty after his first two well-received films and
-  stopped making features for nine years. Why the director of Dune and Arrival
-  is a Type 4.
+description: 'Denis Villeneuve felt empty after his first two well-received films and stopped making features for nine years. Why the Dune director is a Type 4.'
 author: DJ Wayne
 date: '2026-12-14'
 loc: 'https://9takes.com/personality-analysis/denis-villeneuve'

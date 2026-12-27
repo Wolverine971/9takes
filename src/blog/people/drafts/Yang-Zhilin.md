@@ -2,7 +2,7 @@
 title: 'Yang Zhilin: The Mind Behind Kimi, an Enneagram Type 5 Analysis'
 meta_title: 'Why Yang Zhilin Hides: An Enneagram Type 5 in the Spotlight'
 persona_title: "AI's Far-Side Observer"
-description: "Why did China's most private AI researcher build its loudest company? Inside Yang Zhilin's Enneagram Type 5 pattern: lossless ideals, chosen losses, and Kimi."
+description: "Why did China's most private AI researcher build its loudest company? Yang Zhilin's Type 5 pattern: lossless ideals, chosen losses, and Kimi."
 author: 'DJ Wayne'
 date: '2026-08-22'
 loc: 'https://9takes.com/personality-analysis/yang-zhilin'

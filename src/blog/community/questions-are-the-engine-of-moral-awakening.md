@@ -1,6 +1,6 @@
 ---
 title: "The Bible Doesn't Start With Answers. It Starts With a Question."
-description: 'The first words God speaks to humanity after the Fall are a question. That pattern — questions before answers — is the engine of moral awakening in Genesis and the foundation of 9takes.'
+description: 'The first words God speaks to humanity after the Fall are a question. How questions before answers drive moral awakening in Genesis, and shaped 9takes.'
 author: 'DJ Wayne'
 date: '2026-03-04'
 loc: 'https://9takes.com/community/questions-are-the-engine-of-moral-awakening'

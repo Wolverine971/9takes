@@ -1,7 +1,7 @@
 ---
 title: 'Reddit Moderators and Enneagram: What Actually Motivates Mods'
 meta_title: 'Reddit Moderators and Enneagram: A Behavior-First Guide'
-description: 'Are Reddit moderators usually Enneagram Type 1? Research has not established that. Here is what studies and Reddit policy actually say about volunteer moderation.'
+description: 'Are Reddit moderators usually Enneagram Type 1? Research has not established that. What studies and Reddit policy say about volunteer moderation.'
 author: 'DJ Wayne'
 date: '2025-12-19'
 loc: 'https://9takes.com/pop-culture/reddit-moderators-type-1-internet'

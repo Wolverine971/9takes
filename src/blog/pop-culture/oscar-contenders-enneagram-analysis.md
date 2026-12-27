@@ -1,7 +1,7 @@
 ---
 title: 'Oscar Contenders: The Personality Types That Win Academy Awards'
 meta_title: 'Timothee Chalamet, Mikey Madison, Denzel Washington & Cillian Murphy Enneagram Types'
-description: 'A Type 6 who becomes his characters to escape himself. A Type 9 who vanishes into roles. A Type 8 who dominates every frame. Why certain personality types win Oscars.'
+description: 'A Type 6 who becomes his characters to escape himself. A Type 9 who vanishes into roles. A Type 8 who dominates every frame. Why certain types win Oscars.'
 author: 'DJ Wayne'
 date: '2026-03-04'
 loc: 'https://9takes.com/pop-culture/oscar-contenders-enneagram-analysis'

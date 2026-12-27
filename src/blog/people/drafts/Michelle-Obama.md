@@ -2,7 +2,7 @@
 title: 'Michelle Obama: The Woman Who Had to Trick Herself Into Choosing Herself'
 meta_title: 'Why Michelle Obama Had to Trick Herself Into Freedom'
 persona_title: 'The First Lady of Controlled Fire'
-description: "Michelle Obama removed the dress so duty couldn't drag her back to the inauguration. That story reveals discipline, anger, and conscience underneath the poise."
+description: "Michelle Obama removed the dress so duty couldn't drag her back to the inauguration. The story reveals discipline, anger, and conscience under the poise."
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/personality-analysis/michelle-obama'

@@ -1,6 +1,6 @@
 ---
 title: 'Enneagram Mental Health Red Flags: Early Warning Signs for All 9 Types'
-description: 'Recognize mental health warning signs by Enneagram type. Learn type-specific red flags, somatic symptoms, and exactly when to seek help for yourself or loved ones.'
+description: 'Recognize mental health warning signs by Enneagram type: type-specific red flags, somatic symptoms, and when to seek help for yourself or loved ones.'
 author: 'DJ Wayne'
 date: '2024-07-12'
 loc: 'https://9takes.com/enneagram-corner/enneagram-mental-health-flags'

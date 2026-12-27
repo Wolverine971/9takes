@@ -93,7 +93,7 @@
 	.subscription-detail {
 		display: block;
 		margin-top: 0.3rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.68rem;
 		line-height: 1.4;
 	}

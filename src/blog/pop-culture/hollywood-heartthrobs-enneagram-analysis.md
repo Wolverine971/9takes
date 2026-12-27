@@ -1,7 +1,7 @@
 ---
 title: 'Inside the Heartthrob Machine: What Fame Does to the Men Women Obsess Over'
 meta_title: 'Pedro Pascal, Jacob Elordi, Timothee Chalamet & More: Enneagram Types'
-description: "Stalkers at the door, disguises at the grocery store, and millions of strangers convinced they know you. Inside the psychology of Hollywood's most desired men—and the fans who can't look away."
+description: "Stalkers at the door, disguises at the grocery store, and millions of strangers convinced they know you. The psychology of Hollywood's most desired men."
 author: 'DJ Wayne'
 date: '2026-03-04'
 loc: 'https://9takes.com/pop-culture/hollywood-heartthrobs-enneagram-analysis'

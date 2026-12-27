@@ -2,9 +2,7 @@
 title: 'Drew Afualo: Armored Against Trolls, Exposed to Her Own Side'
 meta_title: 'Drew Afualo''s Enneagram Type: The Protector Who Roasts Back'
 persona_title: The Bodyguard of the Comment Section
-description: >-
-  Drew Afualo says insults from men don't hurt her, but criticism from the women
-  she fights for made her want to quit. Why that split points to Type 8, not 2.
+description: "Drew Afualo says insults from men don't hurt her, but criticism from the women she fights for made her want to quit. Why that split points to Type 8."
 author: DJ Wayne
 date: '2026-12-01'
 lastmod: '2026-12-01'

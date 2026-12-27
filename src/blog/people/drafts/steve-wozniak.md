@@ -2,9 +2,7 @@
 title: Steve Wozniak Said No to Apple First (Enneagram Type 9)
 meta_title: 'Steve Wozniak''s Personality Type: Why He''s an Enneagram 9'
 persona_title: The Engineer Who Never Wanted to Be the Boss
-description: >-
-  Steve Wozniak said no to Apple, shrugged off the Breakout money and took leave
-  in 1981 rather than ask for it. Why the Apple co-founder is a Type 9, not a 7.
+description: "Steve Wozniak said no to Apple, shrugged off the Breakout money and took leave in 1981 rather than ask for it. Why he's a Type 9, not a 7."
 author: DJ Wayne
 date: '2026-11-29'
 loc: 'https://9takes.com/personality-analysis/steve-wozniak'

@@ -66,9 +66,7 @@
 	];
 
 	// ---------------------------------------------------------------------------
-	// Token tables. Each row = { token, dark, light, use }. We render swatches
-	// via `var(--token)` so the displayed color follows the active theme; the
-	// hex columns explain what's in each token under each theme.
+	// Token tables. Each row = { token, use }, and the swatch shows that color.
 	// ---------------------------------------------------------------------------
 	type SwatchRow = {
 		token: string;
@@ -83,74 +81,38 @@
 			node.textContent = getComputedStyle(node).getPropertyValue(token).trim();
 		};
 
-	// §02: the older token names most components still read. index.scss aliases them to Cold Light.
-	const aliasLamp: SwatchRow[] = [
-		{
-			token: '--lamp-glow',
-			use: 'highlight (lavender): links, primary fills'
-		},
-		{ token: '--lamp-deep', use: 'hover, pressed' },
-		{ token: '--lamp-light', use: 'highlights' },
-		{
-			token: '--lamp-soft',
-			use: 'soft fill / subtle backgrounds'
-		},
-		{
-			token: '--lamp-glow-rgba',
-			use: 'glow halos, focus ring fade'
-		}
+	// §02: every shared color. Descriptions only; the values are read live.
+	const contractColors: SwatchRow[] = [
+		{ token: '--bg', use: 'page background' },
+		{ token: '--surface', use: 'cards, content containers' },
+		{ token: '--surface-raised', use: 'text boxes, hover, raised rows' },
+		{ token: '--accent', use: 'indigo fills, glows, selected states; never text' },
+		{ token: '--accent-deep', use: 'deep fills, pressed states' },
+		{ token: '--highlight', use: 'lavender: links, focus, accents' },
+		{ token: '--action', use: 'mint: the one main action in view' },
+		{ token: '--text-on-action', use: 'labels on mint or lavender fills' },
+		{ token: '--text', use: 'headlines, primary text' },
+		{ token: '--text-muted', use: 'body, secondary text' },
+		{ token: '--text-faint', use: 'captions, labels' },
+		{ token: '--rule', use: 'hairline borders, dividers' }
 	];
 
-	const aliasStone: SwatchRow[] = [
-		{ token: '--night-deep', use: 'page background' },
-		{ token: '--night-mid', use: 'secondary surfaces' },
-		{ token: '--stone-warm', use: 'cards, content containers' },
-		{ token: '--stone-mid', use: 'elevated, hover' },
-		{
-			token: '--stone-edge',
-			use: '1px hairline borders (the workhorse)'
-		}
+	const supportingColors: SwatchRow[] = [
+		{ token: '--bg-alt', use: 'alternate page sections' },
+		{ token: '--rule-solid', use: 'opaque borders: inputs, chips' },
+		{ token: '--highlight-deep', use: 'hover, pressed' },
+		{ token: '--highlight-light', use: 'bright lavender details' },
+		{ token: '--accent-wash', use: 'indigo wash behind text' },
+		{ token: '--accent-glow', use: 'glow halos, soft borders' },
+		{ token: '--text-soft', use: 'warm off-white moments' },
+		{ token: '--fill-disabled', use: 'disabled fills; never text' },
+		{ token: '--data-accent', use: 'statistics, data points' },
+		{ token: '--data-wash', use: 'fill behind data' }
 	];
 
-	const aliasMarble: SwatchRow[] = [
-		{
-			token: '--marble-pure',
-			use: 'statue lit faces, pure-light moments'
-		},
-		{ token: '--marble-warm', use: 'soft highlight' },
-		{ token: '--marble-shadow', use: 'statue mid-tone shadow' }
-	];
-
-	const aliasData: SwatchRow[] = [
-		{
-			token: '--data-teal',
-			use: 'tech-spec annotations, dossier mode'
-		},
-		{ token: '--data-cyan', use: 'active data points' },
-		{
-			token: '--data-teal-rgba',
-			use: 'data accent fill'
-		}
-	];
-
-	const aliasInk: SwatchRow[] = [
-		{ token: '--ink-bright', use: 'primary text' },
-		{ token: '--ink-mid', use: 'body / secondary text' },
-		{ token: '--ink-dim', use: 'captions, mono labels' },
-		{ token: '--ink-muted', use: 'disabled, placeholders' }
-	];
-
-	const aliasPoolRgb: SwatchRow[] = [
-		{
-			token: '--pool-rgb',
-			use: 'glow gradient origin',
-			isRgb: true
-		},
-		{
-			token: '--pool-deep-rgb',
-			use: 'glow gradient falloff',
-			isRgb: true
-		}
+	const glowTriples: SwatchRow[] = [
+		{ token: '--accent-rgb', use: 'glow gradient origin', isRgb: true },
+		{ token: '--accent-deep-rgb', use: 'glow gradient falloff', isRgb: true }
 	];
 
 	// §04 — Semantic
@@ -433,25 +395,19 @@
 			</section>
 
 			<!-- =====================================================
-			  §02 — OLDER TOKEN NAMES
+			  §02 — COLOR
 			===================================================== -->
 			<section id="s02" class="sg-section">
-				<span class="mono sg-kicker">COLOR · ALIASES</span>
-				<h2 class="sg-h2">Older token names</h2>
+				<span class="mono sg-kicker">COLOR</span>
+				<h2 class="sg-h2">Color</h2>
 				<p class="sg-section-lede">
-					Most components still read these names, which now point at Cold Light colors. New code
-					uses
-					<code>--bg</code>, <code>--surface</code>, <code>--text</code>, <code>--accent</code>,
-					<code>--highlight</code> and <code>--action</code>. Values are read live from
-					<code>src/scss/index.scss</code>.
+					Names say what a color is for, so they stay true if the palette changes. Reach for the
+					main set first. Values are read live from <code>src/scss/index.scss</code>.
 				</p>
 
-				{@render swatchGroup('Lamp · primary illumination', aliasLamp)}
-				{@render swatchGroup('Stone · surfaces', aliasStone)}
-				{@render swatchGroup('Marble · highlights', aliasMarble)}
-				{@render swatchGroup('Data accent · tech-spec', aliasData)}
-				{@render swatchGroup('Ink · text', aliasInk)}
-				{@render swatchGroup('Pool RGB triples · radial gradient origins', aliasPoolRgb)}
+				{@render swatchGroup('Main set', contractColors)}
+				{@render swatchGroup('Supporting shades', supportingColors)}
+				{@render swatchGroup('RGB triples for radial gradients', glowTriples)}
 			</section>
 
 			<!-- =====================================================
@@ -737,7 +693,7 @@
 						<h4 class="sg-card-title">The Type 8 read</h4>
 						<p class="sg-card-body">
 							Refusing to fold to keep things polite when something is actually wrong. Border lifts
-							to <code>--ink-dim</code>; no shadow change.
+							to <code>--text-faint</code>; no shadow change.
 						</p>
 					</article>
 				</div>
@@ -806,8 +762,8 @@
 						<h2 id="styleguide-modal-title" class="sg-modal-title">Drop your take first.</h2>
 					</header>
 					<p id="styleguide-modal-description" class="sg-modal-body">
-						The production modal uses a 16px shell, one stone-edge border, viewport-safe scrolling,
-						and a contained action row.
+						The production modal uses a 16px shell, one solid border, viewport-safe scrolling, and a
+						contained action row.
 					</p>
 					<footer class="sg-modal-footer">
 						<Button variant="ghost" onclick={() => getModal('styleguide-modal-preview')?.close()}>
@@ -1208,13 +1164,13 @@
 		font-weight: 500;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.styleguide {
 		min-height: 100vh;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		font-family: var(--font-family, 'Inter Variable', 'Inter', system-ui, sans-serif);
 		line-height: 1.55;
 		position: relative;
@@ -1237,8 +1193,8 @@
 		font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
 		font-size: 0.9em;
 		padding: 0.1rem 0.3rem;
-		background: var(--stone-mid);
-		color: var(--ink-bright);
+		background: var(--surface-raised);
+		color: var(--text);
 		border-radius: 0.25rem;
 	}
 
@@ -1247,8 +1203,8 @@
 		position: sticky;
 		top: 0;
 		z-index: 50;
-		background: var(--night-mid);
-		border-bottom: 1px solid var(--stone-edge);
+		background: var(--bg-alt);
+		border-bottom: 1px solid var(--rule-solid);
 		padding: 10px 24px;
 	}
 
@@ -1262,11 +1218,11 @@
 	}
 
 	.sg-bar-kicker {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		letter-spacing: 0.1em;
 	}
 	.sg-bar-lock {
-		color: var(--data-cyan);
+		color: var(--highlight);
 	}
 
 	.sg-bar-actions {
@@ -1276,9 +1232,9 @@
 	}
 
 	.sg-bar-dismiss {
-		background: var(--stone-warm);
-		color: var(--ink-bright);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		color: var(--text);
+		border: 1px solid var(--rule-solid);
 		font-size: 14px;
 		line-height: 1;
 		cursor: pointer;
@@ -1296,10 +1252,10 @@
 		border-radius: 0.25rem;
 
 		&:hover {
-			border-color: var(--lamp-glow);
+			border-color: var(--highlight);
 		}
 		&:focus-visible {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: 2px;
 		}
 	}
@@ -1328,8 +1284,8 @@
 			z-index: 5;
 			margin: 0 -16px;
 			padding: 12px 16px;
-			background: var(--night-mid);
-			border-bottom: 1px solid var(--stone-edge);
+			background: var(--bg-alt);
+			border-bottom: 1px solid var(--rule-solid);
 		}
 	}
 
@@ -1345,7 +1301,7 @@
 
 	.sg-toc-title {
 		display: block;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		margin-bottom: 12px;
 		letter-spacing: 0.1em;
 	}
@@ -1377,7 +1333,7 @@
 			display: inline-flex;
 			gap: 8px;
 			padding: 6px 8px;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			text-decoration: none;
 			border-left: 1px solid transparent;
 			transition:
@@ -1387,12 +1343,12 @@
 			font-size: 11px;
 
 			&:hover {
-				color: var(--lamp-glow);
-				border-left-color: var(--lamp-glow);
+				color: var(--highlight);
+				border-left-color: var(--highlight);
 			}
 
 			&:focus-visible {
-				outline: 2px solid var(--lamp-glow);
+				outline: 2px solid var(--highlight);
 				outline-offset: 2px;
 			}
 		}
@@ -1415,11 +1371,11 @@
 
 	.sg-section--hero {
 		padding-bottom: 16px;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 	}
 
 	.sg-kicker {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		display: inline-block;
 	}
 
@@ -1429,7 +1385,7 @@
 		line-height: 1.1;
 		letter-spacing: -0.02em;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.sg-h3 {
@@ -1438,14 +1394,14 @@
 		line-height: 1.25;
 		letter-spacing: -0.01em;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-top: 16px;
 	}
 
 	.sg-section-lede {
 		font-size: 16px;
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		max-width: 68ch;
 	}
 
@@ -1456,17 +1412,17 @@
 		font-size: clamp(56px, 9vw, 96px);
 		line-height: 1;
 		letter-spacing: -0.04em;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.sg-hero-mono {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.sg-hero-lede {
 		font-size: 18px;
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		max-width: 60ch;
 	}
 
@@ -1478,8 +1434,8 @@
 	}
 
 	.sg-brand-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		padding: 20px;
 		display: flex;
@@ -1488,7 +1444,7 @@
 	}
 
 	.sg-brand-label {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.sg-brand-tagline {
@@ -1497,7 +1453,7 @@
 		font-size: 22px;
 		line-height: 1.2;
 		letter-spacing: -0.01em;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.sg-brand-mood {
@@ -1506,13 +1462,13 @@
 		font-size: 24px;
 		line-height: 1.2;
 		letter-spacing: -0.015em;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.sg-brand-sub {
 		font-size: 14px;
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.sg-chip-row {
@@ -1527,9 +1483,9 @@
 		align-items: center;
 		padding: 4px 8px;
 		border-radius: 0.625rem;
-		background: var(--lamp-soft);
-		border: 1px solid var(--lamp-glow);
-		color: var(--lamp-glow);
+		background: var(--accent-wash);
+		border: 1px solid var(--highlight);
+		color: var(--highlight);
 		font-size: 10px;
 		letter-spacing: 0.08em;
 	}
@@ -1542,10 +1498,10 @@
 	}
 
 	.sg-swatch-table {
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		overflow: hidden;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.sg-swatch-row {
@@ -1554,7 +1510,7 @@
 		align-items: center;
 		gap: 12px;
 		padding: 10px 14px;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 
 		&:first-child {
 			border-top: none;
@@ -1587,8 +1543,8 @@
 	}
 
 	.sg-swatch-row--head {
-		background: var(--night-mid);
-		color: var(--ink-dim);
+		background: var(--bg-alt);
+		color: var(--text-faint);
 
 		@media (max-width: 720px) {
 			display: none;
@@ -1596,7 +1552,7 @@
 	}
 
 	.sg-swatch-token {
-		color: var(--ink-bright);
+		color: var(--text);
 		letter-spacing: 0.06em;
 		word-break: break-all;
 	}
@@ -1611,7 +1567,7 @@
 		width: 56px;
 		height: 56px;
 		border-radius: 0.625rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		box-shadow: inset 0 0 0 1px rgba(255, 255, 255, 0.04);
 	}
 
@@ -1619,12 +1575,12 @@
 		display: inline-flex;
 		align-items: center;
 		justify-content: center;
-		color: var(--cta-text, var(--night-deep));
+		color: var(--cta-text, var(--bg));
 		font-size: 11px;
 	}
 
 	.sg-swatch-hex {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 11px;
 		letter-spacing: 0.04em;
 	}
@@ -1632,7 +1588,7 @@
 	.sg-swatch-use {
 		font-size: 13px;
 		line-height: 1.4;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	/* ----- deprecated wrapper ----- */
@@ -1656,7 +1612,7 @@
 	.sg-deprecated-body {
 		font-size: 14px;
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	/* ----- §05 enneagram type cards ----- */
@@ -1675,8 +1631,8 @@
 
 	.sg-type-card {
 		position: relative;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		padding: 16px 16px 16px 22px;
 		display: flex;
@@ -1689,12 +1645,12 @@
 			position: absolute;
 			inset: 0 auto 0 0;
 			width: 3px;
-			background: var(--type-stripe, var(--lamp-glow));
+			background: var(--type-stripe, var(--highlight));
 		}
 	}
 
 	.sg-type-num {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 11px;
 	}
 
@@ -1702,12 +1658,12 @@
 		font-family: var(--font-display, 'Inter Variable', 'Inter', system-ui, sans-serif);
 		font-weight: 600;
 		font-size: 17px;
-		color: var(--ink-bright);
+		color: var(--text);
 		letter-spacing: -0.01em;
 	}
 
 	.sg-type-hex {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 10px;
 	}
 
@@ -1716,9 +1672,9 @@
 		display: flex;
 		flex-direction: column;
 		gap: 24px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		padding: 24px;
 	}
 
@@ -1728,7 +1684,7 @@
 		gap: 24px;
 		align-items: center;
 		padding-bottom: 24px;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 
 		&:last-child {
 			border-bottom: none;
@@ -1748,18 +1704,18 @@
 	}
 
 	.sg-type-token {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 12px;
 	}
 
 	.sg-type-spec {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 10px;
 	}
 
 	.sg-type-sample {
 		font-family: var(--font-display, 'Inter Variable', 'Inter', system-ui, sans-serif);
-		color: var(--ink-bright);
+		color: var(--text);
 		text-wrap: balance;
 		min-width: 0;
 		overflow-wrap: break-word;
@@ -1767,7 +1723,7 @@
 
 	.sg-type-sample--mono {
 		font-family: var(--font-mono, 'JetBrains Mono', ui-monospace, monospace);
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.sg-type-sample--upper {
@@ -1779,9 +1735,9 @@
 		display: flex;
 		flex-direction: column;
 		gap: 8px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		padding: 16px 20px;
 	}
 
@@ -1791,7 +1747,7 @@
 		align-items: center;
 		gap: 12px;
 		padding: 6px 0;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 
 		&:last-child {
 			border-bottom: none;
@@ -1820,7 +1776,7 @@
 	}
 
 	.sg-space-token {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 11px;
 	}
 
@@ -1832,18 +1788,18 @@
 
 	.sg-space-bar {
 		height: 12px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		border-radius: 0.25rem;
 	}
 
 	.sg-space-px {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 11px;
 	}
 
 	.sg-space-use {
 		font-size: 13px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	/* ----- §08 radius ----- */
@@ -1865,7 +1821,7 @@
 
 		figcaption {
 			text-align: center;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 10px;
 			line-height: 1.4;
 		}
@@ -1874,20 +1830,20 @@
 	.sg-radius-box {
 		width: 96px;
 		height: 96px;
-		background: var(--lamp-glow);
-		border: 1px solid var(--stone-edge);
+		background: var(--highlight);
+		border: 1px solid var(--rule-solid);
 	}
 
 	.sg-callout {
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
 		padding: 12px 16px;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 		display: flex;
 		flex-direction: column;
 		gap: 6px;
 		font-size: 13px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.5;
 
 		p {
@@ -1905,11 +1861,11 @@
 	}
 
 	.sg-callout--note {
-		border-color: var(--lamp-glow);
-		background: var(--lamp-soft);
+		border-color: var(--highlight);
+		background: var(--accent-wash);
 
 		.sg-callout-tag {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 		}
 	}
 
@@ -1923,8 +1879,8 @@
 		grid-template-columns: repeat(4, 1fr);
 		gap: 24px;
 		padding: 32px 16px;
-		background: var(--night-mid);
-		border: 1px solid var(--stone-edge);
+		background: var(--bg-alt);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 
 		@media (max-width: 768px) {
@@ -1942,7 +1898,7 @@
 
 		figcaption {
 			text-align: center;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 10px;
 			line-height: 1.4;
 		}
@@ -1951,8 +1907,8 @@
 	.sg-shadow-box {
 		width: 96px;
 		height: 96px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 	}
 
@@ -1961,9 +1917,9 @@
 		display: flex;
 		flex-direction: column;
 		gap: 16px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		padding: 20px;
 	}
 
@@ -1980,7 +1936,7 @@
 	}
 
 	.sg-btn-label {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 11px;
 	}
 
@@ -1996,9 +1952,9 @@
 		display: grid;
 		grid-template-columns: repeat(2, 1fr);
 		gap: 16px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		padding: 20px;
 
 		@media (max-width: 600px) {
@@ -2022,8 +1978,8 @@
 	}
 
 	.sg-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		padding: 20px;
 		display: flex;
@@ -2032,7 +1988,7 @@
 	}
 
 	.sg-card-eyebrow {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 11px;
 	}
 
@@ -2040,14 +1996,14 @@
 		font-family: var(--font-display, 'Inter Variable', 'Inter', system-ui, sans-serif);
 		font-weight: 700;
 		font-size: 20px;
-		color: var(--ink-bright);
+		color: var(--text);
 		letter-spacing: -0.01em;
 	}
 
 	.sg-card-body {
 		font-size: 14px;
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.sg-card--interactive {
@@ -2056,7 +2012,7 @@
 
 		&:hover,
 		&:focus-visible {
-			border-color: var(--ink-dim);
+			border-color: var(--text-faint);
 			outline: none;
 		}
 	}
@@ -2073,33 +2029,33 @@
 		align-items: center;
 		padding: 4px 10px;
 		border-radius: 0.625rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		font-size: 10px;
 		letter-spacing: 0.08em;
 	}
 
 	.sg-tag--primary {
-		background: var(--lamp-soft);
-		border-color: var(--lamp-glow);
-		color: var(--lamp-glow);
+		background: var(--accent-wash);
+		border-color: var(--highlight);
+		color: var(--highlight);
 	}
 
 	.sg-tag--neutral {
 		background: transparent;
-		border-color: var(--stone-edge);
-		color: var(--ink-mid);
+		border-color: var(--rule-solid);
+		color: var(--text-muted);
 	}
 
 	.sg-tag--data {
-		background: var(--data-teal-rgba);
-		border-color: var(--data-teal);
-		color: var(--data-teal);
+		background: var(--data-wash);
+		border-color: var(--data-accent);
+		color: var(--data-accent);
 	}
 
 	.sg-tag--type {
 		background: transparent;
-		border-color: var(--type-stripe, var(--stone-edge));
-		color: var(--type-stripe, var(--ink-bright));
+		border-color: var(--type-stripe, var(--rule-solid));
+		color: var(--type-stripe, var(--text));
 	}
 
 	/* ----- §11 spinner ----- */
@@ -2109,9 +2065,9 @@
 		align-items: center;
 		flex-wrap: wrap;
 		padding: 20px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.sg-spinner-block {
@@ -2127,9 +2083,9 @@
 		gap: 16px;
 		align-items: center;
 		padding: 20px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.sg-skeleton-lines {
@@ -2142,8 +2098,8 @@
 	/* ----- §11 modal preview ----- */
 	.sg-modal-preview-stage {
 		padding: 32px 16px;
-		background: var(--night-mid);
-		border: 1px solid var(--stone-edge);
+		background: var(--bg-alt);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		display: flex;
 		align-items: center;
@@ -2160,7 +2116,7 @@
 
 	.sg-modal-launch-copy p {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 14px;
 		line-height: 1.55;
 	}
@@ -2172,7 +2128,7 @@
 	}
 
 	.sg-modal-eyebrow {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 10px;
 	}
 
@@ -2180,14 +2136,14 @@
 		font-family: var(--font-display, 'Inter Variable', 'Inter', system-ui, sans-serif);
 		font-weight: 700;
 		font-size: 22px;
-		color: var(--ink-bright);
+		color: var(--text);
 		letter-spacing: -0.015em;
 	}
 
 	.sg-modal-body {
 		font-size: 14px;
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.sg-modal-footer {
@@ -2206,9 +2162,9 @@
 
 	/* ----- §11 empty / error state ----- */
 	.sg-state-live {
-		border: 1px dashed var(--stone-edge);
+		border: 1px dashed var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		padding: 8px;
 		display: flex;
 		align-items: center;
@@ -2222,9 +2178,9 @@
 		flex-direction: column;
 		gap: 8px;
 		padding: 20px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	/* ----- §12 vocab grid ----- */
@@ -2248,7 +2204,7 @@
 		gap: 8px;
 
 		figcaption {
-			color: var(--ink-dim);
+			color: var(--text-faint);
 			font-size: 10px;
 			letter-spacing: 0.08em;
 			text-align: left;
@@ -2258,14 +2214,14 @@
 	.sg-vocab-frame {
 		position: relative;
 		aspect-ratio: 1 / 1;
-		background: var(--night-mid);
-		border: 1px solid var(--stone-edge);
+		background: var(--bg-alt);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		overflow: hidden;
 	}
 
 	.sg-vocab-frame--statue {
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.sg-vocab-frame--diagram {
@@ -2303,17 +2259,17 @@
 	}
 
 	.sg-enn-dot {
-		fill: var(--lamp-glow);
+		fill: var(--highlight);
 	}
 
 	.sg-enn-line {
-		stroke: var(--ink-dim);
+		stroke: var(--text-faint);
 		stroke-width: 1.2;
 		opacity: 0.55;
 	}
 
 	.sg-enn-tri {
-		stroke: var(--data-teal);
+		stroke: var(--data-accent);
 		opacity: 0.7;
 	}
 
@@ -2321,8 +2277,8 @@
 	.sg-portrait-preflight {
 		margin-bottom: 32px;
 		padding: 24px;
-		background: var(--night-mid);
-		border: 1px solid var(--stone-edge);
+		background: var(--bg-alt);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
 	}
 
@@ -2335,14 +2291,14 @@
 
 		h3 {
 			margin-top: 4px;
-			color: var(--ink-bright);
+			color: var(--text);
 			font-size: clamp(20px, 3vw, 28px);
 			line-height: 1.15;
 		}
 	}
 
 	.sg-preflight-label {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 10px;
 		letter-spacing: 0.08em;
 	}
@@ -2351,8 +2307,8 @@
 		flex: 0 0 auto;
 		padding: 4px 8px;
 		color: var(--portrait-type-color);
-		background: var(--stone-warm);
-		border: 1px solid color-mix(in srgb, var(--portrait-type-color) 55%, var(--stone-edge));
+		background: var(--surface);
+		border: 1px solid color-mix(in srgb, var(--portrait-type-color) 55%, var(--rule-solid));
 		border-radius: 4px;
 		font-size: 10px;
 		letter-spacing: 0.07em;
@@ -2361,13 +2317,13 @@
 	.sg-preflight-instruction,
 	.sg-preflight-error {
 		margin-bottom: 20px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 14px;
 		line-height: 1.55;
 	}
 
 	.sg-preflight-instruction code {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.sg-preflight-error {
@@ -2395,7 +2351,7 @@
 		position: relative;
 		overflow: hidden;
 		background: var(--personality-portrait-well);
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-top: 3px solid var(--portrait-type-color);
 		border-radius: 10px;
 
@@ -2425,13 +2381,13 @@
 		min-width: 0;
 
 		strong {
-			color: var(--ink-bright);
+			color: var(--text);
 			font-size: 13px;
 		}
 
 		code {
 			overflow-wrap: anywhere;
-			color: var(--ink-dim);
+			color: var(--text-faint);
 			font-size: 10px;
 		}
 	}
@@ -2454,7 +2410,7 @@
 		aspect-ratio: 1;
 		overflow: hidden;
 		background: var(--personality-portrait-well);
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-top: 3px solid var(--portrait-type-color);
 		border-radius: 10px;
 
@@ -2474,7 +2430,7 @@
 		bottom: 8px;
 		padding: 4px 6px;
 		background: rgba(10, 8, 7, 0.84);
-		border: 1px solid color-mix(in srgb, var(--portrait-type-color) 55%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--portrait-type-color) 55%, var(--rule-solid));
 		border-radius: 4px;
 		color: var(--text-on-image);
 		font-size: 9px;
@@ -2493,30 +2449,30 @@
 			line-height: 1.3;
 			text-overflow: ellipsis;
 			white-space: nowrap;
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 
 		.mono {
 			font-size: 9px;
-			color: var(--ink-dim);
+			color: var(--text-faint);
 		}
 	}
 
 	.sg-portrait-contract {
 		margin-top: 24px;
 		padding: 20px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
 
 		.mono {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			font-size: 10px;
 		}
 
 		p {
 			margin-top: 8px;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 14px;
 			line-height: 1.55;
 		}
@@ -2526,10 +2482,10 @@
 	.sg-footer {
 		margin-top: 32px;
 		padding-top: 24px;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 
 		p {
-			color: var(--ink-dim);
+			color: var(--text-faint);
 			font-size: 11px;
 			line-height: 1.6;
 		}
@@ -2537,7 +2493,7 @@
 
 	/* ----- §11 hero demo frame ----- */
 	.sg-hero-demo {
-		border: 1px dashed var(--stone-edge);
+		border: 1px dashed var(--rule-solid);
 		border-radius: 1rem;
 		overflow: hidden;
 	}

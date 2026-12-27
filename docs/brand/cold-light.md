@@ -221,7 +221,10 @@ Keep the existing lint-enforced radius scale: **4px** (badges, dots), **10px** (
 
 ### Old role to new role
 
-For anyone migrating a screen or an asset. Match by job, not by hue.
+History, for reading old code or migrating an outside asset. The old names were removed from the site on
+2026-12-26 with no color change: shades that had no main-set equivalent got their own job names, such as
+`--rule-solid` (was `--stone-edge`) and `--data-accent` (was `--data-teal`). The table below is the design
+intent, matched by job, not by hue.
 
 | Streetlamp token                      | Job                  | Cold Light token                                             |
 | ------------------------------------- | -------------------- | ------------------------------------------------------------ |

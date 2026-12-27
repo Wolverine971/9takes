@@ -1,7 +1,7 @@
 ---
 title: 'Enneagram Type 8: Challenger - Behind the Armor'
 meta_title: 'Why You Push Everyone Away (Type 8 Control Issues)'
-description: "Can't let people close because vulnerability feels dangerous? That's Type 8. Why you need control, why softness reads as weakness, and what the armor protects."
+description: "Can't let people close because vulnerability feels dangerous? That's Type 8. Why you need control, why softness reads as weakness, what the armor protects."
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-8'

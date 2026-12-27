@@ -108,25 +108,25 @@
 		height: 100%;
 		min-height: 0;
 		align-items: stretch;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
 		overflow: hidden;
 		font-family: 'JetBrains Mono', 'Fira Code', 'SF Mono', Consolas, monospace;
 
 		&.readonly {
-			background: var(--stone-warm);
+			background: var(--surface);
 
 			.line-numbers {
-				background: var(--night-deep);
-				color: var(--ink-dim);
+				background: var(--bg);
+				color: var(--text-faint);
 			}
 
 			.editor-textarea {
-				background: var(--stone-warm);
-				color: var(--ink-mid);
+				background: var(--surface);
+				color: var(--text-muted);
 
 				&::placeholder {
-					color: var(--ink-dim);
+					color: var(--text-faint);
 				}
 			}
 		}
@@ -141,8 +141,8 @@
 		width: 48px;
 		padding: var(--editor-padding-y) 8px var(--editor-padding-y) 0;
 		box-sizing: border-box;
-		background: var(--night-deep);
-		color: var(--ink-dim);
+		background: var(--bg);
+		color: var(--text-faint);
 		text-align: right;
 		font-size: var(--editor-font-size);
 		line-height: var(--editor-line-height);
@@ -167,8 +167,8 @@
 		height: auto;
 		box-sizing: border-box;
 		padding: var(--editor-padding-y) var(--editor-padding-x);
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		border: none;
 		outline: none;
 		resize: none;
@@ -183,7 +183,7 @@
 		tab-size: 2;
 
 		&::placeholder {
-			color: var(--ink-dim);
+			color: var(--text-faint);
 		}
 
 		&:focus {
@@ -201,7 +201,7 @@
 	/* Scrollbar styling */
 	.editor-textarea {
 		scrollbar-width: thin;
-		scrollbar-color: var(--lamp-glow) var(--night-deep);
+		scrollbar-color: var(--highlight) var(--bg);
 
 		&::-webkit-scrollbar {
 			width: 8px;
@@ -209,15 +209,15 @@
 		}
 
 		&::-webkit-scrollbar-track {
-			background: var(--night-deep);
+			background: var(--bg);
 		}
 
 		&::-webkit-scrollbar-thumb {
-			background: var(--lamp-glow);
+			background: var(--highlight);
 			border-radius: 4px;
 
 			&:hover {
-				background: var(--lamp-glow);
+				background: var(--highlight);
 			}
 		}
 	}

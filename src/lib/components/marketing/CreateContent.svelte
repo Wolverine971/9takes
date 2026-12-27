@@ -185,24 +185,24 @@
 	.field-label {
 		font-size: 0.8125rem;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.field-input {
 		width: 100%;
 		padding: 0.5rem 0.75rem;
 		font-size: 1rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		transition: border-color 0.15s ease;
 	}
 
 	.field-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
-		box-shadow: 0 0 0 2px color-mix(in srgb, var(--lamp-glow) 18%, transparent);
+		border-color: var(--highlight);
+		box-shadow: 0 0 0 2px color-mix(in srgb, var(--highlight) 18%, transparent);
 	}
 
 	.field-textarea {

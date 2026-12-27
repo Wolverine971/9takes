@@ -2,10 +2,7 @@
 title: 'Hunter Schafer: The Inner World She Built to Be Seen (Enneagram Type 4)'
 meta_title: 'Hunter Schafer''s Personality Type: The Case for Enneagram 4'
 persona_title: The World-Builder Who Kept Herself Private
-description: >-
-  Hunter Schafer calls her public image "the drag version of who I am" and says
-  she judges her work by its artistic truth, not reception. The case for
-  Enneagram Type 4.
+description: 'Hunter Schafer calls her public image "the drag version of who I am" and says she judges her work by artistic truth, not reception. The case for Type 4.'
 author: DJ Wayne
 date: '2026-11-17'
 loc: 'https://9takes.com/personality-analysis/hunter-schafer'

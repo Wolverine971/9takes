@@ -650,7 +650,7 @@
 		align-items: center;
 		justify-self: end;
 		gap: 0.45rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.75rem;
 		line-height: 1.35;
 		font-variant-numeric: tabular-nums;
@@ -658,7 +658,7 @@
 	}
 
 	.voice-capture__status strong {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-weight: 650;
 	}
 
@@ -679,10 +679,10 @@
 		justify-content: center;
 		gap: 0.4rem;
 		padding: 0.625rem 1rem;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 48%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 48%, var(--rule-solid));
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--lamp-soft) 72%, var(--night-deep));
-		color: var(--lamp-light);
+		background: color-mix(in srgb, var(--accent-wash) 72%, var(--bg));
+		color: var(--highlight-light);
 		font: inherit;
 		font-size: 0.875rem;
 		font-weight: 650;
@@ -693,12 +693,12 @@
 	}
 
 	.voice-capture__button:hover:not(:disabled) {
-		border-color: var(--lamp-glow);
-		background: color-mix(in srgb, var(--lamp-soft) 92%, var(--night-deep));
+		border-color: var(--highlight);
+		background: color-mix(in srgb, var(--accent-wash) 92%, var(--bg));
 	}
 
 	:global(.voice-capture__button:focus-visible) {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
@@ -708,8 +708,8 @@
 	}
 
 	.voice-capture__button--recording {
-		border-color: color-mix(in srgb, var(--error-text) 72%, var(--stone-edge));
-		background: color-mix(in srgb, var(--error-text) 18%, var(--night-deep));
+		border-color: color-mix(in srgb, var(--error-text) 72%, var(--rule-solid));
+		background: color-mix(in srgb, var(--error-text) 18%, var(--bg));
 		color: var(--error-text);
 	}
 
@@ -718,16 +718,16 @@
 	}
 
 	.voice-capture--compact .voice-capture__button:not(.voice-capture__button--recording) {
-		border-color: var(--stone-edge);
+		border-color: var(--rule-solid);
 		background: transparent;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.voice-capture--compact
 		.voice-capture__button:hover:not(:disabled):not(.voice-capture__button--recording) {
-		border-color: var(--ink-dim);
-		background: var(--stone-mid);
-		color: var(--ink-bright);
+		border-color: var(--text-faint);
+		background: var(--surface-raised);
+		color: var(--text);
 	}
 
 	.voice-capture__preview {
@@ -739,17 +739,17 @@
 		align-items: flex-start;
 		gap: 0.55rem;
 		padding: 0.65rem 0.75rem;
-		border: 1px solid color-mix(in srgb, var(--stone-edge) 78%, transparent);
+		border: 1px solid color-mix(in srgb, var(--rule-solid) 78%, transparent);
 		border-radius: 0.625rem;
-		background: color-mix(in srgb, var(--night-deep) 58%, transparent);
+		background: color-mix(in srgb, var(--bg) 58%, transparent);
 	}
 
 	.voice-capture__preview > span {
 		flex: 0 0 auto;
 		padding: 0.1rem 0.35rem;
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--lamp-glow) 18%, transparent);
-		color: var(--lamp-light);
+		background: color-mix(in srgb, var(--highlight) 18%, transparent);
+		color: var(--highlight-light);
 		font-size: 0.62rem;
 		font-weight: 750;
 		letter-spacing: 0.06em;
@@ -767,7 +767,7 @@
 		display: -webkit-box;
 		min-width: 0;
 		overflow: hidden;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		overflow-wrap: anywhere;
 		line-clamp: 3;
 		-webkit-box-orient: vertical;
@@ -792,10 +792,10 @@
 		width: 3.5rem;
 		height: 3.5rem;
 		place-items: center;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 45%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 45%, var(--rule-solid));
 		border-radius: 999px;
-		background: var(--lamp-soft);
-		color: var(--lamp-glow);
+		background: var(--accent-wash);
+		color: var(--highlight);
 	}
 
 	.permission-dialog__copy {
@@ -809,7 +809,7 @@
 	}
 
 	.permission-dialog__eyebrow {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 0.7rem;
 		font-weight: 750;
 		letter-spacing: 0.08em;
@@ -817,19 +817,19 @@
 	}
 
 	.permission-dialog__copy h2 {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: clamp(1.35rem, 5vw, 1.75rem);
 		line-height: 1.15;
 	}
 
 	.permission-dialog__copy > p:not(.permission-dialog__eyebrow):not(.permission-dialog__note) {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.95rem;
 		line-height: 1.55;
 	}
 
 	.permission-dialog__note {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.78rem;
 		line-height: 1.4;
 	}

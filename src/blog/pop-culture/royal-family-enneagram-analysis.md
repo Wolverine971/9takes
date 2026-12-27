@@ -1,7 +1,7 @@
 ---
 title: 'The Royal Family: Four Enneagram Types, One Fractured Dynasty'
 meta_title: 'Princess Diana, Prince Harry, Meghan Markle & Queen Elizabeth Enneagram Types'
-description: "A Type 2 who loved too loudly. A Type 6 who burned the manual. A Type 2 who lit the match. A Type 9 who outlasted everyone. Why the Windsors can't stop destroying each other."
+description: "A Type 2 who loved too loudly. A Type 6 who burned the manual. A Type 9 who outlasted everyone. Why the Windsors can't stop destroying each other."
 author: 'DJ Wayne'
 date: '2026-03-04'
 loc: 'https://9takes.com/pop-culture/royal-family-enneagram-analysis'

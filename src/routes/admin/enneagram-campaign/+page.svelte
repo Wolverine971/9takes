@@ -270,7 +270,7 @@
 		width: min(100% - 2rem, 1500px);
 		margin: 0 auto;
 		padding: 2rem 0 4rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.page-header,
@@ -309,7 +309,7 @@
 	.eyebrow,
 	.section-kicker {
 		margin-bottom: 0.35rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-family: 'JetBrains Mono', ui-monospace, monospace;
 		font-size: 0.7rem;
 		font-weight: 700;
@@ -321,11 +321,11 @@
 	.preheader,
 	.copy-notes,
 	.metric small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.back-link {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		white-space: nowrap;
 	}
 
@@ -336,9 +336,9 @@
 		gap: 1.5rem;
 		margin-bottom: 1.25rem;
 		padding: 1rem 1.25rem;
-		border: 1px solid color-mix(in srgb, var(--data-teal) 38%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--data-accent) 38%, var(--rule-solid));
 		border-radius: 16px;
-		background: color-mix(in srgb, var(--data-teal) 7%, var(--night-surface));
+		background: color-mix(in srgb, var(--data-accent) 7%, var(--surface));
 	}
 
 	.safety-banner > div {
@@ -348,15 +348,15 @@
 
 	.safety-banner p {
 		margin-bottom: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.status-dot {
 		width: 0.6rem;
 		height: 0.6rem;
 		border-radius: 999px;
-		background: var(--data-teal);
-		box-shadow: 0 0 0 4px color-mix(in srgb, var(--data-teal) 14%, transparent);
+		background: var(--data-accent);
+		box-shadow: 0 0 0 4px color-mix(in srgb, var(--data-accent) 14%, transparent);
 	}
 
 	.metric-grid {
@@ -368,9 +368,9 @@
 
 	.metric,
 	.panel {
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--night-surface);
+		background: var(--surface);
 	}
 
 	.metric {
@@ -380,11 +380,11 @@
 	}
 
 	.metric.primary {
-		border-color: color-mix(in srgb, var(--lamp-glow) 50%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--highlight) 50%, var(--rule-solid));
 	}
 
 	.metric > span {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.78rem;
 		font-weight: 700;
 		letter-spacing: 0.04em;
@@ -410,17 +410,17 @@
 	.panel-heading label {
 		display: grid;
 		gap: 0.35rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.75rem;
 	}
 
 	select {
 		min-width: 13rem;
 		padding: 0.65rem 0.75rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 	}
 
 	.hold-breakdown {
@@ -432,16 +432,16 @@
 
 	.hold-breakdown span {
 		padding: 0.35rem 0.55rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 999px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.72rem;
 	}
 
 	.table-wrap {
 		max-height: 58rem;
 		overflow: auto;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
 	}
 
@@ -454,7 +454,7 @@
 	th,
 	td {
 		padding: 0.75rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 		text-align: left;
 		vertical-align: top;
 	}
@@ -463,8 +463,8 @@
 		position: sticky;
 		top: 0;
 		z-index: 1;
-		background: var(--night-surface-raised, var(--night-deep));
-		color: var(--ink-dim);
+		background: var(--surface-raised, var(--bg));
+		color: var(--text-faint);
 		font-size: 0.68rem;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
@@ -476,31 +476,31 @@
 	}
 
 	td:first-child span {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	code {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.pill {
 		display: inline-flex;
 		padding: 0.25rem 0.5rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 999px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.7rem;
 		white-space: nowrap;
 	}
 
 	.status-ready {
-		border-color: color-mix(in srgb, var(--data-teal) 48%, var(--stone-edge));
-		color: var(--data-teal);
+		border-color: color-mix(in srgb, var(--data-accent) 48%, var(--rule-solid));
+		color: var(--data-accent);
 	}
 
 	.status-suppressed,
 	.status-invalid_email {
-		color: var(--red-accent, #ef767a);
+		color: var(--error-text);
 	}
 
 	.preview-panel {
@@ -516,7 +516,7 @@
 	.skeleton-row {
 		display: block;
 		border-radius: 4px;
-		background: color-mix(in srgb, var(--ink-mid) 14%, transparent);
+		background: color-mix(in srgb, var(--text-muted) 14%, transparent);
 		animation: skeleton-pulse 1.4s ease-in-out infinite;
 	}
 
@@ -556,7 +556,7 @@
 	.copy-notes {
 		margin-top: 1rem;
 		padding-top: 1rem;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 		font-size: 0.83rem;
 		line-height: 1.55;
 	}

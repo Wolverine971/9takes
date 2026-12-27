@@ -2,7 +2,7 @@
 title: 'Robert Greene: The Master Observer Who Lost His Distance'
 meta_title: "Robert Greene's Personality Type: The Fear Behind the Power"
 persona_title: "Power's Cold Cartographer"
-description: 'Robert Greene taught millions to decode power. A stroke, a hundred handwritten notebooks and his book on the sublime expose the Enneagram 5 fear underneath.'
+description: 'Robert Greene taught millions to decode power. A stroke, a hundred handwritten notebooks and his book on the sublime expose the Type 5 fear underneath.'
 author: 'DJ Wayne'
 date: '2025-04-10'
 loc: 'https://9takes.com/personality-analysis/robert-greene'

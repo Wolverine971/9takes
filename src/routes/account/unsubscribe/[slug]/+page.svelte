@@ -49,9 +49,9 @@
 		width: min(100%, 34rem);
 		margin: 2rem auto;
 		padding: clamp(1.25rem, 5vw, 2rem);
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.unsubscribe-content {
@@ -64,25 +64,25 @@
 		font-size: 0.75rem;
 		font-weight: 700;
 		letter-spacing: 0.08em;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	h1 {
 		margin: 0;
 		font-size: clamp(1.75rem, 6vw, 2.5rem);
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.signup-email {
 		margin: 1rem 0 0.5rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 		overflow-wrap: anywhere;
 	}
 
 	.unsubscribe-content > p:last-of-type {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.unsubscribe-actions {

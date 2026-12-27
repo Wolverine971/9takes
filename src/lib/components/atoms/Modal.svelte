@@ -185,7 +185,7 @@
 >
 	<!-- Modal content container -->
 	<div
-		class="modal-container relative w-[95%] transform overflow-hidden rounded-xl border border-[var(--stone-edge)] bg-[var(--stone-warm)] shadow-[var(--shadow-xl)] transition-[opacity,transform] duration-300 sm:w-auto {visible
+		class="modal-container relative w-[95%] transform overflow-hidden rounded-xl border border-[var(--rule-solid)] bg-[var(--surface)] shadow-[var(--shadow-xl)] transition-[opacity,transform] duration-300 sm:w-auto {visible
 			? 'scale-100 opacity-100'
 			: 'scale-95 opacity-0'}"
 		class:full-mobile={fullMobile}
@@ -197,7 +197,7 @@
 				onclick={closeIfAllowed}
 				aria-label="Close dialog"
 				disabled={disableClose}
-				class="absolute right-3 top-3 flex h-11 w-11 cursor-pointer items-center justify-center rounded-md border border-[var(--stone-edge)] bg-[var(--night-mid)] p-0 text-[var(--ink-mid)] transition-colors duration-200 hover:bg-[var(--stone-mid)] hover:text-[var(--ink-bright)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--lamp-glow)] disabled:cursor-not-allowed disabled:opacity-50"
+				class="absolute right-3 top-3 flex h-11 w-11 cursor-pointer items-center justify-center rounded-md border border-[var(--rule-solid)] bg-[var(--bg-alt)] p-0 text-[var(--text-muted)] transition-colors duration-200 hover:bg-[var(--surface-raised)] hover:text-[var(--text)] focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-[var(--highlight)] disabled:cursor-not-allowed disabled:opacity-50"
 			>
 				<X size={18} strokeWidth={2} aria-hidden="true" />
 			</button>

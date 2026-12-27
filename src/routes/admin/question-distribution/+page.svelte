@@ -324,7 +324,7 @@
 		display: grid;
 		gap: 1.5rem;
 		padding-bottom: 3rem;
-		color: var(--text-primary, #172016);
+		color: var(--text);
 	}
 
 	.page-header,
@@ -367,7 +367,7 @@
 	.fallback-note {
 		max-width: 44rem;
 		margin-top: 0.65rem;
-		color: var(--text-secondary, #60705f);
+		color: var(--text-muted);
 		line-height: 1.55;
 	}
 
@@ -403,7 +403,7 @@
 	td small {
 		display: block;
 		font-size: 0.75rem;
-		color: var(--text-secondary, #60705f);
+		color: var(--text-muted);
 	}
 
 	.current-card,
@@ -516,7 +516,7 @@
 
 	.stacked-form label small {
 		font-weight: 400;
-		color: var(--text-secondary, #60705f);
+		color: var(--text-muted);
 	}
 
 	.field-row > * {
@@ -609,7 +609,7 @@
 		font-size: 0.65rem;
 		letter-spacing: 0.06em;
 		text-transform: uppercase;
-		color: var(--text-secondary, #60705f);
+		color: var(--text-muted);
 	}
 
 	td a {
@@ -619,7 +619,7 @@
 
 	.empty-state {
 		padding: 1.5rem 0;
-		color: var(--text-secondary, #60705f);
+		color: var(--text-muted);
 	}
 
 	@media (max-width: 900px) {

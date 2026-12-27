@@ -697,13 +697,13 @@
 		padding: 14px 16px;
 		border: 1px solid color-mix(in srgb, var(--warning) 45%, transparent);
 		border-radius: 10px;
-		background: color-mix(in srgb, var(--warning) 9%, var(--night-deep));
-		color: var(--ink-bright);
+		background: color-mix(in srgb, var(--warning) 9%, var(--bg));
+		color: var(--text);
 	}
 
 	.data-status p {
 		margin: 4px 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.data-status-meta {
@@ -712,21 +712,21 @@
 		gap: 12px;
 		white-space: nowrap;
 		font-size: 0.82rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.data-status-meta a {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-weight: 700;
 	}
 
 	.panel {
 		background: linear-gradient(
 			180deg,
-			color-mix(in srgb, var(--stone-warm) 94%, white 6%),
-			var(--stone-warm)
+			color-mix(in srgb, var(--surface) 94%, white 6%),
+			var(--surface)
 		);
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 10px;
 		box-shadow: var(--shadow-md);
 		min-width: 0;
@@ -739,8 +739,8 @@
 		gap: 16px;
 		padding: 12px 16px;
 		border-radius: 1rem;
-		border: 1px solid var(--stone-warm);
-		background: color-mix(in srgb, var(--stone-warm) 94%, transparent);
+		border: 1px solid var(--surface);
+		background: color-mix(in srgb, var(--surface) 94%, transparent);
 	}
 
 	.hero-copy {
@@ -760,9 +760,9 @@
 		font-weight: 700;
 		text-transform: uppercase;
 		letter-spacing: 0.06em;
-		border: 1px solid color-mix(in srgb, var(--stone-warm) 86%, transparent);
-		background: color-mix(in srgb, var(--night-deep) 90%, transparent);
-		color: var(--ink-mid);
+		border: 1px solid color-mix(in srgb, var(--surface) 86%, transparent);
+		background: color-mix(in srgb, var(--bg) 90%, transparent);
+		color: var(--text-muted);
 	}
 
 	.hero-mode[data-tone='success'] {
@@ -777,7 +777,7 @@
 
 	.hero-asof {
 		font-size: 0.78rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		white-space: nowrap;
 	}
 
@@ -799,7 +799,7 @@
 		font-weight: 700;
 		letter-spacing: 0.12em;
 		text-transform: uppercase;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	/* Global h1-h3 rules add vertical padding; these headings sit in tight rows. */
@@ -808,7 +808,7 @@
 	.card-title {
 		margin: 0;
 		padding: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.page-title {
@@ -833,12 +833,12 @@
 	.section-note {
 		margin: 0;
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.inline-link,
 	.card-link {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 		font-weight: 600;
 	}
@@ -860,9 +860,9 @@
 		gap: 8px;
 		padding: 7px 12px;
 		border-radius: 10px;
-		border: 1px solid var(--stone-warm);
-		background: color-mix(in srgb, var(--night-deep) 88%, var(--stone-warm));
-		color: var(--ink-bright);
+		border: 1px solid var(--surface);
+		background: color-mix(in srgb, var(--bg) 88%, var(--surface));
+		color: var(--text);
 		font-size: 0.86rem;
 		cursor: pointer;
 		transition:
@@ -871,11 +871,11 @@
 	}
 
 	.action-btn:hover:not(:disabled) {
-		border-color: color-mix(in srgb, var(--lamp-glow) 45%, var(--stone-warm));
+		border-color: color-mix(in srgb, var(--highlight) 45%, var(--surface));
 	}
 
 	.action-btn.active {
-		border-color: color-mix(in srgb, var(--success) 55%, var(--stone-warm));
+		border-color: color-mix(in srgb, var(--success) 55%, var(--surface));
 	}
 
 	.action-icon {
@@ -885,7 +885,7 @@
 
 	.action-label {
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.action-state {
@@ -895,8 +895,8 @@
 		font-weight: 700;
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
-		background: color-mix(in srgb, var(--stone-warm) 85%, transparent);
-		color: var(--ink-mid);
+		background: color-mix(in srgb, var(--surface) 85%, transparent);
+		color: var(--text-muted);
 	}
 
 	.action-btn.active .action-state {
@@ -929,8 +929,8 @@
 		align-items: center;
 		gap: 10px;
 		padding: 10px 14px;
-		border-bottom: 1px solid var(--stone-warm);
-		background: color-mix(in srgb, var(--night-deep) 82%, var(--stone-warm));
+		border-bottom: 1px solid var(--surface);
+		background: color-mix(in srgb, var(--bg) 82%, var(--surface));
 	}
 
 	.card-title {
@@ -947,15 +947,15 @@
 		flex: none;
 		font-size: 0.74rem;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		white-space: nowrap;
 	}
 
 	.card-count.attention {
 		padding: 2px 8px;
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--lamp-glow) 16%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 16%, transparent);
+		color: var(--highlight);
 		font-weight: 700;
 	}
 
@@ -975,7 +975,7 @@
 	}
 
 	.feed-row {
-		border-top: 1px solid var(--stone-warm);
+		border-top: 1px solid var(--surface);
 	}
 
 	.feed-row:first-child {
@@ -984,7 +984,7 @@
 
 	.feed-row:hover,
 	.feed-row.expanded {
-		background: color-mix(in srgb, var(--night-deep) 84%, var(--stone-warm));
+		background: color-mix(in srgb, var(--bg) 84%, var(--surface));
 	}
 
 	.feed-line {
@@ -1008,7 +1008,7 @@
 	.feed-title {
 		flex: 0 1 auto;
 		max-width: 62%;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-weight: 600;
 		text-decoration: none;
 	}
@@ -1019,7 +1019,7 @@
 	}
 
 	a.feed-title:hover {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.feed-title.plain {
@@ -1029,7 +1029,7 @@
 	.feed-meta {
 		flex: 1 1 0;
 		font-size: 0.78rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.feed-spacer {
@@ -1042,7 +1042,7 @@
 		padding: 0;
 		border: 0;
 		background: none;
-		color: var(--ink-bright);
+		color: var(--text);
 		font: inherit;
 		text-align: left;
 		cursor: pointer;
@@ -1050,18 +1050,18 @@
 
 	.feed-text.muted {
 		font-size: 0.78rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.feed-text:hover {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.feed-date {
 		flex: none;
 		margin-left: auto;
 		font-size: 0.74rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		white-space: nowrap;
 		font-variant-numeric: tabular-nums;
 	}
@@ -1070,10 +1070,10 @@
 		flex: none;
 		padding: 1px 6px;
 		border-radius: 999px;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 45%, transparent);
+		border: 1px solid color-mix(in srgb, var(--highlight) 45%, transparent);
 		font-size: 0.66rem;
 		font-weight: 700;
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 	}
 
 	.feed-flag.warning {
@@ -1089,13 +1089,13 @@
 		font-size: 0.66rem;
 		font-weight: 700;
 		text-align: center;
-		color: var(--ink-mid);
-		background: color-mix(in srgb, var(--stone-warm) 85%, transparent);
+		color: var(--text-muted);
+		background: color-mix(in srgb, var(--surface) 85%, transparent);
 	}
 
 	.state-chip[data-state='new'] {
-		background: color-mix(in srgb, var(--lamp-glow) 18%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 18%, transparent);
+		color: var(--highlight);
 	}
 
 	.state-chip[data-state='replied'] {
@@ -1108,7 +1108,7 @@
 		font-size: 0.74rem;
 		font-weight: 700;
 		text-align: right;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-variant-numeric: tabular-nums;
 	}
 
@@ -1126,13 +1126,13 @@
 		line-height: 1.55;
 		white-space: pre-wrap;
 		overflow-wrap: anywhere;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.feed-meta-line {
 		margin: 6px 0 0;
 		font-size: 0.76rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.trend-num {
@@ -1144,13 +1144,13 @@
 	}
 
 	.trend-num strong {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.86rem;
 	}
 
 	.trend-num small {
 		min-width: 34px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.72rem;
 		text-align: right;
 	}
@@ -1169,8 +1169,8 @@
 	}
 
 	.type-badge.pending {
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	.type-badge.type-1 {
@@ -1217,7 +1217,7 @@
 	.empty-state {
 		margin: 0;
 		padding: 14px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.84rem;
 		line-height: 1.5;
 	}

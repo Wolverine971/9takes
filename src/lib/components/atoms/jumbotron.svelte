@@ -91,9 +91,9 @@
 <style lang="scss">
 	.jumbo-card {
 		display: flex;
-		border: 2px solid color-mix(in srgb, var(--lamp-glow) 80%, transparent);
+		border: 2px solid color-mix(in srgb, var(--highlight) 80%, transparent);
 		border-radius: 0.25rem;
-		background-color: color-mix(in srgb, var(--lamp-glow) 15%, var(--night-deep));
+		background-color: color-mix(in srgb, var(--highlight) 15%, var(--bg));
 		overflow: hidden;
 		position: relative;
 		z-index: 10;
@@ -110,8 +110,8 @@
 
 	.jumbo-card-overlay {
 		background: linear-gradient(
-			color-mix(in srgb, var(--lamp-glow) 15%, transparent),
-			color-mix(in srgb, var(--lamp-glow) 15%, transparent) 3px,
+			color-mix(in srgb, var(--highlight) 15%, transparent),
+			color-mix(in srgb, var(--highlight) 15%, transparent) 3px,
 			transparent 3px,
 			transparent 9px
 		);
@@ -153,7 +153,7 @@
 		position: relative;
 		z-index: 3;
 		margin: 1rem;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 50%, transparent);
+		border: 1px solid color-mix(in srgb, var(--highlight) 50%, transparent);
 		border-radius: 0.625rem;
 		display: flex;
 		align-items: center;

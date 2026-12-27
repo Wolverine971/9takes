@@ -1,6 +1,6 @@
 ---
 title: "Why You're Burning Out at Work (Your Enneagram Type Reveals It)"
-description: "Type 1s burn out fixing broken systems. Type 2s burn out as everyone's unpaid therapist. Type 5s burn out in open offices. Each type's exact burnout formula."
+description: "Type 1s burn out fixing broken systems. Type 2s burn out as everyone's unpaid therapist. Type 5s burn out in open offices. Each type's burnout formula."
 author: 'DJ Wayne'
 date: '2025-08-25'
 loc: 'https://9takes.com/enneagram-corner/mental-health/enneagram-workplace-mental-health'

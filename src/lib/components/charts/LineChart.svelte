@@ -23,7 +23,7 @@
 		xLabel = '',
 		yLabel = '',
 		height = 300,
-		color = 'var(--lamp-glow)',
+		color = 'var(--highlight)',
 		showPoints = true,
 		showGrid = true,
 		showSummary = true,
@@ -73,7 +73,7 @@
 			.style('opacity', 0)
 			.style('position', 'absolute')
 			.style('background', 'var(--glass-color)')
-			.style('color', 'var(--ink-bright)')
+			.style('color', 'var(--text)')
 			.style('border', '1px solid var(--glass-border)')
 			.style('border-radius', '8px')
 			.style('padding', '10px 14px')
@@ -214,7 +214,7 @@
 				.attr('x2', width)
 				.attr('y1', (d) => yScale(d))
 				.attr('y2', (d) => yScale(d))
-				.attr('stroke', 'var(--stone-edge)')
+				.attr('stroke', 'var(--rule-solid)')
 				.attr('stroke-width', 1)
 				.attr('opacity', 0.4)
 				.attr('stroke-dasharray', '4,4');
@@ -281,7 +281,7 @@
 			.call(xAxis)
 			.selectAll('text')
 			.style('font-size', '11px')
-			.style('fill', 'var(--ink-mid, var(--ink-dim))');
+			.style('fill', 'var(--text-muted, var(--text-faint))');
 
 		// Add Y axis
 		const yAxis = d3.axisLeft(yScale).ticks(5).tickFormat(d3.format('.0s'));
@@ -290,11 +290,11 @@
 			.call(yAxis)
 			.selectAll('text')
 			.style('font-size', '11px')
-			.style('fill', 'var(--ink-mid, var(--ink-dim))');
+			.style('fill', 'var(--text-muted, var(--text-faint))');
 
 		// Style axis lines
-		g.selectAll('.x-axis path, .y-axis path').style('stroke', 'var(--stone-edge)');
-		g.selectAll('.x-axis line, .y-axis line').style('stroke', 'var(--stone-edge)');
+		g.selectAll('.x-axis path, .y-axis path').style('stroke', 'var(--rule-solid)');
+		g.selectAll('.x-axis line, .y-axis line').style('stroke', 'var(--rule-solid)');
 
 		// Add axis labels
 		if (xLabel) {
@@ -303,7 +303,7 @@
 				.attr('transform', `translate(${width / 2}, ${chartHeight + margin.bottom - 5})`)
 				.style('text-anchor', 'middle')
 				.style('font-size', '11px')
-				.style('fill', 'var(--ink-mid, var(--ink-dim))')
+				.style('fill', 'var(--text-muted, var(--text-faint))')
 				.text(xLabel);
 		}
 
@@ -316,7 +316,7 @@
 				.attr('dy', '1em')
 				.style('text-anchor', 'middle')
 				.style('font-size', '11px')
-				.style('fill', 'var(--ink-mid, var(--ink-dim))')
+				.style('fill', 'var(--text-muted, var(--text-faint))')
 				.text(yLabel);
 		}
 
@@ -409,7 +409,7 @@
 				tooltip
 					.html(
 						`<div style="font-weight: 600; margin-bottom: 4px; color: ${color}">${d.y.toLocaleString()}</div>
-					 <div style="font-size: 11px; color: var(--ink-mid)">${dateStr}</div>`
+					 <div style="font-size: 11px; color: var(--text-muted)">${dateStr}</div>`
 					)
 					.style('left', event.pageX + 15 + 'px')
 					.style('top', event.pageY - 10 + 'px')
@@ -487,7 +487,7 @@
 	.chart-container-enhanced {
 		width: 100%;
 		min-width: 0;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 1rem;
 		overflow: hidden;
 	}
@@ -511,7 +511,7 @@
 		margin: 0;
 		font-size: 1rem;
 		font-weight: 600;
-		color: var(--ink-bright, #1e293b);
+		color: var(--text, #1e293b);
 	}
 
 	.trend-badge {
@@ -545,7 +545,7 @@
 	}
 
 	.trend-label {
-		color: var(--ink-mid, var(--ink-dim));
+		color: var(--text-muted, var(--text-faint));
 		font-weight: 400;
 	}
 
@@ -564,19 +564,19 @@
 	}
 
 	.summary-stat.highlight .summary-value {
-		color: var(--accent-color, var(--lamp-glow));
+		color: var(--accent-color, var(--highlight));
 	}
 
 	.summary-value {
 		font-size: 1.125rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.2;
 	}
 
 	.summary-label {
 		font-size: 0.7rem;
-		color: var(--ink-mid, var(--ink-dim));
+		color: var(--text-muted, var(--text-faint));
 		text-transform: uppercase;
 		letter-spacing: 0.5px;
 	}

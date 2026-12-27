@@ -166,22 +166,22 @@
 
 <style lang="scss">
 	.categories-page {
-		--pool-alpha-strong: 0.22;
-		--pool-alpha-mid: 0.14;
-		--pool-alpha-soft: 0.06;
+		--glow-alpha-strong: 0.22;
+		--glow-alpha-mid: 0.14;
+		--glow-alpha-soft: 0.06;
 		--grain-opacity: 0.05;
 
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		font-family: var(--font-display);
 		min-height: 100vh;
 		position: relative;
 		overflow: hidden;
 
 		:global(:root.light) & {
-			--pool-alpha-strong: 0.12;
-			--pool-alpha-mid: 0.06;
-			--pool-alpha-soft: 0.03;
+			--glow-alpha-strong: 0.12;
+			--glow-alpha-mid: 0.06;
+			--glow-alpha-soft: 0.03;
 			--grain-opacity: 0.025;
 		}
 	}
@@ -193,13 +193,13 @@
 		font-weight: 500;
 		letter-spacing: 0.08em;
 		text-transform: uppercase;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.categories-page :global(.section-tag) {
 		display: inline-block;
 		margin-bottom: 14px;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.display-xl {
@@ -208,7 +208,7 @@
 		font-size: clamp(36px, 5.4vw, 56px);
 		line-height: 1.05;
 		letter-spacing: -0.035em;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0;
 	}
 
@@ -218,7 +218,7 @@
 		font-size: clamp(24px, 3vw, 32px);
 		line-height: 1.15;
 		letter-spacing: -0.02em;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin: 0;
 	}
 
@@ -239,7 +239,7 @@
 	.hero {
 		position: relative;
 		padding: 72px 48px 56px;
-		background: var(--night-deep);
+		background: var(--bg);
 		overflow: hidden;
 
 		@media (max-width: 768px) {
@@ -253,8 +253,8 @@
 		pointer-events: none;
 		background: radial-gradient(
 			ellipse 50% 50% at 12% 12%,
-			rgba(var(--pool-rgb), var(--pool-alpha-strong)) 0%,
-			rgba(var(--pool-rgb), var(--pool-alpha-soft)) 32%,
+			rgba(var(--accent-rgb), var(--glow-alpha-strong)) 0%,
+			rgba(var(--accent-rgb), var(--glow-alpha-soft)) 32%,
 			transparent 60%
 		);
 		z-index: 0;
@@ -275,7 +275,7 @@
 		font-family: var(--font-display);
 		font-size: 17px;
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		max-width: 640px;
 		margin: 0;
 
@@ -285,7 +285,7 @@
 	}
 
 	.hero-meta {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		margin: 0;
 	}
 
@@ -302,8 +302,8 @@
 	.shelves {
 		position: relative;
 		padding: 64px 48px 96px;
-		background: var(--night-mid);
-		border-top: 1px solid var(--stone-edge);
+		background: var(--bg-alt);
+		border-top: 1px solid var(--rule-solid);
 
 		@media (max-width: 768px) {
 			padding: 48px 20px 72px;
@@ -323,7 +323,7 @@
 		font-family: var(--font-display);
 		font-size: 15px;
 		line-height: 1.55;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		max-width: 580px;
 		margin: 0;
 	}
@@ -346,9 +346,9 @@
 		margin: 0 auto;
 		padding: 40px 28px;
 		text-align: center;
-		border: 1px dashed var(--stone-edge);
+		border: 1px dashed var(--rule-solid);
 		border-radius: 1rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 		display: flex;
 		flex-direction: column;
 		gap: 10px;
@@ -356,7 +356,7 @@
 	}
 
 	.empty-state-label {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		margin: 0;
 	}
 
@@ -364,7 +364,7 @@
 		font-family: var(--font-display);
 		font-size: 15px;
 		line-height: 1.5;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 	}
 </style>

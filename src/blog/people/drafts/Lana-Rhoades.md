@@ -2,7 +2,7 @@
 title: 'Lana Rhoades: The Most-Watched Woman Who Wanted to Disappear'
 meta_title: 'Why Lana Rhoades Would Trade Everything to Be Unseen'
 persona_title: "The Industry's Vanishing Star"
-description: 'Lana Rhoades became the most-searched woman on earth, then begged the internet to forget her. The psychology behind her reinvention reveals more than regret.'
+description: 'Lana Rhoades became the most-searched woman on earth, then begged the internet to forget her. The psychology behind it reveals more than regret.'
 author: 'DJ Wayne'
 date: '2026-04-10'
 loc: 'https://9takes.com/personality-analysis/lana-rhoades'

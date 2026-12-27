@@ -1070,7 +1070,7 @@
 		display: flex;
 		gap: 0;
 		margin-bottom: 1.5rem;
-		border-bottom: 2px solid var(--stone-warm);
+		border-bottom: 2px solid var(--surface);
 	}
 
 	.tab-btn {
@@ -1080,7 +1080,7 @@
 		padding: 0.75rem 1.25rem;
 		font-size: 0.875rem;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		background: none;
 		border: none;
 		border-bottom: 2px solid transparent;
@@ -1090,12 +1090,12 @@
 	}
 
 	.tab-btn:hover {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.tab-btn.active {
-		color: var(--lamp-glow);
-		border-bottom-color: var(--lamp-glow);
+		color: var(--highlight);
+		border-bottom-color: var(--highlight);
 	}
 
 	.tab-count {
@@ -1107,8 +1107,8 @@
 		font-size: 0.6875rem;
 		font-weight: 600;
 		border-radius: 9999px;
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	/* List Toolbar */
@@ -1130,10 +1130,10 @@
 	.filter-select {
 		padding: 0.375rem 2rem 0.375rem 0.75rem;
 		font-size: 0.8125rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		appearance: none;
 		background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='12' height='12' viewBox='0 0 24 24' fill='none' stroke='%2364748b' stroke-width='2'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
 		background-repeat: no-repeat;
@@ -1150,23 +1150,23 @@
 		left: 0.625rem;
 		top: 50%;
 		transform: translateY(-50%);
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		pointer-events: none;
 	}
 
 	.search-input {
 		padding: 0.375rem 0.75rem 0.375rem 2rem;
 		font-size: 0.8125rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		width: 200px;
 	}
 
 	.search-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	/* Campaign Grid */
@@ -1177,8 +1177,8 @@
 	}
 
 	.campaign-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		overflow: hidden;
 		transition: box-shadow 0.15s ease;
@@ -1208,7 +1208,7 @@
 		margin: 0;
 		font-size: 1.125rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.card-description {
@@ -1218,7 +1218,7 @@
 	.card-description p {
 		margin: 0;
 		font-size: 0.875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.no-description {
@@ -1229,7 +1229,7 @@
 	.card-dates {
 		font-size: 0.875rem;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-bottom: 0.5rem;
 	}
 
@@ -1245,7 +1245,7 @@
 		display: block;
 		font-size: 0.6875rem;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-bottom: 0.25rem;
 	}
 
@@ -1260,8 +1260,8 @@
 		padding: 0.125rem 0.5rem;
 		font-size: 0.75rem;
 		border-radius: 9999px;
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 	}
 
 	.card-hashtags {
@@ -1270,7 +1270,7 @@
 
 	.hashtags-value {
 		font-size: 0.875rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.card-actions {
@@ -1284,7 +1284,7 @@
 	.badge {
 		display: inline-block;
 		padding: 0.125rem 0.5rem;
-		border: 1px solid color-mix(in srgb, var(--ink-dim) 30%, transparent);
+		border: 1px solid color-mix(in srgb, var(--text-faint) 30%, transparent);
 		font-size: 0.6875rem;
 		font-weight: 600;
 		letter-spacing: 0.025em;
@@ -1320,8 +1320,8 @@
 	}
 
 	.badge-gray {
-		background: var(--stone-warm);
-		color: var(--ink-mid);
+		background: var(--surface);
+		color: var(--text-muted);
 	}
 
 	/* Edit Form */
@@ -1343,7 +1343,7 @@
 		margin: 0;
 		font-size: 1rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	/* Fields */
@@ -1357,23 +1357,23 @@
 	.field-label {
 		font-size: 0.8125rem;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.field-input {
 		width: 100%;
 		padding: 0.5rem 0.75rem;
 		font-size: 0.875rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 		transition: border-color 0.15s ease;
 	}
 
 	.field-input:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.field-textarea {
@@ -1420,9 +1420,9 @@
 		padding: 0.625rem 0.75rem;
 		font-size: 0.8125rem;
 		font-weight: 500;
-		color: var(--ink-bright);
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		color: var(--text);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		cursor: pointer;
 		width: 100%;
@@ -1443,14 +1443,14 @@
 		flex-direction: column;
 		gap: 0.75rem;
 		padding: 0.75rem;
-		background: var(--night-deep);
+		background: var(--bg);
 		border-radius: 0.625rem;
 	}
 
 	/* Create Panel */
 	.create-panel {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 1.5rem;
 		max-width: 56rem;
@@ -1461,9 +1461,9 @@
 		margin: 0 0 1.5rem 0;
 		font-size: 1.25rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 		padding-bottom: 1rem;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 	}
 
 	.template-section {
@@ -1474,7 +1474,7 @@
 		margin: 0 0 0.75rem 0;
 		font-size: 0.875rem;
 		font-weight: 500;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.template-grid {
@@ -1489,15 +1489,15 @@
 		gap: 0.75rem;
 		padding: 0.75rem;
 		text-align: left;
-		background: var(--night-deep);
-		border: 1px solid var(--stone-warm);
+		background: var(--bg);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		cursor: pointer;
 		transition: all 0.15s ease;
 	}
 
 	.template-btn:hover {
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 	}
 
 	.template-icon {
@@ -1520,12 +1520,12 @@
 	.template-name {
 		font-size: 0.8125rem;
 		font-weight: 600;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.template-desc {
 		font-size: 0.6875rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.create-form {
@@ -1545,8 +1545,8 @@
 	.empty-state {
 		padding: 3rem 2rem;
 		text-align: center;
-		color: var(--ink-mid);
-		border: 1px dashed var(--stone-warm);
+		color: var(--text-muted);
+		border: 1px dashed var(--surface);
 		border-radius: 1rem;
 	}
 

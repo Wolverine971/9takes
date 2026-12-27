@@ -13,8 +13,7 @@
 > in view), semantic tokens; fonts `--font-shout` / `--font-voice` / `--font-talk`), **dark only**
 > (no light mode, no `:root.light`), **Svelte 5 runes**, **Tailwind + SCSS**,
 > `Button`/`Modal`/`Callout` atoms where appropriate, and no raw color-name classes or off-scale
-> radii. The retired V5 names (`--lamp-*`, `--night-*`, `--stone-*`, `--ink-*`) still resolve as
-> aliases in old files; never add new uses. Never amber or warm light.
+> radii. Never amber or warm light.
 
 ---
 

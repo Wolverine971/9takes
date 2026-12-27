@@ -74,8 +74,8 @@ Roughly ordered by user exposure and leverage:
 
 Use these as the current local standard, but verify they have not regressed before citing them:
 
-- `docs/design-system.md` - source of truth for V5 tokens, radius, shadow, typography, atoms.
-- `src/lib/components/atoms/Button.svelte` - canonical button: amber primary, no gradients, focus-visible ring, loading state.
+- `docs/design-system.md` - source of truth for Cold Light tokens, radius, shadow, typography, atoms.
+- `src/lib/components/atoms/Button.svelte` - canonical button: lavender or mint fill, no gradients, focus-visible ring, loading state.
 - `src/lib/components/atoms/Modal.svelte` - canonical modal shell, body scroll lock, Escape close.
 - `src/lib/components/blog/callouts/Callout.svelte` - canonical blog callout shell.
 - `src/lib/components/molecules/Header.svelte`, `MobileNavNew.svelte`, `Footer.svelte` - global chrome.

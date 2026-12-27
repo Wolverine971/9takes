@@ -64,7 +64,7 @@
 
 <style>
 	.skeleton {
-		background-color: color-mix(in srgb, var(--stone-mid) 72%, var(--stone-warm));
+		background-color: color-mix(in srgb, var(--surface-raised) 72%, var(--surface));
 		position: relative;
 		overflow: hidden;
 	}
@@ -89,10 +89,10 @@
 		transform: translateX(-100%);
 		background-image: linear-gradient(
 			90deg,
-			color-mix(in srgb, var(--lamp-glow) 0%, transparent) 0,
-			color-mix(in srgb, var(--lamp-glow) 8%, transparent) 20%,
-			color-mix(in srgb, var(--lamp-glow) 16%, transparent) 60%,
-			color-mix(in srgb, var(--lamp-glow) 0%, transparent)
+			color-mix(in srgb, var(--highlight) 0%, transparent) 0,
+			color-mix(in srgb, var(--highlight) 8%, transparent) 20%,
+			color-mix(in srgb, var(--highlight) 16%, transparent) 60%,
+			color-mix(in srgb, var(--highlight) 0%, transparent)
 		);
 		animation: wave 1.5s linear infinite;
 	}

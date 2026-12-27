@@ -2,10 +2,7 @@
 title: 'Dhar Mann: The Name He Was Told to Change'
 meta_title: 'Dhar Mann: The YouTube Moralist Told to Change His Name'
 persona_title: The Packager of Second Chances
-description: >-
-  Someone told Dhar Mann to change a name he says stood only for failure. He
-  kept it, built YouTube's moral-fable studio and cut himself out. Why he reads
-  as a Type 3.
+description: "Someone told Dhar Mann to change a name he says stood only for failure. He kept it, built YouTube's moral-fable studio and cut himself out. Why Type 3."
 author: DJ Wayne
 date: '2026-10-27'
 loc: 'https://9takes.com/personality-analysis/dhar-mann'

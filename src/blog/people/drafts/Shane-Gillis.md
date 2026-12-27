@@ -2,7 +2,7 @@
 title: 'Shane Gillis: The Man Who Quit Everything Except Comedy'
 persona_title: "Comedy's Quiet Holdout"
 meta_title: "Shane Gillis: Type 9 Stubbornness Behind the Comeback"
-description: "Shane Gillis quit West Point, got fired from SNL, and kept going. Inside the Type 9 psychology that turned the man who quits into the comedian who won't stop."
+description: "Shane Gillis quit West Point, got fired from SNL, and kept going. The Type 9 psychology that turned the man who quits into the comedian who won't stop."
 author: 'DJ Wayne'
 date: '2025-12-11'
 loc: 'https://9takes.com/personality-analysis/shane-gillis'

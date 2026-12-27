@@ -1,6 +1,6 @@
 ---
 title: "Why Your Anxiety Doesn't Match Type 6 (Every Type Has Anxiety)"
-description: "Think only Type 6s deal with anxiety? Every Enneagram type has specific anxiety patterns. Discover why Type 1s panic about mistakes, Type 3s about failure, and why generic advice like 'just breathe' doesn't work for your type."
+description: "Think only Type 6s deal with anxiety? Every Enneagram type has its own pattern, which is why generic advice like 'just breathe' doesn't work for yours."
 author: 'DJ Wayne'
 date: '2025-08-28'
 loc: 'https://9takes.com/enneagram-corner/enneagram-anxiety-management-guide'

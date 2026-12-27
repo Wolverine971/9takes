@@ -1,7 +1,7 @@
 ---
 title: 'Masculinity, Strength, and Emotional Maturity'
 meta_title: 'Masculinity, Strength & the Enneagram'
-description: 'Blackpill forums reduce attraction to looks. Research shows a more complicated picture. Explore physical, social, and emotional strength through the Enneagram.'
+description: 'Blackpill forums reduce attraction to looks. Research shows a more complicated picture. Physical, social and emotional strength through the Enneagram.'
 author: 'DJ Wayne'
 date: '2026-03-23'
 loc: 'https://9takes.com/pop-culture/masculinity-strength-and-the-enneagram'

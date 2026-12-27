@@ -495,8 +495,8 @@
 		align-items: center;
 		gap: 10px;
 		padding: 14px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		transition: all 0.15s ease;
 		font-family: inherit;
@@ -505,7 +505,7 @@
 		&.clickable {
 			cursor: pointer;
 			&:hover {
-				border-color: var(--lamp-glow);
+				border-color: var(--highlight);
 				box-shadow: var(--glow-sm);
 				transform: translateY(-1px);
 			}
@@ -513,7 +513,7 @@
 
 		&.has-pending {
 			border-color: var(--warning);
-			background: var(--stone-warm);
+			background: var(--surface);
 		}
 
 		@media (max-width: 640px) {
@@ -541,12 +541,12 @@
 		}
 
 		&.today {
-			background: color-mix(in srgb, var(--data-teal) 14%, transparent);
-			color: var(--data-cyan);
+			background: color-mix(in srgb, var(--data-accent) 14%, transparent);
+			color: var(--highlight);
 		}
 		&.scheduled {
-			background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-			color: var(--lamp-glow);
+			background: color-mix(in srgb, var(--highlight) 12%, transparent);
+			color: var(--highlight);
 		}
 		&.active {
 			background: color-mix(in srgb, var(--success) 12%, transparent);
@@ -561,8 +561,8 @@
 			color: var(--success);
 		}
 		&.templates {
-			background: color-mix(in srgb, var(--lamp-glow) 14%, transparent);
-			color: var(--lamp-glow);
+			background: color-mix(in srgb, var(--highlight) 14%, transparent);
+			color: var(--highlight);
 		}
 	}
 
@@ -575,7 +575,7 @@
 	.stat-value {
 		font-size: 1.375rem;
 		font-weight: 700;
-		color: var(--ink-bright);
+		color: var(--text);
 		line-height: 1.2;
 		@media (max-width: 640px) {
 			font-size: 1.125rem;
@@ -584,7 +584,7 @@
 
 	.stat-label {
 		font-size: 0.7rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
 	}
@@ -592,8 +592,8 @@
 	/* Upcoming Section */
 	.upcoming-section {
 		margin-bottom: 20px;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		overflow: hidden;
 	}
@@ -603,14 +603,14 @@
 		justify-content: space-between;
 		align-items: center;
 		padding: 14px 16px;
-		border-bottom: 1px solid var(--stone-warm);
-		background: var(--night-deep);
+		border-bottom: 1px solid var(--surface);
+		background: var(--bg);
 
 		h2 {
 			margin: 0;
 			font-size: 0.9rem;
 			font-weight: 600;
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 	}
 
@@ -621,7 +621,7 @@
 		padding: 4px 10px;
 		font-size: 0.75rem;
 		font-weight: 500;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		background: transparent;
 		border: none;
 		cursor: pointer;
@@ -643,7 +643,7 @@
 		border-radius: 0.625rem;
 		transition: background 0.15s ease;
 		&:hover {
-			background: var(--night-deep);
+			background: var(--bg);
 		}
 		@media (max-width: 640px) {
 			grid-template-columns: 80px 1fr auto;
@@ -658,11 +658,11 @@
 		.date-label {
 			font-size: 0.8rem;
 			font-weight: 600;
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 		.time-label {
 			font-size: 0.7rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 
@@ -702,7 +702,7 @@
 
 	.content-preview {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		overflow: hidden;
 		text-overflow: ellipsis;
 		white-space: nowrap;
@@ -720,8 +720,8 @@
 		font-weight: 600;
 		text-transform: capitalize;
 		&.scheduled {
-			background: color-mix(in srgb, var(--data-teal) 14%, transparent);
-			color: var(--data-cyan);
+			background: color-mix(in srgb, var(--data-accent) 14%, transparent);
+			color: var(--highlight);
 		}
 		&.published {
 			background: color-mix(in srgb, var(--success) 14%, transparent);
@@ -739,23 +739,23 @@
 		padding: 10px;
 		font-size: 0.8rem;
 		font-weight: 500;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		background: transparent;
-		border: 1px dashed var(--stone-warm);
+		border: 1px dashed var(--surface);
 		border-radius: 0.625rem;
 		cursor: pointer;
 		transition: all 0.15s ease;
 		margin-top: 6px;
 		&:hover {
-			background: var(--night-deep);
-			border-color: var(--lamp-glow);
+			background: var(--bg);
+			border-color: var(--highlight);
 		}
 	}
 
 	/* Main Card */
 	.main-card {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		padding: 16px;
 		min-height: 500px;
@@ -778,7 +778,7 @@
 		flex-wrap: wrap;
 		gap: 2px;
 		margin-bottom: 16px;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 		padding-bottom: 0;
 		@media (max-width: 640px) {
 			gap: 0;
@@ -793,7 +793,7 @@
 		padding: 10px 14px;
 		font-weight: 500;
 		font-size: 0.85rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		background: transparent;
 		border: none;
 		border-bottom: 2px solid transparent;
@@ -815,18 +815,18 @@
 		}
 
 		&:hover {
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 
 		&:focus-visible {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: -2px;
 			border-radius: 0.625rem 0.625rem 0 0;
 		}
 
 		&.active {
-			color: var(--lamp-glow);
-			border-bottom-color: var(--lamp-glow);
+			color: var(--highlight);
+			border-bottom-color: var(--highlight);
 			background: rgba(139, 92, 246, 0.05);
 			border-radius: 0.625rem 0.625rem 0 0;
 		}
@@ -851,8 +851,8 @@
 		font-size: 0.65rem;
 		font-weight: 600;
 		&.info {
-			background: color-mix(in srgb, var(--data-teal) 14%, transparent);
-			color: var(--data-cyan);
+			background: color-mix(in srgb, var(--data-accent) 14%, transparent);
+			color: var(--highlight);
 		}
 		&.success {
 			background: color-mix(in srgb, var(--success) 14%, transparent);
@@ -863,8 +863,8 @@
 			color: var(--warning);
 		}
 		&.neutral {
-			background: var(--stone-warm);
-			color: var(--ink-mid);
+			background: var(--surface);
+			color: var(--text-muted);
 		}
 		@media (max-width: 640px) {
 			padding: 1px 5px;
@@ -894,8 +894,8 @@
 	.spinner {
 		width: 32px;
 		height: 32px;
-		border: 3px solid var(--stone-warm);
-		border-top-color: var(--lamp-glow);
+		border: 3px solid var(--surface);
+		border-top-color: var(--highlight);
 		border-radius: 50%;
 		animation: spin 0.7s linear infinite;
 	}

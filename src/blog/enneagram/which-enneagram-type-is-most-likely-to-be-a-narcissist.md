@@ -1,7 +1,7 @@
 ---
 title: 'Which Enneagram Type Is Most Likely to Be a Narcissist? (Every Type Has a Narcissistic Version)'
 meta_title: 'Which Enneagram Type Is Most Likely to Be a Narcissist?'
-description: 'No Enneagram type is the narcissist type, but the thin research leans one way. Grandiose vs. vulnerable narcissism, and how the defense looks in all 9 types.'
+description: 'No Enneagram type is the narcissist type, but the thin research leans one way. Grandiose vs. vulnerable narcissism, and the defense in all 9 types.'
 author: 'DJ Wayne'
 date: '2026-10-03'
 loc: 'https://9takes.com/enneagram-corner/which-enneagram-type-is-most-likely-to-be-a-narcissist'

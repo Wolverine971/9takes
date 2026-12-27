@@ -595,15 +595,15 @@
 
 <style>
 	:global(body) {
-		background: var(--night-deep);
-		color: var(--ink-bright);
+		background: var(--bg);
+		color: var(--text);
 	}
 
 	.intake-container {
 		max-width: 640px;
 		margin: 0 auto;
 		padding: 2rem 1rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	/* Header */
@@ -619,7 +619,7 @@
 	.logo a {
 		font-size: 1.25rem;
 		font-weight: 700;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 	}
 
@@ -627,11 +627,11 @@
 		font-size: 1.5rem;
 		font-weight: 600;
 		margin: 0 0 0.75rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.greeting {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.95rem;
 		line-height: 1.5;
 		margin: 0;
@@ -644,14 +644,14 @@
 
 	.progress-bar {
 		height: 6px;
-		background: var(--stone-warm);
+		background: var(--surface);
 		border-radius: 9999px;
 		overflow: hidden;
 	}
 
 	.progress-fill {
 		height: 100%;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		transition: width 0.3s ease;
 	}
 
@@ -659,7 +659,7 @@
 		display: block;
 		text-align: center;
 		font-size: 0.75rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		margin-top: 0.5rem;
 	}
 
@@ -677,8 +677,8 @@
 	/* Form Sections */
 	.form-section {
 		display: none;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		box-shadow: var(--shadow-md);
 		padding: 1.5rem;
@@ -693,7 +693,7 @@
 		font-size: 1.25rem;
 		font-weight: 600;
 		margin: 0 0 0.5rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	/* Headings receive programmatic focus on section change: no ring for
@@ -705,13 +705,13 @@
 
 	.form-section h2:focus-visible,
 	.completion-screen h1:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 4px;
 		border-radius: 4px;
 	}
 
 	.section-intro {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.9rem;
 		margin: 0 0 1.5rem;
 	}
@@ -726,7 +726,7 @@
 		display: block;
 		font-size: 0.875rem;
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 		margin-bottom: 0.5rem;
 	}
 
@@ -735,7 +735,7 @@
 	.form-group textarea {
 		width: 100%;
 		padding: 0.75rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
 		font-size: 16px;
 		font-family: inherit;
@@ -743,28 +743,28 @@
 			border-color 0.2s ease,
 			box-shadow 0.2s ease,
 			background-color 0.2s ease;
-		background: var(--night-deep);
-		color: var(--ink-bright);
-		caret-color: var(--lamp-glow);
+		background: var(--bg);
+		color: var(--text);
+		caret-color: var(--highlight);
 	}
 
 	.form-group input:focus,
 	.form-group select:focus,
 	.form-group textarea:focus {
 		outline: none;
-		border-color: var(--lamp-glow);
+		border-color: var(--highlight);
 		box-shadow: var(--glow-sm);
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.form-group input::placeholder,
 	.form-group textarea::placeholder {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.form-group select option {
-		background: var(--stone-warm);
-		color: var(--ink-bright);
+		background: var(--surface);
+		color: var(--text);
 	}
 
 	.form-group textarea {
@@ -775,7 +775,7 @@
 	.field-hint {
 		display: block;
 		font-size: 0.75rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		margin-top: 0.375rem;
 	}
 
@@ -792,34 +792,34 @@
 		align-items: flex-start;
 		gap: 0.5rem;
 		padding: 0.75rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 0.625rem;
 		cursor: pointer;
 		transition: all 0.2s;
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.radio-option:hover {
-		border-color: var(--lamp-glow);
-		background: color-mix(in srgb, var(--lamp-glow) 7%, var(--stone-warm));
+		border-color: var(--highlight);
+		background: color-mix(in srgb, var(--highlight) 7%, var(--surface));
 	}
 
 	.radio-option input[type='radio'] {
 		width: auto;
 		margin-top: 0.125rem;
-		accent-color: var(--lamp-glow);
+		accent-color: var(--highlight);
 	}
 
 	.radio-label {
 		font-weight: 500;
-		color: var(--ink-bright);
+		color: var(--text);
 		flex: 1;
 	}
 
 	.radio-description {
 		width: 100%;
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-left: 1.5rem;
 	}
 
@@ -834,28 +834,28 @@
 	.submit-section {
 		margin-top: 1.5rem;
 		padding-top: 1.5rem;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 		text-align: center;
 	}
 
 	.privacy-note {
 		font-size: 0.8rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		margin-bottom: 1rem;
 	}
 
 	/* Completion Screen */
 	.completion-screen {
 		text-align: center;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		box-shadow: var(--shadow-md);
 		padding: 3rem 2rem;
 	}
 
 	.completion-icon {
-		color: var(--data-teal);
+		color: var(--data-accent);
 		margin-bottom: 1.5rem;
 	}
 
@@ -863,23 +863,23 @@
 		font-size: 1.75rem;
 		font-weight: 600;
 		margin: 0 0 1rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.completion-message {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 1rem;
 		line-height: 1.6;
 		margin: 0 0 1.5rem;
 	}
 
 	.completion-next {
-		background: var(--night-deep);
-		border: 1px solid var(--stone-edge);
+		background: var(--bg);
+		border: 1px solid var(--rule-solid);
 		padding: 1rem;
 		border-radius: 0.625rem;
 		font-size: 0.9rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin-bottom: 2rem;
 	}
 

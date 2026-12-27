@@ -580,10 +580,10 @@
 		background:
 			radial-gradient(
 				circle at 50% -10%,
-				color-mix(in srgb, var(--lamp-glow) 12%, transparent) 0%,
+				color-mix(in srgb, var(--highlight) 12%, transparent) 0%,
 				transparent 45%
 			),
-			var(--night-deep);
+			var(--bg);
 	}
 
 	.talk-container {
@@ -604,7 +604,7 @@
 
 	.talk-eyebrow {
 		margin: 0;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 0.75rem;
 		font-weight: 700;
 		letter-spacing: 0.08em;
@@ -613,7 +613,7 @@
 
 	.talk-title {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-family: var(--font-display);
 		font-size: clamp(2rem, 7vw, 2.75rem);
 		line-height: 1.1;
@@ -621,7 +621,7 @@
 
 	.talk-lede {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 1.0625rem;
 		line-height: 1.55;
 	}
@@ -629,15 +629,15 @@
 	.talk-credential {
 		margin: 0;
 		padding-left: 0.75rem;
-		border-left: 2px solid color-mix(in srgb, var(--lamp-glow) 60%, transparent);
-		color: var(--ink-dim);
+		border-left: 2px solid color-mix(in srgb, var(--highlight) 60%, transparent);
+		color: var(--text-faint);
 		font-size: 0.9375rem;
 		line-height: 1.5;
 	}
 
 	.talk-lede a,
 	.talk-credential a {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 		text-underline-offset: 3px;
 	}
 
@@ -665,9 +665,9 @@
 		align-items: flex-start;
 		gap: 0.3rem;
 		padding: 0.875rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-mid);
+		background: var(--bg-alt);
 		color: inherit;
 		font: inherit;
 		text-align: left;
@@ -678,28 +678,28 @@
 	}
 
 	.talk-door:hover {
-		border-color: color-mix(in srgb, var(--lamp-glow) 45%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--highlight) 45%, var(--rule-solid));
 	}
 
 	.talk-door:focus-visible {
-		outline: 2px solid var(--lamp-glow);
+		outline: 2px solid var(--highlight);
 		outline-offset: 2px;
 	}
 
 	.talk-door[aria-pressed='true'] {
-		border-color: var(--lamp-glow);
-		background: color-mix(in srgb, var(--lamp-soft) 45%, var(--night-mid));
+		border-color: var(--highlight);
+		background: color-mix(in srgb, var(--accent-wash) 45%, var(--bg-alt));
 	}
 
 	.talk-door__label {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.9375rem;
 		font-weight: 650;
 		line-height: 1.3;
 	}
 
 	.talk-door__hint {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.8125rem;
 		line-height: 1.35;
 	}
@@ -709,10 +709,10 @@
 		flex-direction: column;
 		gap: 1.25rem;
 		padding: 1.5rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 16px;
-		background: var(--night-mid);
-		box-shadow: 0 18px 50px color-mix(in srgb, var(--night-deep) 60%, transparent);
+		background: var(--bg-alt);
+		box-shadow: 0 18px 50px color-mix(in srgb, var(--bg) 60%, transparent);
 		scroll-margin-top: 5rem;
 	}
 
@@ -723,7 +723,7 @@
 
 	.talk-prompt__picked {
 		margin: 0;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-size: 0.75rem;
 		font-weight: 700;
 		letter-spacing: 0.06em;
@@ -732,14 +732,14 @@
 
 	.talk-prompt h2 {
 		margin: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1.375rem;
 		line-height: 1.25;
 	}
 
 	.talk-prompt p:not(.talk-prompt__picked) {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.55;
 	}
 
@@ -753,16 +753,16 @@
 		display: grid;
 		gap: 0.6rem;
 		padding: 0.875rem;
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 40%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--highlight) 40%, var(--rule-solid));
 		border-radius: 10px;
-		background: color-mix(in srgb, var(--lamp-soft) 45%, var(--night-deep));
+		background: color-mix(in srgb, var(--accent-wash) 45%, var(--bg));
 	}
 
 	.talk-voice__meta {
 		display: flex;
 		align-items: center;
 		gap: 0.6rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.875rem;
 		font-variant-numeric: tabular-nums;
 	}
@@ -770,8 +770,8 @@
 	.talk-voice__badge {
 		padding: 0.15rem 0.5rem;
 		border-radius: 999px;
-		background: color-mix(in srgb, var(--lamp-glow) 20%, transparent);
-		color: var(--lamp-light);
+		background: color-mix(in srgb, var(--highlight) 20%, transparent);
+		color: var(--highlight-light);
 		font-size: 0.7rem;
 		font-weight: 750;
 		letter-spacing: 0.06em;
@@ -787,7 +787,7 @@
 		padding: 0.25rem 0;
 		border: 0;
 		background: none;
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 		font: inherit;
 		font-size: 0.875rem;
 		font-weight: 600;
@@ -798,7 +798,7 @@
 
 	.talk-link-button--center {
 		margin: 0 auto;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.talk-link-button:disabled {
@@ -808,7 +808,7 @@
 
 	.talk-fine {
 		margin: 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.8125rem;
 		line-height: 1.45;
 	}
@@ -818,7 +818,7 @@
 	}
 
 	.talk-fine a {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-weight: 700;
 	}
 
@@ -827,12 +827,12 @@
 		gap: 0.5rem;
 		margin: 0;
 		padding: 1rem;
-		border: 1px dashed var(--stone-edge);
+		border: 1px dashed var(--rule-solid);
 		border-radius: 10px;
 	}
 
 	.talk-example figcaption {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.75rem;
 		font-weight: 700;
 		letter-spacing: 0.06em;
@@ -841,7 +841,7 @@
 
 	.talk-example blockquote {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.9375rem;
 		font-style: italic;
 		line-height: 1.55;
@@ -850,9 +850,9 @@
 	.talk-error {
 		margin: 0;
 		padding: 0.625rem 0.75rem;
-		border: 1px solid color-mix(in srgb, var(--error-text) 50%, var(--stone-edge));
+		border: 1px solid color-mix(in srgb, var(--error-text) 50%, var(--rule-solid));
 		border-radius: 10px;
-		background: color-mix(in srgb, var(--error-text) 10%, var(--night-deep));
+		background: color-mix(in srgb, var(--error-text) 10%, var(--bg));
 		color: var(--error-text);
 		font-size: 0.875rem;
 	}
@@ -860,7 +860,7 @@
 	.talk-step-head h2,
 	.talk-done h2 {
 		margin: 0 0 0.4rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1.375rem;
 		line-height: 1.25;
 	}
@@ -868,7 +868,7 @@
 	.talk-step-head p,
 	.talk-done p {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.55;
 	}
 
@@ -877,14 +877,14 @@
 		align-items: flex-start;
 		gap: 0.75rem;
 		padding: 0.875rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		background: var(--night-deep);
+		background: var(--bg);
 		cursor: pointer;
 	}
 
 	.talk-session--checked {
-		border-color: color-mix(in srgb, var(--lamp-glow) 60%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--highlight) 60%, var(--rule-solid));
 	}
 
 	.talk-session input {
@@ -892,7 +892,7 @@
 		height: 1.125rem;
 		flex: 0 0 auto;
 		margin-top: 0.15rem;
-		accent-color: var(--lamp-glow);
+		accent-color: var(--highlight);
 	}
 
 	.talk-session span {
@@ -901,12 +901,12 @@
 	}
 
 	.talk-session strong {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.9375rem;
 	}
 
 	.talk-session small {
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.8125rem;
 		line-height: 1.45;
 	}
@@ -926,7 +926,7 @@
 	}
 
 	.talk-text-link {
-		color: var(--lamp-light);
+		color: var(--highlight-light);
 		font-size: 0.9375rem;
 		font-weight: 600;
 		text-underline-offset: 3px;
@@ -942,30 +942,30 @@
 		margin: 0 0 1rem;
 		padding-left: 1.25rem;
 		list-style: decimal outside;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.6;
 	}
 
 	.talk-steps li::marker {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-weight: 700;
 	}
 
 	.talk-steps strong {
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.talk-sessions h2,
 	.talk-about h2 {
 		margin: 0 0 0.75rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1.25rem;
 	}
 
 	.talk-sessions p,
 	.talk-about p {
 		margin: 0 0 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.6;
 	}
 
@@ -974,7 +974,7 @@
 		align-items: flex-start;
 		gap: 1rem;
 		padding-top: 1.5rem;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 	}
 
 	.talk-about p:last-child {
@@ -985,7 +985,7 @@
 		width: 4rem;
 		height: 4rem;
 		flex: 0 0 auto;
-		border: 2px solid color-mix(in srgb, var(--lamp-glow) 55%, var(--stone-edge));
+		border: 2px solid color-mix(in srgb, var(--highlight) 55%, var(--rule-solid));
 		border-radius: 999px;
 		object-fit: cover;
 	}
@@ -994,18 +994,18 @@
 		display: grid;
 		gap: 1rem;
 		padding-top: 1.5rem;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 	}
 
 	.talk-faq__item h3 {
 		margin: 0 0 0.25rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 1rem;
 	}
 
 	.talk-faq__item p {
 		margin: 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.9375rem;
 		line-height: 1.55;
 	}
@@ -1013,15 +1013,15 @@
 	.talk-crisis {
 		margin: 0;
 		padding: 0.875rem 1rem;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.8125rem;
 		line-height: 1.5;
 	}
 
 	.talk-crisis a {
-		color: var(--ink-bright);
+		color: var(--text);
 		font-weight: 700;
 	}
 

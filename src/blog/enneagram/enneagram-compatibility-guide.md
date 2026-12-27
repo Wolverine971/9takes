@@ -1,6 +1,6 @@
 ---
 title: 'Enneagram Compatibility: Why Charts Lie'
-description: 'Forget best/worst match lists. Research on 457 couples reveals what actually predicts relationship success—and it has nothing to do with type compatibility percentages.'
+description: 'Forget best/worst match lists. Research on 457 couples reveals what predicts relationship success, and it has nothing to do with type percentages.'
 author: 'DJ Wayne'
 date: '2026-01-06'
 loc: 'https://9takes.com/enneagram-corner/enneagram-compatibility-guide'

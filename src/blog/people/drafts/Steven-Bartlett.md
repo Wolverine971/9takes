@@ -2,7 +2,7 @@
 title: 'Steven Bartlett: The Achiever Who Discovered Achievement Is Empty'
 meta_title: "Why Steven Bartlett Can't Stop Achieving (The Pattern He Can't Escape)"
 persona_title: "Podcasting's Restless Architect"
-description: "Inside Steven Bartlett's Type 3 psychology: how shame built a $425M empire, why becoming a millionaire felt worse than finding 13 pounds in loose change, and what finally made him stop running."
+description: "How shame built Steven Bartlett's $425M empire, and why becoming a millionaire felt worse than finding 13 pounds in loose change. A Type 3 analysis."
 author: 'DJ Wayne'
 date: '2026-01-21'
 loc: 'https://9takes.com/personality-analysis/steven-bartlett'

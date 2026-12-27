@@ -276,7 +276,7 @@
 		max-width: 40rem;
 		margin-inline: auto;
 		padding-block: clamp(1rem, 5vw, 3rem) 3rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.friend-page :global([data-step-heading]:focus) {
@@ -298,7 +298,7 @@
 		font-weight: 600;
 		letter-spacing: 0.1em;
 		text-transform: uppercase;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 
 	.back {
@@ -306,7 +306,7 @@
 		padding: 0.35rem 0;
 		border: 0;
 		background: none;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font: inherit;
 		font-size: 0.9rem;
 		cursor: pointer;
@@ -316,7 +316,7 @@
 	h2 {
 		margin: 0;
 		padding: 0;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-wrap: balance;
 	}
 
@@ -341,11 +341,11 @@
 
 	.lede {
 		font-size: 1.15rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.muted {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.stack {
@@ -378,16 +378,16 @@
 
 	.chip {
 		padding: 0.1rem 0.6rem;
-		border: 1px solid var(--stone-mid);
+		border: 1px solid var(--surface-raised);
 		border-radius: 9999px;
 		font-size: 0.84rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.hidden-line {
 		font-size: 0.92rem;
 		font-style: italic;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.text-link {
@@ -396,7 +396,7 @@
 		padding: 0.25rem 0;
 		border: 0;
 		background: none;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font: inherit;
 		font-weight: 600;
 		text-decoration: underline;
@@ -405,6 +405,6 @@
 	}
 
 	.error {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 	}
 </style>

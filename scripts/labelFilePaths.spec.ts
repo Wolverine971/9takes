@@ -76,6 +76,18 @@ describe('labelFilePaths dot-segment rule', () => {
 		expect(shouldProcessFile(path.join(root, 'bad\nlabel.ts'), root)).toBe(false);
 	});
 
+	it('leaves a blank line between the comment and a heading, so Prettier passes', () => {
+		vi.spyOn(console, 'log').mockImplementation(() => {});
+		const root = workspace();
+		const file = 'docs/note.md';
+		fs.mkdirSync(path.join(root, 'docs'), { recursive: true });
+		fs.writeFileSync(path.join(root, file), '# Title\n\nBody\n');
+		for (let run = 0; run < 2; run++) {
+			processFiles([file], root);
+			expect(read(root, file)).toBe('<!-- docs/note.md -->\n\n# Title\n\nBody\n');
+		}
+	});
+
 	it('skips dot paths in --files mode and the full walk', () => {
 		vi.spyOn(console, 'log').mockImplementation(() => {});
 		for (const mode of ['files', 'walk'] as const) {

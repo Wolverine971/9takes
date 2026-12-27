@@ -257,8 +257,8 @@
 		max-width: 400px;
 		margin: 3rem auto;
 		padding: 2rem;
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-edge);
+		background: var(--surface);
+		border: 1px solid var(--rule-solid);
 		border-radius: 1rem;
 		box-shadow: var(--shadow-lg);
 	}
@@ -268,14 +268,14 @@
 		margin-bottom: 0.5rem;
 		font-size: 1.8rem;
 		font-weight: bold;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.auth-lede {
 		margin: 0 auto 0.5rem;
 		max-width: 26rem;
 		text-align: center;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.95rem;
 		line-height: 1.5;
 	}
@@ -283,17 +283,17 @@
 	.auth-switch {
 		margin: 0 0 2rem;
 		text-align: center;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.95rem;
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			font-weight: 700;
 			text-decoration: none;
 			transition: color 0.2s ease;
 
 			&:hover {
-				color: var(--lamp-deep);
+				color: var(--highlight-deep);
 			}
 		}
 	}
@@ -312,7 +312,7 @@
 		padding: 0;
 		list-style: none;
 		font-size: 0.75rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 
 		li::before {
 			content: '○ ';
@@ -329,7 +329,7 @@
 
 	.type-help {
 		margin: 0.45rem 0 0;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		font-size: 0.82rem;
 		line-height: 1.4;
 	}
@@ -348,13 +348,13 @@
 		margin-top: 1.5rem;
 
 		a {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			text-decoration: none;
 			font-size: 0.9rem;
 			transition: all 0.3s ease;
 
 			&:hover {
-				color: var(--ink-bright);
+				color: var(--text);
 				text-decoration: underline;
 			}
 		}

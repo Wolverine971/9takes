@@ -360,17 +360,17 @@
 
 <style lang="scss">
 	.about-page {
-		--about-surface: color-mix(in srgb, var(--stone-warm) 82%, var(--night-deep));
-		--about-surface-strong: color-mix(in srgb, var(--stone-warm) 92%, var(--night-deep));
-		--about-border: color-mix(in srgb, var(--lamp-glow) 18%, var(--stone-edge));
-		--about-border-strong: color-mix(in srgb, var(--lamp-glow) 38%, var(--stone-edge));
-		--about-problem-border: color-mix(in srgb, var(--ink-dim) 42%, var(--stone-edge));
+		--about-surface: color-mix(in srgb, var(--surface) 82%, var(--bg));
+		--about-surface-strong: color-mix(in srgb, var(--surface) 92%, var(--bg));
+		--about-border: color-mix(in srgb, var(--highlight) 18%, var(--rule-solid));
+		--about-border-strong: color-mix(in srgb, var(--highlight) 38%, var(--rule-solid));
+		--about-problem-border: color-mix(in srgb, var(--text-faint) 42%, var(--rule-solid));
 		--about-shadow: 0 14px 30px color-mix(in srgb, var(--shadow-color) 42%, transparent);
 
 		max-width: 1120px;
 		margin: 0 auto;
 		padding: 4rem 1rem 4.5rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.about-page,
@@ -384,7 +384,7 @@
 
 	.about-page a {
 		&:focus-visible {
-			outline: 2px solid var(--lamp-glow);
+			outline: 2px solid var(--highlight);
 			outline-offset: 3px;
 		}
 	}
@@ -398,23 +398,23 @@
 		font-family: var(--font-mono);
 		font-size: 0.72rem;
 		font-weight: 700;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-transform: uppercase;
 	}
 
 	.section-badge {
 		padding: 0.35rem 0.75rem;
-		background: var(--lamp-soft);
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 18%, transparent);
+		background: var(--accent-wash);
+		border: 1px solid color-mix(in srgb, var(--highlight) 18%, transparent);
 		border-radius: 4px;
 	}
 
 	.badge-dot {
 		width: 5px;
 		height: 5px;
-		background: var(--lamp-glow);
+		background: var(--highlight);
 		border-radius: 50%;
-		box-shadow: 0 0 8px var(--lamp-glow);
+		box-shadow: 0 0 8px var(--highlight);
 	}
 
 	.section-title {
@@ -423,7 +423,7 @@
 		font-size: 2.15rem;
 		font-weight: 700;
 		line-height: 1.15;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.hero {
@@ -440,7 +440,7 @@
 		font-size: 3.35rem;
 		font-weight: 700;
 		line-height: 1.06;
-		color: var(--ink-bright);
+		color: var(--text);
 		text-wrap: balance;
 	}
 
@@ -449,7 +449,7 @@
 		margin: 0 auto;
 		font-size: 1.08rem;
 		line-height: 1.7;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-wrap: pretty;
 	}
 
@@ -499,14 +499,14 @@
 			font-size: 1.55rem;
 			font-weight: 700;
 			line-height: 1.2;
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 
 		p {
 			margin: 0;
 			font-size: 1rem;
 			line-height: 1.65;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 
@@ -516,7 +516,7 @@
 
 	.panel-emphasis {
 		margin-top: 1rem !important;
-		color: var(--ink-bright) !important;
+		color: var(--text) !important;
 		font-weight: 700;
 	}
 
@@ -540,10 +540,10 @@
 			justify-content: center;
 			width: 2rem;
 			height: 2rem;
-			background: color-mix(in srgb, var(--lamp-glow) 18%, var(--night-deep));
-			border: 1px solid color-mix(in srgb, var(--lamp-glow) 36%, transparent);
+			background: color-mix(in srgb, var(--highlight) 18%, var(--bg));
+			border: 1px solid color-mix(in srgb, var(--highlight) 36%, transparent);
 			border-radius: 0.625rem;
-			color: var(--lamp-glow);
+			color: var(--highlight);
 			font-family: var(--font-mono);
 			font-size: 0.85rem;
 			font-weight: 700;
@@ -567,15 +567,15 @@
 	}
 
 	.example-response {
-		--type-color: var(--lamp-glow);
+		--type-color: var(--highlight);
 		padding: 1.25rem;
-		border-color: color-mix(in srgb, var(--type-color) 32%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--type-color) 32%, var(--rule-solid));
 
 		p {
 			margin: 0;
 			font-size: 0.94rem;
 			line-height: 1.6;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 
@@ -616,7 +616,7 @@
 	.center-label {
 		font-family: var(--font-mono);
 		font-size: 0.72rem;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 		text-transform: uppercase;
 	}
 
@@ -625,7 +625,7 @@
 
 		p {
 			margin: 0;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 
@@ -633,7 +633,7 @@
 	.explainer-link a,
 	.coaching-hint a,
 	.email-info a {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-weight: 700;
 		text-decoration: none;
 	}
@@ -642,7 +642,7 @@
 	.explainer-link a:hover,
 	.coaching-hint a:hover,
 	.email-info a:hover {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: underline;
 	}
 
@@ -665,7 +665,7 @@
 			margin: 0;
 			font-size: 1rem;
 			line-height: 1.7;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 
@@ -682,14 +682,14 @@
 			width: 100%;
 			aspect-ratio: 4 / 5;
 			object-fit: cover;
-			background: var(--night-deep);
+			background: var(--bg);
 		}
 
 		span {
 			padding: 0.75rem;
 			font-family: var(--font-mono);
 			font-size: 0.78rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			text-align: center;
 		}
 	}
@@ -705,10 +705,10 @@
 		gap: 0.5rem;
 		min-height: 2.65rem;
 		padding: 0.65rem 1rem;
-		background: color-mix(in srgb, var(--stone-warm) 76%, transparent);
-		border: 1px solid color-mix(in srgb, var(--lamp-glow) 16%, var(--stone-edge));
+		background: color-mix(in srgb, var(--surface) 76%, transparent);
+		border: 1px solid color-mix(in srgb, var(--highlight) 16%, var(--rule-solid));
 		border-radius: 0.625rem;
-		color: var(--ink-bright);
+		color: var(--text);
 		font-size: 0.9rem;
 		font-weight: 700;
 		text-decoration: none;
@@ -731,8 +731,8 @@
 
 	.social-btn:hover {
 		transform: translateY(-2px);
-		border-color: color-mix(in srgb, var(--lamp-glow) 38%, var(--stone-edge));
-		background: var(--lamp-soft);
+		border-color: color-mix(in srgb, var(--highlight) 38%, var(--rule-solid));
+		background: var(--accent-wash);
 	}
 
 	.enneagram-explainer {
@@ -744,10 +744,10 @@
 		margin: 0 auto 1.5rem;
 		font-size: 1rem;
 		line-height: 1.7;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 
 		strong {
-			color: var(--lamp-glow);
+			color: var(--highlight);
 		}
 	}
 
@@ -759,22 +759,22 @@
 	}
 
 	.center-panel {
-		--center-color: var(--lamp-glow);
+		--center-color: var(--highlight);
 		padding: 1.25rem;
-		border-color: color-mix(in srgb, var(--center-color) 28%, var(--stone-edge));
+		border-color: color-mix(in srgb, var(--center-color) 28%, var(--rule-solid));
 
 		h3 {
 			margin: 0.45rem 0 0.45rem;
 			font-family: var(--font-display);
 			font-size: 1.15rem;
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 
 		p {
 			margin: 0;
 			font-size: 0.92rem;
 			line-height: 1.55;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 
@@ -800,7 +800,7 @@
 	.explainer-link {
 		max-width: 720px;
 		margin: 1.25rem auto 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		line-height: 1.6;
 	}
 
@@ -821,7 +821,7 @@
 			max-width: 560px;
 			font-size: 1rem;
 			line-height: 1.7;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 
@@ -843,12 +843,12 @@
 			margin: 0 0 0.45rem;
 			font-family: var(--font-display);
 			font-size: 1.25rem;
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 
 		p {
 			margin: 0 0 1rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			line-height: 1.55;
 		}
 	}
@@ -862,7 +862,7 @@
 		margin: 1.1rem auto 0;
 		font-size: 0.9rem;
 		line-height: 1.55;
-		color: var(--ink-dim);
+		color: var(--text-faint);
 	}
 
 	.contact-section {
@@ -875,12 +875,12 @@
 			margin: 0 0 0.4rem;
 			font-family: var(--font-display);
 			font-size: 1.5rem;
-			color: var(--ink-bright);
+			color: var(--text);
 		}
 
 		> p {
 			margin: 0 0 1.25rem;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 		}
 	}
 

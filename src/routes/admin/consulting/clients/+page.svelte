@@ -90,12 +90,12 @@
 	}
 
 	const statusLabels: Record<string, { label: string; color: string }> = {
-		prospect: { label: 'Prospect', color: 'var(--lamp-glow)' },
+		prospect: { label: 'Prospect', color: 'var(--highlight)' },
 		intake_sent: { label: 'Intake Sent', color: 'var(--warning)' },
 		intake_completed: { label: 'Intake Done', color: 'var(--success)' },
-		active: { label: 'Active', color: 'var(--data-teal)' },
-		completed: { label: 'Completed', color: 'var(--ink-dim)' },
-		paused: { label: 'Paused', color: 'var(--ink-mid)' },
+		active: { label: 'Active', color: 'var(--data-accent)' },
+		completed: { label: 'Completed', color: 'var(--text-faint)' },
+		paused: { label: 'Paused', color: 'var(--text-muted)' },
 		churned: { label: 'Churned', color: 'var(--error)' }
 	};
 
@@ -199,7 +199,7 @@
 								<span
 									class="status-badge"
 									style="--status-color: {statusLabels[client.status ?? '']?.color ||
-										'var(--ink-dim)'}"
+										'var(--text-faint)'}"
 								>
 									{statusLabels[client.status ?? '']?.label || client.status}
 								</span>
@@ -209,7 +209,7 @@
 									<span
 										class="trust-badge"
 										style="--trust-color: {trustLabels[client.trust_layer]?.color ||
-											'var(--ink-dim)'}"
+											'var(--text-faint)'}"
 									>
 										{trustLabels[client.trust_layer]?.label || client.trust_layer}
 									</span>
@@ -254,7 +254,7 @@
 							<span
 								class="status-badge"
 								style="--status-color: {statusLabels[client.status ?? '']?.color ||
-									'var(--ink-dim)'}"
+									'var(--text-faint)'}"
 							>
 								{statusLabels[client.status ?? '']?.label || client.status}
 							</span>
@@ -284,7 +284,7 @@
 								<span
 									class="trust-badge"
 									style="--trust-color: {trustLabels[client.trust_layer]?.color ||
-										'var(--ink-dim)'}"
+										'var(--text-faint)'}"
 								>
 									{trustLabels[client.trust_layer]?.label || client.trust_layer} trust
 								</span>
@@ -429,7 +429,7 @@
 	}
 
 	.subtitle {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		margin: 0;
 		font-size: 0.875rem;
 	}
@@ -450,7 +450,7 @@
 	.search-box input {
 		width: 100%;
 		padding: 0.5rem 0.75rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 0.875rem;
 	}
@@ -463,21 +463,21 @@
 
 	.filter-group label {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.filter-group select {
 		padding: 0.5rem 0.75rem;
-		border: 1px solid var(--stone-warm);
+		border: 1px solid var(--surface);
 		border-radius: 0.625rem;
 		font-size: 0.875rem;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	/* Table */
 	.clients-table-wrapper {
-		background: var(--stone-warm);
-		border: 1px solid var(--stone-warm);
+		background: var(--surface);
+		border: 1px solid var(--surface);
 		border-radius: 1rem;
 		overflow-x: auto;
 	}
@@ -488,7 +488,7 @@
 		justify-content: space-between;
 		gap: 1rem;
 		margin-top: 1rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.85rem;
 	}
 
@@ -502,20 +502,20 @@
 		text-align: left;
 		padding: 0.75rem;
 		font-weight: 600;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.75rem;
 		text-transform: uppercase;
-		border-bottom: 1px solid var(--stone-warm);
-		background: var(--night-deep);
+		border-bottom: 1px solid var(--surface);
+		background: var(--bg);
 	}
 
 	.clients-table td {
 		padding: 0.75rem;
-		border-bottom: 1px solid var(--stone-warm);
+		border-bottom: 1px solid var(--surface);
 	}
 
 	.clients-table tbody tr:hover {
-		background: var(--night-deep);
+		background: var(--bg);
 	}
 
 	.client-cell {
@@ -525,7 +525,7 @@
 	.client-name {
 		display: block;
 		font-weight: 500;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 	}
 
@@ -535,13 +535,13 @@
 
 	.client-email {
 		font-size: 0.75rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.type-badge {
 		display: inline-block;
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
+		color: var(--highlight);
 		padding: 0.125rem 0.5rem;
 		border-radius: 4px;
 		font-weight: 600;
@@ -581,20 +581,20 @@
 		color: var(--warning);
 	}
 	.intake-sent {
-		background: color-mix(in srgb, var(--data-teal) 14%, transparent);
-		color: var(--data-cyan);
+		background: color-mix(in srgb, var(--data-accent) 14%, transparent);
+		color: var(--highlight);
 	}
 	.intake-completed {
 		background: color-mix(in srgb, var(--success) 12%, transparent);
 		color: var(--success-text);
 	}
 	.intake-reviewed {
-		background: color-mix(in srgb, var(--lamp-glow) 12%, transparent);
-		color: var(--lamp-glow);
+		background: color-mix(in srgb, var(--highlight) 12%, transparent);
+		color: var(--highlight);
 	}
 
 	.unknown {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.8rem;
 	}
 
@@ -604,7 +604,7 @@
 
 	.date-cell {
 		font-size: 0.8rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		white-space: nowrap;
 	}
 
@@ -613,7 +613,7 @@
 	}
 
 	.action-link {
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		text-decoration: none;
 		font-size: 0.8rem;
 		margin-right: 0.75rem;
@@ -627,7 +627,7 @@
 	.empty-state {
 		text-align: center;
 		padding: 3rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 
 	.empty-state p {
@@ -636,13 +636,13 @@
 
 	.create-client-shell {
 		width: 100%;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 
 	.modal-header {
 		display: block;
 		padding: 1.125rem 4.75rem 1rem 1.5rem;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 	}
 
 	.modal-header h2,
@@ -652,12 +652,12 @@
 
 	.modal-header h2 {
 		font-size: 1.125rem;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 
 	.modal-kicker {
 		margin-bottom: 0.25rem;
-		color: var(--lamp-glow);
+		color: var(--highlight);
 		font-family: var(--font-mono);
 		font-size: 0.7rem;
 		font-weight: 700;
@@ -680,7 +680,7 @@
 		justify-content: flex-end;
 		gap: 0.75rem;
 		padding: 1rem 1.5rem;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 	}
 
 	/* Button visuals now owned by the Button atom. */
@@ -722,9 +722,9 @@
 			gap: 0.75rem;
 			min-width: 0;
 			padding: 0.85rem;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 16px;
-			background: var(--stone-warm);
+			background: var(--surface);
 		}
 
 		.mobile-client-card header,
@@ -744,7 +744,7 @@
 
 		.mobile-client-identity a {
 			overflow: hidden;
-			color: var(--ink-bright);
+			color: var(--text);
 			font-size: 0.92rem;
 			font-weight: 750;
 			text-decoration: none;
@@ -754,7 +754,7 @@
 
 		.mobile-client-identity span {
 			overflow: hidden;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.7rem;
 			text-overflow: ellipsis;
 			white-space: nowrap;
@@ -765,9 +765,9 @@
 			grid-template-columns: repeat(3, minmax(0, 1fr));
 			gap: 1px;
 			overflow: hidden;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: var(--stone-edge);
+			background: var(--rule-solid);
 		}
 
 		.mobile-client-metrics div {
@@ -775,11 +775,11 @@
 			min-width: 0;
 			gap: 0.15rem;
 			padding: 0.55rem;
-			background: var(--night-mid);
+			background: var(--bg-alt);
 		}
 
 		.mobile-client-metrics span {
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-family: var(--font-mono);
 			font-size: 0.57rem;
 			letter-spacing: 0.05em;
@@ -788,7 +788,7 @@
 
 		.mobile-client-metrics strong {
 			overflow: hidden;
-			color: var(--ink-bright);
+			color: var(--text);
 			font-size: 0.76rem;
 			font-variant-numeric: tabular-nums;
 			text-overflow: ellipsis;
@@ -797,7 +797,7 @@
 
 		.mobile-client-meta {
 			align-items: center;
-			color: var(--ink-mid);
+			color: var(--text-muted);
 			font-size: 0.68rem;
 		}
 
@@ -812,10 +812,10 @@
 			min-height: 40px;
 			align-items: center;
 			justify-content: center;
-			border: 1px solid var(--stone-edge);
+			border: 1px solid var(--rule-solid);
 			border-radius: 10px;
-			background: var(--night-mid);
-			color: var(--lamp-glow);
+			background: var(--bg-alt);
+			color: var(--highlight);
 			font-size: 0.72rem;
 			font-weight: 700;
 			text-decoration: none;

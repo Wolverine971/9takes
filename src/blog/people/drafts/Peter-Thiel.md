@@ -2,7 +2,7 @@
 title: 'Peter Thiel: The Mind That Feared Its Way to Power'
 meta_title: "Peter Thiel Isn't Driven by Power. He's Driven by Fear"
 persona_title: "Silicon Valley's Vigilant Contrarian"
-description: 'Peter Thiel bought a parachute after 9/11, lectures on the Antichrist, and built Palantir. His Enneagram Type 6 personality explains why fear, not power, drives everything.'
+description: 'Peter Thiel bought a parachute after 9/11, lectures on the Antichrist, and built Palantir. His Type 6 personality explains why fear drives everything.'
 author: 'DJ Wayne'
 date: '2024-09-12'
 loc: 'https://9takes.com/personality-analysis/peter-thiel'

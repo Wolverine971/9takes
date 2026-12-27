@@ -1,7 +1,7 @@
 ---
 title: 'Friedrich Nietzsche: An In-Depth Enneagram Type 5 Analysis'
 meta_title: "Inside Nietzsche's Mind: Philosophy's Loneliest Genius"
-description: 'Why did Nietzsche withdraw from the world to rewrite it? A Type 5 analysis of the isolated investigator behind God is dead, eternal recurrence, and amor fati.'
+description: 'Why did Nietzsche withdraw from the world to rewrite it? A Type 5 analysis of the mind behind God is dead, eternal recurrence, and amor fati.'
 persona_title: The Hermit Who Killed God
 author: DJ Wayne
 date: '2023-07-25'

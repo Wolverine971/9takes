@@ -1,7 +1,7 @@
 ---
 title: 'Enneagram Type 9: Peacemaker - Finding Your Voice'
 meta_title: 'Enneagram Type 9: Protecting Your Peace, Finding Your Voice'
-description: "Feel like you disappear to keep everyone comfortable? You're not alone. Explore how Type 9s navigate the world, why harmony matters so deeply, and how to honor your own voice too."
+description: 'Feel like you disappear to keep everyone comfortable? How Type 9s navigate the world, why harmony matters so deeply, and how to honor your own voice too.'
 author: 'DJ Wayne'
 date: '2023-02-18'
 loc: 'https://9takes.com/enneagram-corner/enneagram-type-9'

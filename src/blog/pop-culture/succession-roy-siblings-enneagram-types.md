@@ -1,7 +1,7 @@
 ---
 title: 'Succession Enneagram: Why Logan Roy Bred Four Different Personality Disasters'
 meta_title: 'Succession Enneagram Types: Logan, Kendall, Shiv, Roman, Connor, Tom'
-description: 'Logan Roy is a Type 8. Each of his children is a different malformed response to that. Why Kendall is a broken Three, Shiv is an Eight in denial, Roman is a Seven hiding from himself, and Connor is a Nine who built a fantasy state.'
+description: 'Logan Roy is a Type 8. Each of his children is a different malformed response to that: a broken Three, an Eight in denial, a Seven in hiding, and a Nine.'
 author: 'DJ Wayne'
 date: '2026-05-07'
 loc: 'https://9takes.com/pop-culture/succession-roy-siblings-enneagram-types'

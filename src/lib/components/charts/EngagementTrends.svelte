@@ -1,3 +1,4 @@
+<!-- src/lib/components/charts/EngagementTrends.svelte -->
 <script lang="ts">
 	import { area, curveMonotoneX, line } from 'd3';
 
@@ -233,7 +234,7 @@
 <style>
 	.engagement-trends {
 		padding: 22px 22px 16px;
-		color: var(--ink-bright);
+		color: var(--text);
 	}
 	.trend-header {
 		display: flex;
@@ -270,14 +271,14 @@
 	.visitor-stats span,
 	.selected-day span {
 		font-size: 0.69rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		text-transform: uppercase;
 		letter-spacing: 0.04em;
 	}
 	.selected-day {
 		min-width: 144px;
 		padding: 9px 13px;
-		border: 1px solid var(--stone-edge);
+		border: 1px solid var(--rule-solid);
 		border-radius: 10px;
 		text-align: right;
 	}
@@ -294,7 +295,7 @@
 	.visitor-scale {
 		position: relative;
 		height: 190px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.69rem;
 		text-align: right;
 	}
@@ -321,7 +322,7 @@
 		height: 190px;
 	}
 	.grid-line {
-		stroke: var(--stone-edge);
+		stroke: var(--rule-solid);
 		stroke-dasharray: 4 5;
 	}
 	.visitor-line {
@@ -364,7 +365,7 @@
 	.axis-dates {
 		position: relative;
 		height: 22px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.69rem;
 	}
 	.axis-dates span {
@@ -379,11 +380,11 @@
 		gap: 16px;
 		margin: 10px 0 6px;
 		padding-top: 16px;
-		border-top: 1px solid var(--stone-edge);
+		border-top: 1px solid var(--rule-solid);
 	}
 	.activity-heading span {
 		font-size: 0.72rem;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 	.activity-rows {
 		display: grid;
@@ -395,7 +396,7 @@
 		align-items: center;
 		gap: 16px;
 		min-height: 59px;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 	}
 	.activity-label {
 		display: flex;
@@ -426,7 +427,7 @@
 	}
 	.activity-total small,
 	.activity-day-count small {
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.68rem;
 		font-weight: 400;
 	}
@@ -466,7 +467,7 @@
 	}
 	.chart-note {
 		margin: 16px 0 0;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 		font-size: 0.72rem;
 		line-height: 1.5;
 	}
@@ -477,7 +478,7 @@
 	summary {
 		width: fit-content;
 		cursor: pointer;
-		color: var(--data-teal);
+		color: var(--data-accent);
 		font-weight: 600;
 	}
 	.table-scroll {
@@ -494,7 +495,7 @@
 	th,
 	td {
 		padding: 7px 10px;
-		border-bottom: 1px solid var(--stone-edge);
+		border-bottom: 1px solid var(--rule-solid);
 	}
 	th:first-child,
 	td:first-child {
@@ -503,12 +504,12 @@
 	thead {
 		position: sticky;
 		top: 0;
-		background: var(--stone-warm);
+		background: var(--surface);
 	}
 	.empty-state {
 		margin: 0;
 		padding: 30px;
-		color: var(--ink-mid);
+		color: var(--text-muted);
 	}
 	@media (max-width: 1100px) {
 		.visitor-grid,

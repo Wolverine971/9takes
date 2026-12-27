@@ -2,7 +2,7 @@
 title: 'Ben Horowitz: Enneagram Type 6 Counter-Phobic Analysis'
 meta_title: "Why Ben Horowitz Can't Stop Preparing for Disaster"
 persona_title: "Silicon Valley's Wartime Watchman"
-description: "Ben Horowitz wrote the book on being a wartime CEO. He stayed on an IPO roadshow while his wife was in the hospital. Here's what Enneagram Type 6 reveals about why."
+description: 'Ben Horowitz wrote the book on being a wartime CEO. He stayed on an IPO roadshow while his wife was in the hospital. What Type 6 reveals about why.'
 author: 'DJ Wayne'
 date: '2026-04-25'
 loc: 'https://9takes.com/personality-analysis/ben-horowitz'

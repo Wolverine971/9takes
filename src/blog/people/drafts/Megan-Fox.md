@@ -2,7 +2,7 @@
 title: 'Megan Fox: An Enneagram Type 4 Personality Analysis'
 meta_title: 'Megan Fox Personality Type: Enneagram 4 Profile'
 persona_title: "Hollywood's Unseen Exile"
-description: 'The world worshipped Megan Fox for how she looked. She has spent twenty years proving someone lives inside the body they built a shrine to. An Enneagram Type 4 analysis.'
+description: 'The world worshipped Megan Fox for how she looked. She has spent twenty years proving someone lives inside that body. An Enneagram Type 4 analysis.'
 author: 'DJ Wayne'
 date: '2026-06-28'
 loc: 'https://9takes.com/personality-analysis/megan-fox'

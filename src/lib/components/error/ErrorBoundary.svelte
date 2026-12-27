@@ -67,7 +67,7 @@
 		{:else}
 			<div class="flex min-h-[500px] items-center justify-center p-4">
 				<div
-					class="w-full max-w-md rounded-xl border border-[var(--stone-edge)] bg-[var(--stone-warm)] p-8 shadow-[var(--shadow-xl)]"
+					class="w-full max-w-md rounded-xl border border-[var(--rule-solid)] bg-[var(--surface)] p-8 shadow-[var(--shadow-xl)]"
 				>
 					<div class="flex flex-col items-center text-center">
 						<!-- Error Icon -->
@@ -90,23 +90,21 @@
 						</div>
 
 						<!-- Error Title -->
-						<h2 class="mb-2 text-2xl font-bold text-[var(--ink-bright)]">
-							Oops! Something went wrong
-						</h2>
+						<h2 class="mb-2 text-2xl font-bold text-[var(--text)]">Oops! Something went wrong</h2>
 
 						<!-- Error Message -->
-						<p class="mb-6 text-[var(--ink-mid)]">{errorMessage}</p>
+						<p class="mb-6 text-[var(--text-muted)]">{errorMessage}</p>
 
 						<!-- Action Buttons -->
 						<div class="flex w-full flex-col gap-3 sm:flex-row sm:justify-center">
 							<button
-								class="rounded-md bg-[var(--lamp-glow)] px-6 py-2.5 font-semibold text-[var(--text-on-primary)] shadow-[var(--glow-sm)] transition-all hover:bg-[var(--lamp-glow)] hover:shadow-[var(--glow-md)]"
+								class="rounded-md bg-[var(--highlight)] px-6 py-2.5 font-semibold text-[var(--text-on-primary)] shadow-[var(--glow-sm)] transition-all hover:bg-[var(--highlight)] hover:shadow-[var(--glow-md)]"
 								onclick={retry}
 							>
 								Try Again
 							</button>
 							<button
-								class="rounded-md border border-[var(--stone-edge)] bg-[var(--night-deep)] px-6 py-2.5 font-semibold text-[var(--ink-mid)] transition-all hover:border-[var(--lamp-soft)] hover:bg-[var(--stone-warm)] hover:text-[var(--ink-bright)]"
+								class="rounded-md border border-[var(--rule-solid)] bg-[var(--bg)] px-6 py-2.5 font-semibold text-[var(--text-muted)] transition-all hover:border-[var(--accent-wash)] hover:bg-[var(--surface)] hover:text-[var(--text)]"
 								onclick={() => (window.location.href = '/')}
 							>
 								Go Home
@@ -117,13 +115,11 @@
 						{#if import.meta.env.DEV && errorStack}
 							<details class="mt-6 w-full">
 								<summary
-									class="cursor-pointer text-sm font-medium text-[var(--ink-dim)] hover:text-[var(--ink-mid)]"
+									class="cursor-pointer text-sm font-medium text-[var(--text-faint)] hover:text-[var(--text-muted)]"
 								>
 									Error details (development only)
 								</summary>
-								<div
-									class="mt-3 rounded-xl border border-[var(--stone-edge)] bg-[var(--night-deep)] p-4"
-								>
+								<div class="mt-3 rounded-xl border border-[var(--rule-solid)] bg-[var(--bg)] p-4">
 									<pre
 										class="overflow-x-auto text-left text-xs text-[var(--error-text)]">{errorStack}</pre>
 								</div>
