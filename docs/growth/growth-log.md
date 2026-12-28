@@ -10,6 +10,67 @@ Use this file as the persistent memory for growth work across audits, research p
 
 ## Experiment Log
 
+### 2026-12-28 - Weekly growth audit: the test had its best week since launch (24 finished, was 14) but fewer people answered: 8 takes from 4 people (was 11 from 8); the first "they answered" email ever went out 12-22 and has not brought its reader back; returning contributors still 0
+
+Headline source **`admin_engagement_trends_weekly_v2(26)`** via `scripts/db-query.sh`, run 12-28 ([snapshot](audits/2026-12-28-v2-snapshot.csv)). "This week" = **12-21..12-27** (complete except the last 25 minutes of 12-27). The 12-28 row is partial and ignored. Restated: 12-14 human visitors 535 -> 539, returning 26 -> 27 (visitor lag).
+
+| Week (v2 RPC)         | Human visitors (returning)                            | Human comments        | Contributors (returning)                                                                        | Real signups | Registrations | Bookings    |
+| --------------------- | ----------------------------------------------------- | --------------------- | ----------------------------------------------------------------------------------------------- | ------------ | ------------- | ----------- |
+| 11-02                 | 782 (49)                                              | 4                     | 4 (0)                                                                                           | 0            | 1             | 1           |
+| 11-09                 | 695 (37)                                              | 4                     | 3 (0)                                                                                           | 0            | 1             | 0           |
+| 11-16                 | 543 (31)                                              | 8                     | 6 (0)                                                                                           | 0            | 1             | 0           |
+| 11-23                 | 413 (29)                                              | 12                    | 7 (0)                                                                                           | 0            | 0             | 0           |
+| 11-30                 | 411 (33)                                              | 10                    | 4 (0)                                                                                           | 0            | 0             | 0           |
+| 12-07                 | 389 (35)                                              | 8                     | 5 (0)                                                                                           | 0            | 0             | 0           |
+| 12-14                 | 539 (27)                                              | 11                    | 8 (0)                                                                                           | 1            | 0             | 0           |
+| **12-21**             | **512 (30)**                                          | **8**                 | **4 (0)**                                                                                       | **1**        | **0**         | **0**       |
+| 25 wks (07-06..12-21) | median 586; 512 = #21; returning 30 = #18 (median 35) | median 7; 8 = tied #9 | median 4; returning **0 for 17 wks** (since the 08-31 week; earlier entries counted from 09-14) | median 0     | 0 for 5 wks   | 0 for 7 wks |
+
+| Secondary diagnostic            | Value                                                                                                                                                                                                                                 |
+| ------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------- |
+| Seeing a question -> answering  | Test result **3 of 21** (14%, CI 3-36%; four weeks 15/61 = 25%). Blog card 1/82 (since launch 2/163 = 1.2%). Homepage **0/56**. Celebrity q573 **0/49** (5/540 = 0.9% since 11-02). Question pages 1/3                                |
+| Test funnel                     | Engaged test-page visitors **17 -> 29**, finished 14 -> **24**. They came from a Corner page (11), a celebrity page (9), straight to the test (4), elsewhere (5). Could still be chance (p = 0.10)                                    |
+| New test card, celebrity pages  | Live 12-22. 104 people saw it, **5 tapped** (4.8%, CI 2-11%), 2 finished. Only 4 of the 29 test visitors used a card (one on a Corner post), so most of the rise came by older routes                                                 |
+| Where the 8 takes came from     | Test result 6 (3 people), a Corner post 1, a question page 1 (one of the 3 test takers, who went on to browse questions and answered again)                                                                                           |
+| First "they answered" email     | Sent 12-22 10:00 ET to the 12-19 test taker because a stranger answered the same question. Their result page has had 0 visits since; the 7 days end 12-29. The send is not logged in `email_sends`, so delivery and opens are unknown |
+| Contributor return, +24 h..+7 d | 12-14 people: 1 of 8 looked (a 0-second visit), 0 took. Since the 09-14 week: **72 people, 6 looked, 0 took again**                                                                                                                   |
+| Replies, reply desk             | **0 of 8 takes got a reply.** Desk 98 pending / 1 posted (last 09-14). Daily digest ALARM 7/7                                                                                                                                         |
+| Email, signups, bookings        | 1 signup, from "Email me this page" on a Corner post (a Google reader, not a contributor). 0 of 24 finishers left an email. Waitlist last add 11-06                                                                                   |
+| Entry source                    | Google 153 -> **175**, direct 240 -> 190, DuckDuckGo 61 -> 73, Bing 33 -> 28. Raw visitors 2,897 -> 3,279 (bot-inclusive)                                                                                                             |
+
+- **Direction changes:**
+  - **Visitors held above 500** for a second week. Google entries rose again, so the December recovery did not reverse.
+  - **The test grew while answering fell.** Seven more people saw the answer card than last week and two fewer used it. The rate (14%) is just under the 15% guardrail, on 21 people. Watch it; do not act on it.
+  - **The homepage went 2 -> 0 takes, and nobody typed all week.** In 14 days 3 of 147 visitors typed (2.0%, CI 0.4-5.8%); the plan predicted 9 to 20%. Putting the question on the first screen is not the lever.
+  - **Two of last week's three bets shipped** (12-22 and 12-27), plus a rebuilt test opening page.
+- **Corrections to earlier entries:** the 12-21 blog card figure (1/114) added pages together; it was 83 people. A script that walks the whole site made 17 of the 20 beta-card opens since 12-14, so real opens are 1 or 2 a week. About 10 of the 512 human visitors are that script.
+
+**Biggest leak this week: people answer once and are never heard from again (72 since mid-September, 0 took a second time on a later day), because almost none leave an address (0 of this week's 4) and nobody replies to the one who did.** The email itself now works, so the missing piece is a reason to open it.
+
+- **Recommended bets (ranked):**
+  1. **Post the three drafted replies to the one contributor we can email (takes 847, 848, 849), and log this email in `email_sends`.**
+     - Hypothesis: we believe a personal reply will bring this person back to their result within 7 days, because the subject changes from a count of new answers to "DJ replied to your take", and the count alone has not worked in 6 days.
+     - **Success = the email goes out at the next 10:00 ET run and the result page is opened within 7 days.** n = 1: this shows whether a reply can work, not how often.
+     - Lean: the three replies, 5 minutes. Ambitious: also dismiss the 95 other drafts, almost all to people we cannot notify, so the daily alarm means something. Recommended: ambitious.
+  2. **Press Send on the test announcement (`/admin/test-announcement`, about 89 people), on or after 01-04 to skip the holiday week.**
+     - Hypothesis: we believe emailing the existing list will bring back people we could not otherwise reach, because the test is new to them and 25% of people who see its answer card leave a take.
+     - **Success = 5 or more test starts marked `email` within 7 days. Guardrail: 2 or fewer unsubscribes.** Be realistic: past list emails got 9 clicks from 487 sends, which predicts about 2.
+  3. **Change nothing on the test until 01-11.** Six changes went live together on 12-27; one more and none can be read.
+     - Hypothesis: we believe the cards on celebrity and Corner pages will lift engaged test visitors from 29 to 40 or more a week, because the celebrity card is tapped about five times as often as q573 is answered, and Corner is already the largest route in.
+     - **Success = 40 or more a week for 12-28..01-10. Guardrail: result card -> take at 15% or more.**
+     - The three-way result box gets about 8 finishers per version a week. By 01-25 only a version used by 5 or more of about 32 is a signal. Otherwise pick by judgment.
+  - One 10-minute call: **fix the homepage test's stop rule before it fires.** "Risk under 1 point" was set for 9 to 20% typing. At today's pace (2%) it would crown D at 50 visitors per version, on about 3 typers. Require 10 typers on the leader first.
+- **Running experiments:**
+  - Homepage 5-way test (12-14): **running**, day 14. Seen/typed: A 23/0, B 36/0, C 30/1, D 35/2, E 23/0. No version has the 50 it needs.
+  - Blog answer card (12-14): **running**, 2/163. Read 01-04; heading for reach win, rate loss.
+  - Test card, celebrity (12-22) and Corner (12-27; 1 tap from 5 people): **running**. Read 01-11.
+  - Three-way result box, new opening page, "Does this fit you?", "Save my type", email ask after the first take: **running** since 12-27, too early to read.
+  - Test answer chain (11-23): **running**; 17 starters, 5 finished, 0 emails from its old spot. Test-result answer card (11-13): **won**, 15/61.
+  - q573 on celebrity pages: **lost on rate**, keep live. Beta card: **lost**. Question invites: **paused**, 0 ever.
+  - Test announcement: **planned**, 0 sent. Reply digest: running, ALARM daily, nothing posted since 09-14.
+- **12-21 bets:** #1 replies **not done** (desk 89 -> 98). #2 test card **shipped** on both page types. #3 email line at the first take **shipped** 12-27, on the test result only.
+- Repro: [SQL](audits/2026-12-28-weekly-audit.sql), [v2 snapshot](audits/2026-12-28-v2-snapshot.csv). Series breaks in window: none of the known ones; new from 12-27, the test's opening page changed, so do not compare its finish rate across that date. Nine test-result card views on 12-27 had no page visit and are left out (inferred: our own build checks). Not verified: PostHog, Search Console (last pull 12-17), the announcement's audience count (from the 12-27 build notes), and who runs the site-walking script.
+
 ### 2026-12-22 - Test card on celebrity pages built (12-21 bet 2, celebrity pages only); waits for DJ's push
 
 - **What:** the test's own first question (anger, shame or fear) sits inside every celebrity article, about 15% in, roughly 1,000 words before the q573 card. A tap opens `/enneagram-test` with that answer already in. The one-line link at the top and q573 are unchanged.

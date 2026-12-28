@@ -207,8 +207,13 @@ describe('createTalkNote', () => {
 		expect(sendEmail).toHaveBeenCalledTimes(1);
 		const mail = sendEmail.mock.calls[0][0];
 		expect(mail.to).toBe('admin@9takes.com');
-		expect(mail.htmlContent).toContain('&lt;go quiet&gt;');
-		expect(mail.htmlContent).not.toContain('<go quiet>');
+		expect(mail.subject).toBe('New private note on Talk to DJ');
+		expect(mail.emailKind).toBe('transactional');
+		expect(mail.htmlContent).toContain('https://9takes.com/admin/consulting/notes');
+		expect(JSON.stringify(mail)).not.toContain('Why does my boss');
+		expect(JSON.stringify(mail)).not.toContain('go quiet');
+		expect(JSON.stringify(mail)).not.toContain(result.detailsToken);
+		expect(JSON.stringify(mail)).not.toContain(result.noteId);
 	});
 
 	it('rejects an empty note with no recording', async () => {
@@ -246,6 +251,14 @@ describe('createTalkNote', () => {
 			audio_mime: 'audio/webm',
 			audio_seconds: 83
 		});
+		expect(sendEmail).toHaveBeenCalledTimes(1);
+		const mail = sendEmail.mock.calls[0][0];
+		expect(mail.subject).toBe('New private note on Talk to DJ');
+		expect(mail.htmlContent).toContain('https://9takes.com/admin/consulting/notes');
+		expect(JSON.stringify(mail)).not.toContain(VOICE_ONLY_BODY);
+		expect(JSON.stringify(mail)).not.toContain('Voice note');
+		expect(JSON.stringify(mail)).not.toContain(result.noteId);
+		expect(JSON.stringify(mail)).not.toContain(result.detailsToken);
 	});
 
 	it('refuses unsupported audio and keeps nothing', async () => {
@@ -351,7 +364,15 @@ describe('saveTalkNoteDetails', () => {
 		]);
 		expect(row.waitlist_id).toBe(db.tables.coaching_waitlist[0].id);
 		expect(sendEmail).toHaveBeenCalledTimes(1);
-		expect(sendEmail.mock.calls[0][0].to).toBe('admin@9takes.com');
+		const mail = sendEmail.mock.calls[0][0];
+		expect(mail.to).toBe('admin@9takes.com');
+		expect(mail.subject).toBe('New Talk to DJ session request');
+		expect(mail.emailKind).toBe('transactional');
+		expect(mail.htmlContent).toContain('https://9takes.com/admin/consulting/notes');
+		expect(row).toMatchObject({ name: 'Sam', email: 'sam@example.com', wants_session: true });
+		for (const privateValue of ['Sam', 'sam@example.com', row.body, row.id, row.details_token]) {
+			expect(JSON.stringify(mail)).not.toContain(privateValue);
+		}
 	});
 
 	it('alerts DJ once per note, however often the details step is sent again', async () => {

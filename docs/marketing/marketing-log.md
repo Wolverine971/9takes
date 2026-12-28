@@ -10,6 +10,35 @@ Maintained by the `marketing-pm` agent + DJ. Cross-link to `docs/growth/growth-l
 
 ## Active workstreams
 
+### 2026-12-28: Unattended weekly brief: DJ shipped both test cards, the rebuilt test and 8 people pages (487 to 495); the test had its best week (24 finished, was 14) but takes fell 11 to 8 (4 people); replies to 847, 848, 849 still not posted; scheduled-job sign-in ends 12-31 to 01-03; nightly writer empty 14 nights with a scouted list waiting
+
+- **Brief:** [`docs/daily-briefs/2026-12-28_marketing-status.md`](../daily-briefs/2026-12-28_marketing-status.md).
+  - Growth freshness check PASSED: growth log `### 2026-12-28`, audit "claude exited 0" at 06:07:43. Headline and biggest leak quoted word for word.
+  - Agent database connector down. Data from the read-only query script, `people-ready-list.mjs`, the publisher report file and the scheduler's job list.
+- **Growth headline (quoted):** _"the test had its best week since launch (24 finished, was 14) but fewer people answered: 8 takes from 4 people (was 11 from 8); the first "they answered" email ever went out 12-22 and has not brought its reader back; returning contributors still 0"_
+- **Biggest leak (quoted):** _"people answer once and are never heard from again (72 since mid-September, 0 took a second time on a later day), because almost none leave an address (0 of this week's 4) and nobody replies to the one who did. The email itself now works, so the missing piece is a reason to open it."_
+  - Growth bet 1: post the three replies, and log the "they answered" email. PM note: the saved drafts are too thin, write new ones.
+  - Growth bet 2: send the test announcement (about 89 people) on or after 01-04. Success = 5 or more test starts in 7 days.
+  - Growth bet 3: change nothing on the test until 01-11.
+- **DJ's work since 12-21 (git and database):**
+  - Live by hand: Brittany Snow, Johnny Flynn (12-21), Austin Abrams, Slayyyter (12-22), Ben Shelton, Greg Brockman (12-26), Anthony Ippolito, Lily-Rose Depp (12-27). All load, have share images and are in the sitemap.
+  - Druski live as Type 3 and Scott Galloway live as Type 4 (12-21).
+  - Test card on celebrity pages (12-22) and Corner posts (12-27). New test opening page, three-version result box, "Save my type", email ask after the first take (12-27).
+  - MBTI line removed (12-21). November Google update read done (12-21): 24% of daily impressions kept.
+  - `origin/main` equals `main`.
+- **Tooling:**
+  - Sign-in warning is back: ends 12-31 to 01-03. First jobs at risk are Thursday 12-31.
+  - Nightly writer empty 12-15 to 12-28 (12-24 skipped on battery). Publisher 0 of 2 on its own all week.
+  - Quora job recovered: good runs 12-21 and 12-23. The 12-25 run was cut off when the Mac slept.
+  - New nightly Bing ping job since 12-21, running fine. Instagram job still off (last run 12-11).
+- **Content:** people pages 495 live / 150 not live. Waiting on DJ 27 (was 35): 3 rights only, 2 portrait plus rights, 22 held or re-check. Justin Timberlake research landed 12-27, no draft. Other sections unchanged. Crosslinks 12-24: 12 links, 0 broken.
+- **Social (draft-only):** Quora December log 44 queued, 6 drafted, 0 posted. Instagram queue RED 0 of 10, 1 broken entry. X nothing since 12-01.
+- **Search:** Google engaged entries 153 to 175 (growth). Last Search Console pull 12-17. The rebound re-check was due after 12-26, not run.
+- **Next move (ranked):**
+  1. Write three real replies to 847, 848, 849 (10 min).
+  2. Renew the sign-in by Wednesday night 12-30 (2 min).
+  3. Say yes to Eisenberg, Stan, Firstman, Arjona for the nightly writer (Golden Globes 01-10).
+
 ### 2026-12-21: Unattended weekly brief: DJ's 12-14 sitting cleared the people pile (9 pages live 12-14..12-18, 478 to 487, Druski fixed, everything pushed); human visitors 389 to 535 and takes 8 to 11 (8 people); first test-taker email since October (result 118) with 3 takes and 0 replies; returning 0 for a 13th week; nightly writer empty 7 nights, publisher 0 of 2 for 3 mornings; Quora job erroring (4 failed starts 12-18); MBTI-line check due today
 
 - **Brief:** [`docs/daily-briefs/2026-12-21_marketing-status.md`](../daily-briefs/2026-12-21_marketing-status.md).
@@ -767,6 +796,24 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Blocked / waiting
 
+### 2026-12-28: Current blockers needing DJ / eng decision
+
+- **Replies to 847, 848, 849 (DJ, 10 min, growth bet 1, 2nd week):** write new ones, the saved drafts are too thin.
+- **Scheduled-job sign-in (DJ, 2 min, deadline 12-30):** run `claude auth login`. Ends 12-31 to 01-03.
+- **Nightly writer list (DJ yes or no, 2nd ask):** Eisenberg, Stan, Firstman, Arjona. PM pick: yes, tonight.
+- **Test announcement (DJ presses Send):** on or after 01-04, about 89 people.
+- **Homepage test winner rule (DJ go, new):** need 10 or more typers on the leading version first.
+- **Old reply drafts (DJ go, new):** 79 of 98 are more than 14 days old. The desk only skips one at a time.
+- **"They answered" email log (DJ go, new):** opens cannot be seen today.
+- **Search re-check (DJ go, new):** fresh Search Console pull, due since 12-26.
+- **Photo rights (6th ask):** Ovard, Olah, Harries, Wu, Meer.
+- **Quora (2nd ask):** pause research until the 6 answers are posted. PM pick: pause.
+- **Closed this week:** test card, email ask at the first take, MBTI line, Google update read, Druski's type, Galloway's type, Brittany Snow, Johnny Flynn, Slayyyter, the 12-17 crosslinks.
+- **Carried:**
+  - Toxic traits wording (9th week), leadership post types (12th week), new: three posts disagree on Sufi origins. Type field still differs from the live page for Jobs, sombr, Dhar Mann.
+  - Florence Pugh legal line, Dominic Fike, Salomé Andrea, Daniela Amodei.
+  - Amber wheel image, deleted Robert Greene Instagram brief, Enneagram Monthly.
+
 ### 2026-12-21: Current blockers needing DJ / eng decision
 
 - **Replies to result 118 (DJ, 5 to 15 min, growth bet 1, new):** post the drafted replies to takes 847, 848, 849; ideally all 11 of this week's and dismiss drafts older than 14 days (89 pending).
@@ -1128,6 +1175,14 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Decisions
 
+### 2026-12-28: Observed from git, database + memory (not stated to the PM directly)
+
+- **12-21:** Druski settled as Type 3 and Scott Galloway as Type 4, both live.
+- **12-21:** MBTI line dropped for good after its test failed.
+- **12-22 and 12-27:** DJ took the ambitious test card (celebrity plus Corner pages), and shipped the email ask without waiting for the reply test.
+- **12-22:** questions with fewer than 3 takes are kept out of Google (51 of 78, per growth log).
+- **12-21 to 12-28:** nightly writer list left empty, Instagram left off.
+
 ### 2026-12-21: Observed from git + logs (not stated to the PM directly)
 
 - **12-14 evening:** DJ committed and pushed the 12-05/12-06 batch (homepage 5-way test, blog answer card) and cleared the people portrait pile; 9 pages live by 12-18.
@@ -1282,6 +1337,7 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 
 ## Status snapshots
 
+- [2026-12-28](../daily-briefs/2026-12-28_marketing-status.md): Growth check passed (audit exit 0 at 06:07:43). Headline: the test had its best week (24 finished, was 14) but takes fell 11 to 8 (4 people); first "they answered" email sent 12-22, no return yet; returning contributors 0. Human visitors 512. Desk 98 pending / 1 posted. 8 people pages live by hand (DB 495 / 150). Sign-in for scheduled jobs ends 12-31 to 01-03. Nightly writer empty 14 nights.
 - [2026-12-21](../daily-briefs/2026-12-21_marketing-status.md): Growth check passed (audit exit 0 at 06:05:59). Headline: the homepage test and blog answer card went live; human visitors 389 to 535, takes 8 to 11 (8 people, #3 of 25); first test-taker email since October (result 118), its 3 takes unreplied; returning contributors 0 for a 13th week. Desk 89 pending / 1 posted; reply emails 0 ever. DJ's 12-14 sitting: 176-file batch committed, 9 people pages live 12-14..12-18 (487 / 158), Druski fixed, all pushed, working tree 26 files. Nightly writer empty 7 nights; publisher 0 of 2 for 3 mornings; 5 finished drafts blocked on photo rights. Quora job erroring (4 failed starts 12-18), 33 queued, 6 drafted, 0 posted; Instagram off. Search Console pulled 12-17; MBTI check due today, not run. Recs: (1) reply to 847-849 and clear the desk, (2) test card on celebrity pages, (3) refill the nightly writer or leave it.
 - [2026-12-14](../daily-briefs/2026-12-14_marketing-status.md): Growth check passed (audit exit 0 at 06:08:14). Headline: no code went live and the week repeated itself: 5 people left 8 takes on three surfaces, 0 emails, 0 replies; human visitors 387 (lowest since June); returning contributors 0 for a 12th week. Drafted replies 79 pending / 1 posted; reply emails 0 ever. No push since 12-04, no hand edit on disk since 12-06, 123 uncommitted files. People pages 478 / 158, nothing live since 12-01; 11 portrait-only and 3 rights-blocked drafts (was 6 and 3); runner 5 passes and 1 hold, list now empty; publisher 0 of 2 for 13 mornings. Druski picture 404 on day 13. Instagram job switched off by the scheduler after 11 blocked mornings. Quora 6 drafted and unposted, 23 queued with no draft. Google engaged entries 117 to 92; Search Console pull 34 days old. Automation sign-in did not lapse. Recs: (1) "go" on the email line, wider version, (2) one 45-minute people sitting, (3) use or pause Instagram and Quora.
 - [2026-12-07](../daily-briefs/2026-12-07_marketing-status.md): Growth check passed (audit exit 0 at 06:09:06). Headline: three people answered all three test result questions (a first) but 0 left an email; every other surface produced 0 takes; human visitors 408 (#24 of 25); returning contributors 0 for an 11th week. Drafted replies 68 pending / 1 posted; reply emails 0 ever. Automation sign-in flagged to end 12-07 and the long-lived sign-in file is missing. People pages 478 / 158, nothing live since 12-01; 6 portrait-only and 3 rights-blocked drafts; publisher 0 of 2 for six mornings. Druski picture 404 on day 6. Quora 6 drafted and unposted; Instagram blocked 6 mornings. Search Console pull 27 days old. DJ's answer card batch, homepage picture test B and social review pages are uncommitted.
@@ -1317,6 +1373,14 @@ Following DJ's instruction, the homepage now posts and reveals real responses in
 ## Experiment + campaign log
 
 Cross-link only. Detail lives in `docs/growth/growth-log.md`.
+
+### 2026-12-21 -> 12-27: Test week (detail in the growth log, `### 2026-12-28`)
+
+- **Shipped:** test card on celebrity pages (12-22) and Corner posts (12-27); new test opening page, three-version result box, "Save my type", email ask after the first take (12-27).
+- **Read dates:** blog question card 01-04, test cards 01-11, result box 01-25. No test changes before 01-11.
+- **Test announcement:** built, 0 sent. DJ sends on or after 01-04.
+- **Homepage 5-version test:** 3 of 147 typed in 14 days. Winner rule needs a fix before it fires.
+- **MBTI line on people pages:** lost, removed 12-21.
 
 ### 2026-11-30 -> 12-04: Mid-week observations (no growth audit; PM spot-checks only)
 

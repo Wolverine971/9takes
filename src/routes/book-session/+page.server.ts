@@ -82,7 +82,6 @@ export const actions: Actions = {
 			body,
 			audio: formData.get('audio'),
 			audioSeconds: Number.isFinite(audioSecondsRaw) ? audioSecondsRaw : null,
-			situationLabel: situation?.label ?? null,
 			sourcePath: url.searchParams.get('from') ?? null,
 			referrer: request.headers.get('referer'),
 			utm: readUtm(url),

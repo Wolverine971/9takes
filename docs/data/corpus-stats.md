@@ -2,7 +2,7 @@
 
 # 9takes Corpus Stats
 
-_Generated: 2026-12-27T21:09:55.596Z_
+_Generated: 2026-12-28T21:32:40.826Z_
 
 Verifiable numbers from the `blogs_famous_people` database. Blog writers and LLM-citation-optimized content MUST pull from this file — no hand-waved statistics, no fabricated percentages.
 
@@ -306,7 +306,7 @@ Only domains with ≥ 10 profiled figures are shown. "Δ pp" = percentage points
 
 ## Freshness
 
-- **Updated in last 30 days:** 45
+- **Updated in last 30 days:** 44
 - **Updated in last 90 days:** 73 (14.8%)
 - **Missing `lastmod`:** 0
 

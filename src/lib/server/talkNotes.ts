@@ -239,12 +239,6 @@ function paragraphsHtml(text: string): string {
 		.join('\n');
 }
 
-function formatSeconds(seconds: number | null | undefined): string {
-	if (!seconds || seconds < 0) return '';
-	const minutes = Math.floor(seconds / 60);
-	return `${minutes}:${String(seconds % 60).padStart(2, '0')}`;
-}
-
 type AudioCheck = { ok: true; file: File; mime: string } | { ok: true; file: null } | Failure;
 
 function checkAudio(audio: unknown): AudioCheck {
@@ -324,8 +318,6 @@ export type CreateTalkNoteInput = {
 	body: string;
 	audio?: unknown;
 	audioSeconds?: number | null;
-	/** The door they picked on /book-session. Only shown in DJ's alert. */
-	situationLabel?: string | null;
 	sourcePath?: string | null;
 	referrer?: string | null;
 	utm?: Record<string, string> | null;
@@ -406,19 +398,15 @@ export async function createTalkNote(
 
 	const adminEmail = talkNoteAlertAddress();
 	if (adminEmail) {
-		const kind = audio
-			? `Voice note${audioSeconds ? ` (${formatSeconds(audioSeconds)})` : ''}`
-			: 'Text note';
 		await sendAdminAlert(
 			send,
 			{
 				to: adminEmail,
-				subject: `New note on Talk to DJ: ${body.replace(/\s+/g, ' ').slice(0, 60)}`,
+				subject: 'New private note on Talk to DJ',
 				htmlContent: `
 <h1>New note</h1>
-<p><strong>${escapeHtml(kind)}</strong> · ${escapeHtml(formatEasternTime(now()))}</p>
-${input.situationLabel ? `<p>They picked: <strong>${escapeHtml(input.situationLabel)}</strong></p>\n` : ''}${paragraphsHtml(body)}
-<p>They can still add an email or ask for a session on the next step.</p>
+<p>Received ${escapeHtml(formatEasternTime(now()))}</p>
+<p>Sign in to read the note in your private inbox.</p>
 <p><a class="button" href="https://9takes.com/admin/consulting/notes">Open notes</a></p>
 				`.trim(),
 				emailKind: 'transactional'
@@ -541,12 +529,10 @@ export async function saveTalkNoteDetails(
 			send,
 			{
 				to: adminEmail,
-				subject: `Session request from ${name.replace(/[\r\n]+/g, ' ')}`.slice(0, 200),
+				subject: 'New Talk to DJ session request',
 				htmlContent: `
-<h1>${escapeHtml(name)} wants a free 1-on-1 session</h1>
-<p><strong>Email:</strong> <a href="mailto:${escapeHtml(email)}">${escapeHtml(email)}</a></p>
-<p><strong>Their note:</strong></p>
-${paragraphsHtml(note.body)}
+<h1>New session request</h1>
+<p>Sign in to review the request in your private inbox.</p>
 <p><a class="button" href="https://9takes.com/admin/consulting/notes">Open notes</a></p>
 				`.trim(),
 				emailKind: 'transactional'

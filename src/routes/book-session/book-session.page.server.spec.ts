@@ -87,12 +87,11 @@ describe('/book-session load', () => {
 });
 
 describe('/book-session ?/note situations', () => {
-	it('passes the picked situation to the alert and counts the sent note', async () => {
+	it('counts the picked situation without passing its label to the note alert', async () => {
 		await actions.note(noteEvent({ situation: 'fight' }));
 
-		expect(createTalkNoteMock).toHaveBeenCalledWith(
-			expect.objectContaining({ situationLabel: 'The fight we keep having' })
-		);
+		expect(createTalkNoteMock).toHaveBeenCalledOnce();
+		expect(createTalkNoteMock.mock.calls[0][0]).not.toHaveProperty('situationLabel');
 		expect(recordCtaExperimentEventMock).toHaveBeenCalledWith({
 			experiment: TALK_SITUATIONS_EXPERIMENT,
 			variant: 'fight',
@@ -107,9 +106,8 @@ describe('/book-session ?/note situations', () => {
 	it('ignores unknown situations', async () => {
 		await actions.note(noteEvent({ situation: 'made-up' }));
 
-		expect(createTalkNoteMock).toHaveBeenCalledWith(
-			expect.objectContaining({ situationLabel: null })
-		);
+		expect(createTalkNoteMock).toHaveBeenCalledOnce();
+		expect(createTalkNoteMock.mock.calls[0][0]).not.toHaveProperty('situationLabel');
 		expect(recordCtaExperimentEventMock).not.toHaveBeenCalled();
 	});
 
