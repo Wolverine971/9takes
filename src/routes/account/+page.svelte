@@ -162,9 +162,7 @@
 	let selectedType = $derived(
 		enneagramTypes.find((type) => String(type.num) === profileSnapshot.enneagram) ?? null
 	);
-	let displayName = $derived(
-		[user.first_name, user.last_name].filter(Boolean).join(' ').trim() || 'there'
-	);
+	let displayName = $derived([user.first_name, user.last_name].filter(Boolean).join(' ').trim());
 	let formChanged = $derived(
 		firstName.trim() !== profileSnapshot.firstName ||
 			lastName.trim() !== profileSnapshot.lastName ||
@@ -503,7 +501,7 @@
 		<header class="page-head">
 			<div class="page-head-copy">
 				<p class="kicker">Your corner of 9takes</p>
-				<h1>Welcome back, {displayName}</h1>
+				<h1>{displayName ? `Welcome back, ${displayName}` : 'Welcome back'}</h1>
 				<p class="page-sub">A place for your perspective. And a few that might change it.</p>
 			</div>
 			<div class="page-head-actions">

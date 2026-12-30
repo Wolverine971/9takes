@@ -1,5 +1,6 @@
 // src/lib/supabase.ts
 import { createBrowserClient } from '@supabase/ssr';
+import { authCookies } from './authCookies';
 import type { Database } from '../../database.types';
 
 import { PUBLIC_SUPABASE_PUBLISHABLE_KEY, PUBLIC_SUPABASE_URL } from '$env/static/public';
@@ -9,5 +10,6 @@ import { PUBLIC_SUPABASE_PUBLISHABLE_KEY, PUBLIC_SUPABASE_URL } from '$env/stati
 
 export const supabase = createBrowserClient<Database>(
 	PUBLIC_SUPABASE_URL,
-	PUBLIC_SUPABASE_PUBLISHABLE_KEY
+	PUBLIC_SUPABASE_PUBLISHABLE_KEY,
+	{ cookies: authCookies }
 );

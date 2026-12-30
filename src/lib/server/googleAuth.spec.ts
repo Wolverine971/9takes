@@ -2,6 +2,7 @@
 import { beforeEach, describe, expect, it, vi } from 'vitest';
 import type { RequestEvent } from '@sveltejs/kit';
 import { createServerClient } from '@supabase/ssr';
+import { authCookies } from '$lib/authCookies';
 
 const { limit, protection, record, complete, env } = vi.hoisted(() => ({
 	limit: vi.fn(),
@@ -124,13 +125,14 @@ describe('Continue with Google', () => {
 				refresh_token: 'fixture-refresh',
 				expires_in: 3600,
 				token_type: 'bearer',
-				user: f.user
+				user: { ...f.user, user_metadata: { picture: 'x'.repeat(4000) } }
 			});
 		});
 		const createClient = () =>
 			createServerClient('https://fixture.supabase.co', 'test', {
 				global: { fetch: exchange },
 				cookies: {
+					...authCookies,
 					getAll: () => Array.from(f.jar, ([name, value]) => ({ name, value })),
 					setAll: (updates) => {
 						for (const { name, value } of updates) {
@@ -166,6 +168,9 @@ describe('Continue with Google', () => {
 		expect(exchange).toHaveBeenCalledOnce();
 		expect(f.jar.has('sb-fixture-auth-token-code-verifier')).toBe(false);
 		expect(f.jar.has('sb-fixture-auth-token')).toBe(true);
+		// Even a large profile should not split this fixture across multiple cookies.
+		expect(f.jar.get('sb-fixture-auth-token')!.length).toBeLessThan(1024);
+		expect(complete).toHaveBeenCalledOnce();
 	});
 
 	it('welcomes a new Google account, carrying its type only once', async () => {

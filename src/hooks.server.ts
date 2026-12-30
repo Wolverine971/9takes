@@ -3,6 +3,7 @@ import { dev } from '$app/environment';
 import { applySecurityHeaders as setSecurityHeaders } from '$lib/server/securityHeaders';
 const applySecurityHeaders = (headers: Headers) => setSecurityHeaders(headers, dev);
 import { createServerClient } from '@supabase/ssr';
+import { authCookies } from '$lib/authCookies';
 import { PUBLIC_SUPABASE_PUBLISHABLE_KEY, PUBLIC_SUPABASE_URL } from '$env/static/public';
 import type { Database } from '../database.types';
 import { normalizePersonalitySlug } from '$lib/utils/personalityAnalysis';
@@ -59,6 +60,7 @@ export const handle: Handle = async ({ event, resolve }) => {
 				fetch: event.fetch
 			},
 			cookies: {
+				...authCookies,
 				getAll: () => event.cookies.getAll(),
 				setAll: (cookiesToSet, headers) => {
 					for (const { name, value, options } of cookiesToSet) {

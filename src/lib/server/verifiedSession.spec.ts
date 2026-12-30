@@ -1,5 +1,6 @@
 import { createHmac, randomUUID, webcrypto } from 'node:crypto';
 import { createServerClient } from '@supabase/ssr';
+import { authCookies } from '$lib/authCookies';
 import { beforeAll, describe, expect, it, vi } from 'vitest';
 import { getVerifiedSession, requiresFreshUser } from './verifiedSession';
 
@@ -85,6 +86,7 @@ function createFixture(
 			cookieOptions: { name: cookieName },
 			global: { fetch },
 			cookies: {
+				...authCookies,
 				getAll: () => Array.from(cookies, ([name, value]) => ({ name, value })),
 				setAll
 			}
