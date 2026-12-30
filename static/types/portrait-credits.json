@@ -812,6 +812,34 @@
         "/types/6s/s-Christopher-Abbott.webp",
         "/variants/types/640/6s/Christopher-Abbott.avif"
       ]
+    },
+    {
+      "person": "grace-reiter",
+      "author": "Tessa Bury",
+      "source": "https://commons.wikimedia.org/wiki/File:Grace_Reiter.jpg",
+      "license": "CC BY 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by/4.0",
+      "modifications": "We cropped the photograph, removed the background, leveled the eyes, adjusted grayscale and contrast, and added the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY 4.0",
+      "images": [
+        "/types/6s/Grace-Reiter.webp",
+        "/types/6s/s-Grace-Reiter.webp",
+        "/variants/types/640/6s/Grace-Reiter.avif"
+      ]
+    },
+    {
+      "person": "tiger-woods",
+      "author": "Molly Riley / The White House",
+      "source": "https://commons.wikimedia.org/wiki/File:President_Donald_Trump_hosts_a_reception_honoring_Black_History_Month_(54341713089).jpg",
+      "license": "Public domain",
+      "licenseUrl": null,
+      "modifications": "We cropped the photograph, removed the background, leveled the eyes, adjusted grayscale and contrast, and added the 9takes violet eye mark.",
+      "adaptationLicense": null,
+      "images": [
+        "/types/3s/Tiger-Woods.webp",
+        "/types/3s/s-Tiger-Woods.webp",
+        "/variants/types/640/3s/Tiger-Woods.avif"
+      ]
     }
   ]
 }
