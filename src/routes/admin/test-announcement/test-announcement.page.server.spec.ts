@@ -71,10 +71,12 @@ describe('/admin/test-announcement load', () => {
 		expect(result.audience).toBe(AUDIENCE);
 		expect(result.progress).toBeNull();
 		expect(result.adminEmail).toBe('dj@example.com');
-		expect(result.email.subject).toBe('We made our own Enneagram test');
+		expect(result.email.subject).toBe('I made a free Enneagram test');
 		expect(result.email.alternateSubjects).toHaveLength(2);
 		expect(result.previewHtml).toContain(TEST_URL.replace('&', '&amp;'));
-		expect(result.previewHtml).toContain('Take the test');
+		expect(result.previewHtml).toContain('You can take it here');
+		// The preview is the plain note people get, not the branded card.
+		expect(result.previewHtml).not.toContain('class="email-body"');
 		expect(sendAnnouncementMock).not.toHaveBeenCalled();
 		expect(sendEmailMock).not.toHaveBeenCalled();
 		expect(setStatusMock).not.toHaveBeenCalled();
@@ -133,10 +135,13 @@ describe('/admin/test-announcement actions', () => {
 		expect(sendEmailMock).toHaveBeenCalledTimes(1);
 		const sent = sendEmailMock.mock.calls[0][0];
 		expect(sent.to).toBe('dj@example.com');
-		expect(sent.subject).toBe('[TEST] We made our own Enneagram test');
+		expect(sent.subject).toBe('[TEST] I made a free Enneagram test');
 		expect(sent.htmlContent).toContain(`href="${TEST_URL}"`);
-		expect(sent.plainTextContent).toContain(`Take the test: ${TEST_URL}`);
+		expect(sent.plainTextContent).toContain(`You can take it here: ${TEST_URL}`);
 		expect(sent.includeFooter).toBe(true);
+		// The test looks like the real thing: plain, and from DJ's own address.
+		expect(sent.layout).toBe('plain');
+		expect(sent.senderAddress).toBe('dj@9takes.com');
 		expect(sent.linkAttribution).toEqual(
 			expect.objectContaining({ campaign: 'enneagram-test-announcement' })
 		);

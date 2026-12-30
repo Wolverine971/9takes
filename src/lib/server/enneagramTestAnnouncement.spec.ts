@@ -428,7 +428,7 @@ describe('ensureTestAnnouncementSequence', () => {
 					sequence_id: 'seq-new',
 					step_number: 1,
 					delay_days_after_previous: 0,
-					subject: 'We made our own Enneagram test'
+					subject: 'I made a free Enneagram test'
 				})
 			}
 		]);

@@ -418,6 +418,8 @@ async function processClaimedSequenceSends(
 				linkAttribution: prepared.linkAttribution,
 				sentBy: null,
 				includeFooter: true,
+				layout: prepared.layout,
+				senderAddress: prepared.senderAddress,
 				emailKind: 'marketing',
 				idempotencyKey: `sequence/${row.enrollment_id}/step/${row.step_number}`
 			});

@@ -13,7 +13,66 @@ export type EmailShellOptions = {
 	includeFooter?: boolean;
 	footerAddress?: string;
 	year?: number;
+	/**
+	 * `card` (default): the branded shell, a white card on grey with the 9takes header.
+	 * `plain`: nothing but the words, for a note that should read as typed by a person.
+	 * The unsubscribe line and mailing address stay, as one small line.
+	 */
+	layout?: EmailLayout;
 };
+
+export type EmailLayout = 'card' | 'plain';
+
+const PLAIN_FONT =
+	"-apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, Helvetica, Arial, sans-serif";
+
+function renderPlainEmailShell(options: EmailShellOptions): string {
+	const {
+		subject,
+		content,
+		preheader = '',
+		trackingPixelUrl,
+		unsubscribeUrl,
+		includeFooter = true,
+		footerAddress
+	} = options;
+	const escapeHtml = escapeEmailHtml;
+	const footerParts = [
+		unsubscribeUrl
+			? `You are receiving this because you signed up for 9takes. <a href="${escapeHtml(unsubscribeUrl)}" style="color: #8a8f98; text-decoration: underline;">Unsubscribe</a>.`
+			: '',
+		footerAddress ? escapeHtml(footerAddress) : ''
+	].filter(Boolean);
+
+	return `<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>${escapeHtml(subject)}</title>
+  <style>
+    .email-content p { margin: 0 0 16px; }
+  </style>
+</head>
+<body style="margin: 0; padding: 0;">
+  <div style="display: none; max-height: 0; overflow: hidden; mso-hide: all; opacity: 0; color: transparent; font-size: 1px; line-height: 1px;">
+    ${preheader ? escapeHtml(preheader) : ''}
+    ${'&nbsp;'.repeat(100)}
+  </div>
+  <div class="email-content" style="max-width: 600px; padding: 16px; font-family: ${PLAIN_FONT}; font-size: 16px; line-height: 1.55;">
+    ${content}
+  </div>
+  ${
+		includeFooter && footerParts.length > 0
+			? `<div style="max-width: 600px; padding: 24px 16px 16px; font-family: ${PLAIN_FONT}; font-size: 12px; line-height: 1.5; color: #8a8f98;">
+    ${footerParts.join(' ')}
+  </div>`
+			: ''
+	}
+  ${trackingPixelUrl ? `<img src="${escapeHtml(trackingPixelUrl)}" width="1" height="1" style="display:block;width:1px;height:1px;border:0;" alt="">` : ''}
+</body>
+</html>`;
+}
 
 export function escapeEmailHtml(text: string): string {
 	const htmlEntities: Record<string, string> = {
@@ -27,6 +86,8 @@ export function escapeEmailHtml(text: string): string {
 }
 
 export function renderEmailShell(options: EmailShellOptions): string {
+	if (options.layout === 'plain') return renderPlainEmailShell(options);
+
 	const {
 		subject,
 		content: processedContent,

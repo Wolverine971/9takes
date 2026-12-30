@@ -14,42 +14,59 @@ export type EnneagramTestAnnouncementContent = {
 	preheader: string;
 	htmlContent: string;
 	plainText: string;
+	/** `plain`: no card, no button, no brand header. It should read like a note DJ typed. */
+	layout: 'plain';
+	/** DJ's own address, so it arrives from a person and replies land in his inbox. */
+	senderAddress: 'dj@9takes.com';
 };
 
 // Not sent. Shown on the admin page so the subject can be swapped by editing `subject` below.
 export const ENNEAGRAM_TEST_ANNOUNCEMENT_ALTERNATE_SUBJECTS = [
-	'A free Enneagram test, done the way we see it',
-	"Take our new Enneagram test and tell me what's off"
+	'A free Enneagram test I made',
+	'Which one is it for you: anger, fear or shame?'
 ];
 
+// Rewritten 2026-12-29 from DJ's notes, after the first 69 went out: most of these people
+// have never had an email from 9takes, so it opens by saying so, it is written in the first
+// person, and it carries one plain text link instead of a button.
 // No greeting token on purpose: list-only people have no name on file, and many accounts
 // only have a username.
 export const ENNEAGRAM_TEST_ANNOUNCEMENT_CONTENT: EnneagramTestAnnouncementContent = {
 	sequenceKey: ENNEAGRAM_TEST_ANNOUNCEMENT_KEY,
 	stepNumber: 1,
-	subject: 'We made our own Enneagram test',
-	preheader: "Free, about 3 minutes, no email needed. I'd like your feedback.",
+	layout: 'plain',
+	senderAddress: 'dj@9takes.com',
+	subject: 'I made a free Enneagram test',
+	preheader: 'It starts with one question. About 3 minutes.',
 	htmlContent: `<p>Hey,</p>
-<p>We made our own free Enneagram test, built the way we see the Enneagram. It starts with which emotion shows up most for you (anger, shame or fear) and works toward your type from there.</p>
-<p>It takes about 3 minutes, you don't need an email to see your result, and you finish with one or two types.</p>
-<p style="margin:20px 0;"><a class="button" href="${ENNEAGRAM_TEST_EMAIL_URL}">Take the test</a></p>
-<p>Feel free to take it and tell me what you think. Just reply to this email. I want to hear what felt right and what felt off.</p>
-<p>And if you know someone who should know their type, forward this to them.</p>
-<p>DJ<br />9takes.com</p>`,
+<p>DJ here. You signed up on 9takes a while back, and I don't email much, so this is out of the blue.</p>
+<p>I made a free Enneagram test, based on all the people I've talked to.</p>
+<p>It starts with one simple question: which emotion comes up for you the most in everyday life? Anger, fear or shame.</p>
+<p>From there I ask a few follow-up questions to work out your type. It takes about 3 minutes.</p>
+<p><a href="${ENNEAGRAM_TEST_EMAIL_URL}">You can take it here</a>.</p>
+<p>The results I've gotten so far are pretty accurate. But ultimately it's on you to reflect and understand the Enneagram well enough to dial in your type.</p>
+<p>So here's what I'd suggest: take the test, then ask a couple of people who know you whether the description sounds like you. Your result page has a link you can send them.</p>
+<p>If anything felt off, hit reply and tell me.</p>
+<p>DJ</p>`,
 	plainText: `Hey,
 
-We made our own free Enneagram test, built the way we see the Enneagram. It starts with which emotion shows up most for you (anger, shame or fear) and works toward your type from there.
+DJ here. You signed up on 9takes a while back, and I don't email much, so this is out of the blue.
 
-It takes about 3 minutes, you don't need an email to see your result, and you finish with one or two types.
+I made a free Enneagram test, based on all the people I've talked to.
 
-Take the test: ${ENNEAGRAM_TEST_EMAIL_URL}
+It starts with one simple question: which emotion comes up for you the most in everyday life? Anger, fear or shame.
 
-Feel free to take it and tell me what you think. Just reply to this email. I want to hear what felt right and what felt off.
+From there I ask a few follow-up questions to work out your type. It takes about 3 minutes.
 
-And if you know someone who should know their type, forward this to them.
+You can take it here: ${ENNEAGRAM_TEST_EMAIL_URL}
 
-DJ
-9takes.com`
+The results I've gotten so far are pretty accurate. But ultimately it's on you to reflect and understand the Enneagram well enough to dial in your type.
+
+So here's what I'd suggest: take the test, then ask a couple of people who know you whether the description sounds like you. Your result page has a link you can send them.
+
+If anything felt off, hit reply and tell me.
+
+DJ`
 };
 
 export function getEnneagramTestAnnouncementContent(sequenceKey: string, stepNumber: number) {

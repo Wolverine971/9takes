@@ -219,6 +219,7 @@ function monthsBetween(startDate: Date, endDate: Date): number {
 
 export function prepareSequenceSend(row: SequenceSendRow) {
 	const managedContent = getEffectiveManagedSequenceContent(row.sequence_key, row.step_number);
+	const announcement = getEnneagramTestAnnouncementContent(row.sequence_key, row.step_number);
 	const isReactivation = isReactivationSequenceKey(row.sequence_key);
 	const reactivationOverrides = getReactivationTemplateOverrideState(row);
 	// The claim RPCs bake the 'there' fallback into recipient_name
@@ -318,7 +319,10 @@ export function prepareSequenceSend(row: SequenceSendRow) {
 			escapeHtmlValues: true
 		}),
 		plainText: plainTextTemplate ? renderSequenceTemplate(plainTextTemplate, tokens) : undefined,
-		linkAttribution
+		linkAttribution,
+		// Only the test announcement asks for these: a plain note from DJ's own address.
+		layout: announcement?.layout,
+		senderAddress: announcement?.senderAddress
 	};
 }
 

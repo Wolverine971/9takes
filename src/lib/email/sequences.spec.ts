@@ -217,19 +217,22 @@ describe('prepareSequenceSend', () => {
 			})
 		);
 
-		expect(prepared.subject).toBe('We made our own Enneagram test');
-		expect(prepared.preheader).toBe(
-			"Free, about 3 minutes, no email needed. I'd like your feedback."
-		);
+		expect(prepared.subject).toBe('I made a free Enneagram test');
+		expect(prepared.preheader).toBe('It starts with one question. About 3 minutes.');
 		expect(prepared.htmlContent).not.toContain('Database fallback body');
-		expect(prepared.htmlContent).toContain(`class="button" href="${TEST_EMAIL_URL}"`);
+		// A personal note: one text link, no button, sent plain from DJ's own address.
+		expect(prepared.htmlContent).toContain(`<a href="${TEST_EMAIL_URL}">You can take it here</a>`);
+		expect(prepared.htmlContent).not.toContain('class="button"');
 		expect(countOccurrences(prepared.htmlContent, '<a ')).toBe(1);
 		expect(countOccurrences(prepared.plainText ?? '', 'https://')).toBe(1);
-		expect(prepared.plainText).toContain(`Take the test: ${TEST_EMAIL_URL}`);
+		expect(prepared.plainText).toContain(`You can take it here: ${TEST_EMAIL_URL}`);
+		expect(prepared.layout).toBe('plain');
+		expect(prepared.senderAddress).toBe('dj@9takes.com');
 		for (const body of [prepared.htmlContent, prepared.plainText ?? '']) {
+			expect(body).toContain('out of the blue');
+			expect(body).toContain('Anger, fear or shame');
 			expect(body).toContain('about 3 minutes');
-			expect(body).toContain('reply to this email');
-			expect(body).toContain('forward this to them');
+			expect(body).toContain('hit reply');
 			expect(body).toContain('DJ');
 			expect(body).not.toContain('{{');
 		}
@@ -239,6 +242,12 @@ describe('prepareSequenceSend', () => {
 			campaign: 'enneagram-test-announcement',
 			content: 'enneagram_test_announcement_step_1'
 		});
+	});
+
+	it('leaves every other series in the branded layout, from the usual address', () => {
+		const prepared = prepareSequenceSend(makeSequenceRow({}));
+		expect(prepared.layout).toBeUndefined();
+		expect(prepared.senderAddress).toBeUndefined();
 	});
 
 	it('keeps from=email on the test link after click tracking wraps it', () => {

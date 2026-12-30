@@ -3,7 +3,7 @@
 
 // This template prioritizes deliverability and readability
 import { env } from '$env/dynamic/private';
-import { renderEmailShell, escapeEmailHtml } from './emailShell';
+import { renderEmailShell, escapeEmailHtml, type EmailLayout } from './emailShell';
 
 const escapeHtml = escapeEmailHtml;
 
@@ -15,6 +15,7 @@ interface TemplateOptions {
 	trackingPixelUrl?: string;
 	unsubscribeUrl?: string;
 	includeFooter?: boolean;
+	layout?: EmailLayout;
 }
 
 export const TRACKING_ID_PLACEHOLDER = '__EMAIL_TRACKING_ID__';
@@ -38,10 +39,12 @@ export function generateEmailHtml(options: TemplateOptions): string {
 		recipientName,
 		trackingPixelUrl,
 		unsubscribeUrl,
-		includeFooter = true
+		includeFooter = true,
+		layout
 	} = options;
 
 	return renderEmailShell({
+		layout,
 		subject,
 		content: renderEmailContent(content, recipientName),
 		preheader,

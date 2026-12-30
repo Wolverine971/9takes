@@ -19,6 +19,7 @@ import {
 	TRACKING_ID_PLACEHOLDER,
 	type EmailLinkAttribution
 } from './base-template';
+import type { EmailLayout } from './emailShell';
 import { sendRawGmailMessage } from './gmailDirect';
 import { isResendMarketingProviderEnabled, sendMarketingEmailWithResend } from './resendSender';
 import type { EmailRecipient, EmailSend } from '$lib/types/email';
@@ -45,6 +46,8 @@ export interface SendEmailOptions {
 	 * address. 'dj@9takes.com' is for personal notes DJ wants replies to.
 	 */
 	senderAddress?: SenderAddress;
+	/** `plain` drops the card, header and button styling (see emailShell.ts). */
+	layout?: EmailLayout;
 }
 
 export const SENDER_ADDRESSES = ['usersup@9takes.com', 'dj@9takes.com'] as const;
@@ -297,7 +300,8 @@ export async function sendEmail(options: SendEmailOptions): Promise<SendEmailRes
 		emailKind = 'transactional',
 		idempotencyKey,
 		providerCorrelationId,
-		senderAddress
+		senderAddress,
+		layout
 	} = options;
 
 	let providerAttempted = false;
@@ -352,7 +356,8 @@ export async function sendEmail(options: SendEmailOptions): Promise<SendEmailRes
 			recipientName,
 			trackingPixelUrl,
 			unsubscribeUrl,
-			includeFooter
+			includeFooter,
+			layout
 		});
 		const resolvedPlainTextContent =
 			finalPlainTextContent ?? htmlToPlainText(renderEmailContent(finalHtmlContent, recipientName));
@@ -467,6 +472,8 @@ export async function sendEmailWithTracking(
 		includeFooter?: boolean;
 		emailKind?: 'marketing' | 'transactional';
 		idempotencyKey?: string;
+		senderAddress?: SenderAddress;
+		layout?: EmailLayout;
 	}
 ): Promise<{ success: boolean; emailSend?: EmailSend; error?: string }> {
 	const {
@@ -483,7 +490,9 @@ export async function sendEmailWithTracking(
 		sentBy,
 		includeFooter = true,
 		emailKind = includeFooter ? 'marketing' : 'transactional',
-		idempotencyKey
+		idempotencyKey,
+		senderAddress,
+		layout
 	} = options;
 	const resolvedPlainTextContent = plainTextContent ?? htmlToPlainText(htmlContent);
 
@@ -575,7 +584,9 @@ export async function sendEmailWithTracking(
 		includeFooter,
 		emailKind,
 		idempotencyKey: `email-send/${emailSend.id}`,
-		providerCorrelationId: emailSend.id
+		providerCorrelationId: emailSend.id,
+		senderAddress,
+		layout
 	});
 
 	// Update email_send record with result

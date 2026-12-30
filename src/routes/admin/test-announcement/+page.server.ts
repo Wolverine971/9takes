@@ -89,7 +89,8 @@ export const load: PageServerLoad = async ({ locals }) => {
 			preheader: prepared.preheader,
 			content: prepared.htmlContent,
 			unsubscribeUrl: TEST_UNSUBSCRIBE_URL,
-			includeFooter: true
+			includeFooter: true,
+			layout: prepared.layout
 		})
 	};
 };
@@ -116,7 +117,9 @@ export const actions: Actions = {
 			plainTextContent: prepared.plainText,
 			linkAttribution: prepared.linkAttribution,
 			unsubscribeUrl: TEST_UNSUBSCRIBE_URL,
-			includeFooter: true
+			includeFooter: true,
+			layout: prepared.layout,
+			senderAddress: prepared.senderAddress
 		});
 
 		if (!result.success) {
