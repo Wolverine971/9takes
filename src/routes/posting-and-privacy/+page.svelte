@@ -75,15 +75,18 @@
 	<section id="google" aria-labelledby="google-title">
 		<h2 id="google-title">Signing in with Google</h2>
 		<p>
-			If you choose Google, Google shares your account ID, email address and basic profile
-			(including your name and photo) with 9takes through Supabase, our sign-in provider. We use
-			these details to create or find your account and sign you in. Your Google name, photo and
-			email address are not shown with your answers.
+			When you choose Google, Google shares your account ID, email address and basic profile
+			(including your name and photo) with 9takes. Supabase, our sign-in provider, stores these
+			details with your sign-in record so we can create or find your account and recognize you when
+			you return. Your Google name, photo and email address are not shown with your answers.
 		</p>
 		<p>
-			We use your email for account messages, including a welcome email when you join. Google
-			sign-in does not give us access to your inbox, contacts or Drive. To ask about your account or
-			request deletion of your data, email
+			We also save your email address with your 9takes account and share it with our email delivery
+			providers to send account messages, including a welcome email when you join. Choosing Google
+			does not give 9takes access to your inbox, contacts or Drive.
+		</p>
+		<p>
+			To ask about your account or request deletion of your data, email
 			<a href="mailto:usersup@9takes.com">usersup@9takes.com</a>.
 		</p>
 	</section>
