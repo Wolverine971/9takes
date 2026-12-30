@@ -64,15 +64,20 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-9 unlinked mentions found; top 8 after caps.
+16 unlinked mentions found; top 13 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
 | `/personality-analysis/steve-wozniak` (0, 13) | `src/blog/people/drafts/Steve-Jobs.md` (L250) | "Steve Wozniak" | The next eleven years were what journalists called "the wilderness." He founded NeXT Computer — beautiful, expensive, a commercial failure.… |
 | `/personality-analysis/quenlin-blackwell` (0, 13) | `src/blog/people/drafts/sombr.md` (L283) | "Quenlin Blackwell" | Seven has its own evidence. "Touring is the biggest high you can get as an artist," he told Variety. "For me, it's more about how I can sur… |
 | `/personality-analysis/codie-sanchez` (0, 12) | `src/blog/people/drafts/dhar-mann.md` (L259) | "Codie Sanchez" | "For me, as a 30-year-old Indian man, I was looking at it as like my family is ashamed of me, my culture I'm letting down," he told Codie S… |
+| `/personality-analysis/christopher-abbott` (0, 0) | `src/blog/people/drafts/Aubrey-Plaza.md` (L261) | "Christopher Abbott" | The newest chapter is a quieter one. Plaza now lives in New York with actor Christopher Abbott, whom she met making _Black Bear_, and in la… |
 | `/personality-analysis/greg-brockman` (0, 0) | `src/blog/people/drafts/jack-clark.md` (L222) | "Greg Brockman" | After interviewing OpenAI co-founder Greg Brockman, he turned off his dictaphone and asked, "How can I work for you?" In 2016 he quit Bloom… |
+| `/personality-analysis/jay-z` (0, 0) | `src/blog/people/drafts/Ben-Horowitz.md` (L293) | "Jay-Z" | At Columbia he was in a hip-hop group called Blind and Def. His MC name was Tic-Toc. The record deal did not materialize. He became a ventu… |
+| `/personality-analysis/jay-z` (0, 0) | `src/blog/people/drafts/Eminem.md` (L150) | "Jay-Z" | The numbers back it up. A 2015 Musixmatch study of the 99 biggest-selling artists found Eminem uses **8,818 unique words** across his catal… |
+| `/personality-analysis/jay-z` (0, 0) | `src/blog/people/drafts/Jack-Dorsey.md` (L236) | "Jay-Z" | In September 2025, Block threw a three-day company event costing $68.1 million — featuring performances by Jay-Z, Anderson .Paak, T-Pain, a… |
 | `/personality-analysis/greg-brockman` (0, 0) | `src/blog/people/drafts/Dario-Amodei.md` (L305) | "Greg Brockman" | The Times, citing people with knowledge of the company, adds an earlier test. After he and Daniela took over OpenAI's GPT project in 2018 a… |
 | `/personality-analysis/greg-brockman` (0, 0) | `src/blog/people/drafts/Mira-Murati.md` (L257) | "Greg Brockman" | And the moment the explosion came, she could not bear it. More than 700 of OpenAI's roughly 770 employees signed a letter threatening to wa… |
 | `/personality-analysis/amber-heard` (1, 308) | `src/blog/people/drafts/Lily-Rose-Depp.md` (L233) | "Amber Heard" | During her father's 2022 [defamation trial](https://en.wikipedia.org/wiki/Depp_v._Heard) against his ex-wife, Amber Heard, she said nothing… |
 | `/personality-analysis/kate-middleton` (1, 26) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |
+| `/personality-analysis/travis-scott` (2, 0) | `src/blog/people/drafts/jay-z.md` (L156) | "Travis Scott" | That day he gave his own reason for the refusals. He "didn't like the process": "You take four artists and everyone thinks they're playing … |

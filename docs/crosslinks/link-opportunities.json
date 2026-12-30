@@ -17,7 +17,7 @@
 		"gateDebt": 0,
 		"topBlog": 25,
 		"peopleBridge": 13,
-		"peopleToPeople": 8,
+		"peopleToPeople": 13,
 		"skipped": 428
 	},
 	"gateDebt": [],
@@ -1110,6 +1110,25 @@
 			"typeClaim": null
 		},
 		{
+			"id": "/personality-analysis/aubrey-plaza -> /personality-analysis/christopher-abbott",
+			"source": {
+				"url": "/personality-analysis/aubrey-plaza",
+				"file": "src/blog/people/drafts/Aubrey-Plaza.md",
+				"outCount": 2
+			},
+			"target": {
+				"url": "/personality-analysis/christopher-abbott",
+				"name": "Christopher Abbott",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 261,
+			"anchor": "Christopher Abbott",
+			"excerpt": "The newest chapter is a quieter one. Plaza now lives in New York with actor Christopher Abbott, whom she met making _Black Bear_, and in late July 2026 she reportedly gave birth to their daughter. There was no big announcement. In August, she simply brought the baby to Abbott's final performance in _Death of a Salesman_ on Broadway. For a woman who doesn't want people to know everything about her, it was exactly enough.",
+			"typeClaim": null
+		},
+		{
 			"id": "/personality-analysis/jack-clark -> /personality-analysis/greg-brockman",
 			"source": {
 				"url": "/personality-analysis/jack-clark",
@@ -1126,6 +1145,63 @@
 			"line": 222,
 			"anchor": "Greg Brockman",
 			"excerpt": "After interviewing OpenAI co-founder Greg Brockman, he turned off his dictaphone and asked, \"How can I work for you?\" In 2016 he quit Bloomberg for OpenAI, then less than a year old. \"If there was ever a moment to stack all my chips on AI, it was then,\" he said on The Rest Is Politics.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/ben-horowitz -> /personality-analysis/jay-z",
+			"source": {
+				"url": "/personality-analysis/ben-horowitz",
+				"file": "src/blog/people/drafts/Ben-Horowitz.md",
+				"outCount": 4
+			},
+			"target": {
+				"url": "/personality-analysis/jay-z",
+				"name": "Jay-Z",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 293,
+			"anchor": "Jay-Z",
+			"excerpt": "At Columbia he was in a hip-hop group called Blind and Def. His MC name was Tic-Toc. The record deal did not materialize. He became a venture capitalist instead. And then, starting in 2009, every chapter of <em>The Hard Thing About Hard Things</em> opened with a lyric from Nas, Jay-Z, Rakim, Dr. Dre, Kanye, Ice Cube, Bushwick Bill. His post on firing an executive opens with Dr. Dre. His post on demoting a loyal friend opens with Jay-Z. His post on peacetime versus wartime CEOs opens with Bushwick Bill.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/eminem -> /personality-analysis/jay-z",
+			"source": {
+				"url": "/personality-analysis/eminem",
+				"file": "src/blog/people/drafts/Eminem.md",
+				"outCount": 4
+			},
+			"target": {
+				"url": "/personality-analysis/jay-z",
+				"name": "Jay-Z",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 150,
+			"anchor": "Jay-Z",
+			"excerpt": "The numbers back it up. A 2015 Musixmatch study of the 99 biggest-selling artists found Eminem uses **8,818 unique words** across his catalog. Nearly 2,000 more than second-place Jay-Z (6,899). His \"New Word Interval\" is 11, meaning every 11th word is one he's never used before in his lyrics.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/jack-dorsey -> /personality-analysis/jay-z",
+			"source": {
+				"url": "/personality-analysis/jack-dorsey",
+				"file": "src/blog/people/drafts/Jack-Dorsey.md",
+				"outCount": 5
+			},
+			"target": {
+				"url": "/personality-analysis/jay-z",
+				"name": "Jay-Z",
+				"inCount": 0,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 236,
+			"anchor": "Jay-Z",
+			"excerpt": "In September 2025, Block threw a three-day company event costing $68.1 million — featuring performances by Jay-Z, Anderson .Paak, T-Pain, and Soulja Boy. Five months later, in February 2026, Dorsey laid off nearly 4,000 employees — almost half the workforce.",
 			"typeClaim": null
 		},
 		{
@@ -1202,6 +1278,25 @@
 			"line": 223,
 			"anchor": "Kate Middleton",
 			"excerpt": "The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eating avocados. A 2021 [Bot Sentinel analysis of 114,000 tweets](https://botsentinel.com/reports/documents/duke-and-duchess-of-sussex/report-10-26-2021.pdf) identified 83 accounts as responsible for about 70 percent of the hateful content it studied and described their activity as coordinated. Meghan said the Palace did not defend her.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/jay-z -> /personality-analysis/travis-scott",
+			"source": {
+				"url": "/personality-analysis/jay-z",
+				"file": "src/blog/people/drafts/jay-z.md",
+				"outCount": 4
+			},
+			"target": {
+				"url": "/personality-analysis/travis-scott",
+				"name": "Travis Scott",
+				"inCount": 2,
+				"impressions": 0,
+				"position": null
+			},
+			"line": 156,
+			"anchor": "Travis Scott",
+			"excerpt": "That day he gave his own reason for the refusals. He \"didn't like the process\": \"You take four artists and everyone thinks they're playing the Super Bowl, and it's almost like this interview process.\" It \"could have been more definite.\" When talks began, he said, he told Goodell, \"If this is about me performing at the Super Bowl, then we can just end this conversation now.\" He also confirmed objecting to Travis Scott's guest spot in that year's show, not over Kaepernick: \"I didn't see any reason for him to play second fiddle to anyone that year.\"",
 			"typeClaim": null
 		}
 	]

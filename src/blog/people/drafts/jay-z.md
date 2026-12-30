@@ -6,12 +6,12 @@ description: >-
   In 2019 Jay-Z said the Super Bowl felt like an audition; in 2026 he agreed to
   headline it. Why Type 8 leads Type 3 for him, at medium confidence.
 author: DJ Wayne
-date: '2026-11-06'
+date: '2026-12-30'
 loc: 'https://9takes.com/personality-analysis/jay-z'
-lastmod: '2026-11-06'
+lastmod: '2026-12-30'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '8'
 type:
   - musician
@@ -117,10 +117,10 @@ faqs:
       shutdown of "survival mode."
     anchor: the-wall-described-three-times
 production_pretext:
-  status: draft
-  handoff_from: blog_draft_people_v3
-  reviewed: false
-  ready_for_production: false
+  status: ready
+  handoff_from: blog_pipeline_v3
+  reviewed: true
+  ready_for_production: true
   sync_mode: full
   requires:
     - db_sync
@@ -130,7 +130,7 @@ production_pretext:
   blockers: []
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-11-06_07-00-02-807_jay-z
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-30_03-52-38-099_jay-z
 content_quality:
   evidence: 8.6
   enneagram: 8
@@ -142,10 +142,10 @@ content_quality:
   overall: 8.4
   letter: B
   rubric_version: 3
-  graded_at: '2026-11-06'
+  graded_at: '2026-12-30'
   caps_applied: []
-  needs_review: true
-  content_sha256: 636a1e82757f889ce5f83452a9fd66015346e5d632aedb37a238599833f23abd
+  needs_review: false
+  content_sha256: c75da4ac56a8dd141cbd5269dc34e9dacd335b962ef248f121a867f8084aca3b
 path: src/blog/people/drafts/jay-z.md
 ---
 
@@ -173,7 +173,7 @@ A [Type 8](/enneagram-corner/enneagram-type-8) organizes life around not being c
 
 ## "When I get big"
 
-Shawn Carter grew up in the Marcy Houses in Bedford-Stuyvesant, Brooklyn. His father, Adnis Reeves, left the family when he was 11. Walking through Marcy with Oprah Winfrey in August 2009, he was asked what his 11-year-old self had felt. "Anger," he said. Then, after describing a father as a boy's "superhero": "Once you've let yourself fall that in love with someone, once you put him on such a high pedestal and he lets you down, you never want to experience that pain again. So I remember just being really quiet and really cold. Never wanting to let myself get close to someone like that again." ([O, The Oprah Magazine, October 2009](https://www.oprah.com/omagazine/oprah-interviews-jay-z-october-2009-issue-of-o-magazine))
+Shawn Carter grew up in the Marcy Houses in Bedford-Stuyvesant, Brooklyn. His father, Adnis Reeves, left the family when he was 11. In their August 2009 interview, Oprah Winfrey asked him to look back at what he had felt at 11. "Anger," he said. Then, after describing a father as a boy's "superhero": "Once you've let yourself fall that in love with someone, once you put him on such a high pedestal and he lets you down, you never want to experience that pain again. So I remember just being really quiet and really cold. Never wanting to let myself get close to someone like that again." ([O, The Oprah Magazine, October 2009](https://www.oprah.com/omagazine/oprah-interviews-jay-z-october-2009-issue-of-o-magazine))
 
 Later in the conversation, asked whether he had known he was angry, he said yes, and that he had felt protective of his mother: "I remember telling her, 'Don't worry, when I get big, I'm going to take care of this.' I felt like I had to step up." The loss, he said, "made me not express my feelings as much. I was already a shy kid, and it made me a little reclusive. But it also made me independent. And stronger."
 
@@ -239,7 +239,7 @@ He also staged a famous exit. _The Black Album_ (2003) was promoted as his final
 
 He explains toughness as a cover, too. On Fresh Air in 2010, speaking of rappers generally and then of his own first show, he called bravado stage fright: "So that bravado is an act of, I am so nervous right now, and I'm scared to death. I'm going to act so tough that I'm going to hide it." ([NPR Fresh Air, November 16, 2010](https://www.npr.org/transcripts/132438048))
 
-And he adapts to powerful institutions. Asked in 2019 whether he would kneel or stand, he said, "I think we've moved past kneeling and I think it's time to go into actionable items." He gave his reason for the deal: "the kneeling was not about a job, it was about injustice," and "the NFL has a huge platform and we can use that huge platform." Eric Reid, who had sued the league alongside Kaepernick, criticized the deal. Asked why Kaepernick was not part of it, Jay-Z said, "You'd have to ask him. I'm not his boss. I can't just bring him into something. That's for him to say." He said the two had talked about the deal.
+And he adapts to powerful institutions. Asked in 2019 whether he would kneel or stand, he said, "I think we've moved past kneeling and I think it's time to go into actionable items." He added that he didn't want people to stop protesting. "I support protest across the board." He gave his reason for the deal: "the kneeling was not about a job, it was about injustice," and "the NFL has a huge platform and we can use that huge platform." Eric Reid, who had sued the league alongside Kaepernick, criticized the deal. Asked why Kaepernick was not part of it, Jay-Z said, "You'd have to ask him. I'm not his boss. I can't just bring him into something. That's for him to say." He said the two had talked about the deal.
 
 Persona, privacy, rivalry, a staged exit, the bigger platform: every one of those fits a Three.
 

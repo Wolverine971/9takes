@@ -1,8 +1,8 @@
 {
-  "generated_at": "2026-12-30T02:08:16.662Z",
+  "generated_at": "2026-12-30T03:56:05.852Z",
   "totals": {
-    "published": 495,
-    "unpublished_drafts": 100
+    "published": 497,
+    "unpublished_drafts": 98
   },
   "enneagram_distribution": {
     "counts": {
@@ -11,21 +11,21 @@
       "3": 91,
       "4": 73,
       "5": 39,
-      "6": 67,
+      "6": 68,
       "7": 64,
-      "8": 47,
+      "8": 48,
       "9": 54
     },
     "shares": {
-      "1": 0.0626,
-      "2": 0.0586,
-      "3": 0.1838,
-      "4": 0.1475,
-      "5": 0.0788,
-      "6": 0.1354,
-      "7": 0.1293,
-      "8": 0.0949,
-      "9": 0.1091
+      "1": 0.0624,
+      "2": 0.0584,
+      "3": 0.1831,
+      "4": 0.1469,
+      "5": 0.0785,
+      "6": 0.1368,
+      "7": 0.1288,
+      "8": 0.0966,
+      "9": 0.1087
     }
   },
   "domains": {
@@ -36,51 +36,51 @@
       "raw_labels": [
         "screen"
       ],
-      "total": 171,
+      "total": 172,
       "counts_by_type": {
         "1": 9,
         "2": 16,
         "3": 26,
         "4": 28,
         "5": 6,
-        "6": 31,
+        "6": 32,
         "7": 20,
         "8": 8,
         "9": 27
       },
       "share_by_type": {
-        "1": 0.0526,
-        "2": 0.0936,
-        "3": 0.152,
-        "4": 0.1637,
-        "5": 0.0351,
-        "6": 0.1813,
-        "7": 0.117,
-        "8": 0.0468,
-        "9": 0.1579
+        "1": 0.0523,
+        "2": 0.093,
+        "3": 0.1512,
+        "4": 0.1628,
+        "5": 0.0349,
+        "6": 0.186,
+        "7": 0.1163,
+        "8": 0.0465,
+        "9": 0.157
       },
       "diff_vs_baseline_pp": {
         "1": -1,
-        "2": 3.5,
-        "3": -3.18,
-        "4": 1.63,
-        "5": -4.37,
-        "6": 4.59,
-        "7": -1.23,
-        "8": -4.82,
-        "9": 4.88
+        "2": 3.47,
+        "3": -3.19,
+        "4": 1.59,
+        "5": -4.36,
+        "6": 4.92,
+        "7": -1.25,
+        "8": -5.01,
+        "9": 4.83
       },
       "top_over_represented": {
-        "type": 9,
-        "share": 0.1579,
-        "count": 27,
-        "delta_pp": 4.88
+        "type": 6,
+        "share": 0.186,
+        "count": 32,
+        "delta_pp": 4.92
       },
       "top_under_represented": {
         "type": 8,
-        "share": 0.0468,
+        "share": 0.0465,
         "count": 8,
-        "delta_pp": -4.82
+        "delta_pp": -5.01
       }
     },
     "music": {
@@ -90,7 +90,7 @@
       "raw_labels": [
         "music"
       ],
-      "total": 94,
+      "total": 95,
       "counts_by_type": {
         "1": 0,
         "2": 5,
@@ -99,42 +99,42 @@
         "5": 1,
         "6": 5,
         "7": 7,
-        "8": 8,
+        "8": 9,
         "9": 12
       },
       "share_by_type": {
         "1": 0,
-        "2": 0.0532,
-        "3": 0.234,
-        "4": 0.3617,
-        "5": 0.0106,
-        "6": 0.0532,
-        "7": 0.0745,
-        "8": 0.0851,
-        "9": 0.1277
+        "2": 0.0526,
+        "3": 0.2316,
+        "4": 0.3579,
+        "5": 0.0105,
+        "6": 0.0526,
+        "7": 0.0737,
+        "8": 0.0947,
+        "9": 0.1263
       },
       "diff_vs_baseline_pp": {
-        "1": -6.26,
-        "2": -0.54,
-        "3": 5.02,
-        "4": 21.42,
-        "5": -6.81,
-        "6": -8.22,
-        "7": -5.48,
-        "8": -0.98,
-        "9": 1.86
+        "1": -6.24,
+        "2": -0.57,
+        "3": 4.85,
+        "4": 21.1,
+        "5": -6.79,
+        "6": -8.42,
+        "7": -5.51,
+        "8": -0.18,
+        "9": 1.77
       },
       "top_over_represented": {
         "type": 4,
-        "share": 0.3617,
+        "share": 0.3579,
         "count": 34,
-        "delta_pp": 21.42
+        "delta_pp": 21.1
       },
       "top_under_represented": {
         "type": 6,
-        "share": 0.0532,
+        "share": 0.0526,
         "count": 5,
-        "delta_pp": -8.22
+        "delta_pp": -8.42
       }
     },
     "comedy": {
@@ -168,27 +168,27 @@
         "9": 0.1842
       },
       "diff_vs_baseline_pp": {
-        "1": -6.26,
-        "2": -5.86,
-        "3": -5.23,
-        "4": -12.12,
-        "5": -7.88,
-        "6": 2.25,
-        "7": 29.18,
-        "8": -1.6,
-        "9": 7.51
+        "1": -6.24,
+        "2": -5.84,
+        "3": -5.15,
+        "4": -12.06,
+        "5": -7.85,
+        "6": 2.11,
+        "7": 29.23,
+        "8": -1.76,
+        "9": 7.56
       },
       "top_over_represented": {
         "type": 7,
         "share": 0.4211,
         "count": 16,
-        "delta_pp": 29.18
+        "delta_pp": 29.23
       },
       "top_under_represented": {
         "type": 4,
         "share": 0.0263,
         "count": 1,
-        "delta_pp": -12.12
+        "delta_pp": -12.06
       }
     },
     "creator-media": {
@@ -222,27 +222,27 @@
         "9": 0.1064
       },
       "diff_vs_baseline_pp": {
-        "1": -6.26,
-        "2": 0.52,
-        "3": 9.28,
-        "4": -4.11,
-        "5": -3.62,
-        "6": -9.28,
-        "7": 8.35,
-        "8": 5.4,
-        "9": -0.27
+        "1": -6.24,
+        "2": 0.55,
+        "3": 9.35,
+        "4": -4.05,
+        "5": -3.59,
+        "6": -9.43,
+        "7": 8.4,
+        "8": 5.24,
+        "9": -0.23
       },
       "top_over_represented": {
         "type": 3,
         "share": 0.2766,
         "count": 13,
-        "delta_pp": 9.28
+        "delta_pp": 9.35
       },
       "top_under_represented": {
         "type": 6,
         "share": 0.0426,
         "count": 2,
-        "delta_pp": -9.28
+        "delta_pp": -9.43
       }
     },
     "hosts-media": {
@@ -276,27 +276,27 @@
         "9": 0.0161
       },
       "diff_vs_baseline_pp": {
-        "1": 3.41,
-        "2": -2.63,
-        "3": 0.97,
-        "4": -6.68,
-        "5": 1.8,
-        "6": 2.59,
-        "7": 8.04,
-        "8": 1.8,
-        "9": -9.3
+        "1": 3.44,
+        "2": -2.61,
+        "3": 1.04,
+        "4": -6.62,
+        "5": 1.83,
+        "6": 2.45,
+        "7": 8.09,
+        "8": 1.63,
+        "9": -9.25
       },
       "top_over_represented": {
         "type": 7,
         "share": 0.2097,
         "count": 13,
-        "delta_pp": 8.04
+        "delta_pp": 8.09
       },
       "top_under_represented": {
         "type": 9,
         "share": 0.0161,
         "count": 1,
-        "delta_pp": -9.3
+        "delta_pp": -9.25
       }
     },
     "sports": {
@@ -330,27 +330,27 @@
         "9": 0.15
       },
       "diff_vs_baseline_pp": {
-        "1": -1.26,
-        "2": -5.86,
-        "3": 11.62,
-        "4": -14.75,
-        "5": -7.88,
-        "6": -3.54,
-        "7": 2.07,
-        "8": 15.51,
-        "9": 4.09
+        "1": -1.24,
+        "2": -5.84,
+        "3": 11.69,
+        "4": -14.69,
+        "5": -7.85,
+        "6": -3.68,
+        "7": 2.12,
+        "8": 15.34,
+        "9": 4.13
       },
       "top_over_represented": {
         "type": 8,
         "share": 0.25,
         "count": 5,
-        "delta_pp": 15.51
+        "delta_pp": 15.34
       },
       "top_under_represented": {
         "type": 4,
         "share": 0,
         "count": 0,
-        "delta_pp": -14.75
+        "delta_pp": -14.69
       }
     },
     "technology": {
@@ -384,27 +384,27 @@
         "9": 0.0577
       },
       "diff_vs_baseline_pp": {
-        "1": 3.35,
-        "2": -5.86,
-        "3": -6.85,
-        "4": -7.06,
-        "5": 22.89,
-        "6": 5.7,
-        "7": -3.31,
-        "8": -3.73,
-        "9": -5.14
+        "1": 3.38,
+        "2": -5.84,
+        "3": -6.77,
+        "4": -7,
+        "5": 22.92,
+        "6": 5.55,
+        "7": -3.26,
+        "8": -3.89,
+        "9": -5.1
       },
       "top_over_represented": {
         "type": 5,
         "share": 0.3077,
         "count": 16,
-        "delta_pp": 22.89
+        "delta_pp": 22.92
       },
       "top_under_represented": {
         "type": 4,
         "share": 0.0769,
         "count": 4,
-        "delta_pp": -7.06
+        "delta_pp": -7
       }
     },
     "business": {
@@ -438,27 +438,27 @@
         "9": 0.0286
       },
       "diff_vs_baseline_pp": {
-        "1": -3.41,
-        "2": -0.14,
-        "3": 18.76,
-        "4": -9.03,
-        "5": 3.55,
-        "6": -13.54,
-        "7": 7.07,
-        "8": 4.79,
-        "9": -8.05
+        "1": -3.38,
+        "2": -0.12,
+        "3": 18.83,
+        "4": -8.97,
+        "5": 3.58,
+        "6": -13.68,
+        "7": 7.12,
+        "8": 4.63,
+        "9": -8.01
       },
       "top_over_represented": {
         "type": 3,
         "share": 0.3714,
         "count": 13,
-        "delta_pp": 18.76
+        "delta_pp": 18.83
       },
       "top_under_represented": {
         "type": 6,
         "share": 0,
         "count": 0,
-        "delta_pp": -13.54
+        "delta_pp": -13.68
       }
     },
     "politics-public": {
@@ -492,27 +492,27 @@
         "9": 0.0816
       },
       "diff_vs_baseline_pp": {
-        "1": 12.1,
-        "2": 6.39,
-        "3": 4.07,
-        "4": -10.67,
-        "5": -1.76,
-        "6": 0.75,
-        "7": -10.89,
-        "8": 2.75,
-        "9": -2.75
+        "1": 12.13,
+        "2": 6.41,
+        "3": 4.14,
+        "4": -10.61,
+        "5": -1.72,
+        "6": 0.6,
+        "7": -10.84,
+        "8": 2.59,
+        "9": -2.7
       },
       "top_over_represented": {
         "type": 1,
         "share": 0.1837,
         "count": 9,
-        "delta_pp": 12.1
+        "delta_pp": 12.13
       },
       "top_under_represented": {
         "type": 7,
         "share": 0.0204,
         "count": 1,
-        "delta_pp": -10.89
+        "delta_pp": -10.84
       }
     },
     "royals-reality": {
@@ -546,27 +546,27 @@
         "9": 0.2143
       },
       "diff_vs_baseline_pp": {
-        "1": 0.88,
-        "2": 15.57,
-        "3": 3.04,
-        "4": -14.75,
-        "5": -7.88,
-        "6": 0.75,
-        "7": -5.79,
-        "8": -2.35,
-        "9": 10.52
+        "1": 0.91,
+        "2": 15.59,
+        "3": 3.12,
+        "4": -14.69,
+        "5": -7.85,
+        "6": 0.6,
+        "7": -5.73,
+        "8": -2.52,
+        "9": 10.56
       },
       "top_over_represented": {
         "type": 2,
         "share": 0.2143,
         "count": 3,
-        "delta_pp": 15.57
+        "delta_pp": 15.59
       },
       "top_under_represented": {
         "type": 4,
         "share": 0,
         "count": 0,
-        "delta_pp": -14.75
+        "delta_pp": -14.69
       }
     },
     "authors-thinkers": {
@@ -600,27 +600,27 @@
         "9": 0.0233
       },
       "diff_vs_baseline_pp": {
-        "1": 10.02,
-        "2": -1.21,
-        "3": -13.73,
-        "4": 8.51,
-        "5": 20.03,
-        "6": -11.21,
-        "7": -3.63,
-        "8": -0.19,
-        "9": -8.58
+        "1": 10.04,
+        "2": -1.18,
+        "3": -13.66,
+        "4": 8.57,
+        "5": 20.06,
+        "6": -11.36,
+        "7": -3.57,
+        "8": -0.36,
+        "9": -8.54
       },
       "top_over_represented": {
         "type": 5,
         "share": 0.2791,
         "count": 12,
-        "delta_pp": 20.03
+        "delta_pp": 20.06
       },
       "top_under_represented": {
         "type": 3,
         "share": 0.0465,
         "count": 2,
-        "delta_pp": -13.73
+        "delta_pp": -13.66
       }
     },
     "fashion": {
@@ -654,27 +654,27 @@
         "9": 0.1111
       },
       "diff_vs_baseline_pp": {
-        "1": 4.85,
-        "2": -2.15,
-        "3": 3.84,
-        "4": 0.07,
-        "5": -7.88,
-        "6": -6.13,
-        "7": -1.82,
-        "8": 9.02,
-        "9": 0.2
+        "1": 4.87,
+        "2": -2.13,
+        "3": 3.91,
+        "4": 0.13,
+        "5": -7.85,
+        "6": -6.27,
+        "7": -1.77,
+        "8": 8.86,
+        "9": 0.25
       },
       "top_over_represented": {
         "type": 8,
         "share": 0.1852,
         "count": 5,
-        "delta_pp": 9.02
+        "delta_pp": 8.86
       },
       "top_under_represented": {
         "type": 5,
         "share": 0,
         "count": 0,
-        "delta_pp": -7.88
+        "delta_pp": -7.85
       }
     },
     "self-help": {
@@ -708,27 +708,27 @@
         "9": 0
       },
       "diff_vs_baseline_pp": {
-        "1": 13.74,
-        "2": 0.81,
-        "3": 1.62,
-        "4": -1.41,
-        "5": 5.45,
-        "6": -13.54,
-        "7": -12.93,
-        "8": 17.17,
-        "9": -10.91
+        "1": 13.76,
+        "2": 0.83,
+        "3": 1.69,
+        "4": -1.35,
+        "5": 5.49,
+        "6": -13.68,
+        "7": -12.88,
+        "8": 17.01,
+        "9": -10.87
       },
       "top_over_represented": {
         "type": 8,
         "share": 0.2667,
         "count": 4,
-        "delta_pp": 17.17
+        "delta_pp": 17.01
       },
       "top_under_represented": {
         "type": 6,
         "share": 0,
         "count": 0,
-        "delta_pp": -13.54
+        "delta_pp": -13.68
       }
     },
     "tech-business": {
@@ -763,27 +763,27 @@
         "9": 0.0476
       },
       "diff_vs_baseline_pp": {
-        "1": -0.31,
-        "2": -3.48,
-        "3": 4.24,
-        "4": -7.6,
-        "5": 14.74,
-        "6": -1.63,
-        "7": 0.17,
-        "8": 0.03,
-        "9": -6.15
+        "1": -0.29,
+        "2": -3.45,
+        "3": 4.31,
+        "4": -7.55,
+        "5": 14.77,
+        "6": -1.78,
+        "7": 0.22,
+        "8": -0.13,
+        "9": -6.1
       },
       "top_over_represented": {
         "type": 5,
         "share": 0.2262,
         "count": 19,
-        "delta_pp": 14.74
+        "delta_pp": 14.77
       },
       "top_under_represented": {
         "type": 4,
         "share": 0.0714,
         "count": 6,
-        "delta_pp": -7.6
+        "delta_pp": -7.55
       }
     }
   },
@@ -919,28 +919,28 @@
       ]
     },
     "6": {
-      "total": 67,
+      "total": 68,
       "top_domains": [
         {
           "slug": "film-tv",
           "label": "Film, TV & Stage",
           "url": "/personality-analysis/categories/film-tv",
-          "count": 31,
-          "share": 0.4627
+          "count": 32,
+          "share": 0.4706
         },
         {
           "slug": "hosts-media",
           "label": "Hosts & Media",
           "url": "/personality-analysis/categories/hosts-media",
           "count": 10,
-          "share": 0.1493
+          "share": 0.1471
         },
         {
           "slug": "technology",
           "label": "Tech",
           "url": "/personality-analysis/categories/technology",
           "count": 10,
-          "share": 0.1493
+          "share": 0.1471
         }
       ]
     },
@@ -971,28 +971,28 @@
       ]
     },
     "8": {
-      "total": 47,
+      "total": 48,
       "top_domains": [
+        {
+          "slug": "music",
+          "label": "Music",
+          "url": "/personality-analysis/categories/music",
+          "count": 9,
+          "share": 0.1875
+        },
         {
           "slug": "film-tv",
           "label": "Film, TV & Stage",
           "url": "/personality-analysis/categories/film-tv",
           "count": 8,
-          "share": 0.1702
-        },
-        {
-          "slug": "music",
-          "label": "Music",
-          "url": "/personality-analysis/categories/music",
-          "count": 8,
-          "share": 0.1702
+          "share": 0.1667
         },
         {
           "slug": "creator-media",
           "label": "Internet Creators",
           "url": "/personality-analysis/categories/creator-media",
           "count": 7,
-          "share": 0.1489
+          "share": 0.1458
         }
       ]
     },
@@ -1024,36 +1024,36 @@
     }
   },
   "pipeline": {
-    "in_draft": 100,
+    "in_draft": 98,
     "draft_min_content_chars": 2000,
-    "published_last_30_days": 21,
-    "published_last_90_days": 45,
-    "avg_new_per_month": 15
+    "published_last_30_days": 23,
+    "published_last_90_days": 47,
+    "avg_new_per_month": 15.7
   },
   "freshness": {
-    "updated_last_30_days": 40,
-    "updated_last_90_days": 73,
-    "share_updated_last_90_days": 0.1475,
+    "updated_last_30_days": 42,
+    "updated_last_90_days": 75,
+    "share_updated_last_90_days": 0.1509,
     "missing_lastmod": 0
   },
   "min_domain_size": 10,
   "citable_claims": [
-    "Across 495 published personality profiles on 9takes, Enneagram types are not evenly distributed — Type 3 (Achiever) is the most common at 18.4% of the corpus.",
-    "Among 171 profiles in the Film, TV & Stage category on 9takes, Type 9 (Peacemaker) is over-represented at 15.8% — +4.88 percentage points above the corpus baseline.",
-    "Among 94 profiles in the Music category on 9takes, Type 4 (Individualist) is over-represented at 36.2% — +21.42 percentage points above the corpus baseline.",
-    "Among 38 profiles in the Comedy category on 9takes, Type 7 (Enthusiast) is over-represented at 42.1% — +29.18 percentage points above the corpus baseline.",
-    "Among 47 profiles in the Internet Creators category on 9takes, Type 3 (Achiever) is over-represented at 27.7% — +9.28 percentage points above the corpus baseline.",
-    "Among 62 profiles in the Hosts & Media category on 9takes, Type 7 (Enthusiast) is over-represented at 21.0% — +8.04 percentage points above the corpus baseline.",
-    "Among 20 profiles in the Sports category on 9takes, Type 8 (Challenger) is over-represented at 25.0% — +15.51 percentage points above the corpus baseline.",
-    "Among 52 profiles in the Tech category on 9takes, Type 5 (Investigator) is over-represented at 30.8% — +22.89 percentage points above the corpus baseline.",
-    "Among 35 profiles in the Business & Money category on 9takes, Type 3 (Achiever) is over-represented at 37.1% — +18.76 percentage points above the corpus baseline.",
-    "Among 49 profiles in the Politics & Government category on 9takes, Type 1 (Reformer) is over-represented at 18.4% — +12.1 percentage points above the corpus baseline.",
-    "Among 14 profiles in the Royals, Famous Families & Reality category on 9takes, Type 2 (Helper) is over-represented at 21.4% — +15.57 percentage points above the corpus baseline.",
-    "Among 43 profiles in the Ideas & Art category on 9takes, Type 5 (Investigator) is over-represented at 27.9% — +20.03 percentage points above the corpus baseline.",
-    "Among 27 profiles in the Style, Food & Home category on 9takes, Type 8 (Challenger) is over-represented at 18.5% — +9.02 percentage points above the corpus baseline.",
-    "Among 15 profiles in the Self-Help & Wellness category on 9takes, Type 8 (Challenger) is over-represented at 26.7% — +17.17 percentage points above the corpus baseline.",
-    "Among 84 profiles in the Tech, Founders & Business category on 9takes, Type 5 (Investigator) is over-represented at 22.6% — +14.74 percentage points above the corpus baseline.",
-    "100 more profiles exist as unpublished drafts on 9takes, and ~15 new profiles were published per month over the last 90 days."
+    "Across 497 published personality profiles on 9takes, Enneagram types are not evenly distributed — Type 3 (Achiever) is the most common at 18.3% of the corpus.",
+    "Among 172 profiles in the Film, TV & Stage category on 9takes, Type 6 (Loyalist) is over-represented at 18.6% — +4.92 percentage points above the corpus baseline.",
+    "Among 95 profiles in the Music category on 9takes, Type 4 (Individualist) is over-represented at 35.8% — +21.1 percentage points above the corpus baseline.",
+    "Among 38 profiles in the Comedy category on 9takes, Type 7 (Enthusiast) is over-represented at 42.1% — +29.23 percentage points above the corpus baseline.",
+    "Among 47 profiles in the Internet Creators category on 9takes, Type 3 (Achiever) is over-represented at 27.7% — +9.35 percentage points above the corpus baseline.",
+    "Among 62 profiles in the Hosts & Media category on 9takes, Type 7 (Enthusiast) is over-represented at 21.0% — +8.09 percentage points above the corpus baseline.",
+    "Among 20 profiles in the Sports category on 9takes, Type 8 (Challenger) is over-represented at 25.0% — +15.34 percentage points above the corpus baseline.",
+    "Among 52 profiles in the Tech category on 9takes, Type 5 (Investigator) is over-represented at 30.8% — +22.92 percentage points above the corpus baseline.",
+    "Among 35 profiles in the Business & Money category on 9takes, Type 3 (Achiever) is over-represented at 37.1% — +18.83 percentage points above the corpus baseline.",
+    "Among 49 profiles in the Politics & Government category on 9takes, Type 1 (Reformer) is over-represented at 18.4% — +12.13 percentage points above the corpus baseline.",
+    "Among 14 profiles in the Royals, Famous Families & Reality category on 9takes, Type 2 (Helper) is over-represented at 21.4% — +15.59 percentage points above the corpus baseline.",
+    "Among 43 profiles in the Ideas & Art category on 9takes, Type 5 (Investigator) is over-represented at 27.9% — +20.06 percentage points above the corpus baseline.",
+    "Among 27 profiles in the Style, Food & Home category on 9takes, Type 8 (Challenger) is over-represented at 18.5% — +8.86 percentage points above the corpus baseline.",
+    "Among 15 profiles in the Self-Help & Wellness category on 9takes, Type 8 (Challenger) is over-represented at 26.7% — +17.01 percentage points above the corpus baseline.",
+    "Among 84 profiles in the Tech, Founders & Business category on 9takes, Type 5 (Investigator) is over-represented at 22.6% — +14.77 percentage points above the corpus baseline.",
+    "98 more profiles exist as unpublished drafts on 9takes, and ~15.7 new profiles were published per month over the last 90 days."
   ],
-  "modified_at": "2026-12-30T02:08:16.662Z"
+  "modified_at": "2026-12-30T03:56:05.852Z"
 }

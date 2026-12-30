@@ -9,7 +9,7 @@
   </url>
   <url>
     <loc>https://9takes.com/blog</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/book-session</loc>
@@ -941,7 +941,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/aaron-pierre</loc>
@@ -1540,7 +1540,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/authors-thinkers</loc>
@@ -1568,7 +1568,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/film-tv</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/hosts-media</loc>
@@ -1576,7 +1576,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/music</loc>
-    <lastmod>2026-12-22</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/politics-public</loc>
@@ -1677,6 +1677,13 @@
     <lastmod>2026-04-21</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/5s/Christian-Bale.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://9takes.com/personality-analysis/christopher-abbott</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/6s/Christopher-Abbott.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -2447,6 +2454,13 @@
     <lastmod>2026-07-30</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/9s/Jason-Sudeikis.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://9takes.com/personality-analysis/jay-z</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/8s/jay-z.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -4361,7 +4375,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/6</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/7</loc>
@@ -4369,7 +4383,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/8</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/9</loc>
@@ -4738,7 +4752,7 @@
   </url>
   <url>
     <loc>https://9takes.com/questions</loc>
-    <lastmod>2026-12-28</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/questions/categories</loc>

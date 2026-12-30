@@ -1191,6 +1191,18 @@
 		"why": "Oscar-winning actor of The Dark Knight and The Fighter.",
 		"source": "agent-draft"
 	},
+	"christopher-abbott": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1986,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"christopher-nolan": {
 		"home": ["screen", "directors"],
 		"also": [],
@@ -2565,6 +2577,18 @@
 		"confidence": "high",
 		"why": "Actor best known as co-creator and star of Ted Lasso.",
 		"source": "agent-draft"
+	},
+	"jay-z": {
+		"home": ["music", "hip-hop"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": null,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
 	},
 	"jd-vance": {
 		"home": ["politics", "politicians"],

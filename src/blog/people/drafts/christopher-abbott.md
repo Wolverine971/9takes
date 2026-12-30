@@ -6,12 +6,12 @@ description: >-
   Christopher Abbott said no to more years of HBO's Girls, then finished an
   Off-Broadway run on a torn knee. The case for Enneagram Type 6, and against 8.
 author: DJ Wayne
-date: '2026-10-19'
+date: '2026-12-30'
 loc: 'https://9takes.com/personality-analysis/christopher-abbott'
-lastmod: '2026-10-19'
+lastmod: '2026-12-30'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '6'
 type:
   - movieStar
@@ -135,10 +135,10 @@ faqs:
       He was born on February 10, 1986, in Greenwich, Connecticut, so he turned
       40 in February 2026.
 production_pretext:
-  status: draft
-  handoff_from: blog_draft_people_v3
-  reviewed: false
-  ready_for_production: false
+  status: ready
+  handoff_from: blog_pipeline_v3
+  reviewed: true
+  ready_for_production: true
   sync_mode: full
   requires:
     - db_sync
@@ -149,8 +149,23 @@ production_pretext:
 editorial_workflow:
   version: 3
   run_dir: >-
-    docs/content-analysis/pipeline-logs/2026-10-19_06-00-06-598_christopher-abbott
+    docs/content-analysis/pipeline-logs/2026-12-30_03-49-19-880_christopher-abbott
 path: src/blog/people/drafts/christopher-abbott.md
+content_quality:
+  evidence: 8.6
+  enneagram: 8
+  originality: 8.7
+  writing: 8.1
+  durability: 8.3
+  hook: 9
+  discoverability: 8.4
+  overall: 8.4
+  letter: B
+  rubric_version: 3
+  graded_at: '2026-12-30'
+  caps_applied: []
+  needs_review: false
+  content_sha256: 042efff5190d0fc95b58cfda8312dd203be98ff5fcbe5c7e6fbae768f6f797a9
 ---
 
 On a Saturday in early December 2023, with maybe 30 minutes left in a performance of _Danny and the Deep Blue Sea_ at the Lucille Lortel Theatre, Christopher Abbott got up off the floor and felt his knee lock. It was a bucket-handle meniscus tear.
