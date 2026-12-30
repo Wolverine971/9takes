@@ -798,6 +798,20 @@
         "/types/6s/s-Lily-Rose-Depp.webp",
         "/variants/types/640/6s/Lily-Rose-Depp.avif"
       ]
+    },
+    {
+      "person": "christopher-abbott",
+      "author": "Kevin Payravi / WikiPortraits",
+      "source": "https://commons.wikimedia.org/wiki/File:Christopher_Abbott_at_the_2024_Toronto_International_Film_Festival.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0",
+      "modifications": "We cropped the photograph, removed the background, leveled the eyes, adjusted grayscale and contrast, and added the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/6s/Christopher-Abbott.webp",
+        "/types/6s/s-Christopher-Abbott.webp",
+        "/variants/types/640/6s/Christopher-Abbott.avif"
+      ]
     }
   ]
 }
