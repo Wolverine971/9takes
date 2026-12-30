@@ -1552,7 +1552,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/comedy</loc>
-    <lastmod>2026-12-21</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/creator-media</loc>
@@ -1592,7 +1592,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/sports</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/categories/tech-business</loc>
@@ -2146,6 +2146,13 @@
     <lastmod>2026-07-08</lastmod>
     <image:image>
       <image:loc>https://9takes.com/types/8s/Gordon-Ramsay.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
+    <loc>https://9takes.com/personality-analysis/grace-reiter</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/6s/Grace-Reiter.webp</image:loc>
     </image:image>
   </url>
   <url>
@@ -4186,6 +4193,13 @@
     </image:image>
   </url>
   <url>
+    <loc>https://9takes.com/personality-analysis/tiger-woods</loc>
+    <lastmod>2026-12-30</lastmod>
+    <image:image>
+      <image:loc>https://9takes.com/types/3s/Tiger-Woods.webp</image:loc>
+    </image:image>
+  </url>
+  <url>
     <loc>https://9takes.com/personality-analysis/tim-cook</loc>
     <lastmod>2026-04-07</lastmod>
     <image:image>
@@ -4363,7 +4377,7 @@
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/3</loc>
-    <lastmod>2026-12-27</lastmod>
+    <lastmod>2026-12-30</lastmod>
   </url>
   <url>
     <loc>https://9takes.com/personality-analysis/type/4</loc>

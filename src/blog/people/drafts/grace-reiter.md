@@ -7,12 +7,12 @@ description: >-
   who joined SNL in 2026 reads as Enneagram Type 6, and why Type 3 is the
   closest rival.
 author: DJ Wayne
-date: '2026-10-16'
+date: '2026-12-30'
 loc: 'https://9takes.com/personality-analysis/grace-reiter'
-lastmod: '2026-10-16'
+lastmod: '2026-12-30'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '6'
 type:
   - comedian
@@ -74,6 +74,13 @@ citations:
   - >-
     https://podcasts.apple.com/us/podcast/thats-enough-with-grace-reiter/id1805215931
   - 'https://www.russh.com/consider-grace-reiter-your-new-favourite-comedian/'
+  - >-
+    https://playbill.com/production/ginger-twinsies-off-broadway-orpheum-theatre-2025
+  - 'https://www.netflix.com/title/82193667'
+  - >-
+    https://www.netflix.com/tudum/articles/minimum-wage-news-photos-cast-release-date
+  - 'https://www.youtube.com/watch?v=5GB00NsVH3Q'
+  - 'https://www.bustle.com/entertainment/grace-reiter-snl-venmo-interview'
 faqs:
   - question: What is Grace Reiter's Enneagram type?
     answer: >-
@@ -113,8 +120,8 @@ faqs:
       A 42-minute parody of The Hunger Games that Reiter directed and starred in
       as Katniss, shot with friends over three days around her 24th birthday in
       May 2025. She posted it on YouTube on November 19, 2025, and it had nearly
-      14 million views by September 2026. A follow-up, Twilight (but better),
-      was shot in June 2026 and had not been released as of October 16, 2026.
+      14 million views by September 2026. Reiter filmed a follow-up, Twilight
+      (but better), in June 2026 and posted a teaser on November 17.
   - question: What was Grace Reiter's podcast?
     answer: >-
       That's Enough with Grace Reiter, a Stapleview podcast built on
@@ -123,17 +130,15 @@ faqs:
       Zavidow, her sister Molly, Busy Philipps and Gianmarco Soresi.
   - question: What is Minimum Wage on Netflix?
     answer: >-
-      Minimum Wage is an American High mockumentary series about overworked
-      teenagers in a pizzeria, adapted from the company's web series of the same
-      name. Netflix ordered 28 episodes of about 12.5 minutes each, and it was
-      scheduled to premiere on October 26, 2026. Before the premiere, The New
-      York Times reported that Reiter stars in it and is also a writer and
-      director on the show.
+      Minimum Wage is an American High comedy about teenagers juggling school
+      and shifts at a pizzeria. Grace Reiter stars alongside Aidan Micho and
+      Hyde Healy. Netflix ordered 28 episodes and listed 14 for streaming in
+      December 2026.
 production_pretext:
-  status: draft
-  handoff_from: blog_draft_people_v3
-  reviewed: false
-  ready_for_production: false
+  status: ready
+  handoff_from: blog_pipeline_v3
+  reviewed: true
+  ready_for_production: true
   sync_mode: full
   requires:
     - db_sync
@@ -143,7 +148,7 @@ production_pretext:
   blockers: []
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-10-16_06-00-03-204_grace-reiter
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-30_23-45-09-207_grace-reiter
 content_quality:
   evidence: 8
   enneagram: 8
@@ -155,10 +160,10 @@ content_quality:
   overall: 8.2
   letter: B
   rubric_version: 3
-  graded_at: '2026-10-16'
+  graded_at: '2026-12-30'
   caps_applied: []
-  needs_review: true
-  content_sha256: a4809ef8fc8f4cc6d95846aabc756fe014f9762231dc24e4b2f96c0f7e76afac
+  needs_review: false
+  content_sha256: 4ea8dda31f851938c716b8bc5c5f6195f13161069e246ee5a248916444f7302f
 path: src/blog/people/drafts/grace-reiter.md
 ---
 
@@ -202,7 +207,7 @@ He tied it, unprompted, to the overshare from months before: "It's the same thin
 
 Later he asked whether she still felt called to Christianity. She said no. "I think I'm just like, okay, well, this is my life and this is the things I want to do. So, like this stuff is going to happen." Her conclusion: "either enjoy it or just ignore it."
 
-Outside her household the pattern is looser. The comedian Gianmarco Soresi, who worked with her on _Ginger Twinsies_, has interviewed her twice on his podcast, [_The Downside_](https://www.youtube.com/watch?v=ZcLMexvqHJI). In the February 2026 episode, one of the two hosts recalled her describing the parody in rehearsals and told her, "you were really underplaying it." Then the hosts praised her directing. She credited the source film ("it also like again already did exist"), then said:
+Outside her household the pattern is looser. The comedian Gianmarco Soresi, a guest on [her show](https://www.youtube.com/watch?v=PmHpEfGp0yY) in September 2025, interviewed her in January 2025 and February 2026 on his podcast, [_The Downside_](https://www.youtube.com/watch?v=ZcLMexvqHJI). In the February 2026 episode, one of the two hosts recalled her describing the parody in rehearsals and told her, "you were really underplaying it." Then the hosts praised her directing. She credited the source film ("it also like again already did exist"), then said:
 
 > "But thank you for the compliment. Thank you for the compliment. I'm sorry."
 
@@ -248,7 +253,7 @@ She does not tell it as a wound. When the actor Busy Philipps, a co-producer of 
 
 The next year she won a choir solo in "You Raise Me Up," but in rehearsal she could not sing it in front of one new person, the pianist. She hid behind the last row and cried, and the solo went to someone else. "I was so mad at myself," she said. She has told the choir story at least three times, in January 2025, [July 2025](https://www.youtube.com/watch?v=YatrI4ziPjA) and April 2026.
 
-She never did plays or musicals in school, the Leader-Telegram reported. Her live record runs through _Stapleview_'s live TikTok broadcasts in 2022 and the Off-Broadway run of _Ginger Twinsies_, a parody of _The Parent Trap_, from July to October 2025. "I don't know if I enjoyed the repetition," she said of that run in August 2026 on [_I Never Liked You_](https://www.youtube.com/watch?v=gYbGompZjS8), but "performing live every night was awesome." The girl who could not sing in front of a pianist was, by the fall of 2026, performing live on network television. What steadies her is structure.
+Her live record runs through _Stapleview_'s live TikTok broadcasts in 2022 and the Off-Broadway run of _Ginger Twinsies_, a parody of _The Parent Trap_, from July to October 2025. "I don't know if I enjoyed the repetition," she said of that run in August 2026 on [_I Never Liked You_](https://www.youtube.com/watch?v=gYbGompZjS8), but "performing live every night was awesome." The girl who could not sing in front of a pianist was, by the fall of 2026, performing live on network television. What steadies her is structure.
 
 In December 2024 she told [_Passion Pod_](https://podcasts.apple.com/us/podcast/episode-167-grace-reiter-actress-content-creator/id1484505634?i=1000680559361) about her first SNL showcase that year:
 
@@ -299,7 +304,7 @@ She keeps score:
 
 > "I feel like the goalpost is always moving cuz once I hit 1 million, I was like, 'Yeah, but like all the really Tik Tok famous people have 3 million.'"
 
-That was to [Page Six](https://www.youtube.com/watch?v=LB8IV4nRnX0) in December 2025. Of the parody she said, "If I don't get a million, I'm actually going to be really really embarrassed." She made it, she said in the [making-of video](https://www.youtube.com/watch?v=l52Dh0lQbIc), because "I want to be the lead in a movie for my birthday." In August 2026 she said, "I don't take time to really process or enjoy anything. I'm just like work mode all the time."
+That was to [Page Six](https://www.youtube.com/watch?v=LB8IV4nRnX0) in December 2025. On [_I Never Liked You_](https://www.youtube.com/watch?v=gYbGompZjS8&t=721s) in August 2026, she said of the parody, "If I don't get a million, I'm actually going to be really really embarrassed." She made it, she said in the [making-of video](https://www.youtube.com/watch?v=l52Dh0lQbIc), because "I want to be the lead in a movie for my birthday." In August 2026 she said, "I don't take time to really process or enjoy anything. I'm just like work mode all the time."
 
 In a conversation with the podcaster Drew Afualo released in September 2026, she said of starring on a set, "I am a princess. Like I want to be treated like a princess." Then: "I feel really bad, but like this is nice."
 
@@ -309,13 +314,13 @@ Enneagram teachers describe a modest form of Three, often called the self-preser
 
 So the praise-deflection that opens this article does not settle the case. Both readings predict it, and so do Midwestern manners. The ego fear and her hedged answer about failure fit both too.
 
-The Six still leads, narrowly, on two observations. First, she asks permission more than she polishes an image. A Three, even a modest one, tends to claim the role and manage how it looks. Reiter asks whether she is allowed: "Is that okay?" on her own overshare show, "Do you want me to only if you want me to?" to old castmates, who say she walks a question back if they don't answer at once. In 2022 she told the Wisconsin podcast [_Passion Pod_](https://podcasts.apple.com/us/podcast/episode-89-grace-reiter-tiktok-comedian/id1484505634?i=1000566209332) that her recurring mistake was "not taking myself more seriously like allowing myself to say I'm a comedian."
+The Six still leads, narrowly, on two observations. First, watch how quickly she gives someone a way to say no. "Do you want me to only if you want me to?" she asked her old castmates. They say she walks a question back if they don't answer at once. On her podcast, "Is that okay?" could be a way of managing how she looks to an audience. With friends, even a pause seems to make her doubt that they really want her there. In 2022 she told the Wisconsin podcast [_Passion Pod_](https://podcasts.apple.com/us/podcast/episode-89-grace-reiter-tiktok-comedian/id1484505634?i=1000566209332) that her recurring mistake was "not taking myself more seriously like allowing myself to say I'm a comedian."
 
 Second, what steadies her is preparation and people rather than the result. She practiced her way to "not even nervous at all." In her journal, she said on _The Downside_ in February 2026, she wrote, "I want a teacher. I want a mentor. I want a father." She added at once that she wrote the last one mostly because it sounded poetic. Driving to the airport in 2024 after a film shoot in Baton Rouge, she said, "I'm not really religious at all," but she prayed anyway: "I'm so grateful if this is all it ever is is just like making like little indie films with my friends."
 
 The case has limits. The follower ladder fits both types, because a Six can keep climbing when no number ever feels safe ("It never feels real," she told Piso). Much of the record is comedy, where self-deprecation is the joke. And she does use laughter as a gauge. On the _Minimum Wage_ set, where the crew had to stay quiet for sound, she said, "I'm always trying to like make people break cuz I'm like I want I need to know."
 
-The clearest test is still ahead. Her father said in September 2026 that SNL was not letting her give interviews, and none had appeared by mid-October 2026. When she first describes a hard stretch in network television at length, on a loose, long-form podcast rather than a press stop, listen for what she says was at stake. A Three would more likely describe a threat to her standing, fixed by a result: a sketch that landed. A Six would more likely describe the fear of being found out, and credit what she leaned on: preparation, a trusted person, the structure of the week.
+Her father said in September 2026 that SNL was keeping her off the interview circuit. By October 28 she was [talking to Bustle](https://www.bustle.com/entertainment/grace-reiter-snl-venmo-interview) about getting the job. When she talks through a hard week at SNL, listen for what she says was at stake. A Three would more likely describe a threat to her standing, fixed by a result: a sketch that landed. A Six would more likely describe the fear of being found out, and credit what she leaned on: preparation, a trusted person, the structure of the week.
 
 ### Why not a One, a Nine or a Two?
 

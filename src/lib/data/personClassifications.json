@@ -2044,6 +2044,18 @@
 		"why": "Michelin-starred chef and restaurateur.",
 		"source": "agent-draft"
 	},
+	"grace-reiter": {
+		"home": ["comedy", "sketch-sitcom"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 2001,
+		"era": null,
+		"confidence": "medium",
+		"why": "",
+		"source": "jev"
+	},
 	"gracie-abrams": {
 		"home": ["music", "indie"],
 		"also": [],
@@ -5659,6 +5671,18 @@
 		"confidence": "high",
 		"why": "Stand-up comedian and host of This Past Weekend.",
 		"source": "agent-draft"
+	},
+	"tiger-woods": {
+		"home": ["sports", "golf"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1975,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
 	},
 	"tim-cook": {
 		"home": ["tech", "founders", "big-tech"],

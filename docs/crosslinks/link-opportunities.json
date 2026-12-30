@@ -13,11 +13,11 @@
 		"minOut": 3
 	},
 	"counts": {
-		"candidates": 172,
+		"candidates": 173,
 		"gateDebt": 0,
 		"topBlog": 25,
-		"peopleBridge": 13,
-		"peopleToPeople": 13,
+		"peopleBridge": 14,
+		"peopleToPeople": 14,
 		"skipped": 428
 	},
 	"gateDebt": [],
@@ -997,6 +997,33 @@
 			"excerpt": "OpenAI, Sam Altman, Greg Brockman, and Microsoft won at the trial level on May 18, 2026. A nine-person advisory jury unanimously found that Elon Musk waited too long to bring his claims, and Judge Yvonne Gonzalez Rogers …"
 		},
 		{
+			"id": "/pop-culture/psychology-of-public-shame -> /personality-analysis/tiger-woods",
+			"score": 1.05,
+			"target": {
+				"url": "/personality-analysis/tiger-woods",
+				"title": "Tiger Woods",
+				"kind": "person",
+				"section": "people",
+				"impressions": 0,
+				"clicks": 0,
+				"position": null,
+				"inbound": 0
+			},
+			"source": {
+				"url": "/pop-culture/psychology-of-public-shame",
+				"file": "src/blog/pop-culture/psychology-of-public-shame.md",
+				"section": "pop-culture",
+				"impressions": 0,
+				"outCount": 13
+			},
+			"line": 201,
+			"anchor": "Tiger Woods",
+			"phrase": "Tiger Woods",
+			"phraseKind": "name",
+			"mentionScore": 3,
+			"excerpt": "- **Personal infidelity in a private marriage** (Dave Grohl, Tiger Woods)"
+		},
+		{
 			"id": "/pop-culture/podcaster-personality-map -> /personality-analysis/saagar-enjeti",
 			"score": 0.88,
 			"target": {
@@ -1278,6 +1305,25 @@
 			"line": 223,
 			"anchor": "Kate Middleton",
 			"excerpt": "The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eating avocados. A 2021 [Bot Sentinel analysis of 114,000 tweets](https://botsentinel.com/reports/documents/duke-and-duchess-of-sussex/report-10-26-2021.pdf) identified 83 accounts as responsible for about 70 percent of the hateful content it studied and described their activity as coordinated. Meghan said the Palace did not defend her.",
+			"typeClaim": null
+		},
+		{
+			"id": "/personality-analysis/grace-reiter -> /personality-analysis/drew-afualo",
+			"source": {
+				"url": "/personality-analysis/grace-reiter",
+				"file": "src/blog/people/drafts/grace-reiter.md",
+				"outCount": 7
+			},
+			"target": {
+				"url": "/personality-analysis/drew-afualo",
+				"name": "Drew Afualo",
+				"inCount": 1,
+				"impressions": 10,
+				"position": 29.1
+			},
+			"line": 309,
+			"anchor": "Drew Afualo",
+			"excerpt": "In a conversation with the podcaster Drew Afualo released in September 2026, she said of starring on a set, \"I am a princess. Like I want to be treated like a princess.\" Then: \"I feel really bad, but like this is nice.\"",
 			"typeClaim": null
 		},
 		{

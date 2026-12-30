@@ -1,7 +1,7 @@
 # Link Opportunities
 
 _Generated: 2026-12-30 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
-_Search data: GSC 2026-09-16 → 2026-12-15. 54 candidate links found (+118 weaker ones offered only for gate debt); 428 suppressed in `docs/crosslinks/skipped.json`._
+_Search data: GSC 2026-09-16 → 2026-12-15. 55 candidate links found (+118 weaker ones offered only for gate debt); 428 suppressed in `docs/crosslinks/skipped.json`._
 
 Each row is a sentence in a live post that already talks about another page without linking to it.
 Score = target's search demand × link deficit × mention strength × source visibility (cross-section links get a bonus).
@@ -56,6 +56,7 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 | 2.14 | `/pop-culture/podcaster-personality-map` (L96) | `/personality-analysis/andrew-huberman` | "Andrew Huberman" | **[Lex Fridman](/personality-analysis/lex-fridman). [Shawn Ryan](/personality-analysis/shawn-ryan). Andrew Huberman.** |
 | 1.55 | `/pop-culture/artificial-movie-real-people` (L106) | `/personality-analysis/greg-brockman` | "Greg Brockman" | …r) voted Altman out on Friday and signed a letter demanding his return on Monday, by which time Greg Brockman had already quit. Microsoft'… |
 | 1.05 | `/pop-culture/musk-vs-altman-trial-personality-dynamics` (L36) | `/personality-analysis/greg-brockman` | "Greg Brockman" | OpenAI, Sam Altman, Greg Brockman, and Microsoft won at the trial level on May 18, 2026. A nine-person advisory jury unanimously found that… |
+| 1.05 | `/pop-culture/psychology-of-public-shame` (L201) | `/personality-analysis/tiger-woods` | "Tiger Woods" | - **Personal infidelity in a private marriage** (Dave Grohl, Tiger Woods) |
 | 0.88 | `/pop-culture/podcaster-personality-map` (L213) | `/personality-analysis/saagar-enjeti` | "Saagar Enjeti" | …ysis), with [Krystal Ball](/personality-analysis/krystal-ball) typed as a 1 and Saagar Enjeti as a 7. The 7 opens the aperture; the ground… |
 | 0.61 | `/community/societal-ticking-time-bombs` (L393) | `/personality-analysis/shaan-puri` | "Shaan Puri" | The numbers bear this out. Sam Parr and Shaan Puri discussed this on [My First Million (Episode 797)](https://www.youtube.com/watch?v=Jd3he… |
 
@@ -64,7 +65,7 @@ Sorted by impressions. 0 of these are NOT grandfathered and fail `pnpm crosslink
 A people page names another person who needs links (2 or fewer contextual links in) without linking them.
 Sources with 10+ internal links are skipped; at most 2 per source, and targets fill to 3.
 These pages live in the database: edit the draft, then sync (see `/crosslink-queue` step 4b).
-16 unlinked mentions found; top 13 after caps.
+17 unlinked mentions found; top 14 after caps.
 
 | Target (in, impressions) | Source (line) | Anchor | Sentence |
 |---|---|---|---|
@@ -80,4 +81,5 @@ These pages live in the database: edit the draft, then sync (see `/crosslink-que
 | `/personality-analysis/greg-brockman` (0, 0) | `src/blog/people/drafts/Mira-Murati.md` (L257) | "Greg Brockman" | And the moment the explosion came, she could not bear it. More than 700 of OpenAI's roughly 770 employees signed a letter threatening to wa… |
 | `/personality-analysis/amber-heard` (1, 308) | `src/blog/people/drafts/Lily-Rose-Depp.md` (L233) | "Amber Heard" | During her father's 2022 [defamation trial](https://en.wikipedia.org/wiki/Depp_v._Heard) against his ex-wife, Amber Heard, she said nothing… |
 | `/personality-analysis/kate-middleton` (1, 26) | `src/blog/people/drafts/Meghan-Markle.md` (L223) | "Kate Middleton" | The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eatin… |
+| `/personality-analysis/drew-afualo` (1, 10) | `src/blog/people/drafts/grace-reiter.md` (L309) | "Drew Afualo" | In a conversation with the podcaster Drew Afualo released in September 2026, she said of starring on a set, "I am a princess. Like I want t… |
 | `/personality-analysis/travis-scott` (2, 0) | `src/blog/people/drafts/jay-z.md` (L156) | "Travis Scott" | That day he gave his own reason for the refusals. He "didn't like the process": "You take four artists and everyone thinks they're playing … |

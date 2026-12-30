@@ -6,12 +6,12 @@ description: >-
   Tiger Woods used one word to explain his affairs in 2010 and his career in
   2022: deserve. Why Enneagram Type 3 fits him, and where Type 8 pushes back.
 author: DJ Wayne
-date: '2026-10-04'
+date: '2026-12-30'
 loc: 'https://9takes.com/personality-analysis/tiger-woods'
-lastmod: '2026-10-04'
+lastmod: '2026-12-30'
 changefreq: monthly
 priority: '0.6'
-published: false
+published: true
 enneagram: '3'
 type:
   - celebrity
@@ -43,7 +43,7 @@ citations:
   - >-
     https://www.theglobeandmail.com/news/world/transcript-tiger-woods-apologizes/article4306934/
   - 'https://edition.cnn.com/2010/US/02/19/tiger.woods.transcript/'
-  - 'http://www.asapsports.com/show_conference.php?id=173620'
+  - 'https://www.asapsports.com/show_conference.php?id=173620'
   - >-
     https://www.nbcsports.com/golf/news/emotional-unscripted-tiger-woods-focuses-family-upbringing-hof-speech
   - >-
@@ -116,6 +116,11 @@ citations:
   - >-
     https://www.cbssports.com/golf/news/tiger-woods-plea-deal-reckless-driving-dui-florida/
   - 'https://www.today.com/parents/dads/tiger-woods-kids-rcna150195'
+  - 'https://www.wbur.org/news/2010/02/19/tiger-woods-apology'
+  - >-
+    https://media-cdn.factba.se/pdf/donald-trump-hush-money-2024-04-25-final.pdf#page=198
+  - >-
+    https://www.pgatour.com/article/news/latest/2026/12/06/tiger-woods-finishes-72-holes-for-the-first-time-since-the-2024-masters-hero-world-challenge
 faqs:
   - question: What is Tiger Woods' Enneagram type?
     answer: >-
@@ -130,21 +135,18 @@ faqs:
     answer: >-
       He might be; the Eight case is strong. He played the 2008 U.S. Open on a
       torn ACL and two stress fractures against medical advice and told his
-      caddie he was winning. The Three reading leads on how public judgment
-      weighs on him: an Eight tends to stop caring what strangers think once a
-      fight is over, while his friend Michael Jordan described Woods in 2016 as
-      still haunted by his public shaming. That rests on one friend's account,
-      so confidence stays medium.
+      caddie he was winning. The Three reading leads because public judgment
+      still seemed to weigh on him six years after his apology. That was Michael
+      Jordan's concern, as reported by ESPN in 2016. One friend's impression
+      carries only so much weight, so confidence stays medium.
     anchor: the-case-for-type-8
   - question: Could Tiger Woods be an Enneagram Type 5?
     answer: >-
-      It is a serious second reading. One friend told ESPN's Wright Thompson
-      that Woods was "a natural introvert," another that he "just wants to be
-      left alone to read a book," and he has been secretive about his methods.
-      The Three reading stays ahead on appetite and attention: a Five usually
-      keeps needs small and tunes out strangers, while Woods felt he "deserved
-      to enjoy all the temptations around me" and, in Jordan's telling, obsesses
-      over his public shaming.
+      It is a serious second reading. One unnamed friend told ESPN's Wright
+      Thompson that Woods was "a natural introvert" who "just wants to be left
+      alone to read a book." His secrecy about his swing fits a Five, too. What
+      keeps the Three ahead is the way Woods tied his sense of entitlement to
+      his achievements, along with the attention he paid to public opinion.
     anchor: why-the-three-reading-still-leads
   - question: What did Tiger Woods say in his 2010 apology?
     answer: >-
@@ -157,10 +159,10 @@ faqs:
       asked the public to "one day believe in me again."
     anchor: 2007-to-2010-repairing-the-picture
 production_pretext:
-  status: draft
-  handoff_from: blog_edit_people_v3
-  reviewed: false
-  ready_for_production: false
+  status: ready
+  handoff_from: blog_pipeline_v3
+  reviewed: true
+  ready_for_production: true
   sync_mode: full
   requires:
     - db_sync
@@ -170,13 +172,28 @@ production_pretext:
   blockers: []
 editorial_workflow:
   version: 3
-  run_dir: docs/content-analysis/pipeline-logs/2026-10-04_22-22-14-073_Tiger-Woods
+  run_dir: docs/content-analysis/pipeline-logs/2026-12-30_23-45-09-249_Tiger-Woods
 path: src/blog/people/drafts/Tiger-Woods.md
+content_quality:
+  evidence: 7.5
+  enneagram: 7.5
+  originality: 9
+  writing: 8
+  durability: 8.5
+  hook: 9
+  discoverability: 7.5
+  overall: 8
+  letter: B
+  rubric_version: 3
+  graded_at: '2026-12-30'
+  caps_applied: []
+  needs_review: false
+  content_sha256: ffac64c6721890822dd68e204b97c314f103433dafb8b51dbec6816f5829534c
 ---
 
-On February 19, 2010, after 45 days of inpatient therapy, Tiger Woods read a prepared statement about his affairs to an invited room at TPC Sawgrass in Florida. He took no questions. One sentence explained how he had let himself do it: "I felt that I had worked hard my entire life and deserved to enjoy all the temptations around me. I felt I was entitled." ([Transcript via The Globe and Mail, February 19, 2010](https://www.theglobeandmail.com/news/world/transcript-tiger-woods-apologizes/article4306934/))
+On February 19, 2010, after 45 days of inpatient therapy, Tiger Woods read a prepared statement about his affairs to an invited room at TPC Sawgrass in Florida. [He took no questions](https://www.wbur.org/news/2010/02/19/tiger-woods-apology). One sentence explained how he had let himself do it: "I felt that I had worked hard my entire life and deserved to enjoy all the temptations around me. I felt I was entitled." ([Transcript via The Globe and Mail, February 19, 2010](https://www.theglobeandmail.com/news/world/transcript-tiger-woods-apologizes/article4306934/))
 
-On March 9, 2022, he was inducted into the World Golf Hall of Fame. Slated to speak for seven minutes, he spoke for nearly 17, without notes ([Golf Channel, March 10, 2022](https://www.nbcsports.com/golf/news/emotional-unscripted-tiger-woods-focuses-family-upbringing-hof-speech)). Of the work ethic his father instilled in him, he said: "nothing's ever going to be given to you, everything's going to be earned. If you don't go out there and put in the work ... one, you're not going to get the results, but two, and more importantly, you don't deserve it. You need to earn it. ... That defined my career" ([ASAP Sports transcript, March 9, 2022](http://www.asapsports.com/show_conference.php?id=173620)).
+On March 9, 2022, he was inducted into the World Golf Hall of Fame. Slated to speak for seven minutes, he spoke for nearly 17, without notes ([Golf Channel, March 10, 2022](https://www.nbcsports.com/golf/news/emotional-unscripted-tiger-woods-focuses-family-upbringing-hof-speech)). Of the work ethic his father instilled in him, he said: "nothing's ever going to be given to you, everything's going to be earned. If you don't go out there and put in the work ... one, you're not going to get the results, but two, and more importantly, you don't deserve it. You need to earn it. ... That defined my career" ([ASAP Sports transcript, March 9, 2022](https://www.asapsports.com/show_conference.php?id=173620)).
 
 It is the same rule both times: work earns results, and results make you deserving. In 2022 the rule explained a career. In 2010 it explained an exemption: "I convinced myself that normal rules didn't apply."
 
@@ -188,13 +205,13 @@ Eldrick Tont "Tiger" Woods was born on December 30, 1975, in Cypress, California
 
 Tiger Woods most likely fits Enneagram Type 3, the Achiever, at medium confidence. How he is seen weighs on him: in 2016, ESPN reported Michael Jordan's worry that Woods "is so haunted by his public shaming that he obsesses over it." Type 8, the Challenger, is the main alternative; Type 5, the Investigator, a serious second.
 
-[Type 3](/enneagram-corner/enneagram-type-3) is organized around being valuable through achievement and the image it earns. Ambition can't settle the question, because an [Eight](/enneagram-corner/enneagram-type-8) (organized around strength and control), a [Five](/enneagram-corner/enneagram-type-5) (privacy and competence) or a [One](/enneagram-corner/enneagram-type-1) (being right) could produce Woods' drive too. They part ways on what a public humiliation does to a man once it is over. An Eight usually stops caring what strangers think; a Five retreats and leaves the commentary unread; a One is tormented more by the wrong than by what is said about it. Jordan's account, six years after the apology, fits none of those.
+[Type 3](/enneagram-corner/enneagram-type-3) is organized around being valuable through achievement and the image it earns. Ambition can't settle the question, because an [Eight](/enneagram-corner/enneagram-type-8) (organized around strength and control), a [Five](/enneagram-corner/enneagram-type-5) (privacy and competence) or a [One](/enneagram-corner/enneagram-type-1) (being right) could produce Woods' drive too. They part ways on what a public humiliation does to a man once it is over. An Eight usually stops caring what strangers think; a Five retreats and leaves the commentary unread; a One is tormented more by the wrong than by what is said about it. Six years later, Michael Jordan still worried about how closely Woods followed the coverage.
 
 This is an interpretation of what Woods and people around him have said publicly, not access to his mind. The case against it is substantial, and some of his behavior fits no type well.
 
 ## "Part sniper"
 
-In the Hall of Fame speech, Woods explained how he got onto the Navy Golf Course as an underage 8-year-old. His mother dropped him at the entrance, and he slipped into a ditch on the side the clubhouse couldn't see. His father, "a former special forces and a Green Beret," had "taught me how to always grab a piece of foliage, cover yourself up, listen for noise. If you hear anybody coming, lay still." The room laughed. "Part sniper." When Earl's cart came by after work, they played until dark ([ASAP Sports, March 9, 2022](http://www.asapsports.com/show_conference.php?id=173620)).
+In the Hall of Fame speech, Woods explained how he got onto the Navy Golf Course as an underage 8-year-old. His mother dropped him at the entrance, and he slipped into a ditch on the side the clubhouse couldn't see. His father, "a former special forces and a Green Beret," had "taught me how to always grab a piece of foliage, cover yourself up, listen for noise. If you hear anybody coming, lay still." The room laughed. "Part sniper." When Earl's cart came by after work, they played until dark ([ASAP Sports, March 9, 2022](https://www.asapsports.com/show_conference.php?id=173620)).
 
 It is a funny story, and an early version of a skill that returns in this profile: staying out of sight until it is time to play.
 
@@ -220,7 +237,7 @@ In 2017 he wrote: "I probably came back too early from some of the surgeries, bu
 
 At 21, burned by a GQ profile that printed jokes he had told in a limousine, he blamed "the motives of certain ambitious writers" ([wire report, March 23, 1997](https://www.spokesman.com/stories/1997/mar/23/tiger-blames-writers-ambition-for-unflattering/)). He became, in Golf Channel's 2022 phrase, "one of the most guarded athletes in history," though a young star with large endorsements had plenty of reasons to go quiet.
 
-Wright Thompson's 2016 ESPN feature, built on interviews with people around Woods, who did not take part, describes the gap. One unnamed friend said: "Frankly, the real Tiger Woods isn't that marketable. There isn't a lot of money to be made off a guy who just wants to be left alone to read a book." Another: "Tiger was a natural introvert, and the financial interest for him to be extroverted really drove a wedge in his personality." When his friend Notah Begay asked about a Halloween costume, Woods texted: "I'm going as a golfer known as Tiger Woods." ([ESPN, April 21, 2016](https://www.espn.com/espn/feature/story/_/id/15278522/how-tiger-woods-lost-way-secret-history-tiger-woods))
+Wright Thompson's 2016 ESPN feature, built on interviews with people around Woods, who did not take part, describes the gap. One unnamed friend said: "Frankly, the real Tiger Woods isn't that marketable. There isn't a lot of money to be made off a guy who just wants to be left alone to read a book." The same friend added, "Tiger was a natural introvert, and the financial interest for him to be extroverted really drove a wedge in his personality." When his friend Notah Begay asked about a Halloween costume, Woods texted: "I'm going as a golfer known as Tiger Woods." ([ESPN, April 21, 2016](https://www.espn.com/espn/feature/story/_/id/15278522/how-tiger-woods-lost-way-secret-history-tiger-woods))
 
 It was a joke, and it was his: the public Tiger Woods as an outfit. Thompson's narration goes further: "it starts to seem like he's doing an impersonation of what he thinks a superstar athlete is supposed to be." That is a reporter's synthesis, and it reads two ways. For a Three, the impersonation is the point, a self assembled to look like success. For a Five, the introvert with a book is the real man and the superstar a costume the money required.
 
@@ -228,7 +245,7 @@ He described his own way with feeling in 2006: "I'm kind of the one who bottles 
 
 ## 2007 to 2010: repairing the picture
 
-In 2007, the National Enquirer obtained photographs of Woods with another woman. The photos never ran. Woods instead appeared on the cover of Men's Fitness with a 12-page story "about his diet, workout regimen and marriage." The New York Post and The Wall Street Journal reported the arrangement after the 2009 scandal broke, and the Enquirer's publisher denied it ([HuffPost](https://www.huffpost.com/entry/tiger-woods-killed-nation_n_396985)). On April 26, 2024, testifying under oath in an unrelated trial, the publisher's former chief executive, David Pecker, said he had bought the photos and buried them in return for Woods appearing in the magazine ([Fox News, April 26, 2024](https://www.foxnews.com/sports/david-pecker-makes-shocking-revelation-about-tiger-woods-sex-scandal-in-ny-v-trump-trial)). There is no public record of what Woods himself said or decided; his representatives may have made the deal. What the record shows is the trade: a published picture of a fit, married man for an unpublished one.
+In 2007, the National Enquirer obtained photographs of Woods with another woman. The photos never ran. Woods instead appeared on the cover of Men's Fitness with a 12-page story "about his diet, workout regimen and marriage." After the scandal broke in 2009, The Wall Street Journal reported that Woods' representatives offered the interview and that Woods agreed to the shoot in exchange for the Enquirer dropping the story. The Journal cited people involved in the deal. The publisher denied the exchange ([HuffPost](https://www.huffpost.com/entry/tiger-woods-killed-nation_n_396985)). On April 25, 2024, the publisher's former chief executive, David Pecker, [testified](https://media-cdn.factba.se/pdf/donald-trump-hush-money-2024-04-25-final.pdf#page=198) that he had bought the rights to the photos to get Woods on the cover. He said he had never intended to run the story. Woods gave no account of his role in those reports. What the record shows is the trade: a published picture of a fit, married man for an unpublished one.
 
 On November 27, 2009, Woods crashed his car outside his home. Five days later he posted a statement that regretted unnamed "transgressions" and set a boundary: privacy was "an important and deep principle," "Personal sins should not require press releases and problems within a family shouldn't have to mean public confessions," and he would "stick to that principle even though it's difficult" ([statement, December 2, 2009](https://www.foxnews.com/entertainment/tiger-woods-statement-full-text.amp)). He had not been true, he wrote, to "the behavior my family deserves." By February, the verb would name what he thought he had earned.
 
@@ -238,7 +255,7 @@ The boundary held nine days. On December 11, after two weeks of reports about wo
 
 The statement owns the behavior plainly. The repair it seeks is in how he is seen, and commercial pressure explains much of that. The self-justification needs more care: it is his account after treatment, read to a room, in treatment's words. A month later he said therapy meant "stripping away denial and rationalization" ([ESPN, March 21, 2010](https://africa.espn.com/golf/news/story?id=5016125)). It may be accurate, or it may be the account therapy taught him to give. Either way, the frame he reached for was results: he had worked hard his entire life, so he deserved it. The rule that built the career had become a license.
 
-Rachel Uchitel, who had an affair with him, gave a harsher reading in HBO's 2021 documentary _Tiger_: "He was sick of trying to hide who he was but he was so scared of the real Tiger not living up to the Tiger that everybody else thinks he is" ([Fox News, January 6, 2021](https://foxnews.com/entertainment/tiger-woods-mistress-rachel-uchitel-speaks-affair-first-meeting-hbo-documentary.amp)). That is her interpretation, from someone with her own reasons to explain the affair. It echoes what unnamed friends told one reporter and Woods' own costume joke: resemblance, not independent proof.
+Rachel Uchitel, who had an affair with him, gave a harsher reading in HBO's 2021 documentary _Tiger_: "He was sick of trying to hide who he was but he was so scared of the real Tiger not living up to the Tiger that everybody else thinks he is" ([Fox News, January 6, 2021](https://foxnews.com/entertainment/tiger-woods-mistress-rachel-uchitel-speaks-affair-first-meeting-hbo-documentary.amp)). That is her interpretation, from someone with her own reasons to explain the affair. Her account echoes what one unnamed friend told Thompson and Woods' own costume joke. The resemblance alone can't establish his motive.
 
 In 2017, in his memoir _The 1997 Masters: My Story_, he wrote of Elin Nordegren: "My dishonesty and selfishness caused her intense pain. My regret will last a lifetime." ([quoted by ESPN, March 22, 2017](https://africa.espn.com/golf/story/_/id/18970847/quick-9-tiger-woods-tells-tale-almost-mythical-first-masters-win))
 
@@ -254,19 +271,19 @@ The 2010 statement also turned to the Buddhism "which my mother taught me at a y
 
 ## Why the Three reading still leads
 
-The obvious test, what he did when the picture and the private reality came apart, can't separate a Three from an Eight on its own. Nothing shows Woods made the 2007 deal. Almost anyone with a marriage and business partners at stake would have asked, as he did in 2010, to be believed in again. And his first response, in December 2009, was a boundary, closer to an Eight holding a line or a Five closing a door. The crisis fits a Three without proving one.
+The obvious test, what he did when the picture and the private reality came apart, can't separate a Three from an Eight on its own. The 2007 deal tells us little about motive. Almost anyone with a marriage and business partners at stake would have asked, as he did in 2010, to be believed in again. And his first response, in December 2009, was a boundary, closer to an Eight holding a line or a Five closing a door. The crisis fits a Three without proving one.
 
-Two things do more work. The first is what being seen costs him privately. Thompson's 2016 feature reports that his friend Michael Jordan "worries that Tiger is so haunted by his public shaming that he obsesses over it, perhaps sitting up in the middle of the night reading all the things people write and say about him." Jordan sometimes calls him "Rabbit Ears," Thompson writes: "He hears everything." "That bothers him more than anything," Jordan said. "It looms. It's in his mind. ... He wants to erase the things that happened." Jordan was speaking six years after the apology. A man who wants the record erased is still living inside other people's picture of him. The limits are real: one friend, relayed and partly paraphrased by one reporter, in a story Woods' camp declined to comment on. Rumination like this also fits a Six's anxiety, or plain shame.
+Two details carry more weight. Thompson writes that Jordan sometimes called Woods "Rabbit Ears." Jordan worried, in Thompson's telling, that Woods might be up at night reading what people said about him. On the subject of old mistakes and lost second chances, Jordan was blunt. "He wants to erase the things that happened." The detail that points toward Three came six years earlier. On his way to Augusta National before the 2010 Masters, Thompson reports, Woods was reading comments online, preoccupied with what people thought. The limits are real: one friend, relayed and partly paraphrased by one reporter, in a story Woods' camp declined to comment on. Rumination like this also fits a Six's anxiety, or plain shame.
 
 The second is how he used the rule. The rule itself proves little: Earl taught it, many athletes share it, and a One or an Eight could hold it as sincerely. His 2022 attack on LIV Golf, a rival league whose players, he said, were "getting paid a lot of money up front," shows only that he means it: "What is the incentive to go out there and earn it in the dirt?" ([GOLF.com, July 12, 2022](https://golf.com/news/tiger-woods-slams-liv-golf-candid-open-presser/)). The telling part is 2010. For a One, deserving is moral and the rules bind tighter on himself; an Eight's appetite rarely needs a ledger. Woods' account turns results into a personal license: he had achieved, so he was owed. That is a Three's arithmetic, even if treatment shaped the telling.
 
 Other evidence cuts the other way. A Three is supposed to dodge visible failure, yet Woods accepted lean public years to rebuild his swing in 1998 and again by 2004, which a One's standard or a Five's mastery explains at least as well. The Eight explanation still answers the 2008 U.S. Open better, and the temper, along with the aloofness people report once a first meeting is over, cuts against a Three's usual polish. That is why confidence is medium.
 
-Type 5 is the serious second. The introvert with a book, the privacy, the secrecy about his swing ("no one knows," he said in 2004), the bottling up: all fit a Five's guarded inner life, and playing the biggest tournaments is simply the job. What weighs against it is appetite and attention. A Five keeps needs small; Woods "deserved to enjoy all the temptations around me." A Five detaches from what strangers think; Jordan worries about a man who can't stop reading it.
+Type 5 is the serious second. The introvert with a book, the privacy, the secrecy about his swing ("no one knows," he said in 2004), the bottling up: all fit a Five's guarded inner life, and playing the biggest tournaments is simply the job. What weighs against it is appetite and attention. Woods said he felt he "deserved to enjoy all the temptations around me." And the man who wanted to be left alone to read a book was also reading strangers' comments on the drive to Augusta.
 
 A [Six](/enneagram-corner/enneagram-type-6), loyal to a father's code and slow to trust, fits the SEAL chapter below, but Sixes are marked by doubt and a search for trusted authority, and Woods answered his doctors with "Ah, I don't know about that." A Seven fits the temptations of 2009, not decades of hands-bleeding practice.
 
-Type 1 is weaker but not ruled out. He spoke of "core values" and judged his swing "by my standard," and a One under strain can grant himself a private exemption, so "normal rules didn't apply" doesn't settle it. Neither does the 2013 Masters, where his own account of dropping "2 yards further back" led to a two-stroke penalty rather than disqualification. He said he would "accept the penalty and respect the Committees' decision" and kept playing ([ESPN, April 13, 2013](https://www.espn.com/golf/masters13/story/_/id/9167230/2013-masters-tiger-penalized-2-strokes-ball-drop-15)). What tips against the One is where the pain lands: a One's torment is usually the inner critic, and Jordan describes torment over what people say.
+Type 1 is weaker but not ruled out. He spoke of "core values" and judged his swing "by my standard," and a One under strain can grant himself a private exemption, so "normal rules didn't apply" doesn't settle it. Neither does the 2013 Masters, where his own account of dropping "2 yards further back" led to a two-stroke penalty rather than disqualification. He said he would "accept the penalty and respect the Committees' decision" and kept playing ([ESPN, April 13, 2013](https://www.espn.com/golf/masters13/story/_/id/9167230/2013-masters-tiger-penalized-2-strokes-ball-drop-15)). Wanting the past back fits a One's inner critic, or ordinary regret. The drive to Augusta and the nickname "Rabbit Ears" point more specifically to his concern with how others saw him.
 
 ## What the type doesn't explain
 
@@ -282,13 +299,15 @@ He has changed his mind, too. In 2013, when Charlie was four, he said that if hi
 
 On May 29, 2017, a little over a month after spinal fusion surgery, Woods was arrested for DUI in Jupiter, Florida. He called it "an unexpected reaction to prescribed medications" and said, "I expect more from myself, too" ([CBS Sports, May 29, 2017](https://www.cbssports.com/golf/news/tiger-woods-claims-dui-charge-due-to-prescribed-medications-not-alcohol)). Toxicology found five drugs, including painkillers, sleep medication and THC. He said he had been treating back pain and sleeplessness on his own, "a mistake to do this without medical assistance," and entered a diversion program; prosecutors said he would plead guilty to reckless driving ([NBC News, August 15, 2017](https://www.nbcnews.com/news/sports/tiger-woods-dui-arrest-golfer-had-five-drugs-system-toxicology-n792856)).
 
-He came back to win the 2019 Masters. After a February 23, 2021, crash near Rancho Palos Verdes, California, which the sheriff attributed to unsafe speed, with no evidence of impairment and no citation ([ESPN, April 7, 2021](https://www.espn.com/golf/story/_/id/31209160/excessive-speed-caused-tiger-woods-suv-crash-sheriff-says)), he said it had been "damn-near there if I was going to walk out of that hospital with one leg." Of 2019, he said: "After my back fusion, I had to climb Mount Everest one more time. I had to do it, and I did. This time around, I don't think I'll have the body to climb Mount Everest, and that's okay." ([GOLF.com, November 29, 2021](https://golf.com/news/tiger-woods-50-50-chance-lose-leg-accident/))
+He came back to win the 2019 Masters. After a February 23, 2021, crash in Rolling Hills Estates, near Los Angeles, which the sheriff attributed to unsafe speed, with no evidence of impairment and no citation ([ESPN, April 7, 2021](https://www.espn.com/golf/story/_/id/31209160/excessive-speed-caused-tiger-woods-suv-crash-sheriff-says)), he said it had been "damn-near there if I was going to walk out of that hospital with one leg." Of 2019, he said: "After my back fusion, I had to climb Mount Everest one more time. I had to do it, and I did. This time around, I don't think I'll have the body to climb Mount Everest, and that's okay." ([GOLF.com, November 29, 2021](https://golf.com/news/tiger-woods-50-50-chance-lose-leg-accident/))
 
 That is the rule loosening, and "had to" is the phrase worth noticing. His behavior kept testing it. He made the cut at the April 2022 Masters, about 14 months after the crash ([Wikipedia](https://en.wikipedia.org/wiki/Tiger_Woods)). In April 2023 he withdrew from the Masters and had ankle fusion surgery, and in March 2025, at 49, he ruptured his left Achilles tendon while ramping up his training ([ESPN, October 12, 2025](https://www.espn.com/golf/story/_/id/44210106/tiger-woods-career-injuries-ruptured-achilles-tendon)). In March 2026 he was competing in TGL, a team league ([Sky Sports, March 25, 2026](https://www.skysports.com/golf/news/13523714/tgl-golf-league-tiger-woods-confirms-comeback-for-jupiter-links-gc-after-los-angeles-gc-win-finals-opener)).
 
 On March 27, 2026, three days after a TGL match, he was arrested on suspicion of DUI after a rollover crash on Jupiter Island, Florida. According to the sheriff's office and the arrest affidavit, his breath test was negative, he refused a urine test and deputies found two hydrocodone pills in his pocket; he told them he had been looking at his phone and changing the radio station ([AP via PGA Tour](https://www.pgatour.com/article/news/latest/2026/03/27/tiger-woods-arrested-dui-after-rollover-car-crash-jupiter-florida); [Fox News](https://www.foxnews.com/sports/tiger-woods-stepping-away-from-golf-seek-treatment-following-dui-arrest.print)). He pleaded not guilty, said he was "stepping away for a period of time to seek treatment and focus on my health" ([PGA Tour, March 31, 2026](https://www.pgatour.com/article/news/latest/2026/03/31/tiger-woods-announces-stepping-away-from-pro-golf-following-car-accident-statement-arrest-masters)), received a judge's permission to be treated abroad and declined the 2027 U.S. Ryder Cup captaincy ([Reuters via Al Jazeera, April 2, 2026](https://www.aljazeera.com/sports/2026/4/2/tiger-woods-declines-2027-ryder-cup-captaincy-can-leave-us-for-treatment)). On September 2, 2026, he pleaded to an amended charge of reckless driving, with a five-year license suspension; outlets differ on whether the plea was guilty or no contest ([ABC News](https://abcnews.com/US/tiger-woods-plea-dui-case-drivers-license-suspended/story?id=136125302); [CBS Sports](https://www.cbssports.com/golf/news/tiger-woods-plea-deal-reckless-driving-dui-florida/)).
 
-Neither arrest is good type evidence. In 2017 he tied his to medication after back surgery; in 2026 his statement named no cause, and the court filing described the treatment only in general terms. His first appearance afterward, on June 23, 2026, as chairman of a PGA Tour committee, was a prepared statement with no questions ([ESPN, June 23, 2026](https://www.espn.com/golf/story/_/id/49155213/tiger-woods-makes-first-public-appearance-dui-arrest)), at a time when his case was pending and silence was ordinary legal caution. By this profile's own test, the 2026 retreat looks as much like a Five's withdrawal as a Three's repair; a return, an open interview about the treatment or a quiet exit could move the reading.
+Neither arrest is good type evidence. In 2017 he tied his to medication after back surgery; in 2026 his statement named no cause, and the court filing described the treatment only in general terms. His first appearance afterward, on June 23, 2026, as chairman of a PGA Tour committee, was a prepared statement with no questions ([ESPN, June 23, 2026](https://www.espn.com/golf/story/_/id/49155213/tiger-woods-makes-first-public-appearance-dui-arrest)), at a time when his case was pending and silence was ordinary legal caution. That silence fits a Five guarding his privacy as easily as a Three guarding his reputation.
+
+On [December 6, 2026](https://www.pgatour.com/article/news/latest/2026/12/06/tiger-woods-finishes-72-holes-for-the-first-time-since-the-2024-masters-hero-world-challenge), Woods finished last at the Hero World Challenge. For the first time since the 2024 Masters, he had walked all 72 holes. This time, finishing was the achievement.
 
 ## A team award
 
