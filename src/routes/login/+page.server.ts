@@ -2,6 +2,7 @@
 import { AuthApiError } from '@supabase/supabase-js';
 import { fail, redirect } from '@sveltejs/kit';
 import { establishSessionFromAuthRedirect } from '$lib/server/authCallback';
+import { googleAuthEnabled } from '$lib/server/googleAuth';
 import { getAccountReturnTo } from '$lib/server/accountReturnTo';
 import { consumeApiRateLimit, resolveRateLimitSubject } from '$lib/server/apiRateLimit';
 import { getAuthProtectionState, recordAuthProtectionEvent } from '$lib/server/authProtection';
@@ -54,6 +55,7 @@ export const load: PageServerLoad = async (event) => {
 
 	return {
 		returnTo,
+		googleEnabled: googleAuthEnabled(event.url),
 		captchaRequired: protectionState.captchaRequired,
 		confirmationError: redirectResult.failed
 	};

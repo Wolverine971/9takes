@@ -165,6 +165,18 @@ describe('registration server analytics', () => {
 		expect(JSON.stringify(payload)).not.toMatch(/email|fingerprint|token|ip_address/i);
 	});
 
+	it('counts a Google signup as confirmed with the same deduplication key', () => {
+		const { properties } = buildRegistrationCompletedPostHogPayload({
+			userId: 'user-123',
+			provider: 'google'
+		});
+		expect(properties).toMatchObject({
+			$insert_id: 'registration_completed:user-123',
+			account_state: 'confirmed',
+			provider: 'google'
+		});
+	});
+
 	it('posts the registration conversion to PostHog', async () => {
 		const fetchImpl = vi.fn().mockResolvedValue({ ok: true, status: 200 });
 

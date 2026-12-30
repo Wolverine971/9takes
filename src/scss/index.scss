@@ -98,6 +98,11 @@
 	--text-soft: #e4dffa;
 	--fill-disabled: #2c2850; /* disabled fills, near-invisible hairlines; never text */
 
+	/* Google Identity light button, reserved for Continue with Google. */
+	--google-sign-in-bg: #fff;
+	--google-sign-in-text: #1f1f1f;
+	--google-sign-in-border: #747775;
+
 	/* Statistics and data moments. Readable as text (7.6:1 on --bg). */
 	--data-accent: #a08cff;
 	--data-wash: rgba(160, 140, 255, 0.16);

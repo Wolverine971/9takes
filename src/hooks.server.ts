@@ -232,7 +232,7 @@ export const handle: Handle = async ({ event, resolve }) => {
 
 	if (
 		user ||
-		/^(?:\/admin|\/account|\/login|\/register|\/resetPassword|\/forgotPassword|\/api\/auth-shell)(?:\/|$)/.test(
+		/^(?:\/admin|\/account|\/login|\/register|\/auth\/google|\/resetPassword|\/forgotPassword|\/api\/auth-shell)(?:\/|$)/.test(
 			event.url.pathname
 		)
 	) {
@@ -253,6 +253,9 @@ export const handle: Handle = async ({ event, resolve }) => {
 	// Apply Supabase's private cache headers last, after editorial cache policy.
 	for (const [name, value] of authResponseHeaders) {
 		response.headers.set(name, value);
+	}
+	if (event.url.pathname === '/auth/google/callback') {
+		response.headers.set('Referrer-Policy', 'no-referrer');
 	}
 	applySecurityHeaders(response.headers);
 

@@ -35,6 +35,7 @@ type CaptureOptions = {
 };
 
 type RegistrationCompletedContext = {
+	provider?: 'google';
 	userId: string;
 	enneagramType?: number | null;
 };
@@ -161,7 +162,8 @@ export function buildRegistrationCompletedPostHogPayload(context: RegistrationCo
 		$process_person_profile: true,
 		$insert_id: `registration_completed:${context.userId}`,
 		flow: 'register',
-		account_state: 'pending_confirmation',
+		account_state: context.provider === 'google' ? 'confirmed' : 'pending_confirmation',
+		...(context.provider && { provider: context.provider }),
 		has_enneagram_type: context.enneagramType != null,
 		server_confirmed: true
 	};

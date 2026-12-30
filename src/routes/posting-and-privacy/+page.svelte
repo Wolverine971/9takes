@@ -20,6 +20,7 @@
 	<nav aria-label="On this page">
 		<a href="#public-answers">Public answers</a>
 		<a href="#editing-and-removal">Editing &amp; removal</a>
+		<a href="#google">Google sign-in</a>
 		<a href="#browser-data">Browser data</a>
 		<a href="#community-guidelines">Community guidelines</a>
 	</nav>
@@ -68,6 +69,22 @@
 		<p>
 			Live community answers and AI-written examples are labeled separately. The examples are
 			possible ways to see a situation, not a personality assessment of you or anyone you describe.
+		</p>
+	</section>
+
+	<section id="google" aria-labelledby="google-title">
+		<h2 id="google-title">Signing in with Google</h2>
+		<p>
+			If you choose Google, Google shares your account ID, email address and basic profile
+			(including your name and photo) with 9takes through Supabase, our sign-in provider. We use
+			these details to create or find your account and sign you in. Your Google name, photo and
+			email address are not shown with your answers.
+		</p>
+		<p>
+			We use your email for account messages, including a welcome email when you join. Google
+			sign-in does not give us access to your inbox, contacts or Drive. To ask about your account or
+			request deletion of your data, email
+			<a href="mailto:usersup@9takes.com">usersup@9takes.com</a>.
 		</p>
 	</section>
 

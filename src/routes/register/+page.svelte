@@ -2,7 +2,7 @@
 <script lang="ts">
 	import { enhance } from '$app/forms';
 	import { goto, invalidateAll } from '$app/navigation';
-	import { fade, fly } from 'svelte/transition';
+	import AuthCard from '$lib/components/molecules/AuthCard.svelte';
 	import { onMount, tick, untrack } from 'svelte';
 	import { browser } from '$app/environment';
 	import { resolve } from '$app/paths';
@@ -166,22 +166,14 @@
 	/>
 </svelte:head>
 
-<div class="auth-container" in:fade={{ duration: 300 }}>
-	<h1 class="auth-title" in:fly={{ y: -20, duration: 300, delay: 150 }}>Sign up</h1>
-	<p class="auth-lede" in:fly={{ y: -12, duration: 300, delay: 180 }}>
-		Answering stays anonymous, no account needed. An account keeps your takes, your type, and the
-		questions you follow in one place.
-	</p>
-	<p class="auth-switch" in:fly={{ y: -12, duration: 300, delay: 200 }}>
-		Already have an account? <a href={resolve('/login')}>Log in</a>
-	</p>
-	<form
-		action="?/register"
-		method="POST"
-		class="auth-form"
-		use:enhance={handleSubmit}
-		in:fly={{ y: 20, duration: 300, delay: 300 }}
-	>
+<AuthCard
+	flow="register"
+	googleEnabled={data.googleEnabled}
+	returnTo={data.returnTo}
+	{loading}
+	{enneagram}
+>
+	<form action="?/register" method="POST" class="auth-form" use:enhance={handleSubmit}>
 		<Field for="email" label="Email" required>
 			<Input
 				type="email"
@@ -205,10 +197,10 @@
 				aria-describedby="password-requirements"
 			/>
 			<ul id="password-requirements" class="password-hints" aria-label="Password requirements">
-				<li class:met={passwordChecks.length}>8+ characters</li>
-				<li class:met={passwordChecks.upper}>uppercase</li>
-				<li class:met={passwordChecks.lower}>lowercase</li>
-				<li class:met={passwordChecks.number}>number</li>
+				<li class={{ met: passwordChecks.length }}>8+ characters</li>
+				<li class={{ met: passwordChecks.upper }}>uppercase</li>
+				<li class={{ met: passwordChecks.lower }}>lowercase</li>
+				<li class={{ met: passwordChecks.number }}>number</li>
 			</ul>
 		</Field>
 		<Field for="enneagram" label="Enneagram type" optional>
@@ -218,7 +210,7 @@
 					<option value={String(type)}>Type {type}</option>
 				{/each}
 			</Select>
-			<p class="type-help">Optional. Add it now so your future takes can carry the right lens.</p>
+			<p class="type-help">You can change this later in your account.</p>
 		</Field>
 
 		{#if formError}
@@ -247,61 +239,14 @@
 			Sign up
 		</Button>
 	</form>
-	<div class="forgot-link" in:fly={{ y: 20, duration: 300, delay: 450 }}>
-		<a href={resolve('/forgotPassword')}>Forgot Password?</a>
-	</div>
-</div>
+</AuthCard>
 
 <style lang="scss">
-	.auth-container {
-		max-width: 400px;
-		margin: 3rem auto;
-		padding: 2rem;
-		background: var(--surface);
-		border: 1px solid var(--rule-solid);
-		border-radius: 1rem;
-		box-shadow: var(--shadow-lg);
-	}
-
-	.auth-title {
-		text-align: center;
-		margin-bottom: 0.5rem;
-		font-size: 1.8rem;
-		font-weight: bold;
-		color: var(--text);
-	}
-
-	.auth-lede {
-		margin: 0 auto 0.5rem;
-		max-width: 26rem;
-		text-align: center;
-		color: var(--text-muted);
-		font-size: 0.95rem;
-		line-height: 1.5;
-	}
-
-	.auth-switch {
-		margin: 0 0 2rem;
-		text-align: center;
-		color: var(--text-muted);
-		font-size: 0.95rem;
-
-		a {
-			color: var(--highlight);
-			font-weight: 700;
-			text-decoration: none;
-			transition: color 0.2s ease;
-
-			&:hover {
-				color: var(--highlight-deep);
-			}
-		}
-	}
-
 	.auth-form {
 		display: flex;
 		flex-direction: column;
-		gap: 1.5rem;
+		gap: 1rem;
+		text-align: left;
 	}
 
 	.password-hints {
@@ -327,6 +272,13 @@
 		}
 	}
 
+	@media (max-width: 400px) {
+		.password-hints {
+			display: grid;
+			grid-template-columns: 1fr 1fr;
+		}
+	}
+
 	.type-help {
 		margin: 0.45rem 0 0;
 		color: var(--text-faint);
@@ -341,33 +293,5 @@
 		background: color-mix(in srgb, var(--error) 10%, transparent);
 		border: 1px solid color-mix(in srgb, var(--error) 28%, transparent);
 		border-radius: 0.625rem;
-	}
-
-	.forgot-link {
-		text-align: center;
-		margin-top: 1.5rem;
-
-		a {
-			color: var(--highlight);
-			text-decoration: none;
-			font-size: 0.9rem;
-			transition: all 0.3s ease;
-
-			&:hover {
-				color: var(--text);
-				text-decoration: underline;
-			}
-		}
-	}
-
-	@media (max-width: 480px) {
-		.auth-container {
-			margin: 1rem auto;
-			padding: 1.5rem;
-		}
-
-		.auth-title {
-			font-size: 1.5rem;
-		}
 	}
 </style>

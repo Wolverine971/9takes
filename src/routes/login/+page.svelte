@@ -3,10 +3,9 @@
 	import { applyAction, enhance } from '$app/forms';
 	import { browser } from '$app/environment';
 	import { onMount, tick, untrack } from 'svelte';
-	import { fade, fly } from 'svelte/transition';
+	import AuthCard from '$lib/components/molecules/AuthCard.svelte';
 	import { notifications } from '$lib/components/molecules/notifications';
 	import { invalidateAll } from '$app/navigation';
-	import { resolve } from '$app/paths';
 	import type { SubmitFunction } from '@sveltejs/kit';
 	import { PUBLIC_RECAPTCHA_SITE_KEY } from '$env/static/public';
 	import { Button, Field, Input } from '$lib/components/atoms';
@@ -141,18 +140,7 @@
 	/>
 </svelte:head>
 
-<div class="container" in:fade={{ duration: 300 }}>
-	<h1 class="title" in:fly={{ y: -20, duration: 300, delay: 150 }}>Log in</h1>
-	<p class="auth-lede" in:fly={{ y: -12, duration: 300, delay: 180 }}>
-		Back to your takes and the questions you follow.
-	</p>
-	<p class="auth-switch" in:fly={{ y: -12, duration: 300, delay: 200 }}>
-		Don't have an account? <a href="/register">Sign up</a>
-	</p>
-	<p class="auth-note" in:fly={{ y: -12, duration: 300, delay: 220 }}>
-		Answering a question needs no account. Only asking one does.
-		<a href={resolve('/questions')}>Answer one now</a>
-	</p>
+<AuthCard flow="login" googleEnabled={data.googleEnabled} returnTo={data.returnTo} {loading}>
 	{#if data.confirmationError}
 		<div class="confirm-error" role="alert">
 			That link has expired or was already used. Each link works once. If it came from your
@@ -165,7 +153,6 @@
 		method="POST"
 		class="auth-form"
 		use:enhance={handleSubmit}
-		in:fly={{ y: 20, duration: 300, delay: 300 }}
 	>
 		<input type="hidden" name="returnTo" value={data.returnTo ?? ''} />
 		<Field for="email" label="Email" required>
@@ -197,74 +184,13 @@
 				<div bind:this={captchaContainer}></div>
 			</CaptchaFrame>
 		{/if}
-		<Button type="submit" variant="primary" size="lg" fullWidth {loading} class="mt-4">
+		<Button type="submit" variant="primary" size="lg" fullWidth {loading} class="mt-2">
 			Log in
 		</Button>
 	</form>
-	<div class="forgot-password" in:fly={{ y: 20, duration: 300, delay: 450 }}>
-		<a href="/forgotPassword">Forgot Password?</a>
-	</div>
-</div>
+</AuthCard>
 
 <style lang="scss">
-	.container {
-		max-width: 400px;
-		margin: 3rem auto;
-		padding: 2rem;
-		background: var(--surface);
-		border: 1px solid var(--rule-solid);
-		border-radius: 1rem;
-		box-shadow: var(--shadow-lg);
-		min-height: auto;
-	}
-
-	.title {
-		text-align: center;
-		margin-bottom: 0.5rem;
-		font-size: 1.8rem;
-		font-weight: bold;
-		color: var(--text);
-	}
-
-	.auth-lede {
-		margin: 0 0 0.5rem;
-		text-align: center;
-		color: var(--text-muted);
-		font-size: 0.95rem;
-	}
-
-	.auth-switch {
-		margin: 0 0 0.75rem;
-		text-align: center;
-		color: var(--text-muted);
-		font-size: 0.95rem;
-
-		a {
-			color: var(--highlight);
-			font-weight: 700;
-			text-decoration: none;
-			transition: color 0.2s ease;
-
-			&:hover {
-				color: var(--highlight-deep);
-			}
-		}
-	}
-
-	.auth-note {
-		margin: 0 0 2rem;
-		text-align: center;
-		color: var(--text-muted);
-		font-size: var(--font-size-sm);
-
-		a {
-			color: var(--highlight);
-			font-weight: 600;
-			text-decoration: underline;
-			text-underline-offset: 3px;
-		}
-	}
-
 	.confirm-error {
 		margin-bottom: 1.5rem;
 		padding: 0.75rem 0.9rem;
@@ -278,7 +204,8 @@
 	.auth-form {
 		display: flex;
 		flex-direction: column;
-		gap: 1.5rem;
+		gap: 1rem;
+		text-align: left;
 	}
 
 	.form-error {
@@ -288,33 +215,5 @@
 		background: color-mix(in srgb, var(--error) 10%, transparent);
 		border: 1px solid color-mix(in srgb, var(--error) 28%, transparent);
 		border-radius: 0.625rem;
-	}
-
-	.forgot-password {
-		text-align: center;
-		margin-top: 1.5rem;
-
-		a {
-			color: var(--highlight);
-			text-decoration: none;
-			font-size: 0.9rem;
-			transition: all 0.3s ease;
-
-			&:hover {
-				color: var(--text);
-				text-decoration: underline;
-			}
-		}
-	}
-
-	@media (max-width: 480px) {
-		.container {
-			margin: 1rem auto;
-			padding: 1.5rem;
-		}
-
-		.title {
-			font-size: 1.5rem;
-		}
 	}
 </style>

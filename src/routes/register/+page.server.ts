@@ -6,12 +6,9 @@ import { consumeApiRateLimit, resolveRateLimitSubject } from '$lib/server/apiRat
 import { getAuthProtectionState, recordAuthProtectionEvent } from '$lib/server/authProtection';
 import { logger } from '$lib/utils/logger';
 import { verifyRecaptcha, isHoneypotTriggered } from '$lib/utils/recaptcha';
-import {
-	safelyEnrollUserInWelcomeSequence,
-	safelyProcessWelcomeSequenceEnrollmentNow
-} from '$lib/server/welcomeSequenceGuards';
-import { captureRegistrationCompleted } from '$lib/server/posthogCapture';
-import { getSupabaseAdminClient } from '$lib/server/supabaseAdmin';
+import { completeRegistration } from '$lib/server/completeRegistration';
+import { googleAuthEnabled } from '$lib/server/googleAuth';
+import { getAccountReturnTo } from '$lib/server/accountReturnTo';
 import { z } from 'zod';
 
 // Validation schema
@@ -49,6 +46,8 @@ export const load: PageServerLoad = async (event) => {
 	});
 
 	return {
+		googleEnabled: googleAuthEnabled(event.url),
+		returnTo: getAccountReturnTo(event.url.searchParams.get('returnTo')),
 		captchaRequired: protectionState.captchaRequired
 	};
 };
@@ -56,7 +55,6 @@ export const load: PageServerLoad = async (event) => {
 export const actions: Actions = {
 	register: async ({ request, locals, getClientAddress, url }) => {
 		const clientIP = getClientAddress();
-		let normalizedEmail = '';
 
 		try {
 			// Counted and checked in one statement, so simultaneous attempts from one
@@ -75,7 +73,6 @@ export const actions: Actions = {
 			const formData = await request.formData();
 			const body = Object.fromEntries(formData);
 			const rawEmail = typeof body.email === 'string' ? body.email : '';
-			normalizedEmail = rawEmail.trim().toLowerCase();
 
 			// Check honeypot field first (bots will fill this)
 			const honeypot = formData.get('form_extra') as string | null;
@@ -84,7 +81,7 @@ export const actions: Actions = {
 					flow: 'register',
 					outcome: 'honeypot',
 					ipAddress: clientIP,
-					identifier: normalizedEmail
+					identifier: rawEmail.trim().toLowerCase()
 				});
 				logger.warn('Honeypot triggered on registration', {
 					email: body.email
@@ -99,7 +96,7 @@ export const actions: Actions = {
 			const enneagramType = validatedData.enneagram
 				? Number.parseInt(validatedData.enneagram, 10)
 				: null;
-			normalizedEmail = email.trim().toLowerCase();
+			const normalizedEmail = email.trim().toLowerCase();
 			const protectionState = await getAuthProtectionState({
 				flow: 'register',
 				ipAddress: clientIP,
@@ -197,48 +194,13 @@ export const actions: Actions = {
 			const isExistingConfirmedUser =
 				Array.isArray(signUpData.user?.identities) && signUpData.user.identities.length === 0;
 
-			if (!isExistingConfirmedUser) {
-				const newUserId = signUpData.user?.id;
-				// Profile fields are only written for an account this request created.
-				if (newUserId && enneagramType && wasCreatedByThisRequest(signUpData.user?.created_at)) {
-					const admin = getSupabaseAdminClient();
-					const { error: profileTypeError } = await admin
-						.from('profiles')
-						.update({ enneagram: String(enneagramType) })
-						.eq('id', newUserId);
-					if (profileTypeError) {
-						logger.warn('Failed to save registration Enneagram type', {
-							userId: newUserId,
-							error: profileTypeError
-						});
-					}
-				}
-				const enrollmentId = await safelyEnrollUserInWelcomeSequence({
-					userId: newUserId,
+			if (!isExistingConfirmedUser && signUpData.user?.id) {
+				await completeRegistration({
+					userId: signUpData.user.id,
 					email: normalizedEmail,
-					onError: (sequenceError) => {
-						logger.error('Failed to enroll user in welcome sequence', sequenceError as Error, {
-							email: normalizedEmail,
-							userId: newUserId
-						});
-					}
+					enneagramType,
+					saveType: wasCreatedByThisRequest(signUpData.user.created_at)
 				});
-				await safelyProcessWelcomeSequenceEnrollmentNow({
-					enrollmentId,
-					onError: (sequenceError) => {
-						logger.error('Failed to send initial welcome sequence email', sequenceError as Error, {
-							email: normalizedEmail,
-							userId: newUserId,
-							enrollmentId
-						});
-					}
-				});
-				if (newUserId) {
-					await captureRegistrationCompleted({
-						userId: newUserId,
-						enneagramType
-					});
-				}
 			}
 
 			await recordAuthProtectionEvent({
