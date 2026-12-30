@@ -11,7 +11,7 @@
 	import { resolve } from '$app/paths';
 	import { Check, QrCode, Share2 } from '@lucide/svelte';
 	import { qrCodeDataUrl } from '$lib/browser/qrCode';
-	import { Button } from '$lib/components/atoms';
+	import { Button, IconSwap } from '$lib/components/atoms';
 	import { capture } from '$lib/analytics/posthog';
 	import {
 		buildQuestionInviteUrl,
@@ -248,11 +248,10 @@
 </script>
 
 {#snippet shareIcon()}
-	{#if shareMethod}
-		<Check size={18} aria-hidden="true" />
-	{:else}
-		<Share2 size={18} aria-hidden="true" />
-	{/if}
+	<IconSwap>
+		<Check size={18} data-active={!!shareMethod} />
+		<Share2 size={18} data-active={!shareMethod} />
+	</IconSwap>
 {/snippet}
 
 <section class="invite-card" aria-labelledby={titleId}>

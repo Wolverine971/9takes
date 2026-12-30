@@ -704,9 +704,10 @@
 			</div>
 		{/if}
 
+		<!-- Apply route padding immediately so Back measures the destination layout. -->
 		<main
 			id="main-content"
-			class="relative flex w-full flex-1 flex-col {isAdminPage
+			class="relative flex w-full flex-1 flex-col transition-none {isAdminPage
 				? ''
 				: 'overflow-visible p-2 md:p-4'}"
 			class:max-w-4xl={shouldShowMaxWidth}

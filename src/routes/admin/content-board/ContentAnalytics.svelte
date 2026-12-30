@@ -1,5 +1,7 @@
 <!-- src/routes/admin/content-board/ContentAnalytics.svelte -->
 <script lang="ts">
+	import SortArrow from '$lib/components/admin/SortArrow.svelte';
+	import IconSwap from '$lib/components/atoms/IconSwap.svelte';
 	import { onMount } from 'svelte';
 	import { slide } from 'svelte/transition';
 	import { SvelteSet } from 'svelte/reactivity';
@@ -339,7 +341,8 @@
 	});
 
 	// Sort handlers
-	function toggleSort(tab: 'crosslinks' | 'length' | 'recency' | 'seo', field: string) {
+	type SortTab = 'crosslinks' | 'length' | 'recency' | 'seo';
+	function toggleSort(tab: SortTab, field: string) {
 		if (tab === 'crosslinks') {
 			if (crosslinkSort.field === field) {
 				crosslinkSort.order = crosslinkSort.order === 'desc' ? 'asc' : 'desc';
@@ -367,19 +370,6 @@
 		}
 	}
 
-	function getSortIndicator(
-		tab: 'crosslinks' | 'length' | 'recency' | 'seo',
-		field: string
-	): string {
-		let sort;
-		if (tab === 'crosslinks') sort = crosslinkSort;
-		else if (tab === 'length') sort = lengthSort;
-		else if (tab === 'seo') sort = seoSort;
-		else sort = recencySort;
-		if (sort.field !== field) return '';
-		return sort.order === 'desc' ? ' ↓' : ' ↑';
-	}
-
 	function formatDate(dateStr: string): string {
 		if (!dateStr) return 'N/A';
 		return new Date(dateStr).toLocaleDateString();
@@ -397,6 +387,24 @@
 		}
 	}
 </script>
+
+{#snippet sortHeader(tab: SortTab, field: string, label: string, classes: string)}
+	{@const sort = {
+		crosslinks: crosslinkSort,
+		length: lengthSort,
+		recency: recencySort,
+		seo: seoSort
+	}[tab]}
+	{@const direction = sort.field === field ? sort.order : null}
+	<th
+		class="sortable {classes}"
+		aria-sort={direction === 'asc' ? 'ascending' : direction === 'desc' ? 'descending' : 'none'}
+		onclick={() => toggleSort(tab, field)}
+	>
+		{label}
+		<SortArrow {direction} />
+	</th>
+{/snippet}
 
 <div class="analytics-container">
 	<!-- Summary Stats -->
@@ -492,21 +500,9 @@
 						<tr>
 							<th>Person</th>
 							<th class="hide-mobile">Type</th>
-							<th
-								class="sortable numeric"
-								onclick={() => toggleSort('crosslinks', 'incomingLinks')}
-							>
-								Incoming{getSortIndicator('crosslinks', 'incomingLinks')}
-							</th>
-							<th
-								class="sortable numeric"
-								onclick={() => toggleSort('crosslinks', 'outgoingLinks')}
-							>
-								Outgoing{getSortIndicator('crosslinks', 'outgoingLinks')}
-							</th>
-							<th class="sortable numeric" onclick={() => toggleSort('crosslinks', 'totalLinks')}>
-								Total{getSortIndicator('crosslinks', 'totalLinks')}
-							</th>
+							{@render sortHeader('crosslinks', 'incomingLinks', 'Incoming', 'numeric')}
+							{@render sortHeader('crosslinks', 'outgoingLinks', 'Outgoing', 'numeric')}
+							{@render sortHeader('crosslinks', 'totalLinks', 'Total', 'numeric')}
 							<th class="actions-col">Action</th>
 						</tr>
 					</thead>
@@ -556,15 +552,8 @@
 						<tr>
 							<th>Person</th>
 							<th class="hide-mobile">Type</th>
-							<th class="sortable numeric" onclick={() => toggleSort('length', 'wordCount')}>
-								Words{getSortIndicator('length', 'wordCount')}
-							</th>
-							<th
-								class="sortable numeric hide-mobile-sm"
-								onclick={() => toggleSort('length', 'charCount')}
-							>
-								Chars{getSortIndicator('length', 'charCount')}
-							</th>
+							{@render sortHeader('length', 'wordCount', 'Words', 'numeric')}
+							{@render sortHeader('length', 'charCount', 'Chars', 'numeric hide-mobile-sm')}
 							<th class="hide-tablet">Quality</th>
 							<th class="actions-col">Action</th>
 						</tr>
@@ -621,12 +610,8 @@
 						<tr>
 							<th>Person</th>
 							<th class="hide-mobile">Type</th>
-							<th class="sortable hide-mobile-sm" onclick={() => toggleSort('recency', 'lastmod')}>
-								Last Modified{getSortIndicator('recency', 'lastmod')}
-							</th>
-							<th class="sortable numeric" onclick={() => toggleSort('recency', 'daysSinceUpdate')}>
-								Days Ago{getSortIndicator('recency', 'daysSinceUpdate')}
-							</th>
+							{@render sortHeader('recency', 'lastmod', 'Last Modified', 'hide-mobile-sm')}
+							{@render sortHeader('recency', 'daysSinceUpdate', 'Days Ago', 'numeric')}
 							<th>Status</th>
 							<th class="actions-col">Action</th>
 						</tr>
@@ -677,18 +662,11 @@
 						<tr>
 							<th>Person</th>
 							<th class="hide-mobile">Type</th>
-							<th
-								class="sortable hide-mobile-sm numeric"
-								onclick={() => toggleSort('seo', 'titleLength')}
-							>
-								Title{getSortIndicator('seo', 'titleLength')}
-							</th>
+							{@render sortHeader('seo', 'titleLength', 'Title', 'hide-mobile-sm numeric')}
 							<th class="hide-tablet numeric">Desc</th>
 							<th class="hide-mobile-sm">Social</th>
 							<th class="hide-tablet">Wiki</th>
-							<th class="sortable numeric" onclick={() => toggleSort('seo', 'seoScore')}>
-								Score{getSortIndicator('seo', 'seoScore')}
-							</th>
+							{@render sortHeader('seo', 'seoScore', 'Score', 'numeric')}
 							<th class="actions-col">Action</th>
 						</tr>
 					</thead>
@@ -769,6 +747,7 @@
 							>
 								<button
 									class="type-header"
+									aria-expanded={expandedTypes.has(item.type)}
 									onclick={() => toggleTypeExpanded(item.type)}
 									disabled={item.total === 0}
 								>
@@ -788,7 +767,12 @@
 											{item.avgHealth}
 										</span>
 									{/if}
-									<span class="expand-icon">{expandedTypes.has(item.type) ? '▼' : '▶'}</span>
+									<span class="expand-icon"
+										><IconSwap>
+											<span data-active={expandedTypes.has(item.type)}>▼</span>
+											<span data-active={!expandedTypes.has(item.type)}>▶</span>
+										</IconSwap></span
+									>
 								</button>
 								{#if expandedTypes.has(item.type) && item.total > 0}
 									<div class="type-details" transition:slide={{ duration: 150 }}>

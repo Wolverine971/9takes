@@ -25,6 +25,7 @@
 	//   <Button variant="primary" fullWidth>Continue →</Button>
 	//   <Button icon={leadingIcon}>With icon</Button>          // optional snippets
 	import type { Snippet } from 'svelte';
+	import IconSwap from './IconSwap.svelte';
 
 	// `action` is mint: the one thing to do in view (Cold Light rations it to about one per screen).
 	type Variant = 'primary' | 'secondary' | 'ghost' | 'danger' | 'action';
@@ -50,7 +51,7 @@
 	let {
 		variant = 'primary',
 		size = 'md',
-		loading = false,
+		loading,
 		fullWidth = false,
 		href,
 		icon,
@@ -63,7 +64,7 @@
 		...rest
 	}: Props = $props();
 
-	const isDisabled = $derived(disabled || loading);
+	const isDisabled = $derived(disabled || !!loading);
 
 	const klass = $derived(
 		[
@@ -79,6 +80,33 @@
 	);
 </script>
 
+{#snippet buttonIcon(glyph: Snippet)}
+	{#if loading === undefined}
+		<span class="btn-icon">{@render glyph()}</span>
+	{:else}
+		<IconSwap>
+			<span class="btn-icon" data-active={!loading}>{@render glyph()}</span>
+			<span class="btn-spinner" data-active={loading}></span>
+		</IconSwap>
+	{/if}
+{/snippet}
+
+{#snippet contents()}
+	{#if icon}
+		{@render buttonIcon(icon)}
+	{:else if loading && !iconRight}
+		<span class="btn-spinner" aria-hidden="true"></span>
+	{/if}
+	{#if children}
+		<span class="btn-label">{@render children()}</span>
+	{/if}
+	{#if iconRight && !icon}
+		{@render buttonIcon(iconRight)}
+	{:else if iconRight && !loading}
+		<span class="btn-icon">{@render iconRight()}</span>
+	{/if}
+{/snippet}
+
 {#if href}
 	<a
 		{href}
@@ -88,17 +116,7 @@
 		tabindex={isDisabled ? -1 : undefined}
 		{...rest}
 	>
-		{#if loading}
-			<span class="btn-spinner" aria-hidden="true"></span>
-		{:else if icon}
-			<span class="btn-icon">{@render icon()}</span>
-		{/if}
-		{#if children}
-			<span class="btn-label">{@render children()}</span>
-		{/if}
-		{#if iconRight && !loading}
-			<span class="btn-icon">{@render iconRight()}</span>
-		{/if}
+		{@render contents()}
 	</a>
 {:else}
 	<button
@@ -109,17 +127,7 @@
 		{onclick}
 		{...rest}
 	>
-		{#if loading}
-			<span class="btn-spinner" aria-hidden="true"></span>
-		{:else if icon}
-			<span class="btn-icon">{@render icon()}</span>
-		{/if}
-		{#if children}
-			<span class="btn-label">{@render children()}</span>
-		{/if}
-		{#if iconRight && !loading}
-			<span class="btn-icon">{@render iconRight()}</span>
-		{/if}
+		{@render contents()}
 	</button>
 {/if}
 
@@ -232,7 +240,7 @@
 		}
 	}
 
-	/* loading state — spinner replaces leading icon, label dims slightly */
+	/* Keep the spinner on the same side as the icon it replaces. */
 	.btn--loading .btn-label {
 		opacity: 0.85;
 	}

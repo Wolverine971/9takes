@@ -101,6 +101,8 @@ export type ActivityPage<Row, PageData> = {
 	error: unknown;
 	/** This page's rows, in activity order, each with `last_take_at`. */
 	questions: Array<Row & { last_take_at: string | null }>;
+	/** Also available to the server to refresh previously loaded rows on Back. */
+	archive: Array<Row & { last_take_at: string | null }>;
 	hasMore: boolean;
 };
 
@@ -122,7 +124,7 @@ export async function loadQuestionsByActivity<
 		p_offset: 0,
 		p_category_id: options.categoryId ?? undefined
 	});
-	if (error) return { pageData: null, error, questions: [], hasMore: false };
+	if (error) return { pageData: null, error, questions: [], archive: [], hasMore: false };
 
 	const pageData = (data ?? null) as PageData | null;
 	const all = pageData?.questions ?? [];
@@ -138,6 +140,7 @@ export async function loadQuestionsByActivity<
 		pageData,
 		error: null,
 		questions: ordered.slice(start, start + perPage),
+		archive: ordered,
 		hasMore: ordered.length > start + perPage
 	};
 }

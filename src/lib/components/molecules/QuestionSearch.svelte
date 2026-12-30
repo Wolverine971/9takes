@@ -16,7 +16,7 @@
 </script>
 
 <script lang="ts">
-	import { Spinner } from '$lib/components/atoms';
+	import { IconSwap, Spinner } from '$lib/components/atoms';
 
 	interface Props {
 		placeholder?: string;
@@ -106,22 +106,26 @@
 			class="search-input"
 		/>
 
-		{#if loading}
-			<div class="loading-indicator">
-				<Spinner size="xs" label="Searching questions" />
-			</div>
-		{:else if searchTerm}
+		{#if loading || searchTerm}
 			<button
 				type="button"
 				class="clear-button"
+				disabled={loading}
+				aria-hidden={loading}
 				onclick={() => {
 					searchTerm = '';
 					isOpen = false;
 				}}
 				aria-label="Clear search"
 			>
-				×
+				<IconSwap>
+					<span data-active={!loading}>×</span>
+					<span class="search-spinner" data-active={loading}><Spinner size="xs" decorative /></span>
+				</IconSwap>
 			</button>
+			{#if loading}
+				<span class="sr-only" role="status">Searching questions</span>
+			{/if}
 		{/if}
 	</div>
 
@@ -168,22 +172,28 @@
 		}
 	}
 
-	.loading-indicator,
 	.clear-button {
 		position: absolute;
 		right: 0.75rem;
-	}
-
-	.clear-button {
+		display: inline-flex;
+		align-items: center;
 		background: none;
 		border: none;
 		cursor: pointer;
 		color: var(--text-faint);
 		font-size: 1.25rem;
 
-		&:hover {
+		&:disabled {
+			cursor: wait;
+		}
+
+		&:hover:not(:disabled) {
 			color: var(--text, var(--text));
 		}
+	}
+
+	.search-spinner {
+		display: flex;
 	}
 
 	.results-list {

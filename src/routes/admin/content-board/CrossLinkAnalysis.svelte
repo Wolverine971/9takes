@@ -1,5 +1,6 @@
 <!-- src/routes/admin/content-board/CrossLinkAnalysis.svelte -->
 <script lang="ts">
+	import IconSwap from '$lib/components/atoms/IconSwap.svelte';
 	import { slide } from 'svelte/transition';
 
 	interface CrossLinkItem {
@@ -102,19 +103,25 @@
 			class="refresh-btn"
 			onclick={fetchCrosslinks}
 			disabled={loading || !blogId}
+			aria-label="Refresh cross-link data"
 			title="Refresh cross-link data"
 		>
-			{#if loading}
-				<svg class="spinner" viewBox="0 0 24 24">
+			<IconSwap>
+				<svg data-active={loading} class="spinner" viewBox="0 0 24 24">
 					<circle cx="12" cy="12" r="10" stroke="currentColor" stroke-width="2" fill="none" />
 				</svg>
-			{:else}
-				<svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+				<svg
+					data-active={!loading}
+					viewBox="0 0 24 24"
+					fill="none"
+					stroke="currentColor"
+					stroke-width="2"
+				>
 					<path
 						d="M4 4v5h.582m15.356 2A8.001 8.001 0 004.582 9m0 0H9m11 11v-5h-.581m0 0a8.003 8.003 0 01-15.357-2m15.357 2H15"
 					/>
 				</svg>
-			{/if}
+			</IconSwap>
 		</button>
 	</div>
 

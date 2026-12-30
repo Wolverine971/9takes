@@ -1,5 +1,6 @@
 <!-- src/routes/admin/brand/CopyButton.svelte -->
 <script lang="ts">
+	import IconSwap from '$lib/components/atoms/IconSwap.svelte';
 	import { Check, Copy } from '@lucide/svelte';
 
 	let {
@@ -29,13 +30,11 @@
 	onclick={copy}
 	aria-label={compact ? `${label}: ${text.slice(0, 60)}` : undefined}
 >
-	{#if copied}
-		<Check size={14} aria-hidden="true" />
-		{#if !compact}Copied{/if}
-	{:else}
-		<Copy size={14} aria-hidden="true" />
-		{#if !compact}{label}{/if}
-	{/if}
+	<IconSwap>
+		<Check size={14} data-active={copied} />
+		<Copy size={14} data-active={!copied} />
+	</IconSwap>
+	{#if !compact}{copied ? 'Copied' : label}{/if}
 </button>
 
 <style>

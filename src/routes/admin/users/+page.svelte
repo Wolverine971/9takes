@@ -1,5 +1,6 @@
 <!-- src/routes/admin/users/+page.svelte -->
 <script lang="ts">
+	import SortArrow from '$lib/components/admin/SortArrow.svelte';
 	import type { PageData } from './$types';
 	import Modal, { getModal } from '$lib/components/atoms/Modal.svelte';
 	import { deserialize } from '$app/forms';
@@ -432,9 +433,11 @@
 										onclick={() => toggleSort('last_sign_in_at')}
 									>
 										Last Active
-										{#if sortField === 'last_sign_in_at'}
-											<span class="sort-icon">{sortDirection === 'asc' ? '↑' : '↓'}</span>
-										{/if}
+										<span class="sort-icon"
+											><SortArrow
+												direction={sortField === 'last_sign_in_at' ? sortDirection : null}
+											/></span
+										>
 									</button>
 								</th>
 								<th
@@ -451,9 +454,11 @@
 										onclick={() => toggleSort('created_at')}
 									>
 										Joined
-										{#if sortField === 'created_at'}
-											<span class="sort-icon">{sortDirection === 'asc' ? '↑' : '↓'}</span>
-										{/if}
+										<span class="sort-icon"
+											><SortArrow
+												direction={sortField === 'created_at' ? sortDirection : null}
+											/></span
+										>
 									</button>
 								</th>
 								<th
@@ -466,9 +471,9 @@
 								>
 									<button type="button" class="sort-button" onclick={() => toggleSort('email')}>
 										Email
-										{#if sortField === 'email'}
-											<span class="sort-icon">{sortDirection === 'asc' ? '↑' : '↓'}</span>
-										{/if}
+										<span class="sort-icon"
+											><SortArrow direction={sortField === 'email' ? sortDirection : null} /></span
+										>
 									</button>
 								</th>
 								<th
@@ -481,9 +486,11 @@
 								>
 									<button type="button" class="sort-button" onclick={() => toggleSort('enneagram')}>
 										Type
-										{#if sortField === 'enneagram'}
-											<span class="sort-icon">{sortDirection === 'asc' ? '↑' : '↓'}</span>
-										{/if}
+										<span class="sort-icon"
+											><SortArrow
+												direction={sortField === 'enneagram' ? sortDirection : null}
+											/></span
+										>
 									</button>
 								</th>
 								<th>Name</th>
@@ -497,9 +504,9 @@
 								>
 									<button type="button" class="sort-button" onclick={() => toggleSort('admin')}>
 										Admin
-										{#if sortField === 'admin'}
-											<span class="sort-icon">{sortDirection === 'asc' ? '↑' : '↓'}</span>
-										{/if}
+										<span class="sort-icon"
+											><SortArrow direction={sortField === 'admin' ? sortDirection : null} /></span
+										>
 									</button>
 								</th>
 								<th></th>

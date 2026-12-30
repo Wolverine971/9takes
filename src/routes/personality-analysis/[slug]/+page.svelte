@@ -470,7 +470,7 @@
 
 			<aside class="case-file-portrait">
 				<!-- Keyed so moving between people mounts a fresh frame and the trace replays.
-				     Reveal choreography: line traces the frame → photo fades in once decoded
+				     The border draws independently while the photo fades in once decoded
 				     (src/lib/attachments/portraitReveal.ts + the inline script in app.html). -->
 				{#key postImagePath}
 					<div
@@ -1168,11 +1168,9 @@
 	}
 
 	/* ---------- portrait reveal ----------
-	   A lavender line traces the empty frame clockwise from the top-left, with
-	   a bright head running ahead of it. When the trace ends the frame gets
-	   [data-traced]; when the photo has decoded it gets [data-loaded]. The photo
-	   fades in only once both are set, so it never paints half-loaded. If the
-	   photo is slower than the trace, the line breathes until it arrives.
+	   The photo fades in as soon as it has decoded ([data-loaded]). The border
+	   draws over it and fades once both the trace and the photo are ready.
+	   If the trace finishes first ([data-traced]), the line pulses until then.
 	   The hidden states sit under html.portrait-reveal (set by app.html), so
 	   with no JS at all the photo shows as a plain image. */
 	$trace-ease: cubic-bezier(0.65, 0, 0.35, 1);
@@ -1264,7 +1262,7 @@
 				transform 0.7s $reveal-ease 0.3s;
 		}
 
-		.portrait-frame:global([data-traced][data-loaded]) {
+		.portrait-frame:global([data-loaded]) {
 			.portrait-image {
 				opacity: 1;
 				transform: none;
@@ -1290,15 +1288,6 @@
 				transform: none;
 				filter: var(--personality-portrait-filter);
 				transition: opacity 0.3s ease;
-			}
-
-			.portrait-frame:global([data-loaded]) {
-				.portrait-image,
-				.portrait-vignette,
-				.portrait-corner,
-				.portrait-mono {
-					opacity: 1;
-				}
 			}
 		}
 	}
@@ -1380,7 +1369,7 @@
 		}
 
 		&::after {
-			content: '+';
+			@include disclosure-sign;
 			position: absolute;
 			right: 1.25rem;
 			top: 50%;
@@ -1429,7 +1418,7 @@
 		}
 
 		:global(.toc-accordion[open] .toc-summary::after) {
-			content: '\2212';
+			@include disclosure-sign-open;
 		}
 
 		:global(.toc-accordion-content) {
@@ -1686,7 +1675,7 @@
 		}
 
 		> :global(details:not(.enneagram-rabbit-hole)[open] > summary::after) {
-			content: '\2212';
+			@include disclosure-sign-open;
 		}
 
 		> :global(details:not(.enneagram-rabbit-hole) > .panel) {

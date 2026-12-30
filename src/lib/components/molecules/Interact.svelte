@@ -15,7 +15,7 @@
 	import { notifications } from '$lib/components/molecules/notifications';
 	import BellIcon from '$lib/components/icons/bellIcon.svelte';
 	import MasterCommentIcon from '$lib/components/icons/masterCommentIcon.svelte';
-	import { Button } from '$lib/components/atoms';
+	import { Button, IconSwap } from '$lib/components/atoms';
 	import VoiceRecorder from '$lib/components/molecules/VoiceRecorder.svelte';
 	import type {
 		User,
@@ -669,12 +669,14 @@
 </script>
 
 {#snippet commentIcon()}
-	<MasterCommentIcon
-		iconStyle="padding: 0;"
-		height="1.25rem"
-		fill="currentColor"
-		type={comment?.length ? 'full' : 'empty'}
-	/>
+	<IconSwap>
+		<span data-active={!comment?.length}>
+			<MasterCommentIcon height="1.25rem" fill="currentColor" type="empty" />
+		</span>
+		<span data-active={!!comment?.length}>
+			<MasterCommentIcon height="1.25rem" fill="currentColor" type="full" />
+		</span>
+	</IconSwap>
 {/snippet}
 
 {#snippet subscriptionIcon()}

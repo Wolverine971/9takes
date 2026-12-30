@@ -1,5 +1,6 @@
 <!-- src/routes/admin/analytics/+page.svelte -->
 <script lang="ts">
+	import SortArrow from '$lib/components/admin/SortArrow.svelte';
 	import { onMount } from 'svelte';
 	import type { PageData } from './$types';
 	import StatCard from '$lib/components/charts/StatCard.svelte';
@@ -1175,19 +1176,9 @@
 		return topPages.topPagesOverTime.some((point) => point.path === path);
 	}
 
-	function getSortIndicator(column: SortKey): string {
-		if (sortBy !== column) return '';
-		return sortDir === 'desc' ? '↓' : '↑';
-	}
-
 	function getAriaSort(column: SortKey): 'none' | 'ascending' | 'descending' {
 		if (sortBy !== column) return 'none';
 		return sortDir === 'asc' ? 'ascending' : 'descending';
-	}
-
-	function getReleaseSortIndicator(column: ReleaseSortKey): string {
-		if (releaseSortBy !== column) return '';
-		return releaseSortDir === 'desc' ? '↓' : '↑';
 	}
 
 	function getReleaseAriaSort(column: ReleaseSortKey): 'none' | 'ascending' | 'descending' {
@@ -3295,7 +3286,9 @@
 										onclick={() => handleSort(column.key)}
 									>
 										<span>{column.label}</span>
-										<span class="sort-indicator">{getSortIndicator(column.key)}</span>
+										<span class="sort-indicator"
+											><SortArrow direction={sortBy === column.key ? sortDir : null} /></span
+										>
 									</button>
 								</th>
 							{/each}
@@ -3970,7 +3963,11 @@
 													onclick={() => handleReleaseSort(column.key)}
 												>
 													<span>{column.label}</span>
-													<span class="sort-indicator">{getReleaseSortIndicator(column.key)}</span>
+													<span class="sort-indicator"
+														><SortArrow
+															direction={releaseSortBy === column.key ? releaseSortDir : null}
+														/></span
+													>
 												</button>
 											</th>
 										{/each}

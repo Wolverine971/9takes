@@ -4,7 +4,7 @@
 	import { page } from '$app/state';
 	import { goto } from '$app/navigation';
 	import { deserialize } from '$app/forms';
-	import { Button } from '$lib/components/atoms';
+	import { Button, IconSwap } from '$lib/components/atoms';
 	import Modal, { getModal } from '$lib/components/atoms/Modal.svelte';
 	import RightIcon from '$lib/components/icons/rightIcon.svelte';
 	import { notifications } from '$lib/components/molecules/notifications';
@@ -365,8 +365,9 @@
 				aria-atomic="true"
 				tabindex="-1"
 			>
-				{#if createProgressStage === 'redirecting'}
-					<div
+				<IconSwap>
+					<span
+						data-active={createProgressStage === 'redirecting'}
 						class="flex h-12 w-12 items-center justify-center rounded-full border border-[var(--accent-wash)] bg-[var(--accent-wash)] text-[var(--highlight)]"
 						aria-hidden="true"
 					>
@@ -378,10 +379,9 @@
 								stroke-linejoin="round"
 							></path>
 						</svg>
-					</div>
-				{:else}
-					<div class="creation-spinner" aria-hidden="true"></div>
-				{/if}
+					</span>
+					<span class="creation-spinner" data-active={createProgressStage !== 'redirecting'}></span>
+				</IconSwap>
 				<h3 class="mt-5 text-xl font-semibold text-[var(--highlight)]">
 					{createProgressTitle}
 				</h3>
@@ -397,8 +397,14 @@
 								class={`flex h-6 w-6 items-center justify-center rounded-full border ${index <= createProgressIndex ? 'border-[var(--highlight)]' : 'border-[var(--rule-solid)]'} ${index < createProgressIndex ? 'bg-[var(--highlight)] text-[var(--text-on-primary)]' : ''}`}
 								aria-hidden="true"
 							>
-								{#if index < createProgressIndex}
-									<svg viewBox="0 0 16 16" class="h-3.5 w-3.5" fill="none" stroke="currentColor">
+								<IconSwap>
+									<svg
+										data-active={index < createProgressIndex}
+										viewBox="0 0 16 16"
+										class="h-3.5 w-3.5"
+										fill="none"
+										stroke="currentColor"
+									>
 										<path
 											d="m3 8 3 3 7-7"
 											stroke-width="2"
@@ -406,9 +412,11 @@
 											stroke-linejoin="round"
 										></path>
 									</svg>
-								{:else if index === createProgressIndex}
-									<span class="h-2 w-2 rounded-full bg-[var(--highlight)]"></span>
-								{/if}
+									<span
+										data-active={index === createProgressIndex}
+										class="h-2 w-2 rounded-full bg-[var(--highlight)]"
+									></span>
+								</IconSwap>
 							</span>
 							<span>{step.label}</span>
 						</li>

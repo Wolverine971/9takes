@@ -2,9 +2,8 @@
 import type { Attachment } from 'svelte/attachments';
 
 /**
- * Drives the portrait reveal on /personality-analysis/[slug]: a line traces the
- * frame, then the photo fades in once it is fully decoded. CSS keys off two
- * attributes on the frame: `data-traced` (the trace animation ended) and
+ * The border draws independently while the portrait fades in as soon as
+ * it has decoded. CSS tracks `data-traced` (the trace animation ended) and
  * `data-loaded` (the image loaded and decoded, or failed).
  *
  * The inline script in src/app.html sets the same attributes before hydration,

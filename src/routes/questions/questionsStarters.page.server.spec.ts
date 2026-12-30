@@ -144,6 +144,10 @@ describe('/questions load: Start here block', () => {
 
 		expect(result.starters).toEqual([]);
 		expect(result.hasMore).toBe(true);
+		expect(result.questionsAndTags).toHaveLength(20);
+		expect(result.lastPage).toBe(2);
+		expect(Object.keys(result.archiveActivity)).toHaveLength(21);
+		expect(result.archiveActivity[120]).toEqual([120 % 7, null]);
 	});
 
 	it('loads answered types for the featured starter only (types, never take text)', async () => {

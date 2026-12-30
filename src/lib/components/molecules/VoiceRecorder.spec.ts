@@ -126,6 +126,33 @@ describe('VoiceRecorder', () => {
 		expect(stopTrackMock).toHaveBeenCalledOnce();
 	});
 
+	it('keeps one icon active on the same button through recording and transcription', async () => {
+		permissionState = 'granted';
+		let finish!: (response: Response) => void;
+		fetchMock.mockReturnValueOnce(new Promise<Response>((resolve) => (finish = resolve)));
+		const { getByRole } = render(VoiceRecorder, { props: { ontranscript: vi.fn() } });
+		await waitFor(() => expect(queryPermissionMock).toHaveBeenCalledOnce());
+
+		const button = getByRole('button', { name: 'Record your answer' });
+		const icons = button.querySelectorAll('.icon-swap > svg');
+		const activeIcon = () =>
+			Array.from(icons).filter((icon) => icon.getAttribute('data-active') === 'true');
+		expect(icons).toHaveLength(3);
+		expect(activeIcon()).toEqual([button.querySelector('.lucide-mic')]);
+
+		await fireEvent.click(button);
+		await waitFor(() => expect(MockMediaRecorder.instances).toHaveLength(1));
+		expect(activeIcon()).toEqual([button.querySelector('.lucide-square')]);
+
+		MockMediaRecorder.instances[0].emitData(new Blob(['a'.repeat(600)]));
+		await fireEvent.click(button);
+		expect(activeIcon()).toEqual([button.querySelector('.lucide-loader-circle')]);
+		expect(getByRole('button', { name: 'Transcribing your recording…' })).toBe(button);
+
+		finish(Response.json({ transcript: 'Done' }));
+		await waitFor(() => expect(activeIcon()).toEqual([button.querySelector('.lucide-mic')]));
+	});
+
 	it('shows browser-specific recovery when microphone permission is denied', async () => {
 		getUserMediaMock.mockImplementation(() => {
 			permissionState = 'denied';

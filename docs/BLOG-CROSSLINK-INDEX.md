@@ -1,6 +1,6 @@
 # Blog Cross-Link Index
 
-_Generated: 2026-12-29 by `pnpm gen:crosslinks` (scripts/generate-crosslink-report.js)_
+_Generated: 2026-12-30 by `pnpm gen:crosslinks` (scripts/generate-crosslink-report.js)_
 _Search data: GSC 2026-09-16 → 2026-12-15 (pulled 2026-12-17)_
 
 **Scope.** Link counts cover **live posts only**: files a route actually serves with `published: true`

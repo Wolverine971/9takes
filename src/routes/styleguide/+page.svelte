@@ -14,12 +14,14 @@
 -->
 <script lang="ts">
 	import type { Attachment } from 'svelte/attachments';
+	import { Check, Mic, Pause, Play, Share2, Square } from '@lucide/svelte';
 	import type { PageData } from './$types';
 	import {
 		Button,
 		EmptyState,
 		ErrorState,
 		Field,
+		IconSwap,
 		Input,
 		SectionKicker,
 		Select,
@@ -39,6 +41,9 @@
 	const portraitPreflight = $derived(data.portraitPreflight);
 
 	let bannerDismissed = $state(false);
+	let recording = $state(false);
+	let playing = $state(false);
+	let shared = $state(false);
 
 	function openModalPreview() {
 		getModal('styleguide-modal-preview')?.open();
@@ -642,6 +647,40 @@
 							</div>
 						</div>
 					{/each}
+				</div>
+
+				<h3 class="sg-h3" id="icon-swaps">Icon swaps</h3>
+				<p class="sg-section-lede">
+					Tap a button to preview the transition. These examples don’t record or share anything.
+				</p>
+				<div class="sg-btn-line sg-icon-swaps">
+					<Button variant="secondary" onclick={() => (recording = !recording)}>
+						{#snippet icon()}
+							<IconSwap>
+								<Mic size={17} data-active={!recording} />
+								<Square size={14} fill="currentColor" data-active={recording} />
+							</IconSwap>
+						{/snippet}
+						{recording ? 'Stop' : 'Record'}
+					</Button>
+					<Button variant="secondary" onclick={() => (playing = !playing)}>
+						{#snippet icon()}
+							<IconSwap>
+								<Play size={16} data-active={!playing} />
+								<Pause size={16} data-active={playing} />
+							</IconSwap>
+						{/snippet}
+						{playing ? 'Pause' : 'Play'}
+					</Button>
+					<Button onclick={() => (shared = !shared)}>
+						{#snippet icon()}
+							<IconSwap>
+								<Share2 size={17} data-active={!shared} />
+								<Check size={17} data-active={shared} />
+							</IconSwap>
+						{/snippet}
+						{shared ? 'Shared' : 'Share'}
+					</Button>
 				</div>
 
 				<!-- ----- Form controls ----- -->
@@ -1945,6 +1984,16 @@
 		flex-wrap: wrap;
 		gap: 8px;
 		align-items: center;
+	}
+
+	#icon-swaps {
+		scroll-margin-top: 120px;
+	}
+
+	.sg-icon-swaps :global(.btn) {
+		min-width: 7rem;
+		min-height: 44px;
+		justify-content: flex-start;
 	}
 
 	/* ----- §11 form controls ----- */

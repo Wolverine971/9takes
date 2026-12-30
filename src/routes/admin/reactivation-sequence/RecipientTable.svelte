@@ -1,6 +1,7 @@
 <!-- src/routes/admin/reactivation-sequence/RecipientTable.svelte -->
 <script lang="ts">
-	import { ArrowDown, ArrowUp, ArrowUpDown, Search } from '@lucide/svelte';
+	import SortArrow from '$lib/components/admin/SortArrow.svelte';
+	import { Search } from '@lucide/svelte';
 	import EmailSubscriptionStatus from '$lib/components/admin/EmailSubscriptionStatus.svelte';
 	import type { PageData } from './$types';
 
@@ -413,11 +414,7 @@
 				aria-label={`Sort ${sortDirection === 'asc' ? 'descending' : 'ascending'}`}
 				onclick={() => (sortDirection = sortDirection === 'asc' ? 'desc' : 'asc')}
 			>
-				{#if sortDirection === 'asc'}
-					<ArrowUp size={16} aria-hidden="true" />
-				{:else}
-					<ArrowDown size={16} aria-hidden="true" />
-				{/if}
+				<SortArrow direction={sortDirection} size={16} />
 			</button>
 		</div>
 	</div>
@@ -452,15 +449,11 @@
 									onclick={() => toggleSort(column.key)}
 								>
 									<span>{column.label}</span>
-									{#if sortKey === column.key}
-										{#if sortDirection === 'asc'}
-											<ArrowUp size={14} aria-hidden="true" />
-										{:else}
-											<ArrowDown size={14} aria-hidden="true" />
-										{/if}
-									{:else}
-										<ArrowUpDown size={14} aria-hidden="true" />
-									{/if}
+									<SortArrow
+										direction={sortKey === column.key ? sortDirection : null}
+										size={14}
+										showUnsorted
+									/>
 								</button>
 							</th>
 						{/each}

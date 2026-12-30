@@ -48,3 +48,21 @@
 		@content;
 	}
 }
+
+// Article summaries can come from stored HTML, so the sign lives on ::after.
+@mixin disclosure-sign {
+	content: '+';
+
+	@media (prefers-reduced-motion: no-preference) {
+		// Peak at 1px of blur as the glyph switches halfway through.
+		filter: blur(calc(2px * min(var(--disclosure-phase, 0), 1 - var(--disclosure-phase, 0))));
+		transition:
+			--disclosure-phase 160ms ease-in-out,
+			content 160ms allow-discrete;
+	}
+}
+
+@mixin disclosure-sign-open {
+	content: '−';
+	--disclosure-phase: 1;
+}

@@ -10,7 +10,7 @@
 <script lang="ts">
 	import { onDestroy, onMount } from 'svelte';
 	import { LoaderCircle, Mic, Square } from '@lucide/svelte';
-	import { Button } from '$lib/components/atoms';
+	import { Button, IconSwap } from '$lib/components/atoms';
 	import Modal, { getModal } from '$lib/components/atoms/Modal.svelte';
 
 	type VoicePhase = 'idle' | 'preparing' | 'recording' | 'transcribing';
@@ -535,14 +535,24 @@
 				aria-pressed={isRecording}
 				title={buttonLabel}
 			>
-				{#if phase === 'preparing' || isTranscribing}
-					<LoaderCircle class="voice-capture__spinner" size={16} aria-hidden="true" />
-				{:else if isRecording}
-					<Square size={14} fill="currentColor" aria-hidden="true" />
-				{:else}
-					<Mic size={17} aria-hidden="true" />
-				{/if}
-				<span>{isRecording ? 'Stop' : isTranscribing ? 'Transcribing' : label}</span>
+				<IconSwap>
+					<Mic size={17} data-active={phase === 'idle'} />
+					<Square size={14} fill="currentColor" data-active={isRecording} />
+					<LoaderCircle
+						class="voice-capture__spinner"
+						size={16}
+						data-active={phase === 'preparing' || isTranscribing}
+					/>
+				</IconSwap>
+				<span class="voice-capture__label" data-idle-label={label}>
+					<span>
+						{#if isRecording}
+							Stop <span class="voice-capture__stop-detail">recording</span>
+						{:else}
+							{isTranscribing ? 'Transcribing' : label}
+						{/if}
+					</span>
+				</span>
 			</button>
 
 			<div
@@ -550,14 +560,17 @@
 				class:voice-capture__status--idle={phase === 'idle'}
 				aria-live="polite"
 			>
+				{#if phase !== 'idle'}
+					<IconSwap>
+						<span class="voice-capture__pulse" data-active={isRecording}></span>
+						<LoaderCircle class="voice-capture__spinner" size={15} data-active={!isRecording} />
+					</IconSwap>
+				{/if}
 				{#if isRecording}
-					<span class="voice-capture__pulse" aria-hidden="true"></span>
 					<span><strong>Listening</strong> · {formatDuration(durationSeconds)}</span>
 				{:else if phase === 'preparing'}
-					<LoaderCircle class="voice-capture__spinner" size={15} aria-hidden="true" />
 					<span>Opening your microphone…</span>
 				{:else if isTranscribing}
-					<LoaderCircle class="voice-capture__spinner" size={15} aria-hidden="true" />
 					<span><strong>Creating your transcript…</strong></span>
 				{:else}
 					<span>{hint}</span>
@@ -705,6 +718,10 @@
 	.voice-capture__button:disabled {
 		cursor: wait;
 		opacity: 0.72;
+	}
+
+	.voice-capture__stop-detail {
+		display: none;
 	}
 
 	.voice-capture__button--recording {
@@ -875,6 +892,26 @@
 
 		.voice-capture__button {
 			width: 100%;
+		}
+
+		/* Keep the icon anchored when the full-width button centers a shorter label. */
+		.voice-capture__label {
+			display: grid;
+			text-align: start;
+		}
+
+		.voice-capture__label::before {
+			content: attr(data-idle-label);
+			visibility: hidden;
+		}
+
+		.voice-capture__label::before,
+		.voice-capture__label > span {
+			grid-area: 1 / 1;
+		}
+
+		.voice-capture__stop-detail {
+			display: inline;
 		}
 
 		.voice-capture__status {

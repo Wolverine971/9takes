@@ -5,7 +5,7 @@
 	import { on } from 'svelte/events';
 	import { prefersReducedMotion } from 'svelte/motion';
 	import { Pause, Play } from '@lucide/svelte';
-	import { Button } from '$lib/components/atoms';
+	import { Button, IconSwap } from '$lib/components/atoms';
 
 	const scenes = [
 		{
@@ -130,10 +130,12 @@
 	{#if !prefersReducedMotion.current}
 		<div class="scene-controls">
 			<Button variant="secondary" size="sm" onclick={() => (paused = !paused)}>
-				{#if paused}<Play size={14} aria-hidden="true" />{:else}<Pause
-						size={14}
-						aria-hidden="true"
-					/>{/if}
+				{#snippet icon()}
+					<IconSwap>
+						<Play size={14} data-active={paused} />
+						<Pause size={14} data-active={!paused} />
+					</IconSwap>
+				{/snippet}
 				{paused ? 'Play illustrations' : 'Pause illustrations'}
 			</Button>
 		</div>
@@ -173,11 +175,8 @@
 	}
 	.scene-controls :global(.btn) {
 		min-height: 44px;
-	}
-	.scene-controls :global(.btn-label) {
-		display: inline-flex;
-		align-items: center;
-		gap: var(--space-sm);
+		min-width: 10rem;
+		justify-content: flex-start;
 	}
 	@media (prefers-reduced-motion: no-preference) {
 		.scene-stage img {

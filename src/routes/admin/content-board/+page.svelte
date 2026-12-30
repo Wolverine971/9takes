@@ -1,5 +1,6 @@
 <!-- src/routes/admin/content-board/+page.svelte -->
 <script lang="ts">
+	import SortArrow from '$lib/components/admin/SortArrow.svelte';
 	import type { PageData } from './$types';
 	import { fade } from 'svelte/transition';
 	import { page } from '$app/state';
@@ -569,7 +570,8 @@
 					onclick={() => (sortOrder = sortOrder === 'asc' ? 'desc' : 'asc')}
 					title={sortOrder === 'asc' ? 'Ascending' : 'Descending'}
 				>
-					{sortOrder === 'asc' ? '↑ Asc' : '↓ Desc'}
+					<SortArrow direction={sortOrder} />
+					{sortOrder === 'asc' ? 'Asc' : 'Desc'}
 				</button>
 
 				<!-- View Mode Toggle -->
@@ -676,9 +678,10 @@
 				</select>
 				<button
 					class="sort-btn-mobile"
+					aria-label={sortOrder === 'asc' ? 'Sort descending' : 'Sort ascending'}
 					onclick={() => (sortOrder = sortOrder === 'asc' ? 'desc' : 'asc')}
 				>
-					{sortOrder === 'asc' ? '↑' : '↓'}
+					<SortArrow direction={sortOrder} />
 				</button>
 			</div>
 

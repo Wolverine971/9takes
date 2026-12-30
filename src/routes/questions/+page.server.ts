@@ -170,6 +170,12 @@ export const load: PageServerLoad = async (event) => {
 			starters,
 			featuredTypes,
 			questionsAndTags: questions,
+			// The activity query already read the archive. Return only public counts and
+			// timestamps for restoring older batches, without another request per batch.
+			archiveActivity: Object.fromEntries(
+				activity.archive.map((q) => [q.id, [q.comment_count, q.last_take_at]] as const)
+			),
+			lastPage: Math.ceil(activity.archive.length / QUESTIONS_PER_PAGE),
 			totalQuestions: pageData?.totalQuestions || 0,
 			totalAnswers: pageData?.totalAnswers || 0,
 			currentPage: page,

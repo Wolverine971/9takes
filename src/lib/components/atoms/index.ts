@@ -6,6 +6,7 @@ export { default as Button } from './Button.svelte';
 export { default as EmptyState } from './EmptyState.svelte';
 export { default as ErrorState } from './ErrorState.svelte';
 export { default as Field } from './Field.svelte';
+export { default as IconSwap } from './IconSwap.svelte';
 export { default as Input } from './Input.svelte';
 export { default as Modal } from './Modal.svelte';
 export { default as Select } from './Select.svelte';

@@ -558,7 +558,7 @@
 	</section>
 </section>
 
-<style>
+<style lang="scss">
 	.command-center {
 		display: grid;
 		gap: 12px;
@@ -1130,14 +1130,14 @@
 	}
 
 	.activity-panel summary::after {
-		content: '+';
+		@include disclosure-sign;
 		color: var(--text-muted);
 		font-family: var(--font-mono);
 		font-size: 0.82rem;
 	}
 
 	.activity-panel details[open] summary::after {
-		content: '−';
+		@include disclosure-sign-open;
 	}
 
 	.activity-panel summary strong {

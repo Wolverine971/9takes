@@ -1,5 +1,6 @@
 <!-- src/lib/components/molecules/CategoryTree.svelte -->
 <script lang="ts">
+	import IconSwap from '$lib/components/atoms/IconSwap.svelte';
 	import { resolve } from '$app/paths';
 	import { buildQuestionCategoryPath } from '$lib/utils/questionCategorySlug';
 	import { slide } from 'svelte/transition';
@@ -27,6 +28,7 @@
 <div class="category-item mb-2">
 	<div
 		role="button"
+		aria-expanded={category.children?.length ? expanded : undefined}
 		class="flex cursor-pointer items-center rounded-md p-2 hover:bg-[var(--surface-raised)]"
 		onclick={toggleExpand}
 		onkeydown={(e) => e.key === 'Enter' && toggleExpand()}
@@ -34,7 +36,10 @@
 	>
 		{#if category.children && category.children.length > 0}
 			<span class="mr-2 text-[var(--text-muted)]">
-				{expanded ? '▼' : '►'}
+				<IconSwap>
+					<span data-active={expanded}>▼</span>
+					<span data-active={!expanded}>►</span>
+				</IconSwap>
 			</span>
 		{/if}
 		<a

@@ -718,6 +718,13 @@ select {
   INTERACTION ELEMENTS
 ==============================================*/
 
+/* Interpolate the blur on generated plus/minus signs in native disclosures. */
+@property --disclosure-phase {
+	syntax: '<number>';
+	inherits: false;
+	initial-value: 0;
+}
+
 .accordion {
 	transition: var(--transition-glow);
 	outline: none;

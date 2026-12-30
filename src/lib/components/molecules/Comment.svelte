@@ -1,5 +1,6 @@
 <!-- src/lib/components/molecules/Comment.svelte -->
 <script lang="ts">
+	import IconSwap from '$lib/components/atoms/IconSwap.svelte';
 	import { onMount } from 'svelte';
 	import { deserialize } from '$app/forms';
 	import { resolve } from '$app/paths';
@@ -798,16 +799,18 @@
 					aria-expanded={showReplies}
 					aria-label={showReplies ? 'Hide replies' : 'Show replies'}
 				>
-					<span class="reply-toggle__icon" aria-hidden="true">
-						{#if loadingComments}
-							<span class="comment-spinner comment-spinner--small"></span>
-						{:else}
-							<ChevronRight
-								size={16}
-								strokeWidth={1.75}
-								class={['reply-chevron', showReplies && 'reply-chevron--open']}
-							/>
-						{/if}
+					<span class="reply-toggle__icon">
+						<IconSwap>
+							<span class="comment-spinner comment-spinner--small" data-active={loadingComments}
+							></span>
+							<span data-active={!loadingComments}>
+								<ChevronRight
+									size={16}
+									strokeWidth={1.75}
+									class={['reply-chevron', showReplies && 'reply-chevron--open']}
+								/>
+							</span>
+						</IconSwap>
 					</span>
 					<span>
 						{_commentComment.comment_count}

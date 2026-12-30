@@ -1163,14 +1163,13 @@ blockquote {
 		}
 
 		&::after {
-			content: '+';
+			@include disclosure-sign;
 			position: absolute;
 			right: 1.25rem;
 			top: 50%;
 			transform: translateY(-50%);
 			font-size: $fs-toggle;
 			color: var(--highlight);
-			transition: transform 0.2s ease;
 			line-height: 1;
 		}
 
@@ -1181,7 +1180,7 @@ blockquote {
 	}
 
 	&[open] > summary.accordion::after {
-		content: '−';
+		@include disclosure-sign-open;
 	}
 
 	/* The opt-in framing line at the top of the panel */

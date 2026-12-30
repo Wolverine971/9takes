@@ -1,5 +1,6 @@
 <!-- src/routes/admin/search/typeahead/+page.svelte -->
 <script lang="ts">
+	import IconSwap from '$lib/components/atoms/IconSwap.svelte';
 	import { goto } from '$app/navigation';
 
 	interface TypeaheadResult {
@@ -230,11 +231,12 @@
 						disabled={navigatingToId !== null}
 					>
 						<div class="result-left">
-							{#if navigatingToId === result.id}
-								<div class="nav-spinner"></div>
-							{:else}
-								<span class="source-icon">{getSourceIcon(result.source)}</span>
-							{/if}
+							<IconSwap>
+								<span class="nav-spinner" data-active={navigatingToId === result.id}></span>
+								<span class="source-icon" data-active={navigatingToId !== result.id}
+									>{getSourceIcon(result.source)}</span
+								>
+							</IconSwap>
 							{#if result.enneagram}
 								<span
 									class="enneagram-dot"

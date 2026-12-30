@@ -5,7 +5,7 @@
   how-it-works, then the full archive (server-rendered page 1 + load more) for search and SEO.
 -->
 <script lang="ts">
-	import { untrack } from 'svelte';
+	import { flushSync, untrack } from 'svelte';
 	import type { Attachment } from 'svelte/attachments';
 	import { cubicOut } from 'svelte/easing';
 	import { prefersReducedMotion } from 'svelte/motion';
@@ -24,40 +24,15 @@
 	import { buildBreadcrumbSchemaForGraph, buildFAQSchemaForGraph } from '$lib/utils/schema';
 	import { goto } from '$app/navigation';
 	import { resolve } from '$app/paths';
-	import type { PageData } from './$types';
+	import type { StarterQuestionRow } from '$lib/components/questions/curatedReveal';
+	import {
+		archiveRow,
+		restoreArchive,
+		type ArchiveRow
+	} from '$lib/components/questions/questionArchive';
+	import type { PageData, Snapshot } from './$types';
 
 	let { data }: { data: PageData } = $props();
-
-	type QuestionCategoryPathCrumb = {
-		id: number;
-		category_name: string;
-		slug?: string | null;
-		level: number;
-	};
-
-	type QuestionCategoryPath = {
-		id: number;
-		category_name: string;
-		slug?: string | null;
-		path: QuestionCategoryPathCrumb[];
-		display_path: QuestionCategoryPathCrumb[];
-		path_label: string;
-	};
-
-	type QuestionRow = {
-		id: number;
-		url: string;
-		question: string;
-		question_formatted?: string;
-		comment_count: number;
-		created_at: string;
-		tag_id?: number;
-		tag_name?: string;
-		starter_rank?: number | null;
-		/** Latest take time (archive rows only), for the activity order's meta line. */
-		last_take_at?: string | null;
-		category_paths?: QuestionCategoryPath[];
-	};
 
 	// ------------------------------------------------------------------
 	// SEO + structured-data — preserved verbatim from the previous page.
@@ -131,19 +106,64 @@
 
 	// Curated "Start here" set (rank order, page 1 only). The RPC keeps these
 	// out of the archive list, so nothing renders twice.
-	let starterQuestions = $derived(dedupeById([...(data.starters ?? [])] as QuestionRow[]));
+	let starterQuestions = $derived(dedupeById(data.starters ?? []));
 	// Writable deriveds: they follow the server's page 1 whenever `data` reloads
 	// (login, invalidateAll, a same-route navigation), and loadMore() appends to
 	// them locally until then. Rows are replaced, never mutated, so no deep proxy.
-	let questionsList = $derived<QuestionRow[]>(
-		dedupeById([...(data.questionsAndTags ?? [])] as QuestionRow[])
-	);
+	let questionsList = $derived(dedupeById((data.questionsAndTags ?? []).map(archiveRow)));
 	let currentPage = $derived(data.currentPage ?? 1);
 	let hasMore = $derived(Boolean(data.hasMore));
 	let loadingMore = $state(false);
 	let loadMoreError = $state('');
 	// Index of the first row from the latest "load more", for the arrival stagger.
-	let appendedFrom = $state(0);
+	let appendedFrom = $state<number | null>(null);
+	let filtersOpen = $state(false);
+	let selectedRow: HTMLAnchorElement | undefined;
+
+	// SvelteKit restores scroll before the snapshot. Rebuild the full list before
+	// positioning the tapped row, or the short first page clamps scroll to the footer.
+	export const snapshot: Snapshot<{
+		rows: ArchiveRow[];
+		page: number;
+		demo: boolean;
+		filtersOpen: boolean;
+		scrollY: number;
+		anchor: { id: string; top: number } | null;
+	}> = {
+		capture: () => {
+			// On reload, fonts can change the height of dozens of earlier rows.
+			// Anchor to the row in view even if no link was clicked.
+			const row = selectedRow?.isConnected
+				? selectedRow
+				: document
+						.elementFromPoint(window.innerWidth / 2, window.innerHeight / 2)
+						?.closest('.qi-row__link');
+			return {
+				rows: questionsList,
+				page: currentPage,
+				demo: data.demo_time === true,
+				filtersOpen,
+				scrollY: window.scrollY,
+				anchor: row ? { id: row.id, top: row.getBoundingClientRect().top } : null
+			};
+		},
+		restore: (saved) => {
+			if (!saved || saved.demo !== (data.demo_time === true)) return;
+			flushSync(() => {
+				appendedFrom = null;
+				filtersOpen = saved.filtersOpen;
+				questionsList = restoreArchive(saved.rows, questionsList, data.archiveActivity);
+				currentPage = saved.page;
+				hasMore = saved.page < data.lastPage;
+			});
+			const row = saved.anchor && document.getElementById(saved.anchor.id);
+			const top =
+				row && saved.anchor
+					? window.scrollY + row.getBoundingClientRect().top - saved.anchor.top
+					: saved.scrollY;
+			window.scrollTo({ top, behavior: 'instant' });
+		}
+	};
 
 	let reduceMotion = $derived(prefersReducedMotion.current);
 	// The tapped question's text glides into the headline of its page.
@@ -152,12 +172,15 @@
 
 	// Rows from a "load more" rise in, lightly staggered within the batch.
 	function arrivalDelay(position: number): number {
-		return Math.min(Math.max(position - appendedFrom, 0), 8) * 35;
+		return appendedFrom === null ? 0 : Math.min(Math.max(position - appendedFrom, 0), 8) * 35;
 	}
 
 	// Re-observes when the row's question or position changes. The campaign is
 	// read untracked so a same-page URL change (e.g. #open-floor) doesn't restart it.
-	function trackQuestionRow(question: QuestionRow, position: number): Attachment<HTMLElement> {
+	function trackQuestionRow(
+		question: StarterQuestionRow,
+		position: number
+	): Attachment<HTMLElement> {
 		return (node) =>
 			observeQualifiedQuestionImpression(node, {
 				questionId: question.id,
@@ -190,12 +213,15 @@
 
 			if (result.type === 'success' && result.data) {
 				const responseData = result.data as {
-					questions: typeof questionsList;
+					questions: Parameters<typeof archiveRow>[0][];
 					page: number;
 					hasMore: boolean;
 				};
 				appendedFrom = questionsList.length;
-				questionsList = dedupeById([...questionsList, ...(responseData.questions ?? [])]);
+				questionsList = dedupeById([
+					...questionsList,
+					...(responseData.questions ?? []).map(archiveRow)
+				]);
 				currentPage = responseData.page;
 				hasMore = Boolean(responseData.hasMore);
 			} else {
@@ -243,20 +269,8 @@
 			.toUpperCase()}`;
 	}
 
-	function questionCategoryDisplayPath(
-		categoryPath: QuestionCategoryPath
-	): QuestionCategoryPathCrumb[] {
-		return categoryPath.display_path?.length ? categoryPath.display_path : categoryPath.path;
-	}
-
-	let filtersOpen = $state(false);
 	let categoryCount = $derived((data.subcategoryTags ?? []).length);
 	let filterButtonLabel = $derived(categoryCount ? `Filters (${categoryCount})` : 'Filters');
-
-	function questionCategoryLeafLabel(categoryPath: QuestionCategoryPath): string {
-		const path = questionCategoryDisplayPath(categoryPath);
-		return path.at(-1)?.category_name ?? categoryPath.category_name;
-	}
 
 	// The #1 starter is the one question we put in front of people; the rest are a short list.
 	let featured = $derived(starterQuestions[0] ?? null);
@@ -298,20 +312,15 @@
 />
 
 <div class="questions-index">
-	{#snippet questionMeta(q: QuestionRow)}
+	{#snippet questionMeta(q: ArchiveRow)}
 		<span class="mono qi-meta">
-			{#if q.category_paths?.length}
-				{@const categoryPath = q.category_paths[0]}
-				<span class="qi-meta__topic" title={categoryPath.path_label}>
-					{questionCategoryLeafLabel(categoryPath)}{#if q.category_paths.length > 1}<span
+			{#if q.topic}
+				<span class="qi-meta__topic" title={q.topicPath}>
+					{q.topic}{#if q.extraTopics > 0}<span
 							class="qi-meta__more"
-							aria-label={`${q.category_paths.length - 1} more categories`}
-							>&nbsp;+{q.category_paths.length - 1}</span
+							aria-label={`${q.extraTopics} more categories`}>&nbsp;+{q.extraTopics}</span
 						>{/if}
 				</span>
-				<span class="qi-meta__sep" aria-hidden="true">·</span>
-			{:else if q.tag_name}
-				<span class="qi-meta__topic">{q.tag_name}</span>
 				<span class="qi-meta__sep" aria-hidden="true">·</span>
 			{/if}
 			{#if (q.comment_count ?? 0) > 0}
@@ -544,7 +553,7 @@
 						{@attach trackQuestionRow(q, position + starterQuestions.length)}
 						in:fly={{
 							y: reduceMotion ? 0 : 12,
-							duration: reduceMotion ? 0 : 260,
+							duration: reduceMotion || appendedFrom === null ? 0 : 260,
 							delay: reduceMotion ? 0 : arrivalDelay(position),
 							easing: cubicOut
 						}}
@@ -552,11 +561,11 @@
 						<a
 							href={resolve('/questions/[slug]', { slug: q.url })}
 							class="qi-row__link"
+							id="archive-question-{q.id}"
+							onclick={(event) => (selectedRow = event.currentTarget)}
 							{@attach morphRow}
 						>
-							<span class="qi-row__text" data-question-text
-								>{q.question_formatted ?? q.question}</span
-							>
+							<span class="qi-row__text" data-question-text>{q.question}</span>
 							{@render questionMeta(q)}
 						</a>
 					</li>

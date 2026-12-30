@@ -4,8 +4,8 @@
 	import ContentDetailModal from './ContentDetailModal.svelte';
 	import CreateContent from './CreateContent.svelte';
 	import type { ContentItem, Campaign, Template } from '$lib/types/marketing';
-	import { FileText, Plus } from '@lucide/svelte';
-	import { Button, EmptyState } from '$lib/components/atoms';
+	import { FileText, Plus, X } from '@lucide/svelte';
+	import { Button, EmptyState, IconSwap } from '$lib/components/atoms';
 
 	let {
 		contentItems,
@@ -218,33 +218,10 @@
 			onclick={() => (showNewContentForm = !showNewContentForm)}
 		>
 			{#snippet icon()}
-				{#if showNewContentForm}
-					<svg
-						xmlns="http://www.w3.org/2000/svg"
-						width="16"
-						height="16"
-						viewBox="0 0 24 24"
-						fill="none"
-						stroke="currentColor"
-						stroke-width="2"
-					>
-						<path d="M18 6 6 18" />
-						<path d="m6 6 12 12" />
-					</svg>
-				{:else}
-					<svg
-						xmlns="http://www.w3.org/2000/svg"
-						width="16"
-						height="16"
-						viewBox="0 0 24 24"
-						fill="none"
-						stroke="currentColor"
-						stroke-width="2"
-					>
-						<path d="M5 12h14" />
-						<path d="M12 5v14" />
-					</svg>
-				{/if}
+				<IconSwap>
+					<Plus size={16} data-active={!showNewContentForm} />
+					<X size={16} data-active={showNewContentForm} />
+				</IconSwap>
 			{/snippet}
 			{showNewContentForm ? 'Cancel' : 'New Content'}
 		</Button>
