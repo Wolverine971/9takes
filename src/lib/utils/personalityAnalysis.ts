@@ -29,6 +29,7 @@ const PERSONALITY_DISPLAY_NAME_OVERRIDES: Record<string, string> = {
 	'john-f-kennedy': 'John F. Kennedy',
 	'khloe-kardashian': 'Khloé Kardashian',
 	'leonardo-da-vinci': 'Leonardo da Vinci',
+	'lily-rose-depp': 'Lily-Rose Depp',
 	'lupita-nyongo': "Lupita Nyong'o",
 	'marcello-hernandez': 'Marcello Hernández',
 	'michael-b-jordan': 'Michael B. Jordan',
