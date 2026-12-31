@@ -624,6 +624,7 @@
 			{/each}
 
 			<ArticleSources
+				personName={postDisplayName}
 				citations={postMeta.citations ?? []}
 				articleCitations={postMeta.article_citations ?? []}
 			/>

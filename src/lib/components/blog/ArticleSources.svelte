@@ -1,11 +1,12 @@
 <!-- src/lib/components/blog/ArticleSources.svelte -->
 <script lang="ts">
 	interface Props {
+		personName?: string;
 		citations?: string[] | null | undefined;
 		articleCitations?: App.BlogPostCitation[] | null | undefined;
 	}
 
-	let { citations = [], articleCitations = [] }: Props = $props();
+	let { personName = '', citations = [], articleCitations = [] }: Props = $props();
 
 	type DisplaySource = {
 		key: string;
@@ -34,7 +35,14 @@
 				.slice(-2)
 				.map((part) => decodeURIComponent(part).replace(wordSeparator, ' '));
 
-			return pathParts.length ? `${host}: ${pathParts.join(' / ')}` : host;
+			if (!pathParts.length) return host;
+			let label = pathParts.join(' / ');
+			// Lowercase article slugs use the same separator for words and parts of a name.
+			if (personName.includes('-')) {
+				const flattenedName = personName.toLowerCase().replaceAll('-', ' ');
+				label = label.replaceAll(flattenedName, personName);
+			}
+			return `${host}: ${label}`;
 		} catch {
 			return value;
 		}
