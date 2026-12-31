@@ -840,6 +840,20 @@
         "/types/3s/s-Tiger-Woods.webp",
         "/variants/types/640/3s/Tiger-Woods.avif"
       ]
+    },
+    {
+      "person": "alan-ritchson",
+      "author": "Danielle G. Campbell / WikiPortraits",
+      "source": "https://commons.wikimedia.org/wiki/File:Alan_Ritchson_at_TIFF_2025.jpg",
+      "license": "CC BY-SA 4.0",
+      "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+      "modifications": "We cropped the photograph, removed the background, leveled the eyes, adjusted grayscale and contrast, and added the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "images": [
+        "/types/8s/alan-ritchson.webp",
+        "/types/8s/s-alan-ritchson.webp",
+        "/variants/types/640/8s/alan-ritchson.avif"
+      ]
     }
   ]
 }

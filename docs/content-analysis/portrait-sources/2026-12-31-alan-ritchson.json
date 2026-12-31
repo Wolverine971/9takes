@@ -1,0 +1,76 @@
+{
+  "date": "2026-12-31",
+  "template": "scripts/assets/face-line-template.png",
+  "templateSha256": "74b6538bbdbf61cb61ce29a7c8e7a97041108f7fdc20851291c1cd388da09344",
+  "eyeLineY": 490,
+  "portraits": [
+    {
+      "slug": "alan-ritchson",
+      "filename": "alan-ritchson",
+      "name": "Alan Ritchson",
+      "type": 8,
+      "source": {
+        "page": "https://commons.wikimedia.org/wiki/File:Alan_Ritchson_at_TIFF_2025.jpg",
+        "imageUrl": "https://upload.wikimedia.org/wikipedia/commons/b/bc/Alan_Ritchson_at_TIFF_2025.jpg",
+        "event": "Toronto International Film Festival, September 4, 2025",
+        "author": "Danielle G. Campbell / WikiPortraits",
+        "license": "CC BY-SA 4.0",
+        "licenseUrl": "https://creativecommons.org/licenses/by-sa/4.0/",
+        "publicationRightsPending": false,
+        "localOriginal": "output/portrait-sources/2026-12-31/alan-ritchson/tiff.jpg",
+        "width": 5796,
+        "height": 3870,
+        "sha256": "801f8638301b44c8851c7834cd05b44ab5b863b3444db80b91f543e311a23df4"
+      },
+      "modifications": "We cropped the photograph, removed the background, leveled the eyes, adjusted grayscale and contrast, and added the 9takes violet eye mark.",
+      "adaptationLicense": "CC BY-SA 4.0",
+      "composition": {
+        "segmentation": "Apple Vision with alpha cleanup at the hairline",
+        "sourceRgbPreserved": true,
+        "crop": {
+          "left": 1400,
+          "top": 420,
+          "width": 3570,
+          "height": 3450
+        },
+        "rotation": 6.445729980763167,
+        "options": {
+          "height": 1180,
+          "anchorX": 1684.1782254385053,
+          "anchorY": 1341.8854583233644,
+          "offsetX": -16,
+          "erode": 4,
+          "contrast": 1.02,
+          "brightness": 1.04
+        }
+      },
+      "masterSha256": "dec59b817a402091e72d0040481b8ace4d270156b9c6467cddb54d4273f544fd",
+      "assets": [
+        {
+          "file": "static/types/8s/alan-ritchson.webp",
+          "width": 1080,
+          "height": 1080,
+          "alpha": true,
+          "bytes": 46572,
+          "sha256": "210235b841d074482ec553e9bd42a4e863392b03e37ed39c40311f52e5e95afe"
+        },
+        {
+          "file": "static/types/8s/s-alan-ritchson.webp",
+          "width": 480,
+          "height": 480,
+          "alpha": true,
+          "bytes": 10684,
+          "sha256": "004479922712e6c43fb53427a732ef121e4fed02eb0b10d17594d466986ee5d9"
+        },
+        {
+          "file": "static/variants/types/640/8s/alan-ritchson.avif",
+          "width": 640,
+          "height": 640,
+          "alpha": true,
+          "bytes": 12589,
+          "sha256": "9861e475ac7daeaec08d1c6d081c58472c549cc297678e7b10f722919983ed49"
+        }
+      ]
+    }
+  ]
+}
