@@ -24,12 +24,15 @@
 		try {
 			const url = new URL(value);
 			const host = url.hostname.replace(/^www\./, '');
+			// Wikipedia uses underscores for spaces and keeps literal hyphens in titles.
+			const isWikiTitle = /(^|\.)wikipedia\.org$/.test(host) && url.pathname.startsWith('/wiki/');
+			const wordSeparator = isWikiTitle ? /_+/g : /[-_]+/g;
 			const pathParts = url.pathname
 				.replace(/\/+$/, '')
 				.split('/')
 				.filter(Boolean)
 				.slice(-2)
-				.map((part) => decodeURIComponent(part).replace(/[-_]+/g, ' '));
+				.map((part) => decodeURIComponent(part).replace(wordSeparator, ' '));
 
 			return pathParts.length ? `${host}: ${pathParts.join(' / ')}` : host;
 		} catch {
