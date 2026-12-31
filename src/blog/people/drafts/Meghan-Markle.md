@@ -220,7 +220,7 @@ And the institution's response, as she experienced it, was: _We don't need you t
 
 In her 2020 appearance on *Teenager Therapy*, Meghan said she had been told she was the most trolled person in the world the previous year.
 
-The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eating avocados. A 2021 [Bot Sentinel analysis of 114,000 tweets](https://botsentinel.com/reports/documents/duke-and-duchess-of-sussex/report-10-26-2021.pdf) identified 83 accounts as responsible for about 70 percent of the hateful content it studied and described their activity as coordinated. Meghan said the Palace did not defend her.
+The British tabloids ran headlines comparing her unfavorably to [Kate Middleton](/personality-analysis/kate-middleton) for identical behaviors — touching her pregnant belly, eating avocados. A 2021 [Bot Sentinel analysis of 114,000 tweets](https://botsentinel.com/reports/documents/duke-and-duchess-of-sussex/report-10-26-2021.pdf) identified 83 accounts as responsible for about 70 percent of the hateful content it studied and described their activity as coordinated. Meghan said the Palace did not defend her.
 
 Within the Type 2 frame, institutional silence can register not merely as bureaucratic failure but as abandonment: _I gave you everything, and you won't even protect me._ Meghan's public account places that unmet need for protection at the center of the rupture.
 

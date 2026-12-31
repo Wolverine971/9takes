@@ -2140,6 +2140,46 @@
 			"id": "/pop-culture/dark-triad-meets-enneagram -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
 			"reason": "safety advice about an exploitative person; an intimacy-building script is the wrong next step",
 			"date": "2026-12-24"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-object-relations -> /pop-culture/artificial-movie-real-people",
+			"reason": "\"internal cast\" is a metaphor for childhood figures, not the film",
+			"date": "2026-12-31"
+		},
+		{
+			"id": "/pop-culture/trump-type-3-vs-biden-type-2 -> /pop-culture/artificial-movie-real-people",
+			"reason": "\"cast them as opposites\" is a verb, not the film",
+			"date": "2026-12-31"
+		},
+		{
+			"id": "/pop-culture/hollywood-heartthrobs-enneagram-analysis -> /pop-culture/artificial-movie-real-people",
+			"reason": "the line is about Pedro Pascal being cast in Game of Thrones, not the Artificial film",
+			"date": "2026-12-31"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-leadership -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+			"reason": "the line is about avoiding hard conversations with a work team; the target is a guide for couples",
+			"date": "2026-12-31"
+		},
+		{
+			"id": "/enneagram-corner/enneagram-faqs -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
+			"reason": "the line tells people in acute crisis to see a professional first; the target is for people supporting someone else",
+			"date": "2026-12-31"
+		},
+		{
+			"id": "/enneagram-corner/what-enneagram-type-are-most-ceos -> /pop-culture/tech-titans-platform-emperors",
+			"reason": "bare roster of Type 5 names, not a sentence about platform companies",
+			"date": "2026-12-31"
+		},
+		{
+			"id": "/personality-analysis/lily-rose-depp -> /personality-analysis/amber-heard",
+			"reason": "the sentence is about the defamation trial over abuse allegations",
+			"date": "2026-12-31"
+		},
+		{
+			"id": "/personality-analysis/jack-dorsey -> /personality-analysis/jay-z",
+			"reason": "list of event performers used to set up a layoffs story, not about Jay-Z",
+			"date": "2026-12-31"
 		}
 	]
 }

@@ -306,7 +306,7 @@ She keeps score:
 
 That was to [Page Six](https://www.youtube.com/watch?v=LB8IV4nRnX0) in December 2025. On [_I Never Liked You_](https://www.youtube.com/watch?v=gYbGompZjS8&t=721s) in August 2026, she said of the parody, "If I don't get a million, I'm actually going to be really really embarrassed." She made it, she said in the [making-of video](https://www.youtube.com/watch?v=l52Dh0lQbIc), because "I want to be the lead in a movie for my birthday." In August 2026 she said, "I don't take time to really process or enjoy anything. I'm just like work mode all the time."
 
-In a conversation with the podcaster Drew Afualo released in September 2026, she said of starring on a set, "I am a princess. Like I want to be treated like a princess." Then: "I feel really bad, but like this is nice."
+In a conversation with the podcaster [Drew Afualo](/personality-analysis/drew-afualo) released in September 2026, she said of starring on a set, "I am a princess. Like I want to be treated like a princess." Then: "I feel really bad, but like this is nice."
 
 The strongest line for a Three came as an overshare. In [July 2025](https://www.youtube.com/watch?v=TBv2EmLpGqs) she told her podcast guest, "I feel like I don't exist unless I mean funny. And when I'm not funny, I feel like I don't exist." She revised it on the spot: "So maybe it's more I'm present." Still, a self that feels most real while performing sits close to the Three's core.
 

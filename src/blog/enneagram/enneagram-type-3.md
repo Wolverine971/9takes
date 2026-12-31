@@ -323,7 +323,7 @@ The shadow: you can become so focused on appearing successful that you optimize 
 
 **At their best:** Inspiring, high-energy leaders who set clear goals and help their teams achieve them. You genuinely want your people to succeed. Partly because their success reflects on you. But also because you understand the hunger for achievement. You excel at identifying talent and giving people stretch opportunities.
 
-**At their worst:** You take credit for team wins while distancing from losses. You hire people who make you look good rather than people who challenge you. Your direct reports become extensions of your personal brand rather than developing their own.
+**At their worst:** You take credit for team wins while distancing from losses. You hire people who make you look good rather than people who challenge you. [Your direct reports](/enneagram-corner/enneagram-types-working-in-teams) become extensions of your personal brand rather than developing their own.
 
 **The tell:** Watch what happens when a team member outshines you publicly. Healthy 3 celebrates it. Unhealthy 3 subtly undermines them or redirects attention.
 

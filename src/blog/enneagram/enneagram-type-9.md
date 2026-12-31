@@ -342,7 +342,7 @@ In the Enneagram system, Nines in growth move toward the healthy qualities of <a
 - You feel genuinely present rather than vaguely spaced out
 - You invest in your own development, not just others' comfort
 
-**What this looks like in practice:** Instead of automatically saying "I'm fine with whatever," you pause. Check in with yourself. Instead of avoiding a difficult conversation, you initiate it. Not aggressively, but clearly. Instead of merging with a partner's interests, you maintain your own. Your relationships get more honest because you're actually showing up in them.
+**What this looks like in practice:** Instead of automatically saying "I'm fine with whatever," you pause. Check in with yourself. Instead of [avoiding a difficult conversation](/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner), you initiate it. Not aggressively, but clearly. Instead of merging with a partner's interests, you maintain your own. Your relationships get more honest because you're actually showing up in them.
 
 **What healthy conflict sounds like for a Nine:**
 

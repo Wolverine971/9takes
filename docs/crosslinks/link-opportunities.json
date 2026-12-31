@@ -1,5 +1,5 @@
 {
-	"generatedAt": "2026-12-30",
+	"generatedAt": "2026-12-31",
 	"gsc": {
 		"runDate": "2026-12-17",
 		"window": {
@@ -13,12 +13,12 @@
 		"minOut": 3
 	},
 	"counts": {
-		"candidates": 173,
+		"candidates": 161,
 		"gateDebt": 0,
-		"topBlog": 25,
-		"peopleBridge": 14,
-		"peopleToPeople": 14,
-		"skipped": 428
+		"topBlog": 21,
+		"peopleBridge": 11,
+		"peopleToPeople": 7,
+		"skipped": 436
 	},
 	"gateDebt": [],
 	"topBlog": [
@@ -40,7 +40,7 @@
 				"file": "src/blog/enneagram/toxic-traits-of-each-enneagram-type.md",
 				"section": "enneagram-corner",
 				"impressions": 5131,
-				"outCount": 19
+				"outCount": 20
 			},
 			"line": 71,
 			"anchor": "narcissism",
@@ -77,87 +77,6 @@
 			"excerpt": "displayText=\"Love Languages & Enneagram\""
 		},
 		{
-			"id": "/enneagram-corner/toxic-traits-of-each-enneagram-type -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-			"score": 3.41,
-			"target": {
-				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-				"title": "How to Have Difficult Conversations With Your Partner",
-				"kind": "blog",
-				"section": "how-to-guides",
-				"impressions": 482,
-				"clicks": 0,
-				"position": 9.9,
-				"inbound": 6
-			},
-			"source": {
-				"url": "/enneagram-corner/toxic-traits-of-each-enneagram-type",
-				"file": "src/blog/enneagram/toxic-traits-of-each-enneagram-type.md",
-				"section": "enneagram-corner",
-				"impressions": 5131,
-				"outCount": 19
-			},
-			"line": 361,
-			"anchor": "Difficult conversations",
-			"phrase": "difficult conversation",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "- The procrastinator who lets problems fester. Bills pile up unopened. Difficult conversations get postponed for months while the problem grows."
-		},
-		{
-			"id": "/enneagram-corner/enneagram-type-9 -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-			"score": 3.13,
-			"target": {
-				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-				"title": "How to Have Difficult Conversations With Your Partner",
-				"kind": "blog",
-				"section": "how-to-guides",
-				"impressions": 482,
-				"clicks": 0,
-				"position": 9.9,
-				"inbound": 6
-			},
-			"source": {
-				"url": "/enneagram-corner/enneagram-type-9",
-				"file": "src/blog/enneagram/enneagram-type-9.md",
-				"section": "enneagram-corner",
-				"impressions": 1402,
-				"outCount": 18
-			},
-			"line": 283,
-			"anchor": "difficult conversations",
-			"phrase": "difficult conversation",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "…lenge: you might struggle to set firm boundaries, enforce consequences, or have difficult conversations. Keeping the peace can mean avoiding necessary discipline. Your kids might learn that their needs matter more than y…"
-		},
-		{
-			"id": "/enneagram-corner/enneagram-leadership -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-			"score": 2.8,
-			"target": {
-				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
-				"title": "How to Have Difficult Conversations With Your Partner",
-				"kind": "blog",
-				"section": "how-to-guides",
-				"impressions": 482,
-				"clicks": 0,
-				"position": 9.9,
-				"inbound": 6
-			},
-			"source": {
-				"url": "/enneagram-corner/enneagram-leadership",
-				"file": "src/blog/enneagram/enneagram-leadership.md",
-				"section": "enneagram-corner",
-				"impressions": 315,
-				"outCount": 12
-			},
-			"line": 228,
-			"anchor": "difficult conversations",
-			"phrase": "difficult conversation",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "Lack of follow-through. Avoiding difficult conversations. Too many priorities. Glossing over problems. Commitment issues."
-		},
-		{
 			"id": "/enneagram-corner/enneagram-tldr -> /enneagram-corner/what-is-a-love-language",
 			"score": 2.3,
 			"target": {
@@ -185,31 +104,58 @@
 			"excerpt": "- [**Love languages by type**](/enneagram-corner/love-languages-and-enneagram-types): Why your love language might not match your type"
 		},
 		{
-			"id": "/enneagram-corner/enneagram-object-relations -> /pop-culture/artificial-movie-real-people",
-			"score": 1.95,
+			"id": "/enneagram-corner/relationship-communication-guide -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+			"score": 2.19,
 			"target": {
-				"url": "/pop-culture/artificial-movie-real-people",
-				"title": "Is Artificial a True Story? The Real People Behind Guadagnino's OpenAI Movie",
+				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+				"title": "How to Have Difficult Conversations With Your Partner",
 				"kind": "blog",
-				"section": "pop-culture",
-				"impressions": 784,
-				"clicks": 88,
-				"position": 6.7,
-				"inbound": 4
+				"section": "how-to-guides",
+				"impressions": 482,
+				"clicks": 0,
+				"position": 9.9,
+				"inbound": 8
 			},
 			"source": {
-				"url": "/enneagram-corner/enneagram-object-relations",
-				"file": "src/blog/enneagram/enneagram-object-relations.md",
+				"url": "/enneagram-corner/relationship-communication-guide",
+				"file": "src/blog/enneagram/relationship-communication-guide.md",
 				"section": "enneagram-corner",
-				"impressions": 0,
-				"outCount": 13
+				"impressions": 1224,
+				"outCount": 25
 			},
-			"line": 84,
-			"anchor": "cast",
-			"phrase": "cast",
-			"phraseKind": "gsc",
-			"mentionScore": 1.5,
-			"excerpt": "… Object Relations is the older, more interior cousin: it's about the **internal cast** the child built, not the behavioral output. They overlap. They're not the same lens. (We dig into the behavioral side in [Attachment …"
+			"line": 205,
+			"anchor": "difficult conversation",
+			"phrase": "difficult conversation",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "…ir image. Threes may need to step away to \"get it together\" before continuing a difficult conversation. Don't interpret this as avoidance. They're processing. But don't let them use busyness to avoid the conversation ent…"
+		},
+		{
+			"id": "/how-to-guides/dating-dynamics-by-enneagram-type -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+			"score": 2,
+			"target": {
+				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+				"title": "How to Have Difficult Conversations With Your Partner",
+				"kind": "blog",
+				"section": "how-to-guides",
+				"impressions": 482,
+				"clicks": 0,
+				"position": 9.9,
+				"inbound": 8
+			},
+			"source": {
+				"url": "/how-to-guides/dating-dynamics-by-enneagram-type",
+				"file": "src/blog/guides/dating-dynamics-by-enneagram-type.md",
+				"section": "how-to-guides",
+				"impressions": 367,
+				"outCount": 5
+			},
+			"line": 504,
+			"anchor": "difficult conversations",
+			"phrase": "difficult conversation",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "- **The Escape Artist:** Running from difficult conversations"
 		},
 		{
 			"id": "/enneagram-corner/enneagram-mental-health-flags -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
@@ -239,58 +185,31 @@
 			"excerpt": "**If you or someone you know is experiencing suicidal thoughts or severe mental health crisis:**"
 		},
 		{
-			"id": "/pop-culture/trump-type-3-vs-biden-type-2 -> /pop-culture/artificial-movie-real-people",
-			"score": 1.85,
-			"target": {
-				"url": "/pop-culture/artificial-movie-real-people",
-				"title": "Is Artificial a True Story? The Real People Behind Guadagnino's OpenAI Movie",
-				"kind": "blog",
-				"section": "pop-culture",
-				"impressions": 784,
-				"clicks": 88,
-				"position": 6.7,
-				"inbound": 4
-			},
-			"source": {
-				"url": "/pop-culture/trump-type-3-vs-biden-type-2",
-				"file": "src/blog/pop-culture/trump-type-3-vs-biden-type-2.md",
-				"section": "pop-culture",
-				"impressions": 48,
-				"outCount": 14
-			},
-			"line": 104,
-			"anchor": "cast",
-			"phrase": "cast",
-			"phraseKind": "gsc",
-			"mentionScore": 1.5,
-			"excerpt": "Most Trump-vs-Biden takes cast them as opposites. In Enneagram terms they're neighbors: two image-driven types competing for the same audience with incompatible playbooks. That closeness is exactly why each finds the oth…"
-		},
-		{
-			"id": "/pop-culture/hollywood-heartthrobs-enneagram-analysis -> /pop-culture/artificial-movie-real-people",
+			"id": "/enneagram-corner/shadow-work-by-enneagram-type -> /how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
 			"score": 1.79,
 			"target": {
-				"url": "/pop-culture/artificial-movie-real-people",
-				"title": "Is Artificial a True Story? The Real People Behind Guadagnino's OpenAI Movie",
+				"url": "/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner",
+				"title": "How to Have Difficult Conversations With Your Partner",
 				"kind": "blog",
-				"section": "pop-culture",
-				"impressions": 784,
-				"clicks": 88,
-				"position": 6.7,
-				"inbound": 4
+				"section": "how-to-guides",
+				"impressions": 482,
+				"clicks": 0,
+				"position": 9.9,
+				"inbound": 8
 			},
 			"source": {
-				"url": "/pop-culture/hollywood-heartthrobs-enneagram-analysis",
-				"file": "src/blog/pop-culture/hollywood-heartthrobs-enneagram-analysis.md",
-				"section": "pop-culture",
-				"impressions": 31,
-				"outCount": 13
+				"url": "/enneagram-corner/shadow-work-by-enneagram-type",
+				"file": "src/blog/enneagram/shadow-work-by-enneagram-type.md",
+				"section": "enneagram-corner",
+				"impressions": 0,
+				"outCount": 22
 			},
-			"line": 160,
-			"anchor": "cast",
-			"phrase": "cast",
-			"phraseKind": "gsc",
-			"mentionScore": 1.5,
-			"excerpt": "…n away from waiting tables again. He was in his late 30s when _Game of Thrones_ cast him as Oberyn Martell in 2014. He was in his mid-40s when _The Mandalorian_ made him a household name. He was pushing 50 when _The Last…"
+			"line": 755,
+			"anchor": "difficult conversations",
+			"phrase": "difficult conversation",
+			"phraseKind": "title",
+			"mentionScore": 2,
+			"excerpt": "**Red flags:** You spend more time analyzing patterns than changing them. Shadow work is how you avoid difficult conversations. You've become superior about psychological knowledge."
 		},
 		{
 			"id": "/community/societal-ticking-time-bombs -> /enneagram-corner/enneagram-and-adhd-which-types-struggle-most",
@@ -320,31 +239,58 @@
 			"excerpt": "And look what's happening with ADHD. Diagnoses among US children rose sharply -- [from 6.1% in 1997 to 10.2% in 2016](https://pmc.ncbi.nlm.nih.gov/articles/PMC6324288/). Everyone treats this as a crisis. But a [2024 pape…"
 		},
 		{
-			"id": "/enneagram-corner/enneagram-faqs -> /enneagram-corner/mental-health/enneagram-crisis-management-guide",
-			"score": 1.37,
+			"id": "/pop-culture/parasocial-relationships-enneagram-type -> /pop-culture/artificial-movie-real-people",
+			"score": 1.56,
 			"target": {
-				"url": "/enneagram-corner/mental-health/enneagram-crisis-management-guide",
-				"title": "Mental Health Crisis Support and the Enneagram",
+				"url": "/pop-culture/artificial-movie-real-people",
+				"title": "Is Artificial a True Story? The Real People Behind Guadagnino's OpenAI Movie",
 				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 360,
-				"clicks": 4,
-				"position": 8.5,
-				"inbound": 9
+				"section": "pop-culture",
+				"impressions": 784,
+				"clicks": 88,
+				"position": 6.7,
+				"inbound": 4
 			},
 			"source": {
-				"url": "/enneagram-corner/enneagram-faqs",
-				"file": "src/blog/enneagram/enneagram-faqs.md",
-				"section": "enneagram-corner",
-				"impressions": 6,
-				"outCount": 17
+				"url": "/pop-culture/parasocial-relationships-enneagram-type",
+				"file": "src/blog/pop-culture/parasocial-relationships-enneagram-type.md",
+				"section": "pop-culture",
+				"impressions": 0,
+				"outCount": 6
 			},
-			"line": 329,
-			"anchor": "health crisis",
-			"phrase": "health crisi",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "- Are in acute mental health crisis (see a professional first)"
+			"line": 204,
+			"anchor": "cast",
+			"phrase": "cast",
+			"phraseKind": "gsc",
+			"mentionScore": 1.5,
+			"excerpt": "**Example:** Getting obsessed with a new celebrity every few months, consuming everything they've produced, then jumping to the next. A rotating cast that never stays."
+		},
+		{
+			"id": "/pop-culture/psychology-of-public-shame -> /pop-culture/artificial-movie-real-people",
+			"score": 1.56,
+			"target": {
+				"url": "/pop-culture/artificial-movie-real-people",
+				"title": "Is Artificial a True Story? The Real People Behind Guadagnino's OpenAI Movie",
+				"kind": "blog",
+				"section": "pop-culture",
+				"impressions": 784,
+				"clicks": 88,
+				"position": 6.7,
+				"inbound": 4
+			},
+			"source": {
+				"url": "/pop-culture/psychology-of-public-shame",
+				"file": "src/blog/pop-culture/psychology-of-public-shame.md",
+				"section": "pop-culture",
+				"impressions": 0,
+				"outCount": 14
+			},
+			"line": 184,
+			"anchor": "cast",
+			"phrase": "cast",
+			"phraseKind": "gsc",
+			"mentionScore": 1.5,
+			"excerpt": "…ttention can be spent earnestly grieving Joss Whedon's legacy in a comment section — attention that has zero effect on Whedon, zero effect on his alleged victims, zero effect on the next showrunner abusing the next cast."
 		},
 		{
 			"id": "/enneagram-corner/enneagram-dating-guide-for-men -> /enneagram-corner/why-dating-apps-are-harder-for-certain-personality-types",
@@ -426,33 +372,6 @@
 			"phraseKind": "title",
 			"mentionScore": 2,
 			"excerpt": "**How They Sabotage Team Dynamics**"
-		},
-		{
-			"id": "/enneagram-corner/enneagram-type-3 -> /enneagram-corner/enneagram-types-working-in-teams",
-			"score": 0.77,
-			"target": {
-				"url": "/enneagram-corner/enneagram-types-working-in-teams",
-				"title": "Enneagram at Work: Each Type as Boss, Peer or Direct Report",
-				"kind": "blog",
-				"section": "enneagram-corner",
-				"impressions": 900,
-				"clicks": 5,
-				"position": 44,
-				"inbound": 7
-			},
-			"source": {
-				"url": "/enneagram-corner/enneagram-type-3",
-				"file": "src/blog/enneagram/enneagram-type-3.md",
-				"section": "enneagram-corner",
-				"impressions": 1465,
-				"outCount": 15
-			},
-			"line": 326,
-			"anchor": "direct reports",
-			"phrase": "direct report",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "…edit for team wins while distancing from losses. You hire people who make you look good rather than people who challenge you. Your direct reports become extensions of your personal brand rather than developing their own."
 		},
 		{
 			"id": "/enneagram-corner/enneagram-object-relations -> /enneagram-corner/why-the-next-thing-wont-fix-it-type-7",
@@ -669,33 +588,6 @@
 			"phraseKind": "title",
 			"mentionScore": 2,
 			"excerpt": "…ncient Greeks didn't just worship their gods — they used them as a language for human nature. Athena was the pattern of strategic calm under pressure. Ares was raw confrontation. Aphrodite was the pull toward connection …"
-		},
-		{
-			"id": "/enneagram-corner/what-enneagram-type-are-most-ceos -> /pop-culture/tech-titans-platform-emperors",
-			"score": 0.22,
-			"target": {
-				"url": "/pop-culture/tech-titans-platform-emperors",
-				"title": "The Platform Emperors: How Personality Types Shape the Products Billions Use",
-				"kind": "blog",
-				"section": "pop-culture",
-				"impressions": 0,
-				"clicks": 0,
-				"position": null,
-				"inbound": 4
-			},
-			"source": {
-				"url": "/enneagram-corner/what-enneagram-type-are-most-ceos",
-				"file": "src/blog/enneagram/what-enneagram-type-are-most-ceos.md",
-				"section": "enneagram-corner",
-				"impressions": 423,
-				"outCount": 88
-			},
-			"line": 316,
-			"anchor": "Zuckerberg",
-			"phrase": "zuckerberg",
-			"phraseKind": "title",
-			"mentionScore": 2,
-			"excerpt": "- Type 5: Bill Gates, David Friedberg, Demis Hassabis, Elon Musk, Jack Dorsey, John D. Rockefeller, Larry Page, Liang Wenfeng, Mark Zuckerberg, Sam Bankman-Fried, Sergey Brin, Yang Zhilin"
 		}
 	],
 	"peopleBridge": [
@@ -943,87 +835,6 @@
 			"excerpt": "**[Lex Fridman](/personality-analysis/lex-fridman). [Shawn Ryan](/personality-analysis/shawn-ryan). Andrew Huberman.**"
 		},
 		{
-			"id": "/pop-culture/artificial-movie-real-people -> /personality-analysis/greg-brockman",
-			"score": 1.55,
-			"target": {
-				"url": "/personality-analysis/greg-brockman",
-				"title": "Greg Brockman",
-				"kind": "person",
-				"section": "people",
-				"impressions": 0,
-				"clicks": 0,
-				"position": null,
-				"inbound": 0
-			},
-			"source": {
-				"url": "/pop-culture/artificial-movie-real-people",
-				"file": "src/blog/pop-culture/artificial-movie-real-people.md",
-				"section": "pop-culture",
-				"impressions": 784,
-				"outCount": 12
-			},
-			"line": 106,
-			"anchor": "Greg Brockman",
-			"phrase": "Greg Brockman",
-			"phraseKind": "name",
-			"mentionScore": 3,
-			"excerpt": "…r) voted Altman out on Friday and signed a letter demanding his return on Monday, by which time Greg Brockman had already quit. Microsoft's Satya Nadella offered Altman a landing spot while saying he still backed OpenAI."
-		},
-		{
-			"id": "/pop-culture/musk-vs-altman-trial-personality-dynamics -> /personality-analysis/greg-brockman",
-			"score": 1.05,
-			"target": {
-				"url": "/personality-analysis/greg-brockman",
-				"title": "Greg Brockman",
-				"kind": "person",
-				"section": "people",
-				"impressions": 0,
-				"clicks": 0,
-				"position": null,
-				"inbound": 0
-			},
-			"source": {
-				"url": "/pop-culture/musk-vs-altman-trial-personality-dynamics",
-				"file": "src/blog/pop-culture/musk-vs-altman-trial-personality-dynamics.md",
-				"section": "pop-culture",
-				"impressions": 0,
-				"outCount": 8
-			},
-			"line": 36,
-			"anchor": "Greg Brockman",
-			"phrase": "Greg Brockman",
-			"phraseKind": "name",
-			"mentionScore": 3,
-			"excerpt": "OpenAI, Sam Altman, Greg Brockman, and Microsoft won at the trial level on May 18, 2026. A nine-person advisory jury unanimously found that Elon Musk waited too long to bring his claims, and Judge Yvonne Gonzalez Rogers …"
-		},
-		{
-			"id": "/pop-culture/psychology-of-public-shame -> /personality-analysis/tiger-woods",
-			"score": 1.05,
-			"target": {
-				"url": "/personality-analysis/tiger-woods",
-				"title": "Tiger Woods",
-				"kind": "person",
-				"section": "people",
-				"impressions": 0,
-				"clicks": 0,
-				"position": null,
-				"inbound": 0
-			},
-			"source": {
-				"url": "/pop-culture/psychology-of-public-shame",
-				"file": "src/blog/pop-culture/psychology-of-public-shame.md",
-				"section": "pop-culture",
-				"impressions": 0,
-				"outCount": 13
-			},
-			"line": 201,
-			"anchor": "Tiger Woods",
-			"phrase": "Tiger Woods",
-			"phraseKind": "name",
-			"mentionScore": 3,
-			"excerpt": "- **Personal infidelity in a private marriage** (Dave Grohl, Tiger Woods)"
-		},
-		{
 			"id": "/pop-culture/podcaster-personality-map -> /personality-analysis/saagar-enjeti",
 			"score": 0.88,
 			"target": {
@@ -1156,25 +967,6 @@
 			"typeClaim": null
 		},
 		{
-			"id": "/personality-analysis/jack-clark -> /personality-analysis/greg-brockman",
-			"source": {
-				"url": "/personality-analysis/jack-clark",
-				"file": "src/blog/people/drafts/jack-clark.md",
-				"outCount": 3
-			},
-			"target": {
-				"url": "/personality-analysis/greg-brockman",
-				"name": "Greg Brockman",
-				"inCount": 0,
-				"impressions": 0,
-				"position": null
-			},
-			"line": 222,
-			"anchor": "Greg Brockman",
-			"excerpt": "After interviewing OpenAI co-founder Greg Brockman, he turned off his dictaphone and asked, \"How can I work for you?\" In 2016 he quit Bloomberg for OpenAI, then less than a year old. \"If there was ever a moment to stack all my chips on AI, it was then,\" he said on The Rest Is Politics.",
-			"typeClaim": null
-		},
-		{
 			"id": "/personality-analysis/ben-horowitz -> /personality-analysis/jay-z",
 			"source": {
 				"url": "/personality-analysis/ben-horowitz",
@@ -1213,10 +1005,10 @@
 			"typeClaim": null
 		},
 		{
-			"id": "/personality-analysis/jack-dorsey -> /personality-analysis/jay-z",
+			"id": "/personality-analysis/beyonce-knowles -> /personality-analysis/jay-z",
 			"source": {
-				"url": "/personality-analysis/jack-dorsey",
-				"file": "src/blog/people/drafts/Jack-Dorsey.md",
+				"url": "/personality-analysis/beyonce-knowles",
+				"file": "src/blog/people/drafts/Beyonce-Knowles.md",
 				"outCount": 5
 			},
 			"target": {
@@ -1226,123 +1018,9 @@
 				"impressions": 0,
 				"position": null
 			},
-			"line": 236,
+			"line": 249,
 			"anchor": "Jay-Z",
-			"excerpt": "In September 2025, Block threw a three-day company event costing $68.1 million — featuring performances by Jay-Z, Anderson .Paak, T-Pain, and Soulja Boy. Five months later, in February 2026, Dorsey laid off nearly 4,000 employees — almost half the workforce.",
-			"typeClaim": null
-		},
-		{
-			"id": "/personality-analysis/dario-amodei -> /personality-analysis/greg-brockman",
-			"source": {
-				"url": "/personality-analysis/dario-amodei",
-				"file": "src/blog/people/drafts/Dario-Amodei.md",
-				"outCount": 8
-			},
-			"target": {
-				"url": "/personality-analysis/greg-brockman",
-				"name": "Greg Brockman",
-				"inCount": 0,
-				"impressions": 0,
-				"position": null
-			},
-			"line": 305,
-			"anchor": "Greg Brockman",
-			"excerpt": "The Times, citing people with knowledge of the company, adds an earlier test. After he and Daniela took over OpenAI's GPT project in 2018 and pushed back on co-founder Greg Brockman's attempt to help with it, Amodei \"repeatedly told Altman that if he did not keep Brockman away from the work, he would leave.\" Altman refused, a person with knowledge of his thinking told the paper.",
-			"typeClaim": null
-		},
-		{
-			"id": "/personality-analysis/mira-murati -> /personality-analysis/greg-brockman",
-			"source": {
-				"url": "/personality-analysis/mira-murati",
-				"file": "src/blog/people/drafts/Mira-Murati.md",
-				"outCount": 8
-			},
-			"target": {
-				"url": "/personality-analysis/greg-brockman",
-				"name": "Greg Brockman",
-				"inCount": 0,
-				"impressions": 0,
-				"position": null
-			},
-			"line": 257,
-			"anchor": "Greg Brockman",
-			"excerpt": "And the moment the explosion came, she could not bear it. More than 700 of OpenAI's roughly 770 employees signed a letter threatening to walk. So the interim CEO of the company that had just fired Sam Altman went to work bringing Sam Altman back: Bloomberg reported she was negotiating to re-hire him and Greg Brockman within days. On Sunday night, with the board wavering, Altman texted her: \"can you indicate directionally good or bad? satya and others anxious.\" Her three-word reply, preserved in a November 19, 2023 text exchange and entered as a Musk v. OpenAI trial exhibit in May 2026, was \"Directionally very bad.\" Honest, precise, and delivered to the man her own words had helped depose.",
-			"typeClaim": null
-		},
-		{
-			"id": "/personality-analysis/lily-rose-depp -> /personality-analysis/amber-heard",
-			"source": {
-				"url": "/personality-analysis/lily-rose-depp",
-				"file": "src/blog/people/drafts/Lily-Rose-Depp.md",
-				"outCount": 7
-			},
-			"target": {
-				"url": "/personality-analysis/amber-heard",
-				"name": "Amber Heard",
-				"inCount": 1,
-				"impressions": 308,
-				"position": 10.4
-			},
-			"line": 233,
-			"anchor": "Amber Heard",
-			"excerpt": "During her father's 2022 [defamation trial](https://en.wikipedia.org/wiki/Depp_v._Heard) against his ex-wife, Amber Heard, she said nothing in public, which frustrated some of his fans, [Jezebel](https://jezebel.com/lily-rose-depp-doesnt-want-to-be-defined-by-her-dad-1849790873) wrote. That November she told Elle why.",
-			"typeClaim": null
-		},
-		{
-			"id": "/personality-analysis/meghan-markle -> /personality-analysis/kate-middleton",
-			"source": {
-				"url": "/personality-analysis/meghan-markle",
-				"file": "src/blog/people/drafts/Meghan-Markle.md",
-				"outCount": 5
-			},
-			"target": {
-				"url": "/personality-analysis/kate-middleton",
-				"name": "Kate Middleton",
-				"inCount": 1,
-				"impressions": 26,
-				"position": 9.6
-			},
-			"line": 223,
-			"anchor": "Kate Middleton",
-			"excerpt": "The British tabloids ran headlines comparing her unfavorably to Kate Middleton for identical behaviors — touching her pregnant belly, eating avocados. A 2021 [Bot Sentinel analysis of 114,000 tweets](https://botsentinel.com/reports/documents/duke-and-duchess-of-sussex/report-10-26-2021.pdf) identified 83 accounts as responsible for about 70 percent of the hateful content it studied and described their activity as coordinated. Meghan said the Palace did not defend her.",
-			"typeClaim": null
-		},
-		{
-			"id": "/personality-analysis/grace-reiter -> /personality-analysis/drew-afualo",
-			"source": {
-				"url": "/personality-analysis/grace-reiter",
-				"file": "src/blog/people/drafts/grace-reiter.md",
-				"outCount": 7
-			},
-			"target": {
-				"url": "/personality-analysis/drew-afualo",
-				"name": "Drew Afualo",
-				"inCount": 1,
-				"impressions": 10,
-				"position": 29.1
-			},
-			"line": 309,
-			"anchor": "Drew Afualo",
-			"excerpt": "In a conversation with the podcaster Drew Afualo released in September 2026, she said of starring on a set, \"I am a princess. Like I want to be treated like a princess.\" Then: \"I feel really bad, but like this is nice.\"",
-			"typeClaim": null
-		},
-		{
-			"id": "/personality-analysis/jay-z -> /personality-analysis/travis-scott",
-			"source": {
-				"url": "/personality-analysis/jay-z",
-				"file": "src/blog/people/drafts/jay-z.md",
-				"outCount": 4
-			},
-			"target": {
-				"url": "/personality-analysis/travis-scott",
-				"name": "Travis Scott",
-				"inCount": 2,
-				"impressions": 0,
-				"position": null
-			},
-			"line": 156,
-			"anchor": "Travis Scott",
-			"excerpt": "That day he gave his own reason for the refusals. He \"didn't like the process\": \"You take four artists and everyone thinks they're playing the Super Bowl, and it's almost like this interview process.\" It \"could have been more definite.\" When talks began, he said, he told Goodell, \"If this is about me performing at the Super Bowl, then we can just end this conversation now.\" He also confirmed objecting to Travis Scott's guest spot in that year's show, not over Kaepernick: \"I didn't see any reason for him to play second fiddle to anyone that year.\"",
+			"excerpt": "To understand why Lemonade was seismic, you have to understand what Jay-Z represented. This wasn't just a husband. This was the person a woman who trusts almost no one had chosen to trust. They were friends for a year and a half before their first date — she was eighteen, cautious even then. \"I would not be the woman I am if I did not go home to that man,\" she later told Oprah. \"It just gives me such a foundation.\"",
 			"typeClaim": null
 		}
 	]

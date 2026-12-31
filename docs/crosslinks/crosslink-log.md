@@ -1,4 +1,5 @@
 <!-- docs/crosslinks/crosslink-log.md -->
+
 # Cross-Link Log
 
 Append-only record of `/crosslink-queue` runs and manual cross-link passes. Newest entries at the bottom. Never rewrite earlier entries.
@@ -663,3 +664,32 @@ DJ approved linking people pages to each other ("link the pages that need links 
   - Twelfth week: `enneagram-leadership` still uses Jobs as the Type 4 example (page: 1), Bezos as Type 3 (page: 8), Nadella as Type 9 (page: 5). It blocks three people links.
   - Resolved: `artificial-movie-real-people` no longer says Hinton is untyped. Brockman's "Not yet typed" is still right (his draft is unpublished).
   - People-draft drift, still blocking (`type` field only): `steve-jobs`, `sombr`, `dhar-mann`.
+
+### 2026-12-31 — 12 links added, gate debt 0 → 0
+
+- Preflight: GSC data is 14 days old, no refresh needed. No posts in `src/blog` were open by anyone else. Gate passed before starting.
+- Added: `pop-culture/musk-vs-altman-trial-personality-dynamics` → `/personality-analysis/greg-brockman` ("Greg Brockman", L154, opens the section about his testimony; earlier mentions are the QuickAnswer, a table and passing lists)
+- Added: `pop-culture/artificial-movie-real-people` → `/personality-analysis/greg-brockman` ("Greg Brockman", L106, first prose mention)
+- Added: `pop-culture/psychology-of-public-shame` → `/personality-analysis/tiger-woods` ("Tiger Woods", L201; most of the other names with pages in this list are already linked)
+- Added: `enneagram/enneagram-type-9` → `/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner` ("avoiding a difficult conversation", L345; the queue's L283 suggestion was about parenting)
+- Added: `enneagram/toxic-traits-of-each-enneagram-type` → `/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner` ("Difficult conversations get postponed", L361 Type 9 list)
+- Added: `enneagram/enneagram-type-3` → `/enneagram-corner/enneagram-types-working-in-teams` ("Your direct reports", L326 "3s as Managers"; the target covers each type as boss, peer or direct report)
+- Added: `enneagram/mental-health/enneagram-science-mental-health` → `/enneagram-corner/enneagram-test-comparison-2026` ("test result as a shortlist", L132; found by hand, the target has a "How to use your result" section)
+- Added: `enneagram/enneagram-positive-self-talk` → `/enneagram-corner/how-each-enneagram-type-manipulates` ("emotional manipulation", L245 Type 2 section; found by hand)
+- Added (people, synced): `/personality-analysis/jack-clark` → `/personality-analysis/greg-brockman` ("Greg Brockman", L222). `Verified update: jack-clark; lastmod=2026-12-18`; live href confirmed on the second fetch.
+- Added (people, synced): `/personality-analysis/meghan-markle` → `/personality-analysis/kate-middleton` ("Kate Middleton", L223). `Verified update: meghan-markle; lastmod=2026-08-15`; live href confirmed on the second fetch.
+- Added (people, synced): `/personality-analysis/grace-reiter` → `/personality-analysis/drew-afualo` ("Drew Afualo", L309). `Verified update: grace-reiter; lastmod=2026-12-30`; live href confirmed on the second fetch.
+- Added (people, synced): `/personality-analysis/jay-z` → `/personality-analysis/travis-scott` ("Travis Scott", L156). `Verified update: jay-z; lastmod=2026-12-30`; the database row matches the draft, but the live href is NOT confirmed yet. The page was still serving a cached copy without the link after five fetches; it refreshes within 24 hours.
+- Bridging sentences: none.
+- Rejected: 8 into `skipped.json`. "cast" ×3 → _Artificial_ movie, one each for a work-team "difficult conversations" line, a "see a professional first" line and a bare CEO roster, plus `lily-rose-depp` → Amber Heard (abuse-allegation trial) and `jack-dorsey` → Jay-Z (event performer list).
+- Held, not skipped: toxic-traits → narcissist (contradiction below), `enneagram-leadership` → Jobs/Bezos/Nadella (type mismatch below), `aubrey-plaza` → Christopher Abbott (the paragraph is about their newborn), 2-link paragraphs, headings, bold labels and callouts as listed on 2026-12-24.
+- Phrases: no changes. The "cast" matches come from Search Console terms, not curated phrases.
+- Gate: below-bar posts 0 → 0, grandfathered 0 → 0, broken links 0. Queue 173 → 161 opportunities; people → people 14 → 7.
+- Noticed:
+  - New and timely (the film goes nationwide January 8): `artificial-movie-real-people` still says there is no Greg Brockman analysis, in three places: the FAQ schema (L82), the cast table "Not yet typed" (L119) and L250. His page is live as Type 3. Left alone because it changes facts, not links.
+  - Next run, checked today: Jay-Z's new page has no contextual links in. `beyonce-knowles` and `eminem` (L150) are the best sources. `mira-murati` L257 and `dario-amodei` L305 → Greg Brockman (3-per-target cap hit today). `enneagram-object-relations` L224 → next-thing Type 7.
+  - `which-enneagram-type-is-the-most-jealous` is still unpublished. When it ships, `enneagram-type-4` L83 ("your core emotion is envy") is a natural first link.
+  - `steve-jobs`, `sombr` and `dhar-mann` differ from the live row only in `type`, which the sync protects. The preview still prints "No parser-managed field changes.", so by the written rule they are workable. Earlier runs held them back.
+  - Tenth week: `toxic-traits-of-each-enneagram-type` L71 and L416 say "no peer-reviewed study" links any type to narcissism; the narcissist post cites two small ones. "No large or replicated study" would fix it and unblock the queue's top link (3,615 impressions, position 7.3).
+  - Thirteenth week: `enneagram-leadership` still uses Jobs as the Type 4 example (page: 1), Bezos as Type 3 (page: 8), Nadella as Type 9 (page: 5). It blocks three people links.
+  - Still open: `enneagram-influences` and `enneagram-and-religion` present the Sufi origin as fact or likely; `enneagram-strengths-and-weaknesses` says it doesn't hold up.

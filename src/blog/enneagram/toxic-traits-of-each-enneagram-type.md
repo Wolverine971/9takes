@@ -358,7 +358,7 @@ Use the table below to find your type fast, then read the "If YOU have this trai
 **🚩 What it looks like:**
 
 - The ghost in the room. When tension rises, they check out emotionally. Their eyes glaze over, and they go absent while their body stays put.
-- The procrastinator who lets problems fester. Bills pile up unopened. Difficult conversations get postponed for months while the problem grows.
+- The procrastinator who lets problems fester. Bills pile up unopened. [Difficult conversations get postponed](/how-to-guides/5-tough-conversations-you-need-to-have-with-your-partner) for months while the problem grows.
 - The self-eraser. "Whatever you want is fine with me." They say yes when they mean no, and they accommodate until there's nothing left of themselves.
 - Stubborn, quiet resistance. Their anger goes underground. They agree to the plan, drag their feet until it dies, and tell you "I'm fine" when they're not.
 

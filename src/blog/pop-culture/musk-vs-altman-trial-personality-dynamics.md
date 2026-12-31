@@ -151,7 +151,7 @@ What it can show here is why Altman's account held together better in the room. 
 
 ### Greg Brockman's Diary Exposed the Trial's Real Problem
 
-Greg Brockman may have given the most revealing testimony of the case.
+[Greg Brockman](/personality-analysis/greg-brockman) may have given the most revealing testimony of the case.
 
 Musk's lawyers confronted him with a private 2017 journal entry asking what would take him financially to $1 billion. At trial, Brockman disclosed that his current OpenAI stake was worth nearly $30 billion. He nevertheless maintained that money was not the point and that commercial capital served the mission.
 

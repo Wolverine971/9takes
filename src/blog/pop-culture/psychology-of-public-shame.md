@@ -198,7 +198,7 @@ BuzzFeed's list, viewed without flinching, is exactly this collapse at internet 
 - **Political support the writer dislikes** ([Snoop Dogg](/personality-analysis/snoop-dogg), Sylvester Stallone, Chuck Norris, [Hugh Jackman](/personality-analysis/hugh-jackman))
 - **Friendship with someone the writer dislikes** (Jackman, again — because Kushner, because Murdoch)
 - **An old apology the writer no longer accepts** (Eric Clapton, from 1976)
-- **Personal infidelity in a private marriage** (Dave Grohl, Tiger Woods)
+- **Personal infidelity in a private marriage** (Dave Grohl, [Tiger Woods](/personality-analysis/tiger-woods))
 - **A grandfather not knowing how to answer his grandson** (Snoop on _Lightyear_)
 - **Being weird on Twitter** ([Grimes](/personality-analysis/grimes))
 - **Comedy material the writer did not enjoy** ([Dave Chappelle](/personality-analysis/dave-chappelle), Bill Burr)

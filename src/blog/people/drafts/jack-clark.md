@@ -219,7 +219,7 @@ In San Francisco, from 2013, he "called myself the world's only neural network r
 
 > "Yeah, and I think that this is because I'm obsessive."
 
-After interviewing OpenAI co-founder Greg Brockman, he turned off his dictaphone and asked, "How can I work for you?" In 2016 he quit Bloomberg for OpenAI, then less than a year old. "If there was ever a moment to stack all my chips on AI, it was then," he said on The Rest Is Politics.
+After interviewing OpenAI co-founder [Greg Brockman](/personality-analysis/greg-brockman), he turned off his dictaphone and asked, "How can I work for you?" In 2016 he quit Bloomberg for OpenAI, then less than a year old. "If there was ever a moment to stack all my chips on AI, it was then," he said on The Rest Is Politics.
 
 His Bloomberg editor, Alistair Barr, told the story in a January 2025 Business Insider essay, [republished by Entrepreneur](https://www.entrepreneur.com/business-news/jack-clark-anthropic-cofounder-reporter-to-ai-billionaire/485545). Clark sat with him on a bench over the bay and said he was leaving. "I said this was a terrible idea," Barr wrote. "I thought I was pretty persuasive, but Jack ignored me and left."
 

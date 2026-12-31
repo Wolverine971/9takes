@@ -242,7 +242,7 @@ Type 2s, your inner critic is sneaky. It doesn't sound mean – it sounds noble.
 
 Your inner critic became your enforcement system: "Don't be selfish. They need you. You're fine, focus on them."
 
-**The shadow side:** Underneath your giving is a ledger. You're keeping track, even if unconsciously. And when the ledger gets too imbalanced, resentment leaks out in passive-aggressive comments, emotional manipulation, or sudden explosions that "come from nowhere."
+**The shadow side:** Underneath your giving is a ledger. You're keeping track, even if unconsciously. And when the ledger gets too imbalanced, resentment leaks out in passive-aggressive comments, [emotional manipulation](/enneagram-corner/how-each-enneagram-type-manipulates), or sudden explosions that "come from nowhere."
 
 ### The Inner Critic Script You're Running
 

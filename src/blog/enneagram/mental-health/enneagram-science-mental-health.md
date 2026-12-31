@@ -129,7 +129,7 @@ Many Enneagram practitioners prefer guided self-typing because the system claims
 
 In the review, typing interviews had weak interrater agreement in the limited research available. If trained judges cannot reliably agree on a person's type, claims that a type is an objective category need to be softened.
 
-**Practical takeaway:** treat any test result as a shortlist, not a verdict. If two or three types score closely, the data are telling you that ambiguity is real.
+**Practical takeaway:** treat any [test result as a shortlist](/enneagram-corner/enneagram-test-comparison-2026), not a verdict. If two or three types score closely, the data are telling you that ambiguity is real.
 
 ## What the Big Five Correlations Show
 
