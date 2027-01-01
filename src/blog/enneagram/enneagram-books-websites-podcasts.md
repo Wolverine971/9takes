@@ -13,7 +13,7 @@ subtopics: ['reading-list']
 blog: true
 previewHtml: ''
 pic: 'greek-statue-listening-to-a-podcast'
-meta_title: "The Only Enneagram Resource Guide You'll Ever Need (2026 Edition)"
+meta_title: "The Only Enneagram Resource Guide You'll Ever Need (2027 Edition)"
 path: src/blog/enneagram/enneagram-books-websites-podcasts.md
 quality_grade: 'A'
 quality_score: 9.3
@@ -97,7 +97,7 @@ If you're looking to dive deeper into the world of the Enneagram, these books of
 
 - <a  target="_blank" rel="noopener" href="https://www.amazon.com/Speaking-Numbers-Enneagram-Teachers-Communicators/dp/0830841660">Speaking by the Numbers</a> by Sean Palmer: Enneagram wisdom for teachers, pastors, and communicators. It shows how understanding type transforms how you connect with audiences.
 
-### Recent Additions (2020-2025)
+### Books on Personal Growth and Personality
 
 - <a  target="_blank" rel="noopener " href="https://amzn.to/4lsGYzr">The Journey Toward Wholeness: Enneagram Wisdom for Stress, Balance, and Transformation</a> by Suzanne Stabile: A deeper exploration of how the Enneagram can guide personal transformation and wholeness.
 
@@ -602,7 +602,7 @@ The <a  target="_blank" rel="noopener" href="https://www.internationalenneagram.
 
 - <a  target="_blank" rel="noopener" href="https://www.narrativeenneagram.org/professional-certification/">The Narrative Enneagram</a>: The longest-running Enneagram certification school in the world and the first IEA Accredited School with Distinction. Their 12-month program develops skills in typing interviews, panel facilitation, and individual client work. Offers three certification tracks: Typing Professional (CETP), Teacher (CNET), and Practitioner (CNEP).
 
-- <a  target="_blank" rel="noopener" href="https://enneagramspectrum.com/trainings/">Enneagram Spectrum</a>: Founded by Jerome Wagner, PhD. Offers basic and advanced training with a 2026 Winter program available. Integrates the Enneagram with other psychological frameworks.
+- <a target="_blank" rel="noopener" href="https://enneagramspectrum.com/trainings/">Enneagram Spectrum</a> combines 20 recorded modules with seven live online meetings where you can ask Jerome Wagner, PhD, how to teach the material.
 
 - <a  target="_blank" rel="noopener" href="https://enneagramschoolofawakening.org/certification-program-level-1">Enneagram School of Awakening</a>: Focuses on the embodiment tradition, learning the Enneagram through somatic awareness, not just cognitive understanding.
 
@@ -647,7 +647,7 @@ Several active Enneagram Facebook groups exist for specific interests:
 
 </article>
 
-## What's New in 2026?
+## Enneagram Trends and Events for 2027
 
 <article class="section-content">
 
@@ -659,11 +659,11 @@ Several active Enneagram Facebook groups exist for specific interests:
 - **More diverse voices**: The Enneagram community continues to broaden beyond its historically white, faith-based audience
 - **Digital tools expanding**: More apps and online platforms are integrating the Enneagram alongside frameworks like DISC, StrengthsFinder, and the Big Five
 
-**2026 Events to Watch:**
+**2027 dates to know**
 
-- <a  target="_blank" rel="noopener" href="https://ieaegyptconference.com/">IEA Egypt 2026 Regional Conference</a> (Feb 6-8, Cairo) - Theme: "Align. Embrace. Reconcile." The IEA's 4th regional conference in Egypt brought the Enneagram to new global audiences.
-- <a  target="_blank" rel="noopener" href="https://www.narrativeenneagram.org/professional-certification/">Narrative Enneagram 2026 Certification Program</a> - Module 1 begins May 2026 for new cohorts.
-- Various workshops and retreats by leading teachers throughout the year. Check the <a  target="_blank" rel="noopener" href="https://www.internationalenneagram.org/">IEA events calendar</a> for the latest.
+- **May 14 to 16.** The <a target="_blank" rel="noopener" href="https://www.narrativeenneagram.org/professional-certification/">Narrative Enneagram certification program</a> starts with a live online module on typing interviews. You'll need to finish the foundational courses first.
+- **July 23 to 25.** The <a target="_blank" rel="noopener" href="https://ieaexperience.com/">IEA Enneagram Experience 2027</a> takes place in Laval, Quebec. Beginners are welcome.
+- For workshops closer to home, check the <a target="_blank" rel="noopener" href="https://ieaninepoints.com/events/">IEA events calendar</a> for in-person and online options.
 
 </article>
 

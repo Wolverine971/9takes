@@ -1,7 +1,7 @@
 ---
 title: "Where to Find an Enneagram Community That Doesn't Just Type You"
-meta_title: 'Enneagram Community Guide 2026: Reddit, IEA, Discord, Forums'
-description: 'An honest 2026 guide to Enneagram communities: r/Enneagram, the IEA, Discord servers, and forums. What each one is good for, and the trap they share.'
+meta_title: 'Enneagram Community Guide 2027: Reddit, IEA, Discord, Forums'
+description: 'A 2027 guide to Enneagram communities. Compare r/Enneagram, the IEA, Discord servers, and forums. See what each one does well and the trap they share.'
 author: 'DJ Wayne'
 date: '2026-10-03'
 loc: 'https://9takes.com/community/enneagram-community'
@@ -230,7 +230,7 @@ Some version of that thread is easy to find. PersonalityCafe has an entire board
 
 People search for an Enneagram community because the system promised them something: to be understood. **Too often, what they get is typed.**
 
-I built 9takes partly because of this, so weigh my take on it accordingly. What follows is a map of where Enneagram people actually gather in 2026, what each place does well, where each one breaks, and how to use any of them without becoming a vote on your number.
+I built 9takes partly because of this, so weigh my take on it accordingly. What follows is a map of where Enneagram people actually gather in 2027, what each place does well, where each one breaks, and how to use any of them without becoming a vote on your number.
 
 ---
 
@@ -254,7 +254,7 @@ Here's what it offers right now, per its [join page](https://www.internationalen
 
 - A participating membership costs $85 a year, or $30 if you're 30 or under and $65 if you're 65 or older.
 - US members can add a local chapter in Colorado, Minnesota, the Pacific Northwest, the Southeast, or Texas for $20 to $30 more. National affiliates cover countries including Argentina, Canada, Egypt, India, and Sweden.
-- Online events run through the year. When I checked in October 2026, the calendar listed an IEA Global Workshop on October 17 and an IEA LIVE session on building creative teams on November 20.
+- Want to try a session before you join? Start with the IEA's [free online events](https://ieaninepoints.com/free-online-events/).
 - The next global conference, the [IEA Enneagram Experience 2027](https://ieaexperience.com/), runs July 23 to 25, 2027, in Laval, Quebec.
 
 This is where you meet people who have studied the system for decades. The trade-off is the format. Most of what the IEA runs is presenter-led, so it's better for learning than for talking through your Tuesday with peers, and membership costs money.
@@ -283,7 +283,7 @@ Before you settle into one, read the rules and the age gate, lurk for a week, an
 
 [PersonalityCafe's Enneagram forum](https://www.personalitycafe.com/forums/enneagram-personality-theory-forum.51/) is the old guard. Its general Enneagram board holds more than 113,000 posts, with separate boards for each triad (61,000 to 67,000 posts apiece) and the "What's my Enneagram type?" board on top of that. It's still alive. New threads were going up through September 2026.
 
-Its most telling thread might be "The Gently Honest Mistype Revelation Thread." It started in December 2013, it has more than 12,000 replies, and people were still adding to it in 2026. A conversation about getting your type wrong has run for twelve years. Read a page of it before you let anyone settle your type in an afternoon.
+Its most telling thread might be "The Gently Honest Mistype Revelation Thread." It started in December 2013, it has more than 12,000 replies, and people were still adding to it in 2026. That's more than a decade of conversation about getting your type wrong. Read a page of it before you let anyone settle your type in an afternoon.
 
 The forum is best for slow, long-form theory. You'll find threads on Naranjo, Chestnut's subtype descriptions, and Condon's fine distinctions, plus years of arguments you can search. It moves slower than it used to, and a few regulars answer a lot of the typing threads, so expect replies to take days.
 
@@ -295,7 +295,7 @@ One older tradition runs on the opposite instinct. Helen Palmer began teaching E
 
 Nobody on a panel gets told their number. They bring it, and they spend the hour describing what it's like from the inside. You learn the type by hearing it, which happens to be the IEA's guideline in practice.
 
-You don't need a certification to see one. The school's [program calendar](https://www.narrativeenneagram.org/program-calendar/) lists monthly online "Third Thursday" community gatherings. When I checked, the October 15, 2026, session featured guest panelists on how the social instinct shows up in relationships, and November's covered how type shows up across cultures. The catch is that these are scheduled events. You can't drop in at midnight with a question.
+You don't need a certification to see one. Look for _Experiencing the Narrative Enneagram_ on the school's [program calendar](https://www.narrativeenneagram.org/program-calendar/). The online course runs January 8 to 10, 2027, and includes type panels. The catch is that these are scheduled events. You can't drop in at midnight with a question.
 
 ---
 

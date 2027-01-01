@@ -1,6 +1,6 @@
 # Link Opportunities
 
-_Generated: 2026-12-31 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
+_Generated: 2027-01-01 by `pnpm gen:crosslinks`. Worked by `/crosslink-queue`._
 _Search data: GSC 2026-09-16 → 2026-12-15. 43 candidate links found (+118 weaker ones offered only for gate debt); 436 suppressed in `docs/crosslinks/skipped.json`._
 
 Each row is a sentence in a live post that already talks about another page without linking to it.

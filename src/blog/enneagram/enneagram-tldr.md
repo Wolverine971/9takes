@@ -326,7 +326,7 @@ Online tests measure behavior. You need to map your core emotional patterns. **F
 ### Find Your Type
 
 - [**Complete typing guide**](/enneagram-corner/beginners-guide-to-determining-your-enneagram-type): The 4-step method that works better than any test
-- [**Enneagram test comparison (2026)**](/enneagram-corner/enneagram-test-comparison-2026): Which free tests actually get it right
+- [**Enneagram test comparison (2027)**](/enneagram-corner/enneagram-test-comparison-2026): Which free tests actually get it right
 - [**Childhood stereotypes**](/enneagram-corner/enneagram-childhood-stereotypes): How each type showed up as a kid reveals adult patterns
 - [**Wings explained**](/enneagram-corner/enneagram-wings-complete-guide): Why you're not "just" your type
 

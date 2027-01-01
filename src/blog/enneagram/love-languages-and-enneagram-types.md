@@ -1,5 +1,5 @@
 ---
-title: 'Love Languages & Enneagram Types: The 45-Combination Compatibility Guide (2026)'
+title: 'Love Languages & Enneagram Types: The 45-Combination Compatibility Guide (2027)'
 meta_title: 'Enneagram Love Languages: What Each of the 9 Types Needs'
 description: 'Same love language, different motive. See the love language each Enneagram type often leans on, how they give love, and which gestures land or misfire.'
 author: 'DJ Wayne'

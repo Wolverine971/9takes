@@ -391,5 +391,25 @@
 			"status": "required",
 			"mustMention": ["pleaded not guilty", "presumed innocent"]
 		}
+	],
+	"Ms-Rachel": [
+		{
+			"id": "2025-stopantisemitism",
+			"label": "April 2025 StopAntisemitism call for a federal investigation, and her denial",
+			"status": "open",
+			"mustMention": ["StopAntisemitism", "Bondi", "false, hurtful and absurd"]
+		},
+		{
+			"id": "2026-liked-comment",
+			"label": "January 2026 like on an antisemitic comment, and her apology",
+			"status": "open",
+			"mustMention": ["Free America from the Jews", "apologized"]
+		},
+		{
+			"id": "2026-funfit-lawsuit",
+			"label": "December 2026 Songs for Littles lawsuit by former partners (allegations; recheck for a response)",
+			"status": "open",
+			"mustMention": ["FunFit", "Kron", "no court has tested"]
+		}
 	]
 }

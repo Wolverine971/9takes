@@ -1,6 +1,55 @@
 <!-- docs/content-analysis/research/Ms-Rachel.md -->
 
-# Research Evidence: Ms. Rachel (Rachel Griffin Accurso)
+# Ms. Rachel: verified record, 2026-12-31 (read this first)
+
+Manual rebuild of the page. Every claim below was read in the opened source. Where this block and the
+August notes underneath disagree, this block is right. Full texts are in the private research archive
+(`ms-rachel/sources/`); only fragments go here.
+
+**Type 2, wing 1.** The case now rests on where she puts her own worth, in her own words, four times:
+
+1. At 18: "my gift and my value was in serving others" (Glamour, 2025).
+2. To a body-shaming commenter in 2023: thin and pretty is "not where my value is" (TODAY).
+3. Weight and wrinkle comments don't bother her; "you don't care about all kids" is "incredibly painful" (Glamour, 2025; the tearful May 2024 video, NBC News).
+4. Praying about people hating her: the goal isn't "to be the most liked" (The Guardian, 2026-09-20); silence might make her "more loved" and she refuses (TheWrap, 2026-01-23).
+
+The 500 Cameo videos (Washington Post) are the costly choice that shows it. Strongest rival: Type 1
+("a really good moral compass," duty language, second degree). Discriminator: she ships imperfect work
+("instant oatmeal" vs Aron's "slow-cook oatmeal," The Guardian; Aron in the Post), so that point no
+longer rests on one account.
+
+## Corrections to the August draft. Do not bring these back.
+
+- **"Asked about money, she talks about her heart."** False. WBUR asked a general question about criticism. Democracy Now! asked about being labeled an antisemite. Neither asked about funding. When the funding claim did come up she denied it flatly ("false, hurtful and absurd," Post; "patently false," NYT).
+- **"I can't fake being genuine" as an unprompted defense.** In THR it follows her saying the show is working.
+- **December 8, 2025 statement.** That is Middle East Eye's publication date (a Monday). She posted on Thursday, **December 4**.
+- **"She lost her voice."** The Post says she "started losing" it.
+- **The four-second or three-second pause.** Nobody has measured hers, and a caption sample contradicted it. Say only that she leaves room for an answer (TODAY; AAP).
+- **"32 months waiting for one word"** counts from birth. His first word came at 2 years 8 months (TODAY). She said 2 years 9 months to Minhaj.
+- **Arms out in front of the TV.** She pressed the side of her hand to the screen (Post).
+- **Invented inner monologue** during the Cameo recording. Cut.
+- **Susannah** arrived in February 2025 (Post) and was announced April 8, so April is not her birth month.
+- HuffPost UK's origin quotes are relayed from TODAY/NBC. Cite TODAY.
+- Washington Post profile date is **July 31, 2025**, not August 8.
+- StopAntisemitism's letter to Bondi was **April 2025** (Post, Guardian). The NYT covered it in May.
+- Jerrica Sannes and the Olivia Munn threat details were never traced to an opened source. Cut.
+
+## New since August
+
+- **Lawsuit, filed 2026-12-29 (S.D.N.Y.):** FunFit Kids LLC (Robyn and Danny Kron) v. the Accursos and Songs for Littles. Seven counts. Alleges a May 1, 2019 equal partnership, removal from the Facebook page in March 2020, and an unauthorized trademark filing in December 2022. Allegations only; no Accurso response found as of 2026-12-31. Bangor Daily News; Fox News via AOL. **Recheck for a response or answer before publishing.**
+- Album *I'm So Happy* (2026-09-25); $1M match with Macklemore (Sept 2026); Hasan Minhaj interview (Nov 2026).
+
+## Portrait
+
+The current portrait comes from a Us Weekly / Songs for Littles image with no reuse license
+(`portrait-sources/2026-08-28-unpublished-batch-02.md`). A public-domain replacement exists:
+[File:Ms. Rachel Goes to Washington!.webm](https://commons.wikimedia.org/wiki/File:Ms._Rachel_Goes_to_Washington!.webm),
+1080x1920, by Rep. Chellie Pingree's staff, 2026-06-10, tagged PD-USGov-Congress. The still crops already
+on Commons are too small (219 to 476 px wide), so pull a frame from the video.
+
+---
+
+# August 2026 notes (superseded where they conflict with the block above)
 
 **Compiled:** 2026-08-20 · **For:** `/blog_content_creator_people_v2` pipeline run
 **Status:** evidence file. Interpretation is labeled as hypothesis and kept separate from fact.

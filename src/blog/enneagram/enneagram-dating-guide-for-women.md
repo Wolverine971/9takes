@@ -709,65 +709,41 @@ This often happens when you're in your own stress patterns. Type 2s attract [nar
           "@type": "Question",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "The Enneagram is a powerful tool for understanding your core motivations, fears, and patterns in relationships. By knowing your type, you can identify your natural strengths (like a Type 2's warmth or a Type 8's confidence) while being aware of your blind spots (like a Type 1's perfectionism or a Type 9's conflict avoidance). In 2025's dating landscape that values authentic connection, your Enneagram insights can help you date more intentionally, communicate more clearly, and find partners who complement your natural style."
+            "text": "No type is \"best.\" Each has natural strengths and growth edges. Type 2s excel at connection but struggle with boundaries. Type 8s attract through confidence but may intimidate. Success comes from understanding your type's natural patterns and working with them, not against them."
           },
-          "name": "How can the Enneagram help me with dating?"
+          "name": "Which Enneagram type is best at dating?"
         },
         {
           "@type": "Question",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "In 2025, several key dating trends are shaping how we connect: 'Slow dating' emphasizes quality interactions over quantity of matches; 'Digital detox dating' creates tech-free spaces for genuine connection; 'Loud looking' embraces radical transparency about who you are and what you want; 'StICKing' prioritizes meaningful compatibility (shared values, interests, core beliefs, and kindness) over superficial preferences; and 'Values-based conversations' are replacing small talk earlier in the dating process."
+            "text": "Absolutely. Compatibility isn't about matching numbers. It's about understanding each other's core needs. A Type 1 and Type 7 can thrive if the 1 appreciates the 7's spontaneity and the 7 respects the 1's need for structure."
           },
-          "name": "What are the top dating trends for 2025 mentioned in this guide?"
+          "name": "Can incompatible Enneagram types date successfully?"
         },
         {
           "@type": "Question",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "A situationship is an undefined romantic arrangement that lacks clear commitment but extends beyond casual dating. Each Enneagram type handles these differently: Type 1s should set clear timeline expectations; Type 2s need to avoid over-giving without reciprocation; Type 4s should guard against romanticizing potential over reality; Type 6s should trust their instincts when commitment seems elusive; and Type 9s must avoid drifting in ambiguity to prevent conflict. In 2025's 'loud looking' dating culture, direct communication about relationship expectations is increasingly valued."
+            "text": "Watch how they respond when you show your type's \"less attractive\" traits. Do they appreciate your Type 4 intensity or try to \"cheer you up\"? Do they value your Type 5 need for space or take it personally? Authentic attraction includes your whole type."
           },
-          "name": "How should different Enneagram types handle situationships?"
+          "name": "How do I know if someone is attracted to my authentic self?"
         },
         {
           "@type": "Question",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "Love bombing is an overwhelming shower of affection and attention early in dating that feels too good to be true, because it usually is. Different types are vulnerable in specific ways: Type 2s should watch for those who mirror their giving nature without substance; Type 3s should be wary of those impressed by achievements rather than authentic self; Type 4s should verify that emotional intensity matches actions over time; Type 7s need to ensure excitement doesn't mask red flags; and Type 8s should look for partners whose strength matches consistently, not just initially."
+            "text": "Only if they're genuinely interested in personal growth. The Enneagram is a tool for self-awareness, not a conversation starter. Focus on showing your authentic patterns rather than explaining them."
           },
-          "name": "What is love bombing and how can my Enneagram type avoid it?"
+          "name": "Should I tell dates about my Enneagram type?"
         },
         {
           "@type": "Question",
           "acceptedAnswer": {
             "@type": "Answer",
-            "text": "For Type 7 women (The Enthusiasts), key strategies include: choosing activities that balance excitement with conversation, being present rather than always looking to the next experience, setting mini-goals for the date that channel natural energy constructively, practicing staying with one conversation topic fully, suggesting brief 'digital detox' periods to enhance presence, and asking values-based questions like 'What experiences do you find most meaningful in life?' Type 7s should also be mindful that in situationships and love bombing scenarios, sustainable joy builds more slowly than initial excitement."
+            "text": "This often happens when you're in your own stress patterns. Type 2s attract narcissists when over-giving. Type 6s attract controllers when anxious. Work on your own health first. You'll naturally attract healthier partners."
           },
-          "name": "What are the best dating strategies for Enneagram Type 7 women in 2025?"
-        },
-        {
-          "@type": "Question",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "For Type 8 women (The Challengers), effective dating approaches include: choosing activities that showcase confidence while allowing for meaningful interaction, balancing directness with active listening, practicing vulnerability as a form of strength, suggesting activities with balanced power dynamics, embracing 'slow dating' by focusing on quality conversation over power plays, asking values-based questions like 'What principles would you fight for?', and being mindful that true connection requires letting someone see behind your armor. In 2025's dating culture that values emotional intelligence alongside strength, showing collaborative abilities rather than dominance is increasingly attractive."
-          },
-          "name": "How should Enneagram Type 8 women approach dating?"
-        },
-        {
-          "@type": "Question",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "Type 9 women (The Peacemakers) can thrive in dating by: choosing environments they genuinely enjoy rather than just accommodating others, practicing expressing preferences and opinions even when they differ from their date's, embracing 'slow dating' by choosing quality conversation over people-pleasing, suggesting activities they truly want to do rather than just what might please their date, practicing saying 'no' in low-stakes dating scenarios, and asking values-based questions like 'What principles bring balance to your life?' In 2025's 'loud looking' dating culture, Type 9s' growth edge is learning to clearly state their needs while maintaining their peaceful essence."
-          },
-          "name": "What dating advice works best for Enneagram Type 9 women?"
-        },
-        {
-          "@type": "Question",
-          "acceptedAnswer": {
-            "@type": "Answer",
-            "text": "In 2025, successful first dates focus on authentic connection rather than performance. Key strategies include: suggesting a brief 'digital detox' during the date to enhance presence, asking values-based questions that reveal deeper compatibility, focusing on one meaningful conversation rather than covering many topics superficially, bringing a small personal object that can serve as a conversation starter, setting a mini-goal for the date like 'find one thing we both love,' and paying attention to emotional intelligence cues. The most successful daters approach first dates with curiosity rather than evaluation, allowing for genuine discovery."
-          },
-          "name": "What are the most effective first date strategies in 2025?"
+          "name": "What if I'm attracted to unhealthy versions of my type?"
         }
       ]
     }
