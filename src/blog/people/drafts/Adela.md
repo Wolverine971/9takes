@@ -1,19 +1,19 @@
 ---
 title: 'Adéla: Enneagram Type 3 Personality Analysis'
-meta_title: 'Adela (ADÉLA) Enneagram Type 3 Analysis'
-persona_title: 'The Pop Star Who Wrote Herself Back Into Focus'
-description: 'Why did Adéla rebuild herself in a Google Doc? An Enneagram Type 3 reading of the Slovak pop artist, from Dream Academy to PRIMA and the cost of ambition.'
+meta_title: 'Adela, Enneagram Type 3: Why She Asked Fans Not to Boo'
+persona_title: 'The Pop Star Who Thinks Everything Has to Be Earned'
+description: 'Voted last on Dream Academy, then Billboard''s best song of 2026. Why Adéla, the "Nicole Kidman" singer, is an Enneagram Type 3.'
 author: 'DJ Wayne'
 date: '2026-08-14'
 loc: 'https://9takes.com/personality-analysis/adela'
-lastmod: '2026-08-14'
+lastmod: '2027-01-01'
 changefreq: 'monthly'
 priority: '0.6'
 published: true
 enneagram: 3
 type: ['musician', 'dancer', 'pop-star']
 person: 'adela'
-suggestions: ['Tate-McRae', 'Charli-XCX', 'Addison-Rae', 'Ariana-Grande', 'Lady-Gaga']
+suggestions: ['Chappell-Roan', 'Charli-xcx', 'Grimes', 'Demi-Lovato', 'Nicole-Kidman', 'Lady-Gaga', 'Ariana-Grande']
 wikipedia: 'https://en.wikipedia.org/wiki/Ad%C3%A9la_(singer)'
 wikidata_qid: 'Q131629817'
 imdb_id: 'nm15203885'
@@ -34,54 +34,72 @@ knows_about:
   - 'Pop character and visual development'
 keywords:
   - 'Adela enneagram'
-  - 'ADÉLA personality type'
-  - 'Adela type 3'
+  - 'Adéla personality type'
+  - 'Adela Type 3'
   - 'Adela 3w4'
-  - 'Adela Dream Academy personality'
-  - 'Adela PRIMA album meaning'
-  - 'Adela KGB song meaning'
-  - 'Adela Jergova personality analysis'
+  - 'who is Adela Jergova'
+  - 'Adela Dream Academy'
+  - 'Adela KATSEYE Manon'
+  - 'Adela Nicole Kidman song'
+  - 'Adela Nasty Dirty Gross'
+  - 'does Adela write her own songs'
 same_as:
   - 'https://en.wikipedia.org/wiki/Ad%C3%A9la_(singer)'
   - 'https://www.wikidata.org/wiki/Q131629817'
   - 'https://www.imdb.com/name/nm15203885/'
   - 'https://www.adelaxo.com/'
 citations:
-  - 'https://www.thelineofbestfit.com/features/interviews/adela-writing-destiny-her-own-terms'
-  - 'https://www.harpersbazaar.com/culture/art-books-music/a70884094/adela-debut-album-interview-2026/'
-  - 'https://www.interviewmagazine.com/music/adela-is-an-open-book-just-ask-her-therapist'
-  - 'https://www.teenvogue.com/story/adela-jergova-pop-star-academy-katseye-drama-going-solo-interview'
-  - 'https://www.gpb.org/news/2026/04/27/young-pop-stars-are-burning-out-and-singing-through-it'
+  - 'https://www.arcamax.com/entertainment/entertainmenttoday/s-4315462'
+  - 'https://www.teenvogue.com/story/adela-prima-cover-interview'
   - 'https://www.vogue.com/article/adela-the-provocateur-ep-interview'
-  - 'https://music.apple.com/us/album/the-provocateur/1832914844'
-  - 'https://www.vanityfair.com/style/story/adela-kgb-interview'
+  - 'https://www.thelineofbestfit.com/features/interviews/adela-writing-destiny-her-own-terms'
+  - 'https://adelaspointe.substack.com/p/last-year-i-was-a-human-this-year'
   - 'https://www.papermag.com/adela-new-album'
-  - 'https://www.papermag.com/adela-jergova'
-  - 'https://www.springfieldspringfield.co.uk/view_episode_scripts.php?episode=s01e05&tv-show=pop-star-academy-katseye-2024'
-  - 'https://www.youtube.com/watch?v=VDhjDJybhsM'
-  - 'https://time.com/7014036/pop-star-academy-katseye-explained-netflix/'
-  - 'https://vmagazine.com/article/adela-checks-in/'
-  - 'https://www.vogue.cz/clanek/vogue-cs-in-english/tereza-patockova/the-baddest-bitches-ain-t-in-la-they-re-in-vogue-cover-star-of-the-september-issue-adela-by-michal-pudelka'
-  - 'https://www.wmagazine.com/wyouth/adela-prima-album-interview-katseye-nicole-kidman'
-  - 'https://www.universalmusic.ca/2026/09/04/adela-releases-debut-album-prima/'
-  - 'https://www.ticketmaster.com/adela-the-red-bottoms-tour-detroit-michigan-09-09-2026/event/080064B4A1775F26'
+  - 'https://www.interviewmagazine.com/music/adela-is-an-open-book-just-ask-her-therapist'
+  - 'https://www.whowhatwear.com/fashion/cover-features/adela-interview'
+  - 'https://www.aol.com/articles/ad-la-exactly-she-thinks-150000176.html'
+  - 'https://www.thefader.com/2025/08/25/adela-pop-star-academy-grimes-sex-interview'
+  - 'https://www.rollingstone.com/music/music-news/adela-machine-girl-video-grimes-cameo-1235284342/'
+  - 'https://typesetbrooklyn.com/articles/adela-explainer'
+  - 'https://inmusicblog.com/news/adela-nicole-kidman-fallon-reaction/'
+  - 'https://www.yahoo.com/entertainment/music/articles/charli-xcx-brings-chappell-roan-191240574.html'
+  - 'https://www.billboard.com/lists/best-songs-2026/'
+  - 'https://www.yahoo.com/entertainment/music/articles/rising-pop-badass-ad-la-150035586.html'
+  - 'https://thehoneypop.com/2026/12/28/music-rewind-2026-adela/'
   - 'https://pitchfork.com/reviews/albums/adela-prima/'
-  - 'https://www.theguardian.com/music/2026/sep/03/adela-prima-review-polydor'
-  - 'https://au.rollingstone.com/music/music-album-reviews/adela-prima-album-review-100689/'
-  - 'https://www.yahoo.com/entertainment/music/articles/ad-la-got-rejected-katseye-194947589.html'
+  - 'https://www.wmagazine.com/wyouth/adela-prima-album-interview-katseye-nicole-kidman'
+  - 'https://www.npr.org/2026/09/19/nx-s1-5838057/adelas-music-is-blunt-and-honest-she-says-that-comes-from-her-slovak-heritage'
+  - 'https://www.youtube.com/watch?v=VDhjDJybhsM'
+  - 'https://www.vanityfair.com/style/story/adela-kgb-interview'
+  - 'https://www.nylon.com/entertainment/adela-jergova-pop-star-academy-the-provocateur-interview-demi-lovato-tour'
+  - 'https://www.teenvogue.com/story/adela-jergova-pop-star-academy-katseye-drama-going-solo-interview'
+  - 'https://www.ibtimes.co.uk/resurfaced-comments-katseye-manon-bannerman-1816859'
+  - 'https://www.npr.org/2026/12/18/nx-s1-6069942/tinashe-adela-charli-slayyyter-pop-stars'
+  - 'https://www.clashmusic.com/features/student-becomes-master-adela-interviewed/'
+  - 'https://vmagazine.com/article/adela-checks-in/'
+  - 'https://news.pollstar.com/2026/10/30/hotstar-special-2026-adela-katseye-chappell-roan-karol-g-are-among-her-growing-legion-of-fans/'
+  - 'https://www.billboard.com/lists/best-albums-2026/'
+  - 'https://www.fashiontimes.co.uk/adela-declines-2027-grammy-submission-1767619'
+  - 'https://www.billboard.com/music/music-news/celebrities-react-democrats-sweep-power-2026-midterms-1236373828/'
+  - 'https://www.ibtimes.co.uk/adela-condemns-white-house-pro-trump-video-song-use-1830082'
+  - 'https://www.centraloregondaily.com/news/entertainment/ad-la-doubles-down-on-queerbaiting-criticism-after-viral-comments/article_7ecb3f21-c2c2-55a2-9d36-8871c4e075b2.html'
+  - 'https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/'
 faqs:
-  - question: "What is Adéla's personality type?"
-    answer: 'Adéla appears to be an Enneagram Type 3. Her own accounts connect work with attention, competence with energy, and ambition with an uncertain sense of arrival. This is an interpretation of public evidence. Type 4 remains a serious alternative: the deciding question is whether failing to achieve or losing her own voice would feel more intolerable, and her interviews suggest both.'
+  - question: 'What is Adéla''s personality type?'
+    answer: 'Adéla''s personality type is Enneagram Type 3, the Achiever. Threes believe they have to earn their worth, so they turn every judgment into something they can practice. Adéla did it with English, ballet and losing a public vote, and she says working hard and doing well at her job gives her energy.'
     anchor: 'what-is-adlas-personality-type'
   - question: 'What happened to Adéla on Dream Academy?'
-    answer: 'Adéla trained with HYBE x Geffen before placing last in the first public vote and leaving in the first pair of eliminations. The 2023 competition produced KATSEYE; the Netflix documentary followed in 2024. She stayed in Los Angeles and developed her solo career, debuting with Homewrecked in September 2024.'
-    anchor: 'when-effort-lost-the-vote'
-  - question: "Why is Adéla's debut album called PRIMA?"
-    answer: 'Released September 4, 2026, PRIMA connects Adéla''s first album with her ballet background and ambition to become the prima ballerina of pop. She credits Rachel Sennott with naming it. Blake Slatkin and Dylan Brady co-executive produced the album.'
-    anchor: 'prima-is-a-rank'
-  - question: 'Why does Adéla treat ADÉLA as a character?'
-    answer: 'ADÉLA amplifies Adéla Jergová''s humor, anger, sexuality, and performance instincts. She describes a switch into stage mode while maintaining continuity with her private self. PRIMA broadens the character through intimate material and songs about her Slovak roots.'
-    anchor: 'why-adla-is-a-character'
+    answer: 'Adéla moved from Slovakia to Los Angeles in 2022 to train with HYBE and Geffen Records. In September 2023 she came last in the first public vote and was in the first pair sent home. The show formed KATSEYE. She kept going in Los Angeles and released her first solo single, Homewrecked, a year later.'
+    anchor: 'what-happened-to-adla-on-dream-academy'
+  - question: 'Why did Adéla criticize Manon from KATSEYE?'
+    answer: 'In the Netflix documentary, Adéla said Manon Bannerman was getting attention because she was pretty and did not put in a lot of effort. Some viewers agreed. Others defended Manon, and one said she was dealing with culture shock and practicing alone to catch up. Adéla said in 2024 that any issue she had on the show had been resolved and was never personal.'
+    anchor: 'what-happened-to-adla-on-dream-academy'
+  - question: 'Does Adéla write her own songs?'
+    answer: 'Yes, with collaborators. She worked on PRIMA with producers Blake Slatkin and Dylan Brady and songwriters including Julia Michaels. She has said songwriting was always a mystery to her, and that she wanted to see if she could write a massive song. Nicole Kidman reached No. 6 on the Hot 100.'
+    anchor: 'turns-out-i-do'
+  - question: 'Why is Adéla so popular?'
+    answer: 'Her song Ain''t in LA started a TikTok trend of people celebrating their own hometowns. She also sings, dances on pointe and has a story people root for: a Slovak immigrant voted last on a reality show who came back with a No. 4 album in America. Grimes, Demi Lovato and Nicole Kidman have praised her, and Billboard''s staff named Nicole Kidman the best song of 2026.'
+    anchor: 'why-is-everyone-obsessed-with-adla'
 production_pretext:
   status: draft
   handoff_from: blog_content_creator_people
@@ -96,300 +114,219 @@ production_pretext:
   blockers: []
 path: src/blog/people/drafts/Adela.md
 content_quality:
-  hook: 7.5
+  hook: 9
   enneagram: 8
-  evidence: 8.5
-  writing: 8.5
-  originality: 8.5
+  evidence: 9
+  writing: 8
+  originality: 8
   discoverability: 9
   overall: 8.5
-  first_overall: 7.6
+  first_overall: 8
   regrade_overall: 8.5
-  grade_stability_delta: 0.9
+  grade_stability_delta: 0.5
   letter: 'B+'
   rubric_version: 2
   caps_applied: []
-  confidence: high
-  anchor: 'Alex-Warren draft (B+, 8.9, 2026-07-27)'
-  beats_anchor: 'Matt-Smith draft (calibrated B, 8.0-8.4 despite self-claimed A)'
-  loses_to_anchor: 'Alex-Warren draft (B+, 8.9)'
+  confidence: medium
+  beats_anchor: 'Matt-Smith (frozen 2026-07-01, B)'
+  loses_to_anchor: 'Peter-Thiel (frozen 2026-07-01, A)'
   needs_review: false
-  graded_at: '2026-09-09'
+  graded_at: '2027-01-01'
 ---
 
-<!-- TESTIMONY LEDGER
-1. Chris Horan: "she is so clear in her vision of what she is creating" - Vogue, August 23, 2025; her stylist and creative collaborator.
-2. Rachel Sennott: "I think you're someone who trusts your instincts" - V Magazine, September 8, 2026; friend and early album listener, in a conversation recorded before release.
-Total qualifying quotes: 2
--->
+<p class="firstLetter">About 20 minutes into only her second headlining show in Los Angeles, the Slovak pop star Adéla (not to be confused with Adele) stopped to apologize for a song she hadn't sung yet.</p>
 
-<!-- HEADING MIX LEDGER
-H2 1: "What is Adéla's personality type?" - search-intent
-H2 2: "The child who treated distance like homework" - signature
-H2 3: "When effort lost the vote" - signature
-H2 4: "How Adéla built a solo career after Dream Academy" - search-intent
-H2 5: "Why ADÉLA is a character" - search-intent
-H2 6: "PRIMA is a rank" - hybrid
-H2 7: "Who gets to hear the applause?" - hybrid
-Search-intent + hybrid count: 5
--->
+"I'm gonna need y'all to bear with me as I explain why I made a song called 'The Baddest Bitches Ain't in L.A.,' OK?" she said. "Please don't boo."
 
-<!-- DISTRIBUTION LEDGER
-Type-theory paragraphs outside diagnosis section and Rabbit Hole: 0
-The Dream Academy interpretation concerns Adéla's specific response rather than general type mechanics.
--->
+It was October 8, 2026, at the Fonda Theatre in Hollywood, and a [Los Angeles Times](https://www.arcamax.com/entertainment/entertainmenttoday/s-4315462) reviewer was in the room. So was [Chappell Roan](/personality-analysis/chappell-roan). So were members of KATSEYE, the girl group Adéla had moved to America to join, until an online vote put her last and she was cut.
 
-<!-- FORMULA FINGERPRINT LEDGER
-Strong contrast-pair sentence engines: 0
-Counter-typing ladders outside diagnosis/Rabbit Hole: 0
-Bespoke section form: "The child who treated distance like homework" annotates three specific problems: English, feet, and a timetable. The schedule counterexample prevents a perfect-planner portrait.
-Critic pressure: the Dream Academy section tests the dismissal of Manon's audience appeal; the PRIMA section includes genuine disagreement about the music.
-Empathy turn: the late change to a public vote explains Adéla's effort-based grievance without excusing her reduction of another trainee's appeal to appearance.
-Current anchor: PRIMA released September 4, 2026; September 9 North American opening is described as scheduled.
-Interior beat: the nightly foot-stretching close-up now opens the article and is explicitly retrospective; the "Feet" beat keeps her own words about requesting it. No invented sensations, commands, apartment scene, or claim to know her childhood thoughts.
-Ending swap test: the ending brings the secret Disney list back to her mother and sister appearing in the Slovak video.
--->
+The song's real title is "Ain't in LA," and to explain it she had to tell them how she got here. She and the other contestants had come to this city to "try to become pop stars together."
 
-> "My 'now' is defined by ambition." — Adéla, [Harper's Bazaar, 2026](https://www.harpersbazaar.com/culture/art-books-music/a70884094/adela-debut-album-interview-2026/)
+> "And guess what? That didn't work out for me. But it did for them."
 
-<p class="firstLetter">Most nights of her childhood, the Slovak singer Adéla Jergová (not to be confused with the British singer Adele) had her father press his weight down onto her feet, about forty minutes at a time. She was the one who asked him to do it. In her <a href="https://www.youtube.com/watch?v=VDhjDJybhsM&t=1215s">February 2025 conversation with Coco Mocoe</a>, that is the part she keeps coming back to: the correction came from her.</p>
+Then she looked up at the balcony. "Shout out to y'all," she said.
 
-There is a whole theory of a person in that image. Effort is a lever. Discomfort you requested is progress. An accent, a body, the country you happened to be born in: all correctable, provided you keep asking to be corrected.
+Before her last song, she sat down at the front of the stage with her journal, asked the universe for a long career, and apologized to Los Angeles all over again. "I really do feel bad," she said. Nobody booed.
 
-Then a competition changed the measure. Adéla placed last in the first public vote at _Dream Academy_, the HYBE x Geffen program that formed KATSEYE, and went out in the first pair of eliminations. Whatever else fed that decision, part of it now sat with an audience, and there is no stretch you can ask for that makes strangers pick you.
+The song explains the first apology. The second one is harder to explain. Her debut album, _PRIMA_, had opened at No. 4 in America a month earlier, and the room was full of long pink hair like hers. She already had them. Why ask again?
 
-She went back to the childhood bedroom in Bratislava, where the pop stars were still on the walls: <a href="/personality-analysis/lady-gaga">Lady Gaga</a>, <a href="/personality-analysis/ariana-grande">Ariana Grande</a>, Beyoncé, Rihanna. In <a href="https://www.vogue.com/article/adela-the-provocateur-ep-interview">Vogue's August 2025 account</a>, the posters reminded her what she had wanted before the program and before a detour into indie rock. She opened a Google Doc and assembled colors, textures, sounds, references, and a definition of the entertainer she wanted to become. In [The Line of Best Fit's June 2025 interview](https://www.thelineofbestfit.com/features/interviews/adela-writing-destiny-her-own-terms), she connected that document to recovering her identity.
+My read is that she knows how this usually goes. Adéla has studied famous women since she was a little girl, and in August 2026 she told [Teen Vogue](https://www.teenvogue.com/story/adela-prima-cover-interview) what she had learned from them. "There's always a switch," she said. "One day you're loved and the next day you're not."
 
-She was writing a creative brief and trying to recognize herself in it. Her debut album, _PRIMA_, is what came of it, and it sharpens the problem rather than settling it: the more room she earns to be herself, the more she has to decide which parts of herself the ambition leaves out.
-
-<details>
-<summary class="accordion">TL;DR: Why Adéla is an Enneagram Type 3</summary>
-<div class="panel">
-<ul>
-<li><b>A Slovak route to Hollywood:</b> she learned to turn a distant fantasy into skills she could practice.</li>
-<li><b>Attention with a job attached:</b> professional competence has an unusually explicit emotional role in her life.</li>
-<li><b>The provocateur gets more room:</b> her music now makes space for tenderness alongside the performance.</li>
-<li><b>First, then what?</b> she can celebrate progress while wondering whether achievement will ever feel complete.</li>
-</ul>
-</div>
-</details>
+She has also been judged her whole life, by ballet teachers, by voters, by the internet. Her answer has always been to go and earn it. In 2026 she found out what that can't fix.
 
 ## What is Adéla's personality type?
 
-### Adéla is an Enneagram Type 3
+Adéla's personality type is [Enneagram Type 3](/enneagram-corner/enneagram-type-3), the Achiever. Threes believe they have to earn their worth, so they turn every judgment into something they can practice. Adéla did it with English, with ballet and with losing a public vote, and she says doing well at her job is what gives her energy.
 
-Adéla appears to be an [Enneagram Type 3](/enneagram-corner/enneagram-type-3). The strongest evidence is her stated emotional investment in doing good work and moving forward. Her public interviews support that reading, though they leave much of her ordinary private life unseen.
+Threes share the heart part of the Enneagram with Twos and Fours. All three carry some version of shame, a worry that something about them makes them less than other people. A Two handles it by being needed. A Four handles it by being unmistakably themselves. A Three gets to work.
 
-Asked whether she craves attention, she told [Interview Magazine in April 2026](https://www.interviewmagazine.com/music/adela-is-an-open-book-just-ask-her-therapist), "I get mine from work." Doing her job well gives her energy. She also says she rarely compares herself with others and is relatively relaxed about attention privately.
+Adéla has described that worry almost word for word. Here she is in [Vogue](https://www.vogue.com/article/adela-the-provocateur-ep-interview) in August 2025:
 
-The Type 3 reading links competence with feeling good about herself. The heart-center concern is value: offering something worthwhile and being recognized for it. Her repeated accounts of work restoring direction give the hypothesis substance.
+> "I always felt like my Slovak-ness was something that made me lesser as a kid. That's why I have an American accent, because I made myself learn perfect English."
 
-The Type 3 vice called deceit concerns mistaking image for identity. Adéla credits collaborators and volunteers her scheduling problems. Those admissions complicate an image-control reading; how deeply success shapes her identity remains uncertain.
+She felt like less, and what came out of it was a skill.
 
-Her insistence on personal expression pulls against it. Type 4 remains a serious alternative, particularly when she protects a choice that others doubt. Her taste deserves to count as conviction on its own terms.
+The pattern has run the same way ever since. Somebody decides what she's worth. She gets hurt, and then she goes looking for something to fix. When the vote sent her home in 2023, she made a quick trip back to renew her visa, but she refused to give up on Los Angeles. "I just knew that if I went home in that moment and I wallowed in that rejection and sadness that comes with such a life altering thing, I would not be back," she told [The Line of Best Fit](https://www.thelineofbestfit.com/features/interviews/adela-writing-destiny-her-own-terms).
+
+None of this makes her timid. In [her first Substack essay](https://adelaspointe.substack.com/p/last-year-i-was-a-human-this-year), in December 2026, she wrote that she had always seen her success as "a 'when' not an 'if.'" She trusts the work completely. The catch is that the bar keeps moving, and she knows it. "I don't know when I'm going to realize that I've achieved what I wanted to achieve," she told [PAPER](https://www.papermag.com/adela-new-album) in May 2026. "Maybe it's not going to come and maybe that's what's going to keep me being good."
+
+[Interview Magazine](https://www.interviewmagazine.com/music/adela-is-an-open-book-just-ask-her-therapist) asked what gives her energy. "Working very hard and subsequently doing well at my job." It asked what she fakes. "Sometimes I have to put on my 'Adéla' mask and charm people when I feel like shit or I am super tired." Then it asked what she's saving for later.
+
+"Rest."
 
 <EnneagramTypeDossier />
 
-## The child who treated distance like homework
+## Why is everyone obsessed with Adéla?
 
-**English.** Adéla's childhood list included fluency, Los Angeles, Disney headquarters, and meeting Miley Cyrus. She concealed it from her parents because she feared their disbelief might weaken hers. American television became a language classroom, according to [The Line of Best Fit](https://www.thelineofbestfit.com/features/interviews/adela-writing-destiny-her-own-terms). She practiced her accent too; [Vogue's August 2025 profile](https://www.vogue.com/article/adela-the-provocateur-ep-interview) connects that effort with her childhood feeling of being lesser because she was Slovak.
+The short answer is a song about not being from here. In the summer of 2026, people on TikTok took "Ain't in LA" and started posting videos captioned "The baddest bitches are in," followed by the name of [their own hometown](https://www.whowhatwear.com/fashion/cover-features/adela-interview). In her essay, Adéla remembered "hundreds of thousands of people celebrating where they are from," and she called the song her biggest success of the year.
 
-**Feet.** Ballet began at three, and the nightly stretching followed. Telling [Coco Mocoe about it in February 2025](https://www.youtube.com/watch?v=VDhjDJybhsM&t=1215s), Adéla keeps returning to who asked for it: "it always came from me."
+Think about who wrote it. This is the girl who trained the Slovak out of her own accent, and she got famous in America by telling everyone else to be proud of home.
 
-The detail could read as something done to a child, except she tells it as the origin of a toughness she is proud of: she is the one who kept asking for the correction, night after night.
+She could also back it up. She sings while dancing on pointe, in the shoes ballerinas wear to stand on their toes. Her first headlining shows in 2025 had no screens, no backup dancers and no outfit changes. It was her, alone, for about 40 minutes. She told [Cosmopolitan](https://www.aol.com/articles/ad-la-exactly-she-thinks-150000176.html) why she was fine with that: "there's nothing to hide behind, so I need to be really good at what I do."
 
-**A timetable.** The same interview [complicates the picture](https://www.youtube.com/watch?v=VDhjDJybhsM&t=2370s). Adéla says she struggles with time management and likes being given a schedule. Lists help; without structure she can drift. The determined child and the imperfect organizer belong in the same portrait. External expectations can provide a useful track for somebody with enormous energy and an uncertain sense of where to put it.
+Other artists noticed before the public did. [Grimes](/personality-analysis/grimes) heard her first single, "Homewrecked," on TikTok and sent a message asking who did the harmonies. [Adéla did them herself](https://www.thefader.com/2025/08/25/adela-pop-star-academy-grimes-sex-interview). Grimes went on to co-produce "Machine Girl" and appear in the video, and when it came out in February 2025 she [posted about it on X](https://www.rollingstone.com/music/music-news/adela-machine-girl-video-grimes-cameo-1235284342/):
 
-Hours, corrections, and repetition were things she could act on. That history helps explain how sharply she reacted when effort stopped being the decisive measure.
+> "Loved making a cameo for a future reigning popstar."
 
-## When effort lost the vote
+Adéla had three songs out at the time.
 
-Adéla joined HYBE x Geffen's program in 2022 and was eliminated in September 2023. It became *The Debut: Dream Academy*, the competition that formed KATSEYE. She placed last in the first public vote and left in the first pair of eliminations. Netflix's *Pop Star Academy: KATSEYE* showed the training and its conflicts a year later.
+It snowballed from there. On the _Las Culturistas_ podcast, [Demi Lovato](/personality-analysis/demi-lovato) listed the pop women having a great year and put her first: "You've got Adéla, [who I stan so hard](https://typesetbrooklyn.com/articles/adela-explainer)." Then she took her on an arena tour. [Nicole Kidman](/personality-analysis/nicole-kidman) told Jimmy Fallon, "[She's so talented](https://inmusicblog.com/news/adela-nicole-kidman-fallon-reaction/)." Ten days after the Fonda show, [Charli xcx](/personality-analysis/charli-xcx) [brought her out](https://www.yahoo.com/entertainment/music/articles/charli-xcx-brings-chappell-roan-191240574.html) at the Kia Forum.
 
-The change in rules mattered. She told [Teen Vogue in October 2024](https://www.teenvogue.com/story/adela-jergova-pop-star-academy-katseye-drama-going-solo-interview) that the opportunity had been presented as dependent on work ethic and monthly scores; the fan-vote format came later. She also said she had sensed the program was wrong for her before elimination. Rejection hurt, and doubt about belonging there already existed.
+The critics mostly agreed. Billboard's staff named "Nicole Kidman" [the best song of 2026](https://www.billboard.com/lists/best-songs-2026/). [Variety's review](https://www.yahoo.com/entertainment/music/articles/rising-pop-badass-ad-la-150035586.html) ended, "We'd say 'a star is born' but it's obvious Adéla knows she already is one." One pop site, [The Honey POP](https://thehoneypop.com/2026/12/28/music-rewind-2026-adela/), just called her "2026's it girl."
 
-In the documentary, Adéla objected to Manon's missed training and attributed the attention Manon was receiving at that point to her appearance, as [NPR's Sheldon Pearce reported in April 2026](https://www.gpb.org/news/2026/04/27/young-pop-stars-are-burning-out-and-singing-through-it). The strongest criticism of that response is specific: she reduced another young woman's appeal to looks. An audience's attachment can contain qualities a fellow trainee fails to see. Her account of effort could be sincere and still too narrow.
+Her fans go further than that. A writer for [Who What Wear](https://www.whowhatwear.com/fashion/cover-features/adela-interview) went to a listening party in a third-floor walk-up in Queens, where the guests sat on the floor in pink wigs and at least one of them seemed to be tearing up.
 
-There is a recognizable hurt underneath the complaint. The same conviction that had carried her through ballet corrections and English lessons, that effort could keep her origins from limiting her chances, may explain why the vote landed so hard. When audience votes became part of the decision, she confronted another way of being judged that she could not simply practice harder to control. That reads as a threat to earned value. It helps explain the grievance while leaving her words open to criticism.
+[Pitchfork](https://pitchfork.com/reviews/albums/adela-prima/) wasn't sold. Its review said _PRIMA_ had "all the makings of an edgy cult fave" and then added, "If only the music were more interesting." Some early fans missed the harsher sound of her first EP and decided her label had sanded her down. She told Who What Wear that it was her call: "I just wanted to make a pop-ass album, and that was my choice."
 
-The [documentary's relationships also exceeded that conflict](https://time.com/7014036/pop-star-academy-katseye-explained-netflix/). She helped other trainees and comforted Emily Kelavos after the final lineup. The friend who stayed beside Emily belongs in the account of the competitor who spoke harshly, a picture of the group as it existed inside that footage rather than a verdict on where things stand between them now.
+So people love the voice and the dancing, and a lot of Americans also love the story. Billboard summed it up as "an immigrant who achieved her dreams, and a reality series reject-turned-pop phenomenon." Adéla understands why that story works here. She learned America from the outside, on purpose.
 
-## How Adéla built a solo career after Dream Academy
+## She studied America like a spy
 
-Adéla stayed in Los Angeles, completed a GED, and attended college. After elimination, she experimented with indie rock. In an [October 2025 Rolling Stone interview](https://www.yahoo.com/entertainment/music/articles/ad-la-got-rejected-katseye-194947589.html), her recollections included "Fuck pop" and "I was emo"; she judged the music "really, really bad." Her return to pop followed an attempt to leave it, which makes the Google Doc a choice about direction as well as a plan.
+It started with her mother, who grew up in communist Czechoslovakia, where Western pop culture was banned. Adéla's grandfather worked in the mines in West Germany and [smuggled posters home](https://www.wmagazine.com/wyouth/adela-prima-album-interview-katseye-nicole-kidman) for his daughter's bedroom wall. Her mother planned to move to LA, where all her dreams would come true. [Then she got pregnant](https://www.npr.org/2026/09/19/nx-s1-5838057/adelas-music-is-blunt-and-honest-she-says-that-comes-from-her-slovak-heritage) with Adéla's older brother.
 
-Her independent debut, "Homewrecked," arrived in September 2024, as the documentary brought renewed attention. In [PAPER's October 2025 interview](https://www.papermag.com/adela-jergova), she recalled the precarious beginning: college full-time, two friends helping, and no management. The attention eventually brought people who wanted to work with her.
+Adéla picked up where her mother left off. She was about eight when she started teaching herself English from American TV and interviews with pop stars, and she spoke it fluently by nine. She wrote [a secret list](https://www.thelineofbestfit.com/features/interviews/adela-writing-destiny-her-own-terms): get fluent, get to LA, go to Disney headquarters, meet [Miley Cyrus](/personality-analysis/miley-cyrus). She kept it from her parents in case their doubt got into her. "I knew how insane it sounded," she said later.
 
-Its early execution was wonderfully unglamorous. She and Emily rhinestoned gloves at three in the morning for a self-funded shoot, with college work waiting. Her debut EP, *The Provocateur*, followed on August 22, 2025. Stylist Chris Horan described her in [Vogue](https://www.vogue.com/article/adela-the-provocateur-ep-interview): "she is so clear in her vision of what she is creating."
+From the other side of the ocean, everything about America looked good. "I would even romanticize things like Target," she told W.
 
-That clarity could survive help. In [PAPER's May 2026 interview](https://www.papermag.com/adela-new-album), she described wanting a personally controlled EP after the program's conformity. For *PRIMA*, she could acknowledge weaknesses and ask specialists such as Julia Michaels to help while retaining a say in the result.
+Ballet taught her how to work. She started at three. As she told the podcaster [Coco Mocoe](https://www.youtube.com/watch?v=VDhjDJybhsM&t=1215s), she got her dad to press his whole body weight onto her feet to stretch them, something like 40 minutes a night. She was the one who asked for it, and she asked for more correction too. "It always came from me," she said.
 
-She also recalled worrying about listeners' expectations in her [V Magazine conversation](https://vmagazine.com/article/adela-checks-in/). Blake Slatkin, she said, redirected her toward what she wanted to express. His intervention matters to this reading: audience pressure was real, and she accepted help resisting it.
+Her 2026 single "KGB" turns that childhood into a joke, with a kid up at night studying American television like a secret agent. Not everybody laughed. Some listeners said she was [making light of people who suffered](https://www.teenvogue.com/story/adela-prima-cover-interview) under the Soviet secret police. The video ends with a note saying it is "not an endorsement" of the agency and that Adéla "stands with the people of Ukraine." She told [Vanity Fair](https://www.vanityfair.com/style/story/adela-kgb-interview) that the KGB "ruined a lot of people's lives," and that in her family, humor is how they talk about it.
 
-The Google Doc recovered a point of view that others could help develop. In [Vogue CS's August 2026 interview](https://www.vogue.cz/clanek/vogue-cs-in-english/tereza-patockova/the-baddest-bitches-ain-t-in-la-they-re-in-vogue-cover-star-of-the-september-issue-adela-by-michal-pudelka), she describes making room for solitude, collaboration, and bad songs. The album, she says, has no overarching manifesto.
+The hardest audience was home. In January 2026 she told [Nylon](https://www.nylon.com/entertainment/adela-jergova-pop-star-academy-the-provocateur-interview-demi-lovato-tour) what she thought it would take:
 
-## Why ADÉLA is a character
+> "I don't think my country will be proud of me until I'm certified the biggest thing in the world, where it's just undeniable."
 
-The all-caps persona enlarges Adéla's anger, sexuality, and humor. In her [Vanity Fair interview about "KGB"](https://www.vanityfair.com/style/story/adela-kgb-interview), she described a deliberately abrasive introduction drawn from immigration, work, English lessons, Slovak history, and ballet. The provocation gives personal material a form she can perform.
+She also said you have to get away from that idea "so it doesn't wrestle you down." But it makes sense that she'd want to be undeniable. By then she had already been voted on.
 
-It can also require effort when she has little left. In [Interview Magazine](https://www.interviewmagazine.com/music/adela-is-an-open-book-just-ask-her-therapist), she acknowledged putting on charm while exhausted. Yet she called the stage a refuge where she does what she loves. Performance contains both demands and relief.
+## What happened to Adéla on Dream Academy?
 
-In a conversation published by [V Magazine on September 8, 2026](https://vmagazine.com/article/adela-checks-in/), she put the continuity plainly: "I'm basically myself, but... it's time to turn it on." Her switch into performance mode amplifies a person already there.
+Adéla Jergová moved to Los Angeles in 2022 to train with Geffen Records and HYBE, the Korean company behind BTS, who were building a global girl group. She says it was pitched to her as work ethic and monthly scores. "Finally, something where my nationality, the fact that I'm from a small country, is not going to hinder me," she [remembered thinking](https://www.teenvogue.com/story/adela-jergova-pop-star-academy-katseye-drama-going-solo-interview). She was regularly near the top.
 
-She had made a related distinction in [PAPER in October 2025](https://www.papermag.com/adela-jergova). Attention during the group program felt disconnected from her because others shaped her presentation. Solo work made her self-expression the thing people responded to. Hearing fans sing her songs back felt beautiful. A character could help her feel recognized, while home still let her speak Slovak and occupy ordinary family roles.
+Then the company turned it into a show called _Dream Academy_ and let the public vote. In September 2023 she came last, and she was in the first pair sent home. "[We see Adéla as a solo artist](https://www.wmagazine.com/wyouth/adela-prima-album-interview-katseye-nicole-kidman)," one of the executives said on camera.
 
-The single "Ain't in LA" shows her judgment at work. Adéla says she believed in it before the team wanted it as a single. Testing it during [Demi Lovato](/personality-analysis/demi-lovato)'s tour strengthened her case. Friend and early album listener Rachel Sennott told her in V, "I think you're someone who trusts your instincts."
+She says she already knew, deep down, that the group wasn't the place for her. It broke her heart anyway. She could practice a dance until it was perfect. She couldn't practice being picked.
 
-That is meaningful counterevidence to an account centered entirely on approval. She needed the song to exist before the audience supplied encouragement. Its eventual reception cannot retroactively turn her initial conviction into a marketing calculation.
+You can hear it in the Netflix documentary that came out a year later. Talking about another trainee, Manon Bannerman, Adéla said, "[She's getting so much attention](https://www.ibtimes.co.uk/resurfaced-comments-katseye-manon-bannerman-1816859)," and then, "It's just because she's pretty." She also said Manon didn't put in a lot of effort. "I've been here from the start, and I've been, like, working my ass off." Plenty of viewers cast Adéla as [the villain](https://www.thefader.com/2025/08/25/adela-pop-star-academy-grimes-sex-interview). The clip went around again in August 2026, when her songs took off and Manon was on a break from the group. Some people said she'd had every right to be upset. One of Manon's defenders said she had been dealing with culture shock and practicing alone to catch up. Another said the documentary had "twisted the narrative."
 
-## PRIMA is a rank
+To Adéla, attention was something you earned with hours, and she thought Manon wasn't putting them in. That explains part of the comment. She also complained that Manon broke rules without being penalized. Neither one makes it fair to Manon, whose appeal she put down to her looks. Adéla told Teen Vogue in 2024 that if she'd had an issue with anyone on the show, it had "been resolved and it was never personal."
 
-*PRIMA* was [released September 4, 2026](https://www.universalmusic.ca/2026/09/04/adela-releases-debut-album-prima/), co-executive produced by Slatkin and Brady. Adéla credits Sennott with the title. It connects a first album with her stated ambition to become the prima ballerina of pop. The release announcement scheduled the Red Bottoms Tour's North American leg to [open September 9, 2026, in Detroit](https://www.ticketmaster.com/adela-the-red-bottoms-tour-detroit-michigan-09-09-2026/event/080064B4A1775F26), and described it as sold out.
+The same cameras caught something else. When she was cut, Adéla ended up comforting the girls who got to stay. "[I want you to know that none of you need this](https://www.npr.org/2026/12/18/nx-s1-6069942/tinashe-adela-charli-slayyyter-pop-stars)," she told them. "If you get it, that's great. But you don't need it because you're great on your own." Two of them, Lara Raj and Megan Skiendiel, are in KATSEYE and are still [among her closest friends](https://www.teenvogue.com/story/adela-prima-cover-interview).
 
-The child stretching her feet now has ballet's leading position in the album title. Whether the music earns that position is a separate question, and the critics disagree.
+## "Turns out I do"
 
-[The Guardian's Alexis Petridis](https://www.theguardian.com/music/2026/sep/03/adela-prima-review-polydor) praised its candid industry commentary and memorable songs. [Pitchfork's Walden Green](https://pitchfork.com/reviews/albums/adela-prima/) found much of it derivative, despite valuing "KGB" and "Marijuana." That objection strikes at the project's central promise: technical ability and a forceful personal story can still produce music that sounds borrowed. Working harder cannot settle a disagreement about whether the songs have a voice of their own.
+She has called that time "identity-stripping." Afterward she stayed in LA and tried making indie rock, which she says was bad. In the spring of 2024 she went home for two months and [looked at her bedroom wall](https://www.vogue.com/article/adela-the-provocateur-ep-interview). It was all pop stars: [Lady Gaga](/personality-analysis/lady-gaga), [Ariana Grande](/personality-analysis/ariana-grande), Beyoncé, Rihanna, Madonna, Britney.
 
-The album also makes the cost of leaving home audible. [Rolling Stone's Larisha Paul](https://au.rollingstone.com/music/music-album-reviews/adela-prima-album-review-100689/) hears "Therapy" as a grieving interruption, centered on a younger sister growing up far away. A song is shaped material, but this one gives the distance an emotional consequence beyond career progress.
+So she opened a Google Doc. She wrote [a mission statement](https://www.thelineofbestfit.com/features/interviews/adela-writing-destiny-her-own-terms) for a performer called ADÉLA, with the colors, the textures, the sounds and the influences. She had lost track of who she was, and she fixed it by writing a plan.
 
-In [W's September 2026 interview](https://www.wmagazine.com/wyouth/adela-prima-album-interview-katseye-nicole-kidman), Adéla explained that her mother had grown up with Western pop posters too. Her mother and sister appear in the "Ain't in LA" video. The girl who once practiced away her accent has made her origins part of the invitation: "There's beauty in where you're from, too."
+The first song that came out of it was "Homewrecked," and nothing about it is tidy. It's about her father's affair, told the way it felt when she was 15. "Obviously, my first song was about me wanting to kill my dad's mistress," she told The Line of Best Fit. "I mean, probably not the right emotion to have. But it's real!" She told [Clash](https://www.clashmusic.com/features/student-becomes-master-adela-interviewed/) that she and her father had a tough relationship, "and I think it's because I am my dad."
 
-Her mother participates in that life enthusiastically. Adéla says she often finds her mother has already liked, commented on, and shared videos of her. Home can offer another role while remaining deeply invested in the performer.
+That's the side of her the work ethic can hide. The songs are where the anger goes, and the homesickness too. On "Therapy," she talks about missing her little sister and not getting to see her grow up.
+
+She could already sing and dance. Writing a hit was the part she didn't trust. "Songwriting was always a mystery to me," she told Who What Wear. So she brought in people who were better at it, like Julia Michaels, and learned from them. She named the album _PRIMA_, at [her friend Rachel Sennott's suggestion](https://vmagazine.com/article/adela-checks-in/), after the top rank in a ballet company.
+
+In the December essay she looked back on writing it, and this may be the most Type 3 thing she has ever said:
+
+> "I wanted to challenge myself and see if I possessed the skill of writing a massive song. Turns out I do."
+
+People sometimes think Threes just give the crowd what it wants. The story of "Ain't in LA" says otherwise. Her label wanted an upbeat dance song called "Boys" as the next single. By her own account the demo of "Ain't in LA" sounded terrible, and one of her singles had just underperformed. She told them she wouldn't put out another one unless it was "Ain't in LA."
+
+"Ain't in LA" became her first song on the Hot 100, and [the first by any Slovak artist](https://news.pollstar.com/2026/10/30/hotstar-special-2026-adela-katseye-chappell-roan-karol-g-are-among-her-growing-legion-of-fans/).
+
+She calls that following her gut, and it was. But look at what her gut showed her. She pictured "young women singing along to it in their cars," her mom crying, and "massive crowds chanting every word." Her gut came with an audience in it.
+
+"Nicole Kidman" was next. It started at [a Golden Globes party](https://www.wmagazine.com/wyouth/adela-prima-album-interview-katseye-nicole-kidman), where her corset was so tight that she thought, "I feel like Nicole Kidman right now." The video runs through Kidman's movies, and even her AMC popcorn ad.
+
+## Five days in September
+
+_PRIMA_ came out on September 4, 2026. The American leg of her tour was set to start on September 9.
+
+She spent the days in between reading strangers' opinions of her, giving interviews about herself, and rehearsing songs about herself. "That was my first time feeling completely dehumanized by it all," she wrote in the essay. She said she began slipping into "a place that was riddled with anxiety and depression." On tour she told her manager some of her darkest thoughts, and her manager deleted her social media.
+
+One thing had helped that week. She went to the grocery store with her boyfriend. It hit her there, she told Who What Wear, that she'd still have to go out and "buy a fucking carrot just like everybody else," whatever strangers thought of her song.
+
+A week of strangers' opinions is hard on anyone. It's especially hard on a Three, because there's so little space between the work and the self. When you put out an album, she wrote, people judge your words, your looks and your story "with no regard to the fact that there is a person behind it all." And this time there was nothing to practice. The album was finished.
+
+Then "Nicole Kidman" blew up, all the way to [No. 6 on the Hot 100](https://www.billboard.com/lists/best-albums-2026/), and she mostly missed it. Her team sent her updates, but she wasn't online to see it, which she says "felt quite nice." She had what she called "a healthy distance."
+
+A hit was never going to settle it. "Very rarely am I ever satisfied with how I do," she told [NPR](https://www.npr.org/2026/09/19/nx-s1-5838057/adelas-music-is-blunt-and-honest-she-says-that-comes-from-her-slovak-heritage) that September. "Even with ballet, I don't think I've ever felt that."
+
+In November, her name was coming up for Best New Artist at the Grammys, and she said she hadn't entered. _PRIMA_ had come out [a week too late](https://www.fashiontimes.co.uk/adela-declines-2027-grammy-submission-1767619) to count for that year's awards, but that isn't the reason she gave [Who What Wear](https://www.whowhatwear.com/fashion/cover-features/adela-interview). "I think it's a nomination you need to earn," she said. Maybe in 2028 she'd feel like she deserved to be in the room.
+
+## "This year I became a topic"
+
+That's how she put it in the essay. By the fall, Americans were arguing about her whether she joined in or not.
+
+On the eve of the midterm elections, the White House put "Nicole Kidman" on a pro-Trump TikTok. Adéla posted her own video saying the choice was wrong "[on so many levels](https://www.billboard.com/music/music-news/celebrities-react-democrats-sweep-power-2026-midterms-1236373828/), because I stand for about zero of the things that that party stands for." She can't vote in the US, so she asked the people who can to do it. She said she'd love to vote for "[a party that loves immigrants](https://www.ibtimes.co.uk/adela-condemns-white-house-pro-trump-video-song-use-1830082) and that believes in accessible and safe abortion."
+
+Less than three weeks later she was the one being criticized. On the YouTuber Quenlin Blackwell's cooking show, Blackwell jokingly asked if she was gay. Adéla said no, and added that "[a lot of these girls](https://www.centraloregondaily.com/news/entertainment/ad-la-doubles-down-on-queerbaiting-criticism-after-viral-comments/article_7ecb3f21-c2c2-55a2-9d36-8871c4e075b2.html)" say they're gay "and then they have a boyfriend." Some fans called that biphobic, because bisexual people are often doubted when they date the opposite sex. Others, including at least one bisexual woman, agreed with her that some straight women fake it for attention. She answered that she'd meant "GAYBAITING!! Not about being bisexual!!"
+
+To me it sounds a lot like the Manon comment. Both times she seemed to be asking whether somebody had earned what they were getting. She holds herself to it too: she said she'd once had a crush on a girl and still wouldn't claim the word. But her critics had a point that her rule can't answer. Who you're attracted to isn't something you earn with a track record.
+
+## Learning to be a person
+
+Her essay is called "Last year I was a human, this year I'm a popstar." Near the end she describes what fame does to someone whose whole job is being herself. "You are the product that you're selling," she wrote, and everybody around you is paid to keep you comfortable. She catches herself forgetting to ask people how their day was. She realizes she hasn't called her mom in days.
+
+Her answer is the one she has always had:
+
+> "Effort is essential. I've always lived my life by this, but this year I realized that, from now on, my effort will have to be put into different areas."
+
+This time the area is other people. Her therapist told her to put effort into being in their lives, so she's working on being a good friend, daughter and sister. "I know it sounds laughable that someone would need to actively think of that, but it's true," she wrote.
+
+She once kept her plans secret from her mom. Now her mom gets to every video first. "Whenever I see a video of myself, my mom has already liked, commented, and reposted," Adéla told W.
+
+She posted the essay on December 29, 2026. She had written it at home for Christmas, in her childhood bedroom in Bratislava, under the same wall of pop stars. Some of them are her friends now. Strangers had been showing up at the house "with their little daughters and vinyls for me to sign before I've even had the chance to wake up."
+
+> "I've spent all my 23 years of life wishing and working for this to be my reality… and if everything goes according to plan, I'll be spending the rest of it getting used to what I wished for."
+
+Two days after posting it, on New Year's Eve, she put out a new single, "[Nasty Dirty Gross](https://www.billboard.com/music/music-news/adela-new-song-nasty-dirty-gross-beyonce-inspired-video-1236415616/)." It had been a fan favorite since she started playing it live in 2025. The video opens with a note from her on the screen.
+
+"i used to hate this song," it says. "but u guys love it so much it made me like it."
 
 <!-- prettier-ignore-start -->
 <details class="enneagram-rabbit-hole">
-<summary class="accordion">🐇 Enneagram Rabbit Hole: Adéla's wing, subtype, and competing readings</summary>
+<summary class="accordion">Enneagram Rabbit Hole: Type 3 vs. Type 4 and Type 8, wing and stress line for Adéla</summary>
 <div class="panel">
 
-<p><em>For readers interested in the technical type argument. The rest of the analysis stands on its own.</em></p>
+<p><em>For the Enneagram nerds. Skip it if you're not deep into the system. The rest of the analysis stands on its own.</em></p>
 
-### Could Adéla be a 3w4?
+### Why not Type 4?
 
-A 4 wing is plausible given her aesthetic specificity and outsider experience. It remains tentative. Work's emotional role is stronger core evidence. A career in pop makes achievement unusually visible, so the occupation itself must carry little diagnostic weight.
+[Type 4](/enneagram-corner/enneagram-type-4) is the best rival, and her own words make the case. Growing up in Slovakia she "felt misunderstood." She says _Dream Academy_ took her essence out of her because it had no space for being authentic. And after the worst week of her career she wrote, "I refuse to become a person so jaded that people's words don't affect me anymore." Protecting your right to feel things is a very Four thing to do.
 
-Her need for a supplied schedule challenges the efficient-planner image. A Type 3 reading concerns the emotional purpose of work, though it should not absorb every counterexample without consequence.
+The difference shows up in what she's proud of. Fours want to be unmistakable, and being liked by everyone can feel like a loss. Adéla wrote that making a song that's "universally understood and loved by many is the coolest thing of all." Fours also tend to envy people who seem more complete than they are. The Manon comment is the Four's best evidence here, because it starts with resentment over attention. But Adéla's complaint was that the attention wasn't earned: "It's not based on anything right now." She told Interview she's "not a very jealous person." When she lost her sense of self, she got it back with a written plan.
 
-### Adéla's subtype remains uncertain
+### Why not Type 8?
 
-Rank, reputation, and audience response could suggest a social emphasis. Those concerns are also built into her job. The available interviews say too little about everyday security, attachment, and relationships to establish an instinctual stacking. The theatrical sexual confidence of ADÉLA is especially weak evidence for a private instinctual subtype.
+She's blunt, and she says she "always had an issue with true authority." Both sound like [Type 8](/enneagram-corner/enneagram-type-8). But Eights protect themselves from being controlled, and Adéla goes looking for correction. She asked her ballet teachers for more of it. She hires people who are better than her at something and asks for their ideas.
 
-### Stress, trust, and the limits of a growth claim
+### Could she be a 3w4?
 
-Making *PRIMA*, she became more willing to expose weaknesses to collaborators. Within Type 3 theory, that could resemble movement toward the trust associated with Six. Ordinary artistic development also explains it. The evidence establishes neither a connecting-line transition nor a specific stress movement toward Nine.
+It fits. The Google Doc, the strong taste, and a first EP that she told PAPER in 2026 had to be "basically all me" all look like a Three with a Four wing. There's some Two in the charm she can switch on. But she calls that charm a mask, and it's the work that gives her energy.
 
-### Why Type 4 remains a serious alternative
+### What about stress and growth?
 
-A [Type 4 reading](/enneagram-corner/enneagram-type-4) gives greater weight to identity recovery and protecting personal taste. Writing a plan cannot distinguish Three from Four. An artist of either type can be disciplined and strategic.
-
-Type 4's sharper marker is envy of others' apparent wholeness or ease of being. The interviews used here do not establish that pattern; this alternative rests chiefly on authorship and protecting a recognizable self.
-
-The deciding question is what feels most intolerable: failing to accomplish something that establishes value, or succeeding through a version of herself she cannot recognize? Her interviews contain both concerns. The repeated link between work and emotional reward currently tips the reading toward Three; the protection of her own expression keeps Four close.
-
-Type 1's rigor and Type 8's resistance to control remain narrower possibilities. Ballet and stage performance can teach those behaviors; evidence beyond work is needed to establish their organizing motives.
+In growth, Threes move toward Six and start showing up for their people, which is close to what her therapist assigned. The stress side is less clear. Under pressure a Three can slide toward Nine and go numb, and she did go offline that fall. But she describes that as the healthy choice, and she writes that it's her "duty and right to feel things." One hard album release isn't enough to settle it.
 
 </div>
 </details>
 <!-- prettier-ignore-end -->
-
-## Who gets to hear the applause?
-
-Adéla can feel proud of what she has done. She told [PAPER in May 2026](https://www.papermag.com/adela-new-album) as much, then wondered whether she would ever know she had achieved enough: "Maybe it's not going to come." She also described rest as valuable because it feeds future work. Satisfaction and urgency coexist in her own account.
-
-The childhood list is becoming a life, with costs no list could schedule away. Her mother's posters have made it into her music; her sister has made it into both a video and a song about absence. *PRIMA* gives the ambition a name. The people appearing beside her give its pursuit something more to answer to.
-
-<!-- REFRESH LEDGER 2026-09-09
-Trigger: September 4 PRIMA release; full-source and writing audit requested by DJ.
-Baseline: 2483 words -> 2374 words after the grade-driven revision and source repairs (scripts/blog-lint.sh prose count; 109 words cut). Prepared pipeline input: 2321 words; first-graded version: 2318. Fresh grades: 7.8 before revision; final identical-text pair 7.6 and 8.5, delta 0.9. Discoverability 8 and 9. Stability fails the allowed 0.3 delta; human editorial review remains required.
-
-CUT TO PAY FOR IT
-Removed repeated proof/rank/scoreboard metaphors; the invented apartment interior scene; categorical shame, subtype, and growth claims; the unsupported question of whether solo applause can feel hers; and the unsourced Missy Paramo speaker attribution.
-Compressed repeated public/private-family passages and removed the stale review comments, whose claims no longer describe this version.
-
-ADMITTED
-T1 PAPER May 2026 collaboration account: explains why her need for control changed and preserves the admission of audience pressure.
-T1 V September 8 conversation, recorded earlier: single choice before approval, Sennott testimony, title credit, and continuity of performer/private person complicate the Type 3 case.
-T1 PAPER October 2025 self-expression account: corrects the inherited implication that solo applause might feel alien to her.
-T1 W September 1 family account and Rolling Stone September 5 reading of Therapy: add the cost of distance and the family's participation in the new work.
-T1 Guardian September 3 and Pitchfork September 9 reviews: test artistic distinction rather than presenting the album as an automatic triumph.
-T1 Coco scheduling counterexample and correction of the late survival-show reveal: materially qualify earlier interpretations.
-T2 Album release and announced North American opening: concise current facts inside the existing PRIMA section.
-
-REJECTED
-T3 Chart positions, promotional superlatives, celebrity cameos, and a full tour itinerary: no additional personality insight.
-Unverified or rejected: literal lyric-based family/medical assertions, claimed concert completion, mislabeled V collaborator question, unverified Pitchfork numerical rating, and a definitive subtype.
-
-Spine: preserved childhood-to-vote-to-authored-pop arc, complicated by genuine collaboration and the limits of professional ambition.
-Type read: core Three remains a hypothesis; Four receives a substantive alternative case. No wing, subtype, or connecting-line certainty.
-Entity intent packet: docs/content-analysis/entity-gaps/Adela.md, September 9, 2026. Personality-lane-only; preserve identity, indexed URL, direct type answer, and Google Doc hook.
-Measurement limitation: available GSC export ends August 11, before the page's August 14 publication. There is no post-publication baseline, not a zero-traffic result. Numeric 28-day prediction unavailable; after an approved sync, compare exact-page impressions, clicks, CTR, position, and query mix over 28 days. Qualitative expectation: corrected release answers and stronger evidence improve answer usefulness.
-Publication state: date, lastmod, published, and human review flags preserved. Local refresh only; no DB write. Final perspective binding passes for the corrected reader-visible version. The fresh grade pair is unstable (0.9 delta); this is not production approval.
-Root verification: the live renderer drops the accented e in heading IDs; corrected two pre-existing FAQ anchors to what-is-adlas-personality-type and why-adla-is-a-character. Local protected categories aligned to the verified live musician/dancer values, removing the pre-existing pop-star drift. Added the relevant Type 4 explainer link for readers following the alternative interpretation.
--->
-
-<!-- HOOK PASS 2026-09-09 (post-jury, logged for the verifier)
-Trigger: /grade_blog feedback "TO REACH A (1) Open on a single specific, ironic beat instead of the
-posters-on-the-wall scene." Scope: the lede only, plus one dedup elsewhere to pay for it.
-
-Changed:
-- Lede now opens on the nightly foot-stretching and its "the correction came from her" framing, pivots
-  on the Dream Academy vote, and lands on the bedroom posters and the Google Doc. Tension is stated by
-  paragraph two instead of paragraph four.
-- PROTECT-06 preserved: the posters remain the opening frame image the ending calls back to.
-- PROTECT-09 preserved: the concealed-list passage and the Google Doc "recovering her identity"
-  framing are unchanged and still in the lede.
-- P0-01 framing preserved: the "Feet" beat keeps her own words ("it always came from me") and the
-  could-read-as/except-she-tells-it structure. The beat was shortened only where the lede now carries
-  the duration-and-weight close-up, so the detail is not printed twice.
-
-Rejected in this pass, after the independent verifier flagged them (verification-final.md, items 1-2):
-- "lay on the floor" — posture appears in no source; cut. The transcript and evidence-packet CLM-04
-  record duration and her father's weight only.
-- "Ballet wants the arch, and the stretching buys it." — the purpose of the stretching is in no source
-  and "arch" appears nowhere; cut rather than replaced, since her own stated reason (the lines, the
-  artistry) belongs to a passage the synthesis asked to keep marked as inference.
-- The lede's first draft restated the Teen Vogue work-ethic/monthly-scores/fan-vote sentence already
-  carried by "When effort lost the vote"; cut. The vote line was also reframed ("Whatever else fed
-  that decision, part of it now sat with an audience") so it no longer reads as an automatic
-  last-place dismissal, per Adela-2026-09-09-legacy-audit.md line 65.
-
-Paid for with cuts, per the SOURCE QA NOTE budget:
-- Removed the duplicated causal sentence in "How Adéla built a solo career after Dream Academy"
-  ("Reconsidering her direction led her to create the Google Doc"), carried forward unmerged from
-  verification-initial.md.
-- blog-lint body count 2473 words, at or below the binding 2,483 ceiling. Lint 0 fail / 1 pre-existing
-  warn; quality report PASS; source audit 3/3 inline, 0 untagged; same-type-similarity clear.
--->
-
-<!-- SOURCE QA NOTE 2026-09-09
-Refresh budget: the original article had 2,483 prose words; the prepared pre-pipeline revision had 2,321. Pay for accepted additions with cuts so the final article stays at or below the original 2,483, as required by the refresh command. Preserve short quotations; V material may use at most 25 words of direct quotation in total, including the Sennott testimony.
-An independent audit found timeline errors in the frozen jury evidence packet, not in this article's current wording. See docs/content-analysis/perspective-reviews/Adela/2026-09-09_121156/source-errata.md before adopting new date detail: documentary premiere August 21, 2024 (August 23 is TIME publication); later April bedroom visit is not established as roughly a year after elimination; V conversation happened during Lollapalooza rehearsals, not before rehearsals. Preserve the current accurate neutral wording or use the corrections and primary sources in that note. The frozen packet is unchanged so the six reviewers retain identical inputs.
--->
-
-<!-- FRESH EYES REVIEW (2026-09-09) — resolved by the 2026-09-09 perspective-jury editor pass
-Addressed:
-- Adéla/Adele disambiguation added to the intro.
-- Dream Academy/KATSEYE glossed at first mention.
-- The Provocateur named and dated where "Homewrecked" is introduced.
-- The Red Bottoms Tour named in the PRIMA section.
-- Repeated "complicates" phrasing reduced to the accepted limit.
-
-What's already working (unchanged by this pass):
-- The three-beat childhood inventory (English, feet, timetable) is specific and earns the Type 3 read without leaning on the framework.
-- The ending's callback to the opening poster/list image (mother and sister now inside the music itself) closes the loop cleanly.
-- The Manon/Emily material keeps the empathy turn honest: the criticism of her comment isn't softened, and the friendship with Emily isn't used to excuse it.
-- The PRIMA/tour section lands its current-tense anchor exactly on publish-adjacent dates without overclaiming the Detroit show already happened.
-
-See docs/content-analysis/perspective-reviews/Adela/2026-09-09_121156/editor-resolution.md for the full P0/P1/P2 resolution log from the six-perspective jury pass.
--->
-
-<!-- REVISION PASS NOTES (2026-09-09)
-Triggered by: fresh grade 7.8 (C) and same-type similarity trip. This is the actual refresh pipeline's single prescribed revision; the refresh budget still applies.
-Fixed:
-- Sharpened the opening thesis around wanting a supplied schedule and creative authorship, using Coco and PAPER counterevidence together.
-- Added a short retrospective feet close-up grounded in Coco 20:15–20:47, including her exact "it always came from me" wording.
-- Linked the indie-rock detour to the Google Doc as a choice of direction, without claiming psychological necessity.
-- Replaced the generic "public record" sentence that triggered the same-type scan, retaining the uncertainty about image and identity.
-Rejected with source-based reason:
-- The CLI revision's invented sensations, stop/harder instructions, controlled-attention claim, and necessary-total-rejection claim exceeded the sources. A literal interior scene cannot be supplied by invented experience. Independent source reviewer checked the repairs; the original CLI output is archived in the review directory.
-Verification: independent final pass, zero open P0s and zero protected-hit regressions. Fresh final pair: 7.6 and 8.5 on identical reader-visible text; delta 0.9 fails stability. The final 8.5 is not a stable publish-ready result. See operative revision-resolution.md and verification-final.md.
--->

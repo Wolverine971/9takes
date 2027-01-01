@@ -1,5 +1,25 @@
 {
 	"_readme": "Major public controversies each person page must state plainly. Checked by `pnpm controversies:check` (in `pnpm lint`). Every mustMention regex must match the article body (case-insensitive; frontmatter and HTML comments don't count). status 'required' fails when missing; 'open' is a known gap listed by `pnpm controversies:check -- --open`. New entries start 'open'; flip to 'required' once the section is written. Tone rules: 'Fair treatment across types' in people-profile-standard.md. Seeded 2026-11-07 from the controversy audit.",
+	"adela": [
+		{
+			"id": "manon-comments",
+			"label": "Dream Academy comments about Manon Bannerman's looks and effort, resurfaced August 2026",
+			"status": "required",
+			"mustMention": ["Manon", "pretty"]
+		},
+		{
+			"id": "kgb-song",
+			"label": "2026 single 'KGB' criticized as insensitive to victims of the Soviet secret police",
+			"status": "required",
+			"mustMention": ["KGB", "Ukraine"]
+		},
+		{
+			"id": "gaybaiting-comments",
+			"label": "November 2026 remarks on 'gaybaiting' criticized as biphobic",
+			"status": "required",
+			"mustMention": ["Blackwell", "bisexual"]
+		}
+	],
 	"morgan-wallen": [
 		{
 			"id": "2021-slur-video",

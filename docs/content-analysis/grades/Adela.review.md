@@ -1,18 +1,19 @@
 # Grade feedback: Adéla
 
-Grade: B+ (8.5), rubric v2
-Evidence: 8.5 | Originality: 8.5 | Discoverability: 9 | Enneagram: 8 | Writing: 8.5 | Hook: 7.5
-Anchor: Alex-Warren draft (B+, 8.9, 2026-07-27) | Caps: none | Needs review: false
-Bracket: beats Matt-Smith (calibrated B, 8.0-8.4, despite its own self-claimed A) because it holds two named critics in genuine unresolved disagreement — "The Guardian's Alexis Petridis praised its candid industry commentary and memorable songs. Pitchfork's Walden Green found much of it derivative" — where Matt-Smith's single critic-pressure beat (the Morbius flop) never has to survive a live, split critical reception of new work, and because its empathy turn earns its own vocabulary ("That reads as a threat to earned value") instead of Matt-Smith's templated "reframed as scar tissue." | loses to Alex-Warren (B+, 8.9) because Alex-Warren's cold open lands a sharper, more visceral first-page contradiction — "Instead he was scrolling past every one of those numbers to find the comment that called him a fraud, because that was the comment he believed" — against Adéla's slower-building "still had pop stars on the walls" scene-setter, and because Alex-Warren's interior beat (his father's Ferrari joke the night before he died) reaches deeper than Adéla's foot-stretching scene.
-Source audit: node scripts/blog-source-audit.mjs Adela — 3/3 load-bearing quotes inline-tagged (epigraph, diagnosis, close), 0 vague, 0 untagged. No load-bearing claim caught without a traceable outlet+date.
-Interior line: "About forty minutes a night, she recalled. Her father's weight on her feet... 'it always came from me.'" (Coco Mocoe interview, Feb 2025)
-Empathy turn: "There is a recognizable hurt underneath the complaint. The same conviction that had carried her through ballet corrections and English lessons, that effort could keep her origins from limiting her chances, may explain why the vote landed so hard... It helps explain the grievance while leaving her words open to criticism." — uses her own vocabulary (effort, earned value, origins), not house grammar ("not X, it was armor/scar tissue").
+Grade: B+ (8.5), rubric v2, graded 2027-01-01 after a full rewrite
+Hook: 9 | Enneagram: 8 | Evidence: 9 | Writing: 8 | Originality: 8 | Discoverability: 9
+Bracket: beats Matt-Smith (B), loses to Peter-Thiel (A), both frozen 2026-07-01 anchors. Caps: none.
+Calibration: three separate blind graders scored three successive versions 8.0, 8.4 and 8.5. None saw an earlier score. 8.5 sits exactly on the line, so treat it as 8.0 to 8.5.
 
-FEEDBACK (2026-09-09):
+What changed between grades
 
-- The two-critic split on *PRIMA* — Guardian praising it, Pitchfork calling it derivative — is used as a real unresolved tension rather than a rubber-stamp positive review: "Working harder cannot settle a disagreement about whether the songs have a voice of their own." That's a genuine critic-pressure anchor, not a ducked one.
-- The Dream Academy section earns its empathy turn honestly: the Manon comment is criticized directly ("she reduced another young woman's appeal to looks") and never excused by the effort-based explanation that follows it. The Emily friendship sits beside it as a separate fact, not a redemption arc.
-- Discoverability is close to airtight: title/meta_title/description all pass length and search-intent checks (`blog-quality-report.mjs` head-term PASS, 39-word answer block), 4 FAQs on real search questions, full `same_as`/entity metadata, and a direct first-sentence type answer ("Adéla appears to be an Enneagram Type 3").
-- NEEDS WORK: The felt-interior beats (foot-stretching, the Google Doc, "Maybe it's not going to come") are real but procedural rather than visceral — they document what she did and said more than they put the reader inside a feeling. Compare the Alex-Warren/Matt-Smith interior scenes cited above for the bar this piece is just under.
-- NEEDS WORK: The hook is a competent scene-setter (childhood bedroom, posters, Google Doc) but takes three paragraphs to state its actual tension. It never opens on the sharpest available material — the effort-vs-audience-vote betrayal, or the "Maybe it's not going to come" line — either of which would land faster.
-- TO REACH A (9.0+): (1) Open on a single specific, ironic beat instead of the posters-on-the-wall scene — the vote-format-changed-late betrayal or the "it always came from me" foot detail are both stronger cold opens. (2) Push one interior beat further inside her felt experience rather than reporting it retrospectively. (3) The piece already clears every discoverability and evidence bar an A needs; the remaining gap is entirely Writing/Hook intensity, not sourcing or structure.
+- 8.0: the hook sagged into chart stats, one quote was used out of context, and the page explained everything through hard work.
+- 8.4: no account of how she broke through (the "Ain't in LA" hometown trend), and the Grammy eligibility date was missing.
+- 8.5: two factual and fairness gaps (a visa trip home in 2023, the rule-breaking half of the Manon complaint). Both were fixed after this grade, along with the weak passages it named. The page has not been graded since.
+
+A separate fact and fairness check on 2027-01-01 reopened the saved sources. Its must-fix and should-fix items are resolved in the draft.
+
+To reach A
+
+- A detail that changes how readers see facts they already know, the way the Thiel anchor does.
+- Fewer stacked endorsements in "Why is everyone obsessed with Adéla?" They are there at DJ's request.

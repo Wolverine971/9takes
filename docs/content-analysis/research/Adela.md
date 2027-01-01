@@ -2,6 +2,30 @@
 
 # Adéla research packet
 
+## Owner type decision and direction (DJ, 2027-01-01)
+
+- Type 3 stands. Look at her from the American side: why she blew up in the US, why people who know music think she is great, and then why she is the way she is.
+- The previous hook was weak. The page now opens at the Fonda Theatre, October 8, 2026.
+- Thesis of the 2027-01-01 rewrite: **she believes everything has to be earned** (attention, a Grammy nomination, her country's pride, even being a normal person). Supports: PAPER 2026, Interview 2026, Nylon 2026, Who What Wear November 2026, her December 2026 essay. Evidence against a pure approval story: she refused to release another single unless it was "Ain't in LA."
+- This replaces the September 2026 body. Older version and its ledgers: git history before 2027-01-01.
+
+## Sources added 2027-01-01
+
+Full text is in the private cache (`~/.cache/9takes-research/adela/sources/`), never in this repo.
+
+| Source | Supports |
+| --- | --- |
+| [Her first Substack essay, 2026-12-29](https://adelaspointe.substack.com/p/last-year-i-was-a-human-this-year) | PRIMA release week, "Ain't in LA" single fight, therapist's advice, family. Best primary source on her. |
+| [Los Angeles Times via ArcaMax, October 2026](https://www.arcamax.com/entertainment/entertainmenttoday/s-4315462) | Fonda Theatre show, Chappell Roan and KATSEYE members present |
+| [Pollstar, 2026-10-30](https://news.pollstar.com/2026/10/30/hotstar-special-2026-adela-katseye-chappell-roan-karol-g-are-among-her-growing-legion-of-fans/) | Roan and KATSEYE attendance, Karol G message, first Slovak artist on the Hot 100 |
+| [Who What Wear, 2026-11-11](https://www.whowhatwear.com/fashion/cover-features/adela-interview) | Songwriting doubt, sellout criticism, grocery store, Grammy decision, Queens listening party |
+| [Billboard best songs](https://www.billboard.com/lists/best-songs-2026/) and [best albums](https://www.billboard.com/lists/best-albums-2026/), December 2026 | No. 1 song and No. 16 album of 2026, staff picks; chart peaks No. 6 and No. 24 |
+| [USA Today syndication, November 2026](https://www.centraloregondaily.com/news/entertainment/ad-la-doubles-down-on-queerbaiting-criticism-after-viral-comments/article_7ecb3f21-c2c2-55a2-9d36-8871c4e075b2.html) | "Gaybaiting" remarks, her reply, both sides |
+| [Billboard, November 2026](https://www.billboard.com/music/music-news/celebrities-react-democrats-sweep-power-2026-midterms-1236373828/) | White House TikTok and her response |
+
+Not found: any direct quote from Chappell Roan about Adéla. Her attendance is documented; praise is not. Do not write one in. Searched 2027-01-01.
+Not used: Zara Larsson and Rosalía praise (fan accounts or unquoted mentions only), the Fashion Times headline claim of "two Billboard No. 1s" (those were sales charts).
+
 Subject: Adéla Jergová, professionally ADÉLA, the Slovak singer-songwriter and dancer. This is not Adele.
 Original packet: 2026-08-12. Refreshed and source-audited: 2026-09-09.
 Purpose: durable evidence for the existing `/personality-analysis/adela` article. Psychological readings are editorial hypotheses about a selected public record, not established private facts.
