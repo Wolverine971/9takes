@@ -109,6 +109,18 @@
 		"why": "Detective novelist behind Poirot, Miss Marple, and And Then There Were None.",
 		"source": "agent-draft"
 	},
+	"alan-ritchson": {
+		"home": ["screen", "actors"],
+		"also": [],
+		"platforms": [],
+		"roles": [],
+		"breakout": null,
+		"born": 1982,
+		"era": null,
+		"confidence": "high",
+		"why": "",
+		"source": "jev"
+	},
 	"albert-einstein": {
 		"home": ["ideas", "scientists", "physical"],
 		"also": [],

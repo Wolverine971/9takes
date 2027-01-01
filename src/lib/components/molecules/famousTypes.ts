@@ -414,6 +414,7 @@ export const famousTypes: { [index: number]: FamousTypePerson[] } = {
 		{ name: 'xqc', link: true, hasImage: true, lastmod: '2026-02-23', personaTitle: 'Streaming\'s Doomsday Escape Artist', contentGrade: 9, types: ['creator', 'streamer'], field: 'creators' }
 	],
 	8: [
+		{ name: 'alan-ritchson', link: true, hasImage: true, lastmod: '2027-01-01', personaTitle: 'The Reacher Star Who Picks Fights With Power', contentGrade: 8.2, types: ['movieStar', 'celebrity', 'screen-icon'], field: 'screen' },
 		{ name: 'amy-poehler', link: true, hasImage: true, lastmod: '2026-01-06', personaTitle: 'Comedy\'s Warm-Hearted Enforcer', contentGrade: 9, types: ['comedian', 'celebrity', 'movieStar', 'tv-comedy-crossover', 'sketch-comic'], field: 'screen' },
 		{ name: 'andrew-tate', link: true, hasImage: true, lastmod: '2026-04-23', personaTitle: 'Masculinity\'s Unapologetic Warlord', contentGrade: 9, types: ['creator', 'athlete', 'business-creator'], field: 'self-help' },
 		{ name: 'beyonce-knowles', link: true, hasImage: true, lastmod: '2026-03-15', personaTitle: 'Pop\'s Untouchable Queen', contentGrade: 8.9, types: ['musician', 'pop-star'], field: 'music' },
